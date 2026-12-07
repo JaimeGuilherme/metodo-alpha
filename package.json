@@ -1,0 +1,21 @@
+{
+  "name": "metodo-alpha",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Método Alpha — Repositório de Arquitetura, Conteúdo e Validação",
+  "scripts": {
+    "validate:enem": "tsx tools/validate-enem.ts --strict",
+    "validate:enem:test": "tsx tools/validate-enem.ts --strict --self-test"
+  },
+  "dependencies": {
+    "katex": "^0.16.21",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

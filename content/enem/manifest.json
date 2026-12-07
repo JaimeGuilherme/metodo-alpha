@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "trackKind": "enem",
+  "title": "Método Alpha — ENEM",
+  "description": "Guia autodidata 100% em texto estruturado para as 10 matérias clássicas e as 4 Áreas do ENEM.",
+  "pedagogy": {
+    "maxConceptsPerLesson": 4,
+    "minAnkiCardsPerStudyLesson": 4,
+    "maxAnkiCardsPerStudyLesson": 10,
+    "maxNewCardsPerDay": 20,
+    "defaultPomodoroMinutes": 25,
+    "defaultBreakMinutes": 5
+  },
+  "areas": [
+    {
+      "id": "matematica",
+      "title": "Matemática e suas Tecnologias",
+      "officialExamQuestions": 45,
+      "recommendedMinutes": 165,
+      "subjects": ["matematica"]
+    },
+    {
+      "id": "natureza",
+      "title": "Ciências da Natureza e suas Tecnologias",
+      "officialExamQuestions": 45,
+      "recommendedMinutes": 150,
+      "subjects": ["fisica", "quimica", "biologia"]
+    },
+    {
+      "id": "linguagens",
+      "title": "Linguagens, Códigos e suas Tecnologias",
+      "officialExamQuestions": 45,
+      "recommendedMinutes": 135,
+      "subjects": ["portugues", "artes"]
+    },
+    {
+      "id": "humanas",
+      "title": "Ciências Humanas e suas Tecnologias",
+      "officialExamQuestions": 45,
+      "recommendedMinutes": 120,
+      "subjects": ["historia", "geografia", "filosofia", "sociologia"]
+    }
+  ],
+  "subjects": [
+    {
+      "id": "matematica",
+      "areaId": "matematica",
+      "title": "Matemática",
+      "profile": "exatas_natureza",
+      "ankiDeck": "ENEM::Matematica",
+      "status": "em_breve"
+    },
+    {
+      "id": "fisica",
+      "areaId": "natureza",
+      "title": "Física",
+      "profile": "exatas_natureza",
+      "ankiDeck": "ENEM::Fisica",
+      "status": "em_breve"
+    },
+    {
+      "id": "quimica",
+      "areaId": "natureza",
+      "title": "Química",
+      "profile": "exatas_natureza",
+      "ankiDeck": "ENEM::Quimica",
+      "status": "em_breve"
+    },
+    {
+      "id": "biologia",
+      "areaId": "natureza",
+      "title": "Biologia",
+      "profile": "exatas_natureza",
+      "ankiDeck": "ENEM::Biologia",
+      "status": "em_breve"
+    },
+    {
+      "id": "portugues",
+      "areaId": "linguagens",
+      "title": "Português",
+      "profile": "linguagens_humanas",
+      "ankiDeck": "ENEM::Portugues",
+      "status": "em_breve"
+    },
+    {
+      "id": "artes",
+      "areaId": "linguagens",
+      "title": "Artes",
+      "profile": "linguagens_humanas",
+      "ankiDeck": "ENEM::Artes",
+      "status": "em_breve"
+    },
+    {
+      "id": "historia",
+      "areaId": "humanas",
+      "title": "História",
+      "profile": "linguagens_humanas",
+      "ankiDeck": "ENEM::Historia",
+      "status": "em_breve"
+    },
+    {
+      "id": "geografia",
+      "areaId": "humanas",
+      "title": "Geografia",
+      "profile": "linguagens_humanas",
+      "ankiDeck": "ENEM::Geografia",
+      "status": "em_breve"
+    },
+    {
+      "id": "filosofia",
+      "areaId": "humanas",
+      "title": "Filosofia",
+      "profile": "linguagens_humanas",
+      "ankiDeck": "ENEM::Filosofia",
+      "status": "em_breve"
+    },
+    {
+      "id": "sociologia",
+      "areaId": "humanas",
+      "title": "Sociologia",
+      "profile": "linguagens_humanas",
+      "ankiDeck": "ENEM::Sociologia",
+      "status": "em_breve"
+    }
+  ],
+  "mockExams": []
+}
