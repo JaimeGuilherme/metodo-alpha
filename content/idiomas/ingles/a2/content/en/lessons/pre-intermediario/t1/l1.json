@@ -1,0 +1,931 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t1-l1",
+  "topicId": "pre-intermediario-t1",
+  "title": "Onde você estava?",
+  "summary": "O passado de to be (was/were): afirmativa, negativa, perguntas, respostas curtas, ago, last e was born.",
+  "objectives": [
+    "Usar was e were com todas as pessoas",
+    "Fazer perguntas e dar respostas curtas no passado",
+    "Situar no passado com yesterday, last e ago",
+    "Dizer onde e quando nasceu com was born"
+  ],
+  "estimatedMinutes": 22,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-yesterday",
+      "term": "yesterday",
+      "meaning": "ontem",
+      "pos": "advérbio",
+      "transliteration": "/ˈjestɚdeɪ/",
+      "exampleSentenceIds": [
+        "t1l1-s1"
+      ],
+      "note": "Vai no começo ou no fim da frase: *Yesterday I was at home* / *I was at home yesterday*. Sem preposição: ✗ *in yesterday*."
+    },
+    {
+      "id": "v2-last-night",
+      "term": "last night",
+      "meaning": "ontem à noite",
+      "pos": "expressão",
+      "transliteration": "/ˌlæst ˈnaɪt/",
+      "exampleSentenceIds": [
+        "t1l1-s6"
+      ],
+      "note": "*Last* = o último, o passado: *last week* (semana passada), *last year* (ano passado). Nunca com *the* nem *in*: ✗ *in the last week*."
+    },
+    {
+      "id": "v2-ago",
+      "term": "ago",
+      "meaning": "atrás (tempo)",
+      "pos": "advérbio",
+      "transliteration": "/əˈɡoʊ/",
+      "exampleSentenceIds": [
+        "t1l1-s9"
+      ],
+      "note": "Sempre **depois** do período: *two days ago*, *a year ago*. ✗ *ago two days*."
+    },
+    {
+      "id": "v2-born",
+      "term": "born",
+      "meaning": "nascido (be born = nascer)",
+      "pos": "adjetivo",
+      "transliteration": "/bɔːrn/",
+      "exampleSentenceIds": [
+        "t1l1-s7"
+      ],
+      "note": "\"Eu nasci\" é *I was born*. Cidade e país com *in*; data com *on*: *I was born on May fifth*."
+    },
+    {
+      "id": "v2-holiday",
+      "term": "holiday",
+      "meaning": "feriado; (the holidays) festas de fim de ano",
+      "pos": "substantivo",
+      "transliteration": "/ˈhɑːlədeɪ/",
+      "exampleSentenceIds": [
+        "t1l1-s16"
+      ],
+      "note": "No inglês americano, *holiday* é o feriado. Férias são *vacation* (A1). No britânico, *holiday* também é \"férias\"."
+    },
+    {
+      "id": "v2-present",
+      "term": "present",
+      "meaning": "presente (que se dá)",
+      "pos": "substantivo",
+      "transliteration": "/ˈprezənt/",
+      "exampleSentenceIds": [
+        "t1l1-s13"
+      ],
+      "note": "O acento é na primeira sílaba: PREsent. Sinônimo comum: *gift*."
+    },
+    {
+      "id": "v2-wonderful",
+      "term": "wonderful",
+      "meaning": "maravilhoso",
+      "pos": "adjetivo",
+      "transliteration": "/ˈwʌndɚfəl/",
+      "exampleSentenceIds": [
+        "t1l1-s10"
+      ]
+    },
+    {
+      "id": "v2-terrible",
+      "term": "terrible",
+      "meaning": "horrível, péssimo",
+      "pos": "adjetivo",
+      "transliteration": "/ˈterəbəl/",
+      "exampleSentenceIds": [
+        "t1l1-s11"
+      ],
+      "note": "Falso amigo parcial: em inglês, *terrible* é \"muito ruim\", sem o tom de \"assustador\" do português."
+    },
+    {
+      "id": "v2-sick",
+      "term": "sick",
+      "meaning": "doente",
+      "pos": "adjetivo",
+      "transliteration": "/sɪk/",
+      "exampleSentenceIds": [
+        "t1l1-s4"
+      ],
+      "note": "*I was sick* = eu estava doente. No americano, *sick* é a palavra comum para \"doente\"."
+    },
+    {
+      "id": "v2-alone",
+      "term": "alone",
+      "meaning": "sozinho",
+      "pos": "adjetivo",
+      "transliteration": "/əˈloʊn/",
+      "exampleSentenceIds": [
+        "t1l1-s12"
+      ],
+      "note": "Vem depois de *be*: *She was alone*. Não varia para o feminino nem para o plural."
+    },
+    {
+      "id": "v2-quiet",
+      "term": "quiet",
+      "meaning": "silencioso, tranquilo",
+      "pos": "adjetivo",
+      "transliteration": "/ˈkwaɪət/",
+      "exampleSentenceIds": [
+        "t1l1-s6"
+      ],
+      "note": "Duas sílabas: \"KUAI-et\". Não confunda com *quite* /kwaɪt/ (bastante)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-was-were",
+      "title": "Was e were: o passado de to be",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No A1, *to be* tinha três formas no presente (*am, is, are*). No passado são só **duas**:\n\n- **was**: com *I*, *he*, *she* e *it*;\n- **were**: com *you*, *we* e *they*.\n\nComo no presente, *was/were* é \"ser\" **e** \"estar\": *I was tired* (eu estava cansada), *It was a holiday* (era feriado)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "Afirmativa",
+            "Negativa"
+          ],
+          "rows": [
+            [
+              "I",
+              "I was",
+              "I wasn't"
+            ],
+            [
+              "you",
+              "you were",
+              "you weren't"
+            ],
+            [
+              "he / she / it",
+              "she was",
+              "she wasn't"
+            ],
+            [
+              "we",
+              "we were",
+              "we weren't"
+            ],
+            [
+              "they",
+              "they were",
+              "they weren't"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa e negativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "was / were",
+              "fixed": true
+            },
+            {
+              "text": "(not)",
+              "fixed": true
+            },
+            {
+              "text": "lugar ou adjetivo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *They was at home.* → ✓ *They were at home.*\n\n✗ *I were tired.* → ✓ *I was tired.*\n\nA negativa é *was not / were not*, quase sempre contraída: *wasn't* /ˈwʌzənt/, *weren't* /wɝːnt/."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *was* tem duas formas. Sozinho ou no fim da frase, é forte: /wʌz/ (*Yes, I was.*). No meio da frase, fica fraco: /wəz/ (*I was at home* soa \"ai-uəz-at-HOUM\")."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-was-were",
+          "title": "A mesma estrutura, pessoas diferentes",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Pessoa",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "I was"
+                },
+                {
+                  "key": "k1",
+                  "label": "we were"
+                },
+                {
+                  "key": "k2",
+                  "label": "he wasn't / he was"
+                },
+                {
+                  "key": "k3",
+                  "label": "she wasn't"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t1l1-s1"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t1l1-s2"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t1l1-s3"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t1l1-s12"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e10"
+      ]
+    },
+    {
+      "id": "g-was-were-perguntas",
+      "title": "Perguntas e respostas curtas",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na pergunta, *was/were* vai para **antes do sujeito**, como no presente (*Are you…?* → *Were you…?*). Com palavra de pergunta, ela vem primeiro: *Where were you?*, *How was it?*"
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Was / Were",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s14"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pergunta",
+            "Sim",
+            "Não"
+          ],
+          "rows": [
+            [
+              "Were you sick?",
+              "Yes, I was.",
+              "No, I wasn't."
+            ],
+            [
+              "Was it fun?",
+              "Yes, it was.",
+              "No, it wasn't."
+            ],
+            [
+              "Were they at home?",
+              "Yes, they were.",
+              "No, they weren't."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *You was alone?* → ✓ *Were you alone?*\n\n✗ *Yes, I was sick.* como resposta curta soa repetitivo: diga só ✓ *Yes, I was.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "*How were your holidays?* é a pergunta mais ouvida nos escritórios americanos na primeira semana de janeiro. A resposta esperada é curta e positiva: *Great, thanks! And yours?*… e a conversa segue."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e7"
+      ]
+    },
+    {
+      "id": "g-tempo-passado",
+      "title": "Ontem, semana passada, dois dias atrás e o nascimento",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para situar no passado, use:\n\n- **yesterday** (ontem), **last night** (ontem à noite);\n- **last** + período: *last week*, *last year*, *last Monday*;\n- período + **ago**: *two weeks ago*, *a year ago*.\n\nNenhuma dessas expressões leva preposição."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *in last week* → ✓ *last week*\n\n✗ *on yesterday* → ✓ *yesterday*\n\n✗ *ago two weeks* → ✓ *two weeks ago*"
+        },
+        {
+          "type": "text",
+          "md": "**Nascer** em inglês é *be born*, e no passado vira **was born** (ou *were born*):\n\n- cidade e país com *in*: *I was born in Belo Horizonte*;\n- dia com *on*: *Rafa was born on December twelfth*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I born in Brazil.* → ✓ *I was born in Brazil.*\n\n✗ *I was born in 5 of May.* → ✓ *I was born on May fifth.*"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l1-s1",
+      "target": "I was at home yesterday.",
+      "translation": "Eu estava em casa ontem.",
+      "highlight": [
+        "was"
+      ]
+    },
+    {
+      "id": "t1l1-s2",
+      "target": "We were in Chicago for the holidays.",
+      "translation": "Nós estávamos em Chicago nas festas de fim de ano.",
+      "note": "*The holidays*, nos EUA, são as festas de fim de ano: Natal e Ano-Novo.",
+      "highlight": [
+        "were"
+      ]
+    },
+    {
+      "id": "t1l1-s3",
+      "target": "Sam wasn't here last week. He was in Mexico.",
+      "translation": "O Sam não estava aqui na semana passada. Ele estava no México.",
+      "highlight": [
+        "wasn't",
+        "was"
+      ]
+    },
+    {
+      "id": "t1l1-s4",
+      "target": "Were you sick yesterday?",
+      "translation": "Você estava doente ontem?",
+      "highlight": [
+        "Were"
+      ]
+    },
+    {
+      "id": "t1l1-s5",
+      "target": "No, I wasn't.",
+      "translation": "Não, não estava.",
+      "note": "Resposta curta: repete só o *was*, sem o adjetivo."
+    },
+    {
+      "id": "t1l1-s6",
+      "target": "The office was very quiet last night.",
+      "translation": "O escritório estava muito silencioso ontem à noite."
+    },
+    {
+      "id": "t1l1-s7",
+      "target": "I was born in Belo Horizonte.",
+      "translation": "Eu nasci em Belo Horizonte.",
+      "literal": "Eu fui nascida em Belo Horizonte.",
+      "note": "Em inglês, \"nascer\" é *be born*: no passado, *I was born*."
+    },
+    {
+      "id": "t1l1-s8",
+      "target": "Rafa was born on December twelfth.",
+      "translation": "O Rafa nasceu em 12 de dezembro."
+    },
+    {
+      "id": "t1l1-s9",
+      "target": "Emma was in Chicago two weeks ago.",
+      "translation": "A Emma estava em Chicago duas semanas atrás.",
+      "literal": "A Emma estava em Chicago duas semanas atrás.",
+      "note": "*Ago* vem **depois** do tempo: *two weeks ago*, *a year ago*."
+    },
+    {
+      "id": "t1l1-s10",
+      "target": "Christmas was wonderful this year.",
+      "translation": "O Natal foi maravilhoso este ano."
+    },
+    {
+      "id": "t1l1-s11",
+      "target": "The weather was terrible.",
+      "translation": "O tempo estava horrível."
+    },
+    {
+      "id": "t1l1-s12",
+      "target": "Linda wasn't alone. Her family was with her.",
+      "translation": "A Linda não estava sozinha. A família dela estava com ela."
+    },
+    {
+      "id": "t1l1-s13",
+      "target": "Thank you for the present!",
+      "translation": "Obrigada pelo presente!"
+    },
+    {
+      "id": "t1l1-s14",
+      "target": "Where were you on New Year's Eve?",
+      "translation": "Onde você estava na véspera de Ano-Novo?"
+    },
+    {
+      "id": "t1l1-s15",
+      "target": "Yes, they were.",
+      "translation": "Sim, estavam."
+    },
+    {
+      "id": "t1l1-s16",
+      "target": "It was a holiday, and the bank was closed.",
+      "translation": "Era feriado, e o banco estava fechado.",
+      "note": "Nos EUA, *holiday* é o feriado; férias são *vacation*."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l1-d1",
+      "title": "De volta ao escritório",
+      "context": "Primeira segunda-feira de janeiro de 2027. A Emma encontra a Bia na cozinha do escritório depois das festas.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l1-d1-1",
+          "target": "Hi, Bia! How were your holidays?",
+          "translation": "Oi, Bia! Como foram as suas festas?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l1-d1-2",
+          "target": "Very good, thanks. Were you in Chicago?",
+          "translation": "Muito boas, obrigada. Você estava em Chicago?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-3",
+          "target": "Yes, I was. I was at my parents' house for Christmas.",
+          "translation": "Estava, sim. Eu estava na casa dos meus pais no Natal.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l1-d1-4",
+          "target": "Was it fun?",
+          "translation": "Foi divertido?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-5",
+          "target": "Yes, it was. My cousins were there too. And you? Where were you?",
+          "translation": "Foi, sim. Os meus primos estavam lá também. E você? Onde você estava?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l1-d1-6",
+          "target": "I was here, at home. Rafa was with me.",
+          "translation": "Eu estava aqui, em casa. O Rafa estava comigo.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-7",
+          "target": "Was it your first Christmas in the United States?",
+          "translation": "Foi o seu primeiro Natal nos Estados Unidos?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l1-d1-8",
+          "target": "Yes, it was. It was cold, but it was wonderful.",
+          "translation": "Foi, sim. Estava frio, mas foi maravilhoso.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t1l1-d2",
+      "title": "Onde você estava ontem à noite?",
+      "context": "A Linda encontra o Rafa no corredor do prédio da Clark Street.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l1-d2-1",
+          "target": "Rafa, where were you last night?",
+          "translation": "Rafa, onde você estava ontem à noite?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l1-d2-2",
+          "target": "I was at the gym, Ms. Park. Why?",
+          "translation": "Eu estava na academia, Ms. Park. Por quê?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l1-d2-3",
+          "target": "Your lights were on, but the apartment was very quiet.",
+          "translation": "As suas luzes estavam acesas, mas o apartamento estava muito silencioso.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l1-d2-4",
+          "target": "Bia was at home. She was very tired.",
+          "translation": "A Bia estava em casa. Ela estava muito cansada.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l1-d2-5",
+          "target": "Oh, OK. And where were you on New Year's Eve?",
+          "translation": "Ah, tá. E onde vocês estavam na véspera de Ano-Novo?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l1-d2-6",
+          "target": "We were at a party with Emma. Were you alone?",
+          "translation": "Nós estávamos numa festa com a Emma. A senhora estava sozinha?",
+          "note": "O Rafa quase disse *You was alone?* (✗). Com *you*, o passado de *be* é sempre *were*, e a pergunta começa pelo verbo: *Were you…?*",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l1-d2-7",
+          "target": "No, I wasn't. Daniel and the children were with me.",
+          "translation": "Não, não estava. O Daniel e as crianças estavam comigo.",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com o passado de *to be*.",
+      "question": "Sam ___ in Mexico last week.",
+      "options": [
+        "was",
+        "were",
+        "is"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Sam* = *he*: passado com **was**. *Is* é presente e não combina com *last week*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Nós estávamos na festa da Emma.\"",
+      "text": "We [[1]] at Emma's party.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "were"
+          ]
+        }
+      ],
+      "explanation": "Com *we*, o passado de *be* é **were**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com a negativa: \"A Linda não estava sozinha.\"",
+      "text": "Linda [[1]] alone.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "wasn't",
+            "was not"
+          ]
+        }
+      ],
+      "explanation": "*Linda* = *she*: negativa **wasn't** (ou *was not*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Linda pergunta: *Were you sick yesterday?* Qual é a resposta curta certa?",
+      "question": "Were you sick yesterday?",
+      "options": [
+        "No, I wasn't.",
+        "No, I weren't.",
+        "No, I didn't."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Com *I*, a resposta curta é *I was / I wasn't*. *Weren't* é para *you, we, they*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *ago* na frase?",
+      "question": "Emma was in Chicago two weeks ago.",
+      "options": [
+        "duas semanas atrás",
+        "daqui a duas semanas",
+        "durante duas semanas"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Ago* conta para trás a partir de agora e vem **depois** do período.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu nasci em Belo Horizonte.\"",
+      "sentenceId": "t1l1-s7",
+      "distractors": [
+        "am"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Onde você estava na véspera de Ano-Novo?\"",
+      "sentenceId": "t1l1-s14",
+      "distractors": [
+        "was"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t1l1-s3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Sam wasn't here last week. He was in Mexico.",
+        "Sam was here last week. He wasn't in Mexico.",
+        "Sam isn't here this week. He is in Mexico."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l1-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O tempo estava horrível.",
+        "O tempo estava maravilhoso.",
+        "O tempo está horrível hoje."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "They were at home.",
+        "They was at home.",
+        "They are at home yesterday."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*They* pede **were**. Com *yesterday*, o verbo vai para o passado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t1l1-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I was at home yesterday."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Nos EUA, o que é *a holiday*?",
+      "question": "It was a holiday, and the bank was closed.",
+      "options": [
+        "um feriado",
+        "as férias de verão",
+        "um hotel"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "No inglês americano, *holiday* é feriado. Férias são *vacation*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l1-s1",
+        "t1l1-s2",
+        "t1l1-s3",
+        "t1l1-s4",
+        "t1l1-s5",
+        "t1l1-s6",
+        "t1l1-s7",
+        "t1l1-s8",
+        "t1l1-s9",
+        "t1l1-s10",
+        "t1l1-s11",
+        "t1l1-s12",
+        "t1l1-s13",
+        "t1l1-s14",
+        "t1l1-s15",
+        "t1l1-s16",
+        "t1l1-d1-1",
+        "t1l1-d1-2",
+        "t1l1-d1-3",
+        "t1l1-d1-4",
+        "t1l1-d1-5",
+        "t1l1-d1-6",
+        "t1l1-d1-7",
+        "t1l1-d1-8",
+        "t1l1-d2-1",
+        "t1l1-d2-2",
+        "t1l1-d2-3",
+        "t1l1-d2-4",
+        "t1l1-d2-5",
+        "t1l1-d2-6",
+        "t1l1-d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

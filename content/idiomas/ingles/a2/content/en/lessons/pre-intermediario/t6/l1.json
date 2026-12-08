@@ -1,0 +1,751 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t6-l1",
+  "topicId": "pre-intermediario-t6",
+  "title": "Você já…?",
+  "summary": "Present perfect para experiências: have/has + particípio regular, Have you ever…? e I've never…; respostas curtas; e o phrasal verb stay up.",
+  "objectives": [
+    "Perguntar sobre experiências com Have you ever…?",
+    "Dizer que nunca fez algo com never",
+    "Usar have e has com o particípio regular",
+    "Usar stay up"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-stay-up",
+      "term": "stay up",
+      "meaning": "ficar acordado (até tarde)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌsteɪ ˈʌp/",
+      "exampleSentenceIds": [
+        "t6l1-s1"
+      ],
+      "note": "Item 33 da trilha. *Stay up late* = ficar acordado até tarde. Não confunda com *wake up* (acordar) e *get up* (levantar).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v2-taste",
+      "term": "taste",
+      "meaning": "provar (comida); ter gosto de",
+      "pos": "verbo",
+      "transliteration": "/teɪst/",
+      "exampleSentenceIds": [
+        "t6l1-s7"
+      ],
+      "note": "*Taste this!* = prova isto! *It tastes good* = tem um gosto bom."
+    },
+    {
+      "id": "v2-ice-skating",
+      "term": "ice skating",
+      "meaning": "patinação no gelo",
+      "pos": "substantivo",
+      "transliteration": "/ˈaɪs ˌskeɪtɪŋ/",
+      "exampleSentenceIds": [
+        "t6l1-s2"
+      ],
+      "note": "*Go ice skating* = ir patinar. No inverno, Chicago monta pistas grátis no centro."
+    },
+    {
+      "id": "v2-camping",
+      "term": "camping",
+      "meaning": "acampar, acampamento",
+      "pos": "substantivo",
+      "transliteration": "/ˈkæmpɪŋ/",
+      "exampleSentenceIds": [
+        "t6l1-s8"
+      ],
+      "note": "*Go camping* = acampar. Em inglês, *camping* não é o lugar: o lugar é *campground*."
+    },
+    {
+      "id": "v2-all-night",
+      "term": "all night",
+      "meaning": "a noite toda",
+      "pos": "expressão",
+      "transliteration": "/ˌɔːl ˈnaɪt/",
+      "exampleSentenceIds": [
+        "t6l1-s12"
+      ],
+      "note": "Sem *the*: *all night*, *all day*."
+    },
+    {
+      "id": "v2-abroad",
+      "term": "abroad",
+      "meaning": "no exterior, para o exterior",
+      "pos": "advérbio",
+      "transliteration": "/əˈbrɔːd/",
+      "exampleSentenceIds": [
+        "t6l1-s3"
+      ],
+      "note": "Sem preposição: *live abroad*, *travel abroad*."
+    },
+    {
+      "id": "v2-fly",
+      "term": "fly",
+      "meaning": "voar; ir de avião",
+      "pos": "verbo",
+      "transliteration": "/flaɪ/",
+      "exampleSentenceIds": [
+        "t6l1-s9"
+      ],
+      "note": "Irregular: *fly – flew – flown* (o particípio vem na próxima lição)."
+    },
+    {
+      "id": "v2-surf",
+      "term": "surf",
+      "meaning": "surfar",
+      "pos": "verbo",
+      "transliteration": "/sɝːf/",
+      "exampleSentenceIds": [
+        "t6l1-s10"
+      ],
+      "note": "Regular: *surfed*. *Surf the internet* = navegar na internet."
+    },
+    {
+      "id": "v2-horse",
+      "term": "horse",
+      "meaning": "cavalo",
+      "pos": "substantivo",
+      "transliteration": "/hɔːrs/",
+      "exampleSentenceIds": [
+        "t6l1-s11"
+      ],
+      "note": "*Ride a horse* = andar a cavalo."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-pp-ever-never",
+      "title": "Present perfect: Have you ever…? I've never…",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O **present perfect** fala de **experiências** na vida, sem dizer quando:\n\n- **have / has** + **particípio**. Nos verbos regulares, o particípio é igual ao passado: *visit → visited*, *try → tried*.\n- *I/you/we/they* **have** (*'ve*); *he/she/it* **has** (*'s*).\n\nPara perguntar sobre a vida toda, use **ever** (alguma vez): *Have you ever lived abroad?*\n\nPara dizer \"nunca\", use **never**, que já é negativo: *I've never tried ice skating.*"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "afirmativa",
+              "She has visited the United States."
+            ],
+            [
+              "negativa",
+              "I haven't tried it. / I've never tried it."
+            ],
+            [
+              "pergunta",
+              "Have you ever lived abroad?"
+            ],
+            [
+              "respostas curtas",
+              "Yes, I have. / No, I haven't."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Have / Has",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "ever",
+              "fixed": true
+            },
+            {
+              "text": "particípio",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Have you ever went…?* → ✓ *Have you ever been…?* / *Have you ever tried…?*\n\n✗ *I haven't never…* → ✓ *I've never…*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "*I've* /aɪv/ é fraco e curto, quase \"áiv\". Na resposta curta, a forma é cheia: *Yes, I have* (nunca *Yes, I've*)."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-did-you-ever",
+      "title": "Did you ever…? no americano",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No inglês americano do dia a dia, muita gente pergunta *Did you ever…?* no lugar de *Have you ever…?*. Você vai ouvir as duas formas; nas provas e na escrita, prefira **Have you ever…?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Pizza de Chicago (*deep dish*) é alta, assada numa forma funda, com o molho de tomate por cima do queijo. Turista que visita a cidade sempre ouve a pergunta: *Have you ever tried Chicago pizza?*"
+        }
+      ],
+      "practice": [
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l1-s1",
+      "target": "Have you ever stayed up all night?",
+      "translation": "Você já ficou acordado a noite toda?",
+      "highlight": [
+        "Have you ever stayed up"
+      ]
+    },
+    {
+      "id": "t6l1-s2",
+      "target": "I've never tried ice skating.",
+      "translation": "Eu nunca experimentei patinar no gelo.",
+      "highlight": [
+        "I've never tried"
+      ]
+    },
+    {
+      "id": "t6l1-s3",
+      "target": "Have you ever lived abroad?",
+      "translation": "Você já morou no exterior?",
+      "highlight": [
+        "Have you ever lived"
+      ]
+    },
+    {
+      "id": "t6l1-s4",
+      "target": "Yes, I have. I've tried it two times.",
+      "translation": "Já, sim. Já experimentei duas vezes.",
+      "highlight": [
+        "Yes, I have"
+      ]
+    },
+    {
+      "id": "t6l1-s5",
+      "target": "No, I haven't.",
+      "translation": "Não, nunca.",
+      "highlight": [
+        "No, I haven't"
+      ]
+    },
+    {
+      "id": "t6l1-s6",
+      "target": "Helena has visited the United States two times.",
+      "translation": "A Helena já visitou os Estados Unidos duas vezes.",
+      "highlight": [
+        "has visited"
+      ]
+    },
+    {
+      "id": "t6l1-s7",
+      "target": "Taste this pizza. It's very good!",
+      "translation": "Prove esta pizza. Está muito boa!"
+    },
+    {
+      "id": "t6l1-s8",
+      "target": "I love camping in summer.",
+      "translation": "Eu adoro acampar no verão."
+    },
+    {
+      "id": "t6l1-s9",
+      "target": "I want to fly to New York in November.",
+      "translation": "Eu quero ir de avião para Nova York em novembro."
+    },
+    {
+      "id": "t6l1-s10",
+      "target": "Have you ever surfed in Brazil?",
+      "translation": "Você já surfou no Brasil?",
+      "highlight": [
+        "Have you ever surfed"
+      ]
+    },
+    {
+      "id": "t6l1-s11",
+      "target": "I want to ride a horse one day.",
+      "translation": "Quero andar a cavalo um dia."
+    },
+    {
+      "id": "t6l1-s12",
+      "target": "We danced all night at the party.",
+      "translation": "Nós dançamos a noite toda na festa."
+    },
+    {
+      "id": "t6l1-s13",
+      "target": "Emma has never tasted meat.",
+      "translation": "A Emma nunca provou carne.",
+      "highlight": [
+        "has never tasted"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l1-d1",
+      "title": "O primeiro jantar",
+      "context": "Domingo, 2 de maio. A Helena, mãe da Bia, chegou ontem de Belo Horizonte. A Bia faz um jantar com o Rafa e a Emma, e a Helena treina o inglês.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "helena",
+          "name": "Helena",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l1-d1-1",
+          "target": "Helena, have you ever visited the United States?",
+          "translation": "Helena, você já visitou os Estados Unidos?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d1-2",
+          "target": "Yes, I have. I've visited Miami and Orlando. But I've never visited Chicago!",
+          "translation": "Já, sim. Já visitei Miami e Orlando. Mas nunca tinha visitado Chicago!",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l1-d1-3",
+          "target": "Have you ever tried Chicago pizza?",
+          "translation": "Você já experimentou a pizza de Chicago?",
+          "note": "O Rafa quase disse *Have you ever went…?* (✗). Depois de *have*, use o particípio: *Have you ever tried…?* / *Have you ever been…?*",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-4",
+          "target": "No, I haven't.",
+          "translation": "Não, nunca.",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l1-d1-5",
+          "target": "Taste this pizza. It's very good!",
+          "translation": "Prova esta pizza. Está muito boa!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d1-6",
+          "target": "Wow! It's wonderful! Emma, have you ever lived abroad?",
+          "translation": "Nossa! É maravilhosa! Emma, você já morou no exterior?",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l1-d1-7",
+          "target": "No, I haven't. But I've traveled to Mexico with Sam.",
+          "translation": "Não, nunca. Mas já viajei para o México com o Sam.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d1-8",
+          "target": "And Bia? Has she learned a lot in Chicago?",
+          "translation": "E a Bia? Ela aprendeu muito em Chicago?",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l1-d1-9",
+          "target": "Yes! She has started ice skating!",
+          "translation": "Aprendeu! Ela começou a patinar no gelo!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-10",
+          "target": "Only one time! I've never tried again.",
+          "translation": "Só uma vez! Nunca mais tentei.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t6l1-d2",
+      "title": "A noite toda",
+      "context": "Depois do jantar, a Emma e o Rafa conversam enquanto lavam a louça.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l1-d2-1",
+          "target": "Emma, have you ever stayed up all night?",
+          "translation": "Emma, você já ficou acordada a noite toda?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d2-2",
+          "target": "Yes, I have. We danced all night at Sam's party in Mexico!",
+          "translation": "Já! A gente dançou a noite toda na festa do Sam no México!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-3",
+          "target": "Have you ever surfed?",
+          "translation": "Você já surfou?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d2-4",
+          "target": "No, I haven't. But I love camping in summer.",
+          "translation": "Não, nunca. Mas eu adoro acampar no verão.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-5",
+          "target": "I've never tried camping. But I want to ride a horse one day.",
+          "translation": "Eu nunca acampei. Mas quero andar a cavalo um dia.",
+          "speaker": "rafa"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "___ you ever lived abroad?",
+      "options": [
+        "Have",
+        "Has",
+        "Did have"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*You* + **have**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "Helena ___ visited the United States two times.",
+      "options": [
+        "has",
+        "have",
+        "is"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*He/she* + **has**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o particípio de *try*.",
+      "text": "I've never [[1]] ice skating.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "tried"
+          ]
+        }
+      ],
+      "explanation": "Regular: *try → tried*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Responda que nunca fez.",
+      "question": "Have you ever surfed?",
+      "options": [
+        "No, I haven't.",
+        "No, I didn't.",
+        "No, I haven't never."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Resposta curta: *No, I haven't*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Have you ever tried Chicago pizza?",
+        "Have you ever try Chicago pizza?",
+        "Have you ever went to Chicago?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Have* + particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pergunta é a mais indicada para provas?",
+      "question": "Pergunte se a pessoa já surfou.",
+      "options": [
+        "Have you ever surfed?",
+        "Do you ever surfed?",
+        "Are you ever surfed?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Experiência: *Have you ever…?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *stay up*?",
+      "question": "Have you ever stayed up all night?",
+      "options": [
+        "ficar acordado",
+        "levantar cedo",
+        "ficar em casa"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Stay up* = ficar acordado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"morar no exterior\".",
+      "question": "Have you ever lived ___?",
+      "options": [
+        "abroad",
+        "in abroad",
+        "to abroad"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Abroad* não leva preposição.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *taste*?",
+      "question": "Taste this pizza. It's very good!",
+      "options": [
+        "provar",
+        "pegar",
+        "cortar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Taste* = provar comida.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu nunca experimentei patinar no gelo.\"",
+      "sentenceId": "t6l1-s2",
+      "distractors": [
+        "ever"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t6l1-s13",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Emma has never tasted meat.",
+        "Emma has ever tasted meat.",
+        "Emma never tastes meat."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l1-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Have you ever stayed up all night?"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l1-s1",
+        "t6l1-s2",
+        "t6l1-s3",
+        "t6l1-s4",
+        "t6l1-s5",
+        "t6l1-s6",
+        "t6l1-s7",
+        "t6l1-s8",
+        "t6l1-s9",
+        "t6l1-s10",
+        "t6l1-s11",
+        "t6l1-s12",
+        "t6l1-s13",
+        "t6l1-d1-1",
+        "t6l1-d1-2",
+        "t6l1-d1-3",
+        "t6l1-d1-6",
+        "t6l1-d1-7",
+        "t6l1-d1-8",
+        "t6l1-d1-9",
+        "t6l1-d1-10",
+        "t6l1-d2-1",
+        "t6l1-d2-2",
+        "t6l1-d2-3",
+        "t6l1-d2-4",
+        "t6l1-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

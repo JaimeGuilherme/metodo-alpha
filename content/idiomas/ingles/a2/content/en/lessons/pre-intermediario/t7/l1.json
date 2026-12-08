@@ -1,0 +1,730 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t7-l1",
+  "topicId": "pre-intermediario-t7",
+  "title": "Tenho que…",
+  "summary": "Have to, has to e don't have to para obrigação e falta de obrigação, had to no passado, e os phrasal verbs look after e take out.",
+  "objectives": [
+    "Falar de obrigações com have to e has to",
+    "Dizer que algo não é necessário com don't have to",
+    "Usar had to no passado",
+    "Usar look after e take out"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-look-after",
+      "term": "look after",
+      "meaning": "cuidar de",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌlʊk ˈæftər/",
+      "exampleSentenceIds": [
+        "t7l1-s1"
+      ],
+      "note": "Item 34 da trilha. *Look after the kids* = cuidar das crianças. Não confunda com *look for* (procurar, A1).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v2-take-out",
+      "term": "take out",
+      "meaning": "levar para fora; tirar",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌteɪk ˈaʊt/",
+      "exampleSentenceIds": [
+        "t7l1-s2"
+      ],
+      "note": "Item 35 da trilha. *Take out the trash* = levar o lixo para fora. Irregular: *take – took – taken*.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v2-rule",
+      "term": "rule",
+      "meaning": "regra",
+      "pos": "substantivo",
+      "transliteration": "/ruːl/",
+      "exampleSentenceIds": [
+        "t7l1-s7"
+      ],
+      "note": "*Office rules* = regras do escritório. *Break a rule* = quebrar uma regra."
+    },
+    {
+      "id": "v2-weekday",
+      "term": "weekday",
+      "meaning": "dia de semana (segunda a sexta)",
+      "pos": "substantivo",
+      "transliteration": "/ˈwiːkdeɪ/",
+      "exampleSentenceIds": [
+        "t7l1-s8"
+      ],
+      "note": "*On weekdays* × *on weekends*."
+    },
+    {
+      "id": "v2-babysitter",
+      "term": "babysitter",
+      "meaning": "babá",
+      "pos": "substantivo",
+      "transliteration": "/ˈbeɪbiˌsɪtər/",
+      "exampleSentenceIds": [
+        "t7l1-s6"
+      ],
+      "note": "Também o verbo: *babysit* (cuidar de criança por algumas horas)."
+    },
+    {
+      "id": "v2-suit",
+      "term": "suit",
+      "meaning": "terno; conjunto social",
+      "pos": "substantivo",
+      "transliteration": "/suːt/",
+      "exampleSentenceIds": [
+        "t7l1-s9"
+      ],
+      "note": "Se pronuncia \"sút\". Não confunda com *sweet* (doce)."
+    },
+    {
+      "id": "v2-tie",
+      "term": "tie",
+      "meaning": "gravata",
+      "pos": "substantivo",
+      "transliteration": "/taɪ/",
+      "exampleSentenceIds": [
+        "t7l1-s9"
+      ],
+      "note": "*A suit and a tie* = terno e gravata."
+    },
+    {
+      "id": "v2-exam",
+      "term": "exam",
+      "meaning": "prova, exame (importante)",
+      "pos": "substantivo",
+      "transliteration": "/ɪɡˈzæm/",
+      "exampleSentenceIds": [
+        "t7l1-s5"
+      ],
+      "note": "*Take an exam* = fazer uma prova. *Pass an exam* = passar."
+    },
+    {
+      "id": "v2-test",
+      "term": "test",
+      "meaning": "prova, teste",
+      "pos": "substantivo",
+      "transliteration": "/test/",
+      "exampleSentenceIds": [
+        "t7l1-s10"
+      ],
+      "note": "Mais curto e comum que *exam*: *an English test*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-have-to",
+      "title": "Have to, has to, don't have to",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Have to** + verbo = ter que, precisar (obrigação, muitas vezes de fora: regra, trabalho, situação):\n\n- *I/you/we/they* **have to**: *I have to take out the trash.*\n- *he/she/it* **has to**: *Tom has to look after Ben and Lily.*\n\nNegativa e pergunta usam **do/does**, como um verbo comum:\n\n- **don't / doesn't have to** = não precisa (é opcional): *You don't have to wear a suit on Fridays.*\n- *Do you have to work on weekends?* / *Does Emma have to wear a uniform?*"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "afirmativa",
+              "She has to work."
+            ],
+            [
+              "negativa",
+              "She doesn't have to work."
+            ],
+            [
+              "pergunta",
+              "Does she have to work?"
+            ],
+            [
+              "passado",
+              "She had to work."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Obrigação",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "have to / has to",
+              "fixed": true
+            },
+            {
+              "text": "verbo na base",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *She have to work.* → ✓ *She has to work.*\n\n✗ *Do you must work?* → ✓ *Do you have to work?*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Na fala, *have to* soa \"HÉF-ta\" /ˈhæftə/ e *has to* soa \"HÉS-ta\" /ˈhæstə/: o *v* vira *f*."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-had-to",
+      "title": "Had to: a obrigação no passado",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No passado, só existe **had to** (para todas as pessoas):\n\n- *I had to study all night for the exam.*\n- *We didn't have to pay for the tickets.* (não precisamos)\n- *Did you have to wait?*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I have to study yesterday.* → ✓ *I had to study yesterday.*\n\n✗ *We didn't had to pay.* → ✓ *We didn't have to pay.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Muitos escritórios americanos têm *dress code* mais leve às sextas (*casual Friday*) e no verão: sem terno e gravata, mas sem bermuda."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t7l1-s1",
+      "target": "Tom has to look after Ben and Lily.",
+      "translation": "O Tom tem que cuidar do Ben e da Lily.",
+      "highlight": [
+        "has to look after"
+      ]
+    },
+    {
+      "id": "t7l1-s2",
+      "target": "I have to take out the trash.",
+      "translation": "Eu tenho que levar o lixo para fora.",
+      "highlight": [
+        "have to take out"
+      ]
+    },
+    {
+      "id": "t7l1-s3",
+      "target": "You don't have to wear a suit on Fridays.",
+      "translation": "Você não precisa usar terno às sextas.",
+      "highlight": [
+        "don't have to"
+      ]
+    },
+    {
+      "id": "t7l1-s4",
+      "target": "Do you have to work on weekends?",
+      "translation": "Você tem que trabalhar nos fins de semana?",
+      "highlight": [
+        "Do you have to"
+      ]
+    },
+    {
+      "id": "t7l1-s5",
+      "target": "I had to study all night for the exam.",
+      "translation": "Eu tive que estudar a noite toda para a prova.",
+      "highlight": [
+        "had to"
+      ]
+    },
+    {
+      "id": "t7l1-s6",
+      "target": "Our babysitter is sick today.",
+      "translation": "A nossa babá está doente hoje."
+    },
+    {
+      "id": "t7l1-s7",
+      "target": "The office has a new rule.",
+      "translation": "O escritório tem uma regra nova."
+    },
+    {
+      "id": "t7l1-s8",
+      "target": "On weekdays, Bia works from nine to five.",
+      "translation": "Nos dias de semana, a Bia trabalha das nove às cinco."
+    },
+    {
+      "id": "t7l1-s9",
+      "target": "Tom wears a suit and a tie to meetings.",
+      "translation": "O Tom usa terno e gravata nas reuniões."
+    },
+    {
+      "id": "t7l1-s10",
+      "target": "Sam has an English test on Friday.",
+      "translation": "O Sam tem uma prova de inglês na sexta."
+    },
+    {
+      "id": "t7l1-s11",
+      "target": "Does Emma have to wear a uniform?",
+      "translation": "A Emma tem que usar uniforme?",
+      "highlight": [
+        "Does Emma have to"
+      ]
+    },
+    {
+      "id": "t7l1-s12",
+      "target": "We didn't have to pay for the tickets.",
+      "translation": "Nós não precisamos pagar os ingressos.",
+      "highlight": [
+        "didn't have to"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t7l1-d1",
+      "title": "A regra nova",
+      "context": "Segunda-feira, 7 de junho. No escritório, o Tom explica a regra nova de roupa para o verão.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l1-d1-1",
+          "target": "Good morning! The office has a new rule for summer.",
+          "translation": "Bom dia! O escritório tem uma regra nova para o verão.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t7l1-d1-2",
+          "target": "Do we have to wear a suit?",
+          "translation": "A gente tem que usar terno?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l1-d1-3",
+          "target": "No. You don't have to wear a suit on Fridays.",
+          "translation": "Não. Vocês não precisam usar terno às sextas.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t7l1-d1-4",
+          "target": "And on weekdays?",
+          "translation": "E nos dias de semana?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l1-d1-5",
+          "target": "On weekdays, we have to dress well. I have to wear a suit and a tie to meetings.",
+          "translation": "Nos dias de semana, temos que nos vestir bem. Eu tenho que usar terno e gravata nas reuniões.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t7l1-d1-6",
+          "target": "Tom, can you come to lunch today?",
+          "translation": "Tom, você pode vir almoçar hoje?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l1-d1-7",
+          "target": "Sorry, I can't. Our babysitter is sick. I have to look after Ben and Lily this afternoon.",
+          "translation": "Desculpa, não posso. A nossa babá está doente. Tenho que cuidar do Ben e da Lily à tarde.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t7l1-d1-8",
+          "target": "Tom has to look after the kids. He's very busy!",
+          "translation": "O Tom tem que cuidar das crianças. Ele está muito ocupado!",
+          "note": "*He/she* pede **has to**: *Tom has to…* ✗ *Tom have to…*",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t7l1-d2",
+      "title": "Véspera de aniversário",
+      "context": "À noite, o Rafa liga para o Sam. Amanhã, 8 de junho, o Sam faz 23 anos.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l1-d2-1",
+          "target": "Sam! Are we going out tomorrow? It's your birthday!",
+          "translation": "Sam! Vamos sair amanhã? É o seu aniversário!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l1-d2-2",
+          "target": "I can't. I have an English test on Friday, and I have to study.",
+          "translation": "Não posso. Tenho uma prova de inglês na sexta e preciso estudar.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l1-d2-3",
+          "target": "On your birthday?",
+          "translation": "No seu aniversário?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l1-d2-4",
+          "target": "Yes. It's my last exam. Last week, I had to study all night!",
+          "translation": "É. É a minha última prova. Semana passada, eu tive que estudar a noite toda!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l1-d2-5",
+          "target": "OK. I have to take out the trash now. Study hard!",
+          "translation": "Tá. Agora tenho que levar o lixo para fora. Estuda bastante!",
+          "note": "O Rafa quase disse *I must to take out the trash* (✗). Depois de *must* nunca vem *to*; aqui, *have to* é o mais natural (próxima lição: *must*).",
+          "speaker": "rafa"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "Tom ___ look after Ben and Lily.",
+      "options": [
+        "has to",
+        "have to",
+        "has"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*He/she* + **has to**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete: \"não precisa\".",
+      "question": "You ___ wear a suit on Fridays.",
+      "options": [
+        "don't have to",
+        "haven't to",
+        "don't must"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Não é obrigatório: *don't have to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "text": "[[1]] you have to work on weekends?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Do",
+            "do"
+          ]
+        }
+      ],
+      "explanation": "Pergunta com *have to*: **Do**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "___ Emma have to wear a uniform?",
+      "options": [
+        "Does",
+        "Do",
+        "Has"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*She* + **Does**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete no passado.",
+      "question": "I ___ study all night for the exam.",
+      "options": [
+        "had to",
+        "have to",
+        "has to"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Passado: **had to**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a negativa no passado.",
+      "text": "We didn't [[1]] pay for the tickets.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "have to"
+          ]
+        }
+      ],
+      "explanation": "Depois de *didn't*, a base: *have to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *look after*?",
+      "question": "Tom has to look after Ben and Lily.",
+      "options": [
+        "cuidar de",
+        "procurar",
+        "olhar para"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Look after* = cuidar de.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"levar o lixo para fora\".",
+      "question": "I have to ___ the trash.",
+      "options": [
+        "take out",
+        "look after",
+        "throw"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Take out the trash*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é *a tie*?",
+      "question": "Tom wears a suit and a tie to meetings.",
+      "options": [
+        "uma gravata",
+        "um terno",
+        "um cinto"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Tie* = gravata.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Você não precisa usar terno às sextas.\"",
+      "sentenceId": "t7l1-s3",
+      "distractors": [
+        "must"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t7l1-s5",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "I had to study all night for the exam.",
+        "I have to study all night for the exam.",
+        "I had to sleep all night after the exam."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t7l1-s2",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I have to take out the trash."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t7l1-s1",
+        "t7l1-s2",
+        "t7l1-s3",
+        "t7l1-s4",
+        "t7l1-s5",
+        "t7l1-s6",
+        "t7l1-s7",
+        "t7l1-s8",
+        "t7l1-s9",
+        "t7l1-s10",
+        "t7l1-s11",
+        "t7l1-s12",
+        "t7l1-d1-1",
+        "t7l1-d1-2",
+        "t7l1-d1-3",
+        "t7l1-d1-4",
+        "t7l1-d1-5",
+        "t7l1-d1-6",
+        "t7l1-d1-7",
+        "t7l1-d1-8",
+        "t7l1-d2-1",
+        "t7l1-d2-2",
+        "t7l1-d2-3",
+        "t7l1-d2-4",
+        "t7l1-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,917 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t1-l4",
+  "topicId": "pre-intermediario-t1",
+  "title": "Você ligou? Não, não liguei",
+  "summary": "Negativas e perguntas no past simple com did/didn't, as respostas curtas e as perguntas com What, Where e When.",
+  "objectives": [
+    "Negar ações no passado com didn't + verbo na base",
+    "Perguntar com Did you…? e responder Yes, I did / No, I didn't",
+    "Perguntar What did you do?, Where did…? e When did…?"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-wait-for",
+      "term": "wait for",
+      "meaning": "esperar (por alguém ou algo)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˈweɪt fɔːr/",
+      "exampleSentenceIds": [
+        "t1l4-s1"
+      ],
+      "note": "Item 21 da trilha. Com objeto, sempre *wait for*: ✗ *wait the bus* → ✓ *wait for the bus*. Passado regular: *waited for*.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v2-a-long-time",
+      "term": "a long time",
+      "meaning": "muito tempo",
+      "pos": "expressão",
+      "transliteration": "/ə ˌlɔːŋ ˈtaɪm/",
+      "exampleSentenceIds": [
+        "t1l4-d2-3"
+      ],
+      "note": "*For a long time* = por muito tempo. ✗ *much time* soa estranho na afirmativa."
+    },
+    {
+      "id": "v2-hour",
+      "term": "hour",
+      "meaning": "hora (60 minutos)",
+      "pos": "substantivo",
+      "transliteration": "/ˈaʊər/",
+      "exampleSentenceIds": [
+        "t1l4-s2"
+      ],
+      "note": "O *h* é mudo: *an hour* /ən ˈaʊər/, com *an*. Para \"que horas são\", use *time*."
+    },
+    {
+      "id": "v2-news",
+      "term": "news",
+      "meaning": "notícias; jornal (na TV)",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/nuːz/",
+      "exampleSentenceIds": [
+        "t1l4-s4"
+      ],
+      "note": "Parece plural, mas é singular: *The news is good.* *Watch the news* = ver o jornal."
+    },
+    {
+      "id": "v2-online",
+      "term": "online",
+      "meaning": "on-line, na internet",
+      "pos": "adjetivo / advérbio",
+      "transliteration": "/ˌɑːnˈlaɪn/",
+      "exampleSentenceIds": [
+        "t1l4-s10"
+      ]
+    },
+    {
+      "id": "v2-internet",
+      "term": "internet",
+      "meaning": "internet",
+      "pos": "substantivo",
+      "transliteration": "/ˈɪntərnet/",
+      "exampleSentenceIds": [
+        "t1l4-s12"
+      ],
+      "note": "Sempre com *the*: *the internet*. *On the internet* = na internet."
+    },
+    {
+      "id": "v2-video",
+      "term": "video",
+      "meaning": "vídeo",
+      "pos": "substantivo",
+      "transliteration": "/ˈvɪdioʊ/",
+      "exampleSentenceIds": [
+        "t1l4-s10"
+      ],
+      "note": "Tônica no começo: \"VÍ-di-ou\"."
+    },
+    {
+      "id": "v2-website",
+      "term": "website",
+      "meaning": "site",
+      "pos": "substantivo",
+      "transliteration": "/ˈwebsaɪt/",
+      "exampleSentenceIds": [
+        "t1l4-s14"
+      ],
+      "note": "*On a website* = num site. Em inglês, *site* sozinho é mais \"terreno, local\"."
+    },
+    {
+      "id": "v2-chat",
+      "term": "chat",
+      "meaning": "conversar, bater papo",
+      "pos": "verbo / substantivo",
+      "transliteration": "/tʃæt/",
+      "exampleSentenceIds": [
+        "t1l4-s13"
+      ],
+      "note": "Passado *chatted*: dobra o *t*. *Chat online* = conversar pela internet."
+    },
+    {
+      "id": "v2-text",
+      "term": "text",
+      "meaning": "mandar mensagem (de celular); mensagem",
+      "pos": "verbo / substantivo",
+      "transliteration": "/tekst/",
+      "exampleSentenceIds": [
+        "t1l4-s11"
+      ],
+      "note": "*Text me!* = me manda mensagem. Passado *texted* /ˈtekstɪd/."
+    },
+    {
+      "id": "v2-did-you-have-a-good-time",
+      "term": "Did you have a good time?",
+      "meaning": "Você se divertiu? / Foi bom?",
+      "pos": "expressão",
+      "transliteration": "/dɪd ju ˈhæv ə ˌɡʊd ˈtaɪm/",
+      "exampleSentenceIds": [
+        "t1l4-s3"
+      ],
+      "note": "Pergunta-padrão depois de festa, viagem ou fim de semana. Resposta: *Yes, I did, thanks!*"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-didnt",
+      "title": "A negativa: didn't + verbo na base",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para negar no past simple, use **didn't** (*did not*) antes do verbo. O verbo **volta para a forma base**, sem -ed, porque o passado já está no *didn't*. Vale para todas as pessoas."
+        },
+        {
+          "type": "pattern",
+          "label": "Negativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "didn't",
+              "fixed": true
+            },
+            {
+              "text": "verbo na base",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmativa",
+            "Negativa"
+          ],
+          "rows": [
+            [
+              "I watched the news.",
+              "I didn't watch the news."
+            ],
+            [
+              "Bia liked the movie.",
+              "Bia didn't like the movie."
+            ],
+            [
+              "The internet worked.",
+              "The internet didn't work."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I didn't watched the news.* → ✓ *I didn't watch the news.* (o passado fica só no *didn't*)\n\n✗ *I not watched.* → ✓ *I didn't watch.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-did-perguntas",
+      "title": "Perguntas: Did you…? e as respostas curtas",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar, **did** vai para o começo, e o verbo também fica **na base**. As respostas curtas usam *did / didn't*, sem repetir o verbo."
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Did",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "verbo na base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pergunta",
+            "Sim",
+            "Não"
+          ],
+          "rows": [
+            [
+              "Did you wait for the bus?",
+              "Yes, I did.",
+              "No, I didn't."
+            ],
+            [
+              "Did Sam call you?",
+              "Yes, he did.",
+              "No, he didn't."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para responder *Did you have a good time?*, não diga só *Yes*: *Yes, I did, thanks!* soa natural e educado.\n\nNa fala rápida, *did you* se junta: /ˈdɪdʒə/, algo como \"díja\"."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Did you waited?* → ✓ *Did you wait?* (vale também para os irregulares do T2: ✗ *Did you went?* → ✓ *Did you go?*)\n\n✗ *You liked the movie?* (sem *did*) → ✓ *Did you like the movie?*\n\n✗ *Yes, I waited.* como resposta curta → ✓ *Yes, I did.*"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e7"
+      ]
+    },
+    {
+      "id": "g-wh-did",
+      "title": "What, Where, When + did",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Com palavra interrogativa, a ordem é **palavra + did + sujeito + verbo na base**. Em *What did you do?*, o *did* é o auxiliar e o *do* é o verbo principal (fazer): os dois aparecem."
+        },
+        {
+          "type": "pattern",
+          "label": "Wh-",
+          "slots": [
+            {
+              "text": "What / Where / When",
+              "fixed": false
+            },
+            {
+              "text": "did",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "<verbo na base>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *What you did on the weekend?* → ✓ *What did you do on the weekend?*\n\n✗ *When Linda moved to Chicago?* → ✓ *When did Linda move to Chicago?*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Na segunda-feira, *What did you do on the weekend?* é a pergunta mais comum no trabalho. Uma resposta curta com um detalhe resolve: *We stayed in the city. We walked near the lake.*"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l4-s1",
+      "target": "Did you wait for the bus?",
+      "translation": "Você esperou o ônibus?",
+      "note": "*Wait for* + pessoa ou coisa: *wait for the bus*, *wait for Bia*. Sem objeto, só *wait*: *Please wait.*",
+      "highlight": [
+        "wait for"
+      ]
+    },
+    {
+      "id": "t1l4-s2",
+      "target": "I waited for you for an hour!",
+      "translation": "Eu esperei você por uma hora!",
+      "highlight": [
+        "waited for"
+      ]
+    },
+    {
+      "id": "t1l4-s3",
+      "target": "Did you have a good time?",
+      "translation": "Você se divertiu?",
+      "literal": "Você teve um bom tempo?"
+    },
+    {
+      "id": "t1l4-s4",
+      "target": "I didn't watch the news last night.",
+      "translation": "Eu não vi o jornal ontem à noite.",
+      "highlight": [
+        "didn't watch"
+      ]
+    },
+    {
+      "id": "t1l4-s5",
+      "target": "Bia didn't like the movie.",
+      "translation": "A Bia não gostou do filme.",
+      "highlight": [
+        "didn't like"
+      ]
+    },
+    {
+      "id": "t1l4-s6",
+      "target": "We didn't stay at home on Saturday.",
+      "translation": "Nós não ficamos em casa no sábado.",
+      "highlight": [
+        "didn't stay"
+      ]
+    },
+    {
+      "id": "t1l4-s7",
+      "target": "What did you do on the weekend?",
+      "translation": "O que você fez no fim de semana?",
+      "highlight": [
+        "did",
+        "do"
+      ]
+    },
+    {
+      "id": "t1l4-s8",
+      "target": "Where did you study English?",
+      "translation": "Onde você estudou inglês?",
+      "highlight": [
+        "did",
+        "study"
+      ]
+    },
+    {
+      "id": "t1l4-s9",
+      "target": "When did Linda move to Chicago?",
+      "translation": "Quando a Linda se mudou para Chicago?",
+      "highlight": [
+        "did",
+        "move"
+      ]
+    },
+    {
+      "id": "t1l4-s10",
+      "target": "Did you watch the video online?",
+      "translation": "Você assistiu ao vídeo on-line?",
+      "highlight": [
+        "Did",
+        "watch"
+      ]
+    },
+    {
+      "id": "t1l4-s11",
+      "target": "Emma texted me, but I didn't answer.",
+      "translation": "A Emma me mandou mensagem, mas eu não respondi.",
+      "highlight": [
+        "texted",
+        "didn't answer"
+      ]
+    },
+    {
+      "id": "t1l4-s12",
+      "target": "The internet didn't work yesterday.",
+      "translation": "A internet não funcionou ontem.",
+      "highlight": [
+        "didn't work"
+      ]
+    },
+    {
+      "id": "t1l4-s13",
+      "target": "We chatted online for an hour.",
+      "translation": "Nós conversamos on-line por uma hora.",
+      "highlight": [
+        "chatted"
+      ]
+    },
+    {
+      "id": "t1l4-s14",
+      "target": "I check the news on this website every day.",
+      "translation": "Eu vejo as notícias neste site todo dia."
+    },
+    {
+      "id": "t1l4-s15",
+      "target": "Did Sam call you from Mexico? No, he didn't.",
+      "translation": "O Sam te ligou do México? Não, não ligou.",
+      "highlight": [
+        "Did",
+        "didn't"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l4-d1",
+      "title": "Segunda-feira de manhã",
+      "context": "Na segunda-feira, o Tom encontra a Bia e quer saber como foi o fim de semana dela.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l4-d1-1",
+          "target": "Hi, Bia! Did you have a good time on the weekend?",
+          "translation": "Oi, Bia! Você se divertiu no fim de semana?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l4-d1-2",
+          "target": "Yes, I did, thanks. We stayed in the city.",
+          "translation": "Me diverti, sim, obrigada. Nós ficamos na cidade.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-3",
+          "target": "Nice! What did you do?",
+          "translation": "Legal! O que vocês fizeram?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l4-d1-4",
+          "target": "On Saturday, we walked near the lake. The view was wonderful.",
+          "translation": "No sábado, nós caminhamos perto do lago. A vista estava maravilhosa.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-5",
+          "target": "Did you go to the movies on Sunday?",
+          "translation": "Vocês foram ao cinema no domingo?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l4-d1-6",
+          "target": "No, we didn't. Rafa wanted to stay at home.",
+          "translation": "Não, não fomos. O Rafa quis ficar em casa.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-7",
+          "target": "Did you watch the game?",
+          "translation": "Vocês assistiram ao jogo?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l4-d1-8",
+          "target": "No! The internet didn't work on Sunday.",
+          "translation": "Não! A internet não funcionou no domingo.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-9",
+          "target": "Oh no! What did you do?",
+          "translation": "Ah, não! E o que vocês fizeram?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l4-d1-10",
+          "target": "We played games and talked. It was nice!",
+          "translation": "Nós jogamos e conversamos. Foi legal!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t1l4-d2",
+      "title": "A mensagem sem resposta",
+      "context": "Na academia, a Emma pergunta ao Rafa sobre uma mensagem que mandou na noite anterior.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l4-d2-1",
+          "target": "Rafa, did you get my text?",
+          "translation": "Rafa, você recebeu a minha mensagem?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l4-d2-2",
+          "target": "Your text? When did you send it?",
+          "translation": "A sua mensagem? Quando você mandou?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l4-d2-3",
+          "target": "Last night. I waited for your answer for a long time!",
+          "translation": "Ontem à noite. Eu esperei a sua resposta por muito tempo!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l4-d2-4",
+          "target": "Sorry! I didn't check my phone. I was here at the gym.",
+          "translation": "Desculpa! Eu não olhei o celular. Eu estava aqui na academia.",
+          "note": "O Rafa quase disse *I didn't checked* (✗). Depois de *didn't*, o verbo volta para a forma base: *I didn't check*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l4-d2-5",
+          "target": "No problem. Did you see the video?",
+          "translation": "Sem problema. Você viu o vídeo?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l4-d2-6",
+          "target": "What video?",
+          "translation": "Que vídeo?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l4-d2-7",
+          "target": "The video on the gym's website. You're in it!",
+          "translation": "O vídeo no site da academia. Você está nele!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l4-d2-8",
+          "target": "Really? I didn't know! Can you text it to me?",
+          "translation": "Sério? Eu não sabia! Você pode me mandar por mensagem?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l4-d2-9",
+          "target": "Sure. Check your phone!",
+          "translation": "Claro. Olha o seu celular!",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a negativa.",
+      "text": "I [[1]] watch the news last night.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "didn't",
+            "did not"
+          ]
+        }
+      ],
+      "explanation": "Negativa do passado: **didn't** + verbo na base.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Bia didn't ___ the movie.",
+      "options": [
+        "like",
+        "liked",
+        "likes"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Depois de *didn't*, o verbo fica na base: **like**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a resposta curta.",
+      "question": "Did you have a good time? Yes, I ___.",
+      "options": [
+        "did",
+        "had",
+        "was"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "A resposta curta repete o auxiliar: *Yes, I **did***.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta sobre o ônibus.",
+      "text": "[[1]] you wait for the bus?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Did"
+          ]
+        }
+      ],
+      "explanation": "Pergunta no passado: **Did** + sujeito + verbo na base.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "What ___ you do on the weekend?",
+      "options": [
+        "did",
+        "do",
+        "were"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falando do fim de semana que passou: **did** é o auxiliar, *do* é o verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pergunta está correta?",
+      "question": "Escolha a pergunta certa.",
+      "options": [
+        "When did Linda move to Chicago?",
+        "When did Linda moved to Chicago?",
+        "When Linda moved to Chicago?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Wh- + **did** + sujeito + verbo na **base**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *wait for*?",
+      "question": "I waited for you for an hour!",
+      "options": [
+        "esperar (por alguém ou algo)",
+        "pedir alguma coisa",
+        "olhar para alguém"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Wait for* = esperar por. Com objeto, o *for* é obrigatório.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"O que você fez no fim de semana?\"",
+      "sentenceId": "t1l4-s7",
+      "distractors": [
+        "does"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t1l4-s12",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "The internet didn't work yesterday.",
+        "The internet doesn't work today.",
+        "The internet worked yesterday."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que a Emma fez?",
+      "question": "Emma texted me, but I didn't answer.",
+      "options": [
+        "mandou uma mensagem de celular",
+        "escreveu um livro",
+        "ligou para a minha casa"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Text* = mandar mensagem pelo celular.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l4-s13",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Nós conversamos on-line por uma hora.",
+        "Nós esperamos on-line por uma hora.",
+        "Nós conversamos ao telefone por uma hora."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t1l4-s3",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Did you have a good time?"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l4-s1",
+        "t1l4-s2",
+        "t1l4-s3",
+        "t1l4-s4",
+        "t1l4-s5",
+        "t1l4-s6",
+        "t1l4-s7",
+        "t1l4-s8",
+        "t1l4-s9",
+        "t1l4-s10",
+        "t1l4-s11",
+        "t1l4-s12",
+        "t1l4-s13",
+        "t1l4-s14",
+        "t1l4-s15",
+        "t1l4-d1-1",
+        "t1l4-d1-2",
+        "t1l4-d1-3",
+        "t1l4-d1-4",
+        "t1l4-d1-5",
+        "t1l4-d1-6",
+        "t1l4-d1-7",
+        "t1l4-d1-8",
+        "t1l4-d1-9",
+        "t1l4-d1-10",
+        "t1l4-d2-1",
+        "t1l4-d2-2",
+        "t1l4-d2-3",
+        "t1l4-d2-4",
+        "t1l4-d2-5",
+        "t1l4-d2-7",
+        "t1l4-d2-8",
+        "t1l4-d2-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t2-l5",
+  "topicId": "pre-intermediario-t2",
+  "title": "O que você estava fazendo?",
+  "summary": "O past continuous (was/were + -ing), when × while para contar uma cena e a revisão dos verbos de estado.",
+  "objectives": [
+    "Descrever o que estava acontecendo num momento do passado",
+    "Usar when para a interrupção e while para ações ao mesmo tempo",
+    "Não usar -ing com verbos de estado"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-storm",
+      "term": "storm",
+      "meaning": "tempestade",
+      "pos": "substantivo",
+      "transliteration": "/stɔːrm/",
+      "exampleSentenceIds": [
+        "t2l5-s2"
+      ],
+      "note": "*Snowstorm* = nevasca; *thunderstorm* = tempestade com raios."
+    },
+    {
+      "id": "v2-wind",
+      "term": "wind",
+      "meaning": "vento",
+      "pos": "substantivo",
+      "transliteration": "/wɪnd/",
+      "exampleSentenceIds": [
+        "t2l5-s4"
+      ],
+      "note": "Chicago é a *Windy City*: *windy* = com vento (A1)."
+    },
+    {
+      "id": "v2-drop",
+      "term": "drop",
+      "meaning": "deixar cair",
+      "pos": "verbo",
+      "transliteration": "/drɑːp/",
+      "exampleSentenceIds": [
+        "t2l5-s9"
+      ],
+      "note": "Regular com consoante dobrada: *dropped*. *I dropped my phone* = deixei o celular cair."
+    },
+    {
+      "id": "v2-shout",
+      "term": "shout",
+      "meaning": "gritar",
+      "pos": "verbo",
+      "transliteration": "/ʃaʊt/",
+      "exampleSentenceIds": [
+        "t2l5-s11"
+      ],
+      "note": "*Shout at someone* = gritar com alguém."
+    },
+    {
+      "id": "v2-climb",
+      "term": "climb",
+      "meaning": "subir (escalando), escalar",
+      "pos": "verbo",
+      "transliteration": "/klaɪm/",
+      "exampleSentenceIds": [
+        "t2l5-s14"
+      ],
+      "note": "O *b* é mudo: /klaɪm/, \"cláim\"."
+    },
+    {
+      "id": "v2-ground",
+      "term": "ground",
+      "meaning": "chão (lá fora), solo",
+      "pos": "substantivo",
+      "transliteration": "/ɡraʊnd/",
+      "exampleSentenceIds": [
+        "t2l5-s6"
+      ],
+      "note": "*Ground* é o chão da rua ou da terra; dentro de casa, é *floor*."
+    },
+    {
+      "id": "v2-ambulance",
+      "term": "ambulance",
+      "meaning": "ambulância",
+      "pos": "substantivo",
+      "transliteration": "/ˈæmbjələns/",
+      "exampleSentenceIds": [
+        "t2l5-s8"
+      ],
+      "note": "Tônica no começo: \"ÉM-biu-lens\". Nos EUA, o número de emergência é 911 (*nine one one*)."
+    },
+    {
+      "id": "v2-neighbor",
+      "term": "neighbor",
+      "meaning": "vizinho, vizinha",
+      "pos": "substantivo",
+      "transliteration": "/ˈneɪbər/",
+      "exampleSentenceIds": [
+        "t2l5-s6"
+      ],
+      "note": "Grafia americana; a britânica é *neighbour*. O *gh* é mudo."
+    },
+    {
+      "id": "v2-fire",
+      "term": "fire",
+      "meaning": "fogo; lareira; incêndio",
+      "pos": "substantivo",
+      "transliteration": "/ˈfaɪər/",
+      "exampleSentenceIds": [
+        "t2l5-s10"
+      ],
+      "note": "*By the fire* = perto da lareira. *Fire!* = fogo! (incêndio)."
+    },
+    {
+      "id": "v2-sky",
+      "term": "sky",
+      "meaning": "céu",
+      "pos": "substantivo",
+      "transliteration": "/skaɪ/",
+      "exampleSentenceIds": [
+        "t2l5-s5"
+      ],
+      "note": "*The sky was dark* = o céu estava escuro."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-past-continuous",
+      "title": "O past continuous: was/were + -ing",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O **past continuous** mostra uma ação **em andamento** num momento do passado, como o \"estava fazendo\" do português: *At eight, I was cooking dinner* (às oito, eu estava fazendo o jantar).\n\nForma: **was/were + verbo -ing**. A escolha entre *was* e *were* segue o passado de *be* (T1)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Afirmativa",
+              "I was cooking. They were playing."
+            ],
+            [
+              "Negativa",
+              "I wasn't sleeping. They weren't working."
+            ],
+            [
+              "Pergunta",
+              "Were you sleeping? What were you doing?"
+            ],
+            [
+              "Resposta curta",
+              "Yes, I was. / No, I wasn't."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "was / were",
+              "fixed": false
+            },
+            {
+              "text": "verbo + ing",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I was cook dinner.* → ✓ *I was cooking dinner.*\n\n✗ *They was playing.* → ✓ *They were playing.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-when-while",
+      "title": "When × while",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os dois passados juntos contam uma cena:\n\n- **when** + past simple: a ação curta que **interrompe** a outra. *I was cooking dinner **when** the storm began.*\n- **while** + past continuous: duas ações **em andamento ao mesmo tempo**. ***While** Bia was working, Rafa was cleaning.*\n\nA frase com *when* ou *while* pode vir no começo (com vírgula) ou no meio."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Conector",
+            "Pede",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "when",
+              "a ação curta (past simple)",
+              "I was walking home when I saw the ambulance."
+            ],
+            [
+              "while",
+              "a ação longa (past continuous)",
+              "While you were helping him, I called the ambulance."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *When I arrived, she cooked.* (quando o sentido é \"ela estava cozinhando\") → ✓ *When I arrived, she was cooking.*\n\n✗ *While the storm began, I was cooking.* → ✓ *When the storm began, I was cooking.*"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-estado-revisao",
+      "title": "Verbos de estado não vão para -ing (revisão)",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Como no presente (A1), verbos de **estado** (*know, like, love, want, need, understand*) ficam no past simple, mesmo quando o português usa \"estava\": *I knew he needed help* (eu sabia que ele precisava de ajuda)."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I was knowing.* → ✓ *I knew.*\n\n✗ *She was wanting a coffee.* → ✓ *She wanted a coffee.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em fevereiro, Chicago costuma ter nevascas fortes. Os vizinhos limpam a neve da calçada (*shovel the snow*) e se ajudam quando alguém escorrega no gelo."
+        }
+      ],
+      "practice": [
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t2l5-s1",
+      "target": "What were you doing at eight last night?",
+      "translation": "O que você estava fazendo às oito ontem à noite?",
+      "highlight": [
+        "were you doing"
+      ]
+    },
+    {
+      "id": "t2l5-s2",
+      "target": "I was cooking dinner when the storm began.",
+      "translation": "Eu estava fazendo o jantar quando a tempestade começou.",
+      "highlight": [
+        "was cooking",
+        "when",
+        "began"
+      ]
+    },
+    {
+      "id": "t2l5-s3",
+      "target": "While Bia was working, Rafa was cleaning the apartment.",
+      "translation": "Enquanto a Bia trabalhava, o Rafa limpava o apartamento.",
+      "highlight": [
+        "While",
+        "was working",
+        "was cleaning"
+      ]
+    },
+    {
+      "id": "t2l5-s4",
+      "target": "The wind was very loud.",
+      "translation": "O vento estava muito barulhento."
+    },
+    {
+      "id": "t2l5-s5",
+      "target": "It was snowing, and the sky was dark.",
+      "translation": "Estava nevando, e o céu estava escuro.",
+      "highlight": [
+        "was snowing"
+      ]
+    },
+    {
+      "id": "t2l5-s6",
+      "target": "Our neighbor fell on the ground in front of our apartment.",
+      "translation": "O nosso vizinho caiu no chão em frente ao nosso apartamento."
+    },
+    {
+      "id": "t2l5-s7",
+      "target": "I was walking home when I saw the ambulance.",
+      "translation": "Eu estava voltando para casa quando vi a ambulância.",
+      "highlight": [
+        "was walking",
+        "when",
+        "saw"
+      ]
+    },
+    {
+      "id": "t2l5-s8",
+      "target": "We called an ambulance.",
+      "translation": "Nós chamamos uma ambulância."
+    },
+    {
+      "id": "t2l5-s9",
+      "target": "Rafa dropped his phone in the snow.",
+      "translation": "O Rafa deixou o celular cair na neve.",
+      "highlight": [
+        "dropped"
+      ]
+    },
+    {
+      "id": "t2l5-s10",
+      "target": "Linda was sitting by the fire.",
+      "translation": "A Linda estava sentada perto da lareira.",
+      "highlight": [
+        "was sitting"
+      ]
+    },
+    {
+      "id": "t2l5-s11",
+      "target": "The children were shouting and playing in the snow.",
+      "translation": "As crianças estavam gritando e brincando na neve.",
+      "highlight": [
+        "were shouting",
+        "playing"
+      ]
+    },
+    {
+      "id": "t2l5-s12",
+      "target": "Were you sleeping when I called?",
+      "translation": "Você estava dormindo quando eu liguei?",
+      "highlight": [
+        "Were you sleeping"
+      ]
+    },
+    {
+      "id": "t2l5-s13",
+      "target": "No, I wasn't. I was reading.",
+      "translation": "Não, não estava. Eu estava lendo.",
+      "highlight": [
+        "wasn't",
+        "was reading"
+      ]
+    },
+    {
+      "id": "t2l5-s14",
+      "target": "Linda's cat climbed on the table.",
+      "translation": "O gato da Linda subiu na mesa.",
+      "highlight": [
+        "climbed"
+      ]
+    },
+    {
+      "id": "t2l5-s15",
+      "target": "There was a big storm on Tuesday night.",
+      "translation": "Teve uma tempestade forte na terça à noite."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t2l5-d1",
+      "title": "A noite da nevasca",
+      "context": "Quarta-feira, 10 de fevereiro. Na véspera, uma nevasca parou Chicago. No escritório, a Emma conversa com a Bia.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l5-d1-1",
+          "target": "What were you doing last night when the storm began?",
+          "translation": "O que você estava fazendo ontem à noite quando a tempestade começou?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-2",
+          "target": "I was cooking dinner, and Rafa was watching TV.",
+          "translation": "Eu estava fazendo o jantar, e o Rafa estava vendo TV.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-3",
+          "target": "Was it loud at your apartment?",
+          "translation": "Estava barulhento aí na sua casa?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-4",
+          "target": "Yes! The wind was very loud. Then we saw an ambulance in front of our apartment.",
+          "translation": "Muito! O vento estava muito barulhento. Depois vimos uma ambulância na frente do nosso prédio.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-5",
+          "target": "An ambulance? What happened?",
+          "translation": "Uma ambulância? O que aconteceu?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-6",
+          "target": "Our neighbor fell on the ice. He was carrying some bags.",
+          "translation": "O nosso vizinho caiu no gelo. Ele estava carregando umas sacolas.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-7",
+          "target": "Oh no! Is he OK?",
+          "translation": "Ah, não! Ele está bem?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-8",
+          "target": "Yes. Rafa went outside and helped him.",
+          "translation": "Está. O Rafa saiu e ajudou ele.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t2l5-d2",
+      "title": "O herói da nevasca",
+      "context": "No dia seguinte, a Linda encontra o Rafa na porta do prédio.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l5-d2-1",
+          "target": "Rafa, thank you! You helped Mr. Lee last night.",
+          "translation": "Rafa, obrigada! Você ajudou o Sr. Lee ontem à noite.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t2l5-d2-2",
+          "target": "No problem. I was standing at the window when he fell.",
+          "translation": "Imagina. Eu estava em pé na janela quando ele caiu.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t2l5-d2-3",
+          "target": "What were you doing at the window?",
+          "translation": "O que você estava fazendo na janela?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t2l5-d2-4",
+          "target": "I was watching the snow. I knew he needed help.",
+          "translation": "Eu estava olhando a neve. Eu soube que ele precisava de ajuda.",
+          "note": "O Rafa quase disse *I was knowing* (✗). *Know* é verbo de estado e não vai para -ing: *I knew*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t2l5-d2-5",
+          "target": "And while you were helping him, I called the ambulance.",
+          "translation": "E enquanto você ajudava ele, eu chamei a ambulância.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t2l5-d2-6",
+          "target": "Is he OK now?",
+          "translation": "Ele está bem agora?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t2l5-d2-7",
+          "target": "Yes, he's fine. His son came to get him this morning.",
+          "translation": "Está, sim. O filho dele veio buscá-lo hoje de manhã.",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o past continuous de *cook*.",
+      "text": "I [[1]] dinner when the storm began.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "was cooking"
+          ]
+        }
+      ],
+      "explanation": "*I* + **was** + verbo -ing.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "The children ___ shouting and playing in the snow.",
+      "options": [
+        "were",
+        "was",
+        "did"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*The children* é plural: **were**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a resposta curta.",
+      "question": "Were you sleeping when I called? No, I ___.",
+      "options": [
+        "wasn't",
+        "didn't",
+        "weren't"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "A resposta curta repete o *was*: *No, I **wasn't***.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com when ou while.",
+      "question": "___ Bia was working, Rafa was cleaning the apartment.",
+      "options": [
+        "While",
+        "When",
+        "During"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Duas ações longas ao mesmo tempo: **while**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I was walking home when I ___ the ambulance.",
+      "options": [
+        "saw",
+        "was seeing",
+        "see"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "A ação curta que acontece no meio da outra vai no past simple: **saw**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I was cooking dinner when the storm began.",
+        "I cooked dinner while the storm began.",
+        "I was cook dinner when the storm began."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Ação longa no past continuous + interrupção com *when* no past simple.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I knew he needed help.",
+        "I was knowing he needed help.",
+        "I was know he needed help."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Know* é verbo de estado: **knew**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *ground*?",
+      "question": "Our neighbor fell on the ground in front of our apartment.",
+      "options": [
+        "chão",
+        "prédio",
+        "gelo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Ground* = o chão lá fora.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O Rafa deixou o celular cair na neve.\"",
+      "sentenceId": "t2l5-s9",
+      "distractors": [
+        "droped"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t2l5-s5",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "It was snowing, and the sky was dark.",
+        "It snowed, and the sky was dark.",
+        "It was snowing, and the sky was blue."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t2l5-s10",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "A Linda estava sentada perto da lareira.",
+        "A Linda sentou perto da janela.",
+        "A Linda estava sentada no chão."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a pergunta que você ouviu.",
+      "sentenceId": "t2l5-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "What were you doing at eight last night?"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t2l5-s1",
+        "t2l5-s2",
+        "t2l5-s3",
+        "t2l5-s4",
+        "t2l5-s5",
+        "t2l5-s6",
+        "t2l5-s7",
+        "t2l5-s8",
+        "t2l5-s9",
+        "t2l5-s10",
+        "t2l5-s11",
+        "t2l5-s12",
+        "t2l5-s13",
+        "t2l5-s14",
+        "t2l5-s15",
+        "t2l5-d1-1",
+        "t2l5-d1-2",
+        "t2l5-d1-3",
+        "t2l5-d1-4",
+        "t2l5-d1-5",
+        "t2l5-d1-6",
+        "t2l5-d1-8",
+        "t2l5-d2-1",
+        "t2l5-d2-2",
+        "t2l5-d2-3",
+        "t2l5-d2-4",
+        "t2l5-d2-5",
+        "t2l5-d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

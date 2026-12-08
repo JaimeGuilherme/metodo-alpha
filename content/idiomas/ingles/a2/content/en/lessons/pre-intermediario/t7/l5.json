@@ -1,0 +1,710 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t7-l5",
+  "topicId": "pre-intermediario-t7",
+  "title": "Eu conseguia; você poderia…?",
+  "summary": "Could e couldn't para habilidade no passado, Could you…? e Could I…? para pedidos educados, e a tecnologia do escritório.",
+  "objectives": [
+    "Falar do que você conseguia fazer com could",
+    "Pedir com educação com Could you…? e Could I…?",
+    "Responder a pedidos",
+    "Usar o vocabulário de computador e impressora"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-printer",
+      "term": "printer",
+      "meaning": "impressora",
+      "pos": "substantivo",
+      "transliteration": "/ˈprɪntər/",
+      "exampleSentenceIds": [
+        "t7l5-s2"
+      ],
+      "note": "*Print* + *-er*: a máquina que imprime."
+    },
+    {
+      "id": "v2-print",
+      "term": "print",
+      "meaning": "imprimir",
+      "pos": "verbo",
+      "transliteration": "/prɪnt/",
+      "exampleSentenceIds": [
+        "t7l5-s5"
+      ],
+      "note": "Regular. *Print a file.*"
+    },
+    {
+      "id": "v2-copy",
+      "term": "copy",
+      "meaning": "cópia; copiar",
+      "pos": "substantivo / verbo",
+      "transliteration": "/ˈkɑːpi/",
+      "exampleSentenceIds": [
+        "t7l5-s6"
+      ],
+      "note": "*Make a copy* = fazer uma cópia. Plural: *copies*."
+    },
+    {
+      "id": "v2-password",
+      "term": "password",
+      "meaning": "senha",
+      "pos": "substantivo",
+      "transliteration": "/ˈpæswɝːd/",
+      "exampleSentenceIds": [
+        "t7l5-s7"
+      ],
+      "note": "O *w* é mudo: \"PÉS-uârd\"."
+    },
+    {
+      "id": "v2-screen",
+      "term": "screen",
+      "meaning": "tela",
+      "pos": "substantivo",
+      "transliteration": "/skriːn/",
+      "exampleSentenceIds": [
+        "t7l5-s8"
+      ],
+      "note": "Também a tela do cinema."
+    },
+    {
+      "id": "v2-battery",
+      "term": "battery",
+      "meaning": "bateria, pilha",
+      "pos": "substantivo",
+      "transliteration": "/ˈbætəri/",
+      "exampleSentenceIds": [
+        "t7l5-s9"
+      ],
+      "note": "*My battery is low* = a bateria está fraca."
+    },
+    {
+      "id": "v2-keyboard",
+      "term": "keyboard",
+      "meaning": "teclado",
+      "pos": "substantivo",
+      "transliteration": "/ˈkiːbɔːrd/",
+      "exampleSentenceIds": [
+        "t7l5-s10"
+      ],
+      "note": "*Key* (tecla) + *board*. *Key* também é chave."
+    },
+    {
+      "id": "v2-file",
+      "term": "file",
+      "meaning": "arquivo",
+      "pos": "substantivo",
+      "transliteration": "/faɪl/",
+      "exampleSentenceIds": [
+        "t7l5-s12"
+      ],
+      "note": "*Open / save / close a file.*"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-could-passado",
+      "title": "Could e couldn't: habilidade no passado",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Could** é o passado de *can* para habilidades gerais:\n\n- *When I was a child, I **could** swim very well.*\n- *I **couldn't** open the file.* (não consegui)\n- *Sam **couldn't** come to work yesterday.* (não pôde)\n\nComo *can*, *could* é igual para todas as pessoas e vem com o verbo na base, sem *to*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Presente",
+            "Passado"
+          ],
+          "rows": [
+            [
+              "I can swim.",
+              "I could swim."
+            ],
+            [
+              "I can't open it.",
+              "I couldn't open it."
+            ],
+            [
+              "Can you speak Spanish?",
+              "Could you speak Spanish?"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Para **uma vez só** que deu certo, use o passado simples, não *could*:\n\n✗ *I could open the file yesterday.* → ✓ *I opened the file yesterday.*\n\nNa negativa, *couldn't* serve para uma vez só: *I couldn't open the file.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-could-you",
+      "title": "Could you…? Could I…? Pedidos educados",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para pedir com educação, use **Could you…?** (você poderia…?) ou **Could I…?** (eu poderia…?):\n\n- *Could you help me, please?*\n- *Could I use your printer?*\n\n*Could* é mais educado que *can*. Para responder: *Sure.* / *Of course.* / *No problem.* / *Sorry, I can't.*"
+        },
+        {
+          "type": "pattern",
+          "label": "Pedido educado",
+          "slots": [
+            {
+              "text": "Could",
+              "fixed": true
+            },
+            {
+              "text": "you / I",
+              "fixed": true
+            },
+            {
+              "text": "verbo na base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Could you to help me?* → ✓ *Could you help me?*\n\nDepois de *could*, nunca *to*."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "No escritório: *open / save / close a file*, *print a file*, *make a copy*. *Save* também é economizar: *save money*."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t7l5-s1",
+      "target": "Could you help me, please?",
+      "translation": "Você poderia me ajudar, por favor?",
+      "highlight": [
+        "Could you help"
+      ]
+    },
+    {
+      "id": "t7l5-s2",
+      "target": "Could I use your printer?",
+      "translation": "Eu poderia usar a sua impressora?",
+      "highlight": [
+        "Could I use"
+      ]
+    },
+    {
+      "id": "t7l5-s3",
+      "target": "I couldn't open the file.",
+      "translation": "Eu não consegui abrir o arquivo.",
+      "highlight": [
+        "couldn't open"
+      ]
+    },
+    {
+      "id": "t7l5-s4",
+      "target": "When I was a child, I could swim very well.",
+      "translation": "Quando eu era criança, eu nadava muito bem.",
+      "literal": "Quando eu era criança, eu conseguia nadar muito bem.",
+      "highlight": [
+        "could swim"
+      ]
+    },
+    {
+      "id": "t7l5-s5",
+      "target": "Could you print this for me?",
+      "translation": "Você poderia imprimir isto para mim?"
+    },
+    {
+      "id": "t7l5-s6",
+      "target": "Could you make a copy for Tom?",
+      "translation": "Você poderia fazer uma cópia para o Tom?"
+    },
+    {
+      "id": "t7l5-s7",
+      "target": "I forgot my password.",
+      "translation": "Esqueci a minha senha."
+    },
+    {
+      "id": "t7l5-s8",
+      "target": "The screen is black.",
+      "translation": "A tela está preta."
+    },
+    {
+      "id": "t7l5-s9",
+      "target": "My phone battery is low.",
+      "translation": "A bateria do meu celular está fraca."
+    },
+    {
+      "id": "t7l5-s10",
+      "target": "This keyboard is old. Some keys don't work.",
+      "translation": "Este teclado é velho. Algumas teclas não funcionam."
+    },
+    {
+      "id": "t7l5-s11",
+      "target": "Sam couldn't come to work yesterday.",
+      "translation": "O Sam não pôde vir trabalhar ontem."
+    },
+    {
+      "id": "t7l5-s12",
+      "target": "Don't forget to save the file!",
+      "translation": "Não esqueça de salvar o arquivo!"
+    },
+    {
+      "id": "t7l5-s13",
+      "target": "Sure. No problem.",
+      "translation": "Claro. Sem problema."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t7l5-d1",
+      "title": "A senha esquecida",
+      "context": "Quarta-feira, 14 de julho. A Emma já está melhor e voltou ao escritório. A Bia está com problema no computador.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l5-d1-1",
+          "target": "Emma, could you help me, please? I couldn't open the file for Tom's meeting.",
+          "translation": "Emma, você poderia me ajudar, por favor? Não consegui abrir o arquivo para a reunião do Tom.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-2",
+          "target": "Sure. What's the matter?",
+          "translation": "Claro. O que foi?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l5-d1-3",
+          "target": "I think I forgot my password. And now the screen is black!",
+          "translation": "Acho que esqueci a minha senha. E agora a tela está preta!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-4",
+          "target": "Could I use your keyboard? … OK. Try your password again.",
+          "translation": "Posso usar o seu teclado? … Pronto. Tente a sua senha de novo.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l5-d1-5",
+          "target": "It works! Thanks! Could you print the file for me? Our printer doesn't work.",
+          "translation": "Funcionou! Obrigada! Você poderia imprimir o arquivo para mim? A nossa impressora não funciona.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-6",
+          "target": "No problem. Do you need a copy for Tom?",
+          "translation": "Sem problema. Você precisa de uma cópia para o Tom?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l5-d1-7",
+          "target": "Yes, please. And could I use your computer this afternoon?",
+          "translation": "Sim, por favor. E eu poderia usar o seu computador à tarde?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-8",
+          "target": "Of course. Don't forget to save the file!",
+          "translation": "Claro. Não esqueça de salvar o arquivo!",
+          "note": "*Save* = salvar (um arquivo). Também significa economizar: *save money*.",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t7l5-d2",
+      "title": "Bateria fraca",
+      "context": "No café, o celular do Rafa está quase sem bateria.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l5-d2-1",
+          "target": "Sam, could I use your phone? My battery is low, and I have to call Emma.",
+          "translation": "Sam, posso usar o seu celular? A minha bateria está fraca, e eu tenho que ligar para a Emma.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l5-d2-2",
+          "target": "Sure. Here. Don't you know her number?",
+          "translation": "Claro. Toma. Você não sabe o número dela?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l5-d2-3",
+          "target": "No! When I was a kid, I could remember my friends' numbers. Now I can't remember any!",
+          "translation": "Não! Quando eu era criança, eu sabia de cor os números dos meus amigos. Agora não lembro nenhum!",
+          "note": "*Could* para uma habilidade geral no passado: *When I was a kid, I could…*",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l5-d2-4",
+          "target": "When I was a kid, I could speak Spanish very well. Now I can't!",
+          "translation": "Quando eu era criança, eu falava espanhol muito bem. Agora não falo!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l5-d2-5",
+          "target": "Really? Your family speaks Spanish at the restaurant!",
+          "translation": "Sério? A sua família fala espanhol no restaurante!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l5-d2-6",
+          "target": "Yes, and they always laugh at me!",
+          "translation": "Sim, e eles sempre riem de mim!",
+          "speaker": "sam"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "When I was a child, I ___ swim very well.",
+      "options": [
+        "could",
+        "can",
+        "could to"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Passado de *can*: **could**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "I ___ open the file. I forgot my password.",
+      "options": [
+        "couldn't",
+        "can't to",
+        "didn't could"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Negativa: **couldn't**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta para uma vez só, ontem?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I opened the file yesterday.",
+        "I could open the file yesterday.",
+        "I could to open the file yesterday."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Uma vez só que deu certo: passado simples.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Faça o pedido educado.",
+      "question": "___ help me, please?",
+      "options": [
+        "Could you",
+        "Could you to",
+        "You could"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Could you* + verbo na base.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete o pedido.",
+      "text": "[[1]] I use your printer?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Could",
+            "could"
+          ]
+        }
+      ],
+      "explanation": "Pedir permissão: *Could I…?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Could you print this for me?",
+        "Could you to print this for me?",
+        "Could you printing this for me?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Sem *to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "listening",
+      "prompt": "Responda ao pedido.",
+      "question": "Could you make a copy for Tom?",
+      "options": [
+        "Sure. No problem.",
+        "Yes, I could.",
+        "No, thanks."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Para aceitar um pedido: *Sure. / Of course. / No problem.*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é *password*?",
+      "question": "I forgot my password.",
+      "options": [
+        "senha",
+        "passaporte",
+        "palavra"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Password* = senha.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *save* aqui?",
+      "question": "Don't forget to save the file!",
+      "options": [
+        "salvar",
+        "economizar",
+        "enviar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Com arquivo, *save* = salvar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Você poderia me ajudar, por favor?\"",
+      "sentenceId": "t7l5-s1",
+      "distractors": [
+        "to"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t7l5-s9",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "My phone battery is low.",
+        "My phone battery is new.",
+        "My laptop battery is low."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t7l5-s7",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I forgot my password."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t7l5-s1",
+        "t7l5-s2",
+        "t7l5-s3",
+        "t7l5-s4",
+        "t7l5-s5",
+        "t7l5-s6",
+        "t7l5-s7",
+        "t7l5-s8",
+        "t7l5-s9",
+        "t7l5-s10",
+        "t7l5-s11",
+        "t7l5-s12",
+        "t7l5-s13",
+        "t7l5-d1-1",
+        "t7l5-d1-2",
+        "t7l5-d1-3",
+        "t7l5-d1-4",
+        "t7l5-d1-5",
+        "t7l5-d1-6",
+        "t7l5-d1-7",
+        "t7l5-d1-8",
+        "t7l5-d2-1",
+        "t7l5-d2-2",
+        "t7l5-d2-3",
+        "t7l5-d2-4",
+        "t7l5-d2-5",
+        "t7l5-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

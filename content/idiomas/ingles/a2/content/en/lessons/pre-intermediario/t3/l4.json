@@ -1,0 +1,819 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t3-l4",
+  "topicId": "pre-intermediario-t3",
+  "title": "Eu te ajudo!",
+  "summary": "Will para decisões na hora, ofertas e promessas; Shall I/we…?; won't; e borrow × lend.",
+  "objectives": [
+    "Oferecer ajuda e prometer com will",
+    "Fazer ofertas e sugestões com Shall I…? e Shall we…?",
+    "Diferenciar borrow e lend",
+    "Pedir um favor"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-promise",
+      "term": "promise",
+      "meaning": "prometer; promessa",
+      "pos": "verbo / substantivo",
+      "transliteration": "/ˈprɑːmɪs/",
+      "exampleSentenceIds": [
+        "t3l4-s5"
+      ],
+      "note": "*I promise!* = prometo! *Promise* + *will*: *I promise I'll call you.*"
+    },
+    {
+      "id": "v2-heavy",
+      "term": "heavy",
+      "meaning": "pesado",
+      "pos": "adjetivo",
+      "transliteration": "/ˈhevi/",
+      "exampleSentenceIds": [
+        "t3l4-s2"
+      ],
+      "note": "Contrário: *light* (leve)."
+    },
+    {
+      "id": "v2-borrow",
+      "term": "borrow",
+      "meaning": "pegar emprestado",
+      "pos": "verbo",
+      "transliteration": "/ˈbɑːroʊ/",
+      "exampleSentenceIds": [
+        "t3l4-s6"
+      ],
+      "note": "Quem **recebe** usa *borrow*: *Can I borrow your pen?* (posso pegar a sua caneta emprestada?)."
+    },
+    {
+      "id": "v2-lend",
+      "term": "lend",
+      "meaning": "emprestar (para alguém)",
+      "pos": "verbo",
+      "transliteration": "/lend/",
+      "exampleSentenceIds": [
+        "t3l4-s7"
+      ],
+      "note": "Quem **dá** usa *lend*: *I'll lend you my pen.* Irregular: *lend – lent – lent*."
+    },
+    {
+      "id": "v2-favor",
+      "term": "favor",
+      "meaning": "favor",
+      "pos": "substantivo",
+      "transliteration": "/ˈfeɪvər/",
+      "exampleSentenceIds": [
+        "t3l4-s8"
+      ],
+      "note": "*Do someone a favor* = fazer um favor a alguém. Grafia britânica: *favour*."
+    },
+    {
+      "id": "v2-upstairs",
+      "term": "upstairs",
+      "meaning": "no andar de cima, lá em cima",
+      "pos": "advérbio",
+      "transliteration": "/ˌʌpˈsterz/",
+      "exampleSentenceIds": [
+        "t3l4-s3"
+      ],
+      "note": "Sem *to*: *carry it upstairs*, *go upstairs*."
+    },
+    {
+      "id": "v2-downstairs",
+      "term": "downstairs",
+      "meaning": "no andar de baixo, lá embaixo",
+      "pos": "advérbio",
+      "transliteration": "/ˌdaʊnˈsterz/",
+      "exampleSentenceIds": [
+        "t3l4-s15"
+      ],
+      "note": "*Go downstairs* = descer."
+    },
+    {
+      "id": "v2-elevator",
+      "term": "elevator",
+      "meaning": "elevador",
+      "pos": "substantivo",
+      "transliteration": "/ˈeləveɪtər/",
+      "exampleSentenceIds": [
+        "t3l4-s4"
+      ],
+      "note": "Americano. O britânico diz *lift*."
+    },
+    {
+      "id": "v2-stairs",
+      "term": "stairs",
+      "meaning": "escada (de prédio)",
+      "pos": "substantivo (plural)",
+      "transliteration": "/sterz/",
+      "exampleSentenceIds": [
+        "t3l4-s4"
+      ],
+      "note": "Sempre no plural: *take the stairs* = ir de escada. A escada de mão é *ladder*."
+    },
+    {
+      "id": "v2-ready",
+      "term": "ready",
+      "meaning": "pronto",
+      "pos": "adjetivo",
+      "transliteration": "/ˈredi/",
+      "exampleSentenceIds": [
+        "t3l4-s11"
+      ],
+      "note": "*Are you ready?* = você está pronto? *Dinner is ready!*"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-will-decisao",
+      "title": "Will: decidir na hora, oferecer e prometer",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Will** + verbo na base serve para o futuro **decidido na hora** da fala:\n\n- **decisão na hora**: *It's cold in here. I'll close the window.* (decidi agora)\n- **oferta**: *I'll help you with that box.*\n- **promessa**: *I'll call you tonight. I promise!*\n\nNa fala, *will* quase sempre vira **'ll** (*I'll* /aɪl/, *you'll*, *it'll*). A negativa é **won't** (*will not*). Compare com *going to*: o plano já existia antes (*I'm going to rent an apartment*)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Decisão na hora",
+              "I'll have a coffee, please."
+            ],
+            [
+              "Oferta",
+              "I'll help you."
+            ],
+            [
+              "Promessa",
+              "I won't forget your birthday."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "'ll / will",
+              "fixed": true
+            },
+            {
+              "text": "verbo na base",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I help you.* (oferta) → ✓ *I'll help you.*\n\n✗ *I will to call you.* → ✓ *I'll call you.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-shall-wont",
+      "title": "Shall I…? Shall we…? e won't",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Shall** só aparece em perguntas com **I** e **we**:\n\n- *Shall I…?* = quer que eu…? (oferta): *Shall I carry it upstairs?*\n- *Shall we…?* = vamos…? (sugestão): *Shall we have lunch together?*\n\n**Won't** /woʊnt/ é a negativa de *will* e serve para promessas e recusas: *I won't tell Rafa.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Shall you help me?* → ✓ *Will you help me?* ou *Can you help me?*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "*Won't* /woʊnt/ (\"uônt\") × *want* /wɑːnt/ (\"uónt\"): a vogal muda o sentido. E *I'll* /aɪl/ não é *all* /ɔːl/."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-borrow-lend",
+      "title": "Borrow × lend: os dois \"emprestar\"",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O português usa \"emprestar\" para os dois lados; o inglês, não:\n\n- **borrow** = pegar emprestado (quem recebe): *Can I borrow your pen?*\n- **lend** = emprestar a alguém (quem dá): *I'll lend you my pen.*"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quem fala",
+            "Verbo",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "quem recebe",
+              "borrow",
+              "Can I borrow your umbrella?"
+            ],
+            [
+              "quem dá",
+              "lend",
+              "I'll lend you my pen."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Can you borrow me your pen?* → ✓ *Can you lend me your pen?* ou *Can I borrow your pen?*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Pedir um favor nos EUA costuma vir com uma introdução: *Can you do me a favor?* E agradecer com uma oferta é comum: *Thanks! I'll buy you a coffee.*"
+        }
+      ],
+      "practice": [
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t3l4-s1",
+      "target": "I'll help you with that box.",
+      "translation": "Eu te ajudo com essa caixa.",
+      "highlight": [
+        "I'll help"
+      ]
+    },
+    {
+      "id": "t3l4-s2",
+      "target": "This box is very heavy.",
+      "translation": "Esta caixa está muito pesada."
+    },
+    {
+      "id": "t3l4-s3",
+      "target": "Shall I carry it upstairs?",
+      "translation": "Quer que eu leve lá para cima?",
+      "highlight": [
+        "Shall I"
+      ]
+    },
+    {
+      "id": "t3l4-s4",
+      "target": "The elevator isn't working. Let's take the stairs.",
+      "translation": "O elevador não está funcionando. Vamos de escada."
+    },
+    {
+      "id": "t3l4-s5",
+      "target": "I'll call you tonight. I promise!",
+      "translation": "Eu te ligo hoje à noite. Prometo!",
+      "highlight": [
+        "I'll call",
+        "promise"
+      ]
+    },
+    {
+      "id": "t3l4-s6",
+      "target": "Can I borrow your pen?",
+      "translation": "Posso pegar a sua caneta emprestada?",
+      "highlight": [
+        "borrow"
+      ]
+    },
+    {
+      "id": "t3l4-s7",
+      "target": "Sure. I'll lend you my pen.",
+      "translation": "Claro. Eu te empresto a minha caneta.",
+      "highlight": [
+        "lend"
+      ]
+    },
+    {
+      "id": "t3l4-s8",
+      "target": "Can you do me a favor?",
+      "translation": "Você pode me fazer um favor?"
+    },
+    {
+      "id": "t3l4-s9",
+      "target": "I won't forget your birthday.",
+      "translation": "Eu não vou esquecer o seu aniversário.",
+      "highlight": [
+        "won't forget"
+      ]
+    },
+    {
+      "id": "t3l4-s10",
+      "target": "Shall we go downstairs and wait for the taxi?",
+      "translation": "Vamos descer e esperar o táxi?",
+      "highlight": [
+        "Shall we"
+      ]
+    },
+    {
+      "id": "t3l4-s11",
+      "target": "Are you ready? The taxi is here.",
+      "translation": "Você está pronto? O táxi chegou."
+    },
+    {
+      "id": "t3l4-s12",
+      "target": "It's a secret? OK. I won't tell Rafa.",
+      "translation": "É segredo? Tá. Eu não vou contar para o Rafa.",
+      "highlight": [
+        "won't tell"
+      ]
+    },
+    {
+      "id": "t3l4-s13",
+      "target": "It's cold in here. I'll close the window.",
+      "translation": "Está frio aqui dentro. Vou fechar a janela.",
+      "highlight": [
+        "I'll close"
+      ]
+    },
+    {
+      "id": "t3l4-s14",
+      "target": "I'll have a coffee, please.",
+      "translation": "Eu vou querer um café, por favor.",
+      "highlight": [
+        "I'll have"
+      ]
+    },
+    {
+      "id": "t3l4-s15",
+      "target": "Mr. Lee lives downstairs.",
+      "translation": "O Sr. Lee mora no andar de baixo."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t3l4-d1",
+      "title": "A caixa pesada",
+      "context": "Sábado, 13 de março. A Linda chega ao prédio da Bia com uma caixa para o apartamento, e o Rafa está na porta.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l4-d1-1",
+          "target": "Hi, Rafa! Can you do me a favor?",
+          "translation": "Oi, Rafa! Você pode me fazer um favor?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t3l4-d1-2",
+          "target": "Of course! I'll help you.",
+          "translation": "Claro! Eu te ajudo.",
+          "note": "O Rafa quase disse *I help you* (✗). Para oferecer ajuda na hora, use *will*: *I'll help you*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-3",
+          "target": "This box is for Bia's apartment. It's very heavy.",
+          "translation": "Esta caixa é para o apartamento da Bia. Está muito pesada.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t3l4-d1-4",
+          "target": "Shall I carry it upstairs?",
+          "translation": "Quer que eu leve lá para cima?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-5",
+          "target": "Yes, please. The elevator isn't working.",
+          "translation": "Sim, por favor. O elevador não está funcionando.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t3l4-d1-6",
+          "target": "No problem. I'll take the stairs.",
+          "translation": "Sem problema. Eu vou pela escada.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-7",
+          "target": "Thank you! I'll make you a cake.",
+          "translation": "Obrigada! Vou fazer um bolo para você.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t3l4-d1-8",
+          "target": "Really? Thank you!",
+          "translation": "Sério? Obrigado!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-9",
+          "target": "I promise! It'll be ready on Sunday.",
+          "translation": "Prometo! Vai estar pronto no domingo.",
+          "speaker": "linda"
+        }
+      ]
+    },
+    {
+      "id": "t3l4-d2",
+      "title": "Chuva na hora do almoço",
+      "context": "No escritório, a Emma precisa sair, mas está chovendo.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l4-d2-1",
+          "target": "Bia, it's raining, and I forgot my umbrella. Can I borrow your umbrella?",
+          "translation": "Bia, está chovendo, e eu esqueci o guarda-chuva. Posso pegar o seu emprestado?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-2",
+          "target": "Sure! I'll get it for you.",
+          "translation": "Claro! Vou pegar para você.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-3",
+          "target": "Thanks! I'll give back your umbrella tomorrow.",
+          "translation": "Obrigada! Eu devolvo o seu guarda-chuva amanhã.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-4",
+          "target": "No problem. Shall we have lunch together?",
+          "translation": "Sem problema. Vamos almoçar juntas?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-5",
+          "target": "Good idea! I'll have pizza today.",
+          "translation": "Boa ideia! Hoje eu vou querer pizza.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-6",
+          "target": "And I'll have a sandwich. I won't have cake this time!",
+          "translation": "E eu vou querer um sanduíche. Desta vez não vou comer bolo!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Ofereça ajuda.",
+      "question": "This box is very heavy. ___",
+      "options": [
+        "I'll help you.",
+        "I help you.",
+        "I'm helping you tomorrow."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Oferta na hora: *I'll help you*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Decisão na hora: complete.",
+      "question": "It's cold in here. ___ close the window.",
+      "options": [
+        "I'll",
+        "I'm going",
+        "I do"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Decidiu agora: *I'll close the window*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a promessa com a negativa de *will*.",
+      "text": "I [[1]] forget your birthday.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "won't",
+            "will not"
+          ]
+        }
+      ],
+      "explanation": "Negativa de *will*: **won't**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Ofereça carregar a caixa.",
+      "question": "___ I carry it upstairs?",
+      "options": [
+        "Shall",
+        "Will",
+        "Do"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Oferta com *I*: *Shall I…?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Shall we have lunch together?",
+        "Shall you have lunch together?",
+        "Shall we to have lunch together?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Shall* só com *I* e *we*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Qual palavra soa /woʊnt/?",
+      "question": "I won't tell Rafa.",
+      "options": [
+        "won't",
+        "want",
+        "went"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Won't* = \"uônt\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Posso pegar a sua caneta emprestada?\"",
+      "question": "Can I ___ your pen?",
+      "options": [
+        "borrow",
+        "lend",
+        "give"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Quem recebe: **borrow**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Eu te empresto a minha caneta.\"",
+      "question": "Sure. I'll ___ you my pen.",
+      "options": [
+        "lend",
+        "borrow",
+        "take"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Quem dá: **lend**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O elevador não está funcionando. Vamos de escada.\"",
+      "sentenceId": "t3l4-s4",
+      "distractors": [
+        "stair"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t3l4-s5",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "I'll call you tonight. I promise!",
+        "I called you last night. I promise!",
+        "I'll call you tomorrow. I promise!"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a pergunta que você ouviu?",
+      "sentenceId": "t3l4-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Você pode me fazer um favor?",
+        "Você quer que eu faça um favor?",
+        "Você fez um favor para mim?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t3l4-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I'll help you with that box.",
+        "I will help you with that box."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t3l4-s1",
+        "t3l4-s2",
+        "t3l4-s3",
+        "t3l4-s4",
+        "t3l4-s5",
+        "t3l4-s6",
+        "t3l4-s7",
+        "t3l4-s8",
+        "t3l4-s9",
+        "t3l4-s10",
+        "t3l4-s11",
+        "t3l4-s12",
+        "t3l4-s13",
+        "t3l4-s14",
+        "t3l4-s15",
+        "t3l4-d1-1",
+        "t3l4-d1-2",
+        "t3l4-d1-3",
+        "t3l4-d1-5",
+        "t3l4-d1-6",
+        "t3l4-d1-7",
+        "t3l4-d1-8",
+        "t3l4-d1-9",
+        "t3l4-d2-1",
+        "t3l4-d2-2",
+        "t3l4-d2-3",
+        "t3l4-d2-4",
+        "t3l4-d2-5",
+        "t3l4-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

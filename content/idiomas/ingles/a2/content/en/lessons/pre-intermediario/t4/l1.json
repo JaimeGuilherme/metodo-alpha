@@ -1,0 +1,769 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t4-l1",
+  "topicId": "pre-intermediario-t4",
+  "title": "Mais barato, maior",
+  "summary": "Comparativo dos adjetivos curtos (-er, -ier, consoante dobrada) com than, e much/a lot/a bit para dizer quanto mais.",
+  "objectives": [
+    "Comparar duas coisas com adjetivos curtos",
+    "Escrever o comparativo com -er, -ier e consoante dobrada",
+    "Dizer muito mais e um pouco mais",
+    "Descrever um apartamento e uma região"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-dirty",
+      "term": "dirty",
+      "meaning": "sujo",
+      "pos": "adjetivo",
+      "transliteration": "/ˈdɝːti/",
+      "exampleSentenceIds": [
+        "t4l1-s5"
+      ],
+      "note": "Contrário: *clean*. Comparativo: *dirtier* (o *y* vira *i*)."
+    },
+    {
+      "id": "v2-noisy",
+      "term": "noisy",
+      "meaning": "barulhento",
+      "pos": "adjetivo",
+      "transliteration": "/ˈnɔɪzi/",
+      "exampleSentenceIds": [
+        "t4l1-s3"
+      ],
+      "note": "De *noise* (barulho). Comparativo: *noisier*."
+    },
+    {
+      "id": "v2-safe",
+      "term": "safe",
+      "meaning": "seguro",
+      "pos": "adjetivo",
+      "transliteration": "/seɪf/",
+      "exampleSentenceIds": [
+        "t4l1-s6"
+      ],
+      "note": "Comparativo: *safer* (termina em *e*: só ganha *-r*)."
+    },
+    {
+      "id": "v2-dangerous",
+      "term": "dangerous",
+      "meaning": "perigoso",
+      "pos": "adjetivo",
+      "transliteration": "/ˈdeɪndʒərəs/",
+      "exampleSentenceIds": [
+        "t4l1-s7"
+      ],
+      "note": "Contrário de *safe*. Palavra longa: o comparativo é com *more* (próxima lição)."
+    },
+    {
+      "id": "v2-modern",
+      "term": "modern",
+      "meaning": "moderno",
+      "pos": "adjetivo",
+      "transliteration": "/ˈmɑːdərn/",
+      "exampleSentenceIds": [
+        "t4l1-s8"
+      ],
+      "note": "Acento na 1ª sílaba: \"MÁ-dern\"."
+    },
+    {
+      "id": "v2-bright",
+      "term": "bright",
+      "meaning": "claro, iluminado; brilhante",
+      "pos": "adjetivo",
+      "transliteration": "/braɪt/",
+      "exampleSentenceIds": [
+        "t4l1-s9"
+      ],
+      "note": "*A bright room* = um quarto bem iluminado. Contrário: *dark*."
+    },
+    {
+      "id": "v2-warm",
+      "term": "warm",
+      "meaning": "morno, quentinho, agradável",
+      "pos": "adjetivo",
+      "transliteration": "/wɔːrm/",
+      "exampleSentenceIds": [
+        "t4l1-s9"
+      ],
+      "note": "*Warm* é um calor agradável; *hot* é quente demais."
+    },
+    {
+      "id": "v2-cool",
+      "term": "cool",
+      "meaning": "fresco; legal (informal)",
+      "pos": "adjetivo",
+      "transliteration": "/kuːl/",
+      "exampleSentenceIds": [
+        "t4l1-s10"
+      ],
+      "note": "Para o tempo, *cool* é entre *warm* e *cold*. Na gíria, *That's cool!* = que legal!"
+    },
+    {
+      "id": "v2-area",
+      "term": "area",
+      "meaning": "região, área, bairro",
+      "pos": "substantivo",
+      "transliteration": "/ˈeriə/",
+      "exampleSentenceIds": [
+        "t4l1-s6"
+      ],
+      "note": "*A safe area* = uma região segura. Três sílabas: \"É-ri-a\"."
+    },
+    {
+      "id": "v2-a-bit",
+      "term": "a bit",
+      "meaning": "um pouco",
+      "pos": "expressão",
+      "transliteration": "/ə ˈbɪt/",
+      "exampleSentenceIds": [
+        "t4l1-s5"
+      ],
+      "note": "Antes de adjetivo (*a bit dirty*) ou de comparativo (*a bit smaller*)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-comparativo-curto",
+      "title": "Comparativo curto: cheaper than",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para comparar duas coisas com um adjetivo **curto** (1 sílaba, ou 2 terminando em *-y*), some **-er** e use **than** (do que):\n\n- regra geral: *cheap → cheaper*, *old → older*, *bright → brighter*;\n- termina em *e*: só **-r**: *safe → safer*, *nice → nicer*;\n- consoante + *y*: **-ier**: *noisy → noisier*, *dirty → dirtier*, *easy → easier*;\n- consoante-vogal-consoante: **dobra** a última: *big → bigger*, *hot → hotter*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Adjetivo",
+            "Comparativo",
+            "Regra"
+          ],
+          "rows": [
+            [
+              "cheap",
+              "cheaper",
+              "+er"
+            ],
+            [
+              "safe",
+              "safer",
+              "+r"
+            ],
+            [
+              "noisy",
+              "noisier",
+              "y → ier"
+            ],
+            [
+              "big",
+              "bigger",
+              "dobra + er"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Comparação",
+          "slots": [
+            {
+              "text": "A",
+              "fixed": false
+            },
+            {
+              "text": "is",
+              "fixed": true
+            },
+            {
+              "text": "adjetivo + er",
+              "fixed": false
+            },
+            {
+              "text": "than",
+              "fixed": true
+            },
+            {
+              "text": "B",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *more cheaper*, ✗ *more big* → ✓ *cheaper*, *bigger*\n\n✗ *bigger that my room* → ✓ *bigger than my room*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Na fala, *than* é fraco: /ðən/ (\"dhân\"), colado no adjetivo: *cheaper than* = \"TCHÍ-per-dhân\"."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-much-abit",
+      "title": "Muito mais, um pouco mais: much, a lot, a bit",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer **quanto** mais, coloque antes do comparativo:\n\n- **much** / **a lot** = muito mais: *Chicago is much colder than Belo Horizonte.*\n- **a bit** = um pouco mais: *The room is a bit smaller.*\n\nNão use *very* com comparativo: *very* vai com o adjetivo simples (*very noisy*)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *very colder* → ✓ *much colder* / *a lot colder*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos anúncios de Chicago, o aluguel vem por mês (*$1,400/month*), e muitos prédios antigos têm aquecimento incluído (*heat included*), um detalhe importante no inverno."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l1-s1",
+      "target": "Uptown is cheaper than Lincoln Park.",
+      "translation": "Uptown é mais barato que Lincoln Park.",
+      "highlight": [
+        "cheaper than"
+      ]
+    },
+    {
+      "id": "t4l1-s2",
+      "target": "Lincoln Park is safer than Uptown, but it's expensive.",
+      "translation": "Lincoln Park é mais seguro que Uptown, mas é caro.",
+      "highlight": [
+        "safer than"
+      ]
+    },
+    {
+      "id": "t4l1-s3",
+      "target": "This street is very noisy at night.",
+      "translation": "Esta rua é muito barulhenta à noite."
+    },
+    {
+      "id": "t4l1-s4",
+      "target": "This room is bigger and brighter than my old room.",
+      "translation": "Este quarto é maior e mais claro que o meu quarto antigo.",
+      "highlight": [
+        "bigger",
+        "brighter than"
+      ]
+    },
+    {
+      "id": "t4l1-s5",
+      "target": "The kitchen is a bit dirty.",
+      "translation": "A cozinha está um pouco suja.",
+      "highlight": [
+        "a bit"
+      ]
+    },
+    {
+      "id": "t4l1-s6",
+      "target": "Is this area safe at night?",
+      "translation": "Esta região é segura à noite?"
+    },
+    {
+      "id": "t4l1-s7",
+      "target": "That street is dangerous at night.",
+      "translation": "Aquela rua é perigosa à noite."
+    },
+    {
+      "id": "t4l1-s8",
+      "target": "The kitchen is very modern.",
+      "translation": "A cozinha é muito moderna."
+    },
+    {
+      "id": "t4l1-s9",
+      "target": "My room is bright and warm.",
+      "translation": "O meu quarto é claro e quentinho."
+    },
+    {
+      "id": "t4l1-s10",
+      "target": "It's cool in the morning, but it's warmer in the afternoon.",
+      "translation": "De manhã está fresco, mas à tarde está mais quente.",
+      "highlight": [
+        "warmer"
+      ]
+    },
+    {
+      "id": "t4l1-s11",
+      "target": "Chicago is much colder than Belo Horizonte.",
+      "translation": "Chicago é muito mais fria que Belo Horizonte.",
+      "highlight": [
+        "much colder than"
+      ]
+    },
+    {
+      "id": "t4l1-s12",
+      "target": "Rafa is two years older than Bia.",
+      "translation": "O Rafa é dois anos mais velho que a Bia.",
+      "highlight": [
+        "older than"
+      ]
+    },
+    {
+      "id": "t4l1-s13",
+      "target": "This area is a lot quieter than downtown.",
+      "translation": "Esta região é bem mais tranquila que o centro.",
+      "highlight": [
+        "a lot quieter"
+      ]
+    },
+    {
+      "id": "t4l1-s14",
+      "target": "The room is a bit smaller, but it's cheaper.",
+      "translation": "O quarto é um pouco menor, mas é mais barato.",
+      "highlight": [
+        "a bit smaller"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l1-d1",
+      "title": "Procurando apartamento na internet",
+      "context": "Sábado, 6 de março. O Rafa ainda dorme no sofá da Bia e agora procura um apartamento de verdade. Os dois olham os anúncios no computador.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l1-d1-1",
+          "target": "Look! This apartment is in Uptown. It's cheaper than the apartment in Lincoln Park.",
+          "translation": "Olha! Este apartamento é em Uptown. É mais barato que o de Lincoln Park.",
+          "note": "O Rafa quase disse *more cheaper* (✗). Adjetivo curto ganha **-er** e dispensa o *more*: *cheaper*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l1-d1-2",
+          "target": "Yes, but Lincoln Park is safer.",
+          "translation": "É, mas Lincoln Park é mais seguro.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-3",
+          "target": "Is Uptown dangerous?",
+          "translation": "Uptown é perigoso?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l1-d1-4",
+          "target": "No, it isn't dangerous. But that street is very noisy at night.",
+          "translation": "Não, não é perigoso. Mas aquela rua é muito barulhenta à noite.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-5",
+          "target": "OK. And this one? The kitchen is very modern.",
+          "translation": "Tá. E este? A cozinha é muito moderna.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l1-d1-6",
+          "target": "And the room is bigger and brighter. How much is it?",
+          "translation": "E o quarto é maior e mais claro. Quanto é?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-7",
+          "target": "It's 1,400 dollars a month.",
+          "translation": "É 1.400 dólares por mês.",
+          "audio": {
+            "ttsText": "It's fourteen hundred dollars a month."
+          },
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l1-d1-8",
+          "target": "Wow! My apartment is a lot cheaper!",
+          "translation": "Nossa! O meu apartamento é bem mais barato!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t4l1-d2",
+      "title": "Conversa no café",
+      "context": "Na semana seguinte, o Rafa pede a opinião do Sam, que cresceu em Pilsen.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l1-d2-1",
+          "target": "Sam, is Pilsen a good area?",
+          "translation": "Sam, Pilsen é uma região boa?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l1-d2-2",
+          "target": "Yes! It's quieter than downtown, and it's a bit cheaper.",
+          "translation": "É! É mais tranquilo que o centro e é um pouco mais barato.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-3",
+          "target": "Is it safe at night?",
+          "translation": "É seguro à noite?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l1-d2-4",
+          "target": "My street is safe. And our restaurant is there!",
+          "translation": "A minha rua é segura. E o nosso restaurante fica lá!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-5",
+          "target": "Great! The apartments are smaller, right?",
+          "translation": "Ótimo! Os apartamentos são menores, né?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l1-d2-6",
+          "target": "Some are smaller, but they're warm and bright.",
+          "translation": "Alguns são menores, mas são quentinhos e claros.",
+          "speaker": "sam"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com o comparativo.",
+      "question": "Uptown is ___ than Lincoln Park.",
+      "options": [
+        "cheaper",
+        "more cheaper",
+        "cheap"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Adjetivo curto: **-er**, sem *more*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Escreva o comparativo de *big*.",
+      "text": "This room is [[1]] than my old room.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "bigger"
+          ]
+        }
+      ],
+      "explanation": "Consoante-vogal-consoante: dobra o *g*: **bigger**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Escreva o comparativo de *noisy*.",
+      "text": "This street is [[1]] than our street.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "noisier"
+          ]
+        }
+      ],
+      "explanation": "Consoante + *y*: **-ier**: *noisier*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "Lincoln Park is safer ___ Uptown.",
+      "options": [
+        "than",
+        "that",
+        "then"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Comparativo + **than**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete: \"Chicago é muito mais fria que Belo Horizonte.\"",
+      "question": "Chicago is ___ colder than Belo Horizonte.",
+      "options": [
+        "much",
+        "very",
+        "more"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Com comparativo: *much* ou *a lot*, nunca *very*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete: \"um pouco menor\".",
+      "question": "The room is ___ smaller, but it's cheaper.",
+      "options": [
+        "a bit",
+        "very",
+        "a lot of"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*A bit* + comparativo = um pouco mais.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o contrário de *safe*?",
+      "question": "That street is ___ at night.",
+      "options": [
+        "dangerous",
+        "modern",
+        "bright"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Safe* (seguro) × *dangerous* (perigoso).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *noisy*?",
+      "question": "This street is very noisy at night.",
+      "options": [
+        "barulhenta",
+        "escura",
+        "suja"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Noisy* vem de *noise* (barulho).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O Rafa é dois anos mais velho que a Bia.\"",
+      "sentenceId": "t4l1-s12",
+      "distractors": [
+        "more"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l1-s4",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "This room is bigger and brighter than my old room.",
+        "This room is big and bright like my old room.",
+        "This room is bigger than my old room."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l1-s13",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Esta região é bem mais tranquila que o centro.",
+        "Esta região é tão tranquila quanto o centro.",
+        "O centro é bem mais tranquilo que esta região."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l1-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Uptown is cheaper than Lincoln Park."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l1-s1",
+        "t4l1-s2",
+        "t4l1-s3",
+        "t4l1-s4",
+        "t4l1-s5",
+        "t4l1-s6",
+        "t4l1-s7",
+        "t4l1-s8",
+        "t4l1-s9",
+        "t4l1-s10",
+        "t4l1-s11",
+        "t4l1-s12",
+        "t4l1-s13",
+        "t4l1-s14",
+        "t4l1-d1-1",
+        "t4l1-d1-2",
+        "t4l1-d1-3",
+        "t4l1-d1-4",
+        "t4l1-d1-5",
+        "t4l1-d1-6",
+        "t4l1-d1-7",
+        "t4l1-d1-8",
+        "t4l1-d2-1",
+        "t4l1-d2-2",
+        "t4l1-d2-3",
+        "t4l1-d2-4",
+        "t4l1-d2-5",
+        "t4l1-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,728 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t6-l3",
+  "topicId": "pre-intermediario-t6",
+  "title": "Já fez? Ainda não",
+  "summary": "Just, already e yet com o present perfect, a posição de cada um, o choque com tempo definido e as tarefas de casa.",
+  "objectives": [
+    "Usar just, already e yet no lugar certo",
+    "Perguntar se alguém já fez algo",
+    "Dizer que ainda não fez",
+    "Falar de tarefas de casa e de correspondência"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-pack",
+      "term": "pack",
+      "meaning": "arrumar a mala, empacotar",
+      "pos": "verbo",
+      "transliteration": "/pæk/",
+      "exampleSentenceIds": [
+        "t6l3-s1"
+      ],
+      "note": "*Pack your bag* = arrumar a mala. *Unpack* = desfazer a mala."
+    },
+    {
+      "id": "v2-do-the-dishes",
+      "term": "do the dishes",
+      "meaning": "lavar a louça",
+      "pos": "expressão",
+      "transliteration": "/ˌduː ðə ˈdɪʃɪz/",
+      "exampleSentenceIds": [
+        "t6l3-s12"
+      ],
+      "note": "Com *do*, não *wash*: *I've done the dishes*."
+    },
+    {
+      "id": "v2-iron",
+      "term": "iron",
+      "meaning": "passar (roupa); ferro de passar",
+      "pos": "verbo / substantivo",
+      "transliteration": "/ˈaɪərn/",
+      "exampleSentenceIds": [
+        "t6l3-s4"
+      ],
+      "note": "O *r* troca de lugar na fala: \"ÁI-ern\"."
+    },
+    {
+      "id": "v2-feed",
+      "term": "feed",
+      "meaning": "dar comida, alimentar",
+      "pos": "verbo",
+      "transliteration": "/fiːd/",
+      "exampleSentenceIds": [
+        "t6l3-s5"
+      ],
+      "note": "Irregular: *feed – fed – fed*. *Feed the fish* = dar comida ao peixe."
+    },
+    {
+      "id": "v2-make-the-bed",
+      "term": "make the bed",
+      "meaning": "arrumar a cama",
+      "pos": "expressão",
+      "transliteration": "/ˌmeɪk ðə ˈbed/",
+      "exampleSentenceIds": [
+        "t6l3-s3"
+      ],
+      "note": "Com *make*: *I've made the bed*."
+    },
+    {
+      "id": "v2-list",
+      "term": "list",
+      "meaning": "lista",
+      "pos": "substantivo",
+      "transliteration": "/lɪst/",
+      "exampleSentenceIds": [
+        "t6l3-s6"
+      ],
+      "note": "*A to-do list* = lista de tarefas. *A shopping list* = lista de compras."
+    },
+    {
+      "id": "v2-reply",
+      "term": "reply",
+      "meaning": "responder (mensagem)",
+      "pos": "verbo",
+      "transliteration": "/rɪˈplaɪ/",
+      "exampleSentenceIds": [
+        "t6l3-s7"
+      ],
+      "note": "*Reply to a message.* Passado e particípio: *replied*."
+    },
+    {
+      "id": "v2-mail",
+      "term": "mail",
+      "meaning": "correio, correspondência",
+      "pos": "substantivo",
+      "transliteration": "/meɪl/",
+      "exampleSentenceIds": [
+        "t6l3-s8"
+      ],
+      "note": "Americano. O britânico diz *post*. *Email* vem de *electronic mail*."
+    },
+    {
+      "id": "v2-package",
+      "term": "package",
+      "meaning": "pacote, encomenda",
+      "pos": "substantivo",
+      "transliteration": "/ˈpækɪdʒ/",
+      "exampleSentenceIds": [
+        "t6l3-s9"
+      ],
+      "note": "Termina em \"-idj\": \"PÉ-kidj\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-just-already-yet",
+      "title": "Just, already e yet",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Três palavras muito usadas com o present perfect:\n\n- **just** = acabou de (há pouquinho): *I've **just** packed my bag.*\n- **already** = já (antes do esperado), na afirmativa: *I've **already** made the bed.*\n- **yet** = já? (na pergunta) e ainda não (na negativa), sempre no **fim** da frase: *Have you done the dishes **yet**?* / *I haven't ironed my shirt **yet**.*\n\n*Just* e *already* ficam **entre** *have* e o particípio."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Palavra",
+            "Onde",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "just",
+              "entre have e o particípio",
+              "I've just eaten."
+            ],
+            [
+              "already",
+              "entre have e o particípio",
+              "I've already made the bed."
+            ],
+            [
+              "yet (pergunta)",
+              "fim da frase",
+              "Have you packed yet?"
+            ],
+            [
+              "yet (negativa)",
+              "fim da frase",
+              "I haven't ironed it yet."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "have / has",
+              "fixed": true
+            },
+            {
+              "text": "just / already",
+              "fixed": true
+            },
+            {
+              "text": "particípio",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l3-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l3-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I already have eaten.* → ✓ *I've already eaten.*\n\n✗ *Have you yet packed?* → ✓ *Have you packed yet?*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-just-tempo",
+      "title": "Just × tempo definido; Did you eat yet?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O present perfect **não** combina com tempo definido (*yesterday*, *last week*, *at ten*). Com tempo definido, use o passado simples:\n\n- *I've just bought a fish.* (agora há pouco)\n- *I bought a fish yesterday.* (ontem)\n\nNo americano falado, você também vai ouvir *Did you eat yet?* e *I already ate.* Entenda, mas na escrita e nas provas prefira o present perfect."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l3-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l3-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I've just arrived yesterday.* → ✓ *I arrived yesterday.* / *I've just arrived.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, os correios (*USPS*) entregam a correspondência de segunda a sábado, e os pacotes costumam ficar na porta ou na portaria do prédio."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l3-s1",
+      "target": "I've just packed my bag.",
+      "translation": "Acabei de arrumar a minha mala.",
+      "highlight": [
+        "I've just packed"
+      ]
+    },
+    {
+      "id": "t6l3-s2",
+      "target": "Have you done the dishes yet?",
+      "translation": "Você já lavou a louça?",
+      "highlight": [
+        "yet"
+      ]
+    },
+    {
+      "id": "t6l3-s3",
+      "target": "I've already made the bed.",
+      "translation": "Eu já arrumei a cama.",
+      "highlight": [
+        "I've already made"
+      ]
+    },
+    {
+      "id": "t6l3-s4",
+      "target": "I haven't ironed my shirt yet.",
+      "translation": "Ainda não passei a minha camisa.",
+      "highlight": [
+        "haven't ironed",
+        "yet"
+      ]
+    },
+    {
+      "id": "t6l3-s5",
+      "target": "Don't forget to feed the fish.",
+      "translation": "Não esqueça de dar comida para o peixe."
+    },
+    {
+      "id": "t6l3-s6",
+      "target": "Here's the list for today.",
+      "translation": "Aqui está a lista de hoje."
+    },
+    {
+      "id": "t6l3-s7",
+      "target": "Has Emma replied to your message yet?",
+      "translation": "A Emma já respondeu a sua mensagem?",
+      "highlight": [
+        "yet"
+      ]
+    },
+    {
+      "id": "t6l3-s8",
+      "target": "The mail arrives at ten in the morning.",
+      "translation": "O correio chega às dez da manhã."
+    },
+    {
+      "id": "t6l3-s9",
+      "target": "There's a package for you from Brazil!",
+      "translation": "Tem um pacote do Brasil para você!"
+    },
+    {
+      "id": "t6l3-s10",
+      "target": "Rafa has just bought a fish for his studio.",
+      "translation": "O Rafa acabou de comprar um peixe para o studio dele.",
+      "highlight": [
+        "has just bought"
+      ]
+    },
+    {
+      "id": "t6l3-s11",
+      "target": "We've already eaten breakfast.",
+      "translation": "Nós já tomamos café da manhã.",
+      "highlight": [
+        "We've already eaten"
+      ]
+    },
+    {
+      "id": "t6l3-s12",
+      "target": "I can't do the dishes now. I'm packing.",
+      "translation": "Não posso lavar a louça agora. Estou arrumando a mala."
+    },
+    {
+      "id": "t6l3-s13",
+      "target": "Can you iron my dress, please?",
+      "translation": "Você pode passar o meu vestido, por favor?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l3-d1",
+      "title": "A lista antes da viagem",
+      "context": "Sábado, 8 de maio. A Bia e a Helena vão passar o fim de semana numa cidadezinha em Michigan. A Helena fez uma lista.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "helena",
+          "name": "Helena",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l3-d1-1",
+          "target": "Here's the list for today. Have you packed your bag yet?",
+          "translation": "Aqui está a lista de hoje. Você já arrumou a sua mala?",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l3-d1-2",
+          "target": "Yes. I've just packed my bag.",
+          "translation": "Já. Acabei de arrumar a mala.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l3-d1-3",
+          "target": "Good. Have you done the dishes yet?",
+          "translation": "Ótimo. Você já lavou a louça?",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l3-d1-4",
+          "target": "Yes, I've already done the dishes. And I've already made the bed.",
+          "translation": "Já, já lavei a louça. E já arrumei a cama.",
+          "note": "*Already* fica **entre** *have* e o particípio: *I've already done*. ✗ *I already have done*.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l3-d1-5",
+          "target": "Wow! And your shirt?",
+          "translation": "Nossa! E a sua camisa?",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l3-d1-6",
+          "target": "I haven't ironed my shirt yet. Can you iron it, please?",
+          "translation": "Ainda não passei a camisa. Você pode passar, por favor?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l3-d1-7",
+          "target": "Of course. Oh, and the mail is here. There's a package for you from Brazil!",
+          "translation": "Claro. Ah, e o correio chegou. Tem um pacote do Brasil para você!",
+          "speaker": "helena"
+        },
+        {
+          "id": "t6l3-d1-8",
+          "target": "It's from my grandmother! It's a late birthday present!",
+          "translation": "É da minha avó! É um presente de aniversário atrasado!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t6l3-d2",
+      "title": "O peixe do Rafa",
+      "context": "Antes de sair, a Bia liga para o Rafa.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l3-d2-1",
+          "target": "Rafa, have you eaten breakfast yet?",
+          "translation": "Rafa, você já tomou café da manhã?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l3-d2-2",
+          "target": "Yes, I've just eaten. And look! I've just bought a fish for my studio!",
+          "translation": "Já, acabei de comer. E olha só! Acabei de comprar um peixe para o meu studio!",
+          "note": "O Rafa quase disse *I've just bought it yesterday* (✗). Com tempo definido (*yesterday*), use o passado simples: *I bought it yesterday*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l3-d2-3",
+          "target": "A fish? Don't forget to feed the fish!",
+          "translation": "Um peixe? Não esquece de dar comida para o peixe!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l3-d2-4",
+          "target": "He has already eaten two times today!",
+          "translation": "Ele já comeu duas vezes hoje!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l3-d2-5",
+          "target": "Two times? That's too much food for a small fish!",
+          "translation": "Duas vezes? É comida demais para um peixinho!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete: \"Acabei de arrumar a mala.\"",
+      "question": "I've ___ packed my bag.",
+      "options": [
+        "just",
+        "yet",
+        "ever"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Acabou de: **just**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "Have you done the dishes ___?",
+      "options": [
+        "yet",
+        "already",
+        "just"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Pergunta, no fim: **yet**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a negativa: \"Ainda não passei a camisa.\"",
+      "text": "I haven't ironed my shirt [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "yet"
+          ]
+        }
+      ],
+      "explanation": "Negativa, no fim: **yet**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I've already made the bed.",
+        "I already have made the bed.",
+        "I've made already the bed."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Already* entre *have* e o particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "Rafa has ___ bought a fish for his studio.",
+      "options": [
+        "just",
+        "yet",
+        "ago"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Has just bought* = acabou de comprar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Com *yesterday*, qual frase está certa?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I bought a fish yesterday.",
+        "I've just bought a fish yesterday.",
+        "I've bought a fish yesterday."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Tempo definido: passado simples.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "We've already ___ breakfast.",
+      "options": [
+        "eaten",
+        "ate",
+        "eat"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Particípio: **eaten**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"lavar a louça\"?",
+      "question": "Have you ___ yet?",
+      "options": [
+        "done the dishes",
+        "made the dishes",
+        "washed the bed"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Do the dishes*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"arrumar a cama\".",
+      "question": "I've already ___ the bed.",
+      "options": [
+        "made",
+        "done",
+        "packed"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Make the bed*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Ainda não passei a minha camisa.\"",
+      "sentenceId": "t6l3-s4",
+      "distractors": [
+        "already"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t6l3-s9",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Tem um pacote do Brasil para você!",
+        "Eu mandei um pacote para o Brasil!",
+        "O correio do Brasil chegou!"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l3-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I've just packed my bag.",
+        "I have just packed my bag."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l3-s1",
+        "t6l3-s2",
+        "t6l3-s3",
+        "t6l3-s4",
+        "t6l3-s5",
+        "t6l3-s6",
+        "t6l3-s7",
+        "t6l3-s8",
+        "t6l3-s9",
+        "t6l3-s10",
+        "t6l3-s11",
+        "t6l3-s12",
+        "t6l3-s13",
+        "t6l3-d1-1",
+        "t6l3-d1-2",
+        "t6l3-d1-3",
+        "t6l3-d1-4",
+        "t6l3-d1-5",
+        "t6l3-d1-6",
+        "t6l3-d1-7",
+        "t6l3-d1-8",
+        "t6l3-d2-1",
+        "t6l3-d2-2",
+        "t6l3-d2-3",
+        "t6l3-d2-4",
+        "t6l3-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

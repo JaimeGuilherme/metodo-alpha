@@ -1,0 +1,25 @@
+{
+  "_nota": "Trechos do manifesto en-pt exigidos pelo Nível Básico A1. Conferir com o manifesto atual do repositório na integração e manter o que já existir igual.",
+  "targetLanguage": "en-US",
+  "instructionLanguage": "pt-BR",
+  "proficiency": { "name": "CEFR", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+  "script": {
+    "tokenization": "whitespace",
+    "fontFamilies": ["Inter"],
+    "answer": { "caseSensitive": false, "ignorePunctuation": true }
+  },
+  "assessment": {
+    "furigana": "hidden",
+    "skillMix": { "grammar": 3, "vocabulary": 3, "listening": 3, "reading": 1, "phonetic": 1, "writing": 1 },
+    "vocabularyQuestions": ["meaning", "reverse", "listening"]
+  },
+  "anki": {
+    "rootDeck": "Ingles",
+    "decks": [
+      { "key": "frases", "name": "Frases", "description": "Frases completas do banco e falas de diálogo com 3 palavras ou mais" },
+      { "key": "vocabulario", "name": "Vocabulario", "description": "Palavras, expressões fixas e phrasal verbs, com IPA e nota de uso" }
+    ],
+    "routing": { "sentence": "frases", "word": "vocabulario" }
+  },
+  "pedagogy": { "maxNewPerLesson": { "vocabulary": 12, "grammarPoints": 3 }, "maxNewItemsPerDay": 20 }
+}

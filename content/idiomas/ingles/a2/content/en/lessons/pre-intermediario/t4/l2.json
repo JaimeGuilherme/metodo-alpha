@@ -1,0 +1,806 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t4-l2",
+  "topicId": "pre-intermediario-t4",
+  "title": "Mais confortável, melhor",
+  "summary": "Comparativo dos adjetivos longos com more e less, os irregulares better, worse e farther, e como dar opinião com In my opinion e I agree.",
+  "objectives": [
+    "Comparar com adjetivos longos (more/less)",
+    "Usar better, worse e farther",
+    "Dar opinião e concordar ou discordar",
+    "Evitar more better e I'm agree"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-comfortable",
+      "term": "comfortable",
+      "meaning": "confortável",
+      "pos": "adjetivo",
+      "transliteration": "/ˈkʌmftərbəl/",
+      "exampleSentenceIds": [
+        "t4l2-s1"
+      ],
+      "note": "Na fala, 3 sílabas: \"CÂMF-ter-bou\" (o *or* do meio some). Comparativo: *more comfortable*."
+    },
+    {
+      "id": "v2-important",
+      "term": "important",
+      "meaning": "importante",
+      "pos": "adjetivo",
+      "transliteration": "/ɪmˈpɔːrtənt/",
+      "exampleSentenceIds": [
+        "t4l2-s3"
+      ],
+      "note": "Acento na 2ª sílaba: \"im-PÓR-tant\"."
+    },
+    {
+      "id": "v2-popular",
+      "term": "popular",
+      "meaning": "popular, que faz sucesso",
+      "pos": "adjetivo",
+      "transliteration": "/ˈpɑːpjələr/",
+      "exampleSentenceIds": [
+        "t4l2-s11"
+      ],
+      "note": "*Popular with young people* = popular entre os jovens."
+    },
+    {
+      "id": "v2-useful",
+      "term": "useful",
+      "meaning": "útil",
+      "pos": "adjetivo",
+      "transliteration": "/ˈjuːsfəl/",
+      "exampleSentenceIds": [
+        "t4l2-s10"
+      ],
+      "note": "De *use* + *-ful*. O contrário é *useless* (inútil)."
+    },
+    {
+      "id": "v2-exciting",
+      "term": "exciting",
+      "meaning": "emocionante, empolgante",
+      "pos": "adjetivo",
+      "transliteration": "/ɪkˈsaɪtɪŋ/",
+      "exampleSentenceIds": [
+        "t4l2-s14"
+      ],
+      "note": "Não é \"excitante\" no sentido do português! *An exciting game* = um jogo emocionante."
+    },
+    {
+      "id": "v2-ugly",
+      "term": "ugly",
+      "meaning": "feio",
+      "pos": "adjetivo",
+      "transliteration": "/ˈʌɡli/",
+      "exampleSentenceIds": [
+        "t4l2-s13"
+      ],
+      "note": "Contrário: *beautiful*, *nice*. Comparativo: *uglier*."
+    },
+    {
+      "id": "v2-perfect",
+      "term": "perfect",
+      "meaning": "perfeito",
+      "pos": "adjetivo",
+      "transliteration": "/ˈpɝːfɪkt/",
+      "exampleSentenceIds": [
+        "t4l2-s13"
+      ],
+      "note": "Já é o máximo: não tem comparativo na fala do dia a dia."
+    },
+    {
+      "id": "v2-healthy",
+      "term": "healthy",
+      "meaning": "saudável",
+      "pos": "adjetivo",
+      "transliteration": "/ˈhelθi/",
+      "exampleSentenceIds": [
+        "t4l2-s12"
+      ],
+      "note": "De *health* (saúde). Comparativo: *healthier*."
+    },
+    {
+      "id": "v2-opinion",
+      "term": "opinion",
+      "meaning": "opinião",
+      "pos": "substantivo",
+      "transliteration": "/əˈpɪnjən/",
+      "exampleSentenceIds": [
+        "t4l2-s3"
+      ],
+      "note": "*In my opinion* = na minha opinião (com *in*, não *on*)."
+    },
+    {
+      "id": "v2-agree",
+      "term": "agree",
+      "meaning": "concordar",
+      "pos": "verbo",
+      "transliteration": "/əˈɡriː/",
+      "exampleSentenceIds": [
+        "t4l2-s8"
+      ],
+      "note": "*I agree with you.* Negativa: *I don't agree*. Nunca *I'm agree*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-more-less",
+      "title": "Adjetivo longo: more comfortable, less expensive",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Adjetivos **longos** (2 sílabas sem *-y*, ou 3 ou mais) não ganham *-er*. Use **more** (mais) ou **less** (menos) antes:\n\n- *comfortable → more comfortable*;\n- *expensive → more expensive* / *less expensive*;\n- *important → more important*.\n\nAdjetivos de 2 sílabas com *-y* seguem a regra curta: *noisy → noisier*, *healthy → healthier*, *ugly → uglier*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Adjetivo",
+            "Mais",
+            "Menos"
+          ],
+          "rows": [
+            [
+              "expensive",
+              "more expensive",
+              "less expensive"
+            ],
+            [
+              "comfortable",
+              "more comfortable",
+              "less comfortable"
+            ],
+            [
+              "healthy",
+              "healthier",
+              "less healthy"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Comparação",
+          "slots": [
+            {
+              "text": "A",
+              "fixed": false
+            },
+            {
+              "text": "is",
+              "fixed": true
+            },
+            {
+              "text": "more / less",
+              "fixed": true
+            },
+            {
+              "text": "adjetivo longo",
+              "fixed": false
+            },
+            {
+              "text": "than",
+              "fixed": true
+            },
+            {
+              "text": "B",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *expensiver* → ✓ *more expensive*\n\n✗ *more noisy* → ✓ *noisier*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-better-worse",
+      "title": "Os irregulares: better, worse, farther",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Três comparativos não seguem regra nenhuma:\n\n- **good → better** (melhor);\n- **bad → worse** (pior);\n- **far → farther** (mais longe). Também existe **further**, mais comum no sentido de \"adicional\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Adjetivo",
+            "Comparativo"
+          ],
+          "rows": [
+            [
+              "good",
+              "better"
+            ],
+            [
+              "bad",
+              "worse"
+            ],
+            [
+              "far",
+              "farther / further"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *more better*, ✗ *more good*, ✗ *gooder* → ✓ *better*\n\n✗ *more bad* → ✓ *worse*"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-agree",
+      "title": "Dar opinião: In my opinion, I agree",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dar e discutir opiniões:\n\n- **In my opinion, …** = na minha opinião;\n- **I agree (with you).** = concordo (com você);\n- **I don't agree.** = não concordo.\n\n*Agree* é **verbo**, como *like*: não leva *am*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I'm agree.* → ✓ *I agree.*\n\n✗ *I'm not agree.* → ✓ *I don't agree.*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "*Comfortable* tem 4 letras a mais do que se ouve: o americano fala \"CÂMF-ter-bou\", em 3 sílabas."
+        }
+      ],
+      "practice": [
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l2-s1",
+      "target": "This sofa is more comfortable than my bed.",
+      "translation": "Este sofá é mais confortável que a minha cama.",
+      "highlight": [
+        "more comfortable than"
+      ]
+    },
+    {
+      "id": "t4l2-s2",
+      "target": "The apartment in Lincoln Park is more expensive, but it's more comfortable.",
+      "translation": "O apartamento em Lincoln Park é mais caro, mas é mais confortável.",
+      "highlight": [
+        "more expensive",
+        "more comfortable"
+      ]
+    },
+    {
+      "id": "t4l2-s3",
+      "target": "In my opinion, a safe area is more important than a big kitchen.",
+      "translation": "Na minha opinião, uma região segura é mais importante que uma cozinha grande.",
+      "highlight": [
+        "In my opinion",
+        "more important than"
+      ]
+    },
+    {
+      "id": "t4l2-s4",
+      "target": "Pilsen is less expensive than Lincoln Park.",
+      "translation": "Pilsen é menos caro que Lincoln Park.",
+      "highlight": [
+        "less expensive"
+      ]
+    },
+    {
+      "id": "t4l2-s5",
+      "target": "Is the train better than the bus?",
+      "translation": "O trem é melhor que o ônibus?",
+      "highlight": [
+        "better than"
+      ]
+    },
+    {
+      "id": "t4l2-s6",
+      "target": "The weather today is worse than yesterday.",
+      "translation": "O tempo hoje está pior que ontem.",
+      "highlight": [
+        "worse than"
+      ]
+    },
+    {
+      "id": "t4l2-s7",
+      "target": "Uptown is farther from downtown.",
+      "translation": "Uptown fica mais longe do centro.",
+      "highlight": [
+        "farther"
+      ]
+    },
+    {
+      "id": "t4l2-s8",
+      "target": "I agree with you.",
+      "translation": "Eu concordo com você.",
+      "highlight": [
+        "agree"
+      ]
+    },
+    {
+      "id": "t4l2-s9",
+      "target": "I don't agree. Uptown is noisier.",
+      "translation": "Eu não concordo. Uptown é mais barulhento.",
+      "highlight": [
+        "don't agree"
+      ]
+    },
+    {
+      "id": "t4l2-s10",
+      "target": "This map is very useful.",
+      "translation": "Este mapa é muito útil."
+    },
+    {
+      "id": "t4l2-s11",
+      "target": "Lincoln Park is very popular with young people.",
+      "translation": "Lincoln Park é muito popular entre os jovens."
+    },
+    {
+      "id": "t4l2-s12",
+      "target": "Sam's food is healthy and cheap.",
+      "translation": "A comida do Sam é saudável e barata."
+    },
+    {
+      "id": "t4l2-s13",
+      "target": "The kitchen is ugly, but the price is perfect!",
+      "translation": "A cozinha é feia, mas o preço é perfeito!"
+    },
+    {
+      "id": "t4l2-s14",
+      "target": "Basketball is more exciting than baseball.",
+      "translation": "O basquete é mais emocionante que o beisebol.",
+      "highlight": [
+        "more exciting"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l2-d1",
+      "title": "Visitando um apartamento",
+      "context": "Domingo, 14 de março. A Emma vai com o Rafa ver um apartamento em Lincoln Park.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l2-d1-1",
+          "target": "Wow, this living room is bright! And the sofa is very comfortable.",
+          "translation": "Nossa, esta sala é clara! E o sofá é muito confortável.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l2-d1-2",
+          "target": "Yes, it's more comfortable than Bia's sofa!",
+          "translation": "É, é mais confortável que o sofá da Bia!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l2-d1-3",
+          "target": "But it's more expensive than the apartment in Uptown.",
+          "translation": "Mas é mais caro que o apartamento de Uptown.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l2-d1-4",
+          "target": "Yes. But Uptown is farther from my work.",
+          "translation": "É. Mas Uptown fica mais longe do meu trabalho.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l2-d1-5",
+          "target": "In my opinion, a safe area is more important than a big kitchen.",
+          "translation": "Na minha opinião, uma região segura é mais importante que uma cozinha grande.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l2-d1-6",
+          "target": "I agree with you.",
+          "translation": "Eu concordo com você.",
+          "note": "O Rafa quase disse *I'm agree* (✗). Em inglês, *agree* é verbo: *I agree*, *I don't agree*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l2-d1-7",
+          "target": "And Pilsen? It's less expensive.",
+          "translation": "E Pilsen? É menos caro.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l2-d1-8",
+          "target": "Yes. Pilsen is better for me, I think.",
+          "translation": "É. Acho que Pilsen é melhor para mim.",
+          "note": "O Rafa quase disse *more better* (✗). *Better* já é o comparativo de *good*: nunca use *more* junto.",
+          "speaker": "rafa"
+        }
+      ]
+    },
+    {
+      "id": "t4l2-d2",
+      "title": "Opiniões no escritório",
+      "context": "Segunda-feira, no escritório. O Tom e a Bia falam de esporte e de transporte.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l2-d2-1",
+          "target": "Bia, in my opinion, basketball is more exciting than baseball.",
+          "translation": "Bia, na minha opinião, o basquete é mais emocionante que o beisebol.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t4l2-d2-2",
+          "target": "I don't agree. Baseball is more popular in Chicago!",
+          "translation": "Não concordo. O beisebol é mais popular em Chicago!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d2-3",
+          "target": "OK, OK. And the train? Is the train better than the bus?",
+          "translation": "Tá, tá. E o trem? O trem é melhor que o ônibus?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t4l2-d2-4",
+          "target": "Yes. It's faster. But in winter, the bus is worse!",
+          "translation": "É. É mais rápido. Mas no inverno o ônibus é pior!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d2-5",
+          "target": "I agree. This map is very useful for the trains.",
+          "translation": "Concordo. Este mapa é muito útil para os trens.",
+          "speaker": "tom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com o comparativo.",
+      "question": "This sofa is ___ than my bed.",
+      "options": [
+        "more comfortable",
+        "comfortabler",
+        "more comfortabler"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Adjetivo longo: **more** + adjetivo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete: \"menos caro\".",
+      "question": "Pilsen is ___ expensive than Lincoln Park.",
+      "options": [
+        "less",
+        "more",
+        "much"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Less* + adjetivo = menos.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual comparativo está certo para *healthy*?",
+      "question": "Sam's food is ___ than fast food.",
+      "options": [
+        "healthier",
+        "more healthy",
+        "more healthier"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "2 sílabas com *-y*: **-ier**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Escreva o comparativo de *good*.",
+      "text": "Is the train [[1]] than the bus?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "better"
+          ]
+        }
+      ],
+      "explanation": "*Good → better*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Escreva o comparativo de *bad*.",
+      "text": "The weather today is [[1]] than yesterday.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "worse"
+          ]
+        }
+      ],
+      "explanation": "*Bad → worse*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Pilsen is better for me.",
+        "Pilsen is more better for me.",
+        "Pilsen is more good for me."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Better* já é comparativo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Concorde com a Emma.",
+      "question": "A safe area is more important. ___",
+      "options": [
+        "I agree with you.",
+        "I'm agree with you.",
+        "I agree to you."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Agree* é verbo: *I agree with you*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Na minha opinião…\"",
+      "question": "___ my opinion, basketball is more exciting.",
+      "options": [
+        "In",
+        "On",
+        "For"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*In my opinion*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *exciting*?",
+      "question": "Basketball is more exciting than baseball.",
+      "options": [
+        "emocionante",
+        "excitante",
+        "cansativo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Exciting* = emocionante, empolgante.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Este mapa é muito útil.\"",
+      "sentenceId": "t4l2-s10",
+      "distractors": [
+        "more"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l2-s2",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "The apartment in Lincoln Park is more expensive, but it's more comfortable.",
+        "The apartment in Lincoln Park is less expensive, but it's more comfortable.",
+        "The apartment in Lincoln Park is more expensive, but it's less comfortable."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l2-s8",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I agree with you."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l2-s1",
+        "t4l2-s2",
+        "t4l2-s3",
+        "t4l2-s4",
+        "t4l2-s5",
+        "t4l2-s6",
+        "t4l2-s7",
+        "t4l2-s8",
+        "t4l2-s9",
+        "t4l2-s10",
+        "t4l2-s11",
+        "t4l2-s12",
+        "t4l2-s13",
+        "t4l2-s14",
+        "t4l2-d1-1",
+        "t4l2-d1-2",
+        "t4l2-d1-3",
+        "t4l2-d1-4",
+        "t4l2-d1-7",
+        "t4l2-d1-8",
+        "t4l2-d2-1",
+        "t4l2-d2-2",
+        "t4l2-d2-3",
+        "t4l2-d2-4",
+        "t4l2-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

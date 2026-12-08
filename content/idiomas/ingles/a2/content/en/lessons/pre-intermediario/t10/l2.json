@@ -1,0 +1,692 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t10-l2",
+  "topicId": "pre-intermediario-t10",
+  "title": "Se nevar…",
+  "summary": "Zero e 1º condicional (If it snows, we'll…), when/before/after/until com presente para o futuro e before/after + -ing, no planejamento da festa surpresa do Rafa.",
+  "objectives": [
+    "Usar o 1º condicional",
+    "Usar o zero condicional para rotinas",
+    "Usar o presente depois de when, before, after e until",
+    "Usar before e after com -ing"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-celebrate",
+      "term": "celebrate",
+      "meaning": "comemorar, celebrar",
+      "pos": "verbo",
+      "transliteration": "/ˈseləbreɪt/",
+      "exampleSentenceIds": [
+        "t10l2-s11"
+      ],
+      "note": "Regular. O substantivo é *celebration* (comemoração)."
+    },
+    {
+      "id": "v2-snowman",
+      "term": "snowman",
+      "meaning": "boneco de neve",
+      "pos": "substantivo",
+      "transliteration": "/ˈsnoʊmæn/",
+      "exampleSentenceIds": [
+        "t10l2-s1"
+      ],
+      "note": "*Snow* + *man*. Plural: *snowmen*. *Make / build a snowman.*"
+    },
+    {
+      "id": "v2-balloon",
+      "term": "balloon",
+      "meaning": "bexiga, balão",
+      "pos": "substantivo",
+      "transliteration": "/bəˈluːn/",
+      "exampleSentenceIds": [
+        "t10l2-s10"
+      ],
+      "note": "Acento no fim: \"ba-LÚN\". Dois *l* e dois *o*."
+    },
+    {
+      "id": "v2-decoration",
+      "term": "decoration",
+      "meaning": "decoração, enfeite",
+      "pos": "substantivo",
+      "transliteration": "/ˌdekəˈreɪʃən/",
+      "exampleSentenceIds": [
+        "t10l2-s10"
+      ],
+      "note": "*Christmas decorations* = enfeites de Natal."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-condicional",
+      "title": "If it snows…: zero e 1º condicional",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Zero condicional** (sempre verdade, rotina): **if** + presente, presente.\n\n- *If you don't wear a hat, your ears hurt.*\n- *When it snows, Lily makes a snowman.*\n\n**1º condicional** (uma possibilidade no futuro): **if** + presente, **will** + verbo.\n\n- *If it snows, we'll make a snowman.*\n- *If he finds out, it won't be a surprise.*"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "if…",
+            "resultado"
+          ],
+          "rows": [
+            [
+              "zero (sempre)",
+              "If you don't wear a hat,",
+              "your ears hurt."
+            ],
+            [
+              "1º (futuro possível)",
+              "If it snows on Saturday,",
+              "we'll make a snowman."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "1º condicional",
+          "slots": [
+            {
+              "text": "If",
+              "fixed": true
+            },
+            {
+              "text": "sujeito> + <presente",
+              "fixed": false
+            },
+            {
+              "text": ",",
+              "fixed": true
+            },
+            {
+              "text": "sujeito> + will / won't + <verbo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *If it will snow, we'll stay inside.* → ✓ *If it snows, we'll stay inside.*\n\nO *will* fica só no resultado, nunca depois de *if*."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-when-before-until",
+      "title": "When, before, after, until + presente",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Depois de **when, before, after** e **until**, o verbo fica no **presente**, mesmo com sentido de futuro:\n\n- *When Rafa **arrives**, we'll turn off the lights.*\n- *I'll buy the balloons when I **finish** work.*\n- *I won't tell him **until** Sunday.*\n\nDepois de **before** e **after**, você também pode usar **-ing**: *Before **going** out, put on your boots.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t10l2-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *When I will arrive, I'll call you.* → ✓ *When I arrive, I'll call you.*\n\n✗ *before to leave* → ✓ *before leaving*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em dezembro, os americanos celebram o **Natal** (25/12) e muitas famílias judias celebram o **Hanukkah**, a festa das luzes, com oito noites de velas. É comum desejar *Happy Holidays!* para incluir todo mundo. No **Ano-Novo**, Chicago tem fogos no Navy Pier."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t10l2-s1",
+      "target": "If it snows, we'll make a snowman.",
+      "translation": "Se nevar, a gente vai fazer um boneco de neve.",
+      "highlight": [
+        "If it snows",
+        "we'll make"
+      ]
+    },
+    {
+      "id": "t10l2-s2",
+      "target": "If he finds out, it won't be a surprise.",
+      "translation": "Se ele descobrir, não vai ser surpresa.",
+      "highlight": [
+        "If he finds out",
+        "won't be"
+      ]
+    },
+    {
+      "id": "t10l2-s3",
+      "target": "When Rafa arrives, we'll turn off the lights.",
+      "translation": "Quando o Rafa chegar, a gente apaga as luzes.",
+      "highlight": [
+        "When Rafa arrives"
+      ]
+    },
+    {
+      "id": "t10l2-s4",
+      "target": "I'll buy the balloons when I finish work.",
+      "translation": "Vou comprar as bexigas quando eu sair do trabalho.",
+      "highlight": [
+        "when I finish"
+      ]
+    },
+    {
+      "id": "t10l2-s5",
+      "target": "If you don't wear a hat, your ears hurt.",
+      "translation": "Se você não usa gorro, as orelhas doem.",
+      "highlight": [
+        "If you don't wear"
+      ]
+    },
+    {
+      "id": "t10l2-s6",
+      "target": "When it snows, Lily makes a snowman.",
+      "translation": "Quando neva, a Lily faz um boneco de neve."
+    },
+    {
+      "id": "t10l2-s7",
+      "target": "Before going out, put on your boots.",
+      "translation": "Antes de sair, calce as botas.",
+      "highlight": [
+        "Before going out"
+      ]
+    },
+    {
+      "id": "t10l2-s8",
+      "target": "After making the snowman, we'll celebrate with hot tea.",
+      "translation": "Depois de fazer o boneco de neve, a gente comemora com chá quente.",
+      "highlight": [
+        "After making"
+      ]
+    },
+    {
+      "id": "t10l2-s9",
+      "target": "I won't tell him until Sunday.",
+      "translation": "Não vou contar para ele até domingo.",
+      "highlight": [
+        "until"
+      ]
+    },
+    {
+      "id": "t10l2-s10",
+      "target": "We need balloons and decorations.",
+      "translation": "Precisamos de bexigas e decoração."
+    },
+    {
+      "id": "t10l2-s11",
+      "target": "How do you celebrate Christmas in Brazil?",
+      "translation": "Como vocês comemoram o Natal no Brasil?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t10l2-d1",
+      "title": "A festa surpresa",
+      "context": "Quarta-feira, 8 de dezembro. O aniversário de 29 anos do Rafa é no domingo, e a Bia tem um plano.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t10l2-d1-1",
+          "target": "Rafa's birthday is on Sunday. Why don't we have a surprise party?",
+          "translation": "O aniversário do Rafa é no domingo. Por que a gente não faz uma festa surpresa?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t10l2-d1-2",
+          "target": "Great idea! Where?",
+          "translation": "Ótima ideia! Onde?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t10l2-d1-3",
+          "target": "At my place. If it snows, we'll stay inside and play games.",
+          "translation": "Na minha casa. Se nevar, a gente fica dentro de casa e joga uns jogos.",
+          "note": "Depois de *if*, o verbo fica no **presente**, mesmo falando do futuro: *If it snows…* ✗ *If it will snow…*",
+          "speaker": "bia"
+        },
+        {
+          "id": "t10l2-d1-4",
+          "target": "We need balloons and decorations.",
+          "translation": "Precisamos de bexigas e decoração.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t10l2-d1-5",
+          "target": "I'll buy them when I finish work tomorrow.",
+          "translation": "Vou comprar quando eu sair do trabalho amanhã.",
+          "note": "Com *when*, *before*, *after* e *until*, também presente: *when I finish*. ✗ *when I will finish*.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t10l2-d1-6",
+          "target": "And what's the plan? What will we do when Rafa arrives?",
+          "translation": "E qual é o plano? O que a gente vai fazer quando o Rafa chegar?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t10l2-d1-7",
+          "target": "When Rafa arrives, we'll turn off the lights. Then we'll shout \"Surprise!\"",
+          "translation": "Quando o Rafa chegar, a gente apaga as luzes. Aí a gente grita \"Surpresa!\"",
+          "speaker": "bia"
+        },
+        {
+          "id": "t10l2-d1-8",
+          "target": "But don't tell Sam! If he finds out, he'll tell Rafa.",
+          "translation": "Mas não conta para o Sam! Se ele descobrir, vai contar para o Rafa.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t10l2-d1-9",
+          "target": "Sam knows already. He's bringing the cake!",
+          "translation": "O Sam já sabe. É ele que vai trazer o bolo!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t10l2-d2",
+      "title": "Se nevar no sábado…",
+      "context": "Quinta-feira, 9 de dezembro. Está nevando de novo, e a Linda encontra a Bia na entrada do prédio.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t10l2-d2-1",
+          "target": "Bia, it's snowing again! Before going out, put on your boots.",
+          "translation": "Bia, está nevando de novo! Antes de sair, calce as botas.",
+          "note": "Depois de *before* e *after*, o verbo vai para **-ing**: *before going out*. ✗ *before to go out*.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t10l2-d2-2",
+          "target": "It's OK, I always wear boots when it snows.",
+          "translation": "Pode deixar, eu sempre uso bota quando neva.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t10l2-d2-3",
+          "target": "Good. And wear a hat. If you don't wear a hat in December, your ears hurt!",
+          "translation": "Ótimo. E usa gorro. Se você não usa gorro em dezembro, as orelhas doem!",
+          "speaker": "linda"
+        },
+        {
+          "id": "t10l2-d2-4",
+          "target": "I know! What are you doing this weekend?",
+          "translation": "Eu sei! O que você vai fazer neste fim de semana?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t10l2-d2-5",
+          "target": "Leo and Mia are coming. If it snows on Saturday, we'll make a snowman.",
+          "translation": "O Leo e a Mia vêm. Se nevar no sábado, a gente vai fazer um boneco de neve.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t10l2-d2-6",
+          "target": "A snowman! Can I help?",
+          "translation": "Um boneco de neve! Posso ajudar?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t10l2-d2-7",
+          "target": "Of course. After making the snowman, we'll celebrate with hot tea!",
+          "translation": "Claro. Depois de fazer o boneco, a gente comemora com chá quente!",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "If it ___ on Saturday, we'll make a snowman.",
+      "options": [
+        "snows",
+        "will snow",
+        "snowed"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Depois de *if*: presente.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "If he finds out, it ___ a surprise.",
+      "options": [
+        "won't be",
+        "isn't being",
+        "doesn't be"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Resultado no futuro: *won't* + verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "If it snows, we'll stay inside.",
+        "If it will snow, we'll stay inside.",
+        "If it snows, we stay inside tomorrow."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*If* + presente, *will* no resultado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o zero condicional.",
+      "question": "If you don't wear a hat, your ears ___.",
+      "options": [
+        "hurt",
+        "will hurting",
+        "hurting"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Zero condicional: presente nos dois lados.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "When Rafa ___, we'll turn off the lights.",
+      "options": [
+        "arrives",
+        "will arrive",
+        "arrive"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Depois de *when*: presente.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com a forma certa de *go*.",
+      "text": "Before [[1]] out, put on your boots.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "going"
+          ]
+        }
+      ],
+      "explanation": "*Before* + **-ing**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "I won't tell him ___ Sunday.",
+      "options": [
+        "until",
+        "if",
+        "when"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Until* = até.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é *a snowman*?",
+      "question": "If it snows, we'll make a snowman.",
+      "options": [
+        "um boneco de neve",
+        "um homem com frio",
+        "uma bola de neve"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Snowman* = boneco de neve.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *celebrate*?",
+      "question": "How do you celebrate Christmas in Brazil?",
+      "options": [
+        "comemorar",
+        "decorar",
+        "convidar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Celebrate* = comemorar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Se nevar, a gente vai fazer um boneco de neve.\"",
+      "sentenceId": "t10l2-s1",
+      "distractors": [
+        "will"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t10l2-s3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "When Rafa arrives, we'll turn off the lights.",
+        "When Rafa will arrive, we'll turn off the lights.",
+        "When Rafa arrives, we turn off the lights."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t10l2-s9",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I won't tell him until Sunday."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t10l2-s1",
+        "t10l2-s2",
+        "t10l2-s3",
+        "t10l2-s4",
+        "t10l2-s5",
+        "t10l2-s6",
+        "t10l2-s7",
+        "t10l2-s8",
+        "t10l2-s9",
+        "t10l2-s10",
+        "t10l2-s11",
+        "t10l2-d1-1",
+        "t10l2-d1-2",
+        "t10l2-d1-3",
+        "t10l2-d1-5",
+        "t10l2-d1-6",
+        "t10l2-d1-7",
+        "t10l2-d1-8",
+        "t10l2-d1-9",
+        "t10l2-d2-1",
+        "t10l2-d2-2",
+        "t10l2-d2-3",
+        "t10l2-d2-4",
+        "t10l2-d2-5",
+        "t10l2-d2-6",
+        "t10l2-d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

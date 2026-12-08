@@ -1,0 +1,758 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t5-l1",
+  "topicId": "pre-intermediario-t5",
+  "title": "Cozinhando com o Sam",
+  "summary": "A lot of e lots of para muito; a few (contável) e a little (incontável) para pouco; some em ofertas e pedidos; vocabulário de cozinha.",
+  "objectives": [
+    "Falar de quantidade com a lot of e lots of",
+    "Escolher entre a few e a little",
+    "Oferecer e pedir com some",
+    "Seguir uma receita simples"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-recipe",
+      "term": "recipe",
+      "meaning": "receita (de cozinha)",
+      "pos": "substantivo",
+      "transliteration": "/ˈresəpi/",
+      "exampleSentenceIds": [
+        "t5l1-s9"
+      ],
+      "note": "Três sílabas: \"RÉ-ci-pi\". A receita médica é *prescription*."
+    },
+    {
+      "id": "v2-butter",
+      "term": "butter",
+      "meaning": "manteiga",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/ˈbʌtər/",
+      "exampleSentenceIds": [
+        "t5l1-s8"
+      ],
+      "note": "No americano, o *tt* soa quase como um *r* do português: \"BÂ-rer\"."
+    },
+    {
+      "id": "v2-oil",
+      "term": "oil",
+      "meaning": "óleo; azeite",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/ɔɪl/",
+      "exampleSentenceIds": [
+        "t5l1-s4"
+      ],
+      "note": "Azeite de oliva é *olive oil*."
+    },
+    {
+      "id": "v2-salt",
+      "term": "salt",
+      "meaning": "sal",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/sɔːlt/",
+      "exampleSentenceIds": [
+        "t5l1-s5"
+      ],
+      "note": "*A little salt* = um pouco de sal."
+    },
+    {
+      "id": "v2-pepper",
+      "term": "pepper",
+      "meaning": "pimenta-do-reino; pimentão",
+      "pos": "substantivo",
+      "transliteration": "/ˈpepər/",
+      "exampleSentenceIds": [
+        "t5l1-s5"
+      ],
+      "note": "*Salt and pepper* vêm juntos na mesa americana."
+    },
+    {
+      "id": "v2-onion",
+      "term": "onion",
+      "meaning": "cebola",
+      "pos": "substantivo",
+      "transliteration": "/ˈʌnjən/",
+      "exampleSentenceIds": [
+        "t5l1-s3"
+      ],
+      "note": "Começa com som de *a* fechado: \"ÂN-ion\"."
+    },
+    {
+      "id": "v2-spoon",
+      "term": "spoon",
+      "meaning": "colher",
+      "pos": "substantivo",
+      "transliteration": "/spuːn/",
+      "exampleSentenceIds": [
+        "t5l1-s10"
+      ],
+      "note": "*A teaspoon* = colher de chá; *a tablespoon* = colher de sopa."
+    },
+    {
+      "id": "v2-bowl",
+      "term": "bowl",
+      "meaning": "tigela",
+      "pos": "substantivo",
+      "transliteration": "/boʊl/",
+      "exampleSentenceIds": [
+        "t5l1-s8"
+      ],
+      "note": "Rima com *hole*: \"bôul\". *A bowl of soup* = um prato fundo de sopa."
+    },
+    {
+      "id": "v2-mix",
+      "term": "mix",
+      "meaning": "misturar",
+      "pos": "verbo",
+      "transliteration": "/mɪks/",
+      "exampleSentenceIds": [
+        "t5l1-s8"
+      ],
+      "note": "*Mix the butter and the sugar.*"
+    },
+    {
+      "id": "v2-add",
+      "term": "add",
+      "meaning": "acrescentar, colocar",
+      "pos": "verbo",
+      "transliteration": "/æd/",
+      "exampleSentenceIds": [
+        "t5l1-s3"
+      ],
+      "note": "Na receita: *Add a little salt.* Regular: *added*."
+    },
+    {
+      "id": "v2-soup",
+      "term": "soup",
+      "meaning": "sopa",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/suːp/",
+      "exampleSentenceIds": [
+        "t5l1-s1"
+      ],
+      "note": "Se pronuncia \"súp\", sem o *o*."
+    },
+    {
+      "id": "v2-lemon",
+      "term": "lemon",
+      "meaning": "limão (amarelo)",
+      "pos": "substantivo",
+      "transliteration": "/ˈlemən/",
+      "exampleSentenceIds": [
+        "t5l1-s6"
+      ],
+      "note": "O limão verde é *lime*. Nos EUA, o mais comum é o amarelo."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-alot-few-little",
+      "title": "Muito, alguns, um pouco: a lot of, a few, a little",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**A lot of** / **lots of** = muito(s), com qualquer substantivo:\n\n- *a lot of vegetables* (contável), *a lot of water* (incontável).\n\nPara **pouca quantidade**, o inglês separa:\n\n- **a few** + contável no plural: *a few onions*, *a few eggs* (alguns, uns poucos);\n- **a little** + incontável: *a little oil*, *a little salt*, *a little time* (um pouco de)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Contável (plural)",
+            "Incontável"
+          ],
+          "rows": [
+            [
+              "muito",
+              "a lot of onions",
+              "a lot of water"
+            ],
+            [
+              "pouco",
+              "a few onions",
+              "a little water"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *a few water* → ✓ *a little water*\n\n✗ *a little eggs* → ✓ *a few eggs*\n\n✗ *much people* → ✓ *a lot of people*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Sem o *a*, o sentido fica negativo: *few people* = quase ninguém; *a few people* = algumas pessoas."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-some-ofertas",
+      "title": "Some em ofertas e pedidos",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Você já sabe que *some* aparece na afirmativa e *any* na pergunta. A exceção: em **ofertas** e **pedidos**, a pergunta usa **some**:\n\n- oferta: *Would you like some soup?*\n- pedido: *Can I have some bread, please?*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Would you like any soup?* (oferta) → ✓ *Would you like some soup?*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Receitas americanas medem em xícaras e colheres (*cups*, *tablespoons*, *teaspoons*), não em gramas: *1 cup of water* tem cerca de 240 ml."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l1-s1",
+      "target": "This soup has a lot of vegetables.",
+      "translation": "Esta sopa tem muitos legumes.",
+      "highlight": [
+        "a lot of"
+      ]
+    },
+    {
+      "id": "t5l1-s2",
+      "target": "We need lots of tomatoes for this recipe.",
+      "translation": "Precisamos de muitos tomates para esta receita.",
+      "highlight": [
+        "lots of"
+      ]
+    },
+    {
+      "id": "t5l1-s3",
+      "target": "Add a few onions.",
+      "translation": "Coloque algumas cebolas.",
+      "highlight": [
+        "a few"
+      ]
+    },
+    {
+      "id": "t5l1-s4",
+      "target": "Put a little oil in the bowl.",
+      "translation": "Coloque um pouco de óleo na tigela.",
+      "highlight": [
+        "a little"
+      ]
+    },
+    {
+      "id": "t5l1-s5",
+      "target": "Add a little salt and a little pepper.",
+      "translation": "Coloque um pouco de sal e um pouco de pimenta.",
+      "highlight": [
+        "a little"
+      ]
+    },
+    {
+      "id": "t5l1-s6",
+      "target": "Would you like some lemon?",
+      "translation": "Você quer um pouco de limão?",
+      "highlight": [
+        "some"
+      ]
+    },
+    {
+      "id": "t5l1-s7",
+      "target": "Can I have some bread, please?",
+      "translation": "Pode me dar um pouco de pão, por favor?",
+      "highlight": [
+        "some"
+      ]
+    },
+    {
+      "id": "t5l1-s8",
+      "target": "Mix the butter and the sugar in a bowl.",
+      "translation": "Misture a manteiga e o açúcar numa tigela."
+    },
+    {
+      "id": "t5l1-s9",
+      "target": "This is my mother's recipe.",
+      "translation": "Esta é a receita da minha mãe."
+    },
+    {
+      "id": "t5l1-s10",
+      "target": "Use a big spoon.",
+      "translation": "Use uma colher grande."
+    },
+    {
+      "id": "t5l1-s11",
+      "target": "There are only a few eggs in the fridge.",
+      "translation": "Só tem uns poucos ovos na geladeira.",
+      "highlight": [
+        "a few"
+      ]
+    },
+    {
+      "id": "t5l1-s12",
+      "target": "I have a little time now.",
+      "translation": "Agora eu tenho um pouco de tempo.",
+      "highlight": [
+        "a little"
+      ]
+    },
+    {
+      "id": "t5l1-s13",
+      "target": "We have lots of soup for the family.",
+      "translation": "Temos muita sopa para a família."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l1-d1",
+      "title": "A sopa do Sam",
+      "context": "Sábado, 3 de abril. Na cozinha do restaurante da família, o Sam ensina a Bia e o Rafa a fazer uma sopa de legumes. A Emma vem jantar, então a sopa não leva carne.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l1-d1-1",
+          "target": "OK, this is my mother's recipe. It has a lot of vegetables.",
+          "translation": "Bom, esta é a receita da minha mãe. Ela tem muitos legumes.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d1-2",
+          "target": "What do we need?",
+          "translation": "Do que a gente precisa?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-3",
+          "target": "We need lots of tomatoes, a few onions and a little oil.",
+          "translation": "Precisamos de muitos tomates, algumas cebolas e um pouco de óleo.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d1-4",
+          "target": "How many onions?",
+          "translation": "Quantas cebolas?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d1-5",
+          "target": "Only a few. Three onions.",
+          "translation": "Só algumas. Três cebolas.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d1-6",
+          "target": "And water?",
+          "translation": "E água?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d1-7",
+          "target": "A lot of water. Eight cups.",
+          "translation": "Bastante água. Oito xícaras.",
+          "note": "O Rafa quase disse *a few water* (✗). *Water* é incontável: **a little water** ou **a lot of water**.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d1-8",
+          "target": "Now we add salt?",
+          "translation": "Agora a gente coloca sal?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-9",
+          "target": "Yes. Add a little salt and a little pepper. Use the big spoon.",
+          "translation": "Isso. Coloquem um pouco de sal e um pouco de pimenta. Usem a colher grande.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d1-10",
+          "target": "Wow! It's very good!",
+          "translation": "Nossa! Está muito bom!",
+          "speaker": "rafa"
+        }
+      ]
+    },
+    {
+      "id": "t5l1-d2",
+      "title": "Na mesa",
+      "context": "Na hora do jantar, a Emma chega.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l1-d2-1",
+          "target": "Emma, would you like some soup?",
+          "translation": "Emma, você quer um pouco de sopa?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d2-2",
+          "target": "Yes, please! Is there meat in it?",
+          "translation": "Quero, por favor! Tem carne?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l1-d2-3",
+          "target": "No. Only vegetables.",
+          "translation": "Não. Só legumes.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d2-4",
+          "target": "Perfect! Can I have some bread, too?",
+          "translation": "Perfeito! Pode me dar um pouco de pão também?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l1-d2-5",
+          "target": "And would you like some lemon? It's very good in the soup.",
+          "translation": "E você quer um pouco de limão? Fica muito bom na sopa.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com contável.",
+      "question": "Add ___ onions.",
+      "options": [
+        "a few",
+        "a little",
+        "much"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Onions* é contável no plural: **a few**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com incontável.",
+      "question": "Put ___ oil in the bowl.",
+      "options": [
+        "a little",
+        "a few",
+        "many"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Oil* é incontável: **a little**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com *a few* ou *a little*.",
+      "text": "There are only [[1]] eggs in the fridge.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "a few"
+          ]
+        }
+      ],
+      "explanation": "*Eggs* é contável: **a few**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com *a few* ou *a little*.",
+      "text": "I have [[1]] time now.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "a little"
+          ]
+        }
+      ],
+      "explanation": "*Time* é incontável: **a little**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Ofereça sopa.",
+      "question": "___ some soup?",
+      "options": [
+        "Would you like",
+        "Do you like any",
+        "Would you like any"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Oferta: *Would you like some…?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Peça pão.",
+      "question": "Can I have ___ bread, please?",
+      "options": [
+        "some",
+        "any",
+        "a few"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Pedido: *some*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *recipe*?",
+      "question": "This is my mother's recipe.",
+      "options": [
+        "receita",
+        "recibo",
+        "refeição"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Recipe* = receita de cozinha.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Misture a manteiga e o açúcar numa tigela.\"",
+      "question": "Mix the ___ and the sugar in a bowl.",
+      "options": [
+        "butter",
+        "salt",
+        "oil"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Butter* = manteiga.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual palavra soa /suːp/?",
+      "question": "This soup has a lot of vegetables.",
+      "options": [
+        "soup",
+        "spoon",
+        "salt"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Soup* = \"súp\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Coloque um pouco de sal e um pouco de pimenta.\"",
+      "sentenceId": "t5l1-s5",
+      "distractors": [
+        "few"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l1-d1-3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "We need lots of tomatoes, a few onions and a little oil.",
+        "We need a few tomatoes, lots of onions and a little oil.",
+        "We need lots of tomatoes, a little onion and a few oils."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l1-s3",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Add a few onions."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l1-s1",
+        "t5l1-s2",
+        "t5l1-s3",
+        "t5l1-s4",
+        "t5l1-s5",
+        "t5l1-s6",
+        "t5l1-s7",
+        "t5l1-s8",
+        "t5l1-s9",
+        "t5l1-s10",
+        "t5l1-s11",
+        "t5l1-s12",
+        "t5l1-s13",
+        "t5l1-d1-1",
+        "t5l1-d1-2",
+        "t5l1-d1-3",
+        "t5l1-d1-4",
+        "t5l1-d1-5",
+        "t5l1-d1-7",
+        "t5l1-d1-8",
+        "t5l1-d1-9",
+        "t5l1-d1-10",
+        "t5l1-d2-1",
+        "t5l1-d2-2",
+        "t5l1-d2-3",
+        "t5l1-d2-4",
+        "t5l1-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

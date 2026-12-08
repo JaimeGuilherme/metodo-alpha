@@ -1,0 +1,797 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t7-l4",
+  "topicId": "pre-intermediario-t7",
+  "title": "Não estou bem",
+  "summary": "Should e shouldn't para conselhos, What's the matter?, I have a headache/a fever/the flu, e os phrasal verbs lie down e work out.",
+  "objectives": [
+    "Dar e pedir conselhos com should",
+    "Dizer o que você tem com I have",
+    "Perguntar What's the matter?",
+    "Usar lie down e work out"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-headache",
+      "term": "headache",
+      "meaning": "dor de cabeça",
+      "pos": "substantivo",
+      "transliteration": "/ˈhedeɪk/",
+      "exampleSentenceIds": [
+        "t7l4-s4"
+      ],
+      "note": "*Head* + *ache* (dor). O *ch* soa como *k*: \"HÉD-eik\"."
+    },
+    {
+      "id": "v2-stomachache",
+      "term": "stomachache",
+      "meaning": "dor de barriga, dor de estômago",
+      "pos": "substantivo",
+      "transliteration": "/ˈstʌməkeɪk/",
+      "exampleSentenceIds": [
+        "t7l4-s5"
+      ],
+      "note": "\"STÂ-mak-eik\". Com *a*: *a stomachache*."
+    },
+    {
+      "id": "v2-toothache",
+      "term": "toothache",
+      "meaning": "dor de dente",
+      "pos": "substantivo",
+      "transliteration": "/ˈtuːθeɪk/",
+      "exampleSentenceIds": [
+        "t7l4-s6"
+      ],
+      "note": "*Tooth* + *ache*."
+    },
+    {
+      "id": "v2-fever",
+      "term": "fever",
+      "meaning": "febre",
+      "pos": "substantivo",
+      "transliteration": "/ˈfiːvər/",
+      "exampleSentenceIds": [
+        "t7l4-s7"
+      ],
+      "note": "*Have a fever* = estar com febre. Nos EUA, a temperatura é em Fahrenheit: febre é acima de 100 °F."
+    },
+    {
+      "id": "v2-cough",
+      "term": "cough",
+      "meaning": "tosse; tossir",
+      "pos": "substantivo / verbo",
+      "transliteration": "/kɔːf/",
+      "exampleSentenceIds": [
+        "t7l4-s8"
+      ],
+      "note": "O *gh* soa *f*: \"cóf\". Resfriado é *a cold* (com *a*)."
+    },
+    {
+      "id": "v2-flu",
+      "term": "flu",
+      "meaning": "gripe",
+      "pos": "substantivo",
+      "transliteration": "/fluː/",
+      "exampleSentenceIds": [
+        "t7l4-s9"
+      ],
+      "note": "Com *the*: *I have the flu*. Resfriado (mais leve) é *a cold*."
+    },
+    {
+      "id": "v2-medicine",
+      "term": "medicine",
+      "meaning": "remédio",
+      "pos": "substantivo",
+      "transliteration": "/ˈmedɪsən/",
+      "exampleSentenceIds": [
+        "t7l4-s10"
+      ],
+      "note": "*Take medicine* = tomar remédio (com *take*)."
+    },
+    {
+      "id": "v2-feel",
+      "term": "feel",
+      "meaning": "sentir(-se)",
+      "pos": "verbo",
+      "transliteration": "/fiːl/",
+      "exampleSentenceIds": [
+        "t7l4-s11"
+      ],
+      "note": "Irregular: *feel – felt – felt*. *I feel tired* = estou cansado."
+    },
+    {
+      "id": "v2-get-better",
+      "term": "get better",
+      "meaning": "melhorar",
+      "pos": "expressão",
+      "transliteration": "/ˌɡet ˈbetər/",
+      "exampleSentenceIds": [
+        "t7l4-s12"
+      ],
+      "note": "*Get better soon!* = melhoras! Também *Feel better!*"
+    },
+    {
+      "id": "v2-lie-down",
+      "term": "lie down",
+      "meaning": "deitar-se",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌlaɪ ˈdaʊn/",
+      "exampleSentenceIds": [
+        "t7l4-s1"
+      ],
+      "note": "Item 38 da trilha. *Lie – lay – lain*. Não confunda com *lie* (mentir, regular: *lied*).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v2-work-out",
+      "term": "work out",
+      "meaning": "malhar, fazer exercício",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌwɝːk ˈaʊt/",
+      "exampleSentenceIds": [
+        "t7l4-s2"
+      ],
+      "note": "Item 39 da trilha. *Work out at the gym.* O substantivo é *workout* (treino).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v2-whats-the-matter",
+      "term": "What's the matter?",
+      "meaning": "O que foi? / O que você tem?",
+      "pos": "expressão",
+      "transliteration": "/ˌwʌts ðə ˈmætər/",
+      "exampleSentenceIds": [
+        "t7l4-s3"
+      ],
+      "note": "Para perguntar o que a pessoa tem. Também *What's wrong?*"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-should",
+      "title": "Should e shouldn't: conselhos",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Should** + verbo na base = deveria, devia (conselho, opinião):\n\n- *You **should** lie down and rest.*\n- *You **shouldn't** drink coffee with that cough.*\n- *Should I go to the doctor?*\n\nComo *must* e *can*, *should* é igual para todas as pessoas, não usa *do* e não leva *to*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "afirmativa",
+              "You should rest."
+            ],
+            [
+              "negativa",
+              "You shouldn't eat cake every day."
+            ],
+            [
+              "pergunta",
+              "Should I call the doctor?"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Conselho",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "should / shouldn't",
+              "fixed": true
+            },
+            {
+              "text": "verbo na base",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *You should to rest.* → ✓ *You should rest.*\n\n✗ *You don't should…* → ✓ *You shouldn't…*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-estou-com",
+      "title": "Estou com dor: I have a headache",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O \"estou com\" do português vira **I have** em inglês:\n\n- *I have a headache / a stomachache / a toothache.*\n- *She has a fever / a cough / a cold.*\n- *I have the flu.* (com *the*)\n\nPara perguntar: **What's the matter?** E para desejar melhoras: **Get better soon!**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Português",
+            "Inglês"
+          ],
+          "rows": [
+            [
+              "Estou com dor de cabeça.",
+              "I have a headache."
+            ],
+            [
+              "Ela está com febre.",
+              "She has a fever."
+            ],
+            [
+              "Estou com gripe.",
+              "I have the flu."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I'm with headache.* → ✓ *I have a headache.*\n\n✗ *I'm with fever.* → ✓ *I have a fever.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, remédios simples (para dor de cabeça e gripe) ficam nas prateleiras da farmácia (*drugstore*), sem balcão. Para problemas leves sem marcar consulta, existe o *urgent care*, mais barato que o pronto-socorro."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t7l4-s1",
+      "target": "You should lie down and rest.",
+      "translation": "Você devia deitar e descansar.",
+      "highlight": [
+        "should lie down"
+      ]
+    },
+    {
+      "id": "t7l4-s2",
+      "target": "You should work out three times a week.",
+      "translation": "Você devia malhar três vezes por semana.",
+      "highlight": [
+        "should work out"
+      ]
+    },
+    {
+      "id": "t7l4-s3",
+      "target": "What's the matter?",
+      "translation": "O que foi?",
+      "literal": "Qual é o problema?"
+    },
+    {
+      "id": "t7l4-s4",
+      "target": "I have a headache.",
+      "translation": "Estou com dor de cabeça.",
+      "highlight": [
+        "have a headache"
+      ]
+    },
+    {
+      "id": "t7l4-s5",
+      "target": "Sam has a stomachache.",
+      "translation": "O Sam está com dor de barriga."
+    },
+    {
+      "id": "t7l4-s6",
+      "target": "I have a toothache. I should call the dentist.",
+      "translation": "Estou com dor de dente. Eu devia ligar para o dentista."
+    },
+    {
+      "id": "t7l4-s7",
+      "target": "She has a fever.",
+      "translation": "Ela está com febre.",
+      "highlight": [
+        "has a fever"
+      ]
+    },
+    {
+      "id": "t7l4-s8",
+      "target": "You shouldn't drink coffee with that cough.",
+      "translation": "Você não devia tomar café com essa tosse.",
+      "highlight": [
+        "shouldn't drink"
+      ]
+    },
+    {
+      "id": "t7l4-s9",
+      "target": "I think I have the flu.",
+      "translation": "Acho que estou com gripe."
+    },
+    {
+      "id": "t7l4-s10",
+      "target": "Did you take any medicine?",
+      "translation": "Você tomou algum remédio?"
+    },
+    {
+      "id": "t7l4-s11",
+      "target": "I don't feel well today.",
+      "translation": "Não estou me sentindo bem hoje.",
+      "highlight": [
+        "feel well"
+      ]
+    },
+    {
+      "id": "t7l4-s12",
+      "target": "Get better soon!",
+      "translation": "Melhoras!"
+    },
+    {
+      "id": "t7l4-s13",
+      "target": "Should I go to the doctor?",
+      "translation": "Eu devia ir ao médico?",
+      "highlight": [
+        "Should I"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t7l4-d1",
+      "title": "Dor de cabeça no escritório",
+      "context": "Terça-feira, 6 de julho. A Emma chega ao escritório com cara de cansada.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l4-d1-1",
+          "target": "Emma, what's the matter?",
+          "translation": "Emma, o que foi?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d1-2",
+          "target": "I don't feel well today. I have a headache.",
+          "translation": "Não estou me sentindo bem hoje. Estou com dor de cabeça.",
+          "note": "Em inglês, \"estou com dor\" é **I have** + o problema: *I have a headache*. ✗ *I'm with headache*.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l4-d1-3",
+          "target": "Do you have a fever?",
+          "translation": "Você está com febre?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d1-4",
+          "target": "No. But I have a cough. Maybe I have the flu.",
+          "translation": "Não. Mas estou com tosse. Talvez seja gripe.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l4-d1-5",
+          "target": "You shouldn't drink coffee with that cough. And you should go home.",
+          "translation": "Você não devia tomar café com essa tosse. E devia ir para casa.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d1-6",
+          "target": "Should I go to the doctor?",
+          "translation": "Eu devia ir ao médico?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l4-d1-7",
+          "target": "Maybe tomorrow. Now take some medicine and lie down.",
+          "translation": "Talvez amanhã. Agora toma um remédio e deita.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d1-8",
+          "target": "OK. Thanks, Bia.",
+          "translation": "Tá. Obrigada, Bia.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l4-d1-9",
+          "target": "Get better soon!",
+          "translation": "Melhoras!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t7l4-d2",
+      "title": "Conselhos do Rafa",
+      "context": "No café, o Sam está com dor de barriga, e o Rafa dá conselhos.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l4-d2-1",
+          "target": "Sam, what's the matter?",
+          "translation": "Sam, o que foi?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l4-d2-2",
+          "target": "I have a stomachache. I ate three pieces of cake.",
+          "translation": "Estou com dor de barriga. Comi três pedaços de bolo.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l4-d2-3",
+          "target": "You should lie down and rest.",
+          "translation": "Você devia deitar e descansar.",
+          "note": "O Rafa quase disse *You should to lie down* (✗). Depois de *should*, o verbo vem sem *to*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l4-d2-4",
+          "target": "I can't. I'm working. And you? You look tired.",
+          "translation": "Não dá. Estou trabalhando. E você? Parece cansado.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l4-d2-5",
+          "target": "My back hurts. Emma says I should work out three times a week.",
+          "translation": "Estou com dor nas costas. A Emma diz que eu devia malhar três vezes por semana.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l4-d2-6",
+          "target": "She's right. And you shouldn't eat cake every day!",
+          "translation": "Ela tem razão. E você não devia comer bolo todo dia!",
+          "speaker": "sam"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Dê um conselho.",
+      "question": "You ___ lie down and rest.",
+      "options": [
+        "should",
+        "should to",
+        "shoulds"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Should* + verbo na base.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o conselho negativo.",
+      "question": "You ___ drink coffee with that cough.",
+      "options": [
+        "shouldn't",
+        "don't should",
+        "not should"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Negativa: **shouldn't**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "text": "[[1]] I go to the doctor?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Should",
+            "should"
+          ]
+        }
+      ],
+      "explanation": "Pedir conselho: *Should I…?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "You should work out three times a week.",
+        "You should to work out three times a week.",
+        "You should working out three times a week."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Sem *to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como se diz \"Estou com dor de cabeça\"?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I have a headache.",
+        "I'm with headache.",
+        "I am headache."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "\"Estou com\" = *I have*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete.",
+      "question": "She ___ a fever.",
+      "options": [
+        "has",
+        "is with",
+        "is"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*She has a fever*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *What's the matter?*",
+      "question": "Emma, what's the matter?",
+      "options": [
+        "O que foi?",
+        "O que importa?",
+        "Que horas são?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Para perguntar o que a pessoa tem.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *work out*?",
+      "question": "You should work out three times a week.",
+      "options": [
+        "malhar",
+        "trabalhar fora",
+        "sair"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Work out* = malhar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"Melhoras!\"?",
+      "question": "Escolha a expressão.",
+      "options": [
+        "Get better soon!",
+        "Be better soon!",
+        "Good health soon!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Get better soon!*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Você devia deitar e descansar.\"",
+      "sentenceId": "t7l4-s1",
+      "distractors": [
+        "to"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t7l4-s8",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "You shouldn't drink coffee with that cough.",
+        "You should drink coffee with that cough.",
+        "You shouldn't drink coffee with that cold."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t7l4-s4",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I have a headache."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t7l4-s1",
+        "t7l4-s2",
+        "t7l4-s3",
+        "t7l4-s4",
+        "t7l4-s5",
+        "t7l4-s6",
+        "t7l4-s7",
+        "t7l4-s8",
+        "t7l4-s9",
+        "t7l4-s10",
+        "t7l4-s11",
+        "t7l4-s12",
+        "t7l4-s13",
+        "t7l4-d1-1",
+        "t7l4-d1-2",
+        "t7l4-d1-3",
+        "t7l4-d1-4",
+        "t7l4-d1-5",
+        "t7l4-d1-7",
+        "t7l4-d1-8",
+        "t7l4-d2-1",
+        "t7l4-d2-2",
+        "t7l4-d2-4",
+        "t7l4-d2-5",
+        "t7l4-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

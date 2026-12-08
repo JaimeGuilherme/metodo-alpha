@@ -1,0 +1,892 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "pre-intermediario-t1-l3",
+  "topicId": "pre-intermediario-t1",
+  "title": "O que você fez? (-ed)",
+  "summary": "O past simple regular: verbo + -ed para todas as pessoas, as regras de grafia e os três sons do -ed.",
+  "objectives": [
+    "Contar ações terminadas no passado com verbos regulares",
+    "Escrever o -ed certo (stayed, moved, carried, planned)",
+    "Pronunciar o -ed como /t/, /d/ ou /ɪd/"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v2-stay",
+      "term": "stay",
+      "meaning": "ficar (num lugar), hospedar-se",
+      "pos": "verbo",
+      "transliteration": "/steɪ/",
+      "exampleSentenceIds": [
+        "t1l3-s1"
+      ],
+      "note": "Regular: *stayed* (o *y* depois de vogal fica). *Stay* é \"permanecer\", não \"estar\": *I stayed at home* = fiquei em casa."
+    },
+    {
+      "id": "v2-enjoy",
+      "term": "enjoy",
+      "meaning": "aproveitar, curtir, gostar de",
+      "pos": "verbo",
+      "transliteration": "/ɪnˈdʒɔɪ/",
+      "exampleSentenceIds": [
+        "t1l3-s3"
+      ],
+      "note": "Sempre com objeto: *I enjoyed the party / I enjoyed it*. ✗ *I enjoyed.*"
+    },
+    {
+      "id": "v2-invite",
+      "term": "invite",
+      "meaning": "convidar",
+      "pos": "verbo",
+      "transliteration": "/ɪnˈvaɪt/",
+      "exampleSentenceIds": [
+        "t1l3-s4"
+      ],
+      "note": "Passado *invited* /ɪnˈvaɪtɪd/: depois de *t*, o -ed ganha sílaba."
+    },
+    {
+      "id": "v2-decide",
+      "term": "decide",
+      "meaning": "decidir",
+      "pos": "verbo",
+      "transliteration": "/dɪˈsaɪd/",
+      "exampleSentenceIds": [
+        "t1l3-s5"
+      ],
+      "note": "*Decide to* + verbo: *She decided to stay*. Passado *decided* /dɪˈsaɪdɪd/."
+    },
+    {
+      "id": "v2-plan",
+      "term": "plan",
+      "meaning": "planejar; plano",
+      "pos": "verbo",
+      "transliteration": "/plæn/",
+      "exampleSentenceIds": [
+        "t1l3-s6"
+      ],
+      "note": "Passado *planned*: consoante dobrada (vogal curta + consoante no fim)."
+    },
+    {
+      "id": "v2-move",
+      "term": "move",
+      "meaning": "mudar-se; mover",
+      "pos": "verbo",
+      "transliteration": "/muːv/",
+      "exampleSentenceIds": [
+        "t1l3-s7"
+      ],
+      "note": "*Move to* + cidade = mudar-se para: *She moved to Chicago*. Passado *moved* /muːvd/."
+    },
+    {
+      "id": "v2-carry",
+      "term": "carry",
+      "meaning": "carregar, levar (nos braços, nas mãos)",
+      "pos": "verbo",
+      "transliteration": "/ˈkeri/",
+      "exampleSentenceIds": [
+        "t1l3-s8"
+      ],
+      "note": "Consoante + *y* → *carried*. Não confunda com *car* /kɑːr/."
+    },
+    {
+      "id": "v2-try",
+      "term": "try",
+      "meaning": "experimentar, provar; tentar",
+      "pos": "verbo",
+      "transliteration": "/traɪ/",
+      "exampleSentenceIds": [
+        "t1l3-s9"
+      ],
+      "note": "Passado *tried*. Para roupa, você já conhece *try on* (A1)."
+    },
+    {
+      "id": "v2-laugh",
+      "term": "laugh",
+      "meaning": "rir",
+      "pos": "verbo",
+      "transliteration": "/læf/",
+      "exampleSentenceIds": [
+        "t1l3-s10"
+      ],
+      "note": "O *gh* soa /f/: \"léf\". *Laugh at* = rir de algo. Passado *laughed* /læft/."
+    },
+    {
+      "id": "v2-cry",
+      "term": "cry",
+      "meaning": "chorar",
+      "pos": "verbo",
+      "transliteration": "/kraɪ/",
+      "exampleSentenceIds": [
+        "t1l3-s11"
+      ],
+      "note": "Passado *cried* /kraɪd/."
+    },
+    {
+      "id": "v2-rest",
+      "term": "rest",
+      "meaning": "descansar; descanso",
+      "pos": "verbo",
+      "transliteration": "/rest/",
+      "exampleSentenceIds": [
+        "t1l3-s12"
+      ],
+      "note": "Falso amigo: *rest* não é \"resto\" (isso é *the rest*, no B1). Passado *rested* /ˈrestɪd/."
+    },
+    {
+      "id": "v2-receive",
+      "term": "receive",
+      "meaning": "receber",
+      "pos": "verbo",
+      "transliteration": "/rɪˈsiːv/",
+      "exampleSentenceIds": [
+        "t1l3-s13"
+      ],
+      "note": "Mais formal. Na conversa, é comum *get*: *I got a message* (o passado *got* chega no T2)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-past-regular",
+      "title": "O past simple regular: verbo + -ed",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O **past simple** conta ações terminadas no passado: *I cooked dinner* (eu fiz o jantar), *It snowed* (nevou).\n\nNos verbos **regulares**, basta acrescentar **-ed**. A forma é **a mesma para todas as pessoas**, inclusive *he/she/it*: nada de -s."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Presente",
+            "Passado",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "I stay",
+              "I stayed",
+              "I stayed at home."
+            ],
+            [
+              "she cooks",
+              "she cooked",
+              "She cooked dinner."
+            ],
+            [
+              "we watch",
+              "we watched",
+              "We watched a movie."
+            ],
+            [
+              "it snows",
+              "it snowed",
+              "It snowed on Christmas Day."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "verbo + ed",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *She cookeds dinner.* → ✓ *She cooked dinner.* (no passado, a 3ª pessoa não leva -s)\n\n✗ *Yesterday I cook dinner.* → ✓ *Yesterday I cooked dinner.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e10"
+      ]
+    },
+    {
+      "id": "g-past-spelling",
+      "title": "A grafia do -ed",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Quatro regras cobrem quase todos os verbos regulares:\n\n1. A maioria: **+ed** → *work → worked*, *stay → stayed*.\n2. Termina em **e**: **+d** → *live → lived*, *invite → invited*.\n3. **Consoante + y**: troca por **-ied** → *study → studied*, *carry → carried*, *try → tried*. Com vogal + y, o *y* fica: *play → played*, *enjoy → enjoyed*.\n4. **Uma vogal + uma consoante** no fim de palavra curta: **dobra** → *plan → planned*, *stop → stopped*, *chat → chatted*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Regra",
+            "Base",
+            "Passado"
+          ],
+          "rows": [
+            [
+              "+ed",
+              "watch",
+              "watched"
+            ],
+            [
+              "+d",
+              "move",
+              "moved"
+            ],
+            [
+              "consoante + y",
+              "carry",
+              "carried"
+            ],
+            [
+              "vogal + y",
+              "enjoy",
+              "enjoyed"
+            ],
+            [
+              "dobra",
+              "plan",
+              "planned"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "No inglês americano, *travel* não dobra: *traveled*. O britânico escreve *travelled*."
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-past-ed-sound",
+      "title": "Os três sons do -ed",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O -ed **não** é uma sílaba nova na maioria dos verbos. Ele tem três sons:\n\n- **/t/** depois de som surdo (p, k, f, s, sh, ch): *cooked* /kʊkt/, *watched* /wɑːtʃt/, *laughed* /læft/;\n- **/d/** depois dos outros sons: *stayed* /steɪd/, *moved* /muːvd/, *cried* /kraɪd/;\n- **/ɪd/**, com sílaba a mais, **só depois de t ou d**: *invited* /ɪnˈvaɪtɪd/, *decided* /dɪˈsaɪdɪd/, *rested* /ˈrestɪd/."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Som",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "/t/",
+              "cooked, watched, laughed, worked"
+            ],
+            [
+              "/d/",
+              "stayed, moved, cried, played"
+            ],
+            [
+              "/ɪd/",
+              "invited, decided, rested, visited"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ \"cooked\" lido como \"cuqued\", com sílaba a mais → ✓ /kʊkt/, uma sílaba só. Só *t* e *d* antes do -ed ganham o /ɪd/."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nas conversas da primeira semana do ano, o past simple aparece o tempo todo: *We stayed home*, *We visited family*, *I relaxed*. Uma resposta curta e um detalhe já bastam para puxar conversa."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l3-s1",
+      "target": "We stayed at home on Christmas Day.",
+      "translation": "Nós ficamos em casa no dia de Natal.",
+      "highlight": [
+        "stayed"
+      ]
+    },
+    {
+      "id": "t1l3-s2",
+      "target": "Rafa cooked dinner, and we watched a movie.",
+      "translation": "O Rafa fez o jantar, e nós assistimos a um filme.",
+      "highlight": [
+        "cooked",
+        "watched"
+      ]
+    },
+    {
+      "id": "t1l3-s3",
+      "target": "I enjoyed the party a lot.",
+      "translation": "Eu curti muito a festa.",
+      "note": "*Enjoy* precisa de objeto: *I enjoyed the party*, *I enjoyed it*.",
+      "highlight": [
+        "enjoyed"
+      ]
+    },
+    {
+      "id": "t1l3-s4",
+      "target": "Emma invited her friends to her house.",
+      "translation": "A Emma convidou os amigos para a casa dela.",
+      "highlight": [
+        "invited"
+      ]
+    },
+    {
+      "id": "t1l3-s5",
+      "target": "Sam decided to stay in Mexico for a month.",
+      "translation": "O Sam decidiu ficar no México por um mês.",
+      "highlight": [
+        "decided"
+      ]
+    },
+    {
+      "id": "t1l3-s6",
+      "target": "Sam's family planned a trip to the beach.",
+      "translation": "A família do Sam planejou uma viagem para a praia.",
+      "highlight": [
+        "planned"
+      ]
+    },
+    {
+      "id": "t1l3-s7",
+      "target": "Linda moved to Chicago from New York.",
+      "translation": "A Linda se mudou de Nova York para Chicago.",
+      "highlight": [
+        "moved"
+      ]
+    },
+    {
+      "id": "t1l3-s8",
+      "target": "I carried the bags to the car.",
+      "translation": "Eu carreguei as sacolas até o carro.",
+      "highlight": [
+        "carried"
+      ]
+    },
+    {
+      "id": "t1l3-s9",
+      "target": "Bia tried the tacos, and she loved them.",
+      "translation": "A Bia experimentou os tacos e adorou.",
+      "highlight": [
+        "tried",
+        "loved"
+      ]
+    },
+    {
+      "id": "t1l3-s10",
+      "target": "We laughed a lot at the movie.",
+      "translation": "Nós rimos muito do filme.",
+      "highlight": [
+        "laughed"
+      ]
+    },
+    {
+      "id": "t1l3-s11",
+      "target": "The baby next door cried at night.",
+      "translation": "O bebê do apartamento ao lado chorou à noite.",
+      "highlight": [
+        "cried"
+      ]
+    },
+    {
+      "id": "t1l3-s12",
+      "target": "Linda rested on the sofa in the afternoon.",
+      "translation": "A Linda descansou no sofá à tarde.",
+      "highlight": [
+        "rested"
+      ]
+    },
+    {
+      "id": "t1l3-s13",
+      "target": "Emma received a message from Tom.",
+      "translation": "A Emma recebeu uma mensagem do Tom.",
+      "highlight": [
+        "received"
+      ]
+    },
+    {
+      "id": "t1l3-s14",
+      "target": "It snowed on Christmas Day.",
+      "translation": "Nevou no dia de Natal.",
+      "highlight": [
+        "snowed"
+      ]
+    },
+    {
+      "id": "t1l3-s15",
+      "target": "We visited Linda, and she invited us to dinner.",
+      "translation": "Nós visitamos a Linda, e ela nos convidou para jantar.",
+      "highlight": [
+        "visited",
+        "invited"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l3-d1",
+      "title": "As festas de cada um",
+      "context": "No almoço, a Emma e a Bia contam como passaram os dias de folga.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l3-d1-1",
+          "target": "My holidays were great. I stayed with my parents.",
+          "translation": "As minhas festas foram ótimas. Eu fiquei com os meus pais.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-2",
+          "target": "That's nice! Were your cousins there too?",
+          "translation": "Que legal! Os seus primos estavam lá também?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d1-3",
+          "target": "Yes, they were. We cooked together, and we played games every night.",
+          "translation": "Estavam, sim. Nós cozinhamos juntos e jogamos todas as noites.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-4",
+          "target": "Rafa and I stayed at home. We watched movies and relaxed.",
+          "translation": "Eu e o Rafa ficamos em casa. Assistimos a filmes e descansamos.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d1-5",
+          "target": "Oh, and Linda? Was she alone?",
+          "translation": "Ah, e a Linda? Ela estava sozinha?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-6",
+          "target": "No. Her family visited her, and she invited us to dinner.",
+          "translation": "Não. A família dela a visitou, e ela nos convidou para jantar.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d1-7",
+          "target": "Wow! Linda cooked dinner for you?",
+          "translation": "Nossa! A Linda fez o jantar para vocês?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-8",
+          "target": "Yes! We laughed a lot. It was a wonderful night.",
+          "translation": "Sim! Nós rimos muito. Foi uma noite maravilhosa.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t1l3-d2",
+      "title": "O Natal do Rafa",
+      "context": "Na academia, o Rafa conta para a Emma como foi o primeiro Natal dele em Chicago.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l3-d2-1",
+          "target": "Rafa! How was your first Christmas in Chicago?",
+          "translation": "Rafa! Como foi o seu primeiro Natal em Chicago?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d2-2",
+          "target": "It was cold, but I enjoyed it a lot.",
+          "translation": "Estava frio, mas eu curti muito.",
+          "note": "O Rafa quase disse *I enjoyed a lot* (✗). *Enjoy* sempre pede um objeto: *I enjoyed it*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l3-d2-3",
+          "target": "Was there snow?",
+          "translation": "Teve neve?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d2-4",
+          "target": "Yes! It snowed on Christmas Day. Bia cried. It was her first snow!",
+          "translation": "Teve! Nevou no dia de Natal. A Bia chorou. Foi a primeira neve dela!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l3-d2-5",
+          "target": "That's nice! And the food?",
+          "translation": "Que fofo! E a comida?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d2-6",
+          "target": "I cooked a Brazilian dinner. Bia tried it, and she loved it.",
+          "translation": "Eu fiz um jantar brasileiro. A Bia experimentou e adorou.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l3-d2-7",
+          "target": "You cooked? Sam is a good teacher!",
+          "translation": "Você cozinhou? O Sam é um bom professor!",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o passado de *stay*.",
+      "text": "We [[1]] at home on Christmas Day.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "stayed"
+          ]
+        }
+      ],
+      "explanation": "Vogal + y: o *y* fica. *Stay → stayed*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com o passado.",
+      "question": "Rafa ___ dinner, and we watched a movie.",
+      "options": [
+        "cooked",
+        "cooks",
+        "cookeds"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "No passado, a forma é a mesma para todas as pessoas: **cooked**, sem -s.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o passado de *carry*.",
+      "text": "I [[1]] the bags to the car.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "carried"
+          ]
+        }
+      ],
+      "explanation": "Consoante + y → **-ied**: *carried*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é o passado de *plan*?",
+      "question": "Sam's family ___ a trip to the beach.",
+      "options": [
+        "planned",
+        "planed",
+        "planied"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Vogal curta + uma consoante: dobra. **Planned**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em qual verbo o -ed ganha uma sílaba a mais (/ɪd/)?",
+      "question": "Escolha o verbo.",
+      "options": [
+        "invited",
+        "cooked",
+        "stayed"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Só depois de *t* ou *d*: *invi**t**ed* /ɪnˈvaɪtɪd/. *Cooked* /kʊkt/ e *stayed* /steɪd/ têm uma sílaba a menos.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Como termina a pronúncia de *laughed*?",
+      "question": "We laughed a lot at the movie.",
+      "options": [
+        "/t/, como em \"léft\"",
+        "/ɪd/, com sílaba a mais",
+        "/d/, vibrado"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Depois do som /f/ (surdo), o -ed soa /t/: /læft/.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *rest* na frase?",
+      "question": "Linda rested on the sofa in the afternoon.",
+      "options": [
+        "descansou",
+        "restou",
+        "arrumou"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso amigo: *rest* é **descansar**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"A Emma convidou os amigos para a casa dela.\"",
+      "sentenceId": "t1l3-s4",
+      "distractors": [
+        "invites"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t1l3-s9",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Bia tried the tacos, and she loved them.",
+        "Bia tries the tacos, and she loves them.",
+        "Bia tried the tacos, but she hated them."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Yesterday I enjoyed the party.",
+        "Yesterday I enjoy the party.",
+        "Yesterday I enjoyed."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Yesterday* pede o passado, e *enjoy* precisa de objeto.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l3-s7",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "A Linda se mudou de Nova York para Chicago.",
+        "A Linda visitou Nova York e Chicago.",
+        "A Linda mora em Nova York."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t1l3-s14",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "It snowed on Christmas Day."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l3-s1",
+        "t1l3-s2",
+        "t1l3-s3",
+        "t1l3-s4",
+        "t1l3-s5",
+        "t1l3-s6",
+        "t1l3-s7",
+        "t1l3-s8",
+        "t1l3-s9",
+        "t1l3-s10",
+        "t1l3-s11",
+        "t1l3-s12",
+        "t1l3-s13",
+        "t1l3-s14",
+        "t1l3-s15",
+        "t1l3-d1-1",
+        "t1l3-d1-2",
+        "t1l3-d1-3",
+        "t1l3-d1-4",
+        "t1l3-d1-5",
+        "t1l3-d1-6",
+        "t1l3-d1-7",
+        "t1l3-d1-8",
+        "t1l3-d2-1",
+        "t1l3-d2-2",
+        "t1l3-d2-3",
+        "t1l3-d2-4",
+        "t1l3-d2-5",
+        "t1l3-d2-6",
+        "t1l3-d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}
