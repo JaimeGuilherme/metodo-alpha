@@ -167,8 +167,21 @@ const PASSIVE_TEACHING_REGEX =
 
 const BANNED_SERIE_REGEX = /(?<![\p{L}\p{N}_])s[eé]ries?(?![\p{L}\p{N}_])/giu;
 
-const PLACEHOLDER_REGEX =
-  /(?<![\p{L}\p{N}_])(TODO|FIXME|TBD|XXX|em\s+breve|a\s+preencher|ver\s+texto|inserir\s+resolu[cç][aã]o|lorem\s+ipsum)(?![\p{L}\p{N}_])/iu;
+const SCHOOL_LANGUAGE_REGEX =
+  /(?<![\p{L}\p{N}_])(ensino\s+fundamental|ensino\s+m[eé]dio|fundamental\s+(?:I{1,2}|[12])|[1-9]\s*(?:º|°|ª)\s*ano|escolas?|escolar(?:es)?|col[eé]gios?)(?![\p{L}\p{N}_])/giu;
+
+const UPPERCASE_CODE_PLACEHOLDER_REGEX = /(?<![\p{L}\p{N}_])(?:TODO|FIXME|TBD|XXX)(?![\p{L}\p{N}_])|(?<![\p{L}\p{N}_])(?:todo|fixme|tbd)\s*:/u;
+
+const PROSE_PLACEHOLDER_REGEX =
+  /(?<![\p{L}\p{N}_])(em\s+breve|a\s+preencher|ver\s+texto|inserir\s+resolu[cç][aã]o|lorem\s+ipsum)(?![\p{L}\p{N}_])/iu;
+
+function findPlaceholderMatch(text: string): string | null {
+  const m1 = text.match(UPPERCASE_CODE_PLACEHOLDER_REGEX);
+  if (m1) return m1[0];
+  const m2 = text.match(PROSE_PLACEHOLDER_REGEX);
+  if (m2) return m2[0];
+  return null;
+}
 
 const MARKDOWN_TABLE_SEPARATOR_REGEX = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/m;
 
@@ -532,14 +545,14 @@ export function validateEnemDirectory(rootDir: string, options: ValidateOptions 
     }
     for (const [subPath, fieldVal] of textFieldsToAudit) {
       if (typeof fieldVal !== 'string') continue;
-      const phMatch = fieldVal.match(PLACEHOLDER_REGEX);
+      const phMatch = findPlaceholderMatch(fieldVal);
       if (phMatch) {
         addIssue(
           'error',
           4,
           'L4_PLACEHOLDER_TEXT',
           relFile,
-          `Placeholder proibido detectado ("${phMatch[0]}") em questão`,
+          `Placeholder proibido detectado ("${phMatch}") em questão`,
           `${basePath}.${subPath}`
         );
       }
@@ -562,14 +575,14 @@ export function validateEnemDirectory(rootDir: string, options: ValidateOptions 
       for (const letter of OPTION_LETTERS) {
         const entry = da[letter];
         if (!entry || typeof entry.explanation !== 'string') continue;
-        const ph = entry.explanation.match(PLACEHOLDER_REGEX);
+        const ph = findPlaceholderMatch(entry.explanation);
         if (ph) {
           addIssue(
             'error',
             4,
             'L4_PLACEHOLDER_TEXT',
             relFile,
-            `Placeholder proibido ("${ph[0]}") na análise da alternativa ${letter}`,
+            `Placeholder proibido ("${ph}") na análise da alternativa ${letter}`,
             `${basePath}.distractorAnalysis.${letter}.explanation`
           );
         }
@@ -910,7 +923,7 @@ export function validateEnemDirectory(rootDir: string, options: ValidateOptions 
         for (const lessonEntry of lessons) {
           if (!lessonEntry || typeof lessonEntry !== 'object') continue;
           const expectedDirPrefix = `levels/${level.id}/${topic.id}/`;
-          const fileMatch = typeof lessonEntry.file === 'string' ? lessonEntry.file.match(/^levels\/([a-z]+)\/(t\d{2}|tfim)\/l(\d{2})\.json$/) : null;
+          const fileMatch = typeof lessonEntry.file === 'string' ? lessonEntry.file.match(/^levels\/(n[123])\/(t\d{2}|tfim)\/l(\d{2})\.json$/) : null;
 
           if (!fileMatch || !lessonEntry.file.startsWith(expectedDirPrefix)) {
             addIssue(
@@ -1685,6 +1698,19 @@ function checkBannedWordsInText(
       jsonPath
     );
   }
+
+  SCHOOL_LANGUAGE_REGEX.lastIndex = 0;
+  const schoolMatch = SCHOOL_LANGUAGE_REGEX.exec(text);
+  if (schoolMatch) {
+    addIssue(
+      'error',
+      5,
+      'L5_SCHOOL_LANGUAGE',
+      relFile,
+      `Linguagem escolar proibida detectada: "${schoolMatch[0]}" (use apenas Nível 1, Nível 2 e Nível 3 do Plano Base)`,
+      jsonPath
+    );
+  }
 }
 
 /* ═══════════════════════════ Suíte Automatizada de Injeção de Erros (--self-test) ═══════════════════════════ */
@@ -1740,10 +1766,10 @@ function buildValidFixtureTree(dir: string) {
   ];
   writeJson('manifest.json', baseManifest);
 
-  const makeEmptyLevel = (slug: 'essencial' | 'aprofundamento', prefix: string) => ({
+  const makeEmptyLevel = (slug: 'n2' | 'n3', prefix: string) => ({
     id: slug,
-    title: slug === 'essencial' ? 'Nível 2 — ENEM Essencial' : 'Nível 3 — Aprofundamento ENEM',
-    summary: 'Tópicos planejados em breve com simetria total entre os três níveis.',
+    title: slug === 'n2' ? 'Nível 2' : 'Nível 3',
+    summary: 'Tópicos planejados em breve com simetria total entre os três níveis do Plano Base.',
     topics: [
       { id: 't00', kind: 'orientation', title: 'Comece por Aqui', summary: 'Guia inicial de estudo do Nível.', lessons: [] },
       { id: 't01', kind: 'study', title: `${prefix} I`, summary: 'Primeiro tópico estruturante do Nível.', lessons: [], challenge: { questionCount: 10, passPercent: 70 } },
@@ -1763,8 +1789,8 @@ function buildValidFixtureTree(dir: string) {
     ankiDeck: 'ENEM::Matematica',
     levels: [
       {
-        id: 'base',
-        title: 'Nível 1 — Base e Nivelamento',
+        id: 'n1',
+        title: 'Nível 1',
         summary: 'Fundamentos aritméticos, algébricos, geométricos e leitura de dados para o ENEM.',
         topics: [
           {
@@ -1774,11 +1800,11 @@ function buildValidFixtureTree(dir: string) {
             summary: 'Como estudar Matemática de forma autodidata no Método Alpha.',
             lessons: [
               {
-                id: 'mat-base-t00-l01',
+                id: 'mat-n1-t00-l01',
                 title: 'Como estudar Matemática no Método Alpha',
                 kind: 'orientation',
                 estimatedMinutes: 8,
-                file: 'levels/base/t00/l01.json',
+                file: 'levels/n1/t00/l01.json',
               },
             ],
           },
@@ -1789,11 +1815,11 @@ function buildValidFixtureTree(dir: string) {
             summary: 'Domínio das grandezas proporcionais e conversões essenciais.',
             lessons: [
               {
-                id: 'mat-base-t01-l01',
+                id: 'mat-n1-t01-l01',
                 title: 'Razão e Proporção Direta no Cotidiano',
                 kind: 'study',
                 estimatedMinutes: 35,
-                file: 'levels/base/t01/l01.json',
+                file: 'levels/n1/t01/l01.json',
               },
             ],
             challenge: { questionCount: 10, passPercent: 70 },
@@ -1823,17 +1849,17 @@ function buildValidFixtureTree(dir: string) {
           },
         ],
         progressionExam: {
-          id: 'mat-base-exame',
-          title: 'Exame de Progressão — Matemática Base',
-          file: 'exams/progression/base.json',
+          id: 'mat-n1-exame',
+          title: 'Exame de Progressão — Matemática Nível 1',
+          file: 'exams/progression/n1.json',
           questionCount: 24,
           timeLimitMinutes: 72,
           passPercent: 70,
           minEasyPercent: 80,
         },
       },
-      makeEmptyLevel('essencial', 'Matemática Essencial'),
-      makeEmptyLevel('aprofundamento', 'Matemática Aprofundamento'),
+      makeEmptyLevel('n2', 'Matemática Nível 2'),
+      makeEmptyLevel('n3', 'Matemática Nível 3'),
     ],
   });
 
@@ -1868,10 +1894,10 @@ function buildValidFixtureTree(dir: string) {
   });
 
   // Lição de Orientação T00
-  writeJson('matematica/levels/base/t00/l01.json', {
-    id: 'mat-base-t00-l01',
+  writeJson('matematica/levels/n1/t00/l01.json', {
+    id: 'mat-n1-t00-l01',
     subjectId: 'matematica',
-    levelId: 'base',
+    levelId: 'n1',
     topicId: 't00',
     kind: 'orientation',
     profile: 'exatas_natureza',
@@ -1901,18 +1927,18 @@ function buildValidFixtureTree(dir: string) {
     workedExamples: [],
     enemTraps: [],
     fixationExercises: [
-      makeExatasQuestion('mat-base-t00-l01-f01', 'fixation', ['practice'], 'facil', 'A', 1),
-      makeExatasQuestion('mat-base-t00-l01-f02', 'fixation', ['practice'], 'facil', 'B', 2),
+      makeExatasQuestion('mat-n1-t00-l01-f01', 'fixation', ['practice'], 'facil', 'A', 1),
+      makeExatasQuestion('mat-n1-t00-l01-f02', 'fixation', ['practice'], 'facil', 'B', 2),
     ],
     enemQuestions: [],
     ankiCards: [],
   });
 
   // Lição de Estudo T01 (inclui termos científicos permitidos na allowlist de "série" e equação química KaTeX!)
-  writeJson('matematica/levels/base/t01/l01.json', {
-    id: 'mat-base-t01-l01',
+  writeJson('matematica/levels/n1/t01/l01.json', {
+    id: 'mat-n1-t01-l01',
     subjectId: 'matematica',
-    levelId: 'base',
+    levelId: 'n1',
     topicId: 't01',
     kind: 'study',
     profile: 'exatas_natureza',
@@ -1954,7 +1980,7 @@ function buildValidFixtureTree(dir: string) {
     },
     workedExamples: [
       {
-        id: 'mat-base-t01-l01-ex01',
+        id: 'mat-n1-t01-l01-ex01',
         title: 'Consumo proporcional sem taxa fixa',
         statement: 'Uma gráfica cobra R\\$ 45,00 pela impressão de 30 apostilas idênticas. Qual será o valor cobrado por 80 apostilas sob a mesma tarifa unitária?',
         extractedData: ['Custo inicial: R\\$ 45,00 para $30$ unidades', 'Quantidade desejada: $80$ unidades'],
@@ -1967,7 +1993,7 @@ function buildValidFixtureTree(dir: string) {
         conclusion: 'O valor cobrado por 80 apostilas será R\\$ 120,00.',
       },
       {
-        id: 'mat-base-t01-l01-ex02',
+        id: 'mat-n1-t01-l01-ex02',
         title: 'Escala linear de planta arquitetônica',
         statement: 'Na planta de um laboratório na escala $1:50$, uma bancada mede $6\\text{ cm}$. Qual é o comprimento real dessa bancada em metros?',
         extractedData: ['Escala $E = 1:50$', 'Medida no desenho $d = 6\\text{ cm}$'],
@@ -1982,50 +2008,50 @@ function buildValidFixtureTree(dir: string) {
     ],
     enemTraps: [
       {
-        id: 'mat-base-t01-l01-tr01',
+        id: 'mat-n1-t01-l01-tr01',
         title: 'Aplicar regra de três direta quando há taxa fixa',
         mistake: 'Se uma corrida tem bandeirada de R\\$ 6,00 mais R\\$ 3,00/km, dobrar a distância dobraria o preço total.',
         fix: 'Verifique sempre se $y = 0$ quando $x = 0$; se houver valor fixo inicial, use $y = ax + b$.',
       },
       {
-        id: 'mat-base-t01-l01-tr02',
+        id: 'mat-n1-t01-l01-tr02',
         title: 'Esquecer de igualar unidades na razão de escala',
         mistake: 'Montar $\\frac{1}{50\\,000} = \\frac{4\\text{ cm}}{D\\text{ km}}$ misturando centímetros e quilômetros.',
         fix: 'Mantenha $d$ e $D$ em centímetros na proporção e converta para $\\text{m}$ ou $\\text{km}$ apenas no último passo.',
       },
     ],
     fixationExercises: [
-      makeExatasQuestion('mat-base-t01-l01-f01', 'fixation', ['practice', 'quiz'], 'facil', 'A', 11),
-      makeExatasQuestion('mat-base-t01-l01-f02', 'fixation', ['practice', 'quiz'], 'facil', 'B', 12),
-      makeExatasQuestion('mat-base-t01-l01-f03', 'fixation', ['practice', 'quiz'], 'medio', 'C', 13),
+      makeExatasQuestion('mat-n1-t01-l01-f01', 'fixation', ['practice', 'quiz'], 'facil', 'A', 11),
+      makeExatasQuestion('mat-n1-t01-l01-f02', 'fixation', ['practice', 'quiz'], 'facil', 'B', 12),
+      makeExatasQuestion('mat-n1-t01-l01-f03', 'fixation', ['practice', 'quiz'], 'medio', 'C', 13),
     ],
     enemQuestions: [
-      makeExatasQuestion('mat-base-t01-l01-q01', 'enem', ['practice', 'quiz'], 'facil', 'D', 21),
-      makeExatasQuestion('mat-base-t01-l01-q02', 'enem', ['practice', 'quiz'], 'medio', 'E', 22),
-      makeExatasQuestion('mat-base-t01-l01-q03', 'enem', ['practice', 'quiz'], 'medio', 'A', 23),
-      makeExatasQuestion('mat-base-t01-l01-q04', 'enem', ['practice', 'quiz'], 'dificil', 'B', 24),
+      makeExatasQuestion('mat-n1-t01-l01-q01', 'enem', ['practice', 'quiz'], 'facil', 'D', 21),
+      makeExatasQuestion('mat-n1-t01-l01-q02', 'enem', ['practice', 'quiz'], 'medio', 'E', 22),
+      makeExatasQuestion('mat-n1-t01-l01-q03', 'enem', ['practice', 'quiz'], 'medio', 'A', 23),
+      makeExatasQuestion('mat-n1-t01-l01-q04', 'enem', ['practice', 'quiz'], 'dificil', 'B', 24),
     ],
     ankiCards: [
       {
-        id: 'mat-base-t01-l01-c01',
+        id: 'mat-n1-t01-l01-c01',
         kind: 'formula',
         front: 'Qual equação define grandezas diretamente proporcionais $y$ e $x$?',
         back: '$\\frac{y}{x} = k \\iff y = k \\cdot x$ (válida apenas quando $y(0) = 0$).',
       },
       {
-        id: 'mat-base-t01-l01-c02',
+        id: 'mat-n1-t01-l01-c02',
         kind: 'definicao',
         front: 'O que representa uma escala cartográfica linear $1:N$?',
         back: '$1$ unidade de comprimento no mapa equivale a $N$ da mesma unidade no tamanho real ($E = d/D$).',
       },
       {
-        id: 'mat-base-t01-l01-c03',
+        id: 'mat-n1-t01-l01-c03',
         kind: 'pegadinha',
         front: 'Cuidado ENEM: quando NÃO posso aplicar regra de três simples direta em preços?',
         back: 'Quando há taxa fixa inicial ($b \\neq 0$ em $y = ax + b$, como bandeirada ou assinatura fixa).',
       },
       {
-        id: 'mat-base-t01-l01-c04',
+        id: 'mat-n1-t01-l01-c04',
         kind: 'relacao',
         front: 'Como converter centímetros para quilômetros em problemas de escala?',
         back: '$1\\text{ km} = 1\\,000\\text{ m} = 100\\,000\\text{ cm} = 10^5\\text{ cm}$ (desloque a vírgula $5$ casas à esquerda).',
@@ -2040,7 +2066,7 @@ function buildValidFixtureTree(dir: string) {
     const letter = OPTION_LETTERS[i % 5];
     progPool.push(
       makeExatasQuestion(
-        `mat-base-exame-q${String(i + 1).padStart(2, '0')}`,
+        `mat-n1-exame-q${String(i + 1).padStart(2, '0')}`,
         'enem',
         ['quiz'],
         diff,
@@ -2049,14 +2075,14 @@ function buildValidFixtureTree(dir: string) {
       )
     );
   }
-  writeJson('matematica/exams/progression/base.json', {
+  writeJson('matematica/exams/progression/n1.json', {
     schemaVersion: 1,
-    id: 'mat-base-exame',
+    id: 'mat-n1-exame',
     kind: 'progression',
     subjectId: 'matematica',
-    levelId: 'base',
+    levelId: 'n1',
     profile: 'exatas_natureza',
-    title: 'Exame de Progressão — Matemática Nível 1 (Base)',
+    title: 'Exame de Progressão — Matemática Nível 1',
     instructions: 'Resolva as 24 questões em até 72 minutos. Aprovação exige 70% geral e 80% nos itens fáceis.',
     drawCount: 24,
     timeLimitMinutes: 72,
@@ -2118,8 +2144,8 @@ function buildValidFixtureTree(dir: string) {
     ankiDeck: 'ENEM::Historia',
     levels: [
       {
-        id: 'base',
-        title: 'Nível 1 — Base e Nivelamento',
+        id: 'n1',
+        title: 'Nível 1',
         summary: 'Tempo histórico, fontes, cidadania antiga e formação do mundo moderno.',
         topics: [
           { id: 't00', kind: 'orientation', title: 'Comece por Aqui', summary: 'Leitura crítica de fontes históricas.', lessons: [] },
@@ -2130,11 +2156,11 @@ function buildValidFixtureTree(dir: string) {
             summary: 'Conceitos fundamentais de historiografia e patrimônio no ENEM.',
             lessons: [
               {
-                id: 'his-base-t01-l01',
+                id: 'his-n1-t01-l01',
                 title: 'Patrimônio Material, Imaterial e Memória Social',
                 kind: 'study',
                 estimatedMinutes: 25,
-                file: 'levels/base/t01/l01.json',
+                file: 'levels/n1/t01/l01.json',
               },
             ],
             challenge: { questionCount: 10, passPercent: 70 },
@@ -2144,8 +2170,8 @@ function buildValidFixtureTree(dir: string) {
           { id: 'tfim', kind: 'orientation', title: 'Reta Final do Nível 1', summary: 'Checklist para o Exame de Progressão.', lessons: [] },
         ],
       },
-      makeEmptyLevel('essencial', 'História Essencial'),
-      makeEmptyLevel('aprofundamento', 'História Aprofundamento'),
+      makeEmptyLevel('n2', 'História Nível 2'),
+      makeEmptyLevel('n3', 'História Nível 3'),
     ],
   });
 
@@ -2168,7 +2194,7 @@ function buildValidFixtureTree(dir: string) {
     });
 
     return {
-      id: `his-base-t01-l01-q0${idx}`,
+      id: `his-n1-t01-l01-q0${idx}`,
       stage: 'enem',
       use: ['practice', 'quiz'],
       difficulty: idx <= 2 ? 'facil' : idx <= 5 ? 'medio' : 'dificil',
@@ -2189,10 +2215,10 @@ function buildValidFixtureTree(dir: string) {
     };
   };
 
-  writeJson('historia/levels/base/t01/l01.json', {
-    id: 'his-base-t01-l01',
+  writeJson('historia/levels/n1/t01/l01.json', {
+    id: 'his-n1-t01-l01',
     subjectId: 'historia',
-    levelId: 'base',
+    levelId: 'n1',
     topicId: 't01',
     kind: 'study',
     profile: 'linguagens_humanas',
@@ -2229,7 +2255,7 @@ function buildValidFixtureTree(dir: string) {
     },
     sourceAnalyses: [
       {
-        id: 'his-base-t01-l01-sa01',
+        id: 'his-n1-t01-l01-sa01',
         title: 'Artigo 216 da Constituição Federal de 1988',
         sourceText: 'Constituem patrimônio cultural brasileiro os bens de natureza material e imaterial, tomados individualmente ou em conjunto, portadores de referência à identidade, à ação, à memória dos diferentes grupos formadores da sociedade brasileira.',
         citation: 'BRASIL. Constituição da República Federativa do Brasil, art. 216, 1988.',
@@ -2251,25 +2277,25 @@ function buildValidFixtureTree(dir: string) {
     ],
     ankiCards: [
       {
-        id: 'his-base-t01-l01-c01',
+        id: 'his-n1-t01-l01-c01',
         kind: 'relacao',
         front: 'Patrimônio Material vs. Patrimônio Imaterial: qual o instrumento do IPHAN para cada um?',
         back: '**Material:** Tombamento (conserva o bem físico). **Imaterial:** Registro (salvaguarda saberes e celebrações vivas).',
       },
       {
-        id: 'his-base-t01-l01-c02',
+        id: 'his-n1-t01-l01-c02',
         kind: 'marco',
         front: 'Qual marco legal consolidou o patrimônio imaterial dos diversos grupos formadores no Brasil?',
         back: 'O Artigo 216 da Constituição Federal de 1988 (regulamentado pelo Decreto 3.551/2000).',
       },
       {
-        id: 'his-base-t01-l01-c03',
+        id: 'his-n1-t01-l01-c03',
         kind: 'definicao',
         front: 'O que caracteriza a memória social nos estudos históricos cobrados pelo ENEM?',
         back: 'Construção coletiva e seletiva em disputa constante entre grupos sociais pelo que deve ser lembrado ou silenciado.',
       },
       {
-        id: 'his-base-t01-l01-c04',
+        id: 'his-n1-t01-l01-c04',
         kind: 'pegadinha',
         front: 'Cuidado ENEM: registrar um patrimônio imaterial significa "congelar" a tradição sem mudanças?',
         back: '**Não:** práticas imateriais são dinâmicas e recriadas continuamente pelas comunidades detentoras.',
@@ -2318,7 +2344,7 @@ function runSelfTests(): void {
       expectedLayer: 1,
       expectedCode: 'L1_MISSING_FILE',
       mutate: (dir) => {
-        fs.unlinkSync(path.join(dir, 'matematica/levels/base/t01/l01.json'));
+        fs.unlinkSync(path.join(dir, 'matematica/levels/n1/t01/l01.json'));
       },
     },
     {
@@ -2326,7 +2352,7 @@ function runSelfTests(): void {
       expectedLayer: 1,
       expectedCode: 'L1_ORPHAN_JSON',
       mutate: (dir) => {
-        fs.writeFileSync(path.join(dir, 'matematica/levels/base/t01/l99.json'), '{"orphan":true}', 'utf-8');
+        fs.writeFileSync(path.join(dir, 'matematica/levels/n1/t01/l99.json'), '{"orphan":true}', 'utf-8');
       },
     },
     {
@@ -2334,7 +2360,7 @@ function runSelfTests(): void {
       expectedLayer: 1,
       expectedCode: 'L1_INVALID_ID_PATTERN',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.id = 'matematica-nivel1-licao1';
         });
       },
@@ -2344,7 +2370,7 @@ function runSelfTests(): void {
       expectedLayer: 1,
       expectedCode: 'L1_DUPLICATE_ID',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.enemQuestions[1].id = d.enemQuestions[0].id;
         });
       },
@@ -2356,7 +2382,7 @@ function runSelfTests(): void {
       expectedLayer: 2,
       expectedCode: 'L2_PROFILE_MISMATCH',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.profile = 'linguagens_humanas';
         });
       },
@@ -2366,7 +2392,7 @@ function runSelfTests(): void {
       expectedLayer: 2,
       expectedCode: 'L2_ZOD_SCHEMA',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t00/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t00/l01.json', (d) => {
           d.fixationExercises[0].use = ['practice', 'quiz'];
         });
       },
@@ -2398,7 +2424,7 @@ function runSelfTests(): void {
       expectedLayer: 3,
       expectedCode: 'L3_KATEX_ERROR',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.workedExamples[0].steps[0].expression = '$k = \\frac{45}{30$';
         });
       },
@@ -2408,7 +2434,7 @@ function runSelfTests(): void {
       expectedLayer: 3,
       expectedCode: 'L3_UNESCAPED_CURRENCY',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.workedExamples[0].statement = 'Uma gráfica cobra R$ 45,00 por lote impresso.';
         });
       },
@@ -2418,7 +2444,7 @@ function runSelfTests(): void {
       expectedLayer: 3,
       expectedCode: 'L3_KATEX_ERROR',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.theory.blocks[1].latex = 'y = \\macroInexistenteAlpha{x}';
         });
       },
@@ -2430,7 +2456,7 @@ function runSelfTests(): void {
       expectedLayer: 4,
       expectedCode: 'L4_DUPLICATE_OPTIONS',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.enemQuestions[0].options.D = d.enemQuestions[0].options.B;
         });
       },
@@ -2440,7 +2466,7 @@ function runSelfTests(): void {
       expectedLayer: 4,
       expectedCode: 'L4_PLACEHOLDER_TEXT',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.enemQuestions[0].resolution =
             'TODO: detalhar a passagem final desta questão contextualizada com calma na revisão.';
         });
@@ -2451,7 +2477,7 @@ function runSelfTests(): void {
       expectedLayer: 4,
       expectedCode: 'L4_DISTRACTOR_DUPLICATE',
       mutate: (dir) => {
-        mutateJson(dir, 'historia/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'historia/levels/n1/t01/l01.json', (d) => {
           d.enemQuestions[0].distractorAnalysis.C.explanation =
             d.enemQuestions[0].distractorAnalysis.B.explanation;
         });
@@ -2476,7 +2502,7 @@ function runSelfTests(): void {
       expectedLayer: 5,
       expectedCode: 'L5_BANNED_WORD',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.theory.hook = 'Neste curso completo, esta aula mostra como dominar proporções.';
         });
       },
@@ -2486,7 +2512,7 @@ function runSelfTests(): void {
       expectedLayer: 5,
       expectedCode: 'L5_BANNED_SERIE',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.theory.hook = 'Conteúdo cobrado desde a 3ª série e revisado nesta série de exercícios.';
         });
       },
@@ -2496,7 +2522,7 @@ function runSelfTests(): void {
       expectedLayer: 5,
       expectedCode: 'L5_BANNED_SERIE',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.theory.hook = 'Calcularemos o limite formal de uma série geométrica convergente.';
         });
       },
@@ -2506,8 +2532,18 @@ function runSelfTests(): void {
       expectedLayer: 5,
       expectedCode: 'L5_PASSIVE_TEACHING',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.enemTraps[0].fix = 'Se tiver dúvida, assista ao vídeo complementar e fale com o tutor.';
+        });
+      },
+    },
+    {
+      name: 'Camada 5E — Linguagem escolar proibida ("Ensino Médio", "3º ano", "escola")',
+      expectedLayer: 5,
+      expectedCode: 'L5_SCHOOL_LANGUAGE',
+      mutate: (dir) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
+          d.theory.hook = 'Este tópico substitui o conteúdo visto na escola durante o 1º ano do Ensino Médio.';
         });
       },
     },
@@ -2518,7 +2554,7 @@ function runSelfTests(): void {
       expectedLayer: 6,
       expectedCode: 'L6_ANKI_LENGTH',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.ankiCards[0].front = 'Qual é a explicação detalhada '.repeat(8);
         });
       },
@@ -2528,7 +2564,7 @@ function runSelfTests(): void {
       expectedLayer: 6,
       expectedCode: 'L6_ANKI_LINES',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.ankiCards[0].back = 'Linha 1\nLinha 2\nLinha 3\nLinha 4 proibida';
         });
       },
@@ -2538,7 +2574,7 @@ function runSelfTests(): void {
       expectedLayer: 6,
       expectedCode: 'L6_ANKI_DUPLICATE',
       mutate: (dir) => {
-        mutateJson(dir, 'matematica/levels/base/t01/l01.json', (d) => {
+        mutateJson(dir, 'matematica/levels/n1/t01/l01.json', (d) => {
           d.ankiCards[1].front = d.ankiCards[0].front;
         });
       },
@@ -2597,7 +2633,7 @@ function runSelfTests(): void {
       expectedLayer: 8,
       expectedCode: 'L8_MOCK_DUPLICATE_STEM',
       mutate: (dir) => {
-        const lesson = JSON.parse(fs.readFileSync(path.join(dir, 'matematica/levels/base/t01/l01.json'), 'utf-8'));
+        const lesson = JSON.parse(fs.readFileSync(path.join(dir, 'matematica/levels/n1/t01/l01.json'), 'utf-8'));
         mutateJson(dir, 'simulados/matematica/enem-mat-01.json', (d) => {
           d.questions[10].question.context = lesson.enemQuestions[0].context;
           d.questions[10].question.command = lesson.enemQuestions[0].command;
@@ -2610,7 +2646,7 @@ function runSelfTests(): void {
       expectedCode: 'L8_MOCK_DUPLICATE_ID',
       mutate: (dir) => {
         mutateJson(dir, 'simulados/matematica/enem-mat-01.json', (d) => {
-          d.questions[5].question.id = 'mat-base-t01-l01-q01';
+          d.questions[5].question.id = 'mat-n1-t01-l01-q01';
         });
       },
     },
@@ -2647,7 +2683,7 @@ function runSelfTests(): void {
     mutateJson(espTmp, 'manifest.json', (m) => {
       m.trackKind = 'ita_ime';
     });
-    mutateJson(espTmp, 'matematica/levels/base/t01/l01.json', (d) => {
+    mutateJson(espTmp, 'matematica/levels/n1/t01/l01.json', (d) => {
       d.theory.hook = 'No módulo avançado estudamos a convergência da série geométrica e da série numérica.';
     });
     const espRes = validateEnemDirectory(espTmp, { strict: true });

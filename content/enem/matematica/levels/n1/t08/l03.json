@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t08-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Moda e mediana em listas e tabelas de frequência",
+  "subtitle": "Ordenação obrigatória do rol, posição central par/ímpar, frequência acumulada e robustez a extremos",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Identificar corretamente a moda (valor da variável de maior frequência, jamais a própria frequência) em listas e gráficos.",
+    "Calcular a mediana ordenando obrigatoriamente o rol para $N$ ímpar e $N$ par sem cair na armadilha do dado central desordenado.",
+    "Localizar a mediana diretamente pela frequência acumulada ($F_{\\text{ac}}$) em tabelas grandes de $30$, $50$ ou $100$ observações."
+  ],
+  "prerequisites": ["mat-n1-t08-l02"],
+  "theory": {
+    "hook": "Quase toda prova de Matemática do ENEM cobra pelo menos uma questão de **mediana** — e ela costuma ter um dos maiores retornos na TRI. O único motivo pelo qual tantos candidatos perdem essa questão fácil é pular o passo número 1: **colocar os números em ordem crescente antes de procurar o meio**.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Posição Central da Mediana (Após Ordenar o Rol)",
+        "latex": "\\text{Se } N \\text{ ímpar: } Md = x_{\\frac{N+1}{2}} \\qquad \\text{Se } N \\text{ par: } Md = \\frac{x_{N/2} + x_{(N/2)+1}}{2}",
+        "variables": [
+          { "symbol": "N", "meaning": "Número total de observações ordenadas em rol crescente (x₁ ≤ x₂ ≤ ... ≤ x_N)", "unitSI": "adimensional" },
+          { "symbol": "Md", "meaning": "Mediana: valor que separa exatamente os 50% menores dos 50% maiores dados", "unitSI": "unidade da variável" },
+          { "symbol": "Mo", "meaning": "Moda: valor da variável que aparece com maior frequência (pode ser amodal ou bimodal)", "unitSI": "unidade da variável" }
+        ],
+        "proportionality": "Ao contrário da média, a **mediana é resistente a valores extremos (*outliers*)**: multiplicar o maior salário de uma empresa por $10$ altera brutalmente a média, mas **não altera em nada** a mediana.",
+        "conditions": "As fórmulas de posição só têm validade depois que os dados estão rigorosamente ordenados (em ordem crescente ou decrescente)."
+      },
+      {
+        "type": "concept",
+        "title": "Mediana em Tabelas de Frequência via Frequência Acumulada",
+        "intuition": "Se uma tabela reúne $100$ clientes, escrever $100$ números em fila no rascunho desperdiça tempo. Em vez disso, basta ir somando as frequências ($F_{\\text{ac}}$) em ordem crescente dos valores da variável até atingir a posição central!",
+        "formalDefinition": "Dada uma tabela ordenada pelos valores da variável $x_1 < x_2 < \\dots < x_k$ com frequências $f_1, f_2, \\dots, f_k$ (somando $N$): (1) a **Moda** é o valor $x_i$ cuja barra/frequência $f_i$ é máxima; (2) a **Mediana** está no primeiro valor $x_i$ cuja frequência acumulada $F_{\\text{ac}}(x_i) = f_1 + \\dots + f_i$ iguala ou ultrapassa a posição central (para $N$ par, localize ambas as posições $N/2$ e $N/2 + 1$: se caírem em linhas vizinhas, faça a média aritmética dos dois valores!).",
+        "figure": {
+          "src": "figures/t08-histograma-frequencia.svg",
+          "alt": "Gráfico de barras de frequências por nota (6 a 10) somando N = 21 observações, destacando a Moda na barra mais alta (nota 7) e a 11ª posição da Mediana na nota 8 via frequência acumulada."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A tabela de frequência tem total N par (ex.: N = 30) e a frequência acumulada de uma linha bate exatamente em N/2 = 15.",
+        "rule": "Atenção à fronteira! A **15ª posição** é o último elemento dessa linha, mas a **16ª posição** já é o primeiro elemento da **linha seguinte** — logo, a mediana é a média aritmética entre os valores dessas duas linhas consecutivas!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t08-l03-ex01",
+      "title": "Mediana em lista desordenada com quantidade par de elementos",
+      "statement": "As temperaturas máximas (em °C) registradas em 8 dias de outono foram: 26, 21, 29, 24, 22, 31, 25 e 24. Determine a moda e a mediana dessas medições.",
+      "extractedData": [
+        "Lista original (desordenada, $N = 8$): $26, 21, 29, 24, 22, 31, 25, 24$"
+      ],
+      "strategy": "Ordenar em rol crescente conferindo a contagem de $8$ elementos, identificar o valor mais repetido (moda) e tirar a média do 4º e do 5º termos.",
+      "steps": [
+        {
+          "reasoning": "Ordenamos os $8$ registros em ordem crescente (rol):",
+          "expression": "$21,\\; 22,\\; 24,\\; \\mathbf{24},\\; \\mathbf{25},\\; 26,\\; 29,\\; 31$"
+        },
+        {
+          "reasoning": "Lemos a moda ($24$ aparece duas vezes) e calculamos a mediana pela média do 4º e 5º termos:",
+          "expression": "$Mo = 24\\,^\\circ\\text{C} \\qquad \\text{e} \\qquad Md = \\frac{24 + 25}{2} = 24{,}5\\,^\\circ\\text{C}$"
+        }
+      ],
+      "sanityCheck": "Há exatamente $4$ valores menores que $24{,}5$ ($21, 22, 24, 24$) e $4$ valores maiores que $24{,}5$ ($25, 26, 29, 31$).",
+      "conclusion": "A moda é 24 °C e a mediana é 24,5 °C."
+    },
+    {
+      "id": "mat-n1-t08-l03-ex02",
+      "title": "Moda e mediana por frequência acumulada em fronteira par",
+      "statement": "Em 20 dias úteis, o número de chamados técnicos recebidos por uma central apresentou a distribuição: 2 chamados (4 dias), 3 chamados (6 dias), 4 chamados (7 dias) e 5 chamados (3 dias). Determine a moda e a mediana do número diário de chamados.",
+      "extractedData": [
+        "Total de dias: $N = 4 + 6 + 7 + 3 = 20$ (par $\\implies$ posições centrais $10^\\text{a}$ e $11^\\text{a}$)",
+        "Frequências acumuladas: $F_{\\text{ac}}(2) = 4$, $F_{\\text{ac}}(3) = 10$, $F_{\\text{ac}}(4) = 17$, $F_{\\text{ac}}(5) = 20$"
+      ],
+      "strategy": "Ler a moda pela maior frequência ($7$ dias $\\to 4$ chamados) e localizar a 10ª e a 11ª posições na coluna acumulada.",
+      "steps": [
+        {
+          "reasoning": "A maior frequência é $7$ dias, associada ao valor $4$ chamados:",
+          "expression": "$Mo = 4\\text{ chamados}$"
+        },
+        {
+          "reasoning": "A 10ª posição fecha em $F_{\\text{ac}}(3) = 10$ (valor $3$) e a 11ª posição inicia o bloco de $4$ ($F_{\\text{ac}}(4) = 17$):",
+          "expression": "$Md = \\frac{x_{10} + x_{11}}{2} = \\frac{3 + 4}{2} = 3{,}5\\text{ chamados}$"
+        }
+      ],
+      "sanityCheck": "Os $10$ menores valores são quatro '$2$' e seis '$3$'; os $10$ maiores são sete '$4$' e três '$5$'. A fronteira fica entre $3$ e $4$.",
+      "conclusion": "A moda é 4 chamados e a mediana é 3,5 chamados."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t08-l03-tr01",
+      "title": "Pegar o elemento central da lista na ordem em que foi impressa no enunciado",
+      "mistake": "Em tabelas cronológicas (Janeiro a Dezembro) ou listas soltas, tomar o termo do meio da tabela sem ordenar numericamente os valores antes.",
+      "fix": "A mediana é uma medida de **ordem de grandeza**, nunca de ordem cronológica! Ordene sempre os valores do menor para o maior antes de localizar a posição central."
+    },
+    {
+      "id": "mat-n1-t08-l03-tr02",
+      "title": "Responder a própria frequência em vez do valor da variável (na moda ou na mediana)",
+      "mistake": "Ver que '$1$ filho' ocorreu em '$15$ famílias' e marcar $15$ como moda (ou ordenar as frequências $6, 15, 12, 5, 2$ para tirar a mediana!).",
+      "fix": "Moda e mediana têm sempre a **mesma unidade da variável estudada** (filhos, notas, minutos), nunca a unidade de contagem de pessoas/dias."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t08-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Considere o conjunto de sete medições (em segundos): $18,\\; 11,\\; 25,\\; 14,\\; 19,\\; 12,\\; 30$. A mediana dessas medições é:",
+      "options": {
+        "A": "$14\\text{ s}$",
+        "B": "$18\\text{ s}$",
+        "C": "$19\\text{ s}$",
+        "D": "$18{,}4\\text{ s}$",
+        "E": "$16\\text{ s}$"
+      },
+      "answer": "B",
+      "resolution": "Ordenando em rol crescente: $11,\\; 12,\\; 14,\\; \\mathbf{18},\\; 19,\\; 25,\\; 30$. Como $N = 7$ é ímpar, a mediana ocupa a $\\frac{7 + 1}{2} = 4^\\text{a}$ posição, valendo $18\\text{ s}$ (alternativa B; o distrator A toma o 4º termo sem ordenar)."
+    },
+    {
+      "id": "mat-n1-t08-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Os oito valores registrados em um teste de resistência foram $9,\\; 3,\\; 15,\\; 7,\\; 12,\\; 6,\\; 20$ e $10$. Qual é a mediana desse conjunto?",
+      "options": {
+        "A": "$9{,}0$",
+        "B": "$10{,}0$",
+        "C": "$10{,}25$",
+        "D": "$8{,}5$",
+        "E": "$9{,}5$"
+      },
+      "answer": "E",
+      "resolution": "Ordenando os $8$ valores em rol crescente: $3,\\; 6,\\; 7,\\; \\mathbf{9},\\; \\mathbf{10},\\; 12,\\; 15,\\; 20$. Como $N = 8$ é par, a mediana é a média do 4º e 5º termos: $\\frac{9 + 10}{2} = 9{,}5$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t08-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Em um levantamento censitário com $40$ residências sobre a variável 'número de filhos por residência', obteve-se: $0$ filhos ($6$ residências), $1$ filho ($15$ residências), $2$ filhos ($12$ residências), $3$ filhos ($5$ residências) e $4$ filhos ($2$ residências). A **moda** da variável 'número de filhos' é:",
+      "options": {
+        "A": "$15$",
+        "B": "$1$",
+        "C": "$2$",
+        "D": "$4$",
+        "E": "$8$"
+      },
+      "answer": "B",
+      "resolution": "A maior frequência observada é $15$ residências (distrator A), que corresponde ao valor de **$1$ filho** da variável pesquisada. Logo, a moda é $1$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t08-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Em uma oficina de robótica com $25$ participantes, a distribuição de idades é: $18$ anos ($4$ participantes), $19$ anos ($9$ participantes), $20$ anos ($7$ participantes) e $21$ anos ($5$ participantes). Utilizando frequência acumulada, a idade **mediana** desse grupo é:",
+      "options": {
+        "A": "$19{,}5$ anos.",
+        "B": "$20$ anos.",
+        "C": "$19$ anos.",
+        "D": "$18{,}5$ anos.",
+        "E": "$21$ anos."
+      },
+      "answer": "C",
+      "resolution": "Como $N = 25$ é ímpar, a mediana é o $\\frac{25 + 1}{2} = 13^\\circ$ elemento em ordem crescente. Acumulando as frequências: até $18$ anos são $4$ pessoas; até $19$ anos são $4 + 9 = 13$ pessoas — logo a 13ª posição corresponde exatamente a $19$ anos (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t08-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Dez estações pluviométricas de uma bacia hidrográfica registraram, em certo mês, os seguintes acumulados de chuva (em milímetros), listados por código de estação: $42,\\; 68,\\; 55,\\; 90,\\; 48,\\; 62,\\; 74,\\; 55,\\; 81$ e $60$.",
+      "command": "Qual é o valor da **mediana** dos acumulados de chuva dessas dez estações, em milímetros?",
+      "options": {
+        "A": "$55{,}0$",
+        "B": "$58{,}5$",
+        "C": "$63{,}5$",
+        "D": "$61{,}0$",
+        "E": "$60{,}0$"
+      },
+      "answer": "D",
+      "resolution": "Ordenando os $10$ valores em rol crescente: $42,\\; 48,\\; 55,\\; 55,\\; \\mathbf{60},\\; \\mathbf{62},\\; 68,\\; 74,\\; 81,\\; 90$. Como $N = 10$ é par, a mediana é a média do 5º e do 6º termos: $\\frac{60 + 62}{2} = 61{,}0\\text{ mm}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t08-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Durante $30$ dias úteis, um laboratório de análises clínicas contou quantas amostras de alta prioridade foram processadas por dia, resumindo os resultados na seguinte distribuição de frequências: $20$ amostras ($6$ dias), $25$ amostras ($9$ dias), $30$ amostras ($8$ dias) e $35$ amostras ($7$ dias).",
+      "command": "Respectivamente, a **moda** e a **mediana** do número diário de amostras processadas nesse período são:",
+      "options": {
+        "A": "$25$ e $25{,}0$.",
+        "B": "$25$ e $30{,}0$.",
+        "C": "$9$ e $27{,}5$.",
+        "D": "$30$ e $27{,}5$.",
+        "E": "$25$ e $27{,}5$."
+      },
+      "answer": "E",
+      "resolution": "A maior frequência é $9$ dias, logo $Mo = 25$ amostras. Com $N = 30$ (par), as posições centrais são a 15ª e a 16ª. Pela frequência acumulada: $F_{\\text{ac}}(20) = 6$, $F_{\\text{ac}}(25) = 15$ (15º termo $= 25$) e $F_{\\text{ac}}(30) = 23$ (16º termo $= 30$). Logo, $Md = \\frac{25 + 30}{2} = 27{,}5$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t08-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Em uma pequena startup de tecnologia trabalham $7$ pessoas: $6$ desenvolvedores que recebem R\\$ 3 000,00 cada um e o diretor-executivo, que recebe R\\$ 24 000,00. O setor de recursos humanos quer divulgar a medida de tendência central que melhor represente o salário típico da maioria da equipe sem sofrer distorção pelo valor extremo da diretoria.",
+      "command": "Qual medida deve ser escolhida, e quais são os valores da **mediana** e da **média** salariais dessa equipe, respectivamente?",
+      "options": {
+        "A": "Mediana; R\\$ 3 000,00 e R\\$ 6 000,00.",
+        "B": "Média; R\\$ 3 000,00 e R\\$ 6 000,00.",
+        "C": "Mediana; R\\$ 6 000,00 e R\\$ 3 000,00.",
+        "D": "Média; R\\$ 13 500,00 e R\\$ 6 000,00.",
+        "E": "Mediana; R\\$ 3 000,00 e R\\$ 13 500,00."
+      },
+      "answer": "A",
+      "resolution": "No rol ordenado de $7$ salários (seis de R\\$ 3 000,00 e um de R\\$ 24 000,00), o 4º termo é a mediana: R\\$ 3 000,00 (fiel ao padrão da equipe). Já a média é puxada pelo extremo para $\\frac{6 \\times 3\\,000 + 24\\,000}{7} = \\frac{42\\,000}{7} = \\text{R\\$ } 6\\,000{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t08-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "context": "O controle de atendimento de uma agência de serviços cronometrou o tempo de espera em fila de $100$ clientes em um dia típico, classificando-os nos seguintes tempos: $5\\text{ min}$ ($18$ clientes), $10\\text{ min}$ ($26$ clientes), $15\\text{ min}$ ($31$ clientes), $20\\text{ min}$ ($15$ clientes) e $25\\text{ min}$ ($10$ clientes).",
+      "command": "O tempo **mediano** de espera desses $100$ clientes foi de:",
+      "options": {
+        "A": "$10\\text{ min}$",
+        "B": "$15\\text{ min}$",
+        "C": "$12{,}5\\text{ min}$",
+        "D": "$13{,}65\\text{ min}$",
+        "E": "$20\\text{ min}$"
+      },
+      "answer": "B",
+      "resolution": "Para $N = 100$ clientes, as posições centrais são a 50ª e a 51ª. Calculando a frequência acumulada: $F_{\\text{ac}}(5) = 18$, $F_{\\text{ac}}(10) = 18 + 26 = 44$ e $F_{\\text{ac}}(15) = 44 + 31 = 75$. Como tanto a 50ª quanto a 51ª posição caem no bloco de $15\\text{ min}$, a mediana vale $\\frac{15 + 15}{2} = 15\\text{ min}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t08-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Um corredor de rua registrou seus tempos (em minutos) nas primeiras seis provas de $10\\text{ km}$ do ano: $44,\\; 48,\\; 42,\\; 51,\\; 46$ e $53$. Após disputar uma sétima prova de $10\\text{ km}$ em tempo $t$ (em minutos), ele observou que a nova **mediana** do conjunto completo de sete provas passou a ser exatamente $48\\text{ minutos}$.",
+      "command": "Qual é o **menor** tempo $t$, em minutos, que esse corredor pode ter feito na sétima prova?",
+      "options": {
+        "A": "$46$",
+        "B": "$47$",
+        "C": "$48$",
+        "D": "$49$",
+        "E": "$50$"
+      },
+      "answer": "C",
+      "resolution": "Ordenando os $6$ tempos já realizados: $42,\\; 44,\\; 46,\\; 48,\\; 51,\\; 53$. Com $7$ provas, a mediana será a 4ª posição do novo rol ordenado. Como já há exatamente $3$ tempos menores que $48$ ($42, 44, 46$), para que $48$ ocupe a 4ª posição é necessário e suficiente que $t \\ge 48$ (colocando $t$ da 5ª posição em diante ou empatado com $48$). Logo, o menor valor possível é $t = 48\\text{ min}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t08-l03-c01",
+      "kind": "pegadinha",
+      "front": "Qual é o passo nº 1 obrigatório antes de calcular a **mediana** de qualquer lista de dados no ENEM?",
+      "back": "**Ordenar os valores** em ordem crescente (ou decrescente) — jamais pegue o termo central da tabela na ordem cronológica!"
+    },
+    {
+      "id": "mat-n1-t08-l03-c02",
+      "kind": "formula",
+      "front": "Após ordenar $N$ dados, como localizar a posição da **mediana** quando $N$ é ímpar e quando $N$ é par?",
+      "back": "**$N$ ímpar:** termo único da posição $\\frac{N + 1}{2}$ · **$N$ par:** média aritmética dos termos das posições $\\frac{N}{2}$ e $\\frac{N}{2} + 1$."
+    },
+    {
+      "id": "mat-n1-t08-l03-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em uma tabela onde 'nota $7$' aparece '$15$ vezes' (maior contagem), qual é a **moda**: $7$ ou $15$?",
+      "back": "A moda é **$7$** (o valor da **variável** mais frequente, jamais a própria contagem $15$!)."
+    },
+    {
+      "id": "mat-n1-t08-l03-c04",
+      "kind": "relacao",
+      "front": "Como encontrar a mediana em uma tabela de $100$ observações sem escrever os $100$ números no papel?",
+      "back": "Some as frequências na ordem crescente da variável (**frequência acumulada $F_{\\text{ac}}$**) até encontrar onde caem a 50ª e a 51ª posições."
+    },
+    {
+      "id": "mat-n1-t08-l03-c05",
+      "kind": "definicao",
+      "front": "Entre média e mediana, qual delas é **robusta** (não se distorce) na presença de valores extremos (*outliers*)?",
+      "back": "A **mediana**, pois depende apenas das posições centrais do rol ordenado, e não da magnitude dos extremos."
+    },
+    {
+      "id": "mat-n1-t08-l03-c06",
+      "kind": "pegadinha",
+      "front": "Em uma tabela com $N = 30$ (par), se $F_{\\text{ac}}(25) = 15$ e $F_{\\text{ac}}(30) = 23$, quanto vale a mediana?",
+      "back": "**$27{,}5$**, pois a 15ª posição fecha em $25$ e a 16ª posição já começa na linha seguinte ($30$): $\\frac{25 + 30}{2} = 27{,}5$."
+    }
+  ]
+}

@@ -34,16 +34,10 @@ export type EnemSubjectId = z.infer<typeof EnemSubjectIdSchema>;
 export const LessonProfileSchema = z.enum(['exatas_natureza', 'linguagens_humanas']);
 export type LessonProfile = z.infer<typeof LessonProfileSchema>;
 
-export const LevelSlugSchema = z.enum(['base', 'essencial', 'aprofundamento']);
+export const LevelSlugSchema = z.enum(['n1', 'n2', 'n3']);
 export type LevelSlug = z.infer<typeof LevelSlugSchema>;
 
-export const LEVEL_ORDER: readonly LevelSlug[] = ['base', 'essencial', 'aprofundamento'] as const;
-
-export const LEVEL_CODE_MAP: Record<LevelSlug, 'base' | 'ess' | 'apr'> = {
-  base: 'base',
-  essencial: 'ess',
-  aprofundamento: 'apr',
-};
+export const LEVEL_ORDER: readonly LevelSlug[] = ['n1', 'n2', 'n3'] as const;
 
 export const OptionLetterSchema = z.enum(['A', 'B', 'C', 'D', 'E']);
 export type OptionLetter = z.infer<typeof OptionLetterSchema>;
@@ -270,8 +264,7 @@ export function buildExpectedLessonId(
   lessonNumberStr: string
 ): string {
   const sub3 = ENEM_SUBJECTS_META[subjectId].sub3;
-  const levelCode = LEVEL_CODE_MAP[levelId];
-  return `${sub3}-${levelCode}-${topicId}-l${lessonNumberStr}`;
+  return `${sub3}-${levelId}-${topicId}-l${lessonNumberStr}`;
 }
 
 export const SvgFigureSchema = z

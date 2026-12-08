@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t02-l05",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Conversão de área, volume e capacidade (m³ ↔ L)",
+  "subtitle": "Escadas quadrática e cúbica, hectares, pontes litro/mililitro e pluviometria no ENEM",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Converter unidades de área ($1\\text{ m}^2 = 10^4\\text{ cm}^2$, $1\\text{ ha} = 10^4\\text{ m}^2$, $1\\text{ km}^2 = 100\\text{ ha}$) aplicando o expoente quadrático ao fator linear.",
+    "Converter unidades de volume e capacidade usando as três pontes universais ($1\\text{ m}^3 = 1\\,000\\text{ L}$, $1\\text{ dm}^3 = 1\\text{ L}$, $1\\text{ cm}^3 = 1\\text{ mL}$).",
+    "Resolver problemas clássicos do ENEM de caixas-d'água e índice pluviométrico ($1\\text{ mm de chuva} = 1\\text{ L/m}^2$)."
+  ],
+  "prerequisites": ["mat-n1-t02-l04"],
+  "theory": {
+    "hook": "Não existe prova de Matemática do ENEM sem pelo menos uma questão convertendo metros cúbicos de um reservatório em litros, áreas agrárias em hectares ou milímetros de chuva em volume captado por um telhado.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Por que área salta de 100 em 100 e volume salta de 1 000 em 1 000",
+        "intuition": "Como $1\\text{ m} = 10\\text{ dm} = 100\\text{ cm}$, um quadrado de $1\\text{ m}$ de lado tem área $(100\\text{ cm})^2 = 10\\,000\\text{ cm}^2$, e um cubo de $1\\text{ m}$ de aresta comporta $(10\\text{ dm})^3 = 1\\,000\\text{ dm}^3$. Basta elevar a relação linear ao quadrado (área) ou ao cubo (volume)!",
+        "formalDefinition": "• **Áreas e medidas agrárias:** $1\\text{ m}^2 = 100\\text{ dm}^2 = 10^4\\text{ cm}^2 = 10^6\\text{ mm}^2$; $1\\text{ hectare (ha)} = 1\\text{ hm}^2 = 10\\,000\\text{ m}^2$ (quadrado de $100\\text{ m} \\times 100\\text{ m}$); e $1\\text{ km}^2 = 10^6\\text{ m}^2 = 100\\text{ ha}$.\n• **Volumes e Capacidades:** $1\\text{ dm}^3 = 1\\text{ L}$, o que gera imediatamente $1\\text{ m}^3 = 1\\,000\\text{ L}$ e $1\\text{ cm}^3 = 1\\text{ mL}$.",
+        "figure": {
+          "src": "figures/t02-cubo-litro.svg",
+          "alt": "Cubo de 1 metro de aresta subdividido em arestas de 10 decímetros para evidenciar que 1 metro cúbico contém 1 000 decímetros cúbicos (1 000 litros)."
+        }
+      },
+      {
+        "type": "equation",
+        "title": "As Três Pontes de Ouro Volume ↔ Capacidade e Índice Pluviométrico",
+        "latex": "1\\text{ m}^3 = 1\\,000\\text{ L}, \\qquad 1\\text{ dm}^3 = 1\\text{ L}, \\qquad 1\\text{ cm}^3 = 1\\text{ mL}",
+        "variables": [
+          { "symbol": "V", "meaning": "Volume geométrico (m³, dm³, cm³)", "unitSI": "m³" },
+          { "symbol": "C", "meaning": "Capacidade fluida equivalente em litros (L) ou mililitros (mL)", "unitSI": "1 L = 10⁻³ m³" }
+        ],
+        "proportionality": "Na meteorologia, uma chuva de $h\\text{ milímetros}$ forma uma lâmina de espessura $1\\text{ mm} = 10^{-3}\\text{ m}$ sobre cada $1\\text{ m}^2$ de superfície horizontal, o que resulta em volume $V = 1\\text{ m}^2 \\times 10^{-3}\\text{ m} = 10^{-3}\\text{ m}^3 = 1\\text{ L}$. Portanto: **$1\\text{ mm de chuva} = 1\\text{ L por m}^2$**.",
+        "conditions": "Na captação de chuva por telhados inclinados, a área que determina o volume coletado é a **projeção horizontal** (planta baixa) da cobertura."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O problema mistura dimensões em metros e centímetros e pede a capacidade final em litros.",
+        "rule": "Escolha **um único atalho** antes de multiplicar as três dimensões:\n• Se converter as arestas para **decímetros** ($1\\text{ m} = 10\\text{ dm}$, $10\\text{ cm} = 1\\text{ dm}$), o produto já sai direto em $\\text{dm}^3 = \\text{litros}$!\n• Se calcular em $\\text{m}^3$, basta multiplicar o resultado final por $1\\,000$ para obter litros."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t02-l05-ex01",
+      "title": "Captação de chuva em telhado para cisterna em m³",
+      "statement": "A cobertura de um galpão possui projeção horizontal de 120 m² e direciona toda a água pluvial captada, sem perdas, para uma cisterna inicialmente vazia de 6 m³ de capacidade. Após uma chuva acumulada de 35 mm, quantos litros entraram na cisterna e quantos metros cúbicos livres ainda restaram?",
+      "extractedData": [
+        "Área horizontal de captação: $A = 120\\text{ m}^2$",
+        "Precipitação: $35\\text{ mm} = 35\\text{ L/m}^2$ · Capacidade total: $6\\text{ m}^3 = 6\\,000\\text{ L}$"
+      ],
+      "strategy": "Multiplicar a lâmina em $\\text{L/m}^2$ pela área em $\\text{m}^2$ para obter o volume em litros e converter para $\\text{m}^3$ dividindo por $1\\,000$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o volume captado usando 1 mm = 1 L/m²:",
+          "expression": "$V_{\\text{captado}} = 35\\text{ L/m}^2 \\times 120\\text{ m}^2 = 4\\,200\\text{ L}$"
+        },
+        {
+          "reasoning": "Convertemos os litros para metros cúbicos e subtraímos da capacidade da cisterna:",
+          "expression": "$4\\,200\\text{ L} = 4{,}2\\text{ m}^3 \\implies V_{\\text{livre}} = 6{,}0 - 4{,}2 = 1{,}8\\text{ m}^3$"
+        }
+      ],
+      "sanityCheck": "Calculando direto em metros: $120\\text{ m}^2 \\times 0{,}035\\text{ m} = 4{,}2\\text{ m}^3 = 4\\,200\\text{ L}$.",
+      "conclusion": "Entraram 4 200 litros na cisterna e ainda restaram 1,8 m³ livres."
+    },
+    {
+      "id": "mat-n1-t02-l05-ex02",
+      "title": "Conversão integrada entre km², hectares, m³ e litros",
+      "statement": "Uma fazenda possui área total de 2,4 km², dos quais 75 hectares são ocupados por um pomar irrigado. Em um ciclo mensal, o sistema aplica 40 m³ de água por hectare do pomar. Que fração da área total da fazenda o pomar ocupa e quantos milhões de litros de água foram aplicados nesse ciclo?",
+      "extractedData": [
+        "Área da fazenda: $2{,}4\\text{ km}^2$ ($1\\text{ km}^2 = 100\\text{ ha}$)",
+        "Área do pomar: $75\\text{ ha}$ · Lâmina mensal: $40\\text{ m}^3/\\text{ha}$"
+      ],
+      "strategy": "Converter $2{,}4\\text{ km}^2$ para hectares para formar a fração adimensional e converter o volume total de $\\text{m}^3$ para litros ($\\times 1\\,000$).",
+      "steps": [
+        {
+          "reasoning": "Convertemos a área da fazenda para hectares e simplificamos a razão:",
+          "expression": "$2{,}4\\text{ km}^2 = 2{,}4 \\times 100 = 240\\text{ ha} \\implies f = \\frac{75}{240} = \\frac{5}{16}$"
+        },
+        {
+          "reasoning": "Calculamos o volume aplicado em m³ e convertemos para litros:",
+          "expression": "$V = 75\\text{ ha} \\times 40\\text{ m}^3/\\text{ha} = 3\\,000\\text{ m}^3 = 3\\,000 \\times 1\\,000\\text{ L} = 3\\,000\\,000\\text{ L}$"
+        }
+      ],
+      "sanityCheck": "$3\\,000\\,000\\text{ L} = 3 \\times 10^6\\text{ L} = 3\\text{ milhões de litros}$.",
+      "conclusion": "O pomar ocupa 5/16 da fazenda e recebeu 3 milhões de litros de água."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t02-l05-tr01",
+      "title": "Usar fator linear (10 ou 100) em conversões de área e volume",
+      "mistake": "Escrever $1\\text{ m}^2 = 100\\text{ cm}^2$ (esquecendo de elevar $100$ ao quadrado) ou $1\\text{ m}^3 = 100\\text{ L}$.",
+      "fix": "Olhe para o expoente da unidade! Se está ao **quadrado**, eleve o fator linear ao quadrado ($1\\text{ m}^2 = (100\\text{ cm})^2 = 10^4\\text{ cm}^2$); se está ao **cubo**, eleve ao cubo ($1\\text{ m}^3 = (10\\text{ dm})^3 = 1\\,000\\text{ dm}^3 = 1\\,000\\text{ L}$)."
+    },
+    {
+      "id": "mat-n1-t02-l05-tr02",
+      "title": "Confundir 1 hectare com 1 000 m² ou 100 000 m²",
+      "mistake": "Errar uma ordem de grandeza ao converter hectares para metros quadrados ou quilômetros quadrados.",
+      "fix": "Associe o hectare ao quarteirão padrão de **$100\\text{ m} \\times 100\\text{ m} = 10\\,000\\text{ m}^2$**. Como $1\\text{ km} \\times 1\\text{ km}$ acomoda $10 \\times 10$ quarteirões, $1\\text{ km}^2 = 100\\text{ ha}$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t02-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H10",
+      "command": "Somando os volumes $0{,}045\\text{ m}^3 + 12\\text{ dm}^3 + 500\\text{ cm}^3$ e expressando o total em litros, obtém-se:",
+      "options": {
+        "A": "$17{,}45\\text{ L}$",
+        "B": "$56{,}95\\text{ L}$",
+        "C": "$62{,}0\\text{ L}$",
+        "D": "$57{,}5\\text{ L}$",
+        "E": "$107{,}0\\text{ L}$"
+      },
+      "answer": "D",
+      "resolution": "Convertendo cada parcela para litros: $0{,}045\\text{ m}^3 = 0{,}045 \\times 1\\,000 = 45\\text{ L}$; $12\\text{ dm}^3 = 12\\text{ L}$ (pois $1\\text{ dm}^3 = 1\\text{ L}$); e $500\\text{ cm}^3 = 500\\text{ mL} = 0{,}5\\text{ L}$. Somando: $45 + 12 + 0{,}5 = 57{,}5\\text{ L}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t02-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H10",
+      "command": "Para revestir integralmente um piso plano de $85\\text{ m}^2$ com placas cerâmicas de área unitária igual a $2\\,500\\text{ cm}^2$, sem perdas ou recortes desperdiçados, a quantidade exata de placas necessárias é:",
+      "options": {
+        "A": "$34$",
+        "B": "$340$",
+        "C": "$3\\,400$",
+        "D": "$212$",
+        "E": "$425$"
+      },
+      "answer": "B",
+      "resolution": "Como $1\\text{ m}^2 = 10\\,000\\text{ cm}^2$, cada placa cobre $\\frac{2\\,500}{10\\,000} = 0{,}25\\text{ m}^2$ (um quarto de metro quadrado). Dividindo a área total pela área de uma placa: $\\frac{85}{0{,}25} = 85 \\times 4 = 340$ placas (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t02-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H10",
+      "command": "Uma reserva biológica estadual abrange uma superfície contínua de $3{,}6\\text{ km}^2$. Expressa em hectares ($1\\text{ ha} = 10\\,000\\text{ m}^2$), essa superfície corresponde a:",
+      "options": {
+        "A": "$36\\text{ ha}$",
+        "B": "$3\\,600\\text{ ha}$",
+        "C": "$36\\,000\\text{ ha}$",
+        "D": "$360\\text{ ha}$",
+        "E": "$180\\text{ ha}$"
+      },
+      "answer": "D",
+      "resolution": "Como $1\\text{ km}^2 = (1\\,000\\text{ m})^2 = 1\\,000\\,000\\text{ m}^2$ e $1\\text{ ha} = 10\\,000\\text{ m}^2$, temos $1\\text{ km}^2 = \\frac{1\\,000\\,000}{10\\,000} = 100\\text{ ha}$. Logo, $3{,}6\\text{ km}^2 = 3{,}6 \\times 100 = 360\\text{ ha}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t02-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H10",
+      "command": "Um dosador veterinário aspira exatamente $4\\text{ cm}^3$ de solução por aplicação. O número máximo de aplicações completas que podem ser retiradas de um reservatório contendo $0{,}2\\text{ dm}^3$ dessa solução é:",
+      "options": {
+        "A": "$5$",
+        "B": "$20$",
+        "C": "$500$",
+        "D": "$80$",
+        "E": "$50$"
+      },
+      "answer": "E",
+      "resolution": "Sabendo que $1\\text{ dm} = 10\\text{ cm}$, segue que $1\\text{ dm}^3 = 1\\,000\\text{ cm}^3$. Assim, $0{,}2\\text{ dm}^3 = 0{,}2 \\times 1\\,000 = 200\\text{ cm}^3$ (ou $200\\text{ mL}$). Dividindo por $4\\text{ cm}^3$ por aplicação: $\\frac{200}{4} = 50$ aplicações (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t02-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Uma piscina semiolímpica de treinamento possui formato de bloco retangular com medidas internas de $8\\text{ m}$ de largura, $4{,}5\\text{ m}$ de comprimento em uma raia demarcada de aquecimento e profundidade uniforme de $1{,}5\\text{ m}$. Para evitar transbordamento durante o uso, ela foi abastecida até atingir exatamente $\\frac{5}{6}$ de sua capacidade máxima.",
+      "command": "O volume de água contido nesse tanque de aquecimento, em litros, é igual a:",
+      "options": {
+        "A": "$45\\,000\\text{ L}$",
+        "B": "$54\\,000\\text{ L}$",
+        "C": "$4\\,500\\text{ L}$",
+        "D": "$48\\,000\\text{ L}$",
+        "E": "$36\\,000\\text{ L}$"
+      },
+      "answer": "A",
+      "resolution": "O volume geométrico total do bloco retangular é $V_{\\text{total}} = 8 \\times 4{,}5 \\times 1{,}5 = 36 \\times 1{,}5 = 54\\text{ m}^3 = 54\\,000\\text{ L}$ (distrator B). Como apenas $\\frac{5}{6}$ da capacidade foram preenchidos, o volume de água presente é $\\frac{5}{6} \\times 54\\,000 = 5 \\times 9\\,000 = 45\\,000\\text{ L}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t02-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H12",
+      "context": "A fatura mensal da companhia de saneamento de um edifício residencial com $48$ apartamentos ocupados registrou consumo global de $432\\text{ m}^3$ de água ao longo de um mês de $30$ dias.",
+      "command": "O consumo médio diário de água por apartamento nesse edifício, expresso em litros, foi de:",
+      "options": {
+        "A": "$30\\text{ L}$",
+        "B": "$300\\text{ L}$",
+        "C": "$270\\text{ L}$",
+        "D": "$450\\text{ L}$",
+        "E": "$9\\,000\\text{ L}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo o consumo mensal para litros: $432\\text{ m}^3 = 432\\,000\\text{ L}$. Dividindo pelos $30$ dias do mês, o edifício consumiu $\\frac{432\\,000}{30} = 14\\,400\\text{ L/dia}$. Dividindo igualmente pelos $48$ apartamentos: $\\frac{14\\,400}{48} = 300\\text{ L}$ por apartamento por dia (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t02-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H14",
+      "context": "Em um centro logístico sustentável, o telhado possui área de projeção horizontal de $800\\text{ m}^2$ equipada com calhas coletoras. Durante um evento meteorológico em que choveu $45\\text{ mm}$ ($1\\text{ mm} = 1\\text{ L/m}^2$), o filtro automático descartou os primeiros $10\\%$ (um décimo) do volume precipitado para limpeza da cobertura, encaminhando os $\\frac{9}{10}$ restantes para módulos de armazenamento com capacidade de $8\\,100\\text{ L}$ cada.",
+      "command": "Com a água efetivamente aproveitada nessa chuva, foi possível encher completamente quantos módulos de armazenamento?",
+      "options": {
+        "A": "$3$",
+        "B": "$5$",
+        "C": "$4$",
+        "D": "$6$",
+        "E": "$2$"
+      },
+      "answer": "C",
+      "resolution": "O volume total precipitado sobre a cobertura foi de $45\\text{ L/m}^2 \\times 800\\text{ m}^2 = 36\\,000\\text{ L}$. Descontando o décimo descartado, o volume aproveitado foi $\\frac{9}{10} \\times 36\\,000 = 32\\,400\\text{ L}$. Dividindo pela capacidade de cada módulo ($8\\,100\\text{ L}$): $\\frac{32\\,400}{8\\,100} = 4$ módulos completos (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t02-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Um laticínio armazena $12{,}96\\text{ m}^3$ de bebida láctea pasteurizada em um tanque isotérmico. Todo esse volume será envasado sem perdas em embalagens individuais com volume líquido de $900\\text{ cm}^3$ cada uma, as quais saem da linha agrupadas em caixas fechadas com $12$ embalagens.",
+      "command": "Ao final do envase de todo o tanque, o número exato de caixas fechadas obtidas será:",
+      "options": {
+        "A": "$120$",
+        "B": "$1\\,080$",
+        "C": "$1\\,440$",
+        "D": "$1\\,200$",
+        "E": "$14\\,400$"
+      },
+      "answer": "D",
+      "resolution": "Convertendo ambos os volumes para litros: o tanque contém $12{,}96 \\times 1\\,000 = 12\\,960\\text{ L}$, e cada embalagem de $900\\text{ cm}^3 = 900\\text{ mL}$ comporta $0{,}9\\text{ L}$. Assim, cada caixa com $12$ embalagens comporta $12 \\times 0{,}9 = 10{,}8\\text{ L}$. Dividindo o volume total pelo volume de uma caixa: $\\frac{12\\,960}{10{,}8} = \\frac{129\\,600}{108} = 1\\,200$ caixas (alternativa D; o distrator E traz o total de embalagens avulsas)."
+    },
+    {
+      "id": "mat-n1-t02-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C3-H14",
+      "context": "Um parque ambiental municipal ocupa área total de $1{,}8\\text{ km}^2$. O levantamento por satélite revelou que $135\\text{ hectares}$ desse território já possuem mata nativa consolidada, enquanto toda a área degradada restante receberá um projeto de reflorestamento com densidade de plantio de $1$ muda nativa para cada $25\\text{ m}^2$ de terreno.",
+      "command": "A quantidade total de mudas nativas necessárias para reflorestar toda a área degradada do parque é igual a:",
+      "options": {
+        "A": "$1\\,800$",
+        "B": "$7\\,200$",
+        "C": "$15\\,000$",
+        "D": "$180\\,000$",
+        "E": "$18\\,000$"
+      },
+      "answer": "E",
+      "resolution": "Como $1\\text{ km}^2 = 100\\text{ ha}$, a área total do parque é $1{,}8 \\times 100 = 180\\text{ ha}$. Subtraindo os $135\\text{ ha}$ preservados, restam $180 - 135 = 45\\text{ ha}$ para reflorestamento. Convertendo para metros quadrados ($1\\text{ ha} = 10\\,000\\text{ m}^2$), temos $45 \\times 10\\,000 = 450\\,000\\text{ m}^2$. A razão de $1$ muda a cada $25\\text{ m}^2$ exige $\\frac{450\\,000}{25} = 18\\,000$ mudas (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t02-l05-c01",
+      "kind": "formula",
+      "front": "Quais são as 3 pontes fundamentais entre unidades de volume ($\\text{m}^3, \\text{dm}^3, \\text{cm}^3$) e capacidade ($\\text{L}, \\text{mL}$)?",
+      "back": "$1\\text{ m}^3 = 1\\,000\\text{ L}$ · $1\\text{ dm}^3 = 1\\text{ L}$ · $1\\text{ cm}^3 = 1\\text{ mL}$."
+    },
+    {
+      "id": "mat-n1-t02-l05-c02",
+      "kind": "definicao",
+      "front": "O que significa fisicamente um índice pluviométrico de $1\\text{ mm}$ de chuva no ENEM?",
+      "back": "Equivale exatamente a **$1\\text{ litro}$ de água por cada $1\\text{ m}^2$** de área horizontal de captação ($1\\text{ mm} = 1\\text{ L/m}^2$)."
+    },
+    {
+      "id": "mat-n1-t02-l05-c03",
+      "kind": "formula",
+      "front": "Quanto vale $1\\text{ hectare (ha)}$ em $\\text{m}^2$ e quantos hectares cabem em $1\\text{ km}^2$?",
+      "back": "$1\\text{ ha} = 10\\,000\\text{ m}^2$ (quadrado de $100\\text{ m} \\times 100\\text{ m}$) e $1\\text{ km}^2 = 100\\text{ ha}$."
+    },
+    {
+      "id": "mat-n1-t02-l05-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quantos $\\text{cm}^2$ existem em $1\\text{ m}^2$ e quantos $\\text{cm}^3$ existem em $1\\text{ m}^3$?",
+      "back": "$1\\text{ m}^2 = (100\\text{ cm})^2 = 10^4\\text{ cm}^2 = 10\\,000\\text{ cm}^2$ · $1\\text{ m}^3 = (100\\text{ cm})^3 = 10^6\\text{ cm}^3$."
+    },
+    {
+      "id": "mat-n1-t02-l05-c05",
+      "kind": "definicao",
+      "front": "Qual o atalho mais rápido para achar o volume de uma caixa diretamente em litros?",
+      "back": "Converta as três arestas para **decímetros** ($\\text{dm}$) antes de multiplicar, pois $1\\text{ dm}^3 = 1\\text{ L}$."
+    },
+    {
+      "id": "mat-n1-t02-l05-c06",
+      "kind": "relacao",
+      "front": "Qual o fator multiplicativo entre unidades vizinhas na escada linear ($\\text{m}$), de área ($\\text{m}^2$) e de volume ($\\text{m}^3$)?",
+      "back": "**Linear:** de $10$ em $10$ ($10^1$) · **Área:** de $100$ em $100$ ($10^2$) · **Volume:** de $1\\,000$ em $1\\,000$ ($10^3$)."
+    }
+  ]
+}

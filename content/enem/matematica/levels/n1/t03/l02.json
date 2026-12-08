@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t03-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Proporção direta, constante k e divisão diretamente proporcional",
+  "subtitle": "Propriedade fundamental das proporções, rateios societários, misturas e reagente limitante",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Reconhecer grandezas estritamente proporcionais pela constância do quociente ($y/x = k$, com $y(0) = 0$).",
+    "Dividir qualquer montante em partes diretamente proporcionais (simples ou compostas) em uma única linha pelo método da constante $k$.",
+    "Resolver problemas de misturas, diluições e estoque limitante mantendo fixa a razão entre os componentes."
+  ],
+  "prerequisites": ["mat-n1-t03-l01"],
+  "theory": {
+    "hook": "Ratear o lucro de uma sociedade conforme o capital e o tempo de cada sócio, ajustar o traço de uma argamassa ou descobrir quanto adicionar a uma mistura para mudar sua proporção: o método da constante $k$ transforma todos esses problemas numa equação linear limpa.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Propriedade Fundamental e Lei da Proporcionalidade Direta",
+        "latex": "\\frac{a}{b} = \\frac{c}{d} \\iff a \\cdot d = b \\cdot c, \\qquad \\frac{y}{x} = k \\iff y = k \\cdot x",
+        "variables": [
+          { "symbol": "a, b, c, d", "meaning": "Termos da proporção (com b != 0 e d != 0)", "unitSI": "unidades compatíveis par a par" },
+          { "symbol": "k", "meaning": "Constante de proporcionalidade (taxa por unidade)", "unitSI": "unidade de y / unidade de x" }
+        ],
+        "proportionality": "Duas grandezas $y$ e $x$ são diretamente proporcionais se, e somente se, multiplicar $x$ por qualquer fator real positivo $\\lambda$ multiplica $y$ pelo mesmo fator $\\lambda$ (dobrar $x$ dobra $y$; triplicar $x$ triplica $y$).",
+        "conditions": "Exige obrigatoriamente que $y = 0$ quando $x = 0$ (reta passando pela origem). Se existir parcela fixa inicial ($y = ax + b$ com $b \\neq 0$, como tarifa básica de energia ou bandeirada), $y$ e $x$ **não** são diretamente proporcionais!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Método da constante k na divisão diretamente proporcional",
+        "steps": [
+          "1. Simplifique os pesos $(p_1, p_2, \\dots, p_n)$ dividindo todos pelo seu $\\operatorname{MDC}$ (ex.: $24\\,000 : 36\\,000 : 60\\,000 \\xrightarrow{\\div 12\\,000} 2 : 3 : 5$). Se a divisão for simultaneamente proporcional a dois fatores (ex.: capital $\\times$ tempo), multiplique os dois fatores de cada pessoa para formar seu peso composto.",
+          "2. Escreva cada cota como $c_i = p_i \\cdot k$ e some todas igualando ao total $T$: $(p_1 + p_2 + \\dots + p_n) \\cdot k = T$.",
+          "3. Encontre o valor unitário $k$ e multiplique apenas pelo peso pedido no comando (ou pela diferença $(p_j - p_i)k$)."
+        ],
+        "summary": "Em problemas de mistura na razão $a : b$, o total da mistura possui $(a + b)$ partes: o primeiro componente responde por $\\frac{a}{a+b}$ do total (e não por $\\frac{a}{b}$!)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Você dispõe de estoques fixos de dois ingredientes que precisam reagir/misturar-se na razão exata A : B e quer saber a quantidade máxima de mistura produzível.",
+        "rule": "Teste qual ingrediente acaba primeiro (**limitante**): calcule quantos 'lotes' cada estoque permite ($k_1 = \\frac{\\text{Estoque}_1}{A}$ e $k_2 = \\frac{\\text{Estoque}_2}{B}$) e use obrigatoriamente o **menor** valor $k_{\\min} = \\min(k_1, k_2)$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t03-l02-ex01",
+      "title": "Rateio societário pelo método da constante k",
+      "statement": "Três sócios investiram R\\$ 24 000,00, R\\$ 36 000,00 e R\\$ 60 000,00 na montagem de uma torrefação e acordaram dividir o lucro trimestral de R\\$ 45 000,00 de forma diretamente proporcional ao capital investido. Quanto coube a cada sócio?",
+      "extractedData": [
+        "Capitais: $24\\,000$, $36\\,000$ e $60\\,000$ reais",
+        "Lucro total a repartir: $T = \\text{R\\$ } 45\\,000{,}00$"
+      ],
+      "strategy": "Simplificar a razão entre os capitais por $12\\,000$, expressar as cotas em função de $k$ e igualar a soma ao lucro total.",
+      "steps": [
+        {
+          "reasoning": "Simplificamos os pesos dividindo todos por 12 000:",
+          "expression": "$24\\,000 : 36\\,000 : 60\\,000 \\implies 2 : 3 : 5$"
+        },
+        {
+          "reasoning": "Somamos as partes proporcionais e achamos a constante k:",
+          "expression": "$2k + 3k + 5k = 45\\,000 \\implies 10k = 45\\,000 \\implies k = 4\\,500$"
+        },
+        {
+          "reasoning": "Calculamos a parcela individual de cada sócio:",
+          "expression": "$c_1 = 2k = \\text{R\\$ } 9\\,000{,}00, \\quad c_2 = 3k = \\text{R\\$ } 13\\,500{,}00, \\quad c_3 = 5k = \\text{R\\$ } 22\\,500{,}00$"
+        }
+      ],
+      "sanityCheck": "Soma das cotas: $9\\,000 + 13\\,500 + 22\\,500 = 45\\,000$. O terceiro sócio investiu metade do capital total ($60/120$) e recebeu metade do lucro ($22\\,500$).",
+      "conclusion": "Os sócios receberam R\\$ 9 000,00, R\\$ 13 500,00 e R\\$ 22 500,00."
+    },
+    {
+      "id": "mat-n1-t03-l02-ex02",
+      "title": "Traço de concreto em partes proporcionais",
+      "statement": "Em uma obra civil, o traço seco de um concreto mistura cimento, areia e brita na proporção em massa 1 : 2,5 : 3,5. Para preparar 2 800 kg dessa mistura seca, quantos sacos de 50 kg de cimento e quantos quilogramas de areia são necessários?",
+      "extractedData": [
+        "Razão em massa (cimento : areia : brita): $1 : 2{,}5 : 3{,}5$",
+        "Massa total da mistura seca: $2\\,800\\text{ kg}$ · Saco de cimento: $50\\text{ kg}$"
+      ],
+      "strategy": "Somar todas as partes do traço para achar o valor em kg de $1$ parte ($k$) e calcular cimento e areia.",
+      "steps": [
+        {
+          "reasoning": "Somamos os pesos do traço e igualamos aos 2 800 kg:",
+          "expression": "$(1 + 2{,}5 + 3{,}5)k = 2\\,800 \\implies 7k = 2\\,800 \\implies k = 400\\text{ kg}$"
+        },
+        {
+          "reasoning": "Determinamos a massa de cimento (em sacos de 50 kg) e a massa de areia:",
+          "expression": "$m_{\\text{cim}} = 1k = 400\\text{ kg} = \\frac{400}{50} = 8\\text{ sacos}; \\quad m_{\\text{areia}} = 2{,}5 \\times 400 = 1\\,000\\text{ kg}$"
+        }
+      ],
+      "sanityCheck": "Brita $= 3{,}5 \\times 400 = 1\\,400\\text{ kg}$; soma $400 + 1\\,000 + 1\\,400 = 2\\,800\\text{ kg}$.",
+      "conclusion": "São necessários 8 sacos de cimento e 1 000 kg de areia."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t03-l02-tr01",
+      "title": "Confundir razão parte/parte (a : b) com razão parte/total (a / (a + b))",
+      "mistake": "Se um xarope dilui $2$ partes de extrato para $13$ partes de água, multiplicar o volume total de $90\\text{ L}$ por $\\frac{2}{13}$ em vez de $\\frac{2}{2 + 13} = \\frac{2}{15}$.",
+      "fix": "Leia com precisão se a razão compara **componente com componente** ($2 + 13 = 15$ partes no total) ou **componente com a mistura pronta**."
+    },
+    {
+      "id": "mat-n1-t03-l02-tr02",
+      "title": "Esquecer que adicionar um ingrediente puro também aumenta o volume total",
+      "mistake": "Em $160\\text{ L}$ de mistura ($40\\text{ L}$ de álcool + $120\\text{ L}$ de gasolina), achar que a nova fração $\\frac{2}{5}$ de álcool é calculada sobre os $160\\text{ L}$ antigos.",
+      "fix": "Ancore a conta no componente que **não mudou**! A gasolina continua com $120\\text{ L}$; se a nova razão álcool/gasolina é $\\frac{2}{3}$, basta fazer $\\frac{40 + x}{120} = \\frac{2}{3}$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t03-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H15",
+      "command": "Três números positivos $x, y$ e $z$ satisfazem $\\frac{x}{4} = \\frac{y}{7} = \\frac{z}{9}$ e $x + y + z = 140$. O valor da diferença $y - x$ é:",
+      "options": {
+        "A": "$14$",
+        "B": "$21$",
+        "C": "$28$",
+        "D": "$35$",
+        "E": "$49$"
+      },
+      "answer": "B",
+      "resolution": "Igualando a razão comum a $k$, temos $x = 4k$, $y = 7k$ e $z = 9k$. Pela soma: $4k + 7k + 9k = 140 \\implies 20k = 140 \\implies k = 7$. Logo, $y - x = 7k - 4k = 3k = 3 \\times 7 = 21$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t03-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H15",
+      "command": "O valor real de $x$ que torna verdadeira a proporção $\\frac{3x - 2}{4} = \\frac{2x + 1}{3}$ é:",
+      "options": {
+        "A": "$2$",
+        "B": "$5$",
+        "C": "$8$",
+        "D": "$10$",
+        "E": "$12$"
+      },
+      "answer": "D",
+      "resolution": "Pela propriedade fundamental das proporções ($a \\cdot d = b \\cdot c$): $3(3x - 2) = 4(2x + 1) \\implies 9x - 6 = 8x + 4 \\implies 9x - 8x = 4 + 6 \\implies x = 10$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t03-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H12",
+      "command": "Um detergente hospitalar é preparado misturando-se concentrado ativo e água desmineralizada na razão volumétrica de $2$ partes de concentrado para $13$ partes de água. Para preparar $90\\text{ litros}$ dessa solução diluída, o volume necessário de concentrado ativo é:",
+      "options": {
+        "A": "$6\\text{ L}$",
+        "B": "$10\\text{ L}$",
+        "C": "$13{,}8\\text{ L}$",
+        "D": "$15\\text{ L}$",
+        "E": "$12\\text{ L}$"
+      },
+      "answer": "E",
+      "resolution": "Cada lote padrão da solução pronta soma $2 + 13 = 15$ partes ($2k$ de concentrado e $13k$ de água). Igualando $15k = 90 \\implies k = 6\\text{ L}$. Portanto, o volume de concentrado é $2k = 2 \\times 6 = 12\\text{ L}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t03-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "command": "Assinale a única relação algébrica em que a grandeza $y$ é estritamente e diretamente proporcional à grandeza positiva $x$:",
+      "options": {
+        "A": "$y = 4{,}5x$",
+        "B": "$y = 4{,}5x + 10$",
+        "C": "$y = \\frac{4{,}5}{x}$",
+        "D": "$y = 4{,}5x^2$",
+        "E": "$y = 10 - 4{,}5x$"
+      },
+      "answer": "A",
+      "resolution": "A proporcionalidade direta exige razão $\\frac{y}{x} = k$ constante para qualquer $x > 0$ (o que implica $y(0) = 0$). Apenas $y = 4{,}5x$ mantém $\\frac{y}{x} = 4{,}5$ constante (alternativa A). Em B há parcela fixa $+10$, em C a relação é inversa e em D varia com o quadrado de $x$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t03-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "context": "A posologia pediátrica de um antitérmico líquido estabelece que a dose diária máxima do princípio ativo é diretamente proporcional à massa corporal do paciente, na razão de $15\\text{ mg}$ por quilograma. O frasco comercializado apresenta concentração homogênea de $60\\text{ mg}$ desse princípio ativo a cada $5\\text{ mL}$ de suspensão.",
+      "command": "O volume correspondente à dose diária máxima para uma criança com $24\\text{ kg}$ de massa corporal é igual a:",
+      "options": {
+        "A": "$24\\text{ mL}$",
+        "B": "$30\\text{ mL}$",
+        "C": "$18\\text{ mL}$",
+        "D": "$36\\text{ mL}$",
+        "E": "$72\\text{ mL}$"
+      },
+      "answer": "B",
+      "resolution": "Para $24\\text{ kg}$, a massa máxima diária do princípio ativo é $24 \\times 15 = 360\\text{ mg}$. Como a suspensão fornece $60\\text{ mg}$ a cada $5\\text{ mL}$ (ou seja, $12\\text{ mg/mL}$), o volume a ser administrado é $\\frac{360\\text{ mg}}{12\\text{ mg/mL}} = 30\\text{ mL}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t03-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Três municípios limítrofes — Alfa ($18\\,000$ habitantes), Beta ($30\\,000$ habitantes) e Gama ($42\\,000$ habitantes) — firmaram convênio para construir uma estação regional de reciclagem orçada em R\\$ 1 350 000,00, dividindo o investimento de modo diretamente proporcional à população de cada município.",
+      "command": "Pelas regras do convênio, o município Gama desembolsará a mais que o município Alfa a quantia de:",
+      "options": {
+        "A": "R\\$ 180 000,00",
+        "B": "R\\$ 270 000,00",
+        "C": "R\\$ 360 000,00",
+        "D": "R\\$ 450 000,00",
+        "E": "R\\$ 630 000,00"
+      },
+      "answer": "C",
+      "resolution": "Simplificando as populações por $6\\,000$, obtemos os pesos $3 : 5 : 7$. Somando as partes: $(3 + 5 + 7)k = 15k = 1\\,350\\,000 \\implies k = \\text{R\\$ } 90\\,000{,}00$. A diferença entre Gama ($7k$) e Alfa ($3k$) é $4k = 4 \\times 90\\,000 = \\text{R\\$ } 360\\,000{,}00$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t03-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "context": "A fundição de sinos utiliza um bronze clássico obtido pela fusão de cobre e estanho puros na razão rigorosa de $17$ partes em massa de cobre para $3$ partes em massa de estanho. A oficina dispõe atualmente em estoque de $68\\text{ kg}$ de cobre e $15\\text{ kg}$ de estanho.",
+      "command": "Respeitando exatamente a proporção metalúrgica exigida, a massa máxima desse bronze que pode ser produzida com o estoque disponível é:",
+      "options": {
+        "A": "$75\\text{ kg}$",
+        "B": "$83\\text{ kg}$",
+        "C": "$85\\text{ kg}$",
+        "D": "$80\\text{ kg}$",
+        "E": "$100\\text{ kg}$"
+      },
+      "answer": "D",
+      "resolution": "Verificamos o fator limitante dividindo cada estoque pelo seu peso na razão $17 : 3$: para o cobre, $k_{\\text{Cu}} = \\frac{68}{17} = 4\\text{ kg/parte}$; para o estanho, $k_{\\text{Sn}} = \\frac{15}{3} = 5\\text{ kg/parte}$. Como o cobre esgota-se primeiro ($k_{\\min} = 4$), usam-se todos os $68\\text{ kg}$ de cobre com $3 \\times 4 = 12\\text{ kg}$ de estanho (sobrando $3\\text{ kg}$ de estanho), produzindo $68 + 12 = 80\\text{ kg}$ de bronze (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t03-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Um escritório de engenharia distribuirá um bônus semestral de R\\$ 38 000,00 entre três projetistas em cotas diretamente proporcionais, ao mesmo tempo, à quantidade de laudos concluídos e à carga horária semanal dedicada: Ana entregou $3$ laudos dedicando $20\\text{ h/semana}$; Bruno entregou $4$ laudos dedicando $15\\text{ h/semana}$; e Carla entregou $2$ laudos dedicando $35\\text{ h/semana}$.",
+      "command": "De acordo com esse critério composto, o valor recebido por Carla será de:",
+      "options": {
+        "A": "R\\$ 10 000,00",
+        "B": "R\\$ 12 000,00",
+        "C": "R\\$ 13 300,00",
+        "D": "R\\$ 15 000,00",
+        "E": "R\\$ 14 000,00"
+      },
+      "answer": "E",
+      "resolution": "O peso composto de cada projetista é o produto (laudos $\\times$ horas semanais): Ana $= 3 \\times 20 = 60$; Bruno $= 4 \\times 15 = 60$; e Carla $= 2 \\times 35 = 70$. Simplificando por $10$, os pesos ficam $6 : 6 : 7$, cuja soma é $19k = 38\\,000 \\implies k = \\text{R\\$ } 2\\,000{,}00$. Assim, Carla recebe $7k = \\text{R\\$ } 14\\,000{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t03-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C4-H17",
+      "context": "Um tanque de testes automotivos contém inicialmente $160\\text{ litros}$ de uma mistura homogênea formada apenas por etanol anidro e gasolina pura, na razão volumétrica de $1$ parte de etanol para $3$ partes de gasolina.",
+      "command": "Quantos litros de etanol anidro puro devem ser adicionados a esse tanque para que a nova razão volumétrica entre etanol e gasolina passe a ser de $2$ para $3$?",
+      "options": {
+        "A": "$40\\text{ L}$",
+        "B": "$24\\text{ L}$",
+        "C": "$32\\text{ L}$",
+        "D": "$64\\text{ L}$",
+        "E": "$80\\text{ L}$"
+      },
+      "answer": "A",
+      "resolution": "Na mistura inicial ($1 + 3 = 4$ partes), temos $4k = 160 \\implies k = 40\\text{ L}$, ou seja, $40\\text{ L}$ de etanol e $120\\text{ L}$ de gasolina. Ao adicionar $x$ litros apenas de etanol, o volume de gasolina permanece inalterado em $120\\text{ L}$. Impondo a nova razão: $\\frac{40 + x}{120} = \\frac{2}{3} \\implies 40 + x = 80 \\implies x = 40\\text{ L}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t03-l02-c01",
+      "kind": "formula",
+      "front": "Qual condição algébrica caracteriza grandezas diretamente proporcionais $y$ e $x$?",
+      "back": "$\\frac{y}{x} = k$ (constante) $\\iff y = k \\cdot x$, exigindo obrigatoriamente que $y(0) = 0$ (ausência de parcela fixa)."
+    },
+    {
+      "id": "mat-n1-t03-l02-c02",
+      "kind": "definicao",
+      "front": "Como dividir um total $T$ em partes diretamente proporcionais aos pesos $(p_1, p_2, p_3)$?",
+      "back": "Faça cada parte valer $p_i \\cdot k$ e resolva $(p_1 + p_2 + p_3) \\cdot k = T$ para achar a constante unitária $k$."
+    },
+    {
+      "id": "mat-n1-t03-l02-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se uma solução mistura concentrado e água na razão $2 : 13$, que fração do total é concentrado?",
+      "back": "$\\frac{2}{2 + 13} = \\frac{2}{15}$ do volume total da mistura (nunca multiplique o total por $\\frac{2}{13}$!)."
+    },
+    {
+      "id": "mat-n1-t03-l02-c04",
+      "kind": "definicao",
+      "front": "Como montar os pesos numa divisão diretamente proporcional a dois fatores simultâneos (ex.: capital e tempo)?",
+      "back": "Multiplique os dois fatores de cada participante ($p_i = C_i \\cdot t_i$) e faça a divisão proporcional aos produtos obtidos."
+    },
+    {
+      "id": "mat-n1-t03-l02-c05",
+      "kind": "definicao",
+      "front": "Como achar a quantidade máxima de mistura na razão $A : B$ a partir de estoques fixos $E_A$ e $E_B$?",
+      "back": "Calcule $k_A = \\frac{E_A}{A}$ e $k_B = \\frac{E_B}{B}$; o menor valor ($k_{\\min}$) define o ingrediente limitante e a massa total $(A + B)k_{\\min}$."
+    },
+    {
+      "id": "mat-n1-t03-l02-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao adicionar soluto puro a uma mistura, qual grandeza usar como âncora na nova proporção?",
+      "back": "A quantidade do **outro componente que permaneceu fixa** (pois tanto o soluto quanto o volume total aumentam de $+x$)."
+    }
+  ]
+}

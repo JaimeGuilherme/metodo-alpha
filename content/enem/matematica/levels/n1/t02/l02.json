@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t02-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Notação científica e ordem de grandeza",
+  "subtitle": "Forma padronizada a × 10ⁿ, operações aritméticas e critério de corte √10 ≈ 3,16",
+  "estimatedMinutes": 30,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Escrever qualquer grandeza muito grande ou muito pequena na forma normalizada $a \\times 10^n$, com $1 \\le |a| < 10$.",
+    "Multiplicar, dividir, somar e subtrair números em notação científica renormalizando a mantissa ao final.",
+    "Determinar a ordem de grandeza ($10^n$ ou $10^{n+1}$) usando o critério geométrico $\\sqrt{10} \\approx 3{,}16$."
+  ],
+  "prerequisites": ["mat-n1-t02-l01"],
+  "theory": {
+    "hook": "Da carga do elétron ($1{,}6 \\times 10^{-19}\\text{ C}$) à geração anual de energia elétrica ($10^{11}\\text{ kWh}$), o ENEM e toda a Área de Ciências da Natureza falam o idioma da notação científica. Errar o sentido do deslocamento da vírgula troca a resposta por um distrator imediato.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Forma Padronizada da Notação Científica",
+        "latex": "N = a \\times 10^n, \\quad \\text{com } 1 \\le |a| < 10 \\text{ e } n \\in \\mathbb{Z}",
+        "variables": [
+          { "symbol": "a", "meaning": "Mantissa (ou coeficiente): exatamente um algarismo não nulo antes da vírgula", "unitSI": "adimensional" },
+          { "symbol": "n", "meaning": "Expoente inteiro da potência de base 10", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Regra de compensação para manter o número $N$ inalterado: se você **diminui** a mantissa deslocando a vírgula $k$ casas para a **esquerda**, deve **aumentar** o expoente somando $+k$; se **aumenta** a mantissa andando $k$ casas para a **direita**, subtraia $-k$ do expoente.",
+        "conditions": "Expressões como $25 \\times 10^6$ ou $0{,}4 \\times 10^{-3}$ **não** estão em notação científica até ajustar a mantissa para o intervalo $[1, 10)$: $2{,}5 \\times 10^7$ e $4{,}0 \\times 10^{-4}$."
+      },
+      {
+        "type": "concept",
+        "title": "Operações em notação científica",
+        "intuition": "Na multiplicação e na divisão, operamos mantissa com mantissa e potência de $10$ com potência de $10$ separadamente; já na soma e na subtração, só podemos somar termos que estejam na **mesma potência de 10**.",
+        "formalDefinition": "• Produto/Quociente: $(a \\times 10^m)(b \\times 10^n) = (a \\cdot b) \\times 10^{m+n}$ e $\\frac{a \\times 10^m}{b \\times 10^n} = \\left(\\frac{a}{b}\\right) \\times 10^{m-n}$ (renormalize se o resultado sair de $[1, 10)$).\n• Soma/Subtração: iguale todas as parcelas ao maior expoente antes de somar as mantissas (ex.: $4{,}2 \\times 10^8 + 8{,}5 \\times 10^7 = 4{,}20 \\times 10^8 + 0{,}85 \\times 10^8 = 5{,}05 \\times 10^8$)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado pede a Ordem de Grandeza de uma medida positiva $N = a \\times 10^n$ (já normalizada com $1 \\le a < 10$).",
+        "rule": "Compare a mantissa $a$ com o ponto médio logarítmico $\\sqrt{10} \\approx 3{,}16$:\n• Se $a < 3{,}16 \\implies$ Ordem de Grandeza $= 10^n$.\n• Se $a \\ge 3{,}16 \\implies$ Ordem de Grandeza $= 10^{n+1}$ (atenção em expoentes negativos: para $6{,}2 \\times 10^{-5}$, somar $+1$ dá $10^{-5+1} = 10^{-4}$, e não $10^{-6}$!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t02-l02-ex01",
+      "title": "Produto, divisão, normalização e ordem de grandeza",
+      "statement": "Escreva o resultado de $N = \\frac{0{,}00048 \\times 75\\,000\\,000}{0{,}009}$ em notação científica e determine sua ordem de grandeza.",
+      "extractedData": [
+        "Fatores originais: $0{,}00048$, $75\\,000\\,000$ e $0{,}009$",
+        "Limiar de ordem de grandeza: $\\sqrt{10} \\approx 3{,}16$"
+      ],
+      "strategy": "Converter os três números para potências de $10$, operar mantissas e expoentes separadamente e comparar a mantissa final com $3{,}16$.",
+      "steps": [
+        {
+          "reasoning": "Reescrevemos cada fator em notação científica:",
+          "expression": "$0{,}00048 = 4{,}8 \\times 10^{-4}, \\quad 75\\,000\\,000 = 7{,}5 \\times 10^7, \\quad 0{,}009 = 9{,}0 \\times 10^{-3}$"
+        },
+        {
+          "reasoning": "Operamos as mantissas (4,8 × 7,5 / 9 = 36 / 9 = 4) e os expoentes de 10:",
+          "expression": "$N = \\left(\\frac{4{,}8 \\times 7{,}5}{9{,}0}\\right) \\times 10^{-4 + 7 - (-3)} = 4{,}0 \\times 10^6$"
+        },
+        {
+          "reasoning": "Comparamos a mantissa normalizada a = 4,0 com 3,16 para obter a ordem de grandeza:",
+          "expression": "$4{,}0 \\ge 3{,}16 \\implies \\text{OG}(N) = 10^{6 + 1} = 10^7$"
+        }
+      ],
+      "sanityCheck": "Conferência direta sem notação: $0{,}00048 / 0{,}009 = 0{,}48 / 9$; multiplicado por $75\\,000\\,000$, dá $36\\,000\\,000 / 9 = 4\\,000\\,000 = 4{,}0 \\times 10^6$.",
+      "conclusion": "Em notação científica, N = 4,0 × 10⁶, com ordem de grandeza igual a 10⁷."
+    },
+    {
+      "id": "mat-n1-t02-l02-ex02",
+      "title": "Balanço com soma e subtração de expoentes distintos",
+      "statement": "Um complexo hídrico armazena $4{,}2 \\times 10^8\\text{ L}$ de água, recebe $8{,}5 \\times 10^7\\text{ L}$ de um afluente e distribui $5{,}0 \\times 10^6\\text{ L}$ para consumo industrial. Qual é o volume final em notação científica?",
+      "extractedData": [
+        "Volume inicial: $4{,}2 \\times 10^8\\text{ L}$",
+        "Entrada: $+8{,}5 \\times 10^7\\text{ L}$ · Saída: $-5{,}0 \\times 10^6\\text{ L}$"
+      ],
+      "strategy": "Alinhar todas as parcelas na maior potência ($10^8$) antes de somar e subtrair as mantissas.",
+      "steps": [
+        {
+          "reasoning": "Reescrevemos 10⁷ e 10⁶ na base 10⁸ deslocando a vírgula para a esquerda:",
+          "expression": "$8{,}5 \\times 10^7 = 0{,}85 \\times 10^8 \\qquad \\text{e} \\qquad 5{,}0 \\times 10^6 = 0{,}05 \\times 10^8$"
+        },
+        {
+          "reasoning": "Operamos as mantissas mantendo 10⁸ em evidência:",
+          "expression": "$V_f = (4{,}20 + 0{,}85 - 0{,}05) \\times 10^8 = 5{,}00 \\times 10^8\\text{ L}$"
+        }
+      ],
+      "sanityCheck": "Em milhões de litros ($10^6$): $420 + 85 - 5 = 500\\text{ milhões} = 5{,}00 \\times 10^8\\text{ L}$.",
+      "conclusion": "O volume final armazenado é 5,0 × 10⁸ L."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t02-l02-tr01",
+      "title": "Somar o ajuste da mantissa com sinal invertido no expoente",
+      "mistake": "Ao normalizar $25 \\times 10^6$, escrever $2{,}5 \\times 10^5$; ou ao normalizar $0{,}3 \\times 10^{-4}$, escrever $3{,}0 \\times 10^{-3}$.",
+      "fix": "Pense em compensação: $25 \\to 2{,}5$ ficou $10\\times$ **menor**, logo a potência precisa ficar $10\\times$ **maior** ($10^6 \\to 10^7$). Já $0{,}3 \\to 3{,}0$ ficou $10\\times$ maior, logo a potência diminui $1$ ($10^{-4} \\to 10^{-5}$)."
+    },
+    {
+      "id": "mat-n1-t02-l02-tr02",
+      "title": "Errar n + 1 em ordem de grandeza com expoente negativo",
+      "mistake": "Para $6{,}2 \\times 10^{-5}$ ($6{,}2 \\ge 3{,}16$), somar $1$ ao módulo do expoente e responder $10^{-6}$.",
+      "fix": "Na reta inteira, somar $+1$ a $-5$ move para a direita: $-5 + 1 = -4$. De fato, $6{,}2 \\times 10^{-5} = 0{,}000062$ está muito mais próximo de $10^{-4} = 0{,}0001$ do que de $10^{-6}$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t02-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "O comprimento de onda de uma radiação verde é igual a $0{,}00000054\\text{ m}$. Escrito em notação científica padronizada, esse comprimento corresponde a:",
+      "options": {
+        "A": "$54 \\times 10^{-8}\\text{ m}$",
+        "B": "$5{,}4 \\times 10^{-7}\\text{ m}$",
+        "C": "$5{,}4 \\times 10^{-6}\\text{ m}$",
+        "D": "$5{,}4 \\times 10^{-8}\\text{ m}$",
+        "E": "$0{,}54 \\times 10^{-6}\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "Para obter mantissa $a = 5{,}4 \\in [1, 10)$, deslocamos a vírgula $7$ casas para a direita (passando pelos $6$ zeros após a vírgula e pelo algarismo $5$). Logo, $0{,}00000054\\text{ m} = 5{,}4 \\times 10^{-7}\\text{ m}$ (alternativa B). As opções A e E não respeitam $1 \\le a < 10$."
+    },
+    {
+      "id": "mat-n1-t02-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "Adotando o critério $\\sqrt{10} \\approx 3{,}16$, as ordens de grandeza das medidas $X = 2{,}8 \\times 10^{11}$ e $Y = 6{,}2 \\times 10^{-5}$ são, respectivamente:",
+      "options": {
+        "A": "$10^{11}$ e $10^{-6}$",
+        "B": "$10^{12}$ e $10^{-4}$",
+        "C": "$10^{11}$ e $10^{-5}$",
+        "D": "$10^{11}$ e $10^{-4}$",
+        "E": "$10^{12}$ e $10^{-6}$"
+      },
+      "answer": "D",
+      "resolution": "Em $X = 2{,}8 \\times 10^{11}$, como $2{,}8 < 3{,}16$, mantém-se o expoente: $\\text{OG}(X) = 10^{11}$. Em $Y = 6{,}2 \\times 10^{-5}$, como $6{,}2 \\ge 3{,}16$, soma-se $+1$ ao expoente: $-5 + 1 = -4 \\implies \\text{OG}(Y) = 10^{-4}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t02-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Em notação científica, o resultado da adição $7{,}6 \\times 10^6 + 4{,}9 \\times 10^5$ é igual a:",
+      "options": {
+        "A": "$1{,}25 \\times 10^{12}$",
+        "B": "$1{,}25 \\times 10^7$",
+        "C": "$8{,}09 \\times 10^6$",
+        "D": "$8{,}09 \\times 10^5$",
+        "E": "$7{,}649 \\times 10^6$"
+      },
+      "answer": "C",
+      "resolution": "Igualando a segunda parcela à potência $10^6$: $4{,}9 \\times 10^5 = 0{,}49 \\times 10^6$. Somando as mantissas: $(7{,}60 + 0{,}49) \\times 10^6 = 8{,}09 \\times 10^6$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t02-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Efetuando a divisão $\\frac{1{,}44 \\times 10^{-5}}{4{,}8 \\times 10^{-9}}$ e expressando o resultado em notação científica, obtém-se:",
+      "options": {
+        "A": "$3{,}0 \\times 10^4$",
+        "B": "$3{,}0 \\times 10^5$",
+        "C": "$3{,}0 \\times 10^{-15}$",
+        "D": "$3{,}0 \\times 10^3$",
+        "E": "$0{,}3 \\times 10^4$"
+      },
+      "answer": "D",
+      "resolution": "Dividindo as mantissas, $\\frac{1{,}44}{4{,}8} = 0{,}3$. Subtraindo os expoentes, $10^{-5 - (-9)} = 10^4$. Renormalizando $0{,}3 \\times 10^4$ (mantissa multiplicada por $10$, expoente diminuído em $1$), obtemos $3{,}0 \\times 10^3$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t02-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "A radiação solar propaga-se no vácuo com velocidade aproximada de $3{,}0 \\times 10^5\\text{ km/s}$ e leva cerca de $8\\text{ minutos}$ para percorrer a distância média entre a superfície do Sol e a Terra.",
+      "command": "Com base nesses dados, a distância média entre o Sol e a Terra, expressa em quilômetros em notação científica, é:",
+      "options": {
+        "A": "$2{,}4 \\times 10^6\\text{ km}$",
+        "B": "$1{,}44 \\times 10^6\\text{ km}$",
+        "C": "$2{,}4 \\times 10^7\\text{ km}$",
+        "D": "$1{,}44 \\times 10^7\\text{ km}$",
+        "E": "$1{,}44 \\times 10^8\\text{ km}$"
+      },
+      "answer": "E",
+      "resolution": "Primeiro convertemos o tempo para segundos (mesma unidade temporal da velocidade): $8\\text{ min} = 8 \\times 60 = 480\\text{ s}$ (esquecer essa conversão gera o distrator A!). Multiplicando velocidade por tempo: $d = (3{,}0 \\times 10^5) \\times 480 = 1\\,440 \\times 10^5 = 1{,}44 \\times 10^8\\text{ km}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t02-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "context": "Em ensaios de filtração hospitalar de ar, partículas virais esféricas com diâmetro médio de $0{,}000000085\\text{ metro}$ devem ser retidas pelas fibras eletrostáticas da membrana.",
+      "command": "Nas especificações técnicas do filtro, esse diâmetro expresso em metros em notação científica é:",
+      "options": {
+        "A": "$8{,}5 \\times 10^{-8}\\text{ m}$",
+        "B": "$8{,}5 \\times 10^{-7}\\text{ m}$",
+        "C": "$8{,}5 \\times 10^{-9}\\text{ m}$",
+        "D": "$85 \\times 10^{-9}\\text{ m}$",
+        "E": "$8{,}5 \\times 10^8\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "Em $0{,}000000085$, há $7$ zeros entre a vírgula e o algarismo $8$. Para posicionar a vírgula logo após o $8$ ($8{,}5$), deslocamos a vírgula $8$ ordens para a direita, resultando em $8{,}5 \\times 10^{-8}\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t02-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um adulto saudável possui volume sanguíneo total próximo de $5\\text{ litros}$, o que equivale a $5{,}0 \\times 10^6\\text{ mm}^3$. Um hemograma padrão indicou contagem média de $5{,}0 \\times 10^6$ hemácias para cada $\\text{mm}^3$ de sangue desse indivíduo.",
+      "command": "Adotando $\\sqrt{10} \\approx 3{,}16$, o número total estimado de hemácias circulantes nesse adulto, em notação científica, e sua respectiva ordem de grandeza são:",
+      "options": {
+        "A": "$2{,}5 \\times 10^{12}$ e $10^{12}$",
+        "B": "$2{,}5 \\times 10^{13}$ e $10^{13}$",
+        "C": "$2{,}5 \\times 10^{13}$ e $10^{14}$",
+        "D": "$2{,}5 \\times 10^{11}$ e $10^{11}$",
+        "E": "$1{,}0 \\times 10^{13}$ e $10^{13}$"
+      },
+      "answer": "B",
+      "resolution": "Multiplicando o volume total em $\\text{mm}^3$ pela concentração por $\\text{mm}^3$: $N = (5{,}0 \\times 10^6) \\times (5{,}0 \\times 10^6) = 25 \\times 10^{12}$. Normalizando a mantissa para $[1, 10)$: $N = 2{,}5 \\times 10^{13}$ hemácias. Como $2{,}5 < 3{,}16$, a ordem de grandeza permanece $10^{13}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t02-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H12",
+      "context": "Na eletrostática, a carga elétrica total $Q$ adquirida por um objeto isolado é sempre um múltiplo inteiro da carga elementar $e = 1{,}6 \\times 10^{-19}\\text{ C}$, segundo a relação $|Q| = n \\cdot e$, em que $n$ representa o número de elétrons transferidos. Após atritar uma esfera polimérica, mediu-se $|Q| = 4{,}0 \\times 10^{-7}\\text{ C}$.",
+      "command": "A quantidade $n$ de elétrons transferidos nesse processo de eletrização, em notação científica, é igual a:",
+      "options": {
+        "A": "$2{,}5 \\times 10^{-26}$",
+        "B": "$6{,}4 \\times 10^{-26}$",
+        "C": "$2{,}5 \\times 10^{12}$",
+        "D": "$2{,}5 \\times 10^{11}$",
+        "E": "$4{,}0 \\times 10^{12}$"
+      },
+      "answer": "C",
+      "resolution": "Isolando $n$: $n = \\frac{|Q|}{e} = \\frac{4{,}0 \\times 10^{-7}}{1{,}6 \\times 10^{-19}}$. Como $\\frac{4{,}0}{1{,}6} = \\frac{40}{16} = 2{,}5$ e $-7 - (-19) = -7 + 19 = 12$, obtemos $n = 2{,}5 \\times 10^{12}$ elétrons (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t02-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "O balanço anual de uma matriz elétrica regional contabilizou a produção de três fontes renováveis: $3{,}85 \\times 10^{11}\\text{ kWh}$ provenientes de usinas hidrelétricas, $8{,}2 \\times 10^{10}\\text{ kWh}$ de parques eólicos e $3{,}3 \\times 10^{10}\\text{ kWh}$ de usinas solares fotovoltaicas.",
+      "command": "A energia elétrica total gerada conjuntamente por essas três fontes renováveis, expressa em $\\text{kWh}$ em notação científica, foi de:",
+      "options": {
+        "A": "$1{,}535 \\times 10^{12}\\text{ kWh}$",
+        "B": "$4{,}90 \\times 10^{11}\\text{ kWh}$",
+        "C": "$5{,}00 \\times 10^{31}\\text{ kWh}$",
+        "D": "$5{,}00 \\times 10^{11}\\text{ kWh}$",
+        "E": "$5{,}00 \\times 10^{10}\\text{ kWh}$"
+      },
+      "answer": "D",
+      "resolution": "Reescrevendo todas as parcelas na maior potência de base dez ($10^{11}$): eólica $= 8{,}2 \\times 10^{10} = 0{,}82 \\times 10^{11}$ e solar $= 3{,}3 \\times 10^{10} = 0{,}33 \\times 10^{11}$. Somando as mantissas: $(3{,}85 + 0{,}82 + 0{,}33) \\times 10^{11} = (3{,}85 + 1{,}15) \\times 10^{11} = 5{,}00 \\times 10^{11}\\text{ kWh}$ (alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t02-l02-c01",
+      "kind": "definicao",
+      "front": "Qual condição define um número $N = a \\times 10^n$ escrito em notação científica?",
+      "back": "Mantissa $1 \\le |a| < 10$ (exatamente um algarismo não nulo antes da vírgula) e expoente inteiro $n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "mat-n1-t02-l02-c02",
+      "kind": "relacao",
+      "front": "Ao normalizar $a \\times 10^n$, como o deslocamento da vírgula na mantissa altera o expoente $n$?",
+      "back": "Vírgula $k$ casas à **esquerda** (mantissa diminui) $\\implies n + k$ · Vírgula $k$ casas à **direita** (mantissa aumenta) $\\implies n - k$."
+    },
+    {
+      "id": "mat-n1-t02-l02-c03",
+      "kind": "definicao",
+      "front": "Qual o critério geométrico para a Ordem de Grandeza de $N = a \\times 10^n$ ($1 \\le a < 10$)?",
+      "back": "Se $a < \\sqrt{10} \\approx 3{,}16 \\implies \\text{OG} = 10^n$; se $a \\ge 3{,}16 \\implies \\text{OG} = 10^{n+1}$."
+    },
+    {
+      "id": "mat-n1-t02-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a Ordem de Grandeza de $6{,}2 \\times 10^{-5}$?",
+      "back": "$10^{-4}$ (como $6{,}2 \\ge 3{,}16$, soma-se $+1$ ao expoente negativo: $-5 + 1 = -4$, nunca $-6$!)."
+    },
+    {
+      "id": "mat-n1-t02-l02-c05",
+      "kind": "definicao",
+      "front": "Qual o passo obrigatório antes de somar ou subtrair números em notação científica?",
+      "back": "Reescrever todas as parcelas na **mesma potência de $10$** (geralmente a de maior expoente) e só então somar/subtrair as mantissas."
+    },
+    {
+      "id": "mat-n1-t02-l02-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: como normalizar $0{,}3 \\times 10^4$ e $25 \\times 10^6$ para notação científica?",
+      "back": "$0{,}3 \\times 10^4 = 3{,}0 \\times 10^3$ (mantissa $\\times 10$, potência $\\div 10$) · $25 \\times 10^6 = 2{,}5 \\times 10^7$ (mantissa $\\div 10$, potência $\\times 10$)."
+    }
+  ]
+}

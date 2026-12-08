@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t07-l05",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Teorema de Pitágoras e trigonometria no triângulo retângulo",
+  "subtitle": "Ternos pitagóricos, diagonal do quadrado, altura/área do equilátero e razões sen, cos, tg de 30°, 45° e 60°",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o Teorema de Pitágoras ($a^2 = b^2 + c^2$) e reconhecer ternos pitagóricos clássicos ($3\\text{-}4\\text{-}5$, $5\\text{-}12\\text{-}13$, $8\\text{-}15\\text{-}17$) e seus múltiplos.",
+    "Usar imediatamente os atalhos da diagonal do quadrado ($L\\sqrt{2}$) e da altura/área do triângulo equilátero ($\\frac{L\\sqrt{3}}{2}$, $\\frac{L^2\\sqrt{3}}{4}$).",
+    "Escolher e aplicar com segurança $\\operatorname{sen}\\theta$, $\\cos\\theta$ e $\\operatorname{tg}\\theta$ para $30^\\circ, 45^\\circ$ e $60^\\circ$ em rampas, escadas e topografia."
+  ],
+  "prerequisites": ["mat-n1-t07-l04"],
+  "theory": {
+    "hook": "Rampas de acessibilidade (norma NBR 9050), escadas apoiadas em muros, cabos de sustentação de torres e medições de altura com teodolito são presença quase anual no ENEM. Em todas elas, a solução inteira depende de enxergar o **triângulo retângulo** e escolher entre Pitágoras ou uma das três razões trigonométricas.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Teorema de Pitágoras e Atalhos Geométricos Imediatos",
+        "latex": "a^2 = b^2 + c^2, \\qquad d_{\\text{quad}} = L\\sqrt{2}, \\qquad h_{\\text{eq}} = \\frac{L\\sqrt{3}}{2}, \\qquad A_{\\text{eq}} = \\frac{L^2\\sqrt{3}}{4}",
+        "variables": [
+          { "symbol": "a", "meaning": "Hipotenusa (sempre o maior lado, oposto ao ângulo de 90°)", "unitSI": "m" },
+          { "symbol": "b, c", "meaning": "Catetos perpendiculares que formam o ângulo reto de 90°", "unitSI": "m" },
+          { "symbol": "L", "meaning": "Lado do quadrado (diagonal L√2) ou do triângulo equilátero (altura L√3/2)", "unitSI": "m" }
+        ],
+        "proportionality": "Memorize os três ternos primitivos e seus múltiplos $k\\times$: **(3, 4, 5)** ($6\\text{-}8\\text{-}10$, $9\\text{-}12\\text{-}15$, $15\\text{-}20\\text{-}25$), **(5, 12, 13)** ($10\\text{-}24\\text{-}26$) e **(8, 15, 17)** — eles resolvem metade dos Pitágoras do ENEM sem elevar números grandes ao quadrado!",
+        "conditions": "Antes de armar $a^2 = b^2 + c^2$, identifique **quem é a hipotenusa** (lado oposto a $90^\\circ$): ela fica sempre isolada no primeiro membro."
+      },
+      {
+        "type": "concept",
+        "title": "Razões Trigonométricas (SOH-CAH-TOA) e Ângulos Notáveis",
+        "intuition": "Em relação a um ângulo agudo $\\theta$ do triângulo retângulo, o cateto **oposto ($CO$)** está 'de frente' para $\\theta$, o cateto **adjacente ($CA$)** encosta em $\\theta$ junto com o ângulo reto, e a **hipotenusa ($Hip$)** está de frente para $90^\\circ$.",
+        "formalDefinition": "Definem-se $\\operatorname{sen}\\theta = \\frac{CO}{Hip}$, $\\cos\\theta = \\frac{CA}{Hip}$ e $\\operatorname{tg}\\theta = \\frac{CO}{CA}$. Valores exatos indispensáveis: **$30^\\circ$:** $\\operatorname{sen} = \\frac{1}{2},\\; \\cos = \\frac{\\sqrt{3}}{2},\\; \\operatorname{tg} = \\frac{\\sqrt{3}}{3}$; **$45^\\circ$:** $\\operatorname{sen} = \\cos = \\frac{\\sqrt{2}}{2},\\; \\operatorname{tg} = 1$; **$60^\\circ$:** $\\operatorname{sen} = \\frac{\\sqrt{3}}{2},\\; \\cos = \\frac{1}{2},\\; \\operatorname{tg} = \\sqrt{3}$.",
+        "figure": {
+          "src": "figures/t07-triangulo-retangulo-rampa.svg",
+          "alt": "Triângulo retângulo representando uma rampa com hipotenusa a, cateto oposto b, cateto adjacente c, ângulo reto, ângulo agudo θ e o quadro com Pitágoras e sen, cos e tg."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Calcular a inclinação percentual de uma rampa de acessibilidade NBR 9050 ou escolher entre sen, cos e tg.",
+        "rule": "A inclinação de rampa na NBR 9050 é sempre a **tangente**: $i = \\frac{\\text{desnível vertical } (CO)}{\\text{projeção horizontal } (CA)} = \\operatorname{tg}\\theta$ (nunca divida pelo comprimento inclinado da rampa!). Em geral, envolveu hipotenusa $\\implies \\operatorname{sen}$ ou $\\cos$; envolveu apenas os dois catetos $\\implies \\operatorname{tg}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t07-l05-ex01",
+      "title": "Pitágoras acelerado por terno pitagórico múltiplo",
+      "statement": "Um cabo estaiado de 25 m de comprimento prende o topo de um mastro vertical ao solo plano, estando ancorado a 15 m da base do mastro. Qual é a altura do mastro?",
+      "extractedData": [
+        "Hipotenusa (cabo inclinado): $a = 25\\text{ m}$",
+        "Cateto horizontal no solo: $c = 15\\text{ m}$ · Incógnita: cateto vertical $h$"
+      ],
+      "strategy": "Reconhecer o múltiplo $5\\times$ do terno $(3, 4, 5)$ e confirmar por $a^2 = h^2 + c^2$.",
+      "steps": [
+        {
+          "reasoning": "Dividimos ambos os lados conhecidos por $5$ para reconhecer o terno primitivo:",
+          "expression": "$25 = 5 \\times 5 \\;(\\text{hipotenusa}) \\quad \\text{e} \\quad 15 = 5 \\times 3 \\;(\\text{cateto}) \\implies h = 5 \\times 4 = 20\\text{ m}$"
+        },
+        {
+          "reasoning": "Confirmamos diretamente pela equação de Pitágoras:",
+          "expression": "$25^2 = h^2 + 15^2 \\implies 625 - 225 = h^2 \\implies h^2 = 400 \\implies h = 20\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "$15^2 + 20^2 = 225 + 400 = 625 = 25^2$, e $h = 20\\text{ m} < 25\\text{ m}$ (cateto menor que hipotenusa).",
+      "conclusion": "A altura do mastro é de 20 m."
+    },
+    {
+      "id": "mat-n1-t07-l05-ex02",
+      "title": "Trigonometria em rampa de acesso com ângulo de 30°",
+      "statement": "Uma esteira rolante inclinada em 30° em relação ao piso horizontal vence um desnível vertical de 4,5 m entre dois andares de um terminal aeroportuário. Qual é o comprimento L da esteira (hipotenusa) e qual é sua projeção horizontal c?",
+      "extractedData": [
+        "Ângulo agudo $\\theta = 30^\\circ$ · Cateto oposto $CO = 4{,}5\\text{ m}$",
+        "Incógnitas: hipotenusa $L$ e cateto adjacente $c$"
+      ],
+      "strategy": "Usar $\\operatorname{sen} 30^\\circ = \\frac{1}{2}$ para achar a hipotenusa $L$ e $\\operatorname{tg} 30^\\circ = \\frac{\\sqrt{3}}{3}$ (ou $\\cos 30^\\circ$) para achar $c$.",
+      "steps": [
+        {
+          "reasoning": "Como temos $CO$ e queremos $Hip$, aplicamos o seno de $30^\\circ$:",
+          "expression": "$\\operatorname{sen} 30^\\circ = \\frac{4{,}5}{L} \\implies \\frac{1}{2} = \\frac{4{,}5}{L} \\implies L = 9{,}0\\text{ m}$"
+        },
+        {
+          "reasoning": "Para a projeção horizontal $c$ ($CA$), aplicamos o cosseno de $30^\\circ$:",
+          "expression": "$\\cos 30^\\circ = \\frac{c}{9{,}0} \\implies \\frac{\\sqrt{3}}{2} = \\frac{c}{9{,}0} \\implies c = 4{,}5\\sqrt{3}\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "$(4{,}5)^2 + (4{,}5\\sqrt{3})^2 = 20{,}25 + 60{,}75 = 81 = 9^2$. Lembre-se: no triângulo $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$, o cateto oposto a $30^\\circ$ é sempre **metade** da hipotenusa!",
+      "conclusion": "A esteira tem 9,0 m de comprimento e 4,5√3 m de projeção horizontal."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t07-l05-tr01",
+      "title": "Somar o quadrado da hipotenusa com o quadrado de um cateto",
+      "mistake": "Dados hipotenusa $26$ e cateto $10$, fazer $x^2 = 26^2 + 10^2$ em vez de $26^2 = x^2 + 10^2$, encontrando um cateto maior que a própria hipotenusa!",
+      "fix": "A hipotenusa está sempre **sozinha** de um lado da igualdade. Se você procura um cateto, **subtraia** os quadrados: $b^2 = a^2 - c^2$."
+    },
+    {
+      "id": "mat-n1-t07-l05-tr02",
+      "title": "Esquecer de somar a altura do observador ou teodolito ao final",
+      "mistake": "Em problemas de topografia com luneta a $1{,}6\\text{ m}$ do chão, calcular $h = 20\\text{ m}$ pelo triângulo acima da linha horizontal do olho e esquecer de somar $+1{,}6\\text{ m}$.",
+      "fix": "Desenhe a linha horizontal na altura dos olhos do observador: o triângulo retângulo fornece apenas a altura **acima da luneta**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t07-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um triângulo retângulo tem hipotenusa medindo $26\\text{ cm}$ e um dos catetos medindo $10\\text{ cm}$. A medida do outro cateto é:",
+      "options": {
+        "A": "$16\\text{ cm}$",
+        "B": "$20\\text{ cm}$",
+        "C": "$22\\text{ cm}$",
+        "D": "$24\\text{ cm}$",
+        "E": "$28\\text{ cm}$"
+      },
+      "answer": "D",
+      "resolution": "Pelo Teorema de Pitágoras (ou reconhecendo o dobro do terno $5\\text{-}12\\text{-}13$): $26^2 = 10^2 + x^2 \\implies x^2 = 676 - 100 = 576 \\implies x = 24\\text{ cm}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t07-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A altura $h$ e a área $A$ de um triângulo equilátero cujo lado mede $8\\text{ cm}$ valem, respectivamente:",
+      "options": {
+        "A": "$4\\sqrt{3}\\text{ cm}$ e $32\\sqrt{3}\\text{ cm}^2$",
+        "B": "$4\\sqrt{3}\\text{ cm}$ e $16\\sqrt{3}\\text{ cm}^2$",
+        "C": "$8\\sqrt{3}\\text{ cm}$ e $16\\sqrt{3}\\text{ cm}^2$",
+        "D": "$4\\sqrt{2}\\text{ cm}$ e $16\\sqrt{2}\\text{ cm}^2$",
+        "E": "$4\\text{ cm}$ e $16\\text{ cm}^2$"
+      },
+      "answer": "B",
+      "resolution": "Usando as fórmulas do triângulo equilátero de lado $L = 8\\text{ cm}$: $h = \\frac{L\\sqrt{3}}{2} = \\frac{8\\sqrt{3}}{2} = 4\\sqrt{3}\\text{ cm}$ e $A = \\frac{L^2\\sqrt{3}}{4} = \\frac{64\\sqrt{3}}{4} = 16\\sqrt{3}\\text{ cm}^2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t07-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um azulejo quadrado tem diagonal medindo $10\\sqrt{2}\\text{ cm}$. A área desse azulejo é igual a:",
+      "options": {
+        "A": "$200\\text{ cm}^2$",
+        "B": "$50\\text{ cm}^2$",
+        "C": "$100\\sqrt{2}\\text{ cm}^2$",
+        "D": "$100\\text{ cm}^2$",
+        "E": "$40\\text{ cm}^2$"
+      },
+      "answer": "D",
+      "resolution": "Como a diagonal do quadrado de lado $L$ vale $d = L\\sqrt{2}$, de $L\\sqrt{2} = 10\\sqrt{2}$ obtemos $L = 10\\text{ cm}$. Portanto, sua área é $A = L^2 = 10^2 = 100\\text{ cm}^2$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t07-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Em um triângulo retângulo de hipotenusa $12\\text{ m}$ com um ângulo agudo de $30^\\circ$, as medidas do cateto oposto a $30^\\circ$ e do cateto adjacente a $30^\\circ$ são, respectivamente:",
+      "options": {
+        "A": "$6\\sqrt{3}\\text{ m}$ e $6\\text{ m}$",
+        "B": "$6\\sqrt{2}\\text{ m}$ e $6\\sqrt{2}\\text{ m}$",
+        "C": "$4\\sqrt{3}\\text{ m}$ e $6\\text{ m}$",
+        "D": "$6\\text{ m}$ e $12\\sqrt{3}\\text{ m}$",
+        "E": "$6\\text{ m}$ e $6\\sqrt{3}\\text{ m}$"
+      },
+      "answer": "E",
+      "resolution": "Aplicando seno e cosseno de $30^\\circ$: $CO = 12 \\cdot \\operatorname{sen} 30^\\circ = 12 \\cdot \\frac{1}{2} = 6\\text{ m}$ e $CA = 12 \\cdot \\cos 30^\\circ = 12 \\cdot \\frac{\\sqrt{3}}{2} = 6\\sqrt{3}\\text{ m}$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t07-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma escada rígida de $5{,}0\\text{ m}$ de comprimento está encostada em um muro vertical perpendicular ao piso plano, com seu pé apoiado inicialmente a $3{,}0\\text{ m}$ da base do muro. Durante um serviço de pintura, o pé da escada desliza sobre o piso afastando-se mais $1{,}0\\text{ m}$ do muro, mantendo o topo encostado na parede.",
+      "command": "De quantos metros o topo da escada desceu ao longo do muro vertical após esse deslizamento?",
+      "options": {
+        "A": "$1{,}0\\text{ m}$",
+        "B": "$0{,}5\\text{ m}$",
+        "C": "$1{,}5\\text{ m}$",
+        "D": "$2{,}0\\text{ m}$",
+        "E": "$3{,}0\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "Na posição inicial (hipotenusa $5$, base $3$), pelo terno $3\\text{-}4\\text{-}5$, o topo atingia $h_1 = 4{,}0\\text{ m}$. Após deslizar $+1{,}0\\text{ m}$, a nova base vale $4{,}0\\text{ m}$, logo a nova altura é $h_2 = \\sqrt{5^2 - 4^2} = 3{,}0\\text{ m}$. O topo desceu $4{,}0 - 3{,}0 = 1{,}0\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t07-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "A norma técnica brasileira NBR 9050 define a inclinação percentual $i$ de uma rampa de acessibilidade como a razão entre o desnível vertical vencido e o comprimento da projeção horizontal ($i = \\frac{h}{c} = \\operatorname{tg}\\theta$). Para vencer um desnível de $0{,}80\\text{ m}$ na entrada de uma clínica, o projeto estabelece inclinação máxima de $8\\%$ ($0{,}08$).",
+      "command": "Qual deve ser o comprimento mínimo da **projeção horizontal** dessa rampa?",
+      "options": {
+        "A": "$6{,}4\\text{ m}$",
+        "B": "$10{,}0\\text{ m}$",
+        "C": "$8{,}0\\text{ m}$",
+        "D": "$12{,}5\\text{ m}$",
+        "E": "$64{,}0\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "Pela definição de inclinação (tangente): $\\frac{0{,}80}{c} = 0{,}08 \\implies c = \\frac{0{,}80}{0{,}08} = 10{,}0\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t07-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um cabo de aço tensionado em linha reta conecta o topo de uma torre meteorológica vertical de $15\\sqrt{3}\\text{ m}$ de altura a um ponto de fixação no solo plano, formando um ângulo de $60^\\circ$ com o solo horizontal.",
+      "command": "Qual é o comprimento total desse cabo de aço, em metros?",
+      "options": {
+        "A": "$15$",
+        "B": "$15\\sqrt{3}$",
+        "C": "$30$",
+        "D": "$30\\sqrt{3}$",
+        "E": "$45$"
+      },
+      "answer": "C",
+      "resolution": "A altura da torre é o cateto oposto a $60^\\circ$ e o cabo é a hipotenusa $L$. Logo, $\\operatorname{sen} 60^\\circ = \\frac{15\\sqrt{3}}{L} \\implies \\frac{\\sqrt{3}}{2} = \\frac{15\\sqrt{3}}{L} \\implies L = 30\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t07-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um agrimensor posiciona um teodolito sobre um tripé, com a luneta a $1{,}6\\text{ m}$ acima do terreno plano horizontal, a exatamente $20\\text{ m}$ de distância da fachada vertical de um edifício. Ao mirar o ponto mais alto da fachada, o aparelho registra um ângulo de elevação de $45^\\circ$ acima da linha horizontal.",
+      "command": "Qual é a altura **total** do edifício em relação ao terreno plano?",
+      "options": {
+        "A": "$20{,}0\\text{ m}$",
+        "B": "$18{,}4\\text{ m}$",
+        "C": "$20\\sqrt{2}\\text{ m}$",
+        "D": "$21{,}6\\text{ m}$",
+        "E": "$23{,}2\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "No triângulo retângulo formado acima da linha horizontal da luneta, temos $\\operatorname{tg} 45^\\circ = \\frac{h_{\\text{acima}}}{20} \\implies 1 = \\frac{h_{\\text{acima}}}{20} \\implies h_{\\text{acima}} = 20\\text{ m}$ (distrator A). Somando a altura da luneta ($1{,}6\\text{ m}$), a altura total do edifício é $H = 20 + 1{,}6 = 21{,}6\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t07-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "A partir de um ponto $A$ em uma planície horizontal, um observador avista o topo de uma torre vertical sob um ângulo de elevação de $30^\\circ$. Caminhando $40\\text{ m}$ em linha reta na direção da base da torre até um ponto $B$, ele volta a mirar o topo e mede um ângulo de elevação de $60^\\circ$.",
+      "command": "Desprezando a altura do observador, qual é a altura $H$ dessa torre vertical?",
+      "options": {
+        "A": "$20\\text{ m}$",
+        "B": "$40\\text{ m}$",
+        "C": "$40\\sqrt{3}\\text{ m}$",
+        "D": "$20\\sqrt{2}\\text{ m}$",
+        "E": "$20\\sqrt{3}\\text{ m}$"
+      },
+      "answer": "E",
+      "resolution": "Chamando de $x$ a distância de $B$ à base da torre: no triângulo retângulo de $60^\\circ$, $\\operatorname{tg} 60^\\circ = \\frac{H}{x} \\implies x = \\frac{H}{\\sqrt{3}}$. No triângulo grande de $30^\\circ$, $\\operatorname{tg} 30^\\circ = \\frac{H}{x + 40} \\implies \\frac{1}{\\sqrt{3}} = \\frac{H}{\\frac{H}{\\sqrt{3}} + 40} \\implies \\frac{H}{\\sqrt{3}} + 40 = H\\sqrt{3} \\implies \\frac{2H}{\\sqrt{3}} = 40 \\implies H = 20\\sqrt{3}\\text{ m}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t07-l05-c01",
+      "kind": "formula",
+      "front": "Quais são os três ternos pitagóricos primitivos que mais economizam tempo no ENEM?",
+      "back": "**$(3, 4, 5)$**, **$(5, 12, 13)$** e **$(8, 15, 17)$** — e todos os seus múltiplos $k\\times$ (ex.: $6\\text{-}8\\text{-}10$, $10\\text{-}24\\text{-}26$, $15\\text{-}20\\text{-}25$)."
+    },
+    {
+      "id": "mat-n1-t07-l05-c02",
+      "kind": "formula",
+      "front": "Quais são os atalhos para a **diagonal do quadrado** e para a **altura e área do triângulo equilátero** de lado $L$?",
+      "back": "Diagonal do quadrado: $L\\sqrt{2}$ · Equilátero: $h = \\frac{L\\sqrt{3}}{2}$ e $A = \\frac{L^2\\sqrt{3}}{4}$."
+    },
+    {
+      "id": "mat-n1-t07-l05-c03",
+      "kind": "formula",
+      "front": "Como são definidas as três razões trigonométricas agudas ($\\operatorname{sen}, \\cos, \\operatorname{tg}$) no triângulo retângulo?",
+      "back": "$\\operatorname{sen}\\theta = \\frac{CO}{Hip}$ · $\\cos\\theta = \\frac{CA}{Hip}$ · $\\operatorname{tg}\\theta = \\frac{CO}{CA}$ (SOH-CAH-TOA)."
+    },
+    {
+      "id": "mat-n1-t07-l05-c04",
+      "kind": "formula",
+      "front": "Quais são os valores exatos de $\\operatorname{sen}$, $\\cos$ e $\\operatorname{tg}$ para $30^\\circ$, $45^\\circ$ e $60^\\circ$?",
+      "back": "$30^\\circ$: $\\frac{1}{2}, \\frac{\\sqrt{3}}{2}, \\frac{\\sqrt{3}}{3}$ · $45^\\circ$: $\\frac{\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{2}, 1$ · $60^\\circ$: $\\frac{\\sqrt{3}}{2}, \\frac{1}{2}, \\sqrt{3}$."
+    },
+    {
+      "id": "mat-n1-t07-l05-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: a inclinação percentual de uma rampa (NBR 9050) é calculada pelo seno ou pela tangente?",
+      "back": "Pela **tangente**: $i = \\frac{\\text{desnível vertical } (CO)}{\\text{projeção horizontal } (CA)} = \\operatorname{tg}\\theta$ (nunca pelo comprimento inclinado!)."
+    },
+    {
+      "id": "mat-n1-t07-l05-c06",
+      "kind": "pegadinha",
+      "front": "Ao medir a altura de um prédio com um teodolito a altura $h_0$ do chão, qual detalhe final você nunca pode esquecer?",
+      "back": "Somar a altura da luneta ($+h_0$) ao cateto vertical obtido no triângulo retângulo acima da linha do olho."
+    }
+  ]
+}

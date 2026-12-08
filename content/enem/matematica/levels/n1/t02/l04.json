@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t02-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sistema Internacional (SI), prefixos e conversões lineares e de tempo",
+  "subtitle": "Giga a nano, sistema sexagesimal de horas/minutos e ponte de velocidade km/h ↔ m/s",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Dominar os prefixos de múltiplos e submúltiplos do SI ($\\text{G}, \\text{M}, \\text{k}, \\text{c}, \\text{m}, \\mu, \\text{n}$) em comprimento, massa e potência.",
+    "Converter medidas de tempo entre base decimal e base sexagesimal ($2{,}4\\text{ h} = 2\\text{ h } 24\\text{ min}$) sem armadilhas.",
+    "Aplicar com segurança o fator $3{,}6$ na conversão bidirecional entre $\\text{m/s}$ e $\\text{km/h}$."
+  ],
+  "prerequisites": ["mat-n1-t02-l02"],
+  "theory": {
+    "hook": "Quantas doses de $150\\text{ }\\mu\\text{g}$ existem num frasco de $18\\text{ mg}$? Quanto tempo são $3{,}45\\text{ horas}$? Mais da metade dos erros em questões fáceis de Matemática, Física e Química nasce da troca de um prefixo do SI ou de ler horas decimais como minutos.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Unidades-base do SI e tabela de prefixos essenciais",
+        "intuition": "Cada prefixo do Sistema Internacional é simplesmente um apelido para uma potência de $10$. Trocar o prefixo pela sua potência transforma qualquer conversão numa conta direta de expoentes.",
+        "formalDefinition": "Unidades fundamentais mecânicas: comprimento em **metro** ($\\text{m}$), massa em **quilograma** ($\\text{kg} = 10^3\\text{ g}$; $1\\text{ tonelada} = 10^3\\text{ kg} = 10^6\\text{ g}$) e tempo em **segundo** ($\\text{s}$). Prefixos-chave: **giga** ($\\text{G} = 10^9$), **mega** ($\\text{M} = 10^6$), **quilo** ($\\text{k} = 10^3$), **centi** ($\\text{c} = 10^{-2}$), **mili** ($\\text{m} = 10^{-3}$), **micro** ($\\mu = 10^{-6}$) e **nano** ($\\text{n} = 10^{-9}$)."
+      },
+      {
+        "type": "equation",
+        "title": "Conversão Sexagesimal de Tempo e Ponte de Velocidade",
+        "latex": "1\\text{ h} = 60\\text{ min} = 3\\,600\\text{ s} \\qquad \\text{e} \\qquad 1\\text{ m/s} = 3{,}6\\text{ km/h}",
+        "variables": [
+          { "symbol": "t_{\\text{h}}", "meaning": "Tempo expresso em horas (parte fracionária multiplica por 60 para virar minutos)", "unitSI": "s (1 h = 3 600 s)" },
+          { "symbol": "v", "meaning": "Velocidade escalar (de m/s para km/h multiplica por 3,6; de km/h para m/s divide por 3,6)", "unitSI": "m/s" }
+        ],
+        "proportionality": "Como $1\\text{ km} = 1\\,000\\text{ m}$ e $1\\text{ h} = 3\\,600\\text{ s}$, temos $1\\text{ km/h} = \\frac{1\\,000\\text{ m}}{3\\,600\\text{ s}} = \\frac{1}{3{,}6}\\text{ m/s}$; por isso o valor numérico em $\\text{km/h}$ é sempre $3{,}6$ vezes maior que o valor em $\\text{m/s}$.",
+        "conditions": "O sistema de tempo **não** é decimal entre horas, minutos e segundos (a base é $60$): $0{,}5\\text{ h} = 30\\text{ min}$, $0{,}25\\text{ h} = 15\\text{ min}$ e $0{,}1\\text{ h} = 6\\text{ min}$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Como converter qualquer prefixo A para outro prefixo B sem se perder com zeros (ex.: de miligramas para microgramas, ou de centímetros para nanômetros)?",
+        "rule": "Divida a potência do prefixo de origem pela potência do prefixo de destino: para ir de $\\text{mg}$ ($10^{-3}$) para $\\mu\\text{g}$ ($10^{-6}$), o fator é $\\frac{10^{-3}}{10^{-6}} = 10^3$ (multiplique por $1\\,000$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t02-l04-ex01",
+      "title": "Dosagem farmacêutica entre miligramas e microgramas",
+      "statement": "Um frasco de solução oral contém 18 mg de princípio ativo. Sabendo que a dose diária prescrita a um paciente é de 150 μg, para quantos dias completos de tratamento um único frasco é suficiente?",
+      "extractedData": [
+        "Estoque total no frasco: $18\\text{ mg}$ ($\\text{mili} = 10^{-3}$)",
+        "Consumo diário: $150\\text{ }\\mu\\text{g}$ ($\\text{micro} = 10^{-6}$)"
+      ],
+      "strategy": "Converter os $18\\text{ mg}$ para microgramas multiplicando por $\\frac{10^{-3}}{10^{-6}} = 10^3$ e dividir pela dose diária.",
+      "steps": [
+        {
+          "reasoning": "Convertemos a massa total do frasco para microgramas:",
+          "expression": "$18\\text{ mg} = 18 \\times 10^3\\text{ }\\mu\\text{g} = 18\\,000\\text{ }\\mu\\text{g}$"
+        },
+        {
+          "reasoning": "Dividimos o estoque total pela dose de cada dia:",
+          "expression": "$N = \\frac{18\\,000\\text{ }\\mu\\text{g}}{150\\text{ }\\mu\\text{g/dia}} = \\frac{1\\,800}{15} = 120\\text{ dias}$"
+        }
+      ],
+      "sanityCheck": "$10$ doses consomem $1\\,500\\text{ }\\mu\\text{g} = 1{,}5\\text{ mg}$; logo $100$ doses consomem $15\\text{ mg}$ e $120$ doses consomem exatamente $18\\text{ mg}$.",
+      "conclusion": "Um frasco é suficiente para 120 dias completos de tratamento."
+    },
+    {
+      "id": "mat-n1-t02-l04-ex02",
+      "title": "Velocidade em m/s combinada com tempo em horas decimais",
+      "statement": "Um veículo autônomo de inspeção desloca-se a velocidade constante de 25 m/s durante 2,35 horas. Qual foi a distância percorrida em quilômetros e qual foi a duração do percurso em horas e minutos?",
+      "extractedData": [
+        "Velocidade: $v = 25\\text{ m/s}$",
+        "Tempo decimal: $t = 2{,}35\\text{ h} = 2\\text{ h} + 0{,}35\\text{ h}$"
+      ],
+      "strategy": "Multiplicar $v$ por $3{,}6$ para obter $\\text{km/h}$, calcular $\\Delta s = v \\cdot t$ e converter apenas a parte fracionária $0{,}35\\text{ h}$ em minutos ($\\times 60$).",
+      "steps": [
+        {
+          "reasoning": "Convertemos a velocidade de m/s para km/h:",
+          "expression": "$v = 25 \\times 3{,}6 = 90\\text{ km/h}$"
+        },
+        {
+          "reasoning": "Multiplicamos pela duração em horas decimais para achar a distância em km:",
+          "expression": "$\\Delta s = 90\\text{ km/h} \\times 2{,}35\\text{ h} = 211{,}5\\text{ km}$"
+        },
+        {
+          "reasoning": "Convertemos a fração 0,35 h para minutos na base 60:",
+          "expression": "$0{,}35 \\times 60\\text{ min} = 21\\text{ min} \\implies t = 2\\text{ h } 21\\text{ min}$"
+        }
+      ],
+      "sanityCheck": "Em $2\\text{ h}$ a $90\\text{ km/h}$ percorrem-se $180\\text{ km}$; nos $21\\text{ min}$ restantes ($\\frac{21}{60}\\text{ h}$), percorrem-se $90 \\times \\frac{21}{60} = 1{,}5 \\times 21 = 31{,}5\\text{ km}$, somando $211{,}5\\text{ km}$.",
+      "conclusion": "O veículo percorreu 211,5 km em 2 h 21 min."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t02-l04-tr01",
+      "title": "Ler horas decimais como se os décimos fossem minutos",
+      "mistake": "Traduzir $3{,}45\\text{ h}$ como '3 horas e 45 minutos' ou escrever '2 h 30 min' como $2{,}3\\text{ h}$ na equação.",
+      "fix": "Multiplique a parte decimal da hora por $60$: $0{,}45 \\times 60 = 27\\text{ min}$ ($3\\text{ h } 27\\text{ min}$). No sentido inverso, divida os minutos por $60$: $30\\text{ min} = \\frac{30}{60}\\text{ h} = 0{,}5\\text{ h}$."
+    },
+    {
+      "id": "mat-n1-t02-l04-tr02",
+      "title": "Inverter a multiplicação e a divisão por 3,6 entre m/s e km/h",
+      "mistake": "Dividir $20\\text{ m/s}$ por $3{,}6$ na hora da pressa em vez de multiplicar.",
+      "fix": "Pense no tamanho do número: em $1$ hora ($3\\,600\\text{ s}$) anda-se muito mais quilômetros do que metros em $1$ segundo; por isso o número em $\\text{km/h}$ é sempre **maior** ($\\text{m/s} \\xrightarrow{\\times 3{,}6} \\text{km/h}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t02-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H10",
+      "command": "Um cronômetro digital industrial registrou tempo de operação igual a $3{,}45\\text{ horas}$. Esse intervalo corresponde exatamente a:",
+      "options": {
+        "A": "$3\\text{ h } 45\\text{ min}$",
+        "B": "$3\\text{ h } 25\\text{ min}$",
+        "C": "$3\\text{ h } 27\\text{ min}$",
+        "D": "$3\\text{ h } 36\\text{ min}$",
+        "E": "$3\\text{ h } 15\\text{ min}$"
+      },
+      "answer": "C",
+      "resolution": "Separando a parte inteira da parte decimal: $3{,}45\\text{ h} = 3\\text{ h} + 0{,}45\\text{ h}$. Convertendo a parte decimal para minutos (base $60$): $0{,}45 \\times 60 = 27\\text{ minutos}$. Portanto, o tempo é de $3\\text{ h } 27\\text{ min}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t02-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H10",
+      "command": "Um complexo energético opera com potência elétrica instantânea de $1{,}2\\text{ GW}$ ($1\\text{ giga} = 10^9$). Quantas residências com demanda média simultânea de $1{,}5\\text{ kW}$ ($1\\text{ quilo} = 10^3$) podem ser atendidas por essa potência?",
+      "options": {
+        "A": "$8\\,000$",
+        "B": "$80\\,000$",
+        "C": "$1\\,800\\,000$",
+        "D": "$120\\,000$",
+        "E": "$800\\,000$"
+      },
+      "answer": "E",
+      "resolution": "Convertendo ambas as potências para watts: $1{,}2\\text{ GW} = 1{,}2 \\times 10^9\\text{ W}$ e $1{,}5\\text{ kW} = 1{,}5 \\times 10^3\\text{ W}$. Dividindo a oferta pela demanda unitária: $\\frac{1{,}2 \\times 10^9}{1{,}5 \\times 10^3} = 0{,}8 \\times 10^6 = 800\\,000$ residências (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t02-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H10",
+      "command": "Um trem de alta velocidade atinge $162\\text{ km/h}$ em um trecho retilíneo. Expressa na unidade padrão do Sistema Internacional ($\\text{m/s}$), essa velocidade é igual a:",
+      "options": {
+        "A": "$35\\text{ m/s}$",
+        "B": "$45\\text{ m/s}$",
+        "C": "$54\\text{ m/s}$",
+        "D": "$583{,}2\\text{ m/s}$",
+        "E": "$40\\text{ m/s}$"
+      },
+      "answer": "B",
+      "resolution": "Para converter de $\\text{km/h}$ para $\\text{m/s}$, dividimos por $3{,}6$: $v = \\frac{162}{3{,}6} = \\frac{1\\,620}{36} = \\frac{180}{4} = 45\\text{ m/s}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t02-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H10",
+      "command": "A soma dos comprimentos $0{,}04\\text{ km} + 350\\text{ cm} + 1\\,500\\text{ mm}$, expressa em metros, resulta em:",
+      "options": {
+        "A": "$9\\text{ m}$",
+        "B": "$40{,}5\\text{ m}$",
+        "C": "$45\\text{ m}$",
+        "D": "$59\\text{ m}$",
+        "E": "$90\\text{ m}$"
+      },
+      "answer": "C",
+      "resolution": "Convertendo cada parcela para metros: $0{,}04\\text{ km} = 0{,}04 \\times 1\\,000 = 40\\text{ m}$; $350\\text{ cm} = 350 \\times 10^{-2} = 3{,}5\\text{ m}$; e $1\\,500\\text{ mm} = 1\\,500 \\times 10^{-3} = 1{,}5\\text{ m}$. Somando: $40 + 3{,}5 + 1{,}5 = 45\\text{ m}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t02-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H10",
+      "context": "O rótulo nutricional de uma cápsula de suplemento alimentar informa a presença de $0{,}25\\text{ g}$ de ácido ascórbico e $400\\text{ }\\mu\\text{g}$ de ácido fólico, além de excipientes inertes.",
+      "command": "A massa combinada apenas desses dois nutrientes ativos em uma única cápsula, expressa em miligramas ($\\text{mg}$), é igual a:",
+      "options": {
+        "A": "$254\\text{ mg}$",
+        "B": "$290\\text{ mg}$",
+        "C": "$650\\text{ mg}$",
+        "D": "$250{,}4\\text{ mg}$",
+        "E": "$25{,}04\\text{ mg}$"
+      },
+      "answer": "D",
+      "resolution": "Sabendo que $1\\text{ g} = 1\\,000\\text{ mg}$ e $1\\text{ mg} = 1\\,000\\text{ }\\mu\\text{g}$: convertemos $0{,}25\\text{ g} = 0{,}25 \\times 1\\,000 = 250\\text{ mg}$ e $400\\text{ }\\mu\\text{g} = \\frac{400}{1\\,000} = 0{,}4\\text{ mg}$. A soma é $250 + 0{,}4 = 250{,}4\\text{ mg}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t02-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H12",
+      "context": "Para calcular o ritmo médio de corrida em uma planilha eletrônica, um treinador precisa inserir o tempo oficial de prova de um maratonista — registrado como $2\\text{ h } 15\\text{ min } 36\\text{ s}$ — convertido integralmente para um único número decimal em horas.",
+      "command": "O número decimal, em horas, que representa exatamente a marca desse atleta é:",
+      "options": {
+        "A": "$2{,}1536\\text{ h}$",
+        "B": "$2{,}186\\text{ h}$",
+        "C": "$2{,}256\\text{ h}$",
+        "D": "$2{,}31\\text{ h}$",
+        "E": "$2{,}26\\text{ h}$"
+      },
+      "answer": "E",
+      "resolution": "Convertendo minutos e segundos para frações de hora ($1\\text{ h} = 60\\text{ min} = 3\\,600\\text{ s}$): $15\\text{ min} = \\frac{15}{60}\\text{ h} = 0{,}25\\text{ h}$ e $36\\text{ s} = \\frac{36}{3\\,600}\\text{ h} = 0{,}01\\text{ h}$. Somando com as $2\\text{ horas}$ inteiras: $2 + 0{,}25 + 0{,}01 = 2{,}26\\text{ h}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t02-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H10",
+      "context": "Na fabricação de um sensor óptico de difração, um feixe de laser grava sulcos paralelos igualmente espaçados por $400\\text{ nm}$ ($1\\text{ nm} = 10^{-9}\\text{ m}$) ao longo de toda a largura útil da lâmina, que mede $1{,}2\\text{ cm}$.",
+      "command": "Quantos intervalos completos de espaçamento de $400\\text{ nm}$ cabem ao longo da largura útil dessa lâmina?",
+      "options": {
+        "A": "$30\\,000$",
+        "B": "$3\\,000$",
+        "C": "$300\\,000$",
+        "D": "$48\\,000$",
+        "E": "$300$"
+      },
+      "answer": "A",
+      "resolution": "Expressando ambas as medidas em metros: $1{,}2\\text{ cm} = 1{,}2 \\times 10^{-2}\\text{ m}$ e $400\\text{ nm} = 400 \\times 10^{-9}\\text{ m} = 4{,}0 \\times 10^{-7}\\text{ m}$. Dividindo a largura total pelo espaçamento unitário: $N = \\frac{1{,}2 \\times 10^{-2}}{4{,}0 \\times 10^{-7}} = 0{,}3 \\times 10^5 = 30\\,000$ intervalos (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t02-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H12",
+      "context": "Uma composição ferroviária percorre $189\\text{ km}$ entre um terminal de grãos e o porto. Nos trechos em movimento, o trem mantém velocidade escalar média de $15\\text{ m/s}$, realizando ainda uma única parada operacional de $18\\text{ minutos}$ em um pátio de cruzamento.",
+      "command": "O tempo total decorrido desde a partida no terminal até a chegada ao porto é de:",
+      "options": {
+        "A": "$3\\text{ h } 30\\text{ min}$",
+        "B": "$3\\text{ h } 48\\text{ min}$",
+        "C": "$3\\text{ h } 68\\text{ min}$",
+        "D": "$4\\text{ h } 08\\text{ min}$",
+        "E": "$12\\text{ h } 54\\text{ min}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo a velocidade média para $\\text{km/h}$: $15\\text{ m/s} = 15 \\times 3{,}6 = 54\\text{ km/h}$. O tempo em movimento vale $\\Delta t = \\frac{189}{54} = \\frac{21}{6} = 3{,}5\\text{ h} = 3\\text{ h } 30\\text{ min}$ (distrator A, que esquece a parada). Somando os $18\\text{ minutos}$ de parada, o percurso completo leva $3\\text{ h } 48\\text{ min}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t02-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C3-H12",
+      "context": "Uma carreta-tanque chega a uma planta química transportando $18\\text{ toneladas}$ líquidas de um solvente, que serão integralmente fracionadas em bombonas com capacidade para armazenar $75\\text{ kg}$ de solvente cada uma. O sistema automatizado gasta exatamente $40\\text{ segundos}$ para encher e lacrar cada bombona, operando sem pausas entre uma unidade e outra.",
+      "command": "O tempo total necessário para fracionar toda a carga da carreta é igual a:",
+      "options": {
+        "A": "$1\\text{ h } 60\\text{ min}$",
+        "B": "$2\\text{ h } 20\\text{ min}$",
+        "C": "$2\\text{ h } 40\\text{ min}$",
+        "D": "$2\\text{ h } 67\\text{ min}$",
+        "E": "$3\\text{ h } 00\\text{ min}$"
+      },
+      "answer": "C",
+      "resolution": "Convertendo a carga para quilogramas: $18\\text{ t} = 18\\,000\\text{ kg}$. A quantidade total de bombonas é $\\frac{18\\,000}{75} = 240$ unidades. Multiplicando por $40\\text{ s}$ por unidade: $T = 240 \\times 40 = 9\\,600\\text{ segundos}$. Dividindo por $60$, temos $160\\text{ minutos}$, que equivalem a $2 \\times 60 + 40 \\implies 2\\text{ h } 40\\text{ min}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t02-l04-c01",
+      "kind": "definicao",
+      "front": "Quais potências de $10$ correspondem aos prefixos $\\text{G}, \\text{M}, \\text{k}, \\text{m}, \\mu$ e $\\text{n}$ no SI?",
+      "back": "$\\text{G}=10^9$ · $\\text{M}=10^6$ · $\\text{k}=10^3$ · $\\text{m}=10^{-3}$ · $\\mu=10^{-6}$ · $\\text{n}=10^{-9}$."
+    },
+    {
+      "id": "mat-n1-t02-l04-c02",
+      "kind": "formula",
+      "front": "Como converter velocidades entre $\\text{m/s}$ e $\\text{km/h}$?",
+      "back": "De $\\text{m/s} \\to \\text{km/h}$: **multiplique por $3{,}6$** · De $\\text{km/h} \\to \\text{m/s}$: **divida por $3{,}6$**."
+    },
+    {
+      "id": "mat-n1-t02-l04-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quanto valem $2{,}4\\text{ horas}$ em horas e minutos?",
+      "back": "$2\\text{ h } 24\\text{ min}$ (multiplique a parte decimal por $60$: $0{,}4 \\times 60 = 24\\text{ min}$; nunca leia como $2\\text{ h } 40\\text{ min}$!)."
+    },
+    {
+      "id": "mat-n1-t02-l04-c04",
+      "kind": "relacao",
+      "front": "Quantos gramas há em $1\\text{ kg}$ e em $1\\text{ tonelada}$, e quantos microgramas há em $1\\text{ mg}$?",
+      "back": "$1\\text{ kg} = 10^3\\text{ g}$ · $1\\text{ t} = 10^3\\text{ kg} = 10^6\\text{ g}$ · $1\\text{ mg} = 10^3\\text{ }\\mu\\text{g} = 1\\,000\\text{ }\\mu\\text{g}$."
+    },
+    {
+      "id": "mat-n1-t02-l04-c05",
+      "kind": "formula",
+      "front": "Quantos segundos existem em $1\\text{ minuto}$ e em $1\\text{ hora}$?",
+      "back": "$1\\text{ min} = 60\\text{ s}$ e $1\\text{ h} = 60 \\times 60 = 3\\,600\\text{ s}$."
+    },
+    {
+      "id": "mat-n1-t02-l04-c06",
+      "kind": "definicao",
+      "front": "Como converter diretamente minutos e segundos para horas decimais?",
+      "back": "Divida os minutos por $60$ e os segundos por $3\\,600$: $t_{\\text{h}} = H + \\frac{M}{60} + \\frac{S}{3\\,600}$."
+    }
+  ]
+}

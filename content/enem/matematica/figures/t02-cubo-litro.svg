@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" fill="none" role="img" aria-label="Cubo de 1 metro de aresta equivalente a 1000 cubos de 1 decímetro cúbico (1 litro)">
+  <!-- Cubo maior: 1 m x 1 m x 1 m (projeção isométrica limpa) -->
+  <!-- Arestas traseiras tracejadas -->
+  <g stroke="currentColor" stroke-opacity="0.3" stroke-dasharray="4 4" stroke-width="1.4">
+    <line x1="150" y1="114" x2="150" y2="24" />
+    <line x1="150" y1="114" x2="62" y2="152" />
+    <line x1="150" y1="114" x2="238" y2="152" />
+  </g>
+
+  <!-- Cubinho destacado no canto frontal inferior: 1 dm³ = 1 L -->
+  <polygon points="150,174 168,166 168,148 150,156" fill="var(--fig-accent, currentColor)" fill-opacity="0.35" stroke="var(--fig-accent, currentColor)" stroke-width="1.6" />
+  <polygon points="150,174 132,166 132,148 150,156" fill="var(--fig-accent, currentColor)" fill-opacity="0.22" stroke="var(--fig-accent, currentColor)" stroke-width="1.6" />
+  <polygon points="150,156 168,148 150,140 132,148" fill="var(--fig-accent, currentColor)" fill-opacity="0.48" stroke="var(--fig-accent, currentColor)" stroke-width="1.6" />
+
+  <!-- Contorno externo e arestas frontais do cubo de 1 m³ -->
+  <polygon points="150,24 238,62 238,152 150,190 62,152 62,62" stroke="currentColor" stroke-width="1.8" transform="translate(0,-16)" />
+  <line x1="62" y1="46" x2="150" y2="84" stroke="currentColor" stroke-width="1.6" />
+  <line x1="238" y1="46" x2="150" y2="84" stroke="currentColor" stroke-width="1.6" />
+  <line x1="150" y1="84" x2="150" y2="174" stroke="currentColor" stroke-width="1.6" />
+
+  <!-- Cotas do cubo -->
+  <text x="52" y="96" text-anchor="end" fill="currentColor" font-family="system-ui, sans-serif" font-size="11" font-weight="600">1 m = 10 dm</text>
+  <text x="206" y="172" text-anchor="start" fill="currentColor" font-family="system-ui, sans-serif" font-size="11" font-weight="600">1 m = 10 dm</text>
+  <text x="150" y="20" text-anchor="middle" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="700">1 m³ = 10 × 10 × 10 = 1 000 dm³</text>
+
+  <!-- Quadro direito: as 3 pontes Volume <-> Capacidade -->
+  <rect x="286" y="24" width="216" height="144" rx="8" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="394" y="47" text-anchor="middle" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="700">PONTES VOLUME ↔ CAPACIDADE</text>
+
+  <rect x="302" y="60" width="184" height="28" rx="4" stroke="var(--fig-accent, currentColor)" stroke-width="1.5" />
+  <text x="394" y="79" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="13" font-weight="700">1 m³  = 1 000 L</text>
+
+  <rect x="302" y="96" width="184" height="28" rx="4" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.3" />
+  <text x="394" y="115" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="13" font-weight="700">1 dm³ = 1 L</text>
+
+  <rect x="302" y="132" width="184" height="28" rx="4" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.3" />
+  <text x="394" y="151" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="13" font-weight="700">1 cm³ = 1 mL</text>
+</svg>

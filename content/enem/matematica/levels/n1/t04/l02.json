@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t04-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Fatores multiplicativos (1 ± i) e aumentos/descontos sucessivos",
+  "subtitle": "Produto de fatores acumulados, porcentagem de porcentagem e variação em áreas e receitas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Substituir regras de três encadeadas por fatores multiplicativos de aumento $(1 + i)$ e de desconto $(1 - i)$.",
+    "Calcular a taxa única equivalente a múltiplos reajustes sucessivos ($f_{\\text{total}} = f_1 \\cdot f_2 \\cdots f_n$).",
+    "Determinar a variação percentual de grandezas definidas por produtos ($A = C \\cdot L$, $R = P \\cdot Q$)."
+  ],
+  "prerequisites": ["mat-n1-t04-l01"],
+  "theory": {
+    "hook": "Subir um preço em $20\\%$ e depois dar $20\\%$ de desconto devolve o valor original? Não — gera prejuízo de $4\\%$! Pensar em fatores multiplicativos resolve qualquer cadeia de aumentos, descontos, perdas logísticas ou variação de área em uma única multiplicação.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Fatores Multiplicativos e Reajustes Sucessivos",
+        "latex": "V_f = V_0 \\cdot (1 \\pm i_1) \\cdot (1 \\pm i_2) \\cdots (1 \\pm i_n) = V_0 \\cdot F_{\\text{acum}}",
+        "variables": [
+          { "symbol": "V_0, V_f", "meaning": "Valores inicial e final da grandeza", "unitSI": "unidade de V" },
+          { "symbol": "1 + i", "meaning": "Fator de aumento para taxa decimal i (ex.: +25% -> 1,25; +8% -> 1,08)", "unitSI": "adimensional" },
+          { "symbol": "1 - i", "meaning": "Fator de desconto para taxa decimal i (ex.: -20% -> 0,80; -5% -> 0,95)", "unitSI": "adimensional" },
+          { "symbol": "F_{\\text{acum}}", "meaning": "Fator acumulado (> 1 indica alta líquida; < 1 indica queda líquida)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "A taxa líquida única equivalente é lida diretamente de $F_{\\text{acum}} - 1$: por exemplo, $F_{\\text{acum}} = 1{,}35$ significa $+35\\%$, enquanto $F_{\\text{acum}} = 0{,}765$ significa $0{,}765 - 1 = -0{,}235 = -23{,}5\\%$ (desconto de $23{,}5\\%$).",
+        "conditions": "Vale sempre que cada nova variação incide sobre o valor **imediatamente anterior** (regime acumulativo)."
+      },
+      {
+        "type": "concept",
+        "title": "Por que +20% seguido de −20% não volta a 100%",
+        "intuition": "O aumento de $20\\%$ incide sobre $100$ ($+20$), elevando a base para $120$; já o desconto de $20\\%$ incide sobre a base **maior** $120$ ($-24$), derrubando o resultado para $96$.",
+        "formalDefinition": "Em qualquer grandeza dada pelo produto de dois fatores $G = X \\cdot Y$ (como área $A = b \\cdot h$ ou receita $R = P \\cdot Q$), alterar $X$ por um fator $f_X$ e $Y$ por um fator $f_Y$ multiplica $G$ por $f_X \\cdot f_Y$. Da mesma forma, 'porcentagem de porcentagem' é produto direto: $35\\%$ de $40\\%$ vale $0{,}35 \\times 0{,}40 = 0{,}14 = 14\\%$.",
+        "figure": {
+          "src": "figures/t04-fatores-sucessivos.svg",
+          "alt": "Três barras alinhadas demonstrando que 100 aumentado em 20% sobe para 120 e, descontado em 20% sobre 120, cai 24 unidades terminando em 96."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Uma loja elevou o preço pelo fator f₁ e quer aplicar um desconto d sobre o novo preço para atingir uma meta final f_meta em relação ao preço antigo.",
+        "rule": "Monte diretamente o produto dos fatores sem precisar chutar preço: $f_1 \\cdot (1 - d) = f_{\\text{meta}} \\implies 1 - d = \\frac{f_{\\text{meta}}}{f_1}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t04-l02-ex01",
+      "title": "Descontos sucessivos e desconto único equivalente",
+      "statement": "Um computador listado por R\\$ 4 000,00 recebe desconto promocional de 15% e, para pagamento à vista via PIX, ganha desconto adicional de 10% sobre o preço promocional. Qual é o valor final no PIX e qual foi o percentual único equivalente de desconto?",
+      "extractedData": [
+        "Preço inicial: $V_0 = \\text{R\\$ } 4\\,000{,}00$",
+        "1º desconto ($15\\%$): $f_1 = 0{,}85$ · 2º desconto ($10\\%$): $f_2 = 0{,}90$"
+      ],
+      "strategy": "Multiplicar os dois fatores de desconto para achar $F_{\\text{acum}}$, aplicar sobre R\\$ 4 000,00 e calcular $1 - F_{\\text{acum}}$.",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos os dois fatores de permanência:",
+          "expression": "$F_{\\text{acum}} = 0{,}85 \\times 0{,}90 = 0{,}765$"
+        },
+        {
+          "reasoning": "Calculamos o preço final e a taxa única de desconto:",
+          "expression": "$V_f = 4\\,000 \\times 0{,}765 = \\text{R\\$ } 3\\,060{,}00; \\qquad d_{\\text{eq}} = 1 - 0{,}765 = 0{,}235 = 23{,}5\\%$"
+        }
+      ],
+      "sanityCheck": "$4\\,000 - 15\\%(4\\,000) = 4\\,000 - 600 = 3\\,400$; tirando $10\\%$ de $3\\,400$ ($340$), chegamos a $3\\,060{,}00$ (economia total de $940 / 4\\,000 = 23{,}5\\%$).",
+      "conclusion": "O valor final no PIX é R\\$ 3 060,00, equivalente a um desconto único de 23,5%."
+    },
+    {
+      "id": "mat-n1-t04-l02-ex02",
+      "title": "Cadeia mista de aumentos e redução",
+      "statement": "O frete marítimo de um contêiner subiu 25% no primeiro semestre, voltou a subir 20% no segundo semestre e recuou 10% na renovação anual seguinte. Qual foi a variação percentual acumulada ao final desses três reajustes?",
+      "extractedData": [
+        "Fatores sucessivos: $f_1 = 1{,}25$ ($+25\\%$), $f_2 = 1{,}20$ ($+20\\%$) e $f_3 = 0{,}90$ ($-10\\%$)"
+      ],
+      "strategy": "Calcular o produto $f_1 \\cdot f_2 \\cdot f_3$ usando frações equivalentes rápidas ($1{,}25 = 5/4$ e $1{,}20 = 6/5$).",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos os dois primeiros fatores:",
+          "expression": "$1{,}25 \\times 1{,}20 = \\frac{5}{4} \\times \\frac{6}{5} = \\frac{6}{4} = 1{,}50$"
+        },
+        {
+          "reasoning": "Aplicamos o terceiro fator (0,90) e lemos o excedente acima de 1:",
+          "expression": "$F_{\\text{acum}} = 1{,}50 \\times 0{,}90 = 1{,}35 = 1 + 0{,}35 \\implies +35\\%$"
+        }
+      ],
+      "sanityCheck": "Partindo de $100$: $+25\\% \\to 125$; $+20\\%$ de $125$ ($+25$) $\\to 150$; $-10\\%$ de $150$ ($-15$) $\\to 135$ ($+35\\%$).",
+      "conclusion": "A variação acumulada foi um aumento líquido de 35%."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t04-l02-tr01",
+      "title": "Somar algebricamente taxas sucessivas (+25% + 20% − 10% = +35%? Nem sempre!)",
+      "mistake": "Somar dois descontos de $20\\%$ e $10\\%$ achando que o desconto total é $30\\%$ (quando é $1 - 0{,}72 = 28\\%$), ou somar dois aumentos de $30\\%$ e $20\\%$ marcando $50\\%$ (quando é $56\\%$).",
+      "fix": "Taxas sucessivas **multiplicam-se pelos fatores $(1 \\pm i)$**, nunca se somam."
+    },
+    {
+      "id": "mat-n1-t04-l02-tr02",
+      "title": "Escrever aumento de 5% como fator 1,5 em vez de 1,05",
+      "mistake": "Representar $+5\\%$ por $1{,}5$ (que significa $+50\\%$!) ou desconto de $5\\%$ por $0{,}5$ (que significa $-50\\%$!).",
+      "fix": "Taxas de um único dígito ocupam a casa dos **centésimos**: $+5\\% \\to 1{,}05$, $+8\\% \\to 1{,}08$, $-5\\% \\to 0{,}95$ e $-3\\% \\to 0{,}97$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t04-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Dois reajustes positivos sucessivos de $30\\%$ e de $20\\%$ aplicados sobre um mesmo salário equivalem a um único aumento percentual de:",
+      "options": {
+        "A": "$50\\%$",
+        "B": "$56\\%$",
+        "C": "$54\\%$",
+        "D": "$60\\%$",
+        "E": "$25\\%$"
+      },
+      "answer": "B",
+      "resolution": "Multiplicando os fatores de aumento $(1 + 0{,}30)$ e $(1 + 0{,}20)$: $F = 1{,}30 \\times 1{,}20 = 1{,}56 = 1 + 0{,}56$. Portanto, o aumento acumulado equivale a $56\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t04-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Uma mercadoria sofre acréscimo de $25\\%$ sobre seu preço inicial e, dias depois, recebe desconto de $20\\%$ calculado sobre o novo preço. Comparado ao preço inicial, o valor final da mercadoria:",
+      "options": {
+        "A": "ficou $5\\%$ maior.",
+        "B": "ficou $5\\%$ menor.",
+        "C": "ficou $4\\%$ menor.",
+        "D": "retornou exatamente ao valor inicial ($0\\%$ de variação).",
+        "E": "ficou $2{,}5\\%$ maior."
+      },
+      "answer": "D",
+      "resolution": "Calculando o fator acumulado: $F = 1{,}25 \\times 0{,}80 = \\frac{5}{4} \\times \\frac{4}{5} = 1{,}00$. Como o fator resultante é $1$, o valor final é idêntico ao inicial (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t04-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Em um centro tecnológico, $40\\%$ dos colaboradores atuam em pesquisa aplicada e, dentre esses pesquisadores, $35\\%$ possuem doutorado. Em relação ao quadro total do centro tecnológico, os pesquisadores com doutorado representam:",
+      "options": {
+        "A": "$75\\%$",
+        "B": "$17{,}5\\%$",
+        "C": "$12\\%$",
+        "D": "$5\\%$",
+        "E": "$14\\%$"
+      },
+      "answer": "E",
+      "resolution": "Calculamos $35\\%$ de $40\\%$ multiplicando as taxas decimais: $0{,}35 \\times 0{,}40 = 0{,}14 = 14\\%$ do quadro total (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t04-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Três descontos comerciais sucessivos de $20\\%$, $10\\%$ e $5\\%$ incidindo em cascata sobre uma fatura equivalem a um único desconto de:",
+      "options": {
+        "A": "$31{,}6\\%$",
+        "B": "$35{,}0\\%$",
+        "C": "$32{,}4\\%$",
+        "D": "$68{,}4\\%$",
+        "E": "$28{,}5\\%$"
+      },
+      "answer": "A",
+      "resolution": "Multiplicando os três fatores de desconto: $F = 0{,}80 \\times 0{,}90 \\times 0{,}95 = 0{,}72 \\times 0{,}95 = 0{,}684$ (fração paga, distrator D). O desconto único equivalente é o complemento $1 - 0{,}684 = 0{,}316 = 31{,}6\\%$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t04-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "A licença anual de uma plataforma de engenharia custa integralmente R\\$ 1 200,00. Na campanha de renovação antecipada, a desenvolvedora concede $20\\%$ de abatimento sobre o valor integral e oferece mais $5\\%$ de desconto, calculado sobre o valor já abatido, para clientes que optam pelo débito automático.",
+      "command": "Um cliente que renova antecipadamente cadastrando o débito automático pagará pela licença anual a quantia de:",
+      "options": {
+        "A": "R\\$ 900,00",
+        "B": "R\\$ 912,00",
+        "C": "R\\$ 920,00",
+        "D": "R\\$ 960,00",
+        "E": "R\\$ 888,00"
+      },
+      "answer": "B",
+      "resolution": "Aplicando os fatores sucessivos $0{,}80$ ($-20\\%$) e $0{,}95$ ($-5\\%$) sobre R\\$ 1 200,00: $V_f = 1\\,200 \\times 0{,}80 \\times 0{,}95 = 960 \\times 0{,}95 = 960 - 48 = \\text{R\\$ } 912{,}00$ (alternativa B; o distrator A soma indevidamente $20\\% + 5\\% = 25\\%$)."
+    },
+    {
+      "id": "mat-n1-t04-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um diagnóstico logístico sobre o escoamento de frutas frescas identificou perdas sucessivas em três elos: $10\\%$ da massa colhida são descartados na seleção no pomar; da massa embarcada, $15\\%$ perdem-se por avarias no transporte rodoviário; e, do volume entregue à central atacadista, $20\\%$ deterioram-se antes da venda ao consumidor.",
+      "command": "Qual porcentagem da massa originalmente colhida chega efetivamente a ser vendida ao consumidor?",
+      "options": {
+        "A": "$55{,}0\\%$",
+        "B": "$58{,}8\\%$",
+        "C": "$61{,}2\\%$",
+        "D": "$64{,}5\\%$",
+        "E": "$38{,}8\\%$"
+      },
+      "answer": "C",
+      "resolution": "Encadeando os fatores de aproveitamento em cada etapa ($1 - 0{,}10 = 0{,}90$, $1 - 0{,}15 = 0{,}85$ e $1 - 0{,}20 = 0{,}80$): $F = 0{,}90 \\times 0{,}80 \\times 0{,}85 = 0{,}72 \\times 0{,}85 = 0{,}612 = 61{,}2\\%$ da massa original (alternativa C; o distrator E traz a perda acumulada de $38{,}8\\%$)."
+    },
+    {
+      "id": "mat-n1-t04-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Na readequação viária de uma praça retangular, a prefeitura ampliará seu comprimento em $30\\%$, mas precisará recuar sua largura reduzindo-a em $20\\%$ para abrir uma faixa exclusiva de ciclovia.",
+      "command": "Após essa readequação, a área interna da praça retangular, em relação à área original:",
+      "options": {
+        "A": "aumentará em $10\\%$.",
+        "B": "permanecerá inalterada.",
+        "C": "diminuirá em $4\\%$.",
+        "D": "aumentará em $4\\%$.",
+        "E": "aumentará em $6\\%$."
+      },
+      "answer": "D",
+      "resolution": "Sendo a área original $A_0 = C \\cdot L$, as novas dimensões passam a ser $1{,}30 C$ e $0{,}80 L$. Logo, a nova área vale $A_f = (1{,}30 C)(0{,}80 L) = 1{,}04 \\cdot (C \\cdot L) = 1{,}04 A_0$, o que representa um aumento líquido de $4\\%$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t04-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A arrecadação semanal de um teatro corresponde ao produto do preço unitário do ingresso pela quantidade de ingressos vendidos. Em uma promoção cultural, a direção reduziu o preço do ingresso em $15\\%$ e registrou, como resposta imediata, um aumento de $40\\%$ na quantidade semanal de pagantes.",
+      "command": "Com essa promoção, a arrecadação semanal do teatro apresentou um aumento percentual de:",
+      "options": {
+        "A": "$25\\%$",
+        "B": "$21\\%$",
+        "C": "$20\\%$",
+        "D": "$15\\%$",
+        "E": "$19\\%$"
+      },
+      "answer": "E",
+      "resolution": "Sendo $R_0 = P \\cdot Q$, a nova arrecadação é $R_f = (0{,}85 P) \\cdot (1{,}40 Q) = (0{,}85 \\times 1{,}40) \\cdot R_0 = 1{,}19 R_0$. Como $1{,}19 = 1 + 0{,}19$, houve aumento de $19\\%$ na arrecadação (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t04-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H5",
+      "context": "Às vésperas de uma campanha de liquidação, um varejista remarcou o preço de um refrigerador elevando-o em $25\\%$. No dia da campanha, porém, a diretoria determinou que fosse anunciado um desconto percentual $d$ sobre esse preço remarcado de tal forma que o valor final efetivamente pago pelo cliente ficasse $10\\%$ abaixo do preço que vigorava antes da remarcação.",
+      "command": "Para atingir exatamente o valor final determinado pela diretoria, o desconto percentual $d$ anunciado sobre o preço remarcado deve ser de:",
+      "options": {
+        "A": "$28\\%$",
+        "B": "$35\\%$",
+        "C": "$30\\%$",
+        "D": "$26\\%$",
+        "E": "$15\\%$"
+      },
+      "answer": "A",
+      "resolution": "O produto do fator de aumento ($1{,}25$) pelo fator de desconto $(1 - d)$ deve resultar no fator meta de $0{,}90$ ($10\\%$ abaixo do original): $1{,}25 \\cdot (1 - d) = 0{,}90 \\implies 1 - d = \\frac{0{,}90}{1{,}25} = \\frac{90}{125} = \\frac{18}{25} = 0{,}72$. Logo, $d = 1 - 0{,}72 = 0{,}28 = 28\\%$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t04-l02-c01",
+      "kind": "formula",
+      "front": "Quais fatores multiplicativos representam um aumento de taxa $i$ e um desconto de taxa $i$?",
+      "back": "**Aumento:** $(1 + i)$ (ex.: $+8\\% \\to 1{,}08$) · **Desconto:** $(1 - i)$ (ex.: $-15\\% \\to 0{,}85$)."
+    },
+    {
+      "id": "mat-n1-t04-l02-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: aumentar $20\\%$ e depois descontar $20\\%$ altera o valor inicial em quanto?",
+      "back": "Reduz em **$4\\%$**, pois $1{,}20 \\times 0{,}80 = 0{,}96$ (o desconto de $20\\%$ incide sobre o valor maior $120$)."
+    },
+    {
+      "id": "mat-n1-t04-l02-c03",
+      "kind": "formula",
+      "front": "Como achar a taxa única equivalente a dois descontos sucessivos $d_1$ e $d_2$?",
+      "back": "Multiplique os fatores e tire o complemento: $d_{\\text{eq}} = 1 - (1 - d_1)(1 - d_2)$."
+    },
+    {
+      "id": "mat-n1-t04-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual fator decimal multiplica um valor que subiu $5\\%$ (e não $50\\%$)?",
+      "back": "$1{,}05$ (centésimos! Nunca escreva $1{,}5$, que representa $+50\\%$). Para queda de $5\\%$, o fator é $0{,}95$."
+    },
+    {
+      "id": "mat-n1-t04-l02-c05",
+      "kind": "definicao",
+      "front": "Se a área é $A = C \\cdot L$, como calcular a nova área quando $C$ muda por $f_C$ e $L$ muda por $f_L$?",
+      "back": "Multiplique diretamente os fatores das duas dimensões: $A_{\\text{nova}} = (f_C \\cdot f_L) \\cdot A_{\\text{antiga}}$."
+    },
+    {
+      "id": "mat-n1-t04-l02-c06",
+      "kind": "relacao",
+      "front": "Qual desconto percentual anula exatamente um aumento prévio de $25\\%$?",
+      "back": "Um desconto de **$20\\%$**, pois $1{,}25 \\times (1 - d) = 1 \\implies 1 - d = \\frac{1}{1{,}25} = 0{,}80 \\implies d = 20\\%$."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 186" fill="none" role="img" aria-label="Gráfico de setores circular dividido em 25% (90 graus), 35% (126 graus) e 40% (144 graus) ilustrando a relação α = 3,6 graus por ponto percentual">
+  <!-- Círculo de setores (centro 118, 94, raio 66) -->
+  <!-- Setor A: 25% = 90° (0° a 90° anti-horário a partir do topo: M 118,94 L 118,28 A 66,66 0 0 1 184,94 Z) -->
+  <path d="M 118 94 L 118 28 A 66 66 0 0 1 184 94 Z" fill="var(--fig-accent, currentColor)" fill-opacity="0.34" stroke="currentColor" stroke-width="1.8" />
+  <!-- Setor B: 35% = 126° (de 90° a 216°: x=118+66*sin(216°)=79.2, y=94-66*cos(216°)=147.4) -->
+  <path d="M 118 94 L 184 94 A 66 66 0 0 1 79 147 Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8" />
+  <!-- Setor C: 40% = 144° (de 216° a 360°) -->
+  <path d="M 118 94 L 79 147 A 66 66 0 0 1 118 28 Z" fill="var(--fig-accent, currentColor)" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8" />
+
+  <!-- Rótulos dos setores -->
+  <text x="148" y="64" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">25%</text>
+  <text x="148" y="77" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="10">90°</text>
+
+  <text x="132" y="128" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="11" font-weight="700">35%</text>
+  <text x="132" y="141" text-anchor="middle" fill="currentColor" fill-opacity="0.8" font-family="ui-monospace, monospace" font-size="10">126°</text>
+
+  <text x="84" y="88" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="11" font-weight="700">40%</text>
+  <text x="84" y="101" text-anchor="middle" fill="currentColor" fill-opacity="0.8" font-family="ui-monospace, monospace" font-size="10">144°</text>
+
+  <!-- Quadro de conversão -->
+  <rect x="228" y="24" width="276" height="138" rx="8" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4" />
+  <text x="366" y="48" text-anchor="middle" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="700">CONVERSÃO ÂNGULO ↔ PORCENTAGEM</text>
+  <text x="366" y="78" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="15" font-weight="700">α / 360° = p / 100 = n / N</text>
+  <text x="246" y="108" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">1% = 3,6°  ·  10% = 36°  ·  25% = 90°</text>
+  <text x="246" y="132" fill="currentColor" fill-opacity="0.85" font-family="system-ui, sans-serif" font-size="11">Exemplo: 35% → 35 × 3,6° = 126°</text>
+  <text x="246" y="149" fill="var(--fig-accent, currentColor)" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Volta inteira: 100% = 360°</text>
+</svg>

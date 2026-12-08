@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t03-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Razões especiais no ENEM: densidade, velocidade, vazão e rendimento",
+  "subtitle": "Análise dimensional pelas unidades, custo-benefício e armadilha da velocidade média em trechos",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Montar razões entre grandezas distintas guiando-se diretamente pela leitura da unidade composta ($\\text{g/cm}^3, \\text{km/h}, \\text{L/s}, \\text{R\\$/kg}$).",
+    "Calcular velocidade escalar média, densidade de misturas e balanço de vazões a partir das grandezas totais.",
+    "Comparar custo-benefício e rendimento energético entre produtos concorrentes em questões de tomada de decisão."
+  ],
+  "prerequisites": ["mat-n1-t02-l05"],
+  "theory": {
+    "hook": "A própria unidade escrita no comando da questão entrega a fórmula de bandeja: se a resposta é pedida em 'R\\$/litro', 'hab/km²' ou 'km/h', a barra '/' já diz exatamente quem vai no numerador e quem vai no denominador.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "A unidade como bússola algébrica (Análise Dimensional)",
+        "intuition": "Uma razão $\\frac{A}{B}$ informa quantas unidades da grandeza $A$ correspondem a **$1$ unidade** da grandeza $B$. Tratar unidades como fatores algébricos que se multiplicam e se cancelam impede montar fórmulas invertidas.",
+        "formalDefinition": "Principais taxas cobradas no ENEM:\n• **Densidade absoluta:** $\\rho = \\frac{m}{V}$ ($1\\text{ g/cm}^3 = 1\\text{ kg/L} = 1\\,000\\text{ kg/m}^3$);\n• **Densidade demográfica:** $D = \\frac{\\text{população}}{\\text{área}}$ ($\\text{hab/km}^2$);\n• **Vazão volumétrica:** $Q = \\frac{V}{\\Delta t}$ ($\\text{L/s}$, $\\text{L/min}$ ou $\\text{m}^3/\\text{h}$);\n• **Rendimento e custo unitário:** $\\text{rendimento} = \\frac{\\Delta s}{V_{\\text{comb}}}$ ($\\text{km/L}$) e $\\text{preço unitário} = \\frac{\\text{preço}}{\\text{quantidade}}$."
+      },
+      {
+        "type": "equation",
+        "title": "Velocidade Escalar Média e Taxas Médias Globais",
+        "latex": "v_m = \\frac{\\Delta s_{\\text{total}}}{\\Delta t_{\\text{total}}} = \\frac{\\Delta s_1 + \\Delta s_2}{\\Delta t_1 + \\Delta t_2}, \\qquad \\rho_{\\text{mistura}} = \\frac{m_1 + m_2}{V_1 + V_2}",
+        "variables": [
+          { "symbol": "\\Delta s_{\\text{total}}", "meaning": "Distância total efetivamente percorrida", "unitSI": "m (ou km)" },
+          { "symbol": "\\Delta t_{\\text{total}}", "meaning": "Intervalo de tempo total gasto (incluindo eventuais paradas)", "unitSI": "s (ou h)" },
+          { "symbol": "\\rho_{\\text{mistura}}", "meaning": "Densidade média de uma mistura sem contração volumétrica", "unitSI": "kg/m³ (ou g/cm³)" }
+        ],
+        "proportionality": "Em dois trechos de **mesma distância** percorridos com velocidades $v_1$ e $v_2$, gasta-se mais tempo no trecho mais lento; por isso a velocidade média global fica sempre **abaixo** da média aritmética simples, valendo $v_m = \\frac{2 v_1 v_2}{v_1 + v_2}$.",
+        "conditions": "Jamais faça média aritmética simples de velocidades ($\\frac{v_1 + v_2}{2}$) a menos que os dois trechos tenham durado exatamente o **mesmo tempo** ($\\Delta t_1 = \\Delta t_2$)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O comando pede escolher entre 5 opções de compra ou 2 combustíveis aquele que oferece 'o menor custo por unidade' ou 'a maior economia na viagem'.",
+        "rule": "Padronize todas as opções na mesma unidade de referência (ex.: $\\text{R\\$/litro}$, $\\text{R\\$/metro}$ ou $\\text{R\\$/km rodado} = \\frac{\\text{R\\$/L}}{\\text{km/L}}$). Para simplificar contas sem divisão longa, iguale as quantidades por multiplicação (ex.: dobrar o preço de $500\\text{ mL}$ dá imediatamente o preço de $1\\text{ L}$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t03-l01-ex01",
+      "title": "Velocidade média de ida e volta na mesma distância",
+      "statement": "Um caminhão de abastecimento sobe uma serra de 120 km mantendo velocidade média de 40 km/h e desce os mesmos 120 km a velocidade média de 60 km/h, sem parada no topo. Qual foi a velocidade escalar média da viagem completa?",
+      "extractedData": [
+        "Trecho de ida: $\\Delta s_1 = 120\\text{ km}$ a $v_1 = 40\\text{ km/h}$",
+        "Trecho de volta: $\\Delta s_2 = 120\\text{ km}$ a $v_2 = 60\\text{ km/h}$"
+      ],
+      "strategy": "Calcular os tempos individuais de subida e descida ($\\Delta t = \\Delta s / v$) e dividir a distância total pelo tempo total.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o tempo gasto na subida e na descida:",
+          "expression": "$\\Delta t_1 = \\frac{120}{40} = 3\\text{ h} \\qquad \\text{e} \\qquad \\Delta t_2 = \\frac{120}{60} = 2\\text{ h}$"
+        },
+        {
+          "reasoning": "Dividimos o deslocamento total (240 km) pelo tempo total (5 h):",
+          "expression": "$v_m = \\frac{120 + 120}{3 + 2} = \\frac{240}{5} = 48\\text{ km/h}$"
+        }
+      ],
+      "sanityCheck": "Como o caminhão passou $3\\text{ h}$ a $40\\text{ km/h}$ e apenas $2\\text{ h}$ a $60\\text{ km/h}$, a média real ($48\\text{ km/h}$) tinha obrigatoriamente de puxar para baixo de $50\\text{ km/h}$.",
+      "conclusion": "A velocidade escalar média na viagem completa foi de 48 km/h."
+    },
+    {
+      "id": "mat-n1-t03-l01-ex02",
+      "title": "Comparação rápida de custo-benefício por litro",
+      "statement": "Um restaurante avalia três apresentações da mesma marca de azeite: Embalagem I (400 mL por R\\$ 26,00), Embalagem II (500 mL por R\\$ 31,50) e Embalagem III (750 mL por R\\$ 48,00). Qual embalagem oferece o menor preço por litro?",
+      "extractedData": [
+        "I: $0{,}4\\text{ L} \\to \\text{R\\$ } 26{,}00$ · II: $0{,}5\\text{ L} \\to \\text{R\\$ } 31{,}50$ · III: $0{,}75\\text{ L} \\to \\text{R\\$ } 48{,}00$"
+      ],
+      "strategy": "Calcular a razão $\\text{preço}/\\text{volume em litros}$ para cada embalagem usando frações simples ($0{,}4 = 2/5$, $0{,}5 = 1/2$, $0{,}75 = 3/4$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos o preço equivalente de 1 litro na Embalagem I:",
+          "expression": "$P_{\\text{I}} = \\frac{26{,}00}{2/5} = 26{,}00 \\times \\frac{5}{2} = \\text{R\\$ } 65{,}00/\\text{L}$"
+        },
+        {
+          "reasoning": "Calculamos o preço de 1 litro nas Embalagens II e III:",
+          "expression": "$P_{\\text{II}} = 31{,}50 \\times 2 = \\text{R\\$ } 63{,}00/\\text{L} \\qquad \\text{e} \\qquad P_{\\text{III}} = 48{,}00 \\times \\frac{4}{3} = \\text{R\\$ } 64{,}00/\\text{L}$"
+        }
+      ],
+      "sanityCheck": "Ordenando os custos por litro: $\\text{R\\$ } 63{,}00 < \\text{R\\$ } 64{,}00 < \\text{R\\$ } 65{,}00$. A embalagem intermediária (500 mL) vence a maior (750 mL).",
+      "conclusion": "A Embalagem II oferece o menor custo por litro (R\\$ 63,00/L)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t03-l01-tr01",
+      "title": "Fazer média aritmética das velocidades em percursos de mesma distância",
+      "mistake": "Somar $40\\text{ km/h} + 60\\text{ km/h}$ e dividir por $2$, marcando $50\\text{ km/h}$ (distrator presente em 100% dessas questões).",
+      "fix": "Velocidade média **sempre** parte de $\\frac{\\Delta s_{\\text{total}}}{\\Delta t_{\\text{total}}}$. Se a distância não foi dada, invente um valor múltiplo das velocidades (ex.: $120\\text{ km}$) para achar os tempos em segundos!"
+    },
+    {
+      "id": "mat-n1-t03-l01-tr02",
+      "title": "Subtrair vazões em unidades de tempo incompatíveis",
+      "mistake": "Subtrair vazão de entrada de $45\\text{ L/s}$ de vazão de saída de $900\\text{ L/min}$ sem antes converter ambas para a mesma base temporal.",
+      "fix": "Confira os denominadores das taxas antes de somar ou subtrair: converta $\\text{L/s}$ para $\\text{L/min}$ multiplicando por $60$ ($45\\text{ L/s} = 2\\,700\\text{ L/min}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t03-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H12",
+      "command": "Um bloco maciço de liga leve possui massa de $1\\,080\\text{ g}$ e ocupa volume de $400\\text{ cm}^3$. A densidade absoluta desse material, expressa em $\\text{g/cm}^3$, é:",
+      "options": {
+        "A": "$0{,}37\\text{ g/cm}^3$",
+        "B": "$2{,}20\\text{ g/cm}^3$",
+        "C": "$2{,}50\\text{ g/cm}^3$",
+        "D": "$2{,}70\\text{ g/cm}^3$",
+        "E": "$4{,}32\\text{ g/cm}^3$"
+      },
+      "answer": "D",
+      "resolution": "Pela definição $\\rho = \\frac{m}{V}$, dividimos a massa em gramas pelo volume em centímetros cúbicos: $\\rho = \\frac{1\\,080\\text{ g}}{400\\text{ cm}^3} = \\frac{108}{40} = \\frac{27}{10} = 2{,}70\\text{ g/cm}^3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t03-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H12",
+      "command": "Um município possui extensão territorial de $1\\,600\\text{ km}^2$ e população recenseada de $288\\,000$ habitantes. A densidade demográfica desse município é de:",
+      "options": {
+        "A": "$180\\text{ hab/km}^2$",
+        "B": "$160\\text{ hab/km}^2$",
+        "C": "$18\\text{ hab/km}^2$",
+        "D": "$205\\text{ hab/km}^2$",
+        "E": "$1\\,800\\text{ hab/km}^2$"
+      },
+      "answer": "A",
+      "resolution": "A densidade demográfica é a razão entre habitantes e área em $\\text{km}^2$: $D = \\frac{288\\,000}{1\\,600} = \\frac{2\\,880}{16} = \\frac{720}{4} = 180\\text{ hab/km}^2$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t03-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H12",
+      "command": "Uma bomba de drenagem esvaziou completamente um tanque de $18\\text{ m}^3$ em $2\\text{ horas e } 30\\text{ minutos}$, operando em regime constante. A vazão média dessa bomba, em litros por minuto ($\\text{L/min}$), foi de:",
+      "options": {
+        "A": "$72\\text{ L/min}$",
+        "B": "$120\\text{ L/min}$",
+        "C": "$78\\text{ L/min}$",
+        "D": "$150\\text{ L/min}$",
+        "E": "$12\\text{ L/min}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo o volume para litros ($18\\text{ m}^3 = 18\\,000\\text{ L}$) e o tempo para minutos ($2\\text{ h } 30\\text{ min} = 120 + 30 = 150\\text{ min}$): $Q = \\frac{18\\,000\\text{ L}}{150\\text{ min}} = 120\\text{ L/min}$ (alternativa B; o distrator C surge ao dividir por $230$ confundindo base $60$ com decimal)."
+    },
+    {
+      "id": "mat-n1-t03-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H12",
+      "command": "Um ciclista percorre a primeira metade da extensão de uma pista a velocidade constante de $20\\text{ km/h}$ e a segunda metade da extensão a velocidade constante de $30\\text{ km/h}$. Sua velocidade escalar média no percurso inteiro foi de:",
+      "options": {
+        "A": "$25\\text{ km/h}$",
+        "B": "$22\\text{ km/h}$",
+        "C": "$24\\text{ km/h}$",
+        "D": "$26\\text{ km/h}$",
+        "E": "$24{,}5\\text{ km/h}$"
+      },
+      "answer": "C",
+      "resolution": "Adotando, sem perda de generalidade, $60\\text{ km}$ para cada metade (distância total $120\\text{ km}$): na primeira metade gasta $\\frac{60}{20} = 3\\text{ h}$ e na segunda gasta $\\frac{60}{30} = 2\\text{ h}$. Logo, $v_m = \\frac{120\\text{ km}}{5\\text{ h}} = 24\\text{ km/h}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t03-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H12",
+      "context": "Antes de pegar a estrada para uma viagem de $450\\text{ km}$, o proprietário de um carro bicombustível verifica que seu veículo percorre, na rodovia, $14\\text{ km/L}$ quando abastecido exclusivamente com gasolina e $10\\text{ km/L}$ quando abastecido exclusivamente com etanol. No posto escolhido, o litro da gasolina custa R\\$ 5,60 e o litro do etanol custa R\\$ 3,80.",
+      "command": "Optando exclusivamente pelo combustível de menor custo por quilômetro rodado para toda essa viagem, a economia financeira obtida em relação à outra opção será de:",
+      "options": {
+        "A": "R\\$ 4,50",
+        "B": "R\\$ 12,00",
+        "C": "R\\$ 18,00",
+        "D": "R\\$ 9,00",
+        "E": "R\\$ 7,20"
+      },
+      "answer": "D",
+      "resolution": "Calculamos o custo por quilômetro ($\\frac{\\text{R\\$/L}}{\\text{km/L}}$): com gasolina, $\\frac{5{,}60}{14} = \\text{R\\$ } 0{,}40/\\text{km}$; com etanol, $\\frac{3{,}80}{10} = \\text{R\\$ } 0{,}38/\\text{km}$. A economia unitária do etanol é de $\\text{R\\$ } 0{,}02/\\text{km}$. Em $450\\text{ km}$, economizam-se $450 \\times 0{,}02 = \\text{R\\$ } 9{,}00$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t03-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Para abastecer o almoxarifado de um hospital, o comprador compara cinco pacotes de papel-toalha de mesma largura, gramatura e qualidade, diferenciados apenas pela quantidade de rolos, pela metragem de cada rolo e pelo preço do pacote:\n• Pacote I: $4$ rolos de $30\\text{ m}$ por R\\$ 7,80;\n• Pacote II: $8$ rolos de $20\\text{ m}$ por R\\$ 10,88;\n• Pacote III: $12$ rolos de $30\\text{ m}$ por R\\$ 22,32;\n• Pacote IV: $16$ rolos de $20\\text{ m}$ por R\\$ 20,80;\n• Pacote V: $6$ rolos de $40\\text{ m}$ por R\\$ 14,40.",
+      "command": "Para minimizar o gasto por metro linear de papel-toalha adquirido, o comprador deve escolher o:",
+      "options": {
+        "A": "Pacote I.",
+        "B": "Pacote II.",
+        "C": "Pacote III.",
+        "D": "Pacote IV.",
+        "E": "Pacote V."
+      },
+      "answer": "E",
+      "resolution": "Calculando a razão preço total $\\div$ metragem total em cada pacote: I $= \\frac{7{,}80}{120} = \\text{R\\$ } 0{,}065/\\text{m}$; II $= \\frac{10{,}88}{160} = \\text{R\\$ } 0{,}068/\\text{m}$; III $= \\frac{22{,}32}{360} = \\text{R\\$ } 0{,}062/\\text{m}$; IV $= \\frac{20{,}80}{320} = \\text{R\\$ } 0{,}065/\\text{m}$; e V $= \\frac{14{,}40}{240} = \\text{R\\$ } 0{,}060/\\text{m}$. O menor custo unitário é o do Pacote V (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t03-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H12",
+      "context": "Em uma bancada de química analítica, misturam-se $300\\text{ cm}^3$ de álcool etílico anidro (densidade $0{,}80\\text{ g/cm}^3$) com $200\\text{ cm}^3$ de água destilada (densidade $1{,}00\\text{ g/cm}^3$). Para cálculo preliminar de balanço de massa, despreza-se a pequena contração volumétrica da solução.",
+      "command": "Sob essa consideração, a densidade da mistura obtida, em $\\text{g/cm}^3$, é igual a:",
+      "options": {
+        "A": "$0{,}88\\text{ g/cm}^3$",
+        "B": "$0{,}90\\text{ g/cm}^3$",
+        "C": "$0{,}84\\text{ g/cm}^3$",
+        "D": "$0{,}92\\text{ g/cm}^3$",
+        "E": "$1{,}80\\text{ g/cm}^3$"
+      },
+      "answer": "A",
+      "resolution": "Calculando a massa de cada líquido ($m = \\rho \\cdot V$): álcool $= 0{,}80 \\times 300 = 240\\text{ g}$ e água $= 1{,}00 \\times 200 = 200\\text{ g}$. A massa total da mistura é $440\\text{ g}$ e o volume total é $300 + 200 = 500\\text{ cm}^3$. Logo, $\\rho_{\\text{mistura}} = \\frac{440}{500} = 0{,}88\\text{ g/cm}^3$ (alternativa A; o distrator B faz média simples $0{,}90$)."
+    },
+    {
+      "id": "mat-n1-t03-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H15",
+      "context": "Um reservatório de compensação com capacidade total de $36\\,000\\text{ litros}$, inicialmente vazio, passa a receber água de uma adutora principal com vazão constante de $45\\text{ L/s}$ no mesmo instante em que uma linha secundária começa a retirar água desse reservatório à vazão constante de $900\\text{ L/min}$.",
+      "command": "Mantidas ambas as tubulações abertas em regime constante, o tempo necessário para que o reservatório fique completamente cheio será de:",
+      "options": {
+        "A": "$15\\text{ minutos}$",
+        "B": "$20\\text{ minutos}$",
+        "C": "$25\\text{ minutos}$",
+        "D": "$40\\text{ minutos}$",
+        "E": "$42\\text{ minutos}$"
+      },
+      "answer": "B",
+      "resolution": "Compatibilizando as duas vazões para litros por minuto: a entrada de $45\\text{ L/s}$ equivale a $45 \\times 60 = 2\\,700\\text{ L/min}$. Descontando a retirada simultânea de $900\\text{ L/min}$, a vazão líquida de enchimento é $2\\,700 - 900 = 1\\,800\\text{ L/min}$. Para acumular $36\\,000\\text{ L}$, gastam-se $\\frac{36\\,000}{1\\,800} = 20\\text{ minutos}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t03-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C3-H12",
+      "context": "Uma transportadora programou a entrega de uma carga em um trajeto rodoviário de $180\\text{ km}$ para ser concluída em exatas $2{,}5\\text{ horas}$ (velocidade escalar média global de $72\\text{ km/h}$). Por conta de chuva intensa nos primeiros $60\\text{ km}$, o motorista desenvolveu velocidade média de $60\\text{ km/h}$ nesse trecho inicial.",
+      "command": "Para cumprir rigorosamente o tempo total previsto de $2{,}5\\text{ horas}$ sem atraso, a velocidade escalar média que o motorista deverá manter nos $120\\text{ km}$ finais é de:",
+      "options": {
+        "A": "$75\\text{ km/h}$",
+        "B": "$84\\text{ km/h}$",
+        "C": "$80\\text{ km/h}$",
+        "D": "$90\\text{ km/h}$",
+        "E": "$78\\text{ km/h}$"
+      },
+      "answer": "C",
+      "resolution": "Nos primeiros $60\\text{ km}$ a $60\\text{ km/h}$, o motorista consumiu $\\Delta t_1 = \\frac{60}{60} = 1{,}0\\text{ hora}$. Restam, portanto, $2{,}5 - 1{,}0 = 1{,}5\\text{ hora}$ para vencer os $120\\text{ km}$ finais. A velocidade média exigida no segundo trecho é $v_2 = \\frac{120\\text{ km}}{1{,}5\\text{ h}} = 80\\text{ km/h}$ (alternativa C; o distrator B vem do erro $\\frac{60 + v_2}{2} = 72$)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t03-l01-c01",
+      "kind": "formula",
+      "front": "Quais razões definem densidade ($\\rho$), vazão volumétrica ($Q$) e velocidade escalar média ($v_m$)?",
+      "back": "$\\rho = \\frac{m}{V}$ · $Q = \\frac{V}{\\Delta t}$ · $v_m = \\frac{\\Delta s_{\\text{total}}}{\\Delta t_{\\text{total}}}$."
+    },
+    {
+      "id": "mat-n1-t03-l01-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: um carro faz a ida a $40\\text{ km/h}$ e a volta (mesma distância) a $60\\text{ km/h}$. A velocidade média é $50\\text{ km/h}$?",
+      "back": "**Não!** É $v_m = \\frac{2 \\cdot 40 \\cdot 60}{40 + 60} = 48\\text{ km/h}$ (sempre calcule $\\frac{\\Delta s_{\\text{total}}}{\\Delta t_{\\text{total}}}$)."
+    },
+    {
+      "id": "mat-n1-t03-l01-c03",
+      "kind": "relacao",
+      "front": "Como se relacionam as unidades de densidade $\\text{g/cm}^3$, $\\text{kg/L}$ e $\\text{kg/m}^3$?",
+      "back": "$1\\text{ g/cm}^3 = 1\\text{ kg/L} = 1\\,000\\text{ kg/m}^3$ (densidade da água pura $\\approx 1\\text{ g/cm}^3 = 1\\,000\\text{ kg/m}^3$)."
+    },
+    {
+      "id": "mat-n1-t03-l01-c04",
+      "kind": "formula",
+      "front": "Como calcular a densidade média de uma mistura de dois líquidos (sem contração de volume)?",
+      "back": "$\\rho_{\\text{mist}} = \\frac{m_1 + m_2}{V_1 + V_2} = \\frac{\\rho_1 V_1 + \\rho_2 V_2}{V_1 + V_2}$ (nunca faça média simples se $V_1 \\neq V_2$)."
+    },
+    {
+      "id": "mat-n1-t03-l01-c05",
+      "kind": "definicao",
+      "front": "Como comparar qual de dois combustíveis tem menor custo por quilômetro rodado?",
+      "back": "Calcule a razão $\\frac{\\text{Preço por litro (R\\$/L)}}{\\text{Rendimento (km/L)}} = \\text{R\\$/km}$ para cada um e escolha o menor."
+    },
+    {
+      "id": "mat-n1-t03-l01-c06",
+      "kind": "definicao",
+      "front": "O que mede a densidade demográfica de uma região e qual sua unidade usual?",
+      "back": "A razão entre a população total residente e a área territorial: $D = \\frac{\\text{habitantes}}{\\text{área}}$ (em $\\text{hab/km}^2$)."
+    }
+  ]
+}

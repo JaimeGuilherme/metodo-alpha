@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t02-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Potenciação de expoente inteiro e potências de base 10",
+  "subtitle": "Propriedades operatórias, expoentes negativos, fatoração em bases primas e somas de potências",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Operar produtos, quocientes e potências de potências reduzindo números compostos às suas bases primas.",
+    "Interpretar corretamente expoente zero ($a^0 = 1$) e expoente inteiro negativo ($a^{-n} = 1/a^n$) sem erros de sinal.",
+    "Fatorar somas e subtrações de potências de mesma base colocando a menor potência em evidência."
+  ],
+  "prerequisites": ["mat-n1-t01-l05"],
+  "theory": {
+    "hook": "Calcular a metade de $2^{30}$, comparar potências gigantes sem expandi-las ou manipular potências de $10$ em equações científicas: dominar as propriedades de potenciação elimina contas braçais e evita os distratores mais traiçoeiros da prova.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Propriedades Fundamentais da Potenciação (Expoentes Inteiros)",
+        "latex": "a^m \\cdot a^n = a^{m+n}, \\quad \\frac{a^m}{a^n} = a^{m-n}, \\quad (a^m)^n = a^{m \\cdot n}, \\quad (a \\cdot b)^n = a^n \\cdot b^n",
+        "variables": [
+          { "symbol": "a, b", "meaning": "Bases reais não nulas nas divisões e expoentes não positivos", "unitSI": "adimensional" },
+          { "symbol": "m, n", "meaning": "Expoentes inteiros (positivos, nulos ou negativos)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Para base $a > 1$, cada acréscimo de $1$ unidade no expoente multiplica o resultado por $a$; já o expoente negativo **inverte a base** ($a^{-n} = \\frac{1}{a^n}$ e $\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n$), sem jamais trocar o sinal do número.",
+        "conditions": "As regras de soma e subtração de expoentes valem exclusivamente para **multiplicação e divisão** de potências de mesma base — nunca para adição ou subtração ($a^m + a^n \\neq a^{m+n}$) e $(a + b)^n \\neq a^n + b^n$."
+      },
+      {
+        "type": "concept",
+        "title": "Potências de base 10 e casas decimais",
+        "intuition": "Potências de base $10$ são a espinha dorsal das grandezas físicas e químicas: expoente positivo conta zeros à direita da unidade, e expoente negativo conta quantas casas decimais o algarismo $1$ está à direita da vírgula.",
+        "formalDefinition": "Para $k \\in \\mathbb{N}$: $10^k = 1\\underbrace{00\\dots0}_{k\\text{ zeros}}$ (ex.: $10^6 = 1\\,000\\,000$) e $10^{-k} = \\frac{1}{10^k} = 0{,}\\underbrace{00\\dots01}_{k\\text{ casas}}$ (ex.: $10^{-3} = 0{,}001$). Todo número não nulo elevado a zero vale $a^0 = 1$ (pois $\\frac{a^n}{a^n} = a^{n-n} = a^0 = 1$)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A expressão traz soma/subtração de potências grandes (ex.: $2^{23} + 2^{21}$) ou comparação entre bases e expoentes diferentes (ex.: $2^{300}$ vs. $3^{200}$).",
+        "rule": "• Na **soma ou subtração** de mesma base, coloque a **menor potência em evidência**: $2^{23} + 2^{21} = 2^{21}(2^2 + 1) = 5 \\cdot 2^{21}$.\n• Para **comparar potências gigantes**, reescreva os expoentes usando o $\\operatorname{MDC}$ entre eles: $2^{300} = (2^3)^{100} = 8^{100}$ e $3^{200} = (3^2)^{100} = 9^{100}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t02-l01-ex01",
+      "title": "Simplificação de bases compostas por fatoração prima",
+      "statement": "Sem efetuar as potências por extenso, determine o valor decimal exato de $E = \\frac{12^4 \\cdot 15^3}{18^3 \\cdot 10^4}$.",
+      "extractedData": [
+        "Bases compostas: $12 = 2^2 \\cdot 3$, $15 = 3 \\cdot 5$, $18 = 2 \\cdot 3^2$ e $10 = 2 \\cdot 5$"
+      ],
+      "strategy": "Decompor todas as bases em fatores primos ($2, 3$ e $5$), distribuir os expoentes e aplicar quociente de mesma base.",
+      "steps": [
+        {
+          "reasoning": "Fatoramos e distribuímos os expoentes no numerador:",
+          "expression": "$12^4 \\cdot 15^3 = (2^2 \\cdot 3)^4 \\cdot (3 \\cdot 5)^3 = 2^8 \\cdot 3^4 \\cdot 3^3 \\cdot 5^3 = 2^8 \\cdot 3^7 \\cdot 5^3$"
+        },
+        {
+          "reasoning": "Fatoramos e distribuímos os expoentes no denominador:",
+          "expression": "$18^3 \\cdot 10^4 = (2 \\cdot 3^2)^3 \\cdot (2 \\cdot 5)^4 = 2^3 \\cdot 3^6 \\cdot 2^4 \\cdot 5^4 = 2^7 \\cdot 3^6 \\cdot 5^4$"
+        },
+        {
+          "reasoning": "Subtraímos os expoentes de cada primo correspondente:",
+          "expression": "$E = 2^{8-7} \\cdot 3^{7-6} \\cdot 5^{3-4} = 2^1 \\cdot 3^1 \\cdot 5^{-1} = \\frac{6}{5} = 1{,}2$"
+        }
+      ],
+      "sanityCheck": "Ordem de grandeza aproximada: $12^4 \\approx 2 \\times 10^4$ e $15^3 \\approx 3{,}4 \\times 10^3$ dão $\\approx 7 \\times 10^7$; no denominador, $18^3 \\approx 5{,}8 \\times 10^3$ vezes $10^4$ dá $5{,}8 \\times 10^7$. Razão próxima de $1{,}2$, coerente.",
+      "conclusion": "O valor exato da expressão é 6/5 = 1,2."
+    },
+    {
+      "id": "mat-n1-t02-l01-ex02",
+      "title": "Fatoração de soma de potências grandes",
+      "statement": "Calcule o valor numérico simplificado de $S = \\frac{2^{23} + 2^{21}}{5 \\cdot 2^{19}}$.",
+      "extractedData": [
+        "Soma no numerador com mesma base $2$ e expoentes $23$ e $21$ (menor expoente: $21$)",
+        "Denominador: $5 \\cdot 2^{19}$"
+      ],
+      "strategy": "Colocar $2^{21}$ em evidência no numerador para transformar a soma em produto e cancelar com o denominador.",
+      "steps": [
+        {
+          "reasoning": "Fatoramos a menor potência (2²¹) no numerador:",
+          "expression": "$2^{23} + 2^{21} = 2^{21} \\cdot (2^2 + 1) = 2^{21} \\cdot (4 + 1) = 5 \\cdot 2^{21}$"
+        },
+        {
+          "reasoning": "Dividimos pelo denominador cancelando o fator 5 e subtraindo os expoentes de base 2:",
+          "expression": "$S = \\frac{5 \\cdot 2^{21}}{5 \\cdot 2^{19}} = 2^{21 - 19} = 2^2 = 4$"
+        }
+      ],
+      "sanityCheck": "Se testarmos o mesmo padrão com expoentes pequenos (trocando $19$ por $1$): $\\frac{2^5 + 2^3}{5 \\cdot 2^1} = \\frac{32 + 8}{10} = \\frac{40}{10} = 4$. A diferença relativa de expoentes é invariante.",
+      "conclusion": "O valor da expressão é 4."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t02-l01-tr01",
+      "title": "Confundir 'metade de 2³⁰' com 2¹⁵ ou 1³⁰",
+      "mistake": "Ao dividir $2^{30}$ por $2$, dividir o expoente pela metade ($2^{15}$) ou dividir a base ($1^{30}$).",
+      "fix": "Dividir por $2$ é dividir por $2^1$: conserve a base e subtraia $1$ do expoente ($\\frac{2^{30}}{2^1} = 2^{30-1} = 2^{29}$). Da mesma forma, o dobro de $2^{30}$ é $2^1 \\cdot 2^{30} = 2^{31}$."
+    },
+    {
+      "id": "mat-n1-t02-l01-tr02",
+      "title": "Achar que expoente negativo deixa o número negativo ou confundir (aᵐ)ⁿ com aᵐ^ⁿ",
+      "mistake": "Escrever $2^{-3} = -8$ ou $-6$, e tratar $(2^3)^2 = 2^6 = 64$ como igual à torre de potências $2^{3^2} = 2^9 = 512$.",
+      "fix": "Expoente negativo apenas **inverte a base** ($2^{-3} = \\frac{1}{2^3} = \\frac{1}{8} > 0$). E sem parênteses, $a^{m^n}$ resolve-se de cima para baixo ($m^n$ primeiro)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t02-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O valor exato da expressão $2^{-3} + (-3)^{-2} + 5^0$, na forma de fração irredutível, é:",
+      "options": {
+        "A": "$\\frac{89}{72}$",
+        "B": "$\\frac{17}{72}$",
+        "C": "$-16$",
+        "D": "$\\frac{73}{72}$",
+        "E": "$\\frac{55}{72}$"
+      },
+      "answer": "A",
+      "resolution": "Aplicando as definições de expoente negativo e expoente nulo: $2^{-3} = \\frac{1}{2^3} = \\frac{1}{8}$; $(-3)^{-2} = \\frac{1}{(-3)^2} = \\frac{1}{9}$; e $5^0 = 1$. Com $\\operatorname{MMC}(8, 9) = 72$, somamos: $\\frac{9 + 8 + 72}{72} = \\frac{89}{72}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t02-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "A diferença entre as potências $2^{3^2}$ e $(2^3)^2$, calculada nessa ordem, é igual a:",
+      "options": {
+        "A": "$0$",
+        "B": "$192$",
+        "C": "$448$",
+        "D": "$256$",
+        "E": "$64$"
+      },
+      "answer": "C",
+      "resolution": "Em $2^{3^2}$ (sem parênteses), resolve-se primeiro o expoente $3^2 = 9$, resultando em $2^9 = 512$. Já em $(2^3)^2$ (potência de potência), multiplicam-se os expoentes: $2^{3 \\cdot 2} = 2^6 = 64$. A diferença é $512 - 64 = 448$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t02-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "A soma da metade de $2^{30}$ com o triplo de $3^{19}$ é expressa corretamente por:",
+      "options": {
+        "A": "$2^{29} + 3^{20}$",
+        "B": "$2^{15} + 3^{20}$",
+        "C": "$2^{29} + 9^{19}$",
+        "D": "$1^{30} + 9^{19}$",
+        "E": "$2^{15} + 3^{57}$"
+      },
+      "answer": "A",
+      "resolution": "A metade de $2^{30}$ é $\\frac{2^{30}}{2^1} = 2^{30-1} = 2^{29}$, e o triplo de $3^{19}$ é $3^1 \\cdot 3^{19} = 3^{1+19} = 3^{20}$. Logo, a expressão equivalente é $2^{29} + 3^{20}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t02-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Convertendo todos os fatores para potências de base $10$, o valor de $\\frac{0{,}001 \\cdot (10^{-2})^3}{10^{-11} \\cdot 100}$ é:",
+      "options": {
+        "A": "$10^{-2}$",
+        "B": "$1$",
+        "C": "$10^2$",
+        "D": "$10^{-18}$",
+        "E": "$10$"
+      },
+      "answer": "B",
+      "resolution": "Reescrevendo cada termo na base $10$: $0{,}001 = 10^{-3}$, $(10^{-2})^3 = 10^{-6}$ e $100 = 10^2$. No numerador temos $10^{-3} \\cdot 10^{-6} = 10^{-9}$; no denominador, $10^{-11} \\cdot 10^2 = 10^{-9}$. Dividindo ambos: $\\frac{10^{-9}}{10^{-9}} = 10^0 = 1$ (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t02-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Na arquitetura binária de servidores de dados, $1\\text{ tebibyte}$ ($1\\text{ TiB}$) equivale exatamente a $2^{40}\\text{ bytes}$. Um centro de pesquisa adquiriu uma unidade de armazenamento com capacidade livre de $16\\text{ TiB}$ para guardar imagens de satélite não comprimidas, cada uma ocupando exatamente $2^{26}\\text{ bytes}$.",
+      "command": "A quantidade máxima de imagens de satélite que podem ser armazenadas nessa unidade é igual a:",
+      "options": {
+        "A": "$2^{14}$",
+        "B": "$2^{15}$",
+        "C": "$2^{18}$",
+        "D": "$2^{22}$",
+        "E": "$2^{28}$"
+      },
+      "answer": "C",
+      "resolution": "Como $16 = 2^4$, a capacidade livre total em bytes é $16 \\cdot 2^{40} = 2^4 \\cdot 2^{40} = 2^{44}\\text{ bytes}$. Dividindo pelo tamanho de cada imagem ($2^{26}\\text{ bytes}$): $N = \\frac{2^{44}}{2^{26}} = 2^{44 - 26} = 2^{18}$ imagens (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t02-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um meio nutritivo controlado, uma colônia bacteriana inicia um experimento no instante $t = 0$ com população de $5 \\cdot 2^4$ microrganismos. Sob temperatura constante, cada bactéria divide-se em duas a cada $20\\text{ minutos}$, dobrando a população total a cada ciclo sem mortalidade celular.",
+      "command": "Ao completar exatamente $3\\text{ horas}$ de experimento, o número de bactérias presentes na colônia será:",
+      "options": {
+        "A": "$5 \\cdot 2^7$",
+        "B": "$5 \\cdot 2^{12}$",
+        "C": "$10^{13}$",
+        "D": "$5 \\cdot 2^{13}$",
+        "E": "$5 \\cdot 2^{36}$"
+      },
+      "answer": "D",
+      "resolution": "Em $3\\text{ horas}$ ($180\\text{ minutos}$), ocorrem $\\frac{180}{20} = 9$ ciclos completos de duplicação, multiplicando a população inicial por $2^9$. Portanto, a população final é $(5 \\cdot 2^4) \\cdot 2^9 = 5 \\cdot 2^{4 + 9} = 5 \\cdot 2^{13}$ bactérias (alternativa D). Note que a base $2$ não multiplica o coeficiente $5$, o que descarta o distrator C."
+    },
+    {
+      "id": "mat-n1-t02-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H1",
+      "context": "Um software de auditoria fiscal gerou um identificador numérico inteiro definido pelo produto $N = 2^{15} \\cdot 5^{12}$. Para dimensionar o campo de exibição desse número na tela sem truncamento, o programador precisa saber quantos algarismos compõem $N$ no sistema decimal.",
+      "command": "Escrito integralmente no sistema decimal, o número $N$ é formado por exatamente quantos algarismos?",
+      "options": {
+        "A": "$12$",
+        "B": "$14$",
+        "C": "$15$",
+        "D": "$27$",
+        "E": "$13$"
+      },
+      "answer": "E",
+      "resolution": "Agrupamos pares de fatores $2$ e $5$ para formar potências de $10$: $N = 2^{15} \\cdot 5^{12} = 2^3 \\cdot 2^{12} \\cdot 5^{12} = 8 \\cdot (2 \\cdot 5)^{12} = 8 \\cdot 10^{12}$. Esse número consiste no algarismo $8$ seguido de $12$ algarismos zero, totalizando $1 + 12 = 13$ algarismos (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t02-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Na análise de desempenho de um processador dedicado, o tempo $T$ (em segundos) necessário para concluir duas rotinas combinadas foi modelado pela razão $T = \\frac{3^{18} + 3^{16}}{10 \\cdot 3^{14}}$.",
+      "command": "Simplificando algebricamente essa razão, verifica-se que o tempo $T$ de execução é igual a:",
+      "options": {
+        "A": "$9\\text{ s}$",
+        "B": "$3\\text{ s}$",
+        "C": "$27\\text{ s}$",
+        "D": "$10\\text{ s}$",
+        "E": "$81\\text{ s}$"
+      },
+      "answer": "A",
+      "resolution": "Colocando a menor potência do numerador ($3^{16}$) em evidência: $3^{18} + 3^{16} = 3^{16}(3^2 + 1) = 3^{16} \\cdot 10$. Substituindo na razão: $T = \\frac{10 \\cdot 3^{16}}{10 \\cdot 3^{14}} = 3^{16 - 14} = 3^2 = 9\\text{ s}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t02-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em um estudo comparativo de segurança computacional, três protocolos criptográficos foram avaliados pelo número bruto de combinações de suas chaves: o Protocolo X admite $X = 2^{300}$ combinações, o Protocolo Y admite $Y = 3^{200}$ combinações e o Protocolo Z admite $Z = 5^{100}$ combinações.",
+      "command": "Ordenando os três protocolos em ordem crescente da quantidade de combinações, obtém-se:",
+      "options": {
+        "A": "$X < Y < Z$",
+        "B": "$Z < X < Y$",
+        "C": "$Z < Y < X$",
+        "D": "$Y < X < Z$",
+        "E": "$X < Z < Y$"
+      },
+      "answer": "B",
+      "resolution": "Como $\\operatorname{MDC}(300, 200, 100) = 100$, reescrevemos as três potências com o mesmo expoente externo $100$: $X = 2^{3 \\cdot 100} = (2^3)^{100} = 8^{100}$; $Y = 3^{2 \\cdot 100} = (3^2)^{100} = 9^{100}$; e $Z = 5^{100}$. Para o mesmo expoente positivo $100$, a maior base produz a maior potência: $5 < 8 < 9 \\implies 5^{100} < 8^{100} < 9^{100}$, ou seja, $Z < X < Y$ (alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t02-l01-c01",
+      "kind": "formula",
+      "front": "Quais as 3 regras de expoentes para mesma base: $a^m \\cdot a^n$, $\\frac{a^m}{a^n}$ e $(a^m)^n$?",
+      "back": "$a^m \\cdot a^n = a^{m+n}$ · $\\frac{a^m}{a^n} = a^{m-n}$ ($a \\neq 0$) · $(a^m)^n = a^{m \\cdot n}$."
+    },
+    {
+      "id": "mat-n1-t02-l01-c02",
+      "kind": "definicao",
+      "front": "O que faz um expoente inteiro negativo em $a^{-n}$ e em $\\left(\\frac{a}{b}\\right)^{-n}$?",
+      "back": "Inverte a base sem mudar seu sinal: $a^{-n} = \\frac{1}{a^n}$ e $\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n$."
+    },
+    {
+      "id": "mat-n1-t02-l01-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a metade de $2^{30}$ e qual é o dobro de $2^{30}$?",
+      "back": "**Metade:** $\\frac{2^{30}}{2^1} = 2^{29}$ (nunca $2^{15}$!) · **Dobro:** $2^1 \\cdot 2^{30} = 2^{31}$ (nunca $4^{30}$!)."
+    },
+    {
+      "id": "mat-n1-t02-l01-c04",
+      "kind": "relacao",
+      "front": "Qual a diferença entre $(a^m)^n$ e $a^{m^n}$ (ex.: $(2^3)^2$ vs. $2^{3^2}$)?",
+      "back": "$(2^3)^2 = 2^{3 \\cdot 2} = 2^6 = 64$; já $2^{3^2}$ resolve-se de cima para baixo: $2^{(3^2)} = 2^9 = 512$."
+    },
+    {
+      "id": "mat-n1-t02-l01-c05",
+      "kind": "definicao",
+      "front": "Como simplificar uma soma ou subtração de potências grandes de mesma base (ex.: $3^{18} + 3^{16}$)?",
+      "back": "Coloque a **menor potência em evidência**: $3^{18} + 3^{16} = 3^{16}(3^2 + 1) = 10 \\cdot 3^{16}$."
+    },
+    {
+      "id": "mat-n1-t02-l01-c06",
+      "kind": "formula",
+      "front": "Como descobrir quantos algarismos tem um produto do tipo $2^a \\cdot 5^b$ (com $a > b$)?",
+      "back": "Agrupe potências de $10$: $2^a \\cdot 5^b = 2^{a-b} \\cdot 10^b$ (algarismos de $2^{a-b}$ somados aos $b$ zeros à direita)."
+    }
+  ]
+}

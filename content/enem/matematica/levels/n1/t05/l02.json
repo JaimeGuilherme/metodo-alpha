@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t05-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Produtos notáveis e fatoração como atalho de cálculo",
+  "subtitle": "Quadrado da soma/diferença, diferença de quadrados, agrupamento e simplificação de frações algébricas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Expandir e reconhecer no sentido inverso $(a \\pm b)^2 = a^2 \\pm 2ab + b^2$ e $(a + b)(a - b) = a^2 - b^2$.",
+    "Usar fator comum em evidência, agrupamento e diferença de quadrados como atalho aritmético sem contas longas.",
+    "Simplificar frações algébricas respeitando a fatoração prévia e as condições de existência do denominador."
+  ],
+  "prerequisites": ["mat-n1-t05-l01"],
+  "theory": {
+    "hook": "Quanto vale $1\\,504^2 - 1\\,496^2$? Quem arma duas multiplicações de quatro dígitos perde três minutos preciosos; quem enxerga $a^2 - b^2 = (a + b)(a - b)$ calcula $3\\,000 \\times 8 = 24\\,000$ de cabeça em cinco segundos.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Identidades Fundamentais dos Produtos Notáveis",
+        "latex": "(a \\pm b)^2 = a^2 \\pm 2ab + b^2 \\qquad \\text{e} \\qquad (a + b)(a - b) = a^2 - b^2",
+        "variables": [
+          { "symbol": "a, b", "meaning": "Termos algébricos ou numéricos quaisquer", "unitSI": "adimensional ou unidade de medida" },
+          { "symbol": "\\pm 2ab", "meaning": "Termo central obrigatório no quadrado da soma (+2ab) ou da diferença (-2ab)", "unitSI": "mesma unidade de a·b" },
+          { "symbol": "a^2 - b^2", "meaning": "Diferença de dois quadrados, fatorada pelo produto da soma pela diferença", "unitSI": "mesma unidade de a²" }
+        ],
+        "proportionality": "Da identidade $(a + b)^2 = a^2 + 2ab + b^2$, extrai-se diretamente a soma dos quadrados sem achar $a$ e $b$ separados: $a^2 + b^2 = (a + b)^2 - 2ab$.",
+        "conditions": "Idênticas em ambos os sentidos: **expandir** (da esquerda para a direita) elimina parênteses; **fatorar** (da direita para a esquerda) transforma somas em produtos."
+      },
+      {
+        "type": "concept",
+        "title": "Visão Geométrica e Fatoração por Evidência e Agrupamento",
+        "intuition": "Um quadrado de lado $(a + b)$ decompõe-se em um quadrado $a^2$, um quadrado $b^2$ e **dois retângulos laterais de área $a \\cdot b$** — é por isso que $(a + b)^2$ jamais pode ser apenas $a^2 + b^2$.",
+        "formalDefinition": "Para fatorar polinômios no ENEM, siga esta ordem de inspeção: (1) **Fator comum em evidência:** $a x + a y = a(x + y)$; (2) **Agrupamento ($4$ termos):** $a x + a y + b x + b y = a(x + y) + b(x + y) = (a + b)(x + y)$; (3) **Diferença de quadrados ($2$ termos):** $x^2 - k^2 = (x + k)(x - k)$; (4) **Trinômio quadrado perfeito ($3$ termos):** $x^2 \\pm 2kx + k^2 = (x \\pm k)^2$.",
+        "figure": {
+          "src": "figures/t05-quadrado-soma-area.svg",
+          "alt": "Quadrado de lado a + b dividido geometricamente em quatro regiões de áreas a², ab, ab e b², evidenciando o termo central 2ab."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Simplificar uma fração algébrica como (x² − 9) / (x² + 6x + 9) ou avaliar (2 026² − 2 022²) / 16.",
+        "rule": "**Nunca cancele parcelas somadas ou subtraídas.** Fatore numerador e denominador até virarem produtos puros e só cancele fatores comuns não nulos: $\\frac{(x - 3)(x + 3)}{(x + 3)^2} = \\frac{x - 3}{x + 3}$ (para $x \\neq -3$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t05-l02-ex01",
+      "title": "Atalho aritmético pela diferença de quadrados",
+      "statement": "Sem efetuar as potenciações de quatro algarismos, calcule o valor exato de N = (2 026² − 2 022²) / 16.",
+      "extractedData": [
+        "Numerador do tipo $a^2 - b^2$ com $a = 2\\,026$ e $b = 2\\,022$",
+        "Denominador: $16$"
+      ],
+      "strategy": "Aplicar $a^2 - b^2 = (a + b)(a - b)$ e simplificar os fatores antes de multiplicar.",
+      "steps": [
+        {
+          "reasoning": "Fatoramos o numerador em soma vezes diferença:",
+          "expression": "$2\\,026^2 - 2\\,022^2 = (2\\,026 + 2\\,022)(2\\,026 - 2\\,022) = 4\\,048 \\times 4$"
+        },
+        {
+          "reasoning": "Substituímos na fração e simplificamos por $4$ duas vezes:",
+          "expression": "$N = \\frac{4\\,048 \\times 4}{16} = \\frac{4\\,048}{4} = 1\\,012$"
+        }
+      ],
+      "sanityCheck": "Notando que $2\\,026 = 2\\,024 + 2$ e $2\\,022 = 2\\,024 - 2$, a diferença $(x+2)^2 - (x-2)^2 = 8x = 8 \\times 2\\,024$, que dividido por $16$ dá $2\\,024 / 2 = 1\\,012$.",
+      "conclusion": "O valor exato da expressão é N = 1 012."
+    },
+    {
+      "id": "mat-n1-t05-l02-ex02",
+      "title": "Área de deque de contorno via quadrado da soma",
+      "statement": "Uma piscina quadrada de lado x metros é inteiramente cercada por um deque de madeira de largura constante igual a 1,5 m em todos os quatro lados. Sabendo que a área ocupada exclusivamente pelo deque é de 39 m², qual é a medida x do lado da piscina?",
+      "extractedData": [
+        "Quadrado interno (piscina): lado $x$ · Quadrado externo (piscina + dois lados de $1{,}5\\text{ m}$): lado $x + 3$",
+        "Área exclusiva do deque: $A_{\\text{ext}} - A_{\\text{int}} = 39\\text{ m}^2$"
+      ],
+      "strategy": "Modelar $(x + 3)^2 - x^2 = 39$, expandir o produto notável para cancelar $x^2$ e resolver a equação linear resultante.",
+      "steps": [
+        {
+          "reasoning": "Expandimos $(x + 3)^2$ e subtraímos $x^2$:",
+          "expression": "$(x + 3)^2 - x^2 = (x^2 + 6x + 9) - x^2 = 6x + 9$"
+        },
+        {
+          "reasoning": "Igualamos a $39\\text{ m}^2$ e isolamos $x$:",
+          "expression": "$6x + 9 = 39 \\implies 6x = 30 \\implies x = 5\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Quadrado externo: $(5 + 3)^2 = 8^2 = 64\\text{ m}^2$; piscina: $5^2 = 25\\text{ m}^2$; área do deque: $64 - 25 = 39\\text{ m}^2$.",
+      "conclusion": "O lado da piscina mede 5 m."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t05-l02-tr01",
+      "title": "Distribuir o expoente 2 em soma ou subtração: (x + 5)² ≠ x² + 25",
+      "mistake": "Omitir o termo central $\\pm 2ab$ ao elevar um binômio ao quadrado, perdendo o termo linear $10x$ em $(x + 5)^2 = x^2 + 10x + 25$.",
+      "fix": "Potenciação só é distributiva na multiplicação e na divisão. Em soma ou diferença, recite sempre os três termos: 'quadrado do primeiro, mais/menos duas vezes o primeiro pelo segundo, mais quadrado do segundo'."
+    },
+    {
+      "id": "mat-n1-t05-l02-tr02",
+      "title": "Cortar termos somados no numerador e no denominador",
+      "mistake": "Simplificar erradamente $\\frac{x + 4}{x} = 4$ ou $\\frac{x^2 - 9}{x - 3} = x + 3$ cortando $x$ com $x$ sem fatorar.",
+      "fix": "Coloque um parêntese invisível em torno de somas: $(x + 4)$ é um bloco indivisível. Só corte fatores que estejam **multiplicando** a expressão inteira."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t05-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Para qualquer número real $x$, a expressão $(2x + 3)^2 - (2x - 3)^2$, após desenvolvida e simplificada, reduz-se identicamente a:",
+      "options": {
+        "A": "$0$",
+        "B": "$24x$",
+        "C": "$12x + 18$",
+        "D": "$8x^2 + 18$",
+        "E": "$12x$"
+      },
+      "answer": "B",
+      "resolution": "Expandindo os dois quadrados: $(4x^2 + 12x + 9) - (4x^2 - 12x + 9) = 4x^2 + 12x + 9 - 4x^2 + 12x - 9 = 24x$ (ou, por diferença de quadrados, $(4x)(6) = 24x$, alternativa B)."
+    },
+    {
+      "id": "mat-n1-t05-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Se dois números reais $a$ e $b$ satisfazem simultaneamente $a + b = 9$ e $a \\cdot b = 14$, então o valor de $a^2 + b^2$ é:",
+      "options": {
+        "A": "$81$",
+        "B": "$67$",
+        "C": "$95$",
+        "D": "$53$",
+        "E": "$39$"
+      },
+      "answer": "D",
+      "resolution": "Elevando $a + b = 9$ ao quadrado: $(a + b)^2 = a^2 + 2ab + b^2 \\implies 81 = a^2 + b^2 + 2(14) \\implies a^2 + b^2 = 81 - 28 = 53$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t05-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Para todo número real $x$ tal que $x \\neq 5$ e $x \\neq -5$, a fração algébrica $\\frac{x^2 - 10x + 25}{x^2 - 25}$ equivale a:",
+      "options": {
+        "A": "$-10x$",
+        "B": "$\\frac{x + 5}{x - 5}$",
+        "C": "$\\frac{x - 5}{x + 5}$",
+        "D": "$x - 5$",
+        "E": "$1 - 10x$"
+      },
+      "answer": "C",
+      "resolution": "O numerador é o trinômio quadrado perfeito $(x - 5)^2$ e o denominador é a diferença de quadrados $(x - 5)(x + 5)$. Como $x \\neq 5$, cancelamos o fator $(x - 5)$, obtendo $\\frac{x - 5}{x + 5}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t05-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Fatorando por agrupamento o polinômio $P = ax + 3a + 2bx + 6b$, seu valor numérico quando $a + 2b = 12$ e $x = 7$ é igual a:",
+      "options": {
+        "A": "$84$",
+        "B": "$96$",
+        "C": "$108$",
+        "D": "$120$",
+        "E": "$22$"
+      },
+      "answer": "D",
+      "resolution": "Colocando $a$ em evidência nos dois primeiros termos e $2b$ nos dois últimos: $P = a(x + 3) + 2b(x + 3) = (a + 2b)(x + 3)$. Substituindo $a + 2b = 12$ e $x = 7$: $P = 12 \\times (7 + 3) = 120$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t05-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um ensaio hidráulico comparativo, o volume residual retido entre dois reservatórios cilíndricos de mesma altura unitária foi expresso pela diferença $V = 1\\,504^2 - 1\\,496^2$, medida em litros.",
+      "command": "Utilizando fatoração algébrica, o volume residual $V$, em litros, é igual a:",
+      "options": {
+        "A": "$64$",
+        "B": "$12\\,000$",
+        "C": "$16\\,000$",
+        "D": "$23\\,936$",
+        "E": "$24\\,000$"
+      },
+      "answer": "E",
+      "resolution": "Pela diferença de dois quadrados, $1\\,504^2 - 1\\,496^2 = (1\\,504 + 1\\,496)(1\\,504 - 1\\,496) = 3\\,000 \\times 8 = 24\\,000\\text{ L}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t05-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um jardim botânico possui um canteiro central quadrado de lado $L$ metros, contornado externamente em todos os seus quatro lados por uma passarela pavimentada de largura uniforme igual a $2\\text{ m}$. No levantamento para troca do piso, mediu-se que a área ocupada exclusivamente pela passarela pavimentada é de $88\\text{ m}^2$.",
+      "command": "Qual é a medida $L$, em metros, do lado do canteiro central?",
+      "options": {
+        "A": "$9$",
+        "B": "$11$",
+        "C": "$18$",
+        "D": "$20$",
+        "E": "$22$"
+      },
+      "answer": "A",
+      "resolution": "Somando $2\\text{ m}$ de passarela em cada extremidade, o quadrado externo tem lado $(L + 4)\\text{ m}$. A área exclusiva da passarela vale $(L + 4)^2 - L^2 = (L^2 + 8L + 16) - L^2 = 8L + 16$. Igualando a $88$: $8L + 16 = 88 \\implies 8L = 72 \\implies L = 9\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t05-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma cooperativa de energia limpa adquiriu um lote de $97$ microinversores pelo preço unitário de R\\$ 103,00. Para conferir instantaneamente o valor total da nota fiscal sem calculadora, o comprador reescreveu o produto $97 \\times 103$ na forma $(100 - 3)(100 + 3)$.",
+      "command": "O valor total correto dessa nota fiscal é de:",
+      "options": {
+        "A": "R\\$ 9 909,00",
+        "B": "R\\$ 9 991,00",
+        "C": "R\\$ 9 994,00",
+        "D": "R\\$ 10 000,00",
+        "E": "R\\$ 10 009,00"
+      },
+      "answer": "B",
+      "resolution": "Aplicando o produto da soma pela diferença: $(100 - 3)(100 + 3) = 100^2 - 3^2 = 10\\,000 - 9 = \\text{R\\$ } 9\\,991{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t05-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "No microcontrolador de um trocador de calor industrial, o índice de entalpia específica $e(t)$, válido para o regime operacional $t > 2$, é definido pela razão entre a potência térmica $P(t) = 3t^2 - 12$ e a vazão mássica $Q(t) = 6t + 12$, isto é, $e(t) = \\frac{3t^2 - 12}{6t + 12}$.",
+      "command": "Para economizar ciclos de processamento, um engenheiro simplificou algebricamente a fração $e(t)$, obtendo a expressão equivalente:",
+      "options": {
+        "A": "$\\frac{t^2 - 1}{2t}$",
+        "B": "$\\frac{t + 2}{2}$",
+        "C": "$\\frac{t - 2}{2}$",
+        "D": "$t - 2$",
+        "E": "$\\frac{t - 4}{2}$"
+      },
+      "answer": "C",
+      "resolution": "Colocando os fatores numéricos em evidência e fatorando a diferença de quadrados $t^2 - 4 = (t - 2)(t + 2)$: $e(t) = \\frac{3(t^2 - 4)}{6(t + 2)} = \\frac{3(t - 2)(t + 2)}{6(t + 2)}$. Como $t > 2$ garante $t + 2 \\neq 0$, cancelamos $(t + 2)$ e simplificamos $3/6 = 1/2$, resultando em $\\frac{t - 2}{2}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t05-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na demarcação topográfica de um lote retangular de lados $x$ e $y$ metros, verificou-se que o perímetro total do lote mede $34\\text{ m}$ (logo, $x + y = 17$) e que a diagonal que une dois vértices opostos mede $13\\text{ m}$ (isto é, pelo Teorema de Pitágoras, $x^2 + y^2 = 169$).",
+      "command": "Utilizando a identidade do quadrado da soma, a área $x \\cdot y$ desse lote retangular, em metros quadrados, é igual a:",
+      "options": {
+        "A": "$30$",
+        "B": "$52$",
+        "C": "$56$",
+        "D": "$60$",
+        "E": "$120$"
+      },
+      "answer": "D",
+      "resolution": "Pela identidade $(x + y)^2 = x^2 + 2xy + y^2$, substituímos $x + y = 17$ e $x^2 + y^2 = 169$: $17^2 = 169 + 2xy \\implies 289 - 169 = 2xy \\implies 2xy = 120 \\implies xy = 60\\text{ m}^2$ (alternativa D; o distrator E esquece de dividir $2xy$ por $2$)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t05-l02-c01",
+      "kind": "formula",
+      "front": "Quais são as expansões do quadrado da soma $(a + b)^2$ e do quadrado da diferença $(a - b)^2$?",
+      "back": "$(a + b)^2 = a^2 + 2ab + b^2$ · $(a - b)^2 = a^2 - 2ab + b^2$ (nunca esqueça o termo central $\\pm 2ab$!)."
+    },
+    {
+      "id": "mat-n1-t05-l02-c02",
+      "kind": "formula",
+      "front": "Como fatorar rapidamente a diferença de dois quadrados $a^2 - b^2$?",
+      "back": "$a^2 - b^2 = (a + b)(a - b)$ (produto da soma pela diferença; ex.: $103 \\times 97 = 100^2 - 3^2 = 9\\,991$)."
+    },
+    {
+      "id": "mat-n1-t05-l02-c03",
+      "kind": "relacao",
+      "front": "Conhecendo apenas a soma $(a + b)$ e o produto $(a \\cdot b)$, como achar $a^2 + b^2$ diretamente?",
+      "back": "$a^2 + b^2 = (a + b)^2 - 2ab$."
+    },
+    {
+      "id": "mat-n1-t05-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual condição é obrigatória antes de cancelar fatores em uma fração algébrica?",
+      "back": "Numerador e denominador devem estar **inteiramente fatorados em produtos** e o fator cancelado deve ser $\\neq 0$ (nunca corte parcelas somadas!)."
+    },
+    {
+      "id": "mat-n1-t05-l02-c05",
+      "kind": "definicao",
+      "front": "Como funciona a fatoração por agrupamento em expressões de $4$ termos do tipo $ax + ay + bx + by$?",
+      "back": "Evidencie nos pares: $a(x + y) + b(x + y) = (a + b)(x + y)$."
+    },
+    {
+      "id": "mat-n1-t05-l02-c06",
+      "kind": "relacao",
+      "front": "Se um quadrado de lado $L$ ganha uma borda externa de largura $d$ nos $4$ lados, qual é o novo lado externo?",
+      "back": "$(L + 2d)$, pois a borda acrescenta $d$ em **ambas** as extremidades de cada dimensão; a área da borda vale $(L + 2d)^2 - L^2$."
+    }
+  ]
+}

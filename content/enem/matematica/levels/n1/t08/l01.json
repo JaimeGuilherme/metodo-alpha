@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t08-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Leitura analítica de tabelas e gráficos (barras, linhas e setores)",
+  "subtitle": "Anatomia dos gráficos do INEP, escalas e multiplicadores, conversão ângulo ↔ porcentagem e variação relativa",
+  "estimatedMinutes": 30,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Aplicar o protocolo de inspeção de gráficos e tabelas (título, unidades, multiplicadores e origem do eixo) para evitar leituras apressadas.",
+    "Converter ângulos centrais em porcentagens e quantidades absolutas em gráficos de setores ($\\frac{\\alpha}{360^\\circ} = \\frac{p}{100} = \\frac{n}{N}$).",
+    "Distinguir com precisão variação absoluta ($\\Delta$), variação percentual relativa ($\\Delta\\%$) e diferença vertical entre duas curvas."
+  ],
+  "prerequisites": ["mat-n1-t07-l05"],
+  "theory": {
+    "hook": "Toda edição do ENEM traz de $4$ a $6$ questões cujo foco central é extrair e cruzar dados de gráficos e tabelas — itens de ouro para sua coerência na TRI. Quase todos os erros nessas questões acontecem nos primeiros $10$ segundos: pular o multiplicador '($\\times 1\\,000$)' ou confiar no tamanho visual de uma barra com eixo truncado.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Protocolo de Leitura de Gráficos do INEP e Curvas Duplas",
+        "intuition": "Antes de olhar para os picos ou para as alternativas, leia três elementos obrigatórios: (1) o **título**, (2) a **unidade e o multiplicador dos eixos** (como 'em milhões de toneladas' ou 'R\\$ $\\times 1\\,000$') e (3) a **legenda** que diferencia cada curva.",
+        "formalDefinition": "Em gráficos com duas curvas simultâneas (por exemplo, Receita e Custo), o saldo líquido (Lucro = Receita − Custo) não ocorre necessariamente no ponto de maior receita bruta, mas no período que apresenta o **maior distanciamento vertical positivo** entre a curva superior e a inferior.",
+        "figure": {
+          "src": "figures/t08-grafico-linhas-duplo.svg",
+          "alt": "Gráfico de linhas duplo de Receita contínua e Custo tracejado em milhares de reais de T1 a T4 destacando o maior vão vertical de lucro em T3."
+        }
+      },
+      {
+        "type": "equation",
+        "title": "Conversão Exata no Gráfico de Setores (Pizza)",
+        "latex": "\\frac{\\alpha}{360^\\circ} = \\frac{p}{100} = \\frac{n}{N} \\qquad \\implies \\qquad 1\\% = 3{,}6^\\circ",
+        "variables": [
+          { "symbol": "\\alpha", "meaning": "Ângulo central da fatia no círculo completo de 360°", "unitSI": "graus (°)" },
+          { "symbol": "p", "meaning": "Participação percentual da categoria (em %)", "unitSI": "%" },
+          { "symbol": "n, N", "meaning": "Quantidade absoluta da categoria (n) e total geral da amostra (N)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Atalhos mentais imediatos: $10\\% = 36^\\circ$, $25\\% = 90^\\circ$, $50\\% = 180^\\circ$, $5\\% = 18^\\circ$ e $1\\% = 3{,}6^\\circ$. Por exemplo, $108^\\circ = 3 \\times 36^\\circ = 30\\%$.",
+        "conditions": "A soma de todos os ângulos centrais fecha exatamente $360^\\circ$ e a soma de todas as porcentagens fecha $100\\%$."
+      },
+      {
+        "type": "concept",
+        "title": "Gráfico de Setores e Armadilha do Eixo Truncado",
+        "intuition": "Se um gráfico de barras começa o eixo vertical em $80$ em vez de $0$, uma barra em $84$ parece visualmente o **dobro** de uma barra em $82$ — mas o aumento real foi de apenas $2$ em $82$ ($\\approx 2{,}4\\%$).",
+        "formalDefinition": "Nunca julgue proporções apenas pelo tamanho visual das barras: leia os **números reais** no eixo. Além disso, lembre-se de que o maior **crescimento absoluto** ($V_2 - V_1$) nem sempre coincide com o maior **crescimento relativo** ($\\frac{V_2 - V_1}{V_1}$), porque bases iniciais menores produzem porcentagens maiores.",
+        "figure": {
+          "src": "figures/t08-setores-angulo.svg",
+          "alt": "Gráfico de setores dividido em 25% (90°), 35% (126°) e 40% (144°) com a fórmula α/360° = p/100 = n/N e a referência 1% = 3,6°."
+        }
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t08-l01-ex01",
+      "title": "Extração de quantidade absoluta e total em gráfico de setores",
+      "statement": "Em um levantamento sobre fontes de geração elétrica de um estado, o gráfico de setores exibe a fonte solar com ângulo central de 72°, correspondendo a 540 MW instalados. Qual porcentagem representa a fonte solar e qual é a potência total instalada no estado?",
+      "extractedData": [
+        "Ângulo central da fonte solar: $\\alpha = 72^\\circ$",
+        "Valor absoluto da categoria: $n = 540\\text{ MW}$"
+      ],
+      "strategy": "Converter $72^\\circ$ em porcentagem usando $36^\\circ = 10\\%$ e depois recuperar o total $N$ pela proporção $n / N = p / 100$.",
+      "steps": [
+        {
+          "reasoning": "Convertemos o ângulo central em fração e porcentagem:",
+          "expression": "$\\frac{72^\\circ}{360^\\circ} = \\frac{1}{5} = 20\\%$"
+        },
+        {
+          "reasoning": "Como $540\\text{ MW}$ equivalem a $1/5$ do total $N$, multiplicamos por $5$:",
+          "expression": "$\\frac{1}{5} = \\frac{540}{N} \\implies N = 5 \\times 540 = 2\\,700\\text{ MW}$"
+        }
+      ],
+      "sanityCheck": "$20\\%$ de $2\\,700 = 0{,}20 \\times 2\\,700 = 540\\text{ MW}$, e $20 \\times 3{,}6^\\circ = 72^\\circ$. Exato!",
+      "conclusion": "A fonte solar representa 20% da matriz e a potência total instalada é de 2 700 MW."
+    },
+    {
+      "id": "mat-n1-t08-l01-ex02",
+      "title": "Comparação entre maior aumento absoluto e maior aumento percentual",
+      "statement": "O número de atendimentos mensais de uma clínica evoluiu em três meses consecutivos: Janeiro = 100, Fevereiro = 140 e Março = 189. Em qual passagem de mês ocorreu o maior aumento absoluto e em qual ocorreu o maior aumento percentual?",
+      "extractedData": [
+        "Janeiro $\\to$ Fevereiro: de $100$ para $140$",
+        "Fevereiro $\\to$ Março: de $140$ para $189$"
+      ],
+      "strategy": "Calcular $\\Delta = V_f - V_0$ e $\\Delta\\% = \\frac{\\Delta}{V_0}$ para cada transição separadamente.",
+      "steps": [
+        {
+          "reasoning": "Avaliamos Janeiro $\\to$ Fevereiro:",
+          "expression": "$\\Delta_1 = 140 - 100 = +40; \\qquad \\Delta\\%_1 = \\frac{40}{100} = +40\\%$"
+        },
+        {
+          "reasoning": "Avaliamos Fevereiro $\\to$ Março:",
+          "expression": "$\\Delta_2 = 189 - 140 = +49; \\qquad \\Delta\\%_2 = \\frac{49}{140} = \\frac{7}{20} = +35\\%$"
+        }
+      ],
+      "sanityCheck": "Mesmo subindo $49 > 40$ atendimentos em Março, a base anterior ($140$) era bem maior que $100$, reduzindo o ganho percentual de $40\\%$ para $35\\%$.",
+      "conclusion": "O maior aumento absoluto ocorreu de Fevereiro para Março (+49), mas o maior aumento percentual ocorreu de Janeiro para Fevereiro (+40%)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t08-l01-tr01",
+      "title": "Deixar-se enganar visualmente por eixo vertical truncado (não iniciado em zero)",
+      "mistake": "Olhar duas barras com eixo partindo de $80$ e concluir visualmente que a barra em $84$ é 'o dobro' da barra em $82$.",
+      "fix": "Verifique sempre o menor número na base do eixo vertical: se não for $0$, ignore a proporção visual das alturas e calcule exclusivamente com os valores numéricos."
+    },
+    {
+      "id": "mat-n1-t08-l01-tr02",
+      "title": "Ignorar a ordem de grandeza no cabeçalho da tabela ou do eixo",
+      "mistake": "Ler $42{,}5$ num gráfico cuja legenda indica 'em milhares de toneladas' e marcar $42{,}5\\text{ t}$ em vez de $42\\,500\\text{ t}$.",
+      "fix": "Sublinhe imediatamente palavras como 'mil', 'milhões', 'em $\\times 10^3$' ou 'por $100\\text{ mil habitantes}$' antes de extrair qualquer número."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t08-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H24",
+      "command": "Em um gráfico de setores construído corretamente em escala, uma categoria ocupa um setor circular com ângulo central igual a $54^\\circ$. Qual porcentagem do total essa categoria representa?",
+      "options": {
+        "A": "$15\\%$",
+        "B": "$18\\%$",
+        "C": "$12\\%$",
+        "D": "$20\\%$",
+        "E": "$5{,}4\\%$"
+      },
+      "answer": "A",
+      "resolution": "Dividindo o ângulo central por $360^\\circ$ (ou dividindo por $3{,}6^\\circ$ por ponto percentual): $\\frac{54^\\circ}{360^\\circ} = \\frac{3}{20} = 0{,}15 = 15\\%$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t08-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H24",
+      "command": "Uma pesquisa entrevistou $1\\,200$ consumidores e representou o resultado em um gráfico de setores. A opção mais votada recebeu exatamente $300$ respostas. Qual deve ser o ângulo central da fatia correspondente a essa opção?",
+      "options": {
+        "A": "$90^\\circ$",
+        "B": "$75^\\circ$",
+        "C": "$108^\\circ$",
+        "D": "$120^\\circ$",
+        "E": "$60^\\circ$"
+      },
+      "answer": "A",
+      "resolution": "A fração obtida é $\\frac{300}{1\\,200} = \\frac{1}{4} = 25\\%$. Multiplicando por $360^\\circ$, o ângulo central vale $\\frac{1}{4} \\times 360^\\circ = 90^\\circ$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t08-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H25",
+      "command": "Um relatório comercial exibe um gráfico de barras comparando o índice de satisfação de dois trimestres: $82$ pontos no 1º trimestre e $84$ pontos no 2º trimestre. Como o eixo vertical foi truncado começando em $80$, a altura desenhada da segunda barra tem o dobro da altura desenhada da primeira. Essa representação visual induz a erro porque o aumento real de $82$ para $84$ pontos foi de aproximadamente:",
+      "options": {
+        "A": "$100\\%$.",
+        "B": "$2{,}4\\%$.",
+        "C": "$50\\%$.",
+        "D": "$4{,}0\\%$.",
+        "E": "$20\\%$."
+      },
+      "answer": "B",
+      "resolution": "Apesar de a barra truncada dobrar visualmente acima de $80$ ($4$ unidades visuais contra $2$), a variação percentual real é $\\frac{84 - 82}{82} = \\frac{2}{82} \\approx 0{,}0244 = 2{,}4\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t08-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H24",
+      "command": "Um gráfico sobre a safra regional traz no topo do eixo vertical a indicação 'Produção de milho ($\\times 1\\,000\\text{ toneladas}$)' e aponta a marca de $42{,}5$ para o ano de $2025$. A produção efetiva registrada em $2025$ foi de:",
+      "options": {
+        "A": "$42{,}5\\text{ toneladas}$.",
+        "B": "$4\\,250\\text{ toneladas}$.",
+        "C": "$42\\,500\\text{ toneladas}$.",
+        "D": "$425\\,000\\text{ toneladas}$.",
+        "E": "$42\\,500\\,000\\text{ toneladas}$."
+      },
+      "answer": "C",
+      "resolution": "Multiplicando a leitura do eixo ($42{,}5$) pelo fator indicado no cabeçalho ($1\\,000\\text{ t}$): $42{,}5 \\times 1\\,000 = 42\\,500\\text{ toneladas}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t08-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H25",
+      "context": "O painel financeiro de uma distribuidora registrou, em milhares de reais, os pares (Receita bruta; Custo total) ao longo dos quatro trimestres de um exercício: T1 $(120;\\; 95)$, T2 $(150;\\; 118)$, T3 $(145;\\; 102)$ e T4 $(180;\\; 146)$. O lucro líquido de cada trimestre corresponde à diferença entre a receita bruta e o custo total.",
+      "command": "Em qual trimestre a distribuidora alcançou o **maior lucro líquido**, e qual foi esse valor?",
+      "options": {
+        "A": "T4, com R\\$ 180 000,00.",
+        "B": "T4, com R\\$ 34 000,00.",
+        "C": "T2, com R\\$ 32 000,00.",
+        "D": "T3, com R\\$ 43 000,00.",
+        "E": "T1, com R\\$ 25 000,00."
+      },
+      "answer": "D",
+      "resolution": "Calculando o lucro (em milhares de reais) em cada trimestre: T1 $= 120 - 95 = 25$; T2 $= 150 - 118 = 32$; T3 $= 145 - 102 = 43$; T4 $= 180 - 146 = 34$. O pico de lucro ocorreu em T3, com R\\$ 43 000,00 (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t08-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C6-H26",
+      "context": "Um observatório de mobilidade registrou o total de bicicletas elétricas vendidas por uma rede varejista durante cinco anos consecutivos: $200$ unidades em $2021$, $260$ unidades em $2022$, $325$ unidades em $2023$, $400$ unidades em $2024$ e $440$ unidades em $2025$.",
+      "command": "Considerando as quatro transições entre anos consecutivos, o **maior crescimento percentual relativo** ocorreu na passagem de:",
+      "options": {
+        "A": "2023 para 2024.",
+        "B": "2022 para 2023.",
+        "C": "2024 para 2025.",
+        "D": "2021 para 2022 e de 2023 para 2024, empatados.",
+        "E": "2021 para 2022."
+      },
+      "answer": "E",
+      "resolution": "Calculando o crescimento relativo $\\frac{\\Delta}{V_{\\text{ant}}}$ em cada transição: $2021 \\to 2022$: $\\frac{60}{200} = 30\\%$; $2022 \\to 2023$: $\\frac{65}{260} = 25\\%$; $2023 \\to 2024$: $\\frac{75}{325} \\approx 23{,}1\\%$; $2024 \\to 2025$: $\\frac{40}{400} = 10\\%$. Mesmo não tendo o maior ganho absoluto, o maior crescimento percentual foi de 2021 para 2022 (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t08-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H25",
+      "context": "Uma prefeitura realizou uma consulta pública sobre o principal meio de transporte utilizado pela população local e apresentou os resultados em um gráfico de setores. A fatia destinada à categoria 'Bicicleta' apresentou ângulo central exato de $54^\\circ$, correspondendo a $180$ participantes.",
+      "command": "Quantas pessoas participaram ao todo dessa consulta pública?",
+      "options": {
+        "A": "$1\\,200$",
+        "B": "$1\\,080$",
+        "C": "$900$",
+        "D": "$1\\,500$",
+        "E": "$600$"
+      },
+      "answer": "A",
+      "resolution": "Pela proporcionalidade do gráfico de setores: $\\frac{54^\\circ}{360^\\circ} = \\frac{180}{N} \\implies \\frac{3}{20} = \\frac{180}{N} \\implies 3N = 3\\,600 \\implies N = 1\\,200$ participantes (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t08-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C6-H26",
+      "context": "Um consumidor compara cinco modelos de condicionadores de ar segundo o índice de eficiência energética $E$, definido pela razão entre a capacidade térmica (em $\\text{BTU/h}$) e a potência elétrica consumida (em $\\text{W}$). Os registros (Capacidade; Potência) dos cinco modelos são: M1 $(9\\,000;\\; 900)$, M2 $(12\\,000;\\; 1\\,000)$, M3 $(18\\,000;\\; 1\\,600)$, M4 $(24\\,000;\\; 2\\,400)$ e M5 $(15\\,000;\\; 1\\,500)$.",
+      "command": "Qual modelo apresenta o maior índice de eficiência energética $E$?",
+      "options": {
+        "A": "M1",
+        "B": "M2",
+        "C": "M3",
+        "D": "M4",
+        "E": "M5"
+      },
+      "answer": "B",
+      "resolution": "Calculando a razão $E = \\text{Capacidade} / \\text{Potência}$: M1 $= 9\\,000/900 = 10{,}0$; M2 $= 12\\,000/1\\,000 = 12{,}0$; M3 $= 18\\,000/1\\,600 = 11{,}25$; M4 $= 24\\,000/2\\,400 = 10{,}0$; M5 $= 15\\,000/1\\,500 = 10{,}0$. O maior índice é o do modelo M2 (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t08-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C6-H25",
+      "context": "Em $2025$, uma empresa de tecnologia teve receita total de R\\$ 800 000,00, e o gráfico de setores de sua composição indicava que a divisão 'Serviços' ocupava um ângulo central de $108^\\circ$. Em $2026$, a receita total da empresa cresceu $25\\%$ em relação a $2025$, e o novo gráfico de setores mostrou que a fatia da divisão 'Serviços' ampliou-se para um ângulo central de $126^\\circ$.",
+      "command": "De $2025$ para $2026$, a receita absoluta da divisão 'Serviços' aumentou em:",
+      "options": {
+        "A": "R\\$ 40 000,00",
+        "B": "R\\$ 60 000,00",
+        "C": "R\\$ 110 000,00",
+        "D": "R\\$ 140 000,00",
+        "E": "R\\$ 50 000,00"
+      },
+      "answer": "C",
+      "resolution": "Em $2025$, $108^\\circ / 360^\\circ = 30\\%$, logo Serviços faturou $0{,}30 \\times 800\\,000 = \\text{R\\$ } 240\\,000{,}00$. Em $2026$, a receita total subiu para $800\\,000 \\times 1{,}25 = \\text{R\\$ } 1\\,000\\,000{,}00$ e $126^\\circ / 360^\\circ = 35\\%$, logo Serviços faturou $0{,}35 \\times 1\\,000\\,000 = \\text{R\\$ } 350\\,000{,}00$. O aumento absoluto foi $350\\,000 - 240\\,000 = \\text{R\\$ } 110\\,000{,}00$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t08-l01-c01",
+      "kind": "formula",
+      "front": "Qual é a relação de proporcionalidade exata entre ângulo central $\\alpha$, porcentagem $p$ e quantidade $n$ num gráfico de setores?",
+      "back": "$\\frac{\\alpha}{360^\\circ} = \\frac{p}{100} = \\frac{n}{N}$ (cada $1\\%$ vale $3{,}6^\\circ$; cada $10\\%$ vale $36^\\circ$)."
+    },
+    {
+      "id": "mat-n1-t08-l01-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: por que um **eixo vertical truncado** (que não começa no $0$) pode enganar na leitura visual de barras?",
+      "back": "Ele distorce a proporção das alturas desenhadas (ex.: $84$ parece o dobro de $82$ se o eixo começa em $80$). Leia sempre os **números** do eixo!"
+    },
+    {
+      "id": "mat-n1-t08-l01-c03",
+      "kind": "pegadinha",
+      "front": "Quais são os 3 elementos obrigatórios a checar nos primeiros $10$ segundos de qualquer gráfico ou tabela do ENEM?",
+      "back": "1) Título · 2) Unidade e multiplicador do eixo (ex.: $\\times 1\\,000$, milhões) · 3) Legenda e origem do eixo vertical."
+    },
+    {
+      "id": "mat-n1-t08-l01-c04",
+      "kind": "relacao",
+      "front": "Em um gráfico com duas curvas (Receita e Custo), como identificar visualmente o período de maior lucro líquido?",
+      "back": "Procure o período com o **maior vão vertical** (diferença $\\text{Receita} - \\text{Custo}$), que nem sempre coincide com o pico de receita."
+    },
+    {
+      "id": "mat-n1-t08-l01-c05",
+      "kind": "relacao",
+      "front": "Quais ângulos centrais correspondem rapidamente a $10\\%$, $15\\%$, $20\\%$, $25\\%$ e $30\\%$ num gráfico de setores?",
+      "back": "$10\\% \\to 36^\\circ$ · $15\\% \\to 54^\\circ$ · $20\\% \\to 72^\\circ$ · $25\\% \\to 90^\\circ$ · $30\\% \\to 108^\\circ$."
+    },
+    {
+      "id": "mat-n1-t08-l01-c06",
+      "kind": "pegadinha",
+      "front": "O período de maior crescimento absoluto ($V_2 - V_1$) é sempre o de maior crescimento percentual relativo?",
+      "back": "**Não!** O crescimento relativo divide pelo valor inicial ($\\frac{V_2 - V_1}{V_1}$): um ganho menor sobre uma base inicial pequena pode gerar uma taxa percentual maior."
+    }
+  ]
+}

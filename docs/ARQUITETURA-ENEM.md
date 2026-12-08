@@ -16,8 +16,9 @@
    - **Proibição absoluta** em qualquer string visível ao aluno (títulos, teoria, exemplos, enunciados, resoluções, cartões do Anki, instruções de prova e interface):
      - Nunca usar **"curso"** / **"cursos"** → usar sempre **Método** (ou *guia autodidata*).
      - Nunca usar **"aula"** / **"aulas"** / **"videoaula"** / **"videoaulas"** → usar sempre **Lição** (ou *estudo*).
-     - Nunca usar **"série"** / **"séries"** para divisão curricular ou escolar → usar sempre **Nível** (ou *ano escolar* quando estritamente necessário num contexto histórico/demográfico).
+     - Nunca usar **"série"** / **"séries"** → usar sempre **Nível**.
      - **Allowlist científica fechada para `"série"` (Decisão 1 homologada):** o validador bloqueia fatalmente qualquer ocorrência de `série`/`séries`, **exceto** nas expressões científicas consagradas da allowlist fechada de `trackKind: "enem"`: `em série`, `série homóloga` (e plural `séries homólogas`), `série triboelétrica` e `série radioativa` (e plural `séries radioativas`), mantendo estrutura extensível por `trackKind` para adicionar `série geométrica` e `série numérica` quando `content/especiais/` for ativado.
+     - **Zero linguagem escolar:** proibido usar `"Ensino Fundamental"`, `"Ensino Médio"`, `"1º/2º/3º ano"`, `"escola"` / `"escolar"` ou `"colégio"` nos textos voltados ao aluno.
 3. **Ritmo Pomodoro 25/5 + Cronograma Adaptativo:**
    - Máquina de estados do Pomodoro baseada em timestamps absolutos (`endsAt`), padrão **25 min de foco / 5 min de pausa** (pausa longa de 15 min a cada 4 focos).
    - Cada **Lição** é dimensionada para **1 a 2 Pomodoros** (25 min em Linguagens/Humanas; 30–45 min em Exatas/Natureza, incluindo papel e caneta nos exercícios).
@@ -108,7 +109,7 @@ Projetado para desenvolver **leitura analítica, repertório conceitual sólido 
 2. **Mapa de Relações (`relationMap`):**
    - Representação estruturada em JSON (nunca tabela Markdown frágil), renderizada como componente visual limpo na UI, em um de dois formatos:
      - **`cause_consequence`** *(típico de História e Geografia)*: `antecedents[]` → `centralProcess` → `consequences[]` → `continuitiesToday` (permanências e tensões contemporâneas);
-     - **`comparison`** *(típico de Filosofia, Sociologia, Literatura, Gramática e Artes)*: matriz comparando 2 a 4 correntes/escolas/conceitos sob critérios explícitos (`criteria[]`, ex.: *Concepção de Estado*, *Fundamento da Moral*, *Projeto Estético*, *Efeito de Sentido*).
+     - **`comparison`** *(típico de Filosofia, Sociologia, Literatura, Gramática e Artes)*: matriz comparando 2 a 4 correntes/vertentes/conceitos sob critérios explícitos (`criteria[]`, ex.: *Concepção de Estado*, *Fundamento da Moral*, *Projeto Estético*, *Efeito de Sentido*).
 3. **Análise de Texto / Fonte (`sourceAnalyses[]` — 1 a 2 por lição):**
    - Treinamento explícito de leitura de fonte primária, fragmento literário, documento histórico, letra de canção, descrição de obra artística ou indicador geográfico:
      - `sourceText` + `citation` (autor, obra, data — respeitando domínio público ou direito de citação didática curta);
@@ -143,8 +144,8 @@ Projetado para desenvolver **leitura analítica, repertório conceitual sólido 
   - `ENEM::Matematica` · `ENEM::Fisica` · `ENEM::Quimica` · `ENEM::Biologia`
   - `ENEM::Portugues` · `ENEM::Artes` · `ENEM::Historia` · `ENEM::Geografia` · `ENEM::Filosofia` · `ENEM::Sociologia`
 - **Por que não subdividir o baralho em dezenas de subbaralhos por Tópico?** O algoritmo **FSRS** do Anki performa muito melhor com 1 baralho consolidado por matéria, enquanto o filtro fino (por Nível, Tópico ou tipo de cartão) fica nas **Tags hierárquicas automáticas**:
-  - `enem::<materia>::<nivel>::<topico>` (ex.: `enem::fisica::essencial::t04_eletrodinamica`)
-  - `licao::<lessonId>` (ex.: `licao::fis-ess-t04-l02`)
+  - `enem::<materia>::<nivel>::<topico>` (ex.: `enem::fisica::n2::t04_eletrodinamica`)
+  - `licao::<lessonId>` (ex.: `licao::fis-n2-t04-l02`)
   - `tipo::formula` | `tipo::definicao` | `tipo::marco` | `tipo::relacao` | `tipo::pegadinha`
 
 ### 3.2. Os 5 Tipos de Cartões Objetivos (Proibição de Cartões Longos)
@@ -155,7 +156,7 @@ Todo cartão segue o **Princípio da Informação Mínima**: perguntas fechadas,
 | :--- | :--- | :--- | :--- |
 | `formula` | Qual relação/equação calcula [grandeza] em [condição]? | Equação em MathJax + unidades SI + restrição de uso | **F:** Energia cinética de um corpo de massa $m$ e velocidade $v$?<br>**V:** \(E_c = \frac{m \cdot v^2}{2}\) (em $\text{J}$, com $m$ em $\text{kg}$ e $v$ em $\text{m/s}$) |
 | `definicao` | O que define [termo técnico] em [contexto]? | Definição nuclear em 1 frase + 1 exemplo curto | **F:** O que é *eutrofização* antrópica em corpos d'água?<br>**V:** Excesso de nutrientes ($\text{N}$ e $\text{P}$) → proliferação de algas → queda do $\text{O}_2$ dissolvido por decomposição aeróbia. |
-| `marco` | Qual o marco/significado central de [evento/lei/escola]? | Século/período + causa/efeito estrutural (sem decoreba cega de dia/mês irrelevante) | **F:** Qual a mudança estrutural trazida pela Lei de Terras de 1850 no Brasil?<br>**V:** Tornou a compra o único meio legal de acesso à terra, dificultando a posse por ex-escravizados e imigrantes pobres. |
+| `marco` | Qual o marco/significado central de [evento/lei/vertente]? | Século/período + causa/efeito estrutural (sem decoreba cega de dia/mês irrelevante) | **F:** Qual a mudança estrutural trazida pela Lei de Terras de 1850 no Brasil?<br>**V:** Tornou a compra o único meio legal de acesso à terra, dificultando a posse por ex-escravizados e imigrantes pobres. |
 | `relacao` | Qual a diferença central entre [A] e [B] quanto a [critério]? | Contraste direto em 2 linhas espelhadas | **F:** Estado de natureza: Hobbes vs. Locke?<br>**V:** **Hobbes:** guerra de todos contra todos (pede soberano absoluto). **Locke:** direitos naturais prévios à vida, liberdade e propriedade (governo limitado). |
 | `pegadinha` | Cuidado ENEM: [situação clássica de erro] — qual a regra certa? | Antídoto direto em 1 frase | **F:** Aumentar 20% e depois descontar 20% volta ao valor inicial?<br>**V:** **Não:** $1{,}20 \times 0{,}80 = 0{,}96$ (queda líquida de $4\%$). |
 
@@ -179,21 +180,21 @@ Todo cartão segue o **Princípio da Informação Mínima**: perguntas fechadas,
 
 ---
 
-## 4. Níveis, Progressão e Gancho para `content/especiais/` (ITA/IME e Olimpíadas)
+## 4. Plano Base (`n1`, `n2`, `n3`), Progressão e Gancho para `content/especiais/`
 
-### 4.1. Divisão em 3 Níveis Padronizados por Matéria (`content/enem/<materia>/`)
+### 4.1. Divisão em 3 Níveis Sequenciais por Matéria (`content/enem/<materia>/`)
 
-Cada uma das 10 matérias divide-se em **3 Níveis progressivos**, alinhados à lógica da **Teoria de Resposta ao Item (TRI)** do ENEM:
+O conjunto completo das 10 matérias clássicas constitui o **Plano Base** do Método Alpha (enquanto o aprofundamento competitivo externo para **ITA/IME, Olimpíadas e SAT** vive como expansão futura desacoplada em `content/especiais/`). Por isso, cada matéria adota **IDs e rótulos neutros e sequenciais (`n1`, `n2`, `n3`)**, sem jargão escolar:
 
-1. **Nível 1 — Base e Nivelamento (`base`):**
-   - **Objetivo:** Construir os alicerces indispensáveis (pré-requisitos do Fundamental II / início do Médio, leitura de gráficos, operações fundamentais, vocabulário conceitual básico e domínio de 100% dos itens **Fáceis** da TRI).
-   - **Pulo por Nivelamento:** O **Exame de Progressão `base`** fica liberado desde o primeiro acesso. O aluno com boa base pode prestá-lo imediatamente; se aprovado, conclui o Nível 1 por nivelamento e inicia direto no Nível 2.
-2. **Nível 2 — ENEM Essencial (`essencial`):**
+1. **Nível 1 (`n1`):**
+   - **Objetivo:** Construir os alicerces indispensáveis da matéria (operações estruturantes, vocabulário técnico inicial, leitura analítica de dados/gráficos e domínio de 100% dos itens **Fáceis** da TRI).
+   - **Pulo por Nivelamento:** O **Exame de Progressão `n1`** fica liberado desde o primeiro acesso. O aluno que já possui base sólida pode prestá-lo imediatamente; se aprovado, conclui o Nível 1 por nivelamento e inicia direto no **Nível 2 (`n2`)**.
+2. **Nível 2 (`n2`):**
    - **Objetivo:** Cobrir o **núcleo de alta incidência estatística do ENEM** (~70–75% dos temas recorrentes nas últimas edições), consolidando itens **Fáceis** e **Médios** e a interdisciplinaridade clássica da prova.
-3. **Nível 3 — Aprofundamento ENEM (`aprofundamento`):**
-   - **Objetivo:** Dominar os tópicos de fronteira e maior complexidade analítica/algébrica (itens **Difíceis** que diferenciam candidatos de altíssima concorrência: Medicina, Engenharias disputadas, Direito, Ciência da Computação), além de síntese avançada entre tópicos.
+3. **Nível 3 (`n3`):**
+   - **Objetivo:** Dominar os tópicos de fronteira e maior complexidade analítica/algébrica da Matriz do ENEM (itens **Difíceis** da TRI que diferenciam candidatos de altíssima concorrência e síntese multi-tópico, preparando a ponte para `content/especiais/`).
 
-> **Simetria total com escala realista por peso curricular (Decisão 3 homologada):** Todas as 10 matérias mantêm obrigatoriamente os **3 Níveis (`base`, `essencial`, `aprofundamento`)** para simetria total da interface, do nivelamento e das regras de desbloqueio, ajustando apenas o **número de Tópicos de estudo por Nível** conforme a densidade curricular real (Matemática, Física, Química, Biologia, Português, História e Geografia com ~6–9 Tópicos de estudo por Nível; Artes, Filosofia e Sociologia com 3–4 Tópicos enxutos por Nível).
+> **Simetria total com escala realista por peso curricular (Decisão 3 homologada):** Todas as 10 matérias mantêm obrigatoriamente os **3 Níveis (`n1`, `n2`, `n3`)** para simetria total da interface, do nivelamento e das regras de desbloqueio, ajustando apenas o **número de Tópicos de estudo por Nível** conforme a densidade curricular real (Matemática, Física, Química, Biologia, Português, História e Geografia com ~6–9 Tópicos de estudo por Nível; Artes, Filosofia e Sociologia com 3–4 Tópicos enxutos por Nível).
 
 ### 4.2. Regras de Desbloqueio da Trilha
 
@@ -208,15 +209,16 @@ A arquitetura já nasce preparada para a Fase 2 de expansão vertical sem qualqu
 
 ```text
 content/
-├── enem/                         # Escopo inicial: 10 matérias (3 Níveis cada) + Simulados das 4 Áreas
-└── especiais/                    # Expansão futura desacoplada
-    ├── ita-ime/                  # Matemática, Física e Química (e Português/Inglês militar se desejado)
-    └── olimpiadas/               # OBMEP/OBM, OBF, OBQ, OBB, ONHB
+├── enem/                         # Plano Base: 10 matérias (3 Níveis: n1, n2, n3) + Simulados das 4 Áreas
+└── especiais/                    # Expansão paga futura desacoplada
+    ├── ita-ime/                  # Matemática, Física e Química de alta complexidade
+    ├── olimpiadas/               # OBMEP/OBM, OBF, OBQ, OBB, ONHB
+    └── sat/                      # Preparação internacional padronizada
 ```
 
 **Como o acoplamento limpo funciona:**
 1. **Grafo de Pré-Requisitos Cruzados (`unlockRequires`):**
-   - Um Nível Especial em `content/especiais/ita-ime/fisica/nivel-1/` declara `unlockRequires: ["enem:fisica:aprofundamento", "enem:matematica:aprofundamento"]` (ou `essencial` para níveis introdutórios de olimpíadas como OBMEP/OBF Nível 1).
+   - Um Nível Especial em `content/especiais/ita-ime/fisica/n1/` declara `unlockRequires: ["enem:fisica:n3", "enem:matematica:n3"]` (ou `n2` para trilhas introdutórias de olimpíadas).
    - O aluno não reestuda cinemática básica no módulo ITA/IME: ele herda a base do ENEM e entra direto em cálculo diferencial/integral intuitivo, vetores avançados, vínculos geométricos, demonstrações e problemas de alto nível.
 2. **Extensão Polimórfica do Schema (`trackKind: "enem" | "ita_ime" | "olimpiada"`):**
    - No modo `"enem"`, o validador exige apenas questões objetivas `multiple_choice` de 5 alternativas (`A`–`E`).
@@ -234,24 +236,24 @@ content/
 
 ```text
 content/enem/
-├── manifest.json                                 # Manifesto mestre: 4 Áreas, 10 Matérias, Simulados publicados
+├── manifest.json                                 # Manifesto mestre: Plano Base (4 Áreas, 10 Matérias, Simulados)
 ├── <materia>/                                    # ex.: matematica, fisica, historia...
-│   ├── subject.json                              # Árvore de Níveis → Tópicos → índice de Lições e Exames
+│   ├── subject.json                              # Árvore de Níveis (n1, n2, n3) → Tópicos → Lições e Exames
 │   ├── figures/                                  # SVGs leves (≤ 5 KB) usados nas lições/exames da matéria
 │   ├── levels/
-│   │   ├── base/
+│   │   ├── n1/
 │   │   │   ├── t00/l01.json                      # Guia: Comece por Aqui (kind: "orientation")
 │   │   │   ├── t01/l01.json ... lNN.json         # Lições de estudo
-│   │   │   └── tfim/l01.json                     # Guia: Reta Final do Nível (kind: "orientation")
-│   │   ├── essencial/
+│   │   │   └── tfim/l01.json                     # Guia: Reta Final do Nível 1 (kind: "orientation")
+│   │   ├── n2/
 │   │   │   └── ...
-│   │   └── aprofundamento/
+│   │   └── n3/
 │   │       └── ...
 │   └── exams/
 │       └── progression/
-│           ├── base.json
-│           ├── essencial.json
-│           └── aprofundamento.json
+│           ├── n1.json
+│           ├── n2.json
+│           └── n3.json
 └── simulados/
     ├── linguagens/                               # ex.: enem-ling-01.json (45 questões inéditas)
     ├── humanas/                                  # ex.: enem-hum-01.json  (45 questões inéditas)
@@ -274,7 +276,7 @@ export type EnemSubjectId =
   | "portugues" | "artes" | "historia" | "geografia" | "filosofia" | "sociologia";
 
 export type LessonProfile = "exatas_natureza" | "linguagens_humanas";
-export type LevelSlug = "base" | "essencial" | "aprofundamento";
+export type LevelSlug = "n1" | "n2" | "n3";
 export type OptionLetter = "A" | "B" | "C" | "D" | "E";
 export type TriDifficulty = "facil" | "medio" | "dificil";
 
@@ -345,7 +347,7 @@ export interface AnkiCardEnem {
 }
 
 export interface BaseLessonMeta {
-  id: string;                    // ex.: "mat-base-t01-l01"
+  id: string;                    // ex.: "mat-n1-t01-l01"
   subjectId: EnemSubjectId;
   levelId: LevelSlug;
   topicId: string;
@@ -462,9 +464,9 @@ export interface LessonLinguagensHumanas extends BaseLessonMeta {
 Executado via CLI (`npm run validate:enem` ou `npx tsx tools/validate-enem.ts --strict [--subject matematica] [--self-test]`), aplica **8 camadas de verificação bloqueante** (meta obrigatória: **0 erros e 0 avisos**):
 
 1. **Integridade de Manifesto e Arquivos:**
-   - Todo arquivo JSON referenciado existe em disco; nenhum arquivo JSON órfão em `levels/`, `exams/` ou `simulados/` fica fora do `subject.json` ou do `manifest.json`; IDs de lição seguem o padrão `<sub3>-<nivelCode>-(t<NN>|tfim)-l<MM>` (`nivelCode`: `base` | `ess` | `apr`; ex.: `mat-base-t01-l01`, `fis-ess-t04-l02`, `mat-base-tfim-l01`) e todos os IDs são globalmente únicos.
+   - Todo arquivo JSON referenciado existe em disco; nenhum arquivo JSON órfão em `levels/`, `exams/` ou `simulados/` fica fora do `subject.json` ou do `manifest.json`; IDs de lição seguem o padrão `<sub3>-<nivelId>-(t<NN>|tfim)-l<MM>` (`nivelId`: `n1` | `n2` | `n3`; ex.: `mat-n1-t01-l01`, `fis-n2-t04-l02`, `mat-n1-tfim-l01`) e todos os IDs são globalmente únicos.
 2. **Conformidade de Perfil (Zod 4):**
-   - Matérias `exatas_natureza` só aceitam `LessonExatasNatureza`; matérias `linguagens_humanas` só aceitam `LessonLinguagensHumanas`. Todo `subject.json` declara os 3 Níveis (`base`, `essencial`, `aprofundamento`). Lições `orientation` (`t00` e `tfim`, ≤ 10 min, 1 Pomodoro) têm `ankiCards: []`, ausência de `challenge` no Tópico e 2 a 4 exercícios apenas `use: ["practice"]`.
+   - Matérias `exatas_natureza` só aceitam `LessonExatasNatureza`; matérias `linguagens_humanas` só aceitam `LessonLinguagensHumanas`. Todo `subject.json` declara os 3 Níveis (`n1`, `n2`, `n3`). Lições `orientation` (`t00` e `tfim`, ≤ 10 min, 1 Pomodoro) têm `ankiCards: []`, ausência de `challenge` no Tópico e 2 a 4 exercícios apenas `use: ["practice"]`.
 3. **Validador Real de LaTeX (`katex.renderToString`):**
    - Varre recursivamente todas as strings do JSON:
      - Garante pareamento exato de `$` e `$$` (detecta erro clássico de cifrão `R$` não escapado como `R\$`);
@@ -479,7 +481,8 @@ Executado via CLI (`npm run validate:enem` ou `npx tsx tools/validate-enem.ts --
    - Regex Unicode case-insensitive sobre todos os campos textuais voltados ao aluno (incluindo `alt` e `<text>` de SVGs):
      - Bloqueia fatalmente `curso`/`cursos` e `aula`/`aulas`/`videoaula`/`videoaulas` (0 ocorrências);
      - Bloqueia fatalmente `série`/`séries`, **exceto** as expressões exatas da allowlist científica fechada de `trackKind: "enem"` (`em série`, `série homóloga`/`séries homólogas`, `série triboelétrica`, `série radioativa`/`séries radioativas`), mantendo mapa extensível para `série geométrica`/`série numérica` em `especiais/`;
-     - Bloqueia expressões de ensino passivo/vídeo/tutoria: `assista`, `no vídeo`, `professor tira-dúvidas`, `tira-dúvidas`, `fale com o tutor`.
+     - Bloqueia expressões de ensino passivo/vídeo/tutoria: `assista`, `no vídeo`, `professor tira-dúvidas`, `tira-dúvidas`, `fale com o tutor`;
+     - Bloqueia fatalmente **linguagem escolar**: `Ensino Fundamental`, `Ensino Médio`, `1º/2º/3º ano`, `escola`/`escolar` e `colégio`.
 6. **Qualidade do Anki:**
    - Limite de caracteres limpos descontando comandos LaTeX (`front <= 160`, `back <= 280`, máx. 3 linhas no verso, sem tabelas), proibição de cartões duplicados na mesma matéria, contagem entre 4 e 10 cartões em lições de estudo (0 em `orientation`), ausência de tabulações brutas e compilação prévia da conversão MathJax `\(...\)` / `\[...\]`.
 7. **Auditoria de Mídia e SVG (Lições, Exames e Simulados):**
@@ -501,7 +504,7 @@ Executado via CLI (`npm run validate:enem` ou `npx tsx tools/validate-enem.ts --
 
 ### 6.2. Exame de Progressão por Matéria (`ProgressionExam` — 1 por Nível)
 
-- **Arquivos:** `content/enem/<materia>/exams/progression/<base|essencial|aprofundamento>.json`.
+- **Arquivos:** `content/enem/<materia>/exams/progression/<n1|n2|n3>.json`.
 - **Papel Duplo:** (1) Concluir formalmente o Nível estudado; ou (2) **Saltar o Nível por nivelamento** a qualquer momento num Nível desbloqueado.
 - **Formato e Tempo:**
   - **Exatas e Natureza:** **24 questões** cronometradas em **72 minutos** (3 min/questão, ritmo real do ENEM).
@@ -545,8 +548,8 @@ Estratégia central: **validar cada perfil pedagógico num piloto enxuto e fecha
    - **Por que começar por Matemática:**
      1. Matemática sozinha constitui **uma Área inteira de 45 questões do ENEM** (destrava o 1º Simulado Oficial completo imediatamente ao fim da matéria);
      2. Estressa ao máximo o validador de LaTeX, os Exemplos Resolvidos passo a passo, as figuras SVG geométricas/gráficas e os cartões de fórmulas;
-     3. Seu Nível 1 (`base`: aritmética, frações, potências, notação científica, unidades SI, razão/proporção, porcentagem, equações, funções iniciais, geometria plana básica e estatística descritiva — ver `docs/grades/enem/GRADE-MAT-N1.md`) é **ferramenta prévia direta** para Física e Química.
-   - *Marco de validação do piloto:* Aprovar `docs/grades/enem/GRADE-MAT-N1.md` e produzir/validar `Matemática → Nível 1 (Base) → T00 + T01` antes de escalar o restante da matéria.
+     3. Seu **Nível 1 (`n1`)** (aritmética, frações, potências, notação científica, unidades SI, razão/proporção, porcentagem, equações, funções iniciais, geometria plana inicial e estatística descritiva — ver `docs/grades/enem/GRADE-MAT-N1.md`) é **ferramenta prévia direta** para Física e Química.
+   - *Marco de validação do piloto:* Aprovar `docs/grades/enem/GRADE-MAT-N1.md` e produzir/validar `Matemática → Nível 1 (n1) → T00 + T01` antes de escalar o restante da matéria.
 
 ### Onda 2 — Fechamento da Área de Ciências da Natureza
 2. **Física:** Valida unidades SI, análise dimensional, diagramas vetoriais/circuitos em SVG e o uso direto do ferramental matemático da Onda 1.
@@ -555,7 +558,7 @@ Estratégia central: **validar cada perfil pedagógico num piloto enxuto e fecha
 
 ### Onda 3 — Piloto `linguagens_humanas` + Fechamento da Área de Linguagens
 5. **Português** *(Piloto do perfil `linguagens_humanas`)*:
-   - *Marco de validação do 2º piloto:* Produzir `Português → Nível 1 (Base) → T00 + T01` para calibrar `sourceAnalyses`, `relationMap` e o rigor do `distractorAnalysis` (`A`–`E`). Cobre Interpretação, Gramática Aplicada e Literatura.
+   - *Marco de validação do 2º piloto:* Produzir `Português → Nível 1 (n1) → T00 + T01` para calibrar `sourceAnalyses`, `relationMap` e o rigor do `distractorAnalysis` (`A`–`E`). Cobre Interpretação, Gramática Aplicada e Literatura.
 6. **Artes:** Escopo mais compacto; consolida leitura de movimentos estéticos e patrimônio cultural, fechando **100% da Área de Linguagens** (destravando os Simulados de Linguagens 45q).
 
 ### Onda 4 — Fechamento da Área de Ciências Humanas
@@ -572,7 +575,7 @@ As 6 decisões estruturais da vertical ENEM foram formalmente fechadas na aprova
 
 1. **Allowlist científica fechada para `"série"`:** Proibição fatal (0 ocorrências) de `"curso"`, `"aula"` e `"série"` em geral em todos os textos do aluno, com **allowlist técnica fechada** no `tools/validate-enem.ts` restrita às expressões científicas exatas `em série`, `série homóloga` (e `séries homólogas`), `série triboelétrica` e `série radioativa` (e `séries radioativas`), mantendo mapa extensível por `trackKind` para adicionar `série geométrica` e `série numérica` quando `content/especiais/` for ativado.
 2. **Repositório e isolamento 100% independente:** Todo o conteúdo, schema, grades e validação vivem em `content/enem/<materia>/`, `docs/schemas/enem-pack.ts`, `docs/grades/enem/` e `tools/validate-enem.ts`, sem qualquer acoplamento com `content/idiomas/`.
-3. **Simetria de 3 Níveis nas 10 matérias:** Todas as 10 matérias adotam obrigatoriamente os **3 Níveis (`base`, `essencial`, `aprofundamento`)**, modulando apenas a quantidade de Tópicos de estudo por Nível (3–4 Tópicos nas matérias mais enxutas como Artes, Filosofia e Sociologia; ~6–9 Tópicos nas matérias mais densas).
+3. **Plano Base com 3 Níveis neutros e sequenciais (`n1`, `n2`, `n3`) e zero linguagem escolar:** O conjunto das 10 matérias constitui o **Plano Base** do Método Alpha (com expansão futura paga em `content/especiais/` para ITA/IME, Olimpíadas e SAT). Todas as 10 matérias adotam obrigatoriamente os **3 Níveis (`n1` — Nível 1, `n2` — Nível 2, `n3` — Nível 3)**, modulando apenas a quantidade de Tópicos de estudo por Nível (3–4 Tópicos nas matérias mais enxutas; ~6–9 Tópicos nas mais densas), com proibição total de termos escolares (`Ensino Fundamental`, `Ensino Médio`, `1º/2º/3º ano`, `escola`).
 4. **Simulado de Linguagens (45q) e Redação:** Aprovada a **Opção A** — cadernos de 45 questões de Português, Literatura e Artes, 100% autocontidos na vertical ENEM. **Redação** confirmada fora deste escopo inicial (módulo próprio futuro).
 5. **SVGs vetoriais leves nas Lições, Exames e Simulados:** Liberado o uso de figuras SVG vetoriais leves (`≤ 5 KB` no modo estrito, `viewBox` e `alt` obrigatórios, compatíveis com Dark Mode, zero PNG/JPG/WebP/GIF/vídeo/áudio) tanto nas **Lições** (Teoria, Exemplos Resolvidos e Questões) quanto nos **Exames de Progressão** e **Simulados**.
 6. **Matéria-Piloto:** Aprovado iniciar a Onda 1 por **Matemática** (`docs/grades/enem/GRADE-MAT-N1.md` → piloto `T00 + T01`).

@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t04-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Juros simples e tomada de decisão financeira no cotidiano",
+  "subtitle": "Capitalização linear, multas/mora de boletos e a pegadinha clássica da compra à vista vs. parcelada",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular juros ($J = C \\cdot i \\cdot t$) e montante ($M = C(1 + i \\cdot t)$) compatibilizando sempre as unidades de taxa e tempo.",
+    "Modelar boletos com multa fixa mais mora diária linear e descontos comerciais simples de duplicatas.",
+    "Resolver a questão clássica do ENEM de comparação entre pagamento à vista com desconto e parcelamento com entrada no ato."
+  ],
+  "prerequisites": ["mat-n1-t04-l03"],
+  "theory": {
+    "hook": "'À vista com 10% de desconto ou em 2 vezes sem juros, sendo a 1ª no ato!' Qual é a taxa real de juros embutida nessa oferta? No ENEM, a Matemática Financeira não testa decoreba bancária: ela testa se você enxerga qual capital foi de fato emprestado.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Regime de Capitalização Simples (Crescimento Linear)",
+        "latex": "J = C \\cdot i \\cdot t \\qquad \\text{e} \\qquad M = C + J = C \\cdot (1 + i \\cdot t)",
+        "variables": [
+          { "symbol": "C", "meaning": "Capital inicial efetivamente aplicado ou emprestado (Principal)", "unitSI": "unidade monetária (R\\$)" },
+          { "symbol": "i", "meaning": "Taxa unitária de juros por período (ex.: 2% a.m. = 0,02/mês)", "unitSI": "1 / unidade de tempo" },
+          { "symbol": "t", "meaning": "Prazo da operação na MESMA unidade temporal da taxa i", "unitSI": "unidade de tempo" },
+          { "symbol": "J, M", "meaning": "Juros acumulados no período e Montante final (Capital + Juros)", "unitSI": "unidade monetária (R\\$)" }
+        ],
+        "proportionality": "Nos juros simples, a taxa incide **sempre sobre o capital inicial $C$**: a cada período adiciona-se uma quantia fixa $C \\cdot i$ (progressão linear). No mês comercial, adotam-se $1\\text{ ano} = 12\\text{ meses}$ e $1\\text{ mês} = 30\\text{ dias}$, com taxas proporcionais ($18\\%\\text{ a.a.} \\iff 1{,}5\\%\\text{ a.m.}$).",
+        "conditions": "Taxa $i$ e tempo $t$ precisam estar obrigatoriamente na mesma unidade temporal antes de multiplicar."
+      },
+      {
+        "type": "concept",
+        "title": "Boletos em atraso e desconto comercial simples ('por fora')",
+        "intuition": "Em faturas do cotidiano (água, luz, condomínio), o atraso combina uma **multa única** (independente do número de dias atrasados) com **juros de mora diários** proporcionais aos dias corridos de atraso.",
+        "formalDefinition": "• **Boleto vencido:** $V_{\\text{pago}} = V_0 \\cdot (1 + m_{\\text{multa}} + i_{\\text{dia}} \\cdot d)$, em que $d$ é o número de dias de atraso.\n• **Antecipação de título de valor nominal $N$:** no desconto comercial simples de taxa $d$ por $t$ períodos, o banco retém $D = N \\cdot d \\cdot t$ e entrega hoje o valor líquido $V_L = N(1 - d \\cdot t)$. A taxa efetiva de juros simples da operação deve ser medida sobre o capital líquido $V_L$ recebido hoje ($D = V_L \\cdot i_{\\text{ef}} \\cdot t$)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Um produto tem preço à vista V_vista e também é oferecido em 2 parcelas P, sendo a 1ª paga NO ATO da compra e a 2ª após 30 dias. Como achar a taxa mensal efetiva embutida?",
+        "rule": "1. O verdadeiro preço hoje é o **valor à vista** $V_{\\text{vista}}$.\n2. Quem paga $P$ no ato só está tomando emprestado por $30$ dias o **saldo devedor** $C_{\\text{fin}} = V_{\\text{vista}} - P$!\n3. Os juros pagos após $30$ dias são $J = P - C_{\\text{fin}}$, e a taxa efetiva mensal é $i = \\frac{P - C_{\\text{fin}}}{C_{\\text{fin}}}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t04-l04-ex01",
+      "title": "Compatibilização de taxa anual com prazo em meses",
+      "statement": "Um capital de R\\$ 15 000,00 foi investido sob regime de juros simples à taxa nominal de 18% ao ano durante 8 meses. Determine os juros rendidos e o montante acumulado ao final da aplicação.",
+      "extractedData": [
+        "Capital inicial: $C = \\text{R\\$ } 15\\,000{,}00$",
+        "Taxa: $18\\%\\text{ ao ano}$ · Prazo: $t = 8\\text{ meses}$"
+      ],
+      "strategy": "Converter a taxa anual para taxa mensal proporcional ($\\div 12$) e aplicar $J = C \\cdot i \\cdot t$ e $M = C + J$.",
+      "steps": [
+        {
+          "reasoning": "Convertemos 18% ao ano para taxa mensal simples:",
+          "expression": "$i = \\frac{18\\%}{12} = 1{,}5\\%\\text{ ao mês} = 0{,}015\\text{ a.m.}$"
+        },
+        {
+          "reasoning": "Calculamos os juros em 8 meses e somamos ao capital:",
+          "expression": "$J = 15\\,000 \\times 0{,}015 \\times 8 = 15\\,000 \\times 0{,}12 = \\text{R\\$ } 1\\,800{,}00 \\implies M = \\text{R\\$ } 16\\,800{,}00$"
+        }
+      ],
+      "sanityCheck": "$8\\text{ meses}$ são $\\frac{2}{3}$ de um ano; $\\frac{2}{3}$ de $18\\%$ dão $12\\%$; e $12\\%$ de $15\\,000$ valem $1\\,800{,}00$.",
+      "conclusion": "Os juros foram de R\\$ 1 800,00 e o montante final foi de R\\$ 16 800,00."
+    },
+    {
+      "id": "mat-n1-t04-l04-ex02",
+      "title": "A armadilha da compra à vista vs. '2 vezes com entrada no ato'",
+      "statement": "Uma lavadora é anunciada por R\\$ 2 000,00 em duas parcelas iguais de R\\$ 1 000,00 (a primeira no ato da compra e a segunda 30 dias depois) ou por R\\$ 1 800,00 para pagamento integral à vista. Qual é a taxa mensal efetiva de juros cobrada no parcelamento?",
+      "extractedData": [
+        "Preço real da mercadoria hoje (à vista): $V_{\\text{vista}} = \\text{R\\$ } 1\\,800{,}00$",
+        "Fluxo parcelado: entrada $P_1 = \\text{R\\$ } 1\\,000{,}00$ hoje + parcela $P_2 = \\text{R\\$ } 1\\,000{,}00$ em $30$ dias"
+      ],
+      "strategy": "Deduzir a entrada do preço à vista para descobrir o capital realmente financiado por $30$ dias e comparar com a 2ª parcela.",
+      "steps": [
+        {
+          "reasoning": "Determinamos o saldo devedor efetivamente financiado no ato da compra:",
+          "expression": "$C_{\\text{fin}} = 1\\,800{,}00 - 1\\,000{,}00 = \\text{R\\$ } 800{,}00$"
+        },
+        {
+          "reasoning": "Calculamos os juros embutidos na parcela de R\\$ 1 000,00 paga 30 dias depois e a taxa mensal:",
+          "expression": "$J = 1\\,000{,}00 - 800{,}00 = \\text{R\\$ } 200{,}00 \\implies i = \\frac{200}{800} = \\frac{1}{4} = 25\\%\\text{ ao mês}$"
+        }
+      ],
+      "sanityCheck": "Se o comprador tivesse R\\$ 800,00 emprestados a $25\\%$ ao mês, após $30$ dias pagaria $800 \\times 1{,}25 = \\text{R\\$ } 1\\,000{,}00$ — reproduzindo exatamente o fluxo da loja.",
+      "conclusion": "A taxa mensal efetiva embutida no parcelamento é de 25% ao mês."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t04-l04-tr01",
+      "title": "Calcular os juros sobre o valor total à vista quando há entrada no ato",
+      "mistake": "No Exemplo 2, dividir os R\\$ 200,00 de acréscimo por R\\$ 1 800,00 ($11{,}1\\%$) ou por R\\$ 2 000,00 ($10\\%$), esquecendo que R\\$ 1 000,00 já foram pagos à vista na entrada.",
+      "fix": "Dinheiro pago no ato **não foi financiado**! Sempre subtraia a entrada do preço à vista ($C_{\\text{fin}} = V_{\\text{vista}} - \\text{Entrada}$) antes de calcular a taxa."
+    },
+    {
+      "id": "mat-n1-t04-l04-tr02",
+      "title": "Confundir 'triplicar o capital' (M = 3C) com J = 3C",
+      "mistake": "Ao buscar o tempo para um capital triplicar a juros simples, impor $J = 3C$ em vez de $M = 3C$.",
+      "fix": "Como $M = C + J$, para o montante **dobrar** ($M = 2C$) os juros são $J = C$; para **triplicar** ($M = 3C$), os juros são $J = 2C$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t04-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Um empréstimo emergencial de R\\$ 6 000,00 contratado sob regime de juros simples foi integralmente liquidado após $5\\text{ meses}$ pelo montante de R\\$ 6 750,00. A taxa mensal de juros simples dessa operação foi de:",
+      "options": {
+        "A": "$1{,}5\\%$",
+        "B": "$2{,}0\\%$",
+        "C": "$2{,}5\\%$",
+        "D": "$12{,}5\\%$",
+        "E": "$2{,}2\\%$"
+      },
+      "answer": "C",
+      "resolution": "Os juros totais pagos foram $J = 6\\,750 - 6\\,000 = \\text{R\\$ } 750{,}00$. Aplicando $J = C \\cdot i \\cdot t$: $750 = 6\\,000 \\cdot i \\cdot 5 \\implies 30\\,000 i = 750 \\implies i = \\frac{750}{30\\,000} = 0{,}025 = 2{,}5\\%$ ao mês (alternativa C; o distrator D é a taxa dos 5 meses somados)."
+    },
+    {
+      "id": "mat-n1-t04-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Em quantos meses um capital investido sob regime de juros simples à taxa constante de $2\\%$ ao mês atingirá um montante igual ao triplo do capital inicial?",
+      "options": {
+        "A": "$50$ meses.",
+        "B": "$75$ meses.",
+        "C": "$150$ meses.",
+        "D": "$120$ meses.",
+        "E": "$100$ meses."
+      },
+      "answer": "E",
+      "resolution": "Para que o montante seja $M = 3C$, os juros acumulados devem ser $J = M - C = 2C$. Assim, $2C = C \\cdot 0{,}02 \\cdot t \\implies t = \\frac{2}{0{,}02} = 100$ meses (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t04-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Uma aplicação de R\\$ 8 400,00 em regime de juros simples à taxa de $15\\%$ ao ano rende, ao final de $10\\text{ meses}$, juros totais iguais a:",
+      "options": {
+        "A": "R\\$ 1 260,00",
+        "B": "R\\$ 1 008,00",
+        "C": "R\\$ 1 120,00",
+        "D": "R\\$ 1 050,00",
+        "E": "R\\$ 980,00"
+      },
+      "answer": "D",
+      "resolution": "Convertendo a taxa anual para o período de $10\\text{ meses}$: $i \\cdot t = 15\\% \\times \\frac{10}{12} = 15\\% \\times \\frac{5}{6} = 12{,}5\\% = \\frac{1}{8}$. Multiplicando pelo capital: $J = \\frac{1}{8} \\times 8\\,400 = \\text{R\\$ } 1\\,050{,}00$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t04-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Uma fatura condominial no valor de R\\$ 900,00 estipula, em caso de pagamento após o vencimento, multa fixa de $2\\%$ mais juros simples de mora de $0{,}1\\%$ por dia de atraso, ambos calculados sobre o valor original da fatura. Quitada com $15$ dias de atraso, o valor total pago será:",
+      "options": {
+        "A": "R\\$ 918,00",
+        "B": "R\\$ 913,50",
+        "C": "R\\$ 927,00",
+        "D": "R\\$ 935,00",
+        "E": "R\\$ 931,50"
+      },
+      "answer": "E",
+      "resolution": "Sobre os R\\$ 900,00 originais incidem $2\\%$ de multa ($\\text{R\\$ } 18{,}00$) e $15 \\times 0{,}1\\% = 1{,}5\\%$ de mora ($\\text{R\\$ } 13{,}50$). Somando ao principal: $900{,}00 + 18{,}00 + 13{,}50 = \\text{R\\$ } 931{,}50$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t04-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma linha de crédito de fomento agrícola concede financiamentos de custeio sob regime de juros simples à taxa de $9\\%$ ao ano, com quitação em parcela única ao final da colheita. Um pequeno produtor contratou R\\$ 40 000,00 nessa modalidade com prazo de $8\\text{ meses}$.",
+      "command": "O valor total do montante que esse produtor deverá desembolsar para quitar o financiamento ao final dos $8\\text{ meses}$ é de:",
+      "options": {
+        "A": "R\\$ 42 400,00",
+        "B": "R\\$ 43 600,00",
+        "C": "R\\$ 42 880,00",
+        "D": "R\\$ 41 800,00",
+        "E": "R\\$ 44 800,00"
+      },
+      "answer": "A",
+      "resolution": "A taxa proporcional aos $8\\text{ meses}$ é $9\\% \\times \\frac{8}{12} = 9\\% \\times \\frac{2}{3} = 6\\%$. Assim, os juros somam $0{,}06 \\times 40\\,000 = \\text{R\\$ } 2\\,400{,}00$, elevando o montante de quitação para $40\\,000 + 2\\,400 = \\text{R\\$ } 42\\,400{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t04-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma consumidora possui exatamente R\\$ 3 000,00 aplicados em uma conta remunerada que rende $1\\%$ líquido ao mês e decide comprar uma bicicleta elétrica cujo preço de tabela é R\\$ 3 000,00. A loja oferece duas modalidades:\n• Modalidade I: pagamento à vista hoje com $4\\%$ de desconto sobre o preço de tabela (mantendo a sobra do dinheiro na conta remunerada pelos $30$ dias seguintes);\n• Modalidade II: pagamento único de R\\$ 3 000,00 daqui a $30$ dias, sem desconto (mantendo todo o dinheiro aplicado durante esses $30$ dias antes de sacar para pagar a loja).",
+      "command": "Comparando o saldo restante na conta remunerada da consumidora exatamente ao final dos $30$ dias (com a bicicleta já quitada), a Modalidade I supera a Modalidade II em:",
+      "options": {
+        "A": "R\\$ 90,00",
+        "B": "R\\$ 91,20",
+        "C": "R\\$ 120,00",
+        "D": "R\\$ 121,20",
+        "E": "R\\$ 88,80"
+      },
+      "answer": "B",
+      "resolution": "Na Modalidade I, a consumidora paga hoje $3\\,000 \\times 0{,}96 = \\text{R\\$ } 2\\,880{,}00$, mantendo $\\text{R\\$ } 120{,}00$ aplicados a $1\\%$, o que gera saldo final de $120 \\times 1{,}01 = \\text{R\\$ } 121{,}20$ após $30$ dias. Na Modalidade II, os R\\$ 3 000,00 viram $3\\,000 \\times 1{,}01 = \\text{R\\$ } 3\\,030{,}00$ em $30$ dias; pagando os R\\$ 3 000,00 à loja, restam $\\text{R\\$ } 30{,}00$. A vantagem líquida da Modalidade I é $121{,}20 - 30{,}00 = \\text{R\\$ } 91{,}20$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t04-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um aparelho de ar-condicionado é anunciado por R\\$ 1 500,00 para pagamento em duas parcelas iguais de R\\$ 750,00, sendo a primeira paga no ato da compra e a segunda $30$ dias após. Caso o cliente opte por pagar todo o aparelho no ato da compra, a loja concede $10\\%$ de desconto sobre os R\\$ 1 500,00, fechando a venda por R\\$ 1 350,00.",
+      "command": "A taxa mensal efetiva de juros cobrada pela loja do cliente que escolhe pagar em duas parcelas é de:",
+      "options": {
+        "A": "$10{,}0\\%$",
+        "B": "$11{,}1\\%$",
+        "C": "$25{,}0\\%$",
+        "D": "$20{,}0\\%$",
+        "E": "$15{,}0\\%$"
+      },
+      "answer": "C",
+      "resolution": "O valor real do produto hoje é R\\$ 1 350,00. Ao desembolsar R\\$ 750,00 de entrada no ato, o cliente deixa de pagar hoje apenas $C_{\\text{fin}} = 1\\,350 - 750 = \\text{R\\$ } 600{,}00$. Passados $30$ dias, quita esse saldo pagando R\\$ 750,00, o que embute juros de $750 - 600 = \\text{R\\$ } 150{,}00$ sobre R\\$ 600,00. Logo, a taxa mensal efetiva é $\\frac{150}{600} = \\frac{1}{4} = 25{,}0\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t04-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um poupador repartiu seu capital total de R\\$ 20 000,00 em duas aplicações de juros simples pelo prazo fixo de $12\\text{ meses}$: R\\$ 12 000,00 foram destinados a um título público pré-fixado que rende $10\\%$ nesse período, e os R\\$ 8 000,00 restantes foram alocados em uma debênture corporativa.",
+      "command": "Para que o rendimento somado das duas aplicações alcance exatamente $12\\%$ sobre o capital total de R\\$ 20 000,00 ao término dos $12\\text{ meses}$, a taxa de rendimento da debênture nesse período deve ser de:",
+      "options": {
+        "A": "$13\\%$",
+        "B": "$14\\%$",
+        "C": "$16\\%$",
+        "D": "$15\\%$",
+        "E": "$18\\%$"
+      },
+      "answer": "D",
+      "resolution": "A meta global de rendimento é $12\\%$ de R\\$ 20 000,00 $= \\text{R\\$ } 2\\,400{,}00$. Como o título público já entrega $10\\%$ de R\\$ 12 000,00 $= \\text{R\\$ } 1\\,200{,}00$, a debênture precisa render os R\\$ 1 200,00 faltantes sobre o aporte de R\\$ 8 000,00. Assim, sua taxa no período deve ser $\\frac{1\\,200}{8\\,000} = \\frac{3}{20} = 15\\%$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t04-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma confecção detém uma duplicata de venda a prazo com valor nominal de face de R\\$ 10 000,00 e vencimento para daqui a $4\\text{ meses}$. Precisando de capital de giro imediato, a empresa desconta hoje esse título em uma instituição financeira que pratica desconto comercial simples ('por fora') de $5\\%$ ao mês calculado diretamente sobre o valor nominal de face.",
+      "command": "Tomando como referência o capital líquido efetivamente recebido hoje pela confecção, a taxa mensal efetiva de juros simples correspondente a essa operação de $4\\text{ meses}$ é igual a:",
+      "options": {
+        "A": "$5{,}00\\%$",
+        "B": "$5{,}50\\%$",
+        "C": "$6{,}00\\%$",
+        "D": "$6{,}50\\%$",
+        "E": "$6{,}25\\%$"
+      },
+      "answer": "E",
+      "resolution": "O desconto comercial retido pelo banco em $4\\text{ meses}$ é $D = 10\\,000 \\times 0{,}05 \\times 4 = \\text{R\\$ } 2\\,000{,}00$, de modo que a confecção recebe hoje o capital líquido $C_L = 10\\,000 - 2\\,000 = \\text{R\\$ } 8\\,000{,}00$ e quitará R\\$ 10 000,00 em $4\\text{ meses}$. Medindo os R\\$ 2 000,00 de encargos sobre os R\\$ 8 000,00 efetivamente adiantados: $2\\,000 = 8\\,000 \\cdot i_{\\text{ef}} \\cdot 4 \\implies i_{\\text{ef}} = \\frac{2\\,000}{32\\,000} = \\frac{1}{16} = 0{,}0625 = 6{,}25\\%$ ao mês (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t04-l04-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas de Juros ($J$) e Montante ($M$) no regime de juros simples?",
+      "back": "$J = C \\cdot i \\cdot t$ e $M = C(1 + i \\cdot t)$, com taxa $i$ e tempo $t$ obrigatoriamente na **mesma unidade temporal**."
+    },
+    {
+      "id": "mat-n1-t04-l04-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: um item custa $V_{\\text{vista}}$ à vista ou $2$ parcelas de $P$ (1ª no ato e 2ª em $30$ dias). Qual capital foi financiado?",
+      "back": "Apenas $C_{\\text{fin}} = V_{\\text{vista}} - P$! A taxa mensal efetiva embutida é $i = \\frac{P - C_{\\text{fin}}}{C_{\\text{fin}}}$."
+    },
+    {
+      "id": "mat-n1-t04-l04-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: para um capital $C$ **triplicar** de valor ($M = 3C$), qual é o valor dos juros $J$ acumulados?",
+      "back": "$J = M - C = 2C$ ($200\\%$ do capital inicial, e não $3C$!)."
+    },
+    {
+      "id": "mat-n1-t04-l04-c04",
+      "kind": "formula",
+      "front": "Como calcular o valor pago em um boleto $V_0$ com multa fixa $m$ e juros simples de mora diária $i_d$ após $d$ dias?",
+      "back": "$V_{\\text{pago}} = V_0 \\cdot (1 + m + i_d \\cdot d)$ (a multa incide uma única vez; apenas a mora multiplica pelos dias $d$)."
+    },
+    {
+      "id": "mat-n1-t04-l04-c05",
+      "kind": "relacao",
+      "front": "Como converter uma taxa de juros simples anual para mensal (e mensal para diária no mês comercial)?",
+      "back": "No regime simples as taxas são proporcionais: $i_{\\text{mês}} = \\frac{i_{\\text{ano}}}{12}$ e $i_{\\text{dia}} = \\frac{i_{\\text{mês}}}{30}$."
+    },
+    {
+      "id": "mat-n1-t04-l04-c06",
+      "kind": "definicao",
+      "front": "No desconto comercial simples ('por fora') de uma duplicata $N$ ($V_L = N(1 - d \\cdot t)$), por que a taxa efetiva de juros é maior que $d$?",
+      "back": "Porque o desconto $D = N \\cdot d \\cdot t$ é cobrado sobre o valor futuro $N$, mas o cliente só recebe hoje o capital menor $V_L = N - D$."
+    }
+  ]
+}

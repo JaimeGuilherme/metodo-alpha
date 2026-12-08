@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t06-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Equação do 2º grau: incompletas, Bhaskara e Soma/Produto",
+  "subtitle": "Resolução rápida de equações incompletas, discriminante Δ, relações de Girard e descarte físico de raízes",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Resolver equações incompletas do 2º grau ($b = 0$ ou $c = 0$) por fatoração direta, sem gastar tempo com Bhaskara.",
+    "Aplicar a fórmula resolutiva e interpretar o discriminante $\\Delta = b^2 - 4ac$ quanto ao número de raízes reais.",
+    "Usar Soma e Produto ($S = -b/a$, $P = c/a$) e descartar raízes fisicamente inválidas em problemas de área, tempo e preço."
+  ],
+  "prerequisites": ["mat-n1-t05-l05"],
+  "theory": {
+    "hook": "Toda vez que uma área retangular cresce em duas dimensões ao mesmo tempo — ou quando o preço sobe enquanto a quantidade vendida cai — nasce uma equação do 2º grau. Saber escolher entre fatoração imediata, Soma/Produto e Bhaskara economiza minutos preciosos na prova.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Fórmula Resolutiva, Discriminante e Relações de Girard",
+        "latex": "a x^2 + b x + c = 0 \\;(a \\neq 0) \\implies x = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}, \\quad \\Delta = b^2 - 4ac",
+        "variables": [
+          { "symbol": "a, b, c", "meaning": "Coeficientes reais com a ≠ 0 (organize sempre para o segundo membro ser 0)", "unitSI": "conforme o modelo" },
+          { "symbol": "\\Delta", "meaning": "Discriminante: Δ > 0 dá 2 raízes reais distintas; Δ = 0 dá 1 raiz dupla; Δ < 0 não tem raiz real", "unitSI": "adimensional" },
+          { "symbol": "S, P", "meaning": "Soma S = x₁ + x₂ = −b/a e Produto P = x₁ · x₂ = c/a das raízes", "unitSI": "conforme x" }
+        ],
+        "proportionality": "Quando $a = 1$, a equação $x^2 - Sx + P = 0$ permite achar duas raízes inteiras de cabeça procurando dois números cuja soma é $-b$ e cujo produto é $c$.",
+        "conditions": "Antes de ler $a$, $b$ e $c$, reduza todos os termos ao mesmo membro igualado a zero e, sempre que possível, divida toda a equação pelo MDC dos coeficientes para trabalhar com números menores."
+      },
+      {
+        "type": "mechanism",
+        "title": "Atalhos Obrigatórios nas Equações Incompletas",
+        "steps": [
+          "Se $c = 0$ ($ax^2 + bx = 0$): **coloque $x$ em evidência**, $x(ax + b) = 0$. Um produto só é zero quando um dos fatores é zero: $x_1 = 0$ e $x_2 = -b/a$.",
+          "Se $b = 0$ ($ax^2 + c = 0$): isole $x^2 = -c/a$ e extraia as duas raízes simétricas $x = \\pm\\sqrt{-c/a}$ (se $-c/a \\ge 0$).",
+          "Em contextos físicos (comprimento, tempo positivo, número de itens), **verifique o domínio do problema** e descarte raízes negativas ou incompatíveis com o enunciado."
+        ],
+        "summary": "Usar Bhaskara em $5t^2 = 45$ ou $x^2 - 7x = 0$ desperdiça tempo; fatoração e isolamento direto resolvem ambas em duas linhas."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Resolver equações do tipo x² = 5x em que a incógnita aparece nos dois membros.",
+        "rule": "**Jamais divida ambos os membros por $x$**, pois isso apaga a raiz $x = 0$! Passe tudo para um lado e fatore: $x^2 - 5x = 0 \\implies x(x - 5) = 0 \\implies x = 0$ ou $x = 5$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t06-l01-ex01",
+      "title": "Simplificação de coeficientes e Soma/Produto mental",
+      "statement": "Resolva em ℝ a equação 3x² − 27x + 54 = 0 e verifique suas raízes.",
+      "extractedData": [
+        "Equação: $3x^2 - 27x + 54 = 0$ (todos os coeficientes são múltiplos de $3$)"
+      ],
+      "strategy": "Dividir ambos os membros por $3$ para obter $a = 1$ e aplicar Soma e Produto ($S = -b$, $P = c$).",
+      "steps": [
+        {
+          "reasoning": "Dividimos toda a equação por $3$:",
+          "expression": "$x^2 - 9x + 18 = 0$"
+        },
+        {
+          "reasoning": "Procuramos dois inteiros cuja soma é $S = 9$ e cujo produto é $P = 18$:",
+          "expression": "$3 + 6 = 9 \\quad \\text{e} \\quad 3 \\times 6 = 18 \\implies x_1 = 3,\\; x_2 = 6$"
+        }
+      ],
+      "sanityCheck": "Para $x = 3$: $3(9) - 27(3) + 54 = 27 - 81 + 54 = 0$. Para $x = 6$: $3(36) - 27(6) + 54 = 108 - 162 + 54 = 0$.",
+      "conclusion": "O conjunto solução é S = {3, 6}."
+    },
+    {
+      "id": "mat-n1-t06-l01-ex02",
+      "title": "Área retangular com recuo e descarte de raiz negativa",
+      "statement": "Um cartaz retangular de 20 cm por 14 cm será colado no centro de uma folha maior, deixando uma margem branca uniforme de largura x cm em torno de seus quatro lados. Sabendo que a área total da folha (cartaz + margem) mede 432 cm², determine a largura x da margem.",
+      "extractedData": [
+        "Dimensões da folha externa: $(20 + 2x)\\text{ cm}$ e $(14 + 2x)\\text{ cm}$",
+        "Área total: $(20 + 2x)(14 + 2x) = 432$, com $x > 0$"
+      ],
+      "strategy": "Expandir o produto, reduzir a equação dividindo pelo fator comum $4$, resolver e descartar a raiz negativa.",
+      "steps": [
+        {
+          "reasoning": "Expandimos o produto e levamos $432$ para o primeiro membro:",
+          "expression": "$280 + 68x + 4x^2 = 432 \\implies 4x^2 + 68x - 152 = 0 \\xrightarrow{\\div 4} x^2 + 17x - 38 = 0$"
+        },
+        {
+          "reasoning": "Por Soma e Produto ($S = -17$, $P = -38$): os números são $-19$ e $+2$:",
+          "expression": "$(x + 19)(x - 2) = 0 \\implies x_1 = -19\\;(\\text{inválida}) \\quad \\text{ou} \\quad x_2 = 2\\text{ cm}$"
+        }
+      ],
+      "sanityCheck": "Com $x = 2\\text{ cm}$, a folha mede $24\\text{ cm} \\times 18\\text{ cm} = 432\\text{ cm}^2$. Exato!",
+      "conclusion": "A margem uniforme tem largura de 2 cm."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t06-l01-tr01",
+      "title": "Dividir ambos os lados por x em x² = kx e perder a raiz x = 0",
+      "mistake": "Simplificar $2x^2 = 10x$ dividindo por $x$ e concluir que a única solução é $x = 5$, perdendo $x = 0$.",
+      "fix": "Em equações polinomiais, nunca corte uma variável que pode valer zero: transfira para o mesmo membro e fatore $2x(x - 5) = 0$."
+    },
+    {
+      "id": "mat-n1-t06-l01-tr02",
+      "title": "Errar o sinal de −4ac quando c é negativo",
+      "mistake": "Calcular $\\Delta$ de $2x^2 - 5x - 3 = 0$ como $25 - 24 = 1$, esquecendo que $(-4)(2)(-3) = +24$ (logo $\\Delta = 25 + 24 = 49$).",
+      "fix": "Sempre que $a$ e $c$ tiverem sinais opostos, o termo $-4ac$ é **positivo** — garantindo $\\Delta > 0$ e duas raízes reais distintas."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t06-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A soma de todas as raízes reais da equação incompleta $2x^2 - 10x = 0$ é igual a:",
+      "options": {
+        "A": "$5$",
+        "B": "$10$",
+        "C": "$0$",
+        "D": "$-5$",
+        "E": "$2$"
+      },
+      "answer": "A",
+      "resolution": "Colocando $2x$ em evidência: $2x(x - 5) = 0 \\implies x_1 = 0$ ou $x_2 = 5$. A soma das raízes é $0 + 5 = 5$ (confirmável também por $S = -b/a = 10/2 = 5$, alternativa A)."
+    },
+    {
+      "id": "mat-n1-t06-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para que a equação do 2º grau $x^2 - 6x + k = 0$ admita exatamente **duas raízes reais e iguais** (raiz dupla), o parâmetro real $k$ deve valer:",
+      "options": {
+        "A": "$9$",
+        "B": "$6$",
+        "C": "$36$",
+        "D": "$-9$",
+        "E": "$3$"
+      },
+      "answer": "A",
+      "resolution": "Duas raízes reais e iguais ocorrem quando $\\Delta = 0$: $(-6)^2 - 4(1)(k) = 0 \\implies 36 - 4k = 0 \\implies k = 9$ (formando $(x - 3)^2 = 0$, alternativa A)."
+    },
+    {
+      "id": "mat-n1-t06-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A diferença positiva entre a maior e a menor raiz real da equação $x^2 - 11x + 28 = 0$ é:",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$7$",
+        "E": "$11$"
+      },
+      "answer": "B",
+      "resolution": "Por Soma e Produto, buscamos dois números com soma $S = 11$ e produto $P = 28$: são $4$ e $7$. A diferença positiva entre eles é $7 - 4 = 3$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t06-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Resolvendo no conjunto dos números reais a equação $2x^2 - 5x - 3 = 0$, encontra-se como **maior raiz** o valor:",
+      "options": {
+        "A": "$-\\frac{1}{2}$",
+        "B": "$\\frac{3}{2}$",
+        "C": "$3$",
+        "D": "$6$",
+        "E": "$2$"
+      },
+      "answer": "C",
+      "resolution": "Calculando o discriminante: $\\Delta = (-5)^2 - 4(2)(-3) = 25 + 24 = 49$. Pela fórmula resolutiva: $x = \\frac{5 \\pm 7}{4}$, fornecendo $x_1 = \\frac{12}{4} = 3$ e $x_2 = -\\frac{2}{4} = -\\frac{1}{2}$. A maior raiz é $3$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t06-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um conjunto de módulos fotovoltaicos ocupa um retângulo de $12\\text{ m}$ de comprimento por $8\\text{ m}$ de largura no telhado de um galpão. Por norma de segurança contra incêndio, será reservada uma faixa de circulação de largura uniforme $x$ metros contornando os quatro lados desse retângulo, de modo que a área total do conjunto (módulos mais faixa) alcance exatamente $165\\text{ m}^2$.",
+      "command": "Qual deve ser a largura $x$, em metros, dessa faixa de circulação?",
+      "options": {
+        "A": "$1{,}0$",
+        "B": "$2{,}0$",
+        "C": "$2{,}5$",
+        "D": "$1{,}5$",
+        "E": "$3{,}0$"
+      },
+      "answer": "D",
+      "resolution": "As dimensões externas são $(12 + 2x)$ e $(8 + 2x)$. Logo, $(12 + 2x)(8 + 2x) = 165 \\implies 4x^2 + 40x + 96 = 165 \\implies 4x^2 + 40x - 69 = 0$. Com $\\Delta = 1\\,600 - 4(4)(-69) = 2\\,704 = 52^2$, obtemos $x = \\frac{-40 + 52}{8} = 1{,}5\\text{ m}$ (descartando a raiz negativa $-11{,}5$, alternativa D)."
+    },
+    {
+      "id": "mat-n1-t06-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um ensaio de queda controlada de um protótipo de drone agrícola, a altura $h(t)$ do equipamento em relação ao colchão de amortecimento no solo (em metros) após $t$ segundos do desligamento dos rotores ($t \\ge 0$) é modelada por $h(t) = 45 - 5t^2$.",
+      "command": "Quantos segundos após o desligamento dos rotores o protótipo atinge o colchão no solo ($h = 0$)?",
+      "options": {
+        "A": "$9$",
+        "B": "$4{,}5$",
+        "C": "$5$",
+        "D": "$6$",
+        "E": "$3$"
+      },
+      "answer": "E",
+      "resolution": "Impondo $h(t) = 0$: $45 - 5t^2 = 0 \\implies 5t^2 = 45 \\implies t^2 = 9 \\implies t = \\pm 3$. Como o tempo decorrido é não negativo ($t \\ge 0$), descartamos $-3$ e concluímos $t = 3\\text{ s}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t06-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um centro cultural cobra R\\$ 40,00 pelo ingresso de suas apresentações e registra média de $200$ pagantes por sessão. Uma pesquisa de demanda estimou que, para cada acréscimo de R\\$ 5,00 no valor do ingresso ($x$ acréscimos), o público diminui em $10$ pagantes. A direção quer definir um novo preço de ingresso que gere arrecadação exata de R\\$ 9 600,00 por sessão, optando pelo **menor preço possível** dentre os que atingem essa meta.",
+      "command": "Qual deve ser o preço do ingresso escolhido pela direção?",
+      "options": {
+        "A": "R\\$ 60,00",
+        "B": "R\\$ 80,00",
+        "C": "R\\$ 55,00",
+        "D": "R\\$ 70,00",
+        "E": "R\\$ 44,00"
+      },
+      "answer": "A",
+      "resolution": "A arrecadação para $x$ acréscimos é $(40 + 5x)(200 - 10x) = 9\\,600 \\implies 8\\,000 + 600x - 50x^2 = 9\\,600 \\implies 50x^2 - 600x + 1\\,600 = 0 \\xrightarrow{\\div 50} x^2 - 12x + 32 = 0$. Por Soma e Produto, $x = 4$ ou $x = 8$. Para o menor preço, escolhemos $x = 4$: $40 + 5(4) = \\text{R\\$ } 60{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t06-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um viveiro de mudas nativas tem formato retangular com área interna de $180\\text{ m}^2$, e seu comprimento excede sua largura em $3\\text{ m}$. A equipe de manutenção precisa instalar uma tela de proteção contornando todo o perímetro do viveiro.",
+      "command": "Qual é o comprimento total de tela, em metros, necessário para cercar o perímetro do viveiro?",
+      "options": {
+        "A": "$27$",
+        "B": "$54$",
+        "C": "$48$",
+        "D": "$60$",
+        "E": "$15$"
+      },
+      "answer": "B",
+      "resolution": "Sendo $x$ a largura e $(x + 3)$ o comprimento: $x(x + 3) = 180 \\implies x^2 + 3x - 180 = 0$. Fatorando por Soma ($-3$) e Produto ($-180$): $(x + 15)(x - 12) = 0 \\implies x = 12\\text{ m}$ (e comprimento $15\\text{ m}$). O perímetro vale $2(12 + 15) = 54\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t06-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um grupo inicial de $n$ pesquisadores planejou dividir igualmente entre si o custo de R\\$ 1 200,00 pela compra de um lote de reagentes. Antes do pagamento, $2$ novos pesquisadores aderiram ao rateio, o que reduziu em R\\$ 30,00 a cota paga por cada participante em relação ao valor originalmente previsto.",
+      "command": "Quantos pesquisadores compunham o grupo **inicialmente**?",
+      "options": {
+        "A": "$6$",
+        "B": "$10$",
+        "C": "$8$",
+        "D": "$12$",
+        "E": "$15$"
+      },
+      "answer": "C",
+      "resolution": "A diferença entre a cota inicial e a nova cota é R\\$ 30,00: $\\frac{1\\,200}{n} - \\frac{1\\,200}{n + 2} = 30 \\xrightarrow{\\div 30} \\frac{40}{n} - \\frac{40}{n + 2} = 1$. Multiplicando por $n(n + 2)$: $40(n + 2) - 40n = n^2 + 2n \\implies n^2 + 2n - 80 = 0 \\implies (n + 10)(n - 8) = 0$. Como $n > 0$, o grupo inicial tinha $n = 8$ pesquisadores (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t06-l01-c01",
+      "kind": "formula",
+      "front": "Quais são a fórmula de Bhaskara e o discriminante $\\Delta$ de $ax^2 + bx + c = 0$ ($a \\neq 0$)?",
+      "back": "$x = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}$, com $\\Delta = b^2 - 4ac$."
+    },
+    {
+      "id": "mat-n1-t06-l01-c02",
+      "kind": "definicao",
+      "front": "O que o sinal do discriminante $\\Delta$ informa sobre as raízes reais de uma equação do 2º grau?",
+      "back": "$\\Delta > 0$: $2$ raízes reais distintas · $\\Delta = 0$: $1$ raiz real dupla · $\\Delta < 0$: nenhuma raiz real."
+    },
+    {
+      "id": "mat-n1-t06-l01-c03",
+      "kind": "formula",
+      "front": "Quais são as relações de Soma ($S$) e Produto ($P$) das raízes de $ax^2 + bx + c = 0$?",
+      "back": "$S = x_1 + x_2 = -\\frac{b}{a}$ · $P = x_1 \\cdot x_2 = \\frac{c}{a}$."
+    },
+    {
+      "id": "mat-n1-t06-l01-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: por que nunca se deve dividir $ax^2 = bx$ por $x$ ao resolver a equação?",
+      "back": "Porque dividir por $x$ **apaga a raiz $x = 0$**! Fatore sempre: $x(ax - b) = 0 \\implies x = 0$ ou $x = b/a$."
+    },
+    {
+      "id": "mat-n1-t06-l01-c05",
+      "kind": "relacao",
+      "front": "Qual é o atalho para resolver a equação incompleta $ax^2 + c = 0$ (com $b = 0$)?",
+      "back": "Isole $x^2 = -c/a$ e extraia as duas raízes simétricas $x = \\pm\\sqrt{-c/a}$ (sem precisar usar Bhaskara)."
+    },
+    {
+      "id": "mat-n1-t06-l01-c06",
+      "kind": "pegadinha",
+      "front": "Ao resolver uma equação do 2º grau originada de um problema de área, tempo ou preço, o que fazer com as duas raízes obtidas?",
+      "back": "Checar o **domínio físico** do problema (descartar raízes negativas ou que violem a condição do comando)."
+    }
+  ]
+}

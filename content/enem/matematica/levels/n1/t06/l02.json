@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t06-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Plano cartesiano e leitura qualitativa de gráficos",
+  "subtitle": "Coordenadas, quadrantes, simetrias e interpretação física de inclinações, patamares e concavidades",
+  "estimatedMinutes": 30,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Localizar pontos $(x, y)$, identificar quadrantes, pontos sobre os eixos e simetrias no plano cartesiano.",
+    "Traduzir o comportamento qualitativo de curvas por trechos (crescente, decrescente, constante e variação de inclinação).",
+    "Evitar a confusão clássica entre o desenho físico de um objeto ou trajeto e o gráfico de uma grandeza em função do tempo."
+  ],
+  "prerequisites": ["mat-n1-t06-l01"],
+  "theory": {
+    "hook": "Quase toda edição do ENEM traz pelo menos uma questão de gráfico **sem uma única conta**: cinco desenhos de curvas nas alternativas A–E e um fenômeno físico no enunciado (encher um vaso, andar de bicicleta, descarregar uma bateria). Quem lê a inclinação como taxa de variação acerta em 40 segundos.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Plano Cartesiano, Quadrantes e Pontos nos Eixos",
+        "intuition": "Cada par ordenado $(x, y)$ é um endereço único: a primeira coordenada ($x$, abscissa) mede o deslocamento horizontal e a segunda ($y$, ordenada) mede o deslocamento vertical a partir da origem $O(0, 0)$.",
+        "formalDefinition": "Os eixos perpendiculares dividem o plano em quatro quadrantes numerados no sentido anti-horário: **1ºQ** $(+, +)$, **2ºQ** $(-, +)$, **3ºQ** $(-, -)$ e **4ºQ** $(+, -)$. Todo ponto sobre o **eixo $x$** tem ordenada nula $(x, 0)$, e todo ponto sobre o **eixo $y$** tem abscissa nula $(0, y)$."
+      },
+      {
+        "type": "concept",
+        "title": "Leitura Qualitativa por Trechos: Inclinação = Rapidez de Mudança",
+        "intuition": "Leia sempre o gráfico da esquerda para a direita (acompanhando o avanço do eixo horizontal). Subir significa que $y$ aumenta; descer significa que $y$ diminui; trecho horizontal significa que $y$ permanece congelado (taxa zero).",
+        "formalDefinition": "Quanto **mais íngreme** (mais próxima da vertical) for a curva em um trecho, maior é a rapidez com que $y$ varia por unidade de $x$. Em recipientes enchidos a vazão constante, se a seção transversal fica mais estreita, a altura $h(t)$ sobe mais depressa (inclinação maior); se alarga, a altura sobe mais devagar (inclinação menor).",
+        "figure": {
+          "src": "figures/t06-leitura-grafico-trechos.svg",
+          "alt": "Gráfico cartesiano dividido em três trechos sequenciais: subida íngreme crescente, patamar horizontal constante e queda suave decrescente."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Interpretar um patamar horizontal em questões de cinemática ou cotidiano no ENEM.",
+        "rule": "**Leia primeiro o nome do eixo vertical!** Um trecho horizontal em um gráfico de **posição $s(t)$** significa veículo **parado**; já um trecho horizontal em um gráfico de **velocidade $v(t)$** (com $v > 0$) significa veículo **em movimento com velocidade constante**."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t06-l02-ex01",
+      "title": "Deslocamento em malha cartesiana e simetria axial",
+      "statement": "Um robô autônomo parte da posição inicial A(−2, 3) em um galpão mapeado no plano cartesiano. Ele se desloca 5 unidades no sentido positivo do eixo x e, em seguida, 7 unidades no sentido negativo do eixo y, parando no ponto B. Quais são as coordenadas de B, em que quadrante ele se encontra e qual é o simétrico de B em relação ao eixo y?",
+      "extractedData": [
+        "Ponto inicial: $A(-2, 3)$",
+        "Deslocamentos: $\\Delta x = +5$ e $\\Delta y = -7$"
+      ],
+      "strategy": "Somar $\\Delta x$ à abscissa e $\\Delta y$ à ordenada; depois inverter apenas o sinal da abscissa para obter a reflexão pelo eixo $y$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos as coordenadas finais do ponto $B$:",
+          "expression": "$B = (-2 + 5,\\; 3 - 7) = (3, -4) \\implies 4^{\\circ}\\text{ quadrante } (+, -)$"
+        },
+        {
+          "reasoning": "Para refletir $B(3, -4)$ em relação ao eixo vertical $y$, mantemos $y$ e invertemos o sinal de $x$:",
+          "expression": "$B' = (-3, -4) \\implies 3^{\\circ}\\text{ quadrante } (-, -)$"
+        }
+      ],
+      "sanityCheck": "Partindo de $x = -2$ e andando $+5$, cruzamos o eixo $y$ chegando a $+3$; partindo de $y = +3$ e descendo $7$, cruzamos o eixo $x$ chegando a $-4$.",
+      "conclusion": "O ponto B é (3, −4), no 4º quadrante, e seu simétrico em relação ao eixo y é (−3, −4)."
+    },
+    {
+      "id": "mat-n1-t06-l02-ex02",
+      "title": "Enchimento de tanque em dois estágios com vazão constante",
+      "statement": "Um reservatório inicialmente vazio é composto por um cilindro inferior largo acoplado a um cilindro superior de diâmetro menor (mais estreito). Uma torneira de vazão constante enche o reservatório até transbordar. Descreva o formato do gráfico da altura h(t) da coluna de água em função do tempo t.",
+      "extractedData": [
+        "Vazão constante ($\\Delta V / \\Delta t = Q$ constante) · Volume cilíndrico $V = A_{\\text{base}} \\cdot h$",
+        "1º estágio: área de base grande ($A_1$) · 2º estágio: área de base menor ($A_2 < A_1$)"
+      ],
+      "strategy": "Relacionar a taxa de subida da altura $\\frac{\\Delta h}{\\Delta t} = \\frac{Q}{A_{\\text{base}}}$ com a inclinação de cada segmento de reta.",
+      "steps": [
+        {
+          "reasoning": "Enquanto a seção transversal é constante, $\\frac{\\Delta h}{\\Delta t}$ é constante (segmentos de reta, nunca curvas sinuosas):",
+          "expression": "$\\text{Estágio 1: } \\frac{\\Delta h}{\\Delta t} = \\frac{Q}{A_1} \\quad ; \\quad \\text{Estágio 2: } \\frac{\\Delta h}{\\Delta t} = \\frac{Q}{A_2}$"
+        },
+        {
+          "reasoning": "Como $A_2 < A_1$, a taxa de subida no 2º estágio é maior, gerando um segundo segmento de reta mais inclinado:",
+          "expression": "$\\frac{Q}{A_2} > \\frac{Q}{A_1} \\implies \\text{reta suave seguida de reta mais íngreme}$"
+        }
+      ],
+      "sanityCheck": "Se um copo fino recebe a mesma vazão que uma bacia larga, o nível no copo fino sobe muito mais rápido.",
+      "conclusion": "O gráfico consiste em dois segmentos de reta crescentes partindo da origem, sendo o segundo mais inclinado (mais íngreme) que o primeiro."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t06-l02-tr01",
+      "title": "Confundir o formato geométrico do recipiente ou pista com o formato do gráfico",
+      "mistake": "Em questões de nível de água em vasos ou altura de montanha-russa, escolher a curva que 'desenha a silhueta física' do objeto em vez de analisar a taxa de variação.",
+      "fix": "Traduza sempre cada instante pela pergunta: 'neste trecho, a grandeza do eixo vertical está subindo mais rápido, subindo mais devagar, parada ou caindo?'."
+    },
+    {
+      "id": "mat-n1-t06-l02-tr02",
+      "title": "Inverter a ordem de (x, y) ao localizar pontos nos quadrantes",
+      "mistake": "Marcar $(0, 5)$ sobre o eixo horizontal $x$ em vez do eixo vertical $y$, ou confundir a numeração dos quadrantes no sentido horário.",
+      "fix": "Pense sempre: primeiro ando na horizontal ($x$), depois subo ou desço na vertical ($y$). Os quadrantes giram no sentido **anti-horário** a partir do canto superior direito."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t06-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Considere o ponto $P(-4, 7)$ no plano cartesiano. O ponto $P'$, simétrico de $P$ em relação ao **eixo horizontal $x$**, possui coordenadas e quadrante dados, respectivamente, por:",
+      "options": {
+        "A": "$(4, 7)$ — 1º quadrante",
+        "B": "$(4, -7)$ — 4º quadrante",
+        "C": "$(-7, 4)$ — 2º quadrante",
+        "D": "$(-4, -7)$ — 3º quadrante",
+        "E": "$(7, -4)$ — 4º quadrante"
+      },
+      "answer": "D",
+      "resolution": "A simetria em relação ao eixo horizontal $x$ mantém a abscissa ($x = -4$) e inverte o sinal da ordenada ($y = -7$). O ponto $P'(-4, -7)$ tem ambas as coordenadas negativas, pertencendo ao 3º quadrante (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t06-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "No gráfico da **distância percorrida** $d$ (eixo vertical) de um caminhão em função do tempo $t$ (eixo horizontal), um segmento inteiramente horizontal paralelo ao eixo $t$ representa um intervalo no qual o caminhão:",
+      "options": {
+        "A": "desloca-se com velocidade constante diferente de zero.",
+        "B": "acelera uniformemente em linha reta.",
+        "C": "retorna ao ponto de partida.",
+        "D": "permanece parado, sem alterar a distância percorrida.",
+        "E": "sobe um aclive de inclinação constante."
+      },
+      "answer": "D",
+      "resolution": "Quando o eixo vertical representa a distância $d$, um trecho horizontal indica $\\Delta d = 0$ enquanto o tempo avança ($\\Delta t > 0$), logo o caminhão está parado (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t06-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Sabendo que o ponto $Q(2k - 6,\\; k + 4)$ está situado exatamente sobre o **eixo das ordenadas** (eixo $y$), as coordenadas numéricas de $Q$ são:",
+      "options": {
+        "A": "$(-14, 0)$",
+        "B": "$(0, 3)$",
+        "C": "$(3, 0)$",
+        "D": "$(0, -4)$",
+        "E": "$(0, 7)$"
+      },
+      "answer": "E",
+      "resolution": "Todo ponto sobre o eixo das ordenadas tem abscissa igual a zero: $2k - 6 = 0 \\implies k = 3$. Substituindo $k = 3$ na ordenada: $y = 3 + 4 = 7$. Logo, $Q = (0, 7)$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t06-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "O gráfico do percentual de carga de uma bateria (eixo vertical) em função do tempo de recarga (eixo horizontal) apresenta dois trechos lineares crescentes consecutivos: o trecho I (mais íngreme) e o trecho II (menos inclinado). Comparando os dois trechos, conclui-se corretamente que:",
+      "options": {
+        "A": "a velocidade de carregamento (em pontos percentuais por minuto) é maior no trecho I.",
+        "B": "a bateria está descarregando no trecho II.",
+        "C": "a bateria permanece com carga constante durante o trecho II.",
+        "D": "a velocidade de carregamento é maior no trecho II.",
+        "E": "a carga total acumulada no trecho I é necessariamente menor que no trecho II."
+      },
+      "answer": "A",
+      "resolution": "Em um gráfico de carga pelo tempo, a inclinação de cada segmento representa a taxa de carregamento ($\\Delta\\% / \\Delta t$). Como o trecho I é mais íngreme, a bateria carrega mais rapidamente nele (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t06-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um reservatório metálico vertical é formado pela união de dois cilindros coaxiais: a parte inferior tem raio de base igual a $2\\text{ m}$ e a parte superior (gargalo) tem raio de base igual a $1\\text{ m}$. Inicialmente vazio, o reservatório passa a receber água de uma bomba de vazão rigorosamente constante até atingir a borda superior.",
+      "command": "Qual comportamento qualitativo descreve corretamente o gráfico da altura $h(t)$ da água no interior do reservatório em função do tempo $t$?",
+      "options": {
+        "A": "Um único segmento de reta crescente partindo da origem até o topo.",
+        "B": "Dois segmentos de reta crescentes consecutivos, sendo o segundo mais íngreme que o primeiro.",
+        "C": "Dois segmentos de reta crescentes consecutivos, sendo o segundo menos inclinado que o primeiro.",
+        "D": "Um segmento crescente seguido de um patamar horizontal enquanto enche o gargalo.",
+        "E": "Uma curva crescente que se torna decrescente ao atingir a transição para o gargalo."
+      },
+      "answer": "B",
+      "resolution": "Em cada cilindro a área da seção transversal é constante, logo $h(t)$ varia linearmente (segmentos de reta). Como a área do gargalo superior ($\\pi \\cdot 1^2$) é menor que a da base ($\\pi \\cdot 2^2$), a mesma vazão eleva o nível $4$ vezes mais depressa no gargalo, produzindo um segundo segmento de reta mais íngreme (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t06-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um entregador parte do centro de distribuição ($d = 0$) às $9\\text{h}00$, percorre em linha reta $12\\text{ km}$ em $20\\text{ minutos}$ com velocidade constante até um cliente, permanece $10\\text{ minutos}$ no endereço realizando a entrega e retorna diretamente ao centro de distribuição em $30\\text{ minutos}$ com velocidade constante.",
+      "command": "No gráfico da **distância $d$ até o centro de distribuição** (em $\\text{km}$) em função do tempo $t$ (em minutos após as $9\\text{h}00$), a trajetória completa é representada por:",
+      "options": {
+        "A": "três segmentos consecutivamente crescentes até atingir $d = 24\\text{ km}$ em $t = 60$.",
+        "B": "um segmento crescente de $(0, 0)$ a $(20, 12)$ seguido imediatamente de queda até $(60, 0)$ sem patamar.",
+        "C": "um segmento crescente de $(0, 0)$ a $(20, 12)$, um patamar horizontal de $t = 20$ a $t = 30$ em $d = 12$ e um segmento decrescente menos inclinado até $(60, 0)$.",
+        "D": "um segmento crescente de $(0, 0)$ a $(20, 12)$, um patamar horizontal em $d = 0$ de $t = 20$ a $t = 30$ e um segmento crescente até $(60, 12)$.",
+        "E": "um segmento crescente até $(20, 12)$, um patamar até $(30, 12)$ e um segmento decrescente mais íngreme até $(60, 0)$."
+      },
+      "answer": "C",
+      "resolution": "Na ida, $d$ cresce de $0$ a $12\\text{ km}$ em $20\\text{ min}$; durante a entrega ($t = 20$ a $t = 30$), o entregador permanece parado a $12\\text{ km}$ (patamar horizontal em $d = 12$); na volta, $d$ cai de $12$ a $0$ em $30\\text{ min}$ (mais lento que na ida, logo menos inclinado, alternativa C)."
+    },
+    {
+      "id": "mat-n1-t06-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "No mapa cartesiano de uma fazenda experimental, o eixo $x$ aponta para o Leste e o eixo $y$ aponta para o Norte. Um drone de mapeamento decola da base localizada em $A(2, -1)$, desloca-se $6$ unidades para o Leste, depois $5$ unidades para o Norte e, por fim, $9$ unidades para o Oeste, pousando no ponto $B$.",
+      "command": "As coordenadas do ponto de pouso $B$ e o quadrante em que ele se situa são:",
+      "options": {
+        "A": "$(17, 4)$ — 1º quadrante",
+        "B": "$(-1, -6)$ — 3º quadrante",
+        "C": "$(5, 4)$ — 1º quadrante",
+        "D": "$(-1, 4)$ — 2º quadrante",
+        "E": "$(1, -4)$ — 4º quadrante"
+      },
+      "answer": "D",
+      "resolution": "Somando os deslocamentos em cada eixo: $x_B = 2 + 6 - 9 = -1$ e $y_B = -1 + 5 = 4$. O ponto $B(-1, 4)$ tem abscissa negativa e ordenada positiva, situando-se no 2º quadrante (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t06-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "O tacógrafo digital de um ônibus rodoviário registra o gráfico da **velocidade escalar $v(t)$** (em $\\text{km/h}$, eixo vertical) em função do tempo de viagem $t$ (em horas, eixo horizontal). Entre os instantes $t = 1\\text{ h}$ e $t = 3\\text{ h}$, o registro apresenta um trecho retilíneo perfeitamente horizontal na altura $v = 60\\text{ km/h}$.",
+      "command": "A leitura física correta desse trecho horizontal entre $t = 1\\text{ h}$ e $t = 3\\text{ h}$ indica que o ônibus:",
+      "options": {
+        "A": "ficou parado durante $2\\text{ horas}$ no quilômetro $60$ da rodovia.",
+        "B": "acelerou continuamente até atingir $120\\text{ km/h}$ às $3\\text{ h}$.",
+        "C": "reduziu gradualmente sua velocidade de $60\\text{ km/h}$ até parar.",
+        "D": "percorreu exatamente $60\\text{ km}$ em $2\\text{ horas}$ de viagem.",
+        "E": "manteve velocidade constante de $60\\text{ km/h}$, percorrendo $120\\text{ km}$ nesse intervalo."
+      },
+      "answer": "E",
+      "resolution": "Como o eixo vertical marca a **velocidade** (e não a posição), um patamar horizontal em $v = 60\\text{ km/h}$ significa movimento uniforme a $60\\text{ km/h}$ durante $\\Delta t = 3 - 1 = 2\\text{ h}$, percorrendo $60 \\times 2 = 120\\text{ km}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t06-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um funil de laboratório com formato de cone circular reto disposto com o vértice fechado voltado para baixo (alargando-se continuamente à medida que se sobe em direção à boca superior) é preenchido a partir do zero por uma torneira de vazão volumétrica rigorosamente constante.",
+      "command": "Como se comporta a curva do gráfico da altura $h(t)$ da coluna líquida em função do tempo $t$ durante o enchimento?",
+      "options": {
+        "A": "É sempre crescente, com inclinação cada vez menor (concavidade voltada para baixo).",
+        "B": "É sempre crescente, com inclinação cada vez maior (concavidade voltada para cima).",
+        "C": "É um segmento de reta crescente de inclinação constante.",
+        "D": "Cresce até a metade do tempo e depois decresce suavemente.",
+        "E": "Tem formato em 'V' espelhando as paredes inclinadas do cone."
+      },
+      "answer": "A",
+      "resolution": "Como a vazão entra continuamente, a altura $h(t)$ sempre cresce. Porém, quanto mais alto o nível sobe, maior fica a área circular da seção transversal do cone; logo, o mesmo volume por segundo produz acréscimos de altura cada vez menores, tornando a curva cada vez menos inclinada (concavidade para baixo, alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t06-l02-c01",
+      "kind": "definicao",
+      "front": "Quais são os sinais de $(x, y)$ nos quatro quadrantes do plano cartesiano (em sentido anti-horário)?",
+      "back": "1ºQ: $(+, +)$ · 2ºQ: $(-, +)$ · 3ºQ: $(-, -)$ · 4ºQ: $(+, -)$."
+    },
+    {
+      "id": "mat-n1-t06-l02-c02",
+      "kind": "definicao",
+      "front": "Qual coordenada vale zero em um ponto sobre o eixo $x$ (abscissas) e em um ponto sobre o eixo $y$ (ordenadas)?",
+      "back": "Sobre o **eixo $x$**: $y = 0 \\to (x, 0)$ · Sobre o **eixo $y$**: $x = 0 \\to (0, y)$."
+    },
+    {
+      "id": "mat-n1-t06-l02-c03",
+      "kind": "relacao",
+      "front": "Como obter os simétricos de um ponto $P(a, b)$ em relação ao eixo $x$, ao eixo $y$ e à origem $O$?",
+      "back": "Eixo $x$: $(a, -b)$ · Eixo $y$: $(-a, b)$ · Origem $O$: $(-a, -b)$."
+    },
+    {
+      "id": "mat-n1-t06-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: o que significa um trecho horizontal no gráfico de **posição $s(t)$** vs. no gráfico de **velocidade $v(t)$**?",
+      "back": "Em **$s(t)$**: objeto **parado** ($v = 0$) · Em **$v(t)$** (com $v > 0$): objeto em **movimento uniforme** (velocidade constante)."
+    },
+    {
+      "id": "mat-n1-t06-l02-c05",
+      "kind": "relacao",
+      "front": "Ao encher um recipiente a vazão constante, o que acontece com a inclinação do gráfico $h(t)$ quando o recipiente fica mais estreito ou mais largo?",
+      "back": "Mais **estreito** $\\to$ nível sobe mais rápido (**mais íngreme**) · Mais **largo** $\\to$ nível sobe mais devagar (**menos inclinado**)."
+    },
+    {
+      "id": "mat-n1-t06-l02-c06",
+      "kind": "pegadinha",
+      "front": "Em um cone invertido (vértice para baixo) enchido a vazão constante, qual é a concavidade do gráfico da altura $h(t)$?",
+      "back": "Crescente com **concavidade para baixo** (a seção alarga continuamente, então a altura sobe cada vez mais devagar)."
+    }
+  ]
+}

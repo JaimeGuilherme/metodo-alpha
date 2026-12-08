@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t00-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t00",
+  "kind": "orientation",
+  "profile": "exatas_natureza",
+  "title": "Como estudar Matemática no Método Alpha",
+  "subtitle": "Protocolo ativo no papel, coerência na TRI, Pomodoro 25/5 e revisão no Anki",
+  "estimatedMinutes": 8,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Aplicar o protocolo ativo de papel e caneta nas 5 etapas de cada lição de Matemática.",
+    "Compreender como a Teoria de Resposta ao Item (TRI) premia a consistência nos fundamentos do Nível 1.",
+    "Decidir quando percorrer o Nível 1 completo ou prestar imediatamente o Exame de Progressão por nivelamento."
+  ],
+  "theory": {
+    "hook": "Matemática compõe sozinha uma Área inteira de 45 questões do ENEM e é a área com a maior amplitude de nota da prova. Dominar os fundamentos com consistência protege sua coerência na TRI e destrava diretamente Física e Química.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Por que a TRI recompensa uma fundação inabalável",
+        "intuition": "Dois candidatos com o mesmo número bruto de acertos podem receber notas separadas por mais de 100 pontos conforme o padrão das questões que acertaram e erraram.",
+        "formalDefinition": "Na Teoria de Resposta ao Item (TRI), cada questão possui parâmetros de dificuldade, discriminação e probabilidade de acerto casual. Acertar itens difíceis enquanto se erra itens fáceis sinaliza chute para o modelo estatístico, reduzindo a pontuação. Por isso, o Nível 1 constrói precisão absoluta nos alicerces antes da transição para os Níveis 2 e 3."
+      },
+      {
+        "type": "mechanism",
+        "title": "Protocolo das 5 etapas em cada Lição (Pomodoro 25/5)",
+        "steps": [
+          "1. Teoria Enxuta: leia os blocos conceituais com caneta na mão, anotando o significado de cada símbolo, as unidades e quando a relação vale ou não vale.",
+          "2. Exemplos Resolvidos: antes de ler os passos da solução, tente equacionar o enunciado no papel por 1 a 2 minutos; depois compare seu caminho e o teste de coerência (sanity check).",
+          "3. Pegadinhas do ENEM: registre mentalmente os erros clássicos que fabricam os distratores da banca.",
+          "4. Exercícios de Fixação e Questões ENEM: resolva todas as contas à mão, sem calculadora, simulando o ritmo real de cerca de 3 minutos por questão.",
+          "5. Revisão Espaçada: exporte os cartões atômicos da lição para o baralho ENEM::Matematica no Anki, respeitando o teto de 20 cartões novos por dia."
+        ],
+        "summary": "Em Matemática não existe aprendizado por leitura passiva: quem move a caneta consolida o raciocínio e ganha velocidade real de prova."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Já possuo boa bagagem de aritmética, álgebra inicial, proporções e geometria plana: devo fazer todas as lições do Nível 1 ou avançar?",
+        "rule": "Quando o Exame de Progressão do Nível 1 estiver disponível na trilha, você pode prestá-lo imediatamente (24 questões em 72 minutos). Atingindo pelo menos 70% no geral e 80% nos itens fáceis, o Nível 1 é concluído por nivelamento e o Nível 2 abre na hora; caso contrário, siga a trilha tópico a tópico para fechar as lacunas."
+      }
+    ]
+  },
+  "workedExamples": [],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t00-l01-tr01",
+      "title": "Usar calculadora durante o treino diário",
+      "mistake": "Montar a equação certa e delegar multiplicações, divisões com vírgula ou simplificações de fração para a calculadora do celular.",
+      "fix": "Faça 100% das contas no papel usando fatoração, simplificação prévia e estimativa de ordem de grandeza — exatamente as ferramentas treinadas a partir do Tópico 1."
+    },
+    {
+      "id": "mat-n1-t00-l01-tr02",
+      "title": "Marcar o valor intermediário x sem reler o comando",
+      "mistake": "Encontrar corretamente $x = 12$ na equação e assinalar a alternativa que exibe $12$, quando a pergunta final pedia o valor restante ou a diferença $20 - x = 8$.",
+      "fix": "Crie o hábito inegociável de sublinhar a pergunta na última frase do comando antes de marcar a letra no gabarito."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t00-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "De acordo com a lógica da Teoria de Resposta ao Item (TRI) aplicada à prova de Matemática do ENEM, qual comportamento maximiza a nota para um mesmo total bruto de acertos?",
+      "options": {
+        "A": "Priorizar exclusivamente as questões mais longas e complexas, deixando os itens diretos para os minutos finais.",
+        "B": "Garantir altíssima taxa de acerto nos itens fáceis e médios antes de disputar os itens difíceis, preservando a coerência pedagógica.",
+        "C": "Deixar em branco todas as questões difíceis para evitar penalização direta de pontos negativos no escore.",
+        "D": "Resolver todas as questões mentalmente sem rascunho para economizar tempo na folha de respostas.",
+        "E": "Concentrar todas as marcações não resolvidas em letras alternadas sem eliminar distratores absurdos."
+      },
+      "answer": "B",
+      "resolution": "Na TRI não há desconto por questão errada em relação a deixá-la em branco, mas o algoritmo pondera a coerência do padrão de respostas: acertar consistentemente os itens fáceis e médios evita que acertos em itens difíceis sejam interpretados estatisticamente como chute, elevando a proficiência estimada (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t00-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Ao estudar uma lição do Método Alpha com o cronômetro Pomodoro (25 min de foco / 5 min de pausa), qual é a postura recomendada diante dos Exemplos Resolvidos e das baterias de questões?",
+      "options": {
+        "A": "Apenas ler as resoluções comentadas duas vezes seguidas para memorizar os modelos de questão.",
+        "B": "Usar calculadora científica nos exercícios de fixação e fazer contas à mão somente nos Simulados de 45 questões.",
+        "C": "Pular a teoria e os exemplos resolvidos sempre que o tema parecer familiar, indo direto ao Desafio do Tópico.",
+        "D": "Tentar equacionar os exemplos no papel antes de abrir o passo a passo e resolver todas as questões à mão, conferindo unidades e o comando final.",
+        "E": "Exportar e estudar mais de 60 cartões novos do Anki num único dia para concluir o baralho em uma semana."
+      },
+      "answer": "D",
+      "resolution": "O aprendizado autodidata de Exatas exige recuperação ativa e fluência aritmética no papel: equacionar antes de ver a solução expõe travas reais de modelagem, fazer contas sem calculadora treina simplificações rápidas e respeitar o teto diário de 20 cartões novos no Anki evita sobrecarga de revisões (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t00-l01-f03",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Qual é o critério duplo exigido pelo Método Alpha para aprovação no Exame de Progressão de um Nível (24 questões cronometradas em 72 minutos)?",
+      "options": {
+        "A": "Aproveitamento global mínimo de 70% (17/24) somado a pelo menos 80% de acerto no estrato de questões fáceis.",
+        "B": "Aproveitamento global mínimo de 50% (12/24) sem qualquer exigência por nível de dificuldade.",
+        "C": "Acertar 100% das questões difíceis, independentemente do desempenho nas questões fáceis.",
+        "D": "Concluir a prova em menos de 30 minutos com pelo menos 10 acertos totais.",
+        "E": "Acertar exatamente 60% da prova utilizando consulta livre aos cartões do Anki."
+      },
+      "answer": "A",
+      "resolution": "O Exame de Progressão exige simultaneamente nota global maior ou igual a 70% (mínimo de 17 acertos em 24 questões) e pelo menos 80% de acerto nas questões classificadas como fáceis, reproduzindo a trava de coerência da TRI e impedindo avanço prematuro com lacunas nos fundamentos (alternativa A)."
+    }
+  ],
+  "enemQuestions": [],
+  "ankiCards": []
+}

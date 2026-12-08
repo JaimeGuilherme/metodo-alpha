@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t07-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Ângulos, retas paralelas e polígonos regulares básicos",
+  "subtitle": "Complemento, suplemento, paralelas cortadas por transversal, soma interna e ângulo de giro externo",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Operar ângulos complementares ($90^\\circ$), suplementares ($180^\\circ$), opostos pelo vértice e formados por paralelas com transversal.",
+    "Aplicar a soma dos ângulos internos $S_i = (n - 2)\\cdot 180^\\circ$ e o atalho do ângulo externo $a_e = 360^\\circ / n$ em polígonos regulares.",
+    "Resolver problemas do ENEM de ladrilhamento em torno de um vértice ($360^\\circ$) e rotas com giros externos."
+  ],
+  "prerequisites": ["mat-n1-t06-l04"],
+  "theory": {
+    "hook": "Quando um robô contorna um octógono regular no chão, de quantos graus ele gira em cada quina: $135^\\circ$ ou $45^\\circ$? Quem confunde o ângulo interno do polígono com o **ângulo de giro externo** erra em segundos uma questão fácil de Geometria no ENEM.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Ângulos Complementares, Suplementares e Retas Paralelas (r ∥ s)",
+        "intuition": "Quando uma transversal oblíqua corta duas retas paralelas $r \\parallel s$, ela gera apenas **dois valores angulares** em toda a figura: todos os ângulos agudos são iguais ($\\alpha$), todos os obtusos são iguais ($\\beta$), e qualquer par agudo + obtuso soma $180^\\circ$.",
+        "formalDefinition": "Dois ângulos são **complementares** se somam $90^\\circ$, **suplementares** se somam $180^\\circ$ e **opostos pelo vértice (OPV)** quando possuem mesma medida. Em $r \\parallel s$ cortadas por $t$: correspondentes, alternos internos e alternos externos são **congruentes**; colaterais internos e colaterais externos são **suplementares** ($\\alpha + \\beta = 180^\\circ$).",
+        "figure": {
+          "src": "figures/t07-paralelas-transversal.svg",
+          "alt": "Duas retas paralelas r e s cortadas por uma transversal t destacando que todos os ângulos agudos valem α, todos os obtusos valem β e α + β = 180°."
+        }
+      },
+      {
+        "type": "equation",
+        "title": "Soma Interna e Atalho do Ângulo Externo em Polígonos",
+        "latex": "S_i = (n - 2)\\cdot 180^\\circ, \\qquad S_e = 360^\\circ, \\qquad a_e = \\frac{360^\\circ}{n} \\;\\text{ e }\\; a_i = 180^\\circ - a_e",
+        "variables": [
+          { "symbol": "n", "meaning": "Número de lados (ou vértices) do polígono convexo (n ≥ 3)", "unitSI": "adimensional" },
+          { "symbol": "S_i, S_e", "meaning": "Soma dos ângulos internos e soma constante dos ângulos externos (sempre 360°)", "unitSI": "graus (°)" },
+          { "symbol": "a_i, a_e", "meaning": "Ângulo interno e ângulo de giro externo de um polígono regular", "unitSI": "graus (°)" }
+        ],
+        "proportionality": "Em qualquer polígono convexo — regular ou irregular —, a soma dos ângulos externos é invariavelmente $360^\\circ$ (uma volta completa). Por isso, para achar $a_i$ de um polígono regular, calcule primeiro $a_e = 360^\\circ / n$ e subtraia de $180^\\circ$.",
+        "conditions": "As fórmulas $a_e = 360^\\circ/n$ e $a_i = 180^\\circ - a_e$ aplicam-se a polígonos **regulares** (todos os lados e ângulos congruentes)."
+      },
+      {
+        "type": "concept",
+        "title": "Giro Externo em Trajetos e Ladrilhamento de Planos",
+        "intuition": "Ao caminhar por um lado e virar para o lado seguinte no vértice, você desvia a partir do **prolongamento reto** da direção anterior — esse desvio é o ângulo externo $a_e$, e não o interno $a_i$.",
+        "formalDefinition": "Para revestir perfeitamente um piso plano (ladrilhamento) sem sobreposições nem vãos em torno de cada vértice, a soma dos ângulos internos de todos os polígonos que se encontram nesse vértice deve ser exatamente igual a $360^\\circ$.",
+        "figure": {
+          "src": "figures/t07-giro-externo.svg",
+          "alt": "Vértice de polígono regular mostrando o prolongamento tracejado da direção anterior, o ângulo interno aᵢ e o ângulo de giro externo aₑ que somam 180°."
+        }
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t07-l01-ex01",
+      "title": "Regra do zigue-zague entre duas retas paralelas",
+      "statement": "Entre duas retas paralelas horizontais r e s, uma linha poligonal forma ângulo de 35° com r (aberto para a direita), dobra em um vértice interno P formando ângulo x (aberto para a esquerda) e encontra s formando ângulo de 48° com s (aberto para a direita). Determine a medida de x.",
+      "extractedData": [
+        "Retas $r \\parallel s$",
+        "Ângulos abertos para a direita: $35^\\circ$ (em $r$) e $48^\\circ$ (em $s$) · Ângulo aberto para a esquerda em $P$: $x$"
+      ],
+      "strategy": "Traçar uma reta auxiliar paralela a $r$ e $s$ passando pelo vértice $P$ e transferir os ângulos por alternos internos.",
+      "steps": [
+        {
+          "reasoning": "A paralela auxiliar por $P$ divide $x$ em duas parcelas $x_1$ (acima) e $x_2$ (abaixo):",
+          "expression": "$x_1 = 35^\\circ \\;(\\text{alterno interno com } r) \\quad \\text{e} \\quad x_2 = 48^\\circ \\;(\\text{alterno interno com } s)$"
+        },
+        {
+          "reasoning": "Somamos as duas parcelas que compõem o ângulo $x$:",
+          "expression": "$x = 35^\\circ + 48^\\circ = 83^\\circ$"
+        }
+      ],
+      "sanityCheck": "Pela regra prática dos bicos entre paralelas: soma dos bicos para a esquerda ($x$) = soma dos bicos para a direita ($35^\\circ + 48^\\circ = 83^\\circ$).",
+      "conclusion": "O ângulo interno da dobra mede x = 83°."
+    },
+    {
+      "id": "mat-n1-t07-l01-ex02",
+      "title": "Número de lados a partir do ângulo interno via ângulo externo",
+      "statement": "Um polígono convexo regular utilizado em um mosaico tem cada ângulo interno medindo 140°. Quantos lados possui esse polígono?",
+      "extractedData": [
+        "Ângulo interno do polígono regular: $a_i = 140^\\circ$"
+      ],
+      "strategy": "Em vez de resolver a equação fracionária $\\frac{(n-2)\\cdot 180^\\circ}{n} = 140^\\circ$, calcular $a_e = 180^\\circ - a_i$ e dividir $360^\\circ$ por $a_e$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o ângulo externo suplementar a $a_i$:",
+          "expression": "$a_e = 180^\\circ - 140^\\circ = 40^\\circ$"
+        },
+        {
+          "reasoning": "Dividimos a volta completa ($360^\\circ$) por $a_e$:",
+          "expression": "$n = \\frac{360^\\circ}{40^\\circ} = 9\\text{ lados (eneágono regular)}$"
+        }
+      ],
+      "sanityCheck": "Conferindo pela fórmula da soma interna: $S_i = (9 - 2) \\times 180^\\circ = 1\\,260^\\circ$; $1\\,260^\\circ / 9 = 140^\\circ$.",
+      "conclusion": "O polígono regular possui 9 lados."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t07-l01-tr01",
+      "title": "Usar o ângulo interno aᵢ no lugar do giro externo aₑ em rotas e trajetos",
+      "mistake": "Afirmar que, ao contornar um hexágono regular ($a_i = 120^\\circ$), o veículo precisa girar o volante em $120^\\circ$ em cada esquina (quando o desvio real da reta é $a_e = 60^\\circ$).",
+      "fix": "Prolongue sempre com um traço pontilhado a direção em que o móvel vinha andando: o giro é o ângulo entre esse prolongamento e o novo trecho ($a_e = 180^\\circ - a_i$)."
+    },
+    {
+      "id": "mat-n1-t07-l01-tr02",
+      "title": "Igualar ângulos colaterais internos em vez de somá-los a 180°",
+      "mistake": "Diante de dois ângulos colaterais internos $(3x + 15)^\\circ$ e $(2x + 25)^\\circ$ entre paralelas, escrever $3x + 15 = 2x + 25$ em vez de $(3x + 15) + (2x + 25) = 180$.",
+      "fix": "Olhe o desenho: se um ângulo é visualmente agudo e o outro é obtuso, eles são **suplementares** ($\\alpha + \\beta = 180^\\circ$), nunca iguais."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t07-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A medida do suplemento de um ângulo agudo $x$ excede o triplo da medida de seu complemento em $20^\\circ$. Qual é a medida do ângulo $x$?",
+      "options": {
+        "A": "$55^\\circ$",
+        "B": "$35^\\circ$",
+        "C": "$65^\\circ$",
+        "D": "$45^\\circ$",
+        "E": "$70^\\circ$"
+      },
+      "answer": "A",
+      "resolution": "Traduzindo o enunciado: $(180^\\circ - x) = 3(90^\\circ - x) + 20^\\circ \\implies 180 - x = 270 - 3x + 20 \\implies 2x = 110 \\implies x = 55^\\circ$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t07-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Duas retas paralelas $r$ e $s$ são cortadas por uma transversal $t$, formando dois ângulos colaterais internos de medidas $(3x + 15)^\\circ$ e $(2x + 25)^\\circ$. A medida do **menor** desses dois ângulos é:",
+      "options": {
+        "A": "$28^\\circ$",
+        "B": "$99^\\circ$",
+        "C": "$81^\\circ$",
+        "D": "$75^\\circ$",
+        "E": "$85^\\circ$"
+      },
+      "answer": "C",
+      "resolution": "Ângulos colaterais internos entre paralelas são suplementares: $(3x + 15) + (2x + 25) = 180 \\implies 5x + 40 = 180 \\implies 5x = 140 \\implies x = 28^\\circ$. Os dois ângulos medem $3(28) + 15 = 99^\\circ$ e $2(28) + 25 = 81^\\circ$; o menor vale $81^\\circ$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t07-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Cada ângulo interno de um polígono convexo regular mede $150^\\circ$. O número de lados desse polígono é igual a:",
+      "options": {
+        "A": "$12$",
+        "B": "$10$",
+        "C": "$15$",
+        "D": "$8$",
+        "E": "$18$"
+      },
+      "answer": "A",
+      "resolution": "Calculando o ângulo externo: $a_e = 180^\\circ - 150^\\circ = 30^\\circ$. Como $a_e = \\frac{360^\\circ}{n}$, temos $n = \\frac{360^\\circ}{30^\\circ} = 12$ lados (dodecágono regular, alternativa A)."
+    },
+    {
+      "id": "mat-n1-t07-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Entre duas vigas paralelas $r$ e $s$, uma treliça em zigue-zague forma um ângulo de $32^\\circ$ com a viga $r$ (voltado para a direita), dobra em um vértice interno formando o ângulo $x$ (voltado para a esquerda) e encontra a viga $s$ formando um ângulo de $43^\\circ$ (voltado para a direita). O valor de $x$ é:",
+      "options": {
+        "A": "$11^\\circ$",
+        "B": "$75^\\circ$",
+        "C": "$105^\\circ$",
+        "D": "$64^\\circ$",
+        "E": "$86^\\circ$"
+      },
+      "answer": "B",
+      "resolution": "Traçando uma paralela auxiliar pelo vértice interno e aplicando ângulos alternos internos, $x$ é a soma dos dois ângulos voltados para a direita: $x = 32^\\circ + 43^\\circ = 75^\\circ$ (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t07-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "context": "No projeto de ladrilhamento de uma praça cívica, um arquiteto combina três tipos de placas de granito na forma de polígonos regulares de mesmo comprimento de lado: em cada vértice do piso encontram-se exatamente um quadrado, um hexágono regular e um terceiro polígono regular de $n$ lados, fechando perfeitamente os $360^\\circ$ em torno do vértice sem folgas nem sobreposições.",
+      "command": "Quantos lados $n$ possui esse terceiro polígono regular?",
+      "options": {
+        "A": "$8$",
+        "B": "$10$",
+        "C": "$12$",
+        "D": "$9$",
+        "E": "$15$"
+      },
+      "answer": "C",
+      "resolution": "Os ângulos internos do quadrado ($90^\\circ$) e do hexágono regular ($180^\\circ - 360^\\circ/6 = 120^\\circ$) somam $210^\\circ$. Para fechar $360^\\circ$, o terceiro polígono deve ter ângulo interno $a_i = 360^\\circ - 210^\\circ = 150^\\circ$, logo $a_e = 30^\\circ$ e $n = \\frac{360^\\circ}{30^\\circ} = 12$ lados (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t07-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um robô autônomo de inspeção foi programado para percorrer integralmente o contorno de uma pista plana com o formato de um octógono regular. Ele avança em linha reta ao longo de cada lado e, ao atingir cada vértice, executa um giro preciso à esquerda para alinhar-se com o lado seguinte.",
+      "command": "De quantos graus deve ser cada giro executado pelo robô nos vértices da pista?",
+      "options": {
+        "A": "$135^\\circ$",
+        "B": "$60^\\circ$",
+        "C": "$36^\\circ$",
+        "D": "$45^\\circ$",
+        "E": "$90^\\circ$"
+      },
+      "answer": "D",
+      "resolution": "O giro em relação à direção anterior corresponde ao ângulo externo do polígono regular: em um octógono ($n = 8$), $a_e = \\frac{360^\\circ}{8} = 45^\\circ$ (alternativa D; o distrator A traz o ângulo interno de $135^\\circ$)."
+    },
+    {
+      "id": "mat-n1-t07-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um marceneiro vai confeccionar uma moldura de espelho com o formato de um octógono regular unindo $8$ ripas retangulares de madeira idênticas. Para que as emendas fechem perfeitamente em meia-esquadria (pela bissetriz de cada ângulo interno do octógono), ele precisa regular o ângulo de corte da serra em relação à borda longitudinal de cada ripa.",
+      "command": "Qual deve ser a medida do ângulo interno formado pelo corte de meia-esquadria com a borda longitudinal de cada ripa?",
+      "options": {
+        "A": "$22{,}5^\\circ$",
+        "B": "$45^\\circ$",
+        "C": "$60^\\circ$",
+        "D": "$135^\\circ$",
+        "E": "$67{,}5^\\circ$"
+      },
+      "answer": "E",
+      "resolution": "No octógono regular, $a_e = \\frac{360^\\circ}{8} = 45^\\circ$, logo cada ângulo interno mede $a_i = 180^\\circ - 45^\\circ = 135^\\circ$. Como o corte em meia-esquadria bissecta esse ângulo ao meio, cada ripa recebe ângulo de $\\frac{135^\\circ}{2} = 67{,}5^\\circ$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t07-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "No plano viário de um bairro, duas avenidas retilíneas paralelas são cruzadas por uma avenida diagonal. No primeiro cruzamento, o canteiro agudo entre a avenida diagonal e a primeira avenida paralela mede exatamente $54^\\circ$.",
+      "command": "No segundo cruzamento, qual é a medida do ângulo obtuso formado entre a avenida diagonal e a segunda avenida paralela?",
+      "options": {
+        "A": "$126^\\circ$",
+        "B": "$54^\\circ$",
+        "C": "$36^\\circ$",
+        "D": "$136^\\circ$",
+        "E": "$144^\\circ$"
+      },
+      "answer": "A",
+      "resolution": "Em duas paralelas cortadas por uma transversal, todos os ângulos agudos medem $54^\\circ$ e todos os ângulos obtusos são suplementares a eles: $\\beta = 180^\\circ - 54^\\circ = 126^\\circ$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t07-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em um painel geométrico plano, dois pentágonos regulares idênticos foram colados lado a lado compartilhando integralmente uma aresta comum $AB$, sem sobreposição. No vértice $A$, os dois lados externos adjacentes dos pentágonos formam entre si um vão angular que se deseja preencher perfeitamente com o vértice de um único polígono regular de $n$ lados.",
+      "command": "Para encaixar-se com exatidão nesse vão angular no vértice $A$, esse terceiro polígono regular deve possuir quantos lados $n$?",
+      "options": {
+        "A": "$8$",
+        "B": "$10$",
+        "C": "$12$",
+        "D": "$9$",
+        "E": "$6$"
+      },
+      "answer": "B",
+      "resolution": "Cada ângulo interno de um pentágono regular mede $180^\\circ - \\frac{360^\\circ}{5} = 108^\\circ$. Em torno do vértice $A$, os dois pentágonos ocupam $108^\\circ + 108^\\circ = 216^\\circ$, deixando um vão de $360^\\circ - 216^\\circ = 144^\\circ$. Para um polígono regular ter $a_i = 144^\\circ$, seu ângulo externo vale $a_e = 180^\\circ - 144^\\circ = 36^\\circ$, resultando em $n = \\frac{360^\\circ}{36^\\circ} = 10$ lados (decágono regular, alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t07-l01-c01",
+      "kind": "definicao",
+      "front": "Em duas retas paralelas cortadas por uma transversal oblíqua, qual é a regra prática para os $8$ ângulos formados?",
+      "back": "Todos os $4$ agudos são iguais ($\\alpha$), todos os $4$ obtusos são iguais ($\\beta$), e qualquer par agudo + obtuso soma $180^\\circ$."
+    },
+    {
+      "id": "mat-n1-t07-l01-c02",
+      "kind": "formula",
+      "front": "Qual é a soma dos ângulos internos $S_i$ e a soma dos ângulos externos $S_e$ de qualquer polígono convexo de $n$ lados?",
+      "back": "$S_i = (n - 2)\\cdot 180^\\circ$ · $S_e = 360^\\circ$ (sempre $360^\\circ$, qualquer que seja $n$!)."
+    },
+    {
+      "id": "mat-n1-t07-l01-c03",
+      "kind": "formula",
+      "front": "Qual é o atalho mais rápido para achar o ângulo interno $a_i$ de um polígono regular de $n$ lados?",
+      "back": "Calcule primeiro o ângulo externo $a_e = \\frac{360^\\circ}{n}$ e depois faça $a_i = 180^\\circ - a_e$."
+    },
+    {
+      "id": "mat-n1-t07-l01-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quando um robô contorna um polígono regular de $n$ lados, o giro em cada vértice é o ângulo interno $a_i$ ou o externo $a_e$?",
+      "back": "É o **ângulo externo** $a_e = \\frac{360^\\circ}{n}$ (desvio em relação ao prolongamento reto da direção anterior)."
+    },
+    {
+      "id": "mat-n1-t07-l01-c05",
+      "kind": "definicao",
+      "front": "Qual condição angular deve ser satisfeita em cada vértice para que polígonos regulares ladrilhem o plano sem falhas?",
+      "back": "A soma dos ângulos internos dos polígonos que se encontram em torno do vértice deve ser exatamente $360^\\circ$."
+    },
+    {
+      "id": "mat-n1-t07-l01-c06",
+      "kind": "relacao",
+      "front": "Quais são os ângulos internos clássicos do triângulo equilátero, quadrado, pentágono, hexágono e octógono regulares?",
+      "back": "Triângulo: $60^\\circ$ · Quadrado: $90^\\circ$ · Pentágono: $108^\\circ$ · Hexágono: $120^\\circ$ · Octógono: $135^\\circ$."
+    }
+  ]
+}

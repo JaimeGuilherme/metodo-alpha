@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t03-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Grandezas inversamente proporcionais e regra de três simples",
+  "subtitle": "Constância do produto y · x = k, engrenagens, mudanças de equipe e divisão inversa",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Diagnosticar grandezas inversamente proporcionais pelo teste físico de duplicação e aplicar a constância do produto ($x_1 y_1 = x_2 y_2$).",
+    "Modelar problemas de engrenagens/polias acopladas e cronogramas de obras com alteração de equipe no meio da execução.",
+    "Realizar divisões em partes inversamente proporcionais convertendo-as aos inversos dos pesos."
+  ],
+  "prerequisites": ["mat-n1-t03-l02"],
+  "theory": {
+    "hook": "Multiplicar cruzado no piloto automático é a maior fábrica de erros em regra de três: se 6 máquinas levam 50 minutos, 10 máquinas nunca poderiam levar 83 minutos! Fazer o teste físico de 3 segundos antes de montar a conta blinda 100% dessas questões.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Lei da Proporcionalidade Inversa (Produto Constante)",
+        "latex": "y \\cdot x = k \\iff y = \\frac{k}{x} \\iff x_1 \\cdot y_1 = x_2 \\cdot y_2",
+        "variables": [
+          { "symbol": "x, y", "meaning": "Grandezas positivas inversamente proporcionais", "unitSI": "unidades de x e y" },
+          { "symbol": "k", "meaning": "Produto constante (ex.: distância total v·t, trabalho total N·t, dentes/minuto N·f)", "unitSI": "unidade de x · unidade de y" }
+        ],
+        "proportionality": "Dobrar $x$ reduz $y$ exatamente à **metade**; triplicar $x$ reduz $y$ à **terça parte**; multiplicar $x$ por $\\frac{2}{5}$ multiplica $y$ pelo inverso $\\frac{5}{2}$.",
+        "conditions": "Não basta uma grandeza diminuir quando a outra aumenta (em $y = 10 - x$, $y$ diminui mas o produto $x \\cdot y$ não é constante!). A proporção inversa exige rigorosamente **produto constante**."
+      },
+      {
+        "type": "concept",
+        "title": "Aplicações clássicas: engrenagens acopladas e divisão inversa",
+        "intuition": "Quando duas rodas dentadas engrenam (ou são ligadas por corrente sem deslizar), cada dente da primeira empurra um dente da segunda. Logo, a engrenagem com menos dentes precisa girar mais vezes por minuto.",
+        "formalDefinition": "• **Transmissão mecânica:** $N_1 \\cdot f_1 = N_2 \\cdot f_2$ (ou $R_1 \\cdot f_1 = R_2 \\cdot f_2$), em que $N$ é o número de dentes, $R$ é o raio e $f$ é o número de voltas ou frequência.\n• **Divisão inversamente proporcional a $(p_1, p_2, p_3)$:** equivale a dividir diretamente proporcional aos inversos $\\left(\\frac{1}{p_1}, \\frac{1}{p_2}, \\frac{1}{p_3}\\right)$, escrevendo as partes como $\\frac{k}{p_1} + \\frac{k}{p_2} + \\frac{k}{p_3} = T$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Como nunca errar uma Regra de Três Simples — inclusive quando parte da equipe sai no meio da tarefa?",
+        "rule": "1. Faça a pergunta física: *'Mantido o resto fixo, se eu DOBRAR a grandeza A, a grandeza B dobra ou cai pela metade?'*\n• Se **dobra** (direta) $\\implies$ iguale as razões ($\\frac{x_1}{x_2} = \\frac{y_1}{y_2}$, multiplica cruzado).\n• Se **cai pela metade** (inversa) $\\implies$ iguale os produtos em linha reta ($x_1 \\cdot y_1 = x_2 \\cdot y_2$).\n2. Se houve mudança após $d$ dias já trabalhados, aplique a regra de três **apenas sobre a tarefa restante**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t03-l03-ex01",
+      "title": "Redução de equipe no meio de um cronograma",
+      "statement": "Uma equipe de 12 montadores de mesma produtividade concluiria uma estrutura metálica em 20 dias. Após 5 dias de trabalho conjunto, 3 montadores foram transferidos para outra obra. Quantos dias a mais que o prazo original de 20 dias serão gastos para concluir toda a estrutura?",
+      "extractedData": [
+        "Planejado inicialmente: $12$ montadores em $20$ dias",
+        "Após $5$ dias executados: restariam $15$ dias de serviço para $12$ montadores; equipe cai para $12 - 3 = 9$ montadores"
+      ],
+      "strategy": "Equacionar o trabalho restante ($12 \\times 15$ homens-dia) para os $9$ montadores remanescentes e comparar a soma total de dias com os $20$ dias previstos.",
+      "steps": [
+        {
+          "reasoning": "Igualamos o produto montadores × dias na etapa restante da obra:",
+          "expression": "$12 \\times 15 = 9 \\cdot t_{\\text{restante}} \\implies t_{\\text{restante}} = \\frac{180}{9} = 20\\text{ dias}$"
+        },
+        {
+          "reasoning": "Somamos os 5 dias iniciais para obter a duração total real e calculamos o atraso:",
+          "expression": "$T_{\\text{real}} = 5 + 20 = 25\\text{ dias} \\implies \\text{Atraso} = 25 - 20 = 5\\text{ dias a mais}$"
+        }
+      ],
+      "sanityCheck": "Trabalho total previsto: $12 \\times 20 = 240$ homens-dia. Executado: $12 \\times 5 + 9 \\times 20 = 60 + 180 = 240$ homens-dia.",
+      "conclusion": "A obra levará 5 dias a mais que o prazo original."
+    },
+    {
+      "id": "mat-n1-t03-l03-ex02",
+      "title": "Divisão de prêmio em partes inversamente proporcionais",
+      "statement": "Uma empresa dividiu um prêmio anual de R\\$ 13 000,00 entre três supervisores de logística em partes inversamente proporcionais ao número de avarias registradas em seus setores: 2, 3 e 4 avarias. Quanto recebeu cada supervisor?",
+      "extractedData": [
+        "Total a dividir: $\\text{R\\$ } 13\\,000{,}00$",
+        "Pesos inversos: $\\frac{1}{2}, \\frac{1}{3}$ e $\\frac{1}{4}$"
+      ],
+      "strategy": "Escrever as cotas como $\\frac{k}{2}, \\frac{k}{3}$ e $\\frac{k}{4}$, reduzir ao denominador comum $\\operatorname{MMC}(2, 3, 4) = 12$ e achar $k$.",
+      "steps": [
+        {
+          "reasoning": "Somamos as cotas usando denominador comum 12:",
+          "expression": "$\\frac{k}{2} + \\frac{k}{3} + \\frac{k}{4} = 13\\,000 \\implies \\frac{6k + 4k + 3k}{12} = 13\\,000 \\implies \\frac{13k}{12} = 13\\,000$"
+        },
+        {
+          "reasoning": "Isolamos a constante k e calculamos cada parcela:",
+          "expression": "$k = 12\\,000 \\implies c_1 = \\frac{12\\,000}{2} = 6\\,000, \\quad c_2 = \\frac{12\\,000}{3} = 4\\,000, \\quad c_3 = \\frac{12\\,000}{4} = 3\\,000$"
+        }
+      ],
+      "sanityCheck": "Soma: $6\\,000 + 4\\,000 + 3\\,000 = 13\\,000$; além disso, os produtos $6\\,000 \\times 2 = 4\\,000 \\times 3 = 3\\,000 \\times 4 = 12\\,000$ são idênticos.",
+      "conclusion": "Os supervisores receberam R\\$ 6 000,00, R\\$ 4 000,00 e R\\$ 3 000,00."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t03-l03-tr01",
+      "title": "Multiplicar cruzado sem checar se as grandezas são inversas",
+      "mistake": "Montar a tabela de regra de três e multiplicar em X automaticamente em problemas de velocidade $\\times$ tempo ou operários $\\times$ dias.",
+      "fix": "Em grandezas inversas, **multiplica-se em linha reta** ($x_1 \\cdot y_1 = x_2 \\cdot y_2$), nunca em cruz! Confira sempre no final se mais operários geraram *menos* tempo."
+    },
+    {
+      "id": "mat-n1-t03-l03-tr02",
+      "title": "Aplicar a nova equipe sobre o prazo total inicial em vez do restante",
+      "mistake": "Se 15 máquinas fariam o serviço em 12 dias, mas 5 quebraram após o 4º dia, calcular $15 \\times 12 = 10 \\cdot t$ ignorando os 4 dias já concluídos.",
+      "fix": "Desconte primeiro o que já foi feito! No 4º dia restavam apenas $12 - 4 = 8$ dias para as 15 máquinas ($15 \\times 8 = 10 \\cdot t_{\\text{rest}}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t03-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H15",
+      "command": "Duas engrenagens acopladas possuem $36$ dentes e $15$ dentes. Enquanto o eixo da engrenagem maior gira à razão de $25$ rotações por minuto ($\\text{rpm}$), a frequência de rotação da engrenagem menor é de:",
+      "options": {
+        "A": "$10{,}4\\text{ rpm}$",
+        "B": "$45\\text{ rpm}$",
+        "C": "$50\\text{ rpm}$",
+        "D": "$75\\text{ rpm}$",
+        "E": "$60\\text{ rpm}$"
+      },
+      "answer": "E",
+      "resolution": "Em engrenagens acopladas, o número de dentes e a frequência de rotação são inversamente proporcionais ($N_1 \\cdot f_1 = N_2 \\cdot f_2$): $36 \\times 25 = 15 \\cdot f_2 \\implies f_2 = \\frac{900}{15} = 60\\text{ rpm}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t03-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "command": "Seis impressoras industriais idênticas imprimem toda a tiragem de um periódico em $50\\text{ minutos}$. Acionando simultaneamente $10$ impressoras idênticas a essas no mesmo ritmo, a mesma tiragem será impressa em:",
+      "options": {
+        "A": "$30\\text{ minutos}$",
+        "B": "$35\\text{ minutos}$",
+        "C": "$40\\text{ minutos}$",
+        "D": "$83\\text{ minutos}$",
+        "E": "$25\\text{ minutos}$"
+      },
+      "answer": "A",
+      "resolution": "Quantidade de máquinas e tempo para concluir a mesma tarefa são inversamente proporcionais: $6 \\times 50 = 10 \\cdot t \\implies 300 = 10t \\implies t = 30\\text{ minutos}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t03-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "command": "Dividindo-se o número $186$ em três parcelas positivas inversamente proporcionais a $2$, $3$ e $5$, o valor da maior parcela obtida é:",
+      "options": {
+        "A": "$60$",
+        "B": "$90$",
+        "C": "$93$",
+        "D": "$96$",
+        "E": "$36$"
+      },
+      "answer": "B",
+      "resolution": "Sendo as parcelas $\\frac{k}{2}, \\frac{k}{3}$ e $\\frac{k}{5}$, com $\\operatorname{MMC}(2, 3, 5) = 30$: $\\frac{15k + 10k + 6k}{30} = 186 \\implies \\frac{31k}{30} = 186 \\implies k = 6 \\times 30 = 180$. A maior parcela corresponde ao menor divisor ($2$): $\\frac{180}{2} = 90$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t03-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H15",
+      "command": "Duas grandezas positivas $x$ e $y$ são inversamente proporcionais. Se $x$ sofre redução passando a valer $\\frac{2}{5}$ de seu valor inicial, então $y$ passa a valer:",
+      "options": {
+        "A": "$0{,}4$ de seu valor inicial.",
+        "B": "$1{,}6$ de seu valor inicial.",
+        "C": "$2{,}5$ vezes seu valor inicial.",
+        "D": "$5{,}0$ vezes seu valor inicial.",
+        "E": "$6{,}25$ vezes seu valor inicial."
+      },
+      "answer": "C",
+      "resolution": "Pela invariância do produto $x \\cdot y = x' \\cdot y'$: substituindo $x' = \\frac{2}{5}x$, temos $x \\cdot y = \\left(\\frac{2}{5}x\\right) \\cdot y' \\implies y' = \\frac{5}{2}y = 2{,}5y$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t03-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Uma base de pesquisa isolada na Antártica recebeu mantimentos dimensionados para alimentar $18$ pesquisadores durante exatos $20$ dias, considerando uma cota calórica diária fixa por pessoa. Pouco antes do isolamento climático, $6$ pesquisadores visitantes precisaram permanecer na base sem envio extra de mantimentos.",
+      "command": "Mantendo inalterada a cota diária individual prevista, os mantimentos armazenados durarão por exatamente:",
+      "options": {
+        "A": "$12$ dias.",
+        "B": "$14$ dias.",
+        "C": "$16$ dias.",
+        "D": "$15$ dias.",
+        "E": "$26$ dias."
+      },
+      "answer": "D",
+      "resolution": "Com a chegada dos $6$ visitantes, o efetivo passa a ser de $18 + 6 = 24$ pessoas. Como o número de pessoas e a duração do estoque fixo são inversamente proporcionais: $18 \\times 20 = 24 \\cdot d \\implies d = \\frac{360}{24} = 15$ dias (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t03-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H15",
+      "context": "Na relação de marcha escolhida por um ciclista urbano, a coroa dianteira (presa aos pedais) possui $48$ dentes e está ligada por uma corrente inextensível à catraca traseira (solidária ao cubo da roda traseira), que possui $16$ dentes.",
+      "command": "Enquanto o ciclista executa $40$ giros completos nos pedais sem parar de pedalar, a roda traseira da bicicleta realiza:",
+      "options": {
+        "A": "$13$ voltas.",
+        "B": "$40$ voltas.",
+        "C": "$80$ voltas.",
+        "D": "$96$ voltas.",
+        "E": "$120$ voltas."
+      },
+      "answer": "E",
+      "resolution": "A mesma quantidade de elos da corrente passa pela coroa e pela catraca, de modo que $N_{\\text{coroa}} \\cdot V_{\\text{coroa}} = N_{\\text{catraca}} \\cdot V_{\\text{catraca}}$. Assim: $48 \\times 40 = 16 \\cdot V_{\\text{catraca}} \\implies V_{\\text{catraca}} = 3 \\times 40 = 120$ voltas completas da roda traseira (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t03-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Uma aeronave executiva cumpre a rota aérea direta entre dois polos industriais em $3\\text{ horas e } 20\\text{ minutos}$, voando a velocidade escalar média de $720\\text{ km/h}$. Para atender a uma janela logística mais restrita, a companhia precisa reduzir o tempo de voo nessa mesma rota em exatos $40\\text{ minutos}$.",
+      "command": "A nova velocidade escalar média que a aeronave deverá desenvolver para cumprir a rota no tempo reduzido é de:",
+      "options": {
+        "A": "$900\\text{ km/h}$",
+        "B": "$840\\text{ km/h}$",
+        "C": "$864\\text{ km/h}$",
+        "D": "$576\\text{ km/h}$",
+        "E": "$960\\text{ km/h}$"
+      },
+      "answer": "A",
+      "resolution": "Convertendo os tempos para minutos: o tempo original é $3 \\times 60 + 20 = 200\\text{ min}$, e o novo tempo desejado é $200 - 40 = 160\\text{ min}$. Como a distância é a mesma ($v_1 \\cdot t_1 = v_2 \\cdot t_2$): $720 \\times 200 = v_2 \\times 160 \\implies v_2 = \\frac{720 \\times 5}{4} = 180 \\times 5 = 900\\text{ km/h}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t03-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Uma rede municipal de saúde destinou R\\$ 72 000,00 em verba suplementar de modernização para ser rateada entre três unidades de pronto atendimento — Unidade Norte, Unidade Leste e Unidade Sul — em partes inversamente proporcionais ao tempo médio de espera na triagem registrado no trimestre, que foi de $12\\text{ minutos}$ na Norte, $15\\text{ minutos}$ na Leste e $20\\text{ minutos}$ na Sul.",
+      "command": "Pela regra estabelecida, a Unidade Norte receberá o montante de:",
+      "options": {
+        "A": "R\\$ 18 000,00",
+        "B": "R\\$ 30 000,00",
+        "C": "R\\$ 24 000,00",
+        "D": "R\\$ 28 800,00",
+        "E": "R\\$ 36 000,00"
+      },
+      "answer": "B",
+      "resolution": "As cotas $\\frac{k}{12}, \\frac{k}{15}$ e $\\frac{k}{20}$ podem ser reduzidas ao denominador comum $\\operatorname{MMC}(12, 15, 20) = 60$: $\\frac{5k + 4k + 3k}{60} = 72\\,000 \\implies \\frac{12k}{60} = 72\\,000 \\implies \\frac{k}{5} = 72\\,000 \\implies k = 360\\,000$. A Unidade Norte recebe $\\frac{k}{12} = \\frac{360\\,000}{12} = \\text{R\\$ } 30\\,000{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t03-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C4-H17",
+      "context": "Para entregar um lote de peças estampadas, uma fábrica colocou $15$ prensas idênticas operando simultaneamente no mesmo regime diário, prevendo concluir todo o pedido em exatos $12$ dias. Ao término do $4^\\circ$ dia de produção, $5$ dessas prensas apresentaram defeito elétrico e permaneceram desligadas até a finalização do pedido pelas demais.",
+      "command": "O número total de dias transcorridos desde o início da produção até a conclusão integral do pedido foi igual a:",
+      "options": {
+        "A": "$12$",
+        "B": "$14$",
+        "C": "$16$",
+        "D": "$18$",
+        "E": "$20$"
+      },
+      "answer": "C",
+      "resolution": "Concluído o $4^\\circ$ dia, restava o volume de produção correspondente a $12 - 4 = 8$ dias de operação das $15$ prensas. Com $5$ prensas paradas, prosseguiram $15 - 5 = 10$ prensas. Pela proporcionalidade inversa no serviço restante: $15 \\times 8 = 10 \\cdot t_{\\text{rest}} \\implies t_{\\text{rest}} = 12$ dias adicionais (distrator A). Somando os $4$ dias iniciais, a produção inteira durou $4 + 12 = 16$ dias (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t03-l03-c01",
+      "kind": "formula",
+      "front": "Qual equação define grandezas inversamente proporcionais $x$ e $y$?",
+      "back": "$x \\cdot y = k$ (produto constante) $\\iff x_1 \\cdot y_1 = x_2 \\cdot y_2$ (multiplica-se em linha reta, nunca cruzado!)."
+    },
+    {
+      "id": "mat-n1-t03-l03-c02",
+      "kind": "formula",
+      "front": "Qual relação liga o número de dentes ($N$) e as rotações ($f$) de duas engrenagens acopladas?",
+      "back": "$N_1 \\cdot f_1 = N_2 \\cdot f_2$ (a engrenagem menor, com menos dentes, gira com maior frequência)."
+    },
+    {
+      "id": "mat-n1-t03-l03-c03",
+      "kind": "definicao",
+      "front": "Como equacionar a divisão de um total $T$ em partes inversamente proporcionais a $(p_1, p_2, p_3)$?",
+      "back": "Escreva as parcelas como $\\frac{k}{p_1} + \\frac{k}{p_2} + \\frac{k}{p_3} = T$, resolva usando $\\operatorname{MMC}(p_1, p_2, p_3)$ e calcule $\\frac{k}{p_i}$."
+    },
+    {
+      "id": "mat-n1-t03-l03-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se $N$ operários fariam uma obra em $D$ dias, mas a equipe muda após $d$ dias, onde entra a regra de três?",
+      "back": "Apenas sobre a **obra restante**: $N_{\\text{inicial}} \\cdot (D - d) = N_{\\text{novo}} \\cdot t_{\\text{restante}}$ (e o tempo total será $d + t_{\\text{restante}}$)."
+    },
+    {
+      "id": "mat-n1-t03-l03-c05",
+      "kind": "relacao",
+      "front": "Se $x$ e $y$ são inversamente proporcionais e $x$ é multiplicado por $\\frac{a}{b}$, o que acontece com $y$?",
+      "back": "$y$ é multiplicado pela fração **inversa** $\\frac{b}{a}$, preservando $x' \\cdot y' = x \\cdot y$."
+    },
+    {
+      "id": "mat-n1-t03-l03-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: toda relação em que $y$ diminui quando $x$ aumenta (como $y = 20 - x$) é inversamente proporcional?",
+      "back": "**Não!** Proporcionalidade inversa exige **produto constante** ($x \\cdot y = k$), não apenas crescimento em sentidos opostos."
+    }
+  ]
+}

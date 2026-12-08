@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t08-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Probabilidade intuitiva e tabelas de dupla entrada",
+  "subtitle": "Razão de Laplace, evento complementar, união sem dupla contagem e recorte do espaço amostral em tabelas 2 × 2",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular probabilidades em espaços equiprováveis ($P(E) = \\frac{n(E)}{n(\\Omega)}$) expressando-as em fração irredutível, decimal e porcentagem.",
+    "Aplicar o evento complementar $P(\\bar{E}) = 1 - P(E)$ para acelerar questões com expressões como 'pelo menos um' ou 'não ser defeituoso'.",
+    "Identificar corretamente o denominador reduzido em tabelas de dupla entrada quando o enunciado restringe o grupo sorteado."
+  ],
+  "prerequisites": ["mat-n1-t08-l03"],
+  "theory": {
+    "hook": "'Sorteando-se ao acaso uma pessoa **dentre apenas aquelas que praticam corrida**, qual a probabilidade de ser mulher?' A palavra **dentre** muda completamente o denominador: quem divide pelo total geral da pesquisa erra de imediato uma questão clássica de probabilidade em tabela no ENEM.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Razão de Laplace, Limites e Evento Complementar",
+        "latex": "P(E) = \\frac{n(E)}{n(\\Omega)}, \\qquad 0 \\le P(E) \\le 1, \\qquad P(\\bar{E}) = 1 - P(E)",
+        "variables": [
+          { "symbol": "\\Omega", "meaning": "Espaço amostral: conjunto de todos os resultados possíveis e igualmente prováveis", "unitSI": "adimensional" },
+          { "symbol": "n(E)", "meaning": "Número de casos favoráveis ao evento E desejado", "unitSI": "adimensional" },
+          { "symbol": "\\bar{E}", "meaning": "Evento complementar ('não ocorrer E'): sempre satisfaz P(E) + P(Ē) = 1 (ou 100%)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Toda probabilidade situa-se obrigatoriamente entre $0$ ($0\\%$, evento impossível) e $1$ ($100\\%$, evento certo). Na união 'A ou B', descontamos a interseção para não contar nenhum elemento duas vezes: $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.",
+        "conditions": "A razão direta $n(E)/n(\\Omega)$ vale quando todos os elementos do espaço amostral têm exatamente a **mesma chance** de ser sorteados (espaço equiprovável)."
+      },
+      {
+        "type": "concept",
+        "title": "Tabelas de Dupla Entrada e Recorte do Espaço Amostral",
+        "intuition": "Em tabelas cruzadas $2 \\times 2$ (por exemplo, sexo $\\times$ hábito, ou diagnóstico real $\\times$ resultado do teste), existem dois tipos de pergunta: sorteio no **universo total** vs. sorteio **restrito a uma única linha ou coluna**.",
+        "formalDefinition": "Quando o comando contém filtros como *'sabendo-se que a pessoa sorteada...'*, *'dentre os que receberam resultado positivo...'* ou *'escolhido aleatoriamente entre os homens...'*, o espaço amostral $\\Omega$ encolhe imediatamente para **apenas o subtotal daquele grupo filtrado** — esse subtotal torna-se o novo denominador da probabilidade (a base intuitiva da probabilidade condicional que será formalizada no Nível 2)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pergunta 'qual urna/opção oferece a maior chance de vitória?' ou pede 'pelo menos um sucesso' em dois sorteios.",
+        "rule": "Para comparar urnas, compare sempre a **razão** (porcentagem de bolas premiadas), nunca a quantidade absoluta isolada! Para 'pelo menos um sucesso', calcule o complementar (**nenhum sucesso**) e faça $1 - P(\\text{nenhum})$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t08-l04-ex01",
+      "title": "Recorte do denominador em tabela de dupla entrada",
+      "statement": "Em um congresso com 150 inscritos, 90 possuem graduação em Engenharia (dos quais 54 falam inglês fluente) e 60 possuem graduação em outras áreas (dos quais 36 falam inglês fluente). Sorteando-se um brinde exclusivamente entre os inscritos que falam inglês fluente, qual é a probabilidade de o premiado ser graduado em Engenharia?",
+      "extractedData": [
+        "Grupo filtrado (novo espaço amostral): todos os fluentes em inglês $= 54 + 36 = 90$ inscritos",
+        "Casos favoráveis dentro desse filtro: engenheiros fluentes $= 54$"
+      ],
+      "strategy": "Ignorar o total geral de $150$ inscritos no denominador, usando apenas o subtotal do filtro ($90$ fluentes).",
+      "steps": [
+        {
+          "reasoning": "Determinamos o tamanho do espaço amostral restrito aos fluentes em inglês:",
+          "expression": "$n(\\Omega_{\\text{filtro}}) = 54 + 36 = 90$"
+        },
+        {
+          "reasoning": "Dividimos os engenheiros fluentes ($54$) pelo total de fluentes ($90$):",
+          "expression": "$P = \\frac{54}{90} = \\frac{6}{10} = 0{,}60 = 60\\%$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos usado $150$ no denominador ($54/150 = 36\\%$), estaríamos respondendo à pergunta diferente 'qual a chance de sortear alguém do congresso inteiro que seja engenheiro E fluente'.",
+      "conclusion": "A probabilidade pedida é de 60% (ou 3/5)."
+    },
+    {
+      "id": "mat-n1-t08-l04-ex02",
+      "title": "Lançamento de dois dados comuns equilibrados",
+      "statement": "Ao lançar simultaneamente dois dados comuns equilibrados (faces numeradas de 1 a 6), qual é a probabilidade de a soma dos números obtidos nas faces superiores ser maior ou igual a 10?",
+      "extractedData": [
+        "Espaço amostral ordenado $(d_1, d_2)$: $6 \\times 6 = 36$ resultados igualmente prováveis",
+        "Evento desejado: $d_1 + d_2 \\ge 10$ (somas $10$, $11$ ou $12$)"
+      ],
+      "strategy": "Listar sistematicamente todos os pares ordenados $(d_1, d_2)$ cuja soma é $10$, $11$ ou $12$ e dividir por $36$.",
+      "steps": [
+        {
+          "reasoning": "Listamos todos os pares favoráveis respeitando a ordem dos dois dados:",
+          "expression": "$\\text{Soma } 10: (4,6),(5,5),(6,4) \\;\\cdot\\; \\text{Soma } 11: (5,6),(6,5) \\;\\cdot\\; \\text{Soma } 12: (6,6) \\implies n(E) = 6$"
+        },
+        {
+          "reasoning": "Aplicamos a razão de Laplace e simplificamos:",
+          "expression": "$P(E) = \\frac{6}{36} = \\frac{1}{6} \\approx 16{,}7\\%$"
+        }
+      ],
+      "sanityCheck": "Notar que $(4, 6)$ e $(6, 4)$ são dois resultados distintos (dado 1 = 4, dado 2 = 6 vs. inverso), enquanto $(5, 5)$ ocorre de apenas uma forma.",
+      "conclusion": "A probabilidade de obter soma maior ou igual a 10 é 1/6."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t08-l04-tr01",
+      "title": "Usar o total geral da tabela no denominador quando o comando filtrou um subgrupo",
+      "mistake": "Diante de 'sorteado dentre os que testaram positivo', dividir pelo total de $500$ pacientes examinados em vez de dividir apenas pelos $120$ resultados positivos.",
+      "fix": "Leia sempre o que vem logo após as expressões **'dentre'**, **'entre'** ou **'sabendo que'**: esse subconjunto é o seu denominador."
+    },
+    {
+      "id": "mat-n1-t08-l04-tr02",
+      "title": "Esquecer que adicionar bolas premiadas também aumenta o total no denominador",
+      "mistake": "Para subir $12/30$ ($40\\%$) para $60\\%$, calcular $60\\%$ de $30$ ($18$) e achar que basta adicionar $6$ bolas premiadas (quando $18/36 = 50\\%$, e não $60\\%$!).",
+      "fix": "Ao adicionar $x$ itens premiados à urna, some $+x$ **no numerador e no denominador**: $\\frac{12 + x}{30 + x} = 0{,}60$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t08-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Uma urna opaca contém $7$ bolas azuis, $5$ bolas verdes e $8$ bolas amarelas, todas de mesmo tamanho e massa. Retirando-se aleatoriamente uma única bola, a probabilidade de ela ser verde é:",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$35\\%$",
+        "C": "$25\\%$",
+        "D": "$40\\%$",
+        "E": "$15\\%$"
+      },
+      "answer": "C",
+      "resolution": "O espaço amostral tem $7 + 5 + 8 = 20$ bolas igualmente prováveis, sendo $5$ verdes. Logo, $P(\\text{verde}) = \\frac{5}{20} = \\frac{1}{4} = 25\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t08-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Em um lote de $250$ sensores ópticos produzidos em um turno, sabe-se que exatamente $15$ apresentam defeito de calibração. Escolhendo-se um sensor desse lote ao acaso, a probabilidade de ele estar **sem defeito** é:",
+      "options": {
+        "A": "$94\\%$",
+        "B": "$6\\%$",
+        "C": "$85\\%$",
+        "D": "$96\\%$",
+        "E": "$92\\%$"
+      },
+      "answer": "A",
+      "resolution": "Pelo evento complementar, a chance de defeito é $\\frac{15}{250} = \\frac{6}{100} = 6\\%$. Portanto, a chance de estar sem defeito é $100\\% - 6\\% = 94\\%$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t08-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "No lançamento simultâneo de dois dados comuns de $6$ faces (numeradas de $1$ a $6$), a probabilidade de a soma dos números obtidos nas duas faces superiores ser exatamente igual a $9$ é:",
+      "options": {
+        "A": "$\\frac{1}{12}$",
+        "B": "$\\frac{1}{6}$",
+        "C": "$\\frac{1}{18}$",
+        "D": "$\\frac{1}{9}$",
+        "E": "$\\frac{5}{36}$"
+      },
+      "answer": "D",
+      "resolution": "Dentre os $6 \\times 6 = 36$ pares ordenados possíveis, os que somam $9$ são $(3, 6)$, $(4, 5)$, $(5, 4)$ e $(6, 3)$ ($4$ casos favoráveis). Logo, $P = \\frac{4}{36} = \\frac{1}{9}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t08-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Sorteia-se ao acaso um cartão de um conjunto numerado de $1$ a $30$. A probabilidade de o número sorteado ser **múltiplo de $4$ ou múltiplo de $10$** é:",
+      "options": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{7}{30}$",
+        "C": "$\\frac{1}{10}$",
+        "D": "$\\frac{4}{15}$",
+        "E": "$\\frac{3}{10}$"
+      },
+      "answer": "E",
+      "resolution": "Os múltiplos de $4$ até $30$ são $\\{4, 8, 12, 16, 20, 24, 28\\}$ ($7$ números) e os de $10$ são $\\{10, 20, 30\\}$ ($3$ números). Como o $20$ aparece nos dois conjuntos, descontamos $1$: $n(E) = 7 + 3 - 1 = 9$. Assim, $P = \\frac{9}{30} = \\frac{3}{10}$ (alternativa E; o distrator A conta o $20$ duas vezes)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t08-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um estudo municipal entrevistou $200$ adultos sobre a prática regular de corrida de rua: entre os $80$ homens entrevistados, $32$ praticam corrida regularmente e $48$ não praticam; entre as $120$ mulheres entrevistadas, $48$ praticam corrida regularmente e $72$ não praticam.",
+      "command": "Sorteando-se ao acaso um entrevistado **dentre apenas aqueles que praticam corrida regularmente**, qual é a probabilidade de a pessoa sorteada ser mulher?",
+      "options": {
+        "A": "$60\\%$",
+        "B": "$24\\%$",
+        "C": "$40\\%$",
+        "D": "$48\\%$",
+        "E": "$66{,}7\\%$"
+      },
+      "answer": "A",
+      "resolution": "O filtro 'dentre apenas aqueles que praticam corrida' restringe o denominador ao subtotal de praticantes: $32 + 48 = 80$ pessoas. Dentre essas $80$ pessoas, $48$ são mulheres. Portanto, $P = \\frac{48}{80} = \\frac{3}{5} = 60\\%$ (alternativa A; o distrator B divide erroneamente pelo total geral de $200$)."
+    },
+    {
+      "id": "mat-n1-t08-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Na validação clínica de um teste rápido aplicado a $500$ voluntários, constatou-se que $100$ voluntários estavam realmente infectados (dos quais $90$ obtiveram resultado positivo e $10$ obtiveram resultado negativo) e $400$ voluntários não estavam infectados (dos quais $30$ obtiveram resultado falso positivo e $370$ obtiveram resultado negativo).",
+      "command": "Escolhendo-se ao acaso um voluntário **dentre todos aqueles que receberam resultado positivo no teste**, a probabilidade de ele estar realmente infectado é:",
+      "options": {
+        "A": "$18\\%$",
+        "B": "$75\\%$",
+        "C": "$90\\%$",
+        "D": "$24\\%$",
+        "E": "$80\\%$"
+      },
+      "answer": "B",
+      "resolution": "O grupo filtrado de todos os resultados positivos soma $90 + 30 = 120$ voluntários. Dentre esses $120$, exatamente $90$ estavam realmente infectados. Logo, $P = \\frac{90}{120} = \\frac{3}{4} = 75\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t08-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Em um sorteio promocional, uma caixa contém $3$ cupons verdes e $2$ cupons vermelhos (premiados). Um cliente sorteia um cupom, registra a cor, **devolve o cupom à caixa** (sorteio com reposição) e realiza um segundo sorteio nas mesmas condições, vencendo o brinde se retirar **pelo menos um** cupom vermelho nos dois sorteios.",
+      "command": "Qual é a probabilidade de esse cliente vencer o brinde?",
+      "options": {
+        "A": "$36\\%$",
+        "B": "$40\\%$",
+        "C": "$64\\%$",
+        "D": "$80\\%$",
+        "E": "$56\\%$"
+      },
+      "answer": "C",
+      "resolution": "A probabilidade de sortear verde em um sorteio é $\\frac{3}{5} = 0{,}6$. Pelo evento complementar, a probabilidade de **não** tirar nenhum vermelho (ou seja, tirar verde nos dois sorteios independentes) é $0{,}6 \\times 0{,}6 = 0{,}36 = 36\\%$ (distrator A). Logo, $P(\\text{pelo menos um vermelho}) = 1 - 0{,}36 = 0{,}64 = 64\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t08-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Na etapa final de uma gincana técnica, um participante pode escolher apenas uma dentre cinco urnas opacas para retirar uma única esfera e ganhar o prêmio caso a esfera seja dourada. As composições (esferas douradas; total de esferas na urna) são: Urna 1 $(3;\\; 15)$, Urna 2 $(5;\\; 20)$, Urna 3 $(7;\\; 25)$, Urna 4 $(9;\\; 30)$ e Urna 5 $(11;\\; 40)$.",
+      "command": "Para maximizar sua probabilidade de ganhar o prêmio, o participante deve escolher a:",
+      "options": {
+        "A": "Urna 1",
+        "B": "Urna 2",
+        "C": "Urna 3",
+        "D": "Urna 4",
+        "E": "Urna 5"
+      },
+      "answer": "D",
+      "resolution": "Calculando a razão de cada urna: Urna 1 $= 3/15 = 20\\%$; Urna 2 $= 5/20 = 25\\%$; Urna 3 $= 7/25 = 28\\%$; Urna 4 $= 9/30 = 30\\%$; Urna 5 $= 11/40 = 27{,}5\\%$. Mesmo a Urna 5 tendo mais esferas douradas em termos absolutos ($11$), a maior probabilidade é da Urna 4 ($30\\%$, alternativa D)."
+    },
+    {
+      "id": "mat-n1-t08-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Uma caixa de sorteio de uma feira científica contém atualmente $12$ fichas premiadas e $18$ fichas comuns (sem prêmio), totalizando $30$ fichas. A organização decidiu acrescentar apenas fichas premiadas extras à caixa, sem retirar nenhuma ficha já existente, de modo que a probabilidade de um visitante retirar uma ficha premiada ao acaso suba para exatamente $60\\%$.",
+      "command": "Quantas fichas premiadas extras devem ser acrescentadas à caixa?",
+      "options": {
+        "A": "$6$",
+        "B": "$9$",
+        "C": "$12$",
+        "D": "$18$",
+        "E": "$15$"
+      },
+      "answer": "E",
+      "resolution": "Acrescentando $x$ fichas premiadas, o numerador passa a $(12 + x)$ e o total de fichas no denominador passa a $(30 + x)$. Impondo $P = 60\\% = \\frac{3}{5}$: $\\frac{12 + x}{30 + x} = \\frac{3}{5} \\implies 5(12 + x) = 3(30 + x) \\implies 60 + 5x = 90 + 3x \\implies 2x = 30 \\implies x = 15$ fichas (alternativa E; o distrator A esquece de somar $x$ ao denominador)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t08-l04-c01",
+      "kind": "formula",
+      "front": "Qual é a definição de probabilidade de Laplace em um espaço equiprovável e qual é seu intervalo válido?",
+      "back": "$P(E) = \\frac{n(E)}{n(\\Omega)}$, sempre com $0 \\le P(E) \\le 1$ (ou $0\\%$ a $100\\%$)."
+    },
+    {
+      "id": "mat-n1-t08-l04-c02",
+      "kind": "formula",
+      "front": "Como calcular rapidamente a probabilidade do evento complementar $\\bar{E}$ ('pelo menos um' ou 'não ocorrer $E$')?",
+      "back": "$P(\\bar{E}) = 1 - P(E)$ — por exemplo, $P(\\text{pelo menos 1 sucesso}) = 1 - P(\\text{nenhum sucesso})$."
+    },
+    {
+      "id": "mat-n1-t08-l04-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em uma tabela $2 \\times 2$, o que muda no cálculo quando o comando diz 'dentre os que testaram positivo...'?",
+      "back": "O denominador deixa de ser o total geral da tabela e passa a ser **exclusivamente o subtotal da linha/coluna filtrada**."
+    },
+    {
+      "id": "mat-n1-t08-l04-c04",
+      "kind": "formula",
+      "front": "Na contagem da união 'ser múltiplo de $A$ **ou** múltiplo de $B$', como evitar a dupla contagem?",
+      "back": "Use inclusão-exclusão: $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ (subtraia os múltiplos comuns!)."
+    },
+    {
+      "id": "mat-n1-t08-l04-c05",
+      "kind": "pegadinha",
+      "front": "Ao adicionar $x$ bolas premiadas em uma urna que tinha $a$ premiadas num total $N$, qual fração dá a nova probabilidade?",
+      "back": "$\\frac{a + x}{N + x}$ (nunca esqueça de somar $+x$ também no denominador $N$!)."
+    },
+    {
+      "id": "mat-n1-t08-l04-c06",
+      "kind": "relacao",
+      "front": "No lançamento simultâneo de dois dados comuns equilibrados, quantos pares ordenados existem em $\\Omega$?",
+      "back": "$6 \\times 6 = 36$ resultados igualmente prováveis — lembrando que $(3, 6)$ e $(6, 3)$ são dois resultados distintos."
+    }
+  ]
+}

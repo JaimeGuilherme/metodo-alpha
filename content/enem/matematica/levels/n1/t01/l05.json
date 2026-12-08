@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t01-l05",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Frações II: produto, divisão, dízimas e fração do restante",
+  "subtitle": "Fração como operador multiplicativo, divisão de frações empilhadas e fração geratriz no ENEM",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Multiplicar e dividir frações aplicando simplificação cruzada prévia e distinguindo o traço principal em frações empilhadas.",
+    "Converter decimais exatos e dízimas periódicas simples e compostas em suas frações geratrizes irredutíveis.",
+    "Resolver em uma única linha problemas sequenciais de 'fração do restante' pelo produto das frações remanescentes."
+  ],
+  "prerequisites": ["mat-n1-t01-l04"],
+  "theory": {
+    "hook": "'Gastou 1/4 da reserva e, do restante, aplicou 3/5...' — esse padrão sequencial aparece dezenas de vezes nas provas do INEP. Quem encadeia os fatores complementares resolve em três linhas o que travaria quem tenta somar frações de bases diferentes.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Produto e Divisão de Frações (Operador 'de' e Inverso Multiplicativo)",
+        "latex": "\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d} \\qquad \\text{e} \\qquad \\frac{\\frac{a}{b}}{\\frac{c}{d}} = \\frac{a}{b} \\cdot \\frac{d}{c}",
+        "variables": [
+          { "symbol": "a/b", "meaning": "Primeira fração (ou numerador principal na fração empilhada)", "unitSI": "adimensional" },
+          { "symbol": "c/d", "meaning": "Segunda fração não nula (c != 0, d != 0 na divisão)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em português matemático, a preposição **'de'** traduz-se sempre por multiplicação: calcular '$\\frac{2}{5}$ de $\\frac{3}{4}$ de $X$' significa efetuar $\\frac{2}{5} \\cdot \\frac{3}{4} \\cdot X$.",
+        "conditions": "Na divisão, $b \\neq 0$, $c \\neq 0$ e $d \\neq 0$. Simplifique fatores comuns entre numeradores e denominadores **antes** de multiplicar para manter números pequenos."
+      },
+      {
+        "type": "mechanism",
+        "title": "Método algébrico universal da Fração Geratriz (sem decorar regras frágeis)",
+        "steps": [
+          "1. Chame a dízima periódica de $x$ (ex.: $x = 1{,}1666\\dots$).",
+          "2. Multiplique $x$ por uma potência de $10$ que deixe a vírgula imediatamente **antes** do período ($10x = 11{,}666\\dots$) e por outra potência de $10$ que avance exatamente **um período completo** ($100x = 116{,}666\\dots$).",
+          "3. Subtraia as duas equações para eliminar a cauda infinita ($100x - 10x = 116 - 11 \\implies 90x = 105$) e simplifique a fração resultante ($x = \\frac{105}{90} = \\frac{7}{6}$)."
+        ],
+        "summary": "Atalho direto para dízimas simples sem antiperíodo: $0{,}aaaa\\dots = \\frac{a}{9}$ e $0{,}ababab\\dots = \\frac{ab}{99}$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O problema retira sucessivamente frações sobre o que SOBROU da etapa anterior ('gastou f₁ do total; depois f₂ do restante; depois f₃ do novo restante').",
+        "rule": "Não some $f_1 + f_2 + f_3$! Multiplique diretamente as **frações que permanecem** em cada etapa: $\\text{Saldo Final} = (1 - f_1) \\cdot (1 - f_2) \\cdot (1 - f_3) \\cdot \\text{Total}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t01-l05-ex01",
+      "title": "Cadeia de 'frações do restante' pelo produto dos complementos",
+      "statement": "Um pesquisador utilizou 1/3 de uma verba científica em reagentes; do valor restante, destinou 2/5 para calibração de sensores; e, do novo saldo, empregou 1/4 em logística, restando ainda R\\$ 2 700,00 em caixa. Qual era o valor inicial da verba?",
+      "extractedData": [
+        "1ª retirada: $\\frac{1}{3}$ do total $\\implies$ permanece $\\frac{2}{3}$",
+        "2ª retirada: $\\frac{2}{5}$ do restante $\\implies$ permanece $\\frac{3}{5}$ do restante",
+        "3ª retirada: $\\frac{1}{4}$ do novo saldo $\\implies$ permanece $\\frac{3}{4}$ do novo saldo = $\\text{R\\$ } 2\\,700{,}00$"
+      ],
+      "strategy": "Multiplicar os três fatores de permanência sobre a verba total $V$, cancelar fatores cruzados e igualar a R\\$ 2 700,00.",
+      "steps": [
+        {
+          "reasoning": "Escrevemos a fração final remanescente como produto dos complementos e simplificamos:",
+          "expression": "$f_{\\text{final}} = \\frac{2}{3} \\cdot \\frac{3}{5} \\cdot \\frac{3}{4} = \\frac{18}{60} = \\frac{3}{10}$"
+        },
+        {
+          "reasoning": "Igualamos a fração final ao saldo em reais para achar V:",
+          "expression": "$\\frac{3}{10} \\cdot V = 2\\,700 \\implies V = \\frac{2\\,700 \\times 10}{3} = \\text{R\\$ } 9\\,000{,}00$"
+        }
+      ],
+      "sanityCheck": "Conferência etapa a etapa: de $9\\,000$, gasta $\\frac{1}{3}$ ($3\\,000$) e sobram $6\\,000$; gasta $\\frac{2}{5}$ de $6\\,000$ ($2\\,400$) e sobram $3\\,600$; gasta $\\frac{1}{4}$ de $3\\,600$ ($900$) e sobram exatamente $\\text{R\\$ } 2\\,700{,}00$.",
+      "conclusion": "O valor inicial da verba científica era R\\$ 9 000,00."
+    },
+    {
+      "id": "mat-n1-t01-l05-ex02",
+      "title": "Expressão com dízimas periódicas simples e compostas",
+      "statement": "Determine na forma de fração irredutível o valor exato de $E = \\frac{0{,}444\\dots + 0{,}25}{1{,}1666\\dots}$.",
+      "extractedData": [
+        "Dízima simples: $0{,}444\\dots = \\frac{4}{9}$",
+        "Decimal exato: $0{,}25 = \\frac{25}{100} = \\frac{1}{4}$",
+        "Dízima composta no denominador: $x = 1{,}1666\\dots$"
+      ],
+      "strategy": "Converter cada número para sua fração geratriz irredutível, somar o numerador e multiplicar pelo inverso do denominador.",
+      "steps": [
+        {
+          "reasoning": "Obtemos a geratriz de x = 1,1666... subtraindo 10x de 100x:",
+          "expression": "$100x - 10x = 116{,}666\\dots - 11{,}666\\dots \\implies 90x = 105 \\implies x = \\frac{105}{90} = \\frac{7}{6}$"
+        },
+        {
+          "reasoning": "Calculamos a soma no numerador com MMC(9, 4) = 36:",
+          "expression": "$\\frac{4}{9} + \\frac{1}{4} = \\frac{16 + 9}{36} = \\frac{25}{36}$"
+        },
+        {
+          "reasoning": "Dividimos pelo denominador multiplicando pelo seu inverso 6/7:",
+          "expression": "$E = \\frac{25}{36} \\cdot \\frac{6}{7} = \\frac{25}{6 \\cdot 7} = \\frac{25}{42}$"
+        }
+      ],
+      "sanityCheck": "Numericamente, $0{,}444 + 0{,}25 = 0{,}694$ dividido por $1{,}167$ vale cerca de $0{,}595$; e $\\frac{25}{42} \\approx 0{,}595$.",
+      "conclusion": "O valor exato da expressão é 25/42."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t01-l05-tr01",
+      "title": "Somar diretamente frações calculadas sobre bases diferentes",
+      "mistake": "Se alguém gasta $\\frac{1}{3}$ do salário e depois $\\frac{2}{5}$ **do restante**, somar $\\frac{1}{3} + \\frac{2}{5} = \\frac{11}{15}$ como se os $\\frac{2}{5}$ incidissem sobre o salário inteiro.",
+      "fix": "Sublinhe as palavras **'do restante'**! Nesse caso, a segunda parcela vale $\\frac{2}{5} \\cdot \\left(1 - \\frac{1}{3}\\right) = \\frac{2}{5} \\cdot \\frac{2}{3} = \\frac{4}{15}$ do total."
+    },
+    {
+      "id": "mat-n1-t01-l05-tr02",
+      "title": "Trocar o traço principal em frações empilhadas ou escrever 0,444... = 4/10",
+      "mistake": "Tratar $\\frac{12/3}{2}$ e $\\frac{12}{3/2}$ como iguais, ou trocar dízima periódica $0{,}444\\dots$ ($\\frac{4}{9}$) pelo decimal truncado $0{,}4$ ($\\frac{4}{10}$).",
+      "fix": "O traço principal (alinhado ao sinal de $=$) define quem é o divisor: só se inverte a fração que está **abaixo** do traço principal. E dízimas simples levam denominador $9$ ($99, 999\\dots$), nunca $10$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t01-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Simplificando a fração composta $\\frac{\\frac{3}{5} \\cdot \\frac{10}{9}}{\\frac{4}{15}}$, obtém-se como resultado:",
+      "options": {
+        "A": "$\\frac{8}{45}$",
+        "B": "$\\frac{2}{5}$",
+        "C": "$\\frac{3}{2}$",
+        "D": "$\\frac{5}{2}$",
+        "E": "$\\frac{15}{8}$"
+      },
+      "answer": "D",
+      "resolution": "No numerador principal, simplificamos cruzado ($3$ com $9$, e $10$ com $5$): $\\frac{3}{5} \\cdot \\frac{10}{9} = \\frac{1}{1} \\cdot \\frac{2}{3} = \\frac{2}{3}$. Em seguida, dividimos por $\\frac{4}{15}$ multiplicando pelo inverso: $\\frac{2}{3} \\cdot \\frac{15}{4} = \\frac{1}{1} \\cdot \\frac{5}{2} = \\frac{5}{2}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t01-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "A soma das dízimas periódicas $0{,}363636\\dots + 0{,}555\\dots$ corresponde à seguinte fração irredutível:",
+      "options": {
+        "A": "$\\frac{41}{99}$",
+        "B": "$\\frac{91}{99}$",
+        "C": "$\\frac{91}{100}$",
+        "D": "$\\frac{9}{11}$",
+        "E": "$\\frac{41}{45}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo cada dízima para sua geratriz: $0{,}363636\\dots = \\frac{36}{99} = \\frac{4}{11}$ e $0{,}555\\dots = \\frac{5}{9}$. Com $\\operatorname{MMC}(11, 9) = 99$, somamos: $\\frac{4}{11} + \\frac{5}{9} = \\frac{36 + 55}{99} = \\frac{91}{99}$. Como $91 = 7 \\times 13$ não compartilha fatores primos com $99 = 3^2 \\times 11$, a fração é irredutível (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t01-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Sejam $A = \\frac{\\frac{12}{3}}{2}$ e $B = \\frac{12}{\\frac{3}{2}}$, em que o traço mais longo indica a divisão principal. O valor da diferença $B - A$ é:",
+      "options": {
+        "A": "$0$",
+        "B": "$4$",
+        "C": "$-6$",
+        "D": "$6$",
+        "E": "$10$"
+      },
+      "answer": "D",
+      "resolution": "Em $A$, o divisor principal é $2$ ($\\frac{2}{1}$): $A = \\frac{12}{3} \\cdot \\frac{1}{2} = 4 \\cdot \\frac{1}{2} = 2$. Em $B$, o divisor principal é $\\frac{3}{2}$: $B = 12 \\cdot \\frac{2}{3} = 8$. Portanto, $B - A = 8 - 2 = 6$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t01-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H1",
+      "command": "A fração geratriz irredutível da dízima periódica composta $2{,}1333\\dots$ é:",
+      "options": {
+        "A": "$\\frac{213}{100}$",
+        "B": "$\\frac{213}{99}$",
+        "C": "$\\frac{192}{99}$",
+        "D": "$\\frac{31}{15}$",
+        "E": "$\\frac{32}{15}$"
+      },
+      "answer": "E",
+      "resolution": "Fazendo $x = 2{,}1333\\dots$, temos $10x = 21{,}333\\dots$ e $100x = 213{,}333\\dots$. Subtraindo a primeira da segunda: $90x = 213 - 21 = 192 \\implies x = \\frac{192}{90}$. Simplificando ambos os termos por $\\operatorname{MDC}(192, 90) = 6$, obtemos $\\frac{32}{15}$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t01-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um laboratório biotecnológico produziu um lote de $45\\text{ litros}$ de reagente tampão, que será integralmente fracionado em ampolas estéreis com volume interno exato de $\\frac{3}{20}$ de litro cada uma, sem perdas no processo.",
+      "command": "A quantidade total de ampolas preenchidas com esse lote será igual a:",
+      "options": {
+        "A": "$300$",
+        "B": "$270$",
+        "C": "$150$",
+        "D": "$320$",
+        "E": "$675$"
+      },
+      "answer": "A",
+      "resolution": "Dividimos o volume total do lote pela capacidade de uma ampola multiplicando pelo inverso da fração: $N = 45 \\div \\frac{3}{20} = 45 \\times \\frac{20}{3} = 15 \\times 20 = 300$ ampolas (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t01-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "No planejamento ambiental de uma fazenda, $\\frac{1}{4}$ de sua área total é mantido como reserva florestal nativa. Da área **restante**, $\\frac{3}{5}$ são ocupados por lavoura de grãos e a parcela remanescente, equivalente a $90\\text{ hectares}$, é destinada à integração pecuária.",
+      "command": "Qual é a área total dessa fazenda, em hectares?",
+      "options": {
+        "A": "$240$",
+        "B": "$300$",
+        "C": "$360$",
+        "D": "$600$",
+        "E": "$225$"
+      },
+      "answer": "B",
+      "resolution": "Após reservar $\\frac{1}{4}$ para mata nativa, restam $\\frac{3}{4}$ da fazenda. Como $\\frac{3}{5}$ desse restante vão para grãos, sobram $\\frac{2}{5}$ desse restante para pecuária, ou seja, $\\frac{2}{5} \\cdot \\frac{3}{4} = \\frac{3}{10}$ da área total $A$. Igualando aos $90\\text{ ha}$: $\\frac{3}{10} \\cdot A = 90 \\implies A = \\frac{90 \\times 10}{3} = 300\\text{ hectares}$ (alternativa B). O distrator D surge ao somar indevidamente $\\frac{1}{4} + \\frac{3}{5} = \\frac{17}{20}$."
+    },
+    {
+      "id": "mat-n1-t01-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma liga metálica automotiva é fundida exclusivamente com cobre, zinco e estanho. O cobre responde por $\\frac{3}{5}$ da massa total da liga; da massa que **não é cobre**, o estanho representa exatamente $\\frac{1}{4}$, cabendo ao zinco completar a composição.",
+      "command": "Em um componente maciço de $800\\text{ g}$ fabricado com essa liga, a massa de zinco presente é igual a:",
+      "options": {
+        "A": "$80\\text{ g}$",
+        "B": "$120\\text{ g}$",
+        "C": "$240\\text{ g}$",
+        "D": "$320\\text{ g}$",
+        "E": "$480\\text{ g}$"
+      },
+      "answer": "C",
+      "resolution": "A parcela que não é cobre equivale a $1 - \\frac{3}{5} = \\frac{2}{5}$ da liga. Dentro dessa parcela, se $\\frac{1}{4}$ é estanho, o complemento $1 - \\frac{1}{4} = \\frac{3}{4}$ é zinco. Assim, o zinco representa $\\frac{3}{4} \\cdot \\frac{2}{5} = \\frac{3}{10}$ da massa total. Em uma peça de $800\\text{ g}$, há $\\frac{3}{10} \\times 800 = 240\\text{ g}$ de zinco (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t01-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um ciclista planejou concluir uma travessia serrana em três etapas diárias. No primeiro dia, percorreu $\\frac{2}{7}$ da distância total; no segundo dia, percorreu $\\frac{3}{5}$ do trecho que **ainda faltava** para o destino; e no terceiro dia completou os $28\\text{ km}$ finais.",
+      "command": "A extensão total dessa travessia serrana é de:",
+      "options": {
+        "A": "$70\\text{ km}$",
+        "B": "$84\\text{ km}$",
+        "C": "$105\\text{ km}$",
+        "D": "$98\\text{ km}$",
+        "E": "$140\\text{ km}$"
+      },
+      "answer": "D",
+      "resolution": "Ao término do primeiro dia, faltavam $1 - \\frac{2}{7} = \\frac{5}{7}$ da travessia. Como no segundo dia o ciclista cumpriu $\\frac{3}{5}$ desse trecho pendente, restaram $1 - \\frac{3}{5} = \\frac{2}{5}$ dele para o terceiro dia: $f_3 = \\frac{2}{5} \\cdot \\frac{5}{7} = \\frac{2}{7}$ da distância total $L$. Logo, $\\frac{2}{7} \\cdot L = 28 \\implies L = 14 \\times 7 = 98\\text{ km}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t01-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H5",
+      "context": "Em um ensaio mecânico de restituição elástica, uma esfera é abandonada a partir do repouso de uma altura vertical $H$ acima de uma bancada rígida. Observa-se que, imediatamente após cada impacto com a bancada, a esfera sobe até atingir uma altura máxima equivalente a $\\frac{2}{3}$ da altura de queda imediatamente anterior.",
+      "command": "Sabendo que após o terceiro impacto com a bancada a esfera atingiu altura máxima de $32\\text{ cm}$, a altura inicial $H$ da qual ela foi abandonada foi de:",
+      "options": {
+        "A": "$48\\text{ cm}$",
+        "B": "$72\\text{ cm}$",
+        "C": "$96\\text{ cm}$",
+        "D": "$144\\text{ cm}$",
+        "E": "$108\\text{ cm}$"
+      },
+      "answer": "E",
+      "resolution": "Cada impacto multiplica a altura anterior por $\\frac{2}{3}$. Após três impactos sucessivos, a altura atingida é $h_3 = \\frac{2}{3} \\cdot \\frac{2}{3} \\cdot \\frac{2}{3} \\cdot H = \\frac{8}{27}H$. Igualando a $32\\text{ cm}$: $\\frac{8}{27}H = 32 \\implies H = \\frac{32 \\times 27}{8} = 4 \\times 27 = 108\\text{ cm}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t01-l05-c01",
+      "kind": "formula",
+      "front": "Como dividir uma fração $\\frac{a}{b}$ por outra fração não nula $\\frac{c}{d}$?",
+      "back": "Conserve a fração do numerador principal e multiplique pelo inverso da fração divisora: $\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}$."
+    },
+    {
+      "id": "mat-n1-t01-l05-c02",
+      "kind": "definicao",
+      "front": "O que significa a preposição 'de' entre frações e números (ex.: '$\\frac{2}{5}$ de $\\frac{3}{4}$ de $N$')?",
+      "back": "Significa **multiplicação direta**: $\\frac{2}{5} \\cdot \\frac{3}{4} \\cdot N = \\frac{3}{10}N$."
+    },
+    {
+      "id": "mat-n1-t01-l05-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se retiro $f_1$ do total e depois $f_2$ **do restante**, qual fração do total sobra no final?",
+      "back": "Sobra o produto dos complementos: $(1 - f_1)(1 - f_2)$ do total (nunca some $f_1 + f_2$ diretamente!)."
+    },
+    {
+      "id": "mat-n1-t01-l05-c04",
+      "kind": "formula",
+      "front": "Quais são as frações geratrizes das dízimas periódicas simples $0{,}aaa\\dots$ e $0{,}ababab\\dots$?",
+      "back": "$0{,}aaa\\dots = \\frac{a}{9}$ (um $9$ para período de $1$ dígito) e $0{,}ababab\\dots = \\frac{ab}{99}$ (dois $9$ para período de $2$ dígitos)."
+    },
+    {
+      "id": "mat-n1-t01-l05-c05",
+      "kind": "definicao",
+      "front": "Como achar sem decoreba a fração geratriz de uma dízima composta como $x = 2{,}1333\\dots$?",
+      "back": "Alinhe a vírgula antes e depois de um período e subtraia: $100x - 10x = 213 - 21 \\implies 90x = 192 \\implies x = \\frac{32}{15}$."
+    },
+    {
+      "id": "mat-n1-t01-l05-c06",
+      "kind": "relacao",
+      "front": "Qual a diferença entre $\\frac{a/b}{c}$ e $\\frac{a}{b/c}$ segundo o traço principal de fração?",
+      "back": "$\\frac{a/b}{c} = \\frac{a}{b} \\cdot \\frac{1}{c} = \\frac{a}{bc}$, enquanto $\\frac{a}{b/c} = a \\cdot \\frac{c}{b} = \\frac{ac}{b}$ (só se inverte quem está abaixo do traço principal)."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t02-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Radiciação, expoente fracionário e racionalização essencial",
+  "subtitle": "Simplificação de radicais, ponte raiz ↔ potência fracionária e eliminação de raízes no denominador",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Converter raízes em potências de expoente racional ($\\sqrt[n]{a^m} = a^{m/n}$) e simplificar radicais extraindo fatores primos.",
+    "Somar e subtrair expressões com radicais reduzindo-as previamente a radicais semelhantes.",
+    "Racionalizar denominadores monômios ($\\frac{k}{\\sqrt{a}}$) e binômios ($\\frac{k}{\\sqrt{a} \\pm \\sqrt{b}}$) para coincidir com o padrão das alternativas do INEP."
+  ],
+  "prerequisites": ["mat-n1-t02-l02"],
+  "theory": {
+    "hook": "Você aplica Pitágoras ou trigonometria perfeitamente, chega em $\\frac{18}{\\sqrt{12}}$ e olha as cinco alternativas do ENEM: nenhuma delas tem raiz embaixo! Simplificar radicais e racionalizar denominadores é o acabamento obrigatório das questões de Geometria e Física.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Ponte Expoente Fracionário ↔ Radical e Propriedades",
+        "latex": "a^{\\frac{m}{n}} = \\sqrt[n]{a^m} = \\left(\\sqrt[n]{a}\\right)^m, \\qquad \\sqrt[n]{a \\cdot b} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}",
+        "variables": [
+          { "symbol": "a, b", "meaning": "Radicandos reais positivos (a > 0, b > 0)", "unitSI": "adimensional" },
+          { "symbol": "n", "meaning": "Índice inteiro do radical (n >= 2) — vai para o DENOMINADOR do expoente", "unitSI": "adimensional" },
+          { "symbol": "m", "meaning": "Expoente inteiro do radicando — vai para o NUMERADOR do expoente", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Ao calcular $a^{m/n}$ numericamente, extraia **primeiro** a raiz $n$-ésima e eleve a $m$ depois: $81^{3/4} = (\\sqrt[4]{81})^3 = 3^3 = 27$ (muito mais rápido do que calcular $81^3$!).",
+        "conditions": "O radical distribui-se apenas sobre **produto e divisão** ($\\sqrt{a \\cdot b} = \\sqrt{a}\\sqrt{b}$). Jamais separe soma ou subtração dentro da raiz: $\\sqrt{a^2 + b^2} \\neq a + b$ (ex.: $\\sqrt{9 + 16} = \\sqrt{25} = 5 \\neq 3 + 4$)."
+      },
+      {
+        "type": "concept",
+        "title": "Extração de fatores, radicais semelhantes e aproximações usuais",
+        "intuition": "Fatorar o radicando permite retirar da raiz quadrada cada par de fatores primos iguais: $\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$. Só podemos somar coeficientes de radicais que tenham exatamente o mesmo índice e o mesmo radicando.",
+        "formalDefinition": "Após simplificar cada parcela (ex.: $5\\sqrt{2} + 3\\sqrt{2} = 8\\sqrt{2}$), caso o enunciado forneça aproximação decimal ou peça estimativa, memorize as duas constantes mais cobradas no ENEM: $\\sqrt{2} \\approx 1{,}41$ e $\\sqrt{3} \\approx 1{,}73$ (além de $\\sqrt{5} \\approx 2{,}24$)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O resultado final contém raiz no denominador e precisa ser racionalizado.",
+        "rule": "• **Raiz quadrada isolada** ($\\frac{k}{\\sqrt{a}}$): multiplique em cima e embaixo por $\\sqrt{a} \\implies \\frac{k\\sqrt{a}}{a}$.\n• **Soma ou diferença com raízes** ($\\frac{k}{\\sqrt{a} \\pm \\sqrt{b}}$): multiplique pelo **conjugado** ($\\sqrt{a} \\mp \\sqrt{b}$), usando $(x - y)(x + y) = x^2 - y^2 \\implies \\frac{k(\\sqrt{a} \\mp \\sqrt{b})}{a - b}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t02-l03-ex01",
+      "title": "Redução a radicais semelhantes por fatoração",
+      "statement": "Simplifique completamente a expressão $E = 3\\sqrt{50} - 2\\sqrt{18} + \\sqrt{98}$.",
+      "extractedData": [
+        "Radicandos compostos: $50 = 25 \\cdot 2$, $18 = 9 \\cdot 2$ e $98 = 49 \\cdot 2$"
+      ],
+      "strategy": "Extrair o maior quadrado perfeito de cada radicando para converter todos em múltiplos de $\\sqrt{2}$.",
+      "steps": [
+        {
+          "reasoning": "Simplificamos individualmente cada raiz quadrada:",
+          "expression": "$\\sqrt{50} = 5\\sqrt{2}, \\qquad \\sqrt{18} = 3\\sqrt{2}, \\qquad \\sqrt{98} = 7\\sqrt{2}$"
+        },
+        {
+          "reasoning": "Substituímos na expressão original e colocamos √2 em evidência:",
+          "expression": "$E = 3(5\\sqrt{2}) - 2(3\\sqrt{2}) + 7\\sqrt{2} = (15 - 6 + 7)\\sqrt{2} = 16\\sqrt{2}$"
+        }
+      ],
+      "sanityCheck": "Em valores aproximados ($\\sqrt{2} \\approx 1{,}414$): $3(7{,}07) - 2(4{,}24) + 9{,}90 = 21{,}21 - 8{,}48 + 9{,}90 = 22{,}63$; e $16 \\times 1{,}414 = 22{,}624$.",
+      "conclusion": "A forma simplificada é 16√2."
+    },
+    {
+      "id": "mat-n1-t02-l03-ex02",
+      "title": "Expoente fracionário combinado com racionalização por conjugado",
+      "statement": "Determine a forma simplificada e sem radicais no denominador de $V = 8^{2/3} + \\frac{12}{\\sqrt{7} - \\sqrt{3}}$.",
+      "extractedData": [
+        "Potência fracionária: $8^{2/3} = (\\sqrt[3]{8})^2$",
+        "Fração com denominador binômio: $\\sqrt{7} - \\sqrt{3}$ (conjugado: $\\sqrt{7} + \\sqrt{3}$)"
+      ],
+      "strategy": "Avaliar $8^{2/3}$ extraindo primeiro a raiz cúbica e racionalizar a fração multiplicando numerador e denominador por $\\sqrt{7} + \\sqrt{3}$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a potência de expoente racional:",
+          "expression": "$8^{2/3} = (\\sqrt[3]{8})^2 = 2^2 = 4$"
+        },
+        {
+          "reasoning": "Multiplicamos a fração pelo conjugado aplicando diferença de quadrados no denominador:",
+          "expression": "$\\frac{12(\\sqrt{7} + \\sqrt{3})}{(\\sqrt{7})^2 - (\\sqrt{3})^2} = \\frac{12(\\sqrt{7} + \\sqrt{3})}{7 - 3} = \\frac{12(\\sqrt{7} + \\sqrt{3})}{4} = 3(\\sqrt{7} + \\sqrt{3})$"
+        },
+        {
+          "reasoning": "Reunimos os resultados obtidos:",
+          "expression": "$V = 4 + 3\\sqrt{7} + 3\\sqrt{3}$"
+        }
+      ],
+      "sanityCheck": "Denominador racionalizado $7 - 3 = 4$ divide exatamente o numerador $12$, eliminando qualquer fração.",
+      "conclusion": "A expressão simplificada é 4 + 3√7 + 3√3."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t02-l03-tr01",
+      "title": "Distribuir a raiz sobre uma soma ou subtração",
+      "mistake": "Simplificar $\\sqrt{36 + 64}$ como $\\sqrt{36} + \\sqrt{64} = 6 + 8 = 14$, quando $\\sqrt{100} = 10$.",
+      "fix": "Some ou fatore o interior do radical **antes** de extrair a raiz. A raiz nunca 'corta' quadrados separados por sinal de $+$ ou $-$."
+    },
+    {
+      "id": "mat-n1-t02-l03-tr02",
+      "title": "Inverter numerador e denominador no expoente fracionário",
+      "mistake": "Confundir $8^{2/3}$ com $\\sqrt{8^3}$ em vez de $\\sqrt[3]{8^2}$.",
+      "fix": "Mnemônico direto: **'quem está na sombra (dentro da raiz) vai para o sol (numerador); quem está no sol (índice) vai para a sombra (denominador)'** ($\\sqrt[n]{a^m} = a^{m/n}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t02-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O valor numérico exato de $27^{2/3} + 16^{3/4} - 25^{1/2}$ é:",
+      "options": {
+        "A": "$10$",
+        "B": "$14$",
+        "C": "$17$",
+        "D": "$22$",
+        "E": "$12$"
+      },
+      "answer": "E",
+      "resolution": "Convertendo cada potência fracionária em raiz: $27^{2/3} = (\\sqrt[3]{27})^2 = 3^2 = 9$; $16^{3/4} = (\\sqrt[4]{16})^3 = 2^3 = 8$; e $25^{1/2} = \\sqrt{25} = 5$. Efetuando as operações: $9 + 8 - 5 = 12$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t02-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Racionalizando os denominadores e simplificando a soma $\\frac{15}{\\sqrt{5}} + \\frac{12}{\\sqrt{3}}$, obtém-se:",
+      "options": {
+        "A": "$3\\sqrt{5} + 4\\sqrt{3}$",
+        "B": "$5\\sqrt{5} + 4\\sqrt{3}$",
+        "C": "$3\\sqrt{5} + 3\\sqrt{3}$",
+        "D": "$7\\sqrt{8}$",
+        "E": "$\\frac{27}{\\sqrt{8}}$"
+      },
+      "answer": "A",
+      "resolution": "Racionalizando cada parcela separadamente: $\\frac{15}{\\sqrt{5}} \\cdot \\frac{\\sqrt{5}}{\\sqrt{5}} = \\frac{15\\sqrt{5}}{5} = 3\\sqrt{5}$ e $\\frac{12}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{12\\sqrt{3}}{3} = 4\\sqrt{3}$. Como $\\sqrt{5}$ e $\\sqrt{3}$ não são radicais semelhantes, a forma final irredutível é $3\\sqrt{5} + 4\\sqrt{3}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t02-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Simplificando a expressão $\\sqrt{75} + \\sqrt{48} - \\sqrt{12}$, encontra-se:",
+      "options": {
+        "A": "$\\sqrt{111}$",
+        "B": "$5\\sqrt{3}$",
+        "C": "$9\\sqrt{3}$",
+        "D": "$11\\sqrt{3}$",
+        "E": "$7\\sqrt{3}$"
+      },
+      "answer": "E",
+      "resolution": "Extraindo os quadrados perfeitos de cada radicando: $\\sqrt{75} = \\sqrt{25 \\cdot 3} = 5\\sqrt{3}$, $\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}$ e $\\sqrt{12} = \\sqrt{4 \\cdot 3} = 2\\sqrt{3}$. Logo, $5\\sqrt{3} + 4\\sqrt{3} - 2\\sqrt{3} = 7\\sqrt{3}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t02-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Ao racionalizar o denominador da fração $\\frac{10}{\\sqrt{6} - 1}$, obtém-se a expressão equivalente:",
+      "options": {
+        "A": "$2\\sqrt{6} + 2$",
+        "B": "$2\\sqrt{6} - 2$",
+        "C": "$\\sqrt{6} + 1$",
+        "D": "$\\frac{10\\sqrt{6} - 10}{5}$",
+        "E": "$2\\sqrt{6} + 1$"
+      },
+      "answer": "A",
+      "resolution": "Multiplicando numerador e denominador pelo conjugado $\\sqrt{6} + 1$: $\\frac{10(\\sqrt{6} + 1)}{(\\sqrt{6})^2 - 1^2} = \\frac{10(\\sqrt{6} + 1)}{6 - 1} = \\frac{10(\\sqrt{6} + 1)}{5} = 2(\\sqrt{6} + 1) = 2\\sqrt{6} + 2$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t02-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "No estaiamento de uma torre meteorológica, três segmentos diagonais de cabo de aço possuem comprimentos exatos dados por $\\sqrt{18}\\text{ m}$, $\\sqrt{32}\\text{ m}$ e $\\sqrt{50}\\text{ m}$. Para o orçamento de compra sem sobras de emenda, o engenheiro utiliza a aproximação $\\sqrt{2} \\approx 1{,}41$.",
+      "command": "O comprimento total aproximado desses três segmentos somados, em metros, é:",
+      "options": {
+        "A": "$14{,}10\\text{ m}$",
+        "B": "$16{,}92\\text{ m}$",
+        "C": "$10{,}00\\text{ m}$",
+        "D": "$15{,}51\\text{ m}$",
+        "E": "$18{,}33\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "Simplificando cada radical antes de aproximar: $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{32} = 4\\sqrt{2}$ e $\\sqrt{50} = 5\\sqrt{2}$. A soma exata é $(3 + 4 + 5)\\sqrt{2} = 12\\sqrt{2}\\text{ m}$. Substituindo $\\sqrt{2} \\approx 1{,}41$: $12 \\times 1{,}41 = 16{,}92\\text{ m}$ (alternativa B). O distrator C comete o erro grave de somar os radicandos ($\\sqrt{18+32+50} = \\sqrt{100} = 10$)."
+    },
+    {
+      "id": "mat-n1-t02-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na fisiologia comparada, a Lei de Kleiber modela a taxa metabólica basal diária $P$ (em $\\text{kcal/dia}$) de mamíferos terrestres em função de sua massa corporal $M$ (em quilogramas) por meio da relação alométrica $P = 70 \\cdot M^{3/4}$.",
+      "command": "Segundo esse modelo, a taxa metabólica basal diária de um mamífero cuja massa corporal é $M = 81\\text{ kg}$ vale:",
+      "options": {
+        "A": "$1\\,470\\text{ kcal/dia}$",
+        "B": "$1\\,620\\text{ kcal/dia}$",
+        "C": "$1\\,890\\text{ kcal/dia}$",
+        "D": "$4\\,252{,}5\\text{ kcal/dia}$",
+        "E": "$5\\,670\\text{ kcal/dia}$"
+      },
+      "answer": "C",
+      "resolution": "Substituindo $M = 81$: $81^{3/4} = (\\sqrt[4]{81})^3$. Como $81 = 3^4$, temos $\\sqrt[4]{81} = 3$ e $3^3 = 27$. Multiplicando pela constante $70$: $P = 70 \\times 27 = 1\\,890\\text{ kcal/dia}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t02-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Ao calibrar o ganho de uma antena direcional, um técnico obteve pela fórmula de projeto a razão $G = \\frac{18}{\\sqrt{12}}$. No manual padronizado do equipamento, entretanto, todos os fatores irracionais aparecem simplificados e com denominador racionalizado.",
+      "command": "A expressão correspondente ao ganho $G$ registrada no manual do equipamento é:",
+      "options": {
+        "A": "$\\frac{3\\sqrt{3}}{2}$",
+        "B": "$6\\sqrt{3}$",
+        "C": "$9\\sqrt{3}$",
+        "D": "$3\\sqrt{3}$",
+        "E": "$2\\sqrt{3}$"
+      },
+      "answer": "D",
+      "resolution": "Simplificando primeiro o denominador: $\\sqrt{12} = \\sqrt{4 \\cdot 3} = 2\\sqrt{3}$. Assim, $G = \\frac{18}{2\\sqrt{3}} = \\frac{9}{\\sqrt{3}}$. Racionalizando por $\\sqrt{3}$: $G = \\frac{9\\sqrt{3}}{3} = 3\\sqrt{3}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t02-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Para revestir internamente todas as seis faces quadradas de uma câmara cúbica de ensaio acústico, sabe-se que a área de uma única face relaciona-se ao volume interno $V$ da câmara pela potência fracionária $A_{\\text{face}} = V^{2/3}$. O projeto especifica volume interno $V = 64\\text{ m}^3$.",
+      "command": "A área interna total das seis faces que receberão o revestimento acústico é igual a:",
+      "options": {
+        "A": "$16\\text{ m}^2$",
+        "B": "$64\\text{ m}^2$",
+        "C": "$128\\text{ m}^2$",
+        "D": "$256\\text{ m}^2$",
+        "E": "$96\\text{ m}^2$"
+      },
+      "answer": "E",
+      "resolution": "Calculamos primeiro a área de uma face: $A_{\\text{face}} = 64^{2/3} = (\\sqrt[3]{64})^2 = 4^2 = 16\\text{ m}^2$ (distrator A, correspondente a apenas uma face). Como o cubo possui $6$ faces idênticas, a área total revestida é $6 \\times 16 = 96\\text{ m}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t02-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H5",
+      "context": "Em um modelo discreto de atenuação óptica em três camadas sucessivas, o índice acumulado $S$ é calculado pela soma $S = \\frac{1}{\\sqrt{2} + 1} + \\frac{1}{\\sqrt{3} + \\sqrt{2}} + \\frac{1}{\\sqrt{4} + \\sqrt{3}}$.",
+      "command": "Após racionalizar cada parcela pelo respectivo conjugado, conclui-se que o valor exato de $S$ é:",
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$\\sqrt{3} - 1$",
+        "D": "$3$",
+        "E": "$2\\sqrt{2} - 1$"
+      },
+      "answer": "A",
+      "resolution": "Para cada termo da forma $\\frac{1}{\\sqrt{k+1} + \\sqrt{k}}$, multiplicamos pelo conjugado $\\sqrt{k+1} - \\sqrt{k}$, obtendo denominador $(k+1) - k = 1$. Assim: $S = (\\sqrt{2} - 1) + (\\sqrt{3} - \\sqrt{2}) + (\\sqrt{4} - \\sqrt{3})$. Os termos intermediários cancelam-se em cascata (soma telescópica), restando $S = \\sqrt{4} - 1 = 2 - 1 = 1$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t02-l03-c01",
+      "kind": "formula",
+      "front": "Como transformar uma potência de expoente fracionário $a^{m/n}$ ($a > 0$) em radical?",
+      "back": "$a^{m/n} = \\sqrt[n]{a^m} = (\\sqrt[n]{a})^m$ (o denominador $n$ vira o índice da raiz; extraia a raiz antes de elevar a $m$)."
+    },
+    {
+      "id": "mat-n1-t02-l03-c02",
+      "kind": "definicao",
+      "front": "Quais aproximações decimais de $\\sqrt{2}$ e $\\sqrt{3}$ vale ter na ponta da língua no ENEM?",
+      "back": "$\\sqrt{2} \\approx 1{,}41$ e $\\sqrt{3} \\approx 1{,}73$ (útil também: $\\sqrt{5} \\approx 2{,}24$)."
+    },
+    {
+      "id": "mat-n1-t02-l03-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: $\\sqrt{a^2 + b^2}$ pode ser simplificado como $a + b$?",
+      "back": "**Jamais!** Raiz só se distribui em produto e divisão ($\\sqrt{a \\cdot b} = \\sqrt{a}\\sqrt{b}$), nunca em soma ou subtração."
+    },
+    {
+      "id": "mat-n1-t02-l03-c04",
+      "kind": "formula",
+      "front": "Como racionalizar denominadores dos tipos $\\frac{k}{\\sqrt{a}}$ e $\\frac{k}{\\sqrt{a} - \\sqrt{b}}$?",
+      "back": "$\\frac{k}{\\sqrt{a}} = \\frac{k\\sqrt{a}}{a}$ · $\\frac{k}{\\sqrt{a} - \\sqrt{b}} = \\frac{k(\\sqrt{a} + \\sqrt{b})}{a - b}$ (multiplique pelo conjugado)."
+    },
+    {
+      "id": "mat-n1-t02-l03-c05",
+      "kind": "definicao",
+      "front": "Quando dois radicais podem ter seus coeficientes somados ou subtraídos diretamente?",
+      "back": "Apenas quando são **semelhantes** (mesmo índice e mesmo radicando após fatorar e extrair potências, ex.: $5\\sqrt{3} + 4\\sqrt{3} = 9\\sqrt{3}$)."
+    },
+    {
+      "id": "mat-n1-t02-l03-c06",
+      "kind": "formula",
+      "front": "Qual o resultado da racionalização de $\\frac{1}{\\sqrt{k+1} + \\sqrt{k}}$?",
+      "back": "$\\sqrt{k+1} - \\sqrt{k}$ (pois o produto da soma pela diferença no denominador vale $(k+1) - k = 1$)."
+    }
+  ]
+}

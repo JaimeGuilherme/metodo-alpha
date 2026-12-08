@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t03-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Escalas cartográficas e de maquetes: comprimento (E), área (E²) e volume (E³)",
+  "subtitle": "Domínio do tema top 3 do ENEM: mapas, plantas arquitetônicas e reservatórios em miniatura",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular medidas lineares e escolher a escala numérica adequada ($E = d/D = 1/N$) compatibilizando centímetros, metros e quilômetros.",
+    "Distinguir 'maior escala' (menor denominador, maior detalhamento) de 'menor escala' (maior denominador, visão macro).",
+    "Aplicar sem erros a razão quadrática ($1/N^2$) para áreas de plantas/mapas e a razão cúbica ($1/N^3$) para volumes de maquetes."
+  ],
+  "prerequisites": ["mat-n1-t03-l03"],
+  "theory": {
+    "hook": "Escala é presença carimbada em praticamente todas as edições do ENEM — tanto em Matemática quanto em Geografia. E a armadilha predileta da banca é sempre a mesma: dar a escala linear $1 : 50$ de uma maquete e cobrar o volume de água da piscina ou caixa-d'água!",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Escala linear adimensional e comparação de detalhamento",
+        "intuition": "Uma escala $1 : N$ (lê-se '$1$ para $N$') é uma razão sem unidade: $1$ unidade de comprimento medida no desenho representa $N$ **da mesma unidade** no objeto real ($1\\text{ cm}$ no papel $= N\\text{ cm}$ no mundo real).",
+        "formalDefinition": "Como $1\\text{ m} = 100\\text{ cm}$ e $1\\text{ km} = 100\\,000\\text{ cm} = 10^5\\text{ cm}$, cortar dois zeros de $N$ converte centímetros reais para metros, e cortar cinco zeros converte para quilômetros (ex.: em $1 : 250\\,000$, cada $1\\text{ cm}$ no mapa vale $2{,}5\\text{ km}$). Além disso, escala é uma **fração**: $\\frac{1}{5\\,000} > \\frac{1}{500\\,000}$, portanto **$1 : 5\\,000$ é uma escala MAIOR** (mais aproximada e rica em detalhes) que $1 : 500\\,000$.",
+        "figure": {
+          "src": "figures/t03-escala-area-volume.svg",
+          "alt": "Comparação em três painéis mostrando que dobrar o comprimento (k = 2) quadruplica a área (k² = 4) e multiplica o volume por oito (k³ = 8)."
+        }
+      },
+      {
+        "type": "equation",
+        "title": "Leis Linear, Superficial e Volumétrica das Escalas",
+        "latex": "\\frac{d}{D} = \\frac{1}{N}, \\qquad \\frac{A_{\\text{des}}}{A_{\\text{real}}} = \\left(\\frac{1}{N}\\right)^2 = \\frac{1}{N^2}, \\qquad \\frac{V_{\\text{maq}}}{V_{\\text{real}}} = \\left(\\frac{1}{N}\\right)^3 = \\frac{1}{N^3}",
+        "variables": [
+          { "symbol": "d, D", "meaning": "Comprimentos homólogos no desenho/maquete e no objeto real (mesma unidade!)", "unitSI": "m (razão adimensional)" },
+          { "symbol": "N", "meaning": "Fator de redução linear da escala 1 : N", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em uma planta $1 : 100$, a área real é $100^2 = 10\\,000$ vezes a área no papel; em uma maquete $1 : 100$, o volume real é $100^3 = 1\\,000\\,000$ de vezes o volume da miniatura.",
+        "conditions": "Nas três equações, numerador e denominador precisam estar expressos exatamente na **mesma unidade** ($\\text{cm}/\\text{cm}$, $\\text{cm}^2/\\text{cm}^2$ ou $\\text{L}/\\text{L}$)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Como fazer contas de área em mapas ou de zoom em telas sem lidar com números de dez zeros?",
+        "rule": "• **Áreas em mapas:** traduza primeiro a escala linear ($1\\text{ cm no mapa} \\leftrightarrow K\\text{ metros reais}$) e depois eleve essa equivalência ao quadrado ($1\\text{ cm}^2\\text{ no mapa} \\leftrightarrow K^2\\text{ m}^2\\text{ reais}$).\n• **Zoom de área:** se um *zoom* multiplica a **área** na tela por $M$, as dimensões lineares e a escala numérica foram multiplicadas por $\\sqrt{M}$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t03-l04-ex01",
+      "title": "Distância real em mapa cartográfico",
+      "statement": "Em um mapa hidrográfico elaborado na escala 1 : 250 000, o trecho retilíneo de um canal de transposição mede 6,4 cm. Qual é o comprimento real desse trecho em quilômetros?",
+      "extractedData": [
+        "Escala numérica: $E = 1 : 250\\,000$",
+        "Medida no mapa: $d = 6{,}4\\text{ cm}$ ($1\\text{ km} = 100\\,000\\text{ cm}$)"
+      ],
+      "strategy": "Converter primeiro $250\\,000\\text{ cm}$ para quilômetros (cortando $5$ casas decimais) e multiplicar pelos $6{,}4\\text{ cm}$.",
+      "steps": [
+        {
+          "reasoning": "Interpretamos quanto vale 1 cm do mapa diretamente em quilômetros reais:",
+          "expression": "$1\\text{ cm no mapa} \\leftrightarrow 250\\,000\\text{ cm reais} = \\frac{250\\,000}{100\\,000}\\text{ km} = 2{,}5\\text{ km}$"
+        },
+        {
+          "reasoning": "Multiplicamos pelos 6,4 cm medidos na carta:",
+          "expression": "$D = 6{,}4 \\times 2{,}5\\text{ km} = 16\\text{ km}$"
+        }
+      ],
+      "sanityCheck": "Fazendo pela fórmula direta: $D = 6{,}4 \\times 250\\,000 = 1\\,600\\,000\\text{ cm} = 16\\text{ km}$.",
+      "conclusion": "O comprimento real do canal é de 16 km."
+    },
+    {
+      "id": "mat-n1-t03-l04-ex02",
+      "title": "Capacidade de reservatório em maquete arquitetônica (E³)",
+      "statement": "A maquete promocional de um condomínio foi construída na escala 1 : 50. Sabendo que o reservatório central real terá capacidade para 137 500 litros de água, qual é o volume interno desse reservatório na maquete, em litros e em mililitros?",
+      "extractedData": [
+        "Escala linear: $\\frac{1}{N} = \\frac{1}{50}$",
+        "Volume real: $V_{\\text{real}} = 137\\,500\\text{ L}$"
+      ],
+      "strategy": "Aplicar a razão cúbica $\\frac{V_{\\text{maq}}}{V_{\\text{real}}} = \\frac{1}{50^3}$ mantendo ambos os volumes em litros e depois converter para mililitros.",
+      "steps": [
+        {
+          "reasoning": "Elevamos o fator de escala 50 ao cubo:",
+          "expression": "$N^3 = 50^3 = 125\\,000$"
+        },
+        {
+          "reasoning": "Dividimos o volume real por 125 000:",
+          "expression": "$V_{\\text{maq}} = \\frac{137\\,500\\text{ L}}{125\\,000} = \\frac{1\\,375}{1\\,250}\\text{ L} = 1{,}1\\text{ L} = 1\\,100\\text{ mL}$"
+        }
+      ],
+      "sanityCheck": "Um reservatório de $1{,}1\\text{ L}$ (tamanho de uma caixa de leite) cabe perfeitamente numa maquete de mesa; se dividíssemos apenas por $50$ (erro linear), daria $2\\,750\\text{ L}$ (uma caixa-d'água inteira em cima da mesa!).",
+      "conclusion": "Na maquete, o reservatório comporta 1,1 L (1 100 mL)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t03-l04-tr01",
+      "title": "Dividir volume por N em vez de N³ (ou área por N em vez de N²)",
+      "mistake": "Na maquete $1 : 100$ de uma piscina de $800\\,000\\text{ L}$, dividir o volume por $100$ ($8\\,000\\text{ L}$) em vez de dividir por $100^3 = 10^6$ ($0{,}8\\text{ L} = 800\\text{ mL}$).",
+      "fix": "Volume tem **3 dimensões** (comprimento $\\times$ largura $\\times$ profundidade): cada uma das três foi dividida por $N$, logo o volume divide por $N \\cdot N \\cdot N = N^3$!"
+    },
+    {
+      "id": "mat-n1-t03-l04-tr02",
+      "title": "Achar que 1 : 1 000 000 é uma escala 'maior' que 1 : 5 000",
+      "mistake": "Olhar apenas para o denominador $1\\,000\\,000$ e chamá-lo de 'maior escala'.",
+      "fix": "Escala é a **fração** $\\frac{1}{N}$: quanto **menor** o denominador $N$, **maior** é o valor da fração, maior aparece o objeto no papel e maior é o nível de detalhe."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t03-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "command": "Dois aeródromos distam $420\\text{ km}$ em linha reta no terreno e aparecem separados por $14\\text{ cm}$ em uma carta de navegação. A escala numérica dessa carta é:",
+      "options": {
+        "A": "$1 : 30\\,000$",
+        "B": "$1 : 300\\,000$",
+        "C": "$1 : 3\\,000\\,000$",
+        "D": "$1 : 30\\,000\\,000$",
+        "E": "$1 : 5\\,880\\,000$"
+      },
+      "answer": "C",
+      "resolution": "Convertendo a distância real para centímetros ($1\\text{ km} = 100\\,000\\text{ cm}$): $420\\text{ km} = 42\\,000\\,000\\text{ cm}$. Montando a razão $E = \\frac{d}{D}$: $E = \\frac{14}{42\\,000\\,000} = \\frac{1}{3\\,000\\,000}$, ou seja, $1 : 3\\,000\\,000$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t03-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "command": "Em uma planta baixa residencial impressa na escala $1 : 40$, o retângulo correspondente à sala de estar possui área de $150\\text{ cm}^2$ na folha. A área real dessa sala, em metros quadrados, é igual a:",
+      "options": {
+        "A": "$6\\text{ m}^2$",
+        "B": "$12\\text{ m}^2$",
+        "C": "$60\\text{ m}^2$",
+        "D": "$240\\text{ m}^2$",
+        "E": "$24\\text{ m}^2$"
+      },
+      "answer": "E",
+      "resolution": "Em $1 : 40$, cada $1\\text{ cm}$ da folha representa $40\\text{ cm} = 0{,}4\\text{ m}$ reais. Elevando ao quadrado para áreas: $1\\text{ cm}^2\\text{ na folha} \\leftrightarrow (0{,}4\\text{ m})^2 = 0{,}16\\text{ m}^2\\text{ reais}$. Portanto, $150\\text{ cm}^2$ equivalem a $150 \\times 0{,}16 = 24\\text{ m}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t03-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "command": "Um urbanista precisa escolher, entre cinco plantas cartográficas disponíveis, aquela que apresenta a **maior escala** para visualizar detalhes de calçadas e meios-fios. Ele deverá selecionar a planta de escala:",
+      "options": {
+        "A": "$1 : 500\\,000$",
+        "B": "$1 : 1\\,000\\,000$",
+        "C": "$1 : 50\\,000$",
+        "D": "$1 : 5\\,000$",
+        "E": "$1 : 25\\,000$"
+      },
+      "answer": "D",
+      "resolution": "A maior escala corresponde à maior razão numérica $\\frac{1}{N}$, isto é, ao menor denominador $N$. Entre as opções, $\\frac{1}{5\\,000}$ ($1\\text{ cm} = 50\\text{ m}$) é a maior fração e oferece a representação mais ampliada e detalhada (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t03-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H11",
+      "command": "Uma réplica fiel em miniatura de um vagão-tanque ferroviário foi produzida na escala $1 : 20$. Se o tanque interno da miniatura comporta exatamente $9\\text{ mL}$, a capacidade do vagão-tanque real, em litros, é de:",
+      "options": {
+        "A": "$0{,}18\\text{ L}$",
+        "B": "$3{,}6\\text{ L}$",
+        "C": "$18\\text{ L}$",
+        "D": "$360\\text{ L}$",
+        "E": "$72\\text{ L}$"
+      },
+      "answer": "E",
+      "resolution": "Pela relação volumétrica $\\frac{V_{\\text{min}}}{V_{\\text{real}}} = \\frac{1}{20^3} = \\frac{1}{8\\,000}$, temos $V_{\\text{real}} = 9\\text{ mL} \\times 8\\,000 = 72\\,000\\text{ mL}$. Como $1\\,000\\text{ mL} = 1\\text{ L}$, a capacidade real é de $72\\text{ L}$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t03-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "context": "No mapa impresso entregue na portaria de um parque nacional, confeccionado na escala $1 : 80\\,000$, a trilha plana que liga o centro de visitantes ao mirante da cachoeira mede exatamente $7{,}5\\text{ cm}$.",
+      "command": "Um visitante que percorre essa trilha mantendo velocidade média de caminhada de $4\\text{ km/h}$ completará o trajeto de ida em:",
+      "options": {
+        "A": "$1\\text{ h } 30\\text{ min}$",
+        "B": "$1\\text{ h } 15\\text{ min}$",
+        "C": "$1\\text{ h } 50\\text{ min}$",
+        "D": "$2\\text{ h } 00\\text{ min}$",
+        "E": "$15\\text{ min}$"
+      },
+      "answer": "A",
+      "resolution": "Em $1 : 80\\,000$, cada $1\\text{ cm}$ no mapa corresponde a $80\\,000\\text{ cm} = 0{,}8\\text{ km}$ no terreno. Assim, os $7{,}5\\text{ cm}$ equivalem a $D = 7{,}5 \\times 0{,}8 = 6\\text{ km}$. Caminhando a $4\\text{ km/h}$, o tempo gasto é $\\Delta t = \\frac{6}{4} = 1{,}5\\text{ h} = 1\\text{ h } 30\\text{ min}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t03-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Um engenheiro precisa inserir a vista superior de um ginásio esportivo cujo comprimento externo real é de $36\\text{ metros}$ dentro de uma prancha técnica em que o espaço horizontal disponível para a figura é de, no máximo, $24\\text{ centímetros}$. O software de desenho oferece cinco escalas normalizadas: $1 : 50$, $1 : 100$, $1 : 200$, $1 : 250$ e $1 : 500$.",
+      "command": "Para aproveitar da melhor forma possível a folha (obtendo a maior figura que caiba integralmente no espaço disponível), o engenheiro deverá selecionar a escala:",
+      "options": {
+        "A": "$1 : 100$",
+        "B": "$1 : 200$",
+        "C": "$1 : 50$",
+        "D": "$1 : 250$",
+        "E": "$1 : 500$"
+      },
+      "answer": "B",
+      "resolution": "Como $36\\text{ m} = 3\\,600\\text{ cm}$ e o desenho pode ter no máximo $d \\le 24\\text{ cm}$, a escala $\\frac{1}{N} = \\frac{d}{3\\,600}$ deve satisfazer $\\frac{1}{N} \\le \\frac{24}{3\\,600} = \\frac{1}{150}$, o que exige $N \\ge 150$ (descartando $1 : 50$ e $1 : 100$, que estourariam os $24\\text{ cm}$). Para obter a maior figura possível dentre as que cabem ($N \\ge 150$), escolhe-se o menor denominador elegível: $1 : 200$ (que gera $18\\text{ cm}$, alternativa B)."
+    },
+    {
+      "id": "mat-n1-t03-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H14",
+      "context": "Ao analisar uma carta topográfica na escala $1 : 50\\,000$ com auxílio de um planímetro digital, um hidrólogo mediu que o espelho-d'água de um açude ocupa área de $12\\text{ cm}^2$ na carta.",
+      "command": "Sabendo que $1\\text{ hectare} = 10\\,000\\text{ m}^2$, a área real ocupada pelo espelho-d'água desse açude é igual a:",
+      "options": {
+        "A": "$6\\text{ ha}$",
+        "B": "$60\\text{ ha}$",
+        "C": "$300\\text{ ha}$",
+        "D": "$30\\text{ ha}$",
+        "E": "$600\\text{ ha}$"
+      },
+      "answer": "C",
+      "resolution": "Traduzindo primeiro a escala linear: $1\\text{ cm na carta} \\leftrightarrow 50\\,000\\text{ cm} = 500\\text{ m}$ reais. Elevando ao quadrado para áreas: $1\\text{ cm}^2\\text{ na carta} \\leftrightarrow (500\\text{ m})^2 = 250\\,000\\text{ m}^2$. Como $1\\text{ ha} = 10\\,000\\text{ m}^2$, cada $1\\text{ cm}^2$ da carta representa $25\\text{ ha}$. Portanto, os $12\\text{ cm}^2$ correspondem a $12 \\times 25 = 300\\text{ ha}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t03-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Na exposição do projeto de um clube aquático, construiu-se uma maquete rigorosamente na escala $1 : 100$. No projeto executivo real, o tanque de ondas comporta exatamente $800\\,000\\text{ litros}$ de água.",
+      "command": "Para preencher até a mesma cota proporcional a cavidade do tanque de ondas na maquete com resina acrílica incolor, o volume necessário de resina, em mililitros ($\\text{mL}$), é:",
+      "options": {
+        "A": "$8\\,000\\,000\\text{ mL}$",
+        "B": "$80\\,000\\text{ mL}$",
+        "C": "$8\\,000\\text{ mL}$",
+        "D": "$800\\text{ mL}$",
+        "E": "$80\\text{ mL}$"
+      },
+      "answer": "D",
+      "resolution": "A razão entre os volumes da maquete e da obra real é o cubo da escala linear: $\\frac{V_{\\text{maq}}}{V_{\\text{real}}} = \\left(\\frac{1}{100}\\right)^3 = \\frac{1}{10^6}$. Convertendo o volume real para mililitros ($800\\,000\\text{ L} = 8 \\times 10^5 \\times 10^3\\text{ mL} = 8 \\times 10^8\\text{ mL}$) e dividindo por $10^6$, obtemos $V_{\\text{maq}} = 8 \\times 10^2 = 800\\text{ mL}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t03-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C3-H14",
+      "context": "Em um aplicativo de georreferenciamento agrícola, o monitor exibia uma propriedade rural na escala $1 : 60\\,000$, condição em que o polígono da propriedade ocupava área de $25\\text{ cm}^2$ na tela. Ao acionar a ferramenta de ampliação (*zoom*), o mesmo polígono passou a ocupar área de $225\\text{ cm}^2$ na tela.",
+      "command": "A nova escala numérica exibida pelo aplicativo após essa ampliação passou a ser:",
+      "options": {
+        "A": "$1 : 180\\,000$",
+        "B": "$1 : 540\\,000$",
+        "C": "$1 : 6\\,667$",
+        "D": "$1 : 15\\,000$",
+        "E": "$1 : 20\\,000$"
+      },
+      "answer": "E",
+      "resolution": "A área na tela foi multiplicada pelo fator $\\frac{225}{25} = 9$ (enquanto a área real da fazenda é constante). Como a área representada varia com o quadrado do fator linear de ampliação ($k^2 = 9$), todas as medidas lineares na tela foram multiplicadas por $k = \\sqrt{9} = 3$. Multiplicando a escala linear original por $3$: $E_{\\text{nova}} = 3 \\times \\frac{1}{60\\,000} = \\frac{1}{20\\,000}$, ou seja, $1 : 20\\,000$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t03-l04-c01",
+      "kind": "formula",
+      "front": "Para uma escala linear $E = \\frac{1}{N}$, quais são as razões de comprimento, área e volume?",
+      "back": "**Comprimento:** $\\frac{d}{D} = \\frac{1}{N}$ · **Área:** $\\frac{A_{\\text{des}}}{A_{\\text{real}}} = \\frac{1}{N^2}$ · **Volume:** $\\frac{V_{\\text{maq}}}{V_{\\text{real}}} = \\frac{1}{N^3}$."
+    },
+    {
+      "id": "mat-n1-t03-l04-c02",
+      "kind": "relacao",
+      "front": "Escala $1 : 5\\,000$ vs. $1 : 500\\,000$: qual é a **maior** escala e qual mostra mais detalhes?",
+      "back": "**$1 : 5\\,000$ é a maior escala** (menor denominador $\\implies$ maior fração $\\frac{1}{N}$ e maior nível de detalhamento)."
+    },
+    {
+      "id": "mat-n1-t03-l04-c03",
+      "kind": "definicao",
+      "front": "Qual o atalho rápido para converter centímetros reais de uma escala $1 : N$ para metros e para quilômetros?",
+      "back": "Para **metros**, divida por $100$ (corte $2$ zeros) · Para **quilômetros**, divida por $100\\,000$ (corte $5$ zeros)."
+    },
+    {
+      "id": "mat-n1-t03-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: uma maquete $1 : 50$ representa uma caixa-d'água de $125\\,000\\text{ L}$. Qual o volume na maquete?",
+      "back": "$\\frac{125\\,000}{50^3} = \\frac{125\\,000}{125\\,000} = 1\\text{ L}$ (divida sempre por $N^3$, nunca por $N$!)."
+    },
+    {
+      "id": "mat-n1-t03-l04-c05",
+      "kind": "definicao",
+      "front": "Se um *zoom* multiplica por $9$ a **área** de um terreno na tela do mapa, o que ocorre com a escala linear?",
+      "back": "As medidas lineares e a fração da escala multiplicam-se por $\\sqrt{9} = 3$ (ex.: de $1 : 60\\,000$ passa para $1 : 20\\,000$)."
+    },
+    {
+      "id": "mat-n1-t03-l04-c06",
+      "kind": "definicao",
+      "front": "Como escolher a maior escala $1 : N$ para que um comprimento real $D$ caiba num papel de tamanho máximo $d_{\\max}$?",
+      "back": "Converta $D$ e $d_{\\max}$ para $\\text{cm}$, imponha $N \\ge \\frac{D}{d_{\\max}}$ e escolha o **menor** $N$ disponível que cumpra essa desigualdade."
+    }
+  ]
+}

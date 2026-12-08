@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t07-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Teorema de Tales e semelhança de triângulos",
+  "subtitle": "Feixe de paralelas, casos de semelhança (AA), medição indireta por sombras e razão quadrática entre áreas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o Teorema de Tales em feixes de paralelas cortadas por transversais (lotes urbanos, divisões proporcionais).",
+    "Reconhecer semelhança de triângulos pelo caso AA e montar proporções seguras comparando lados opostos aos mesmos ângulos.",
+    "Distinguir a razão linear $k$ (lados, alturas, perímetros) da razão quadrática $k^2$ entre áreas de triângulos semelhantes."
+  ],
+  "prerequisites": ["mat-n1-t07-l02"],
+  "theory": {
+    "hook": "Como medir a altura de um edifício de $30\\text{ m}$ ou a largura de um rio caudaloso usando apenas uma régua e uma trena em terra firme? A semelhança de triângulos transforma ângulos iguais em razões exatas — mas uma única distração (esquecer de somar os segmentos da base) derruba metade dos candidatos.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Teorema de Tales e Razão de Semelhança (k e k²)",
+        "latex": "\\frac{H}{h} = \\frac{S}{s} = \\frac{P_{\\text{maior}}}{P_{\\text{menor}}} = k \\qquad \\implies \\qquad \\frac{A_{\\text{maior}}}{A_{\\text{menor}}} = k^2",
+        "variables": [
+          { "symbol": "H, h, S, s", "meaning": "Lados homólogos (opostos aos mesmos ângulos) nos dois triângulos semelhantes", "unitSI": "m" },
+          { "symbol": "k", "meaning": "Razão linear de semelhança (vale para lados, alturas, medianas e perímetros)", "unitSI": "adimensional" },
+          { "symbol": "k^2", "meaning": "Razão entre as áreas dos dois triângulos semelhantes", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Se todos os lados de um triângulo são reduzidos à metade ($k = 1/2$), sua área não cai pela metade: ela cai para **um quarto** ($k^2 = 1/4$), deixando $3/4$ da área no trapézio inferior!",
+        "conditions": "Basta verificar **dois pares de ângulos congruentes (caso AA)** para garantir que dois triângulos são semelhantes (o terceiro ângulo fecha automaticamente em $180^\\circ$)."
+      },
+      {
+        "type": "concept",
+        "title": "Sombras, Rampas e Triângulos Embutidos (Caso AA)",
+        "intuition": "Raios solares paralelos incidindo no mesmo instante formam o mesmo ângulo $\\theta$ com o solo horizontal; combinados ao ângulo de $90^\\circ$ de postes e prédios verticais, garantem imediatamente semelhança AA.",
+        "formalDefinition": "Pelo **Teorema de Tales**, um feixe de retas paralelas determina sobre duas transversais quaisquer segmentos proporcionais ($\\frac{a}{b} = \\frac{c}{d}$ e também $\\frac{a}{a + b} = \\frac{c}{c + d}$). Quando uma reta paralela a um lado de um triângulo corta os outros dois lados, o triângulo menor formado no topo é sempre semelhante ao **triângulo grande inteiro**.",
+        "figure": {
+          "src": "figures/t07-semelhanca-sombra.svg",
+          "alt": "Edifício de altura H com sombra total S e poste interno de altura h com sombra s sob o mesmo raio solar de ângulo θ, ilustrando H/h = S/s = k e razão de áreas k²."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Montar a proporção de uma base paralela DE dentro de um triângulo ABC (com D em AB, sendo AD = a e DB = b).",
+        "rule": "**Compare sempre o triângulo pequeno com o triângulo grande INTEIRO!** A base $DE$ corresponde a $BC$ na razão $\\frac{DE}{BC} = \\frac{AD}{AB} = \\frac{a}{a + b}$ — jamais escreva $\\frac{a}{b}$ usando apenas o pedaço inferior $DB$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t07-l03-ex01",
+      "title": "Sombra de pessoa sob poste (triângulo pequeno dentro do grande)",
+      "statement": "Um poste vertical de 5,0 m de altura projeta a sombra de um pedestre de 1,8 m que está parado a 6,4 m da base do poste. Qual é o comprimento s da sombra do pedestre no chão?",
+      "extractedData": [
+        "Triângulo grande: altura $H = 5{,}0\\text{ m}$ e base total no chão $= 6{,}4 + s$",
+        "Triângulo pequeno: altura $h = 1{,}8\\text{ m}$ e base no chão $= s$"
+      ],
+      "strategy": "Usar semelhança AA comparando a altura do poste com a da pessoa e a base **total** $(6{,}4 + s)$ com a sombra $s$.",
+      "steps": [
+        {
+          "reasoning": "Montamos a proporção com os lados homólogos dos dois triângulos:",
+          "expression": "$\\frac{5{,}0}{1{,}8} = \\frac{6{,}4 + s}{s} \\implies 5{,}0\\,s = 1{,}8(6{,}4 + s)$"
+        },
+        {
+          "reasoning": "Distribuímos e isolamos $s$:",
+          "expression": "$5{,}0\\,s = 11{,}52 + 1{,}8\\,s \\implies 3{,}2\\,s = 11{,}52 \\implies s = \\frac{11{,}52}{3{,}2} = 3{,}6\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Base total $= 6{,}4 + 3{,}6 = 10{,}0\\text{ m}$. Verificando: $H / (6{,}4 + s) = 5 / 10 = 0{,}5$ e $h / s = 1{,}8 / 3{,}6 = 0{,}5$. Exato!",
+      "conclusion": "A sombra do pedestre mede 3,6 m."
+    },
+    {
+      "id": "mat-n1-t07-l03-ex02",
+      "title": "Teorema de Tales em frentes de terrenos entre ruas paralelas",
+      "statement": "Dois terrenos vizinhos estão situados entre a Rua A e a Avenida B, que são paralelas entre si. Na Rua A, as frentes medem 15 m e 25 m. Se na Avenida B (que é inclinada) a frente conjunta dos dois terrenos mede 48 m, quanto mede a frente de cada terreno na Avenida B?",
+      "extractedData": [
+        "Frentes na Rua A: $15\\text{ m}$ e $25\\text{ m}$ (soma $= 40\\text{ m}$)",
+        "Soma das frentes correspondentes na Avenida B: $48\\text{ m}$"
+      ],
+      "strategy": "Aplicar Tales relacionando cada segmento ao total da respectiva transversal ($\\frac{x}{15} = \\frac{48}{40}$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos a razão constante entre a Avenida B e a Rua A:",
+          "expression": "$k = \\frac{48}{40} = 1{,}2$"
+        },
+        {
+          "reasoning": "Multiplicamos cada frente da Rua A por $1{,}2$:",
+          "expression": "$x_1 = 15 \\times 1{,}2 = 18\\text{ m} \\quad \\text{e} \\quad x_2 = 25 \\times 1{,}2 = 30\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "$18 + 30 = 48\\text{ m}$ e $\\frac{18}{30} = \\frac{3}{5} = \\frac{15}{25}$. Confere!",
+      "conclusion": "As frentes na Avenida B medem 18 m e 30 m."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t07-l03-tr01",
+      "title": "Comparar o segmento inferior DB (do trapézio) com a base DE do triângulo",
+      "mistake": "No triângulo $ABC$ cortado por $DE \\parallel BC$ com $AD = 6$ e $DB = 4$, escrever $\\frac{DE}{BC} = \\frac{6}{4}$ em vez de $\\frac{6}{6 + 4} = \\frac{6}{10}$.",
+      "fix": "As bases paralelas $DE$ e $BC$ pertencem aos triângulos $\\triangle ADE$ e $\\triangle ABC$: compare sempre o lado do pequeno ($AD$) com o lado **inteiro** do grande ($AB = AD + DB$)."
+    },
+    {
+      "id": "mat-n1-t07-l03-tr02",
+      "title": "Usar a razão linear k no lugar de k² ao comparar áreas semelhantes",
+      "mistake": "Achar que uma secção paralela a meia altura ($k = 1/2$) divide a área do triângulo ao meio ($50\\%$ / $50\\%$), quando na verdade o topo fica com $1/4$ ($25\\%$) e o trapézio inferior com $3/4$ ($75\\%$).",
+      "fix": "Sempre que a pergunta pedir **área** (em $\\text{m}^2$ ou fração de área) de figuras semelhantes, eleve a razão linear $k$ ao **quadrado** ($k^2$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t07-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Um feixe de três retas paralelas corta duas transversais determinando segmentos consecutivos de $6\\text{ cm}$ e $9\\text{ cm}$ na primeira transversal e segmentos correspondentes de $10\\text{ cm}$ e $x$ na segunda. Pelo Teorema de Tales, o valor de $x$ é:",
+      "options": {
+        "A": "$12\\text{ cm}$",
+        "B": "$13\\text{ cm}$",
+        "C": "$13{,}5\\text{ cm}$",
+        "D": "$14\\text{ cm}$",
+        "E": "$15\\text{ cm}$"
+      },
+      "answer": "E",
+      "resolution": "Pelo Teorema de Tales: $\\frac{6}{9} = \\frac{10}{x} \\implies 6x = 90 \\implies x = 15\\text{ cm}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t07-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Dois triângulos são semelhantes e cada lado do triângulo maior mede exatamente o triplo do lado homólogo do triângulo menor ($k = 3$). Se a área do triângulo menor é $14\\text{ cm}^2$, a área do triângulo maior vale:",
+      "options": {
+        "A": "$126\\text{ cm}^2$",
+        "B": "$42\\text{ cm}^2$",
+        "C": "$84\\text{ cm}^2$",
+        "D": "$56\\text{ cm}^2$",
+        "E": "$168\\text{ cm}^2$"
+      },
+      "answer": "A",
+      "resolution": "A razão entre áreas é o quadrado da razão linear ($k^2 = 3^2 = 9$). Logo, $A_{\\text{maior}} = 14 \\times 9 = 126\\text{ cm}^2$ (alternativa A; o distrator B multiplica erroneamente apenas por $3$)."
+    },
+    {
+      "id": "mat-n1-t07-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Em um triângulo $ABC$, o segmento $DE$ é paralelo à base $BC$ (com $D$ sobre $AB$ e $E$ sobre $AC$). Sabendo que $AD = 6\\text{ cm}$, $DB = 4\\text{ cm}$ e $BC = 25\\text{ cm}$, o comprimento de $DE$ é:",
+      "options": {
+        "A": "$10\\text{ cm}$",
+        "B": "$12\\text{ cm}$",
+        "C": "$16{,}7\\text{ cm}$",
+        "D": "$20\\text{ cm}$",
+        "E": "$15\\text{ cm}$"
+      },
+      "answer": "E",
+      "resolution": "Como $DE \\parallel BC$, $\\triangle ADE \\sim \\triangle ABC$ (caso AA). O lado inteiro $AB = AD + DB = 6 + 4 = 10\\text{ cm}$. Logo, $\\frac{DE}{25} = \\frac{6}{10} \\implies DE = 15\\text{ cm}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t07-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Em certo instante de um dia ensolarado, uma baliza vertical de $1{,}8\\text{ m}$ projeta no solo plano uma sombra de $1{,}2\\text{ m}$. No mesmo instante, uma torre de telecomunicações vizinha projeta uma sombra de $16\\text{ m}$. A altura dessa torre é:",
+      "options": {
+        "A": "$24\\text{ m}$",
+        "B": "$20\\text{ m}$",
+        "C": "$10{,}7\\text{ m}$",
+        "D": "$22\\text{ m}$",
+        "E": "$28{,}8\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "Por semelhança de triângulos retângulos (raios solares paralelos): $\\frac{H}{1{,}8} = \\frac{16}{1{,}2} \\implies H = 16 \\times \\frac{1{,}8}{1{,}2} = 16 \\times 1{,}5 = 24\\text{ m}$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t07-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Três lotes comerciais contíguos (A, B e C) estão compreendidos entre duas ruas paralelas, com divisas laterais também paralelas entre si. Na Rua 1, as testadas (frentes) dos lotes A, B e C medem, respectivamente, $12\\text{ m}$, $18\\text{ m}$ e $30\\text{ m}$. Na Avenida 2, transversal inclinada, a extensão conjunta das três frentes totaliza $75\\text{ m}$.",
+      "command": "Qual é a medida da frente do lote B voltada para a Avenida 2?",
+      "options": {
+        "A": "$15{,}0\\text{ m}$",
+        "B": "$22{,}5\\text{ m}$",
+        "C": "$24{,}0\\text{ m}$",
+        "D": "$25{,}0\\text{ m}$",
+        "E": "$37{,}5\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "A soma das frentes na Rua 1 é $12 + 18 + 30 = 60\\text{ m}$. Pelo Teorema de Tales: $\\frac{x_B}{18} = \\frac{75}{60} = \\frac{5}{4} \\implies x_B = 18 \\times 1{,}25 = 22{,}5\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t07-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma rampa retilínea de carga eleva-se uniformemente a partir do piso plano até uma doca com $3{,}6\\text{ m}$ de altura, cobrindo uma projeção horizontal total de $18\\text{ m}$. Para reforçar a estrutura, será instalado um pilar vertical sob a rampa a exatos $5\\text{ m}$ horizontais do ponto inicial da subida.",
+      "command": "Qual deve ser a altura desse pilar vertical de reforço?",
+      "options": {
+        "A": "$0{,}8\\text{ m}$",
+        "B": "$1{,}2\\text{ m}$",
+        "C": "$1{,}0\\text{ m}$",
+        "D": "$1{,}5\\text{ m}$",
+        "E": "$2{,}6\\text{ m}$"
+      },
+      "answer": "C",
+      "resolution": "O pilar forma um triângulo retângulo semelhante ao triângulo inteiro da rampa (caso AA): $\\frac{h}{3{,}6} = \\frac{5}{18} \\implies h = 5 \\times 0{,}2 = 1{,}0\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t07-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Para estimar a largura $L$ de um canal retilíneo sem atravessá-lo, uma equipe de agrimensura posicionou estacas formando dois triângulos retângulos opostos pelo vértice $O$, com bases paralelas às margens opostas. No lado acessível, o cateto paralelo à margem mede $12\\text{ m}$ e a distância do vértice $O$ ao ponto perpendicular nessa margem é $15\\text{ m}$. No lado oposto, a distância colinear do vértice $O$ até a margem frontal é de $45\\text{ m}$.",
+      "command": "De acordo com as medições obtidas, a largura $L$ desse canal é de:",
+      "options": {
+        "A": "$27\\text{ m}$",
+        "B": "$30\\text{ m}$",
+        "C": "$42\\text{ m}$",
+        "D": "$36\\text{ m}$",
+        "E": "$48\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "Os dois triângulos retângulos possuem um par de ângulos opostos pelo vértice congruentes e um ângulo de $90^\\circ$, logo são semelhantes (AA): $\\frac{L}{12} = \\frac{45}{15} = 3 \\implies L = 36\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t07-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "À noite, sob um poste de iluminação pública de $6{,}0\\text{ m}$ de altura instalado perpendicularmente a uma calçada plana, uma pessoa com $1{,}8\\text{ m}$ de estatura para exatamente a $4{,}2\\text{ m}$ da base do poste, projetando sua sombra à sua frente sobre a calçada.",
+      "command": "Qual é o comprimento da sombra dessa pessoa sobre a calçada nessa posição?",
+      "options": {
+        "A": "$1{,}26\\text{ m}$",
+        "B": "$2{,}10\\text{ m}$",
+        "C": "$2{,}40\\text{ m}$",
+        "D": "$1{,}50\\text{ m}$",
+        "E": "$1{,}80\\text{ m}$"
+      },
+      "answer": "E",
+      "resolution": "Sendo $s$ o comprimento da sombra, a base do triângulo grande (poste + raio de luz) vale $(4{,}2 + s)$. Por semelhança AA: $\\frac{6{,}0}{1{,}8} = \\frac{4{,}2 + s}{s} \\implies \\frac{10}{3} = \\frac{4{,}2 + s}{s} \\implies 10s = 12{,}6 + 3s \\implies 7s = 12{,}6 \\implies s = 1{,}80\\text{ m}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t07-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "A fachada de um museu apresenta um painel triangular de vidro com área total de $80\\text{ m}^2$. Uma viga horizontal de alumínio, paralela à base inferior do painel, será instalada exatamente na metade da altura total do triângulo (dividindo a altura em duas metades iguais).",
+      "command": "Qual será a área, em metros quadrados, da região inferior (em formato de trapézio) situada abaixo dessa viga horizontal?",
+      "options": {
+        "A": "$60$",
+        "B": "$40$",
+        "C": "$20$",
+        "D": "$50$",
+        "E": "$64$"
+      },
+      "answer": "A",
+      "resolution": "O triângulo superior acima da viga é semelhante ao painel inteiro com razão linear $k = \\frac{1}{2}$. Portanto, a razão entre suas áreas vale $k^2 = \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$, de modo que o triângulo superior ocupa $\\frac{80}{4} = 20\\text{ m}^2$ (distrator C). O trapézio inferior ocupa o restante: $80 - 20 = 60\\text{ m}^2$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t07-l03-c01",
+      "kind": "definicao",
+      "front": "Qual é o critério mais usado no ENEM para provar rapidamente que dois triângulos são semelhantes?",
+      "back": "**Caso AA (Ângulo-Ângulo):** basta ter **dois pares de ângulos internos congruentes** para garantir semelhança."
+    },
+    {
+      "id": "mat-n1-t07-l03-c02",
+      "kind": "formula",
+      "front": "Se dois triângulos semelhantes têm razão linear $k$, qual é a razão entre seus perímetros e entre suas áreas?",
+      "back": "**Perímetros (e alturas):** $k$ · **Áreas:** $k^2$."
+    },
+    {
+      "id": "mat-n1-t07-l03-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em $\\triangle ABC$ cortado por $DE \\parallel BC$ (com $AD = a$ e $DB = b$), qual é a razão correta $\\frac{DE}{BC}$?",
+      "back": "$\\frac{DE}{BC} = \\frac{a}{a + b}$ (compare sempre o lado do triângulo pequeno com o lado **inteiro** do triângulo grande, nunca $\\frac{a}{b}$!)."
+    },
+    {
+      "id": "mat-n1-t07-l03-c04",
+      "kind": "relacao",
+      "front": "Uma paralela à base de um triângulo traçada exatamente a meia altura ($h/2$) divide sua área em que frações?",
+      "back": "Triângulo superior: **$1/4$ ($25\\%$)** · Trapézio inferior: **$3/4$ ($75\\%$)** (pois $k^2 = (1/2)^2 = 1/4$)."
+    },
+    {
+      "id": "mat-n1-t07-l03-c05",
+      "kind": "formula",
+      "front": "O que estabelece o **Teorema de Tales** em um feixe de retas paralelas cortado por duas transversais?",
+      "back": "Segmentos correspondentes nas duas transversais são proporcionais: $\\frac{a}{b} = \\frac{c}{d}$ e $\\frac{a}{a + b} = \\frac{c}{c + d}$."
+    },
+    {
+      "id": "mat-n1-t07-l03-c06",
+      "kind": "relacao",
+      "front": "No problema da sombra de uma pessoa (altura $h$) a distância $d$ de um poste (altura $H$), qual proporção dá a sombra $s$?",
+      "back": "$\\frac{H}{h} = \\frac{d + s}{s}$ (a base do triângulo do poste é sempre a distância **somada** à sombra $s$)."
+    }
+  ]
+}

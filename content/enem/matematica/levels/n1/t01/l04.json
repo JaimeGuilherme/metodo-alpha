@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t01-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Frações I: equivalência, comparação, soma e subtração",
+  "subtitle": "Simplificação irredutível, ordenação por produto cruzado, MMC de denominadores e somas de inversos",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Simplificar frações à forma irredutível pelo MDC e comparar frações sem precisar efetuar divisões longas.",
+    "Somar e subtrair frações de denominadores distintos usando o MMC, inclusive em equações de inversos da Física.",
+    "Modelar problemas de partes complementares de um inteiro ($1 - \\sum f_i$) recorrentes no ENEM."
+  ],
+  "prerequisites": ["mat-n1-t01-l03"],
+  "theory": {
+    "hook": "Comparar cinco taxas fracionárias para apontar a maior, descobrir a capacidade de um tanque a partir da variação do marcador ou calcular resistores em paralelo: todos esses problemas dependem de igualar denominadores com rapidez e zero hesitação.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Equivalência, forma irredutível e comparação rápida",
+        "intuition": "Multiplicar ou dividir o numerador e o denominador pelo mesmo número não nulo altera apenas o número de subdivisões da barra, mantendo intacta a porção pintada do todo.",
+        "formalDefinition": "Dada $\\frac{a}{b}$ ($b > 0$), dividindo ambos os termos por $\\operatorname{MDC}(|a|, b)$ obtém-se sua única forma irredutível. Para comparar duas frações positivas $\\frac{a}{b}$ e $\\frac{c}{d}$ ($b, d > 0$), aplica-se o produto cruzado: $\\frac{a}{b} > \\frac{c}{d} \\iff a \\cdot d > b \\cdot c$.",
+        "figure": {
+          "src": "figures/t01-fracoes-barras.svg",
+          "alt": "Três barras horizontais alinhadas mostrando as frações 1/2, 2/3 e 3/4 convertidas para o denominador comum 12 como 6/12, 8/12 e 9/12."
+        }
+      },
+      {
+        "type": "equation",
+        "title": "Adição e Subtração via Denominador Comum (MMC)",
+        "latex": "\\frac{a}{b} \\pm \\frac{c}{d} = \\frac{a \\cdot \\left(\\frac{M}{b}\\right) \\pm c \\cdot \\left(\\frac{M}{d}\\right)}{M}, \\quad M = \\operatorname{MMC}(b, d)",
+        "variables": [
+          { "symbol": "a, c", "meaning": "Numeradores originais das frações", "unitSI": "adimensional" },
+          { "symbol": "b, d", "meaning": "Denominadores originais não nulos", "unitSI": "adimensional" },
+          { "symbol": "M", "meaning": "Mínimo Múltiplo Comum dos denominadores", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Para numerador positivo fixo, aumentar o denominador reduz o valor da fração ($\\frac{1}{3} > \\frac{1}{4} > \\frac{1}{5}$); só podemos somar ou subtrair diretamente os numeradores depois que as partes têm o mesmo tamanho ($1/M$).",
+        "conditions": "Denominadores estritamente não nulos ($b \\neq 0$ e $d \\neq 0$). Nunca some numerador com numerador e denominador com denominador."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado informa várias frações do mesmo total Total (ex.: orçamento, tanque, ciclovia) e fornece em reais ou litros apenas a parcela restante.",
+        "rule": "Some todas as frações conhecidas ($S = f_1 + f_2 + \\dots + f_k$), calcule a **fração complementar** $f_{\\text{resto}} = 1 - S$ e iguale $f_{\\text{resto}} \\cdot \\text{Total} = \\text{Valor restante}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t01-l04-ex01",
+      "title": "Ordenação e operação combinada com três denominadores",
+      "statement": "Coloque as frações $\\frac{5}{8}$, $\\frac{7}{12}$ e $\\frac{2}{3}$ em ordem crescente e calcule o valor irredutível de $E = \\frac{5}{8} + \\frac{7}{12} - \\frac{2}{3}$.",
+      "extractedData": [
+        "Frações dadas: $\\frac{5}{8}$, $\\frac{7}{12}$ e $\\frac{2}{3}$",
+        "Denominadores: $8 = 2^3$, $12 = 2^2 \\cdot 3$ e $3$"
+      ],
+      "strategy": "Converter as três frações para o denominador comum $M = \\operatorname{MMC}(8, 12, 3) = 24$, o que resolve simultaneamente a ordenação e a conta.",
+      "steps": [
+        {
+          "reasoning": "Reduzimos todas ao denominador M = 24 (dividindo 24 pelo antigo denominador e multiplicando pelo numerador):",
+          "expression": "$\\frac{5}{8} = \\frac{15}{24}, \\quad \\frac{7}{12} = \\frac{14}{24}, \\quad \\frac{2}{3} = \\frac{16}{24}$"
+        },
+        {
+          "reasoning": "Com mesmo denominador positivo, ordenamos diretamente pelos numeradores:",
+          "expression": "$\\frac{14}{24} < \\frac{15}{24} < \\frac{16}{24} \\implies \\frac{7}{12} < \\frac{5}{8} < \\frac{2}{3}$"
+        },
+        {
+          "reasoning": "Efetuamos a adição e a subtração sobre o denominador 24:",
+          "expression": "$E = \\frac{15 + 14 - 16}{24} = \\frac{13}{24}$"
+        }
+      ],
+      "sanityCheck": "Como $13$ é primo e não divide $24$, a fração $\\frac{13}{24} \\approx 0{,}54$ já está na forma irredutível.",
+      "conclusion": "A ordem crescente é 7/12 < 5/8 < 2/3 e o resultado da expressão é 13/24."
+    },
+    {
+      "id": "mat-n1-t01-l04-ex02",
+      "title": "Reconstrução do total pela fração complementar",
+      "statement": "Uma cooperativa agrícola destinou 2/5 da receita mensal ao transporte, 1/4 à manutenção de máquinas e 3/20 ao fundo de reserva, distribuindo os R\\$ 36 000,00 restantes entre os associados. Qual foi a receita mensal total da cooperativa?",
+      "extractedData": [
+        "Frações sobre a receita total $R$: $\\frac{2}{5}$ (transporte), $\\frac{1}{4}$ (manutenção) e $\\frac{3}{20}$ (reserva)",
+        "Saldo restante em reais: $\\text{R\\$ } 36\\,000{,}00$"
+      ],
+      "strategy": "Somar as três frações com denominador $\\operatorname{MMC}(5, 4, 20) = 20$, obter o complemento até $1$ e igualar a R\\$ 36 000,00.",
+      "steps": [
+        {
+          "reasoning": "Somamos as frações já comprometidas da receita:",
+          "expression": "$S = \\frac{2}{5} + \\frac{1}{4} + \\frac{3}{20} = \\frac{8 + 5 + 3}{20} = \\frac{16}{20} = \\frac{4}{5}$"
+        },
+        {
+          "reasoning": "Determinamos a fração complementar que sobrou para os associados:",
+          "expression": "$f_{\\text{resto}} = 1 - \\frac{4}{5} = \\frac{1}{5}$"
+        },
+        {
+          "reasoning": "Igualamos 1/5 da receita total ao valor distribuído:",
+          "expression": "$\\frac{1}{5} \\cdot R = 36\\,000 \\implies R = 5 \\times 36\\,000 = \\text{R\\$ } 180\\,000{,}00$"
+        }
+      ],
+      "sanityCheck": "Conferindo as parcelas: $\\frac{2}{5}(180\\,000) = 72\\,000$, $\\frac{1}{4}(180\\,000) = 45\\,000$ e $\\frac{3}{20}(180\\,000) = 27\\,000$. Soma com o saldo: $72\\,000 + 45\\,000 + 27\\,000 + 36\\,000 = 180\\,000$.",
+      "conclusion": "A receita mensal total da cooperativa foi de R\\$ 180 000,00."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t01-l04-tr01",
+      "title": "Somar numeradores e denominadores diretamente",
+      "mistake": "Escrever $\\frac{1}{2} + \\frac{1}{3} = \\frac{2}{5}$, obtendo $0{,}4$ (menor que metade!), quando a soma real é $\\frac{5}{6} \\approx 0{,}83$.",
+      "fix": "Jamais some denominadores. Igualar denominadores pelo MMC é obrigatório antes de somar ou subtrair."
+    },
+    {
+      "id": "mat-n1-t01-l04-tr02",
+      "title": "Esquecer de inverter o resultado final em somas do tipo 1/R",
+      "mistake": "Em equações físicas como $\\frac{1}{R} = \\frac{1}{12} + \\frac{1}{6} = \\frac{3}{12} = \\frac{1}{4}$, marcar $R = \\frac{1}{4}$ na pressa.",
+      "fix": " O cálculo fornece $\\frac{1}{R}$, não $R$! Sempre inverta ambos os lados no último passo ($\\frac{1}{R} = \\frac{a}{b} \\implies R = \\frac{b}{a}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t01-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O valor da expressão $\\frac{3}{4} + \\frac{5}{6} - \\frac{5}{12}$, escrito na forma de fração irredutível, é:",
+      "options": {
+        "A": "$\\frac{3}{8}$",
+        "B": "$\\frac{5}{6}$",
+        "C": "$\\frac{7}{6}$",
+        "D": "$\\frac{11}{12}$",
+        "E": "$\\frac{4}{3}$"
+      },
+      "answer": "C",
+      "resolution": "Calculando o mínimo múltiplo comum dos denominadores, temos $\\operatorname{MMC}(4, 6, 12) = 12$. Convertendo cada parcela: $\\frac{3}{4} = \\frac{9}{12}$ e $\\frac{5}{6} = \\frac{10}{12}$. Logo, $\\frac{9 + 10 - 5}{12} = \\frac{14}{12}$. Simplificando numerador e denominador por $\\operatorname{MDC}(14, 12) = 2$, obtemos $\\frac{7}{6}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t01-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "Dentre as cinco frações apresentadas nas alternativas, aquela que possui o maior valor numérico é:",
+      "options": {
+        "A": "$\\frac{4}{7}$",
+        "B": "$\\frac{5}{9}$",
+        "C": "$\\frac{3}{5}$",
+        "D": "$\\frac{7}{12}$",
+        "E": "$\\frac{11}{18}$"
+      },
+      "answer": "E",
+      "resolution": "Comparando com $\\frac{11}{18}$ por equivalência e produto cruzado: $\\frac{5}{9} = \\frac{10}{18} < \\frac{11}{18}$; $\\frac{7}{12} = \\frac{21}{36} < \\frac{22}{36} = \\frac{11}{18}$; para $\\frac{3}{5}$, temos $3 \\times 18 = 54 < 5 \\times 11 = 55 \\implies \\frac{3}{5} < \\frac{11}{18}$; e para $\\frac{4}{7}$, temos $4 \\times 18 = 72 < 7 \\times 11 = 77 \\implies \\frac{4}{7} < \\frac{11}{18}$. Assim, $\\frac{11}{18}$ é a maior (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t01-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "Determinada fração é equivalente a $\\frac{45}{75}$ e possui a soma de seu numerador com seu denominador igual a $64$. Essa fração é:",
+      "options": {
+        "A": "$\\frac{18}{46}$",
+        "B": "$\\frac{24}{40}$",
+        "C": "$\\frac{20}{44}$",
+        "D": "$\\frac{30}{34}$",
+        "E": "$\\frac{16}{48}$"
+      },
+      "answer": "B",
+      "resolution": "Simplificando $\\frac{45}{75}$ por $\\operatorname{MDC}(45, 75) = 15$, obtemos a forma irredutível $\\frac{3}{5}$. Toda fração equivalente a ela tem a forma $\\frac{3k}{5k}$. Impondo que a soma dos termos seja $64$: $3k + 5k = 64 \\implies 8k = 64 \\implies k = 8$. Portanto, a fração é $\\frac{3 \\times 8}{5 \\times 8} = \\frac{24}{40}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t01-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Em problemas de associação de resistores em paralelo, a resistência equivalente $R$ (em ohms) satisfaz $\\frac{1}{R} = \\frac{1}{12} + \\frac{1}{18} + \\frac{1}{36}$. O valor de $R$ é igual a:",
+      "options": {
+        "A": "$\\frac{1}{6}$",
+        "B": "$3$",
+        "C": "$6$",
+        "D": "$22$",
+        "E": "$66$"
+      },
+      "answer": "C",
+      "resolution": "Como $\\operatorname{MMC}(12, 18, 36) = 36$, somamos as frações no segundo membro: $\\frac{1}{R} = \\frac{3 + 2 + 1}{36} = \\frac{6}{36} = \\frac{1}{6}$. Invertendo ambos os membros (atenção para não parar em $\\frac{1}{6}$, distrator A!), concluímos que $R = 6$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t01-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Na obra de implantação de uma ciclovia interbairros, três frentes de trabalho atuaram em trechos distintos sem sobreposição: a Frente Norte concluiu $\\frac{1}{3}$ da extensão total planejada, a Frente Central concluiu $\\frac{2}{5}$ da extensão total e a Frente Sul concluiu $\\frac{1}{6}$ da extensão total.",
+      "command": "Que fração da extensão total planejada da ciclovia ainda resta ser executada?",
+      "options": {
+        "A": "$\\frac{9}{10}$",
+        "B": "$\\frac{3}{14}$",
+        "C": "$\\frac{11}{14}$",
+        "D": "$\\frac{1}{10}$",
+        "E": "$\\frac{2}{15}$"
+      },
+      "answer": "D",
+      "resolution": "Somando as frações já concluídas com denominador comum $\\operatorname{MMC}(3, 5, 6) = 30$: $\\frac{1}{3} + \\frac{2}{5} + \\frac{1}{6} = \\frac{10 + 12 + 5}{30} = \\frac{27}{30} = \\frac{9}{10}$ (fração executada, distrator A). A fração complementar que ainda falta executar é $1 - \\frac{9}{10} = \\frac{1}{10}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t01-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Antes de iniciar uma viagem rodoviária, o marcador de combustível de um caminhão indicava exatamente $\\frac{1}{4}$ da capacidade total do tanque. Após abastecer $135\\text{ litros}$ de óleo diesel no posto, o marcador passou a indicar $\\frac{7}{10}$ da capacidade total.",
+      "command": "A capacidade total do tanque de combustível desse caminhão, em litros, é:",
+      "options": {
+        "A": "$180$",
+        "B": "$225$",
+        "C": "$240$",
+        "D": "$270$",
+        "E": "$300$"
+      },
+      "answer": "E",
+      "resolution": "Os $135\\text{ litros}$ abastecidos correspondem à diferença entre as frações final e inicial do tanque: $\\frac{7}{10} - \\frac{1}{4} = \\frac{14 - 5}{20} = \\frac{9}{20}$. Sendo $C$ a capacidade total, $\\frac{9}{20} \\cdot C = 135 \\implies C = \\frac{135 \\times 20}{9} = 15 \\times 20 = 300\\text{ litros}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t01-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um reservatório industrial possui duas tubulações de entrada e uma de escoamento. Funcionando isoladamente a vazão constante, a tubulação A enche o reservatório vazio em $6\\text{ horas}$, a tubulação B enche o mesmo reservatório em $12\\text{ horas}$, e a válvula C esvazia o reservatório cheio em $18\\text{ horas}$.",
+      "command": "Partindo do reservatório completamente vazio e abrindo simultaneamente A, B e C, que fração da capacidade total estará ocupada ao final de $2\\text{ horas}$?",
+      "options": {
+        "A": "$\\frac{7}{18}$",
+        "B": "$\\frac{7}{36}$",
+        "C": "$\\frac{11}{18}$",
+        "D": "$\\frac{1}{2}$",
+        "E": "$\\frac{5}{9}$"
+      },
+      "answer": "A",
+      "resolution": "Em $1\\text{ hora}$ de operação, A adiciona $\\frac{1}{6}$ do tanque, B adiciona $\\frac{1}{12}$ e C retira $\\frac{1}{18}$. Com $\\operatorname{MMC}(6, 12, 18) = 36$, o saldo líquido por hora é $\\frac{1}{6} + \\frac{1}{12} - \\frac{1}{18} = \\frac{6 + 3 - 2}{36} = \\frac{7}{36}$ (distrator B, para 1 hora). Ao final de $2\\text{ horas}$, a ocupação será $2 \\times \\frac{7}{36} = \\frac{7}{18}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t01-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em um ensaio agronômico, cinco variedades de sementes foram avaliadas pela razão entre sementes germinadas e sementes plantadas: Variedade I ($\\frac{13}{20}$), Variedade II ($\\frac{5}{8}$), Variedade III ($\\frac{17}{25}$), Variedade IV ($\\frac{2}{3}$) e Variedade V ($\\frac{3}{5}$).",
+      "command": "Para o plantio comercial, será escolhida exclusivamente a variedade que apresentou a maior razão de germinação. A variedade escolhida será a:",
+      "options": {
+        "A": "Variedade I.",
+        "B": "Variedade III.",
+        "C": "Variedade IV.",
+        "D": "Variedade II.",
+        "E": "Variedade V."
+      },
+      "answer": "B",
+      "resolution": "Convertendo as frações de denominador divisor de $100$: I $= \\frac{13}{20} = \\frac{65}{100} = 0{,}65$; II $= \\frac{5}{8} = 0{,}625$; III $= \\frac{17}{25} = \\frac{68}{100} = 0{,}68$; V $= \\frac{3}{5} = 0{,}60$. Resta comparar a maior delas (III $= \\frac{17}{25}$) com IV ($\\frac{2}{3}$) por produto cruzado: $17 \\times 3 = 51 > 25 \\times 2 = 50$, logo $\\frac{17}{25} > \\frac{2}{3}$. Portanto, a Variedade III é a maior (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t01-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H5",
+      "context": "Dois tanques cilíndricos idênticos operam interligados por uma tubulação com registro: inicialmente, o Tanque 1 contém água até $\\frac{3}{8}$ de sua capacidade máxima, enquanto o Tanque 2 contém água até $\\frac{5}{6}$ de sua capacidade máxima. O operador abre o registro apenas pelo tempo suficiente para que ambos atinjam exatamente o mesmo nível.",
+      "command": "O volume transferido do Tanque 2 para o Tanque 1 corresponde a qual fração da capacidade máxima de um único tanque?",
+      "options": {
+        "A": "$\\frac{11}{24}$",
+        "B": "$\\frac{29}{48}$",
+        "C": "$\\frac{11}{48}$",
+        "D": "$\\frac{1}{4}$",
+        "E": "$\\frac{5}{24}$"
+      },
+      "answer": "C",
+      "resolution": "Com $\\operatorname{MMC}(8, 6) = 24$, as ocupações iniciais são $\\frac{3}{8} = \\frac{9}{24}$ e $\\frac{5}{6} = \\frac{20}{24}$. A diferença inicial entre os dois tanques é $\\frac{20}{24} - \\frac{9}{24} = \\frac{11}{24}$ (distrator A). Para igualar os níveis de dois tanques idênticos, transfere-se exatamente metade dessa diferença: $\\frac{1}{2} \\times \\frac{11}{24} = \\frac{11}{48}$ (alternativa C), deixando ambos com $\\frac{29}{48}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t01-l04-c01",
+      "kind": "definicao",
+      "front": "Como obter a forma irredutível de uma fração $\\frac{a}{b}$?",
+      "back": "Divida simultaneamente o numerador e o denominador por $\\operatorname{MDC}(|a|, |b|)$."
+    },
+    {
+      "id": "mat-n1-t01-l04-c02",
+      "kind": "formula",
+      "front": "Como comparar rapidamente duas frações positivas $\\frac{a}{b}$ e $\\frac{c}{d}$ ($b, d > 0$)?",
+      "back": "Pelo produto cruzado: $\\frac{a}{b} > \\frac{c}{d} \\iff a \\cdot d > b \\cdot c$."
+    },
+    {
+      "id": "mat-n1-t01-l04-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: por que $\\frac{a}{b} + \\frac{c}{d}$ NUNCA pode ser calculado como $\\frac{a+c}{b+d}$?",
+      "back": "Denominadores de tamanhos diferentes representam fatias desiguais; é obrigatório igualar os denominadores via $\\operatorname{MMC}(b, d)$ antes de somar."
+    },
+    {
+      "id": "mat-n1-t01-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM/Física: após achar $\\frac{1}{R} = \\frac{a}{b}$ em resistores ou lentes, qual o passo final obrigatório?",
+      "back": "**Inverter a fração** para isolar a grandeza buscada: $R = \\frac{b}{a}$."
+    },
+    {
+      "id": "mat-n1-t01-l04-c05",
+      "kind": "formula",
+      "front": "Se uma torneira enche um tanque sozinha em $T$ horas, que fração do tanque ela enche em $1$ hora?",
+      "back": "Exatamente $\\frac{1}{T}$ da capacidade do tanque por hora (taxas de enchimento somam-se pelas frações horárias $\\frac{1}{T_1} + \\frac{1}{T_2}$)."
+    },
+    {
+      "id": "mat-n1-t01-l04-c06",
+      "kind": "relacao",
+      "front": "Se dois tanques iguais têm frações $f_2 > f_1$, quanto deve ser transferido para igualá-los?",
+      "back": "Metade da diferença entre eles: $\\Delta f = \\frac{f_2 - f_1}{2}$, levando ambos à média $\\frac{f_1 + f_2}{2}$."
+    }
+  ]
+}

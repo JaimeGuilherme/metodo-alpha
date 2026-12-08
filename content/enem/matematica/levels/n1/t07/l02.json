@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t07-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Triângulos: existência, ângulos, pontos notáveis essenciais e área",
+  "subtitle": "Desigualdade triangular, teorema do ângulo externo, circuncentro vs. incentro e área com altura perpendicular",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a condição de existência ($|b - c| < a < b + c$), a soma interna ($180^\\circ$) e o teorema do ângulo externo.",
+    "Distinguir as propriedades geométricas do triângulo isósceles, do equilátero e dos pontos notáveis cobrados no ENEM (circuncentro, incentro e baricentro).",
+    "Calcular áreas de triângulos ($A = \\frac{b \\cdot h}{2}$) sem confundir altura perpendicular com lado inclinado."
+  ],
+  "prerequisites": ["mat-n1-t07-l01"],
+  "theory": {
+    "hook": "Três cidades querem construir um hospital à mesma distância de todas elas; três estradas cercam um lote onde se instalará um posto equidistante das três pistas. O ENEM cobra esses dois pontos notáveis sem sequer exigir contas — basta dominar a diferença entre **circuncentro** e **incentro**.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Condição de Existência, Ângulos e Área Fundamental",
+        "latex": "|b - c| < a < b + c, \\qquad \\hat{A} + \\hat{B} + \\hat{C} = 180^\\circ, \\qquad A = \\frac{b \\cdot h}{2}",
+        "variables": [
+          { "symbol": "a, b, c", "meaning": "Comprimentos dos três lados do triângulo (cada lado é menor que a soma dos outros dois)", "unitSI": "m" },
+          { "symbol": "\\hat{A}, \\hat{B}, \\hat{C}", "meaning": "Ângulos internos do triângulo (qualquer ângulo externo vale a soma dos dois internos não adjacentes)", "unitSI": "graus (°)" },
+          { "symbol": "b, h", "meaning": "Base escolhida e altura h obrigatoriamente perpendicular (90°) à reta suporte da base", "unitSI": "m" }
+        ],
+        "proportionality": "Toda **mediana** liga um vértice ao ponto médio do lado oposto e divide o triângulo em **dois triângulos de mesma área** (pois compartilham a mesma altura $h$ e têm bases iguais).",
+        "conditions": "No triângulo **isósceles**, os dois ângulos opostos aos lados congruentes são iguais; no **equilátero**, todos os ângulos valem $60^\\circ$ e altura, mediana, bissetriz e mediatriz coincidem."
+      },
+      {
+        "type": "concept",
+        "title": "Altura Interna versus Altura Externa (A Armadilha do Lado Inclinado)",
+        "intuition": "Em um triângulo obtusângulo, a altura relativa à base cai **fora** do triângulo, sobre o prolongamento da base — e continua sendo ela, nunca o lado inclinado, quem entra em $A = \\frac{b \\cdot h}{2}$.",
+        "formalDefinition": "Os três pontos notáveis campeões de incidência no ENEM são: (1) **Circuncentro** (encontro das mediatrizes): equidistante dos **3 vértices** (centro do círculo circunscrito); (2) **Incentro** (encontro das bissetrizes internas): equidistante dos **3 lados** (centro do círculo inscrito); (3) **Baricentro** (encontro das medianas): centro de gravidade da placa triangular (divide cada mediana na razão $2 : 1$ a partir do vértice).",
+        "figure": {
+          "src": "figures/t07-triangulo-altura.svg",
+          "alt": "Dois triângulos lado a lado: um acutângulo com altura interna perpendicular à base b e um obtusângulo com altura externa traçada sobre o prolongamento da base b."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Identificar o ponto notável pedido em uma questão contextualizada do ENEM sobre localização de antena, hospital ou praça.",
+        "rule": "Equidistante de **3 pontos/cidades (vértices)** $\\implies$ **Circuncentro** (mediatrizes). Equidistante de **3 ruas/estradas (lados)** $\\implies$ **Incentro** (bissetrizes). Ponto de equilíbrio / centro de massa $\\implies$ **Baricentro** (medianas)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t07-l02-ex01",
+      "title": "Desigualdade triangular para fechamento de estrutura",
+      "statement": "Um técnico precisa fechar uma moldura triangular usando duas hastes prontas de 8 cm e 13 cm e uma terceira haste de comprimento inteiro x cm. Quais são o menor e o maior valor inteiro possíveis para x?",
+      "extractedData": [
+        "Lados dados: $b = 8\\text{ cm}$ e $c = 13\\text{ cm}$",
+        "Terceiro lado inteiro: $x \\in \\mathbb{Z}$"
+      ],
+      "strategy": "Aplicar a dupla desigualdade estrita $|13 - 8| < x < 13 + 8$ e tomar os inteiros extremos.",
+      "steps": [
+        {
+          "reasoning": "Montamos o intervalo aberto da desigualdade triangular:",
+          "expression": "$|13 - 8| < x < 13 + 8 \\implies 5 < x < 21$"
+        },
+        {
+          "reasoning": "Como os extremos $5$ e $21$ são estritamente excluídos (dariam segmentos colineares sem área), obtemos os inteiros:",
+          "expression": "$x_{\\min} = 6\\text{ cm} \\quad \\text{e} \\quad x_{\\max} = 20\\text{ cm}$"
+        }
+      ],
+      "sanityCheck": "Com $x = 5$, $5 + 8 = 13$ (linha reta, não fecha triângulo); com $x = 6$, $6 + 8 = 14 > 13$ (fecha!).",
+      "conclusion": "O menor comprimento inteiro é 6 cm e o maior é 20 cm."
+    },
+    {
+      "id": "mat-n1-t07-l02-ex02",
+      "title": "Teorema do ângulo externo em triângulo isósceles",
+      "statement": "Em um triângulo isósceles ABC com AB = AC, o ângulo externo adjacente ao vértice B mede 112°. Determine as medidas dos três ângulos internos do triângulo ABC.",
+      "extractedData": [
+        "Triângulo isósceles com $AB = AC \\implies \\hat{B} = \\hat{C}$",
+        "Ângulo externo em $B$: $112^\\circ$"
+      ],
+      "strategy": "Obter o ângulo interno $\\hat{B}$ como suplemento de $112^\\circ$, copiar para $\\hat{C}$ e completar $180^\\circ$ para achar $\\hat{A}$.",
+      "steps": [
+        {
+          "reasoning": "Como ângulo interno e externo adjacente somam $180^\\circ$:",
+          "expression": "$\\hat{B} = 180^\\circ - 112^\\circ = 68^\\circ \\implies \\hat{C} = \\hat{B} = 68^\\circ$"
+        },
+        {
+          "reasoning": "Pela soma interna de $180^\\circ$:",
+          "expression": "$\\hat{A} = 180^\\circ - (68^\\circ + 68^\\circ) = 180^\\circ - 136^\\circ = 44^\\circ$"
+        }
+      ],
+      "sanityCheck": "Pelo teorema do ângulo externo: $\\hat{A} + \\hat{C} = 44^\\circ + 68^\\circ = 112^\\circ$ (bate exatamente com o ângulo externo em $B$!).",
+      "conclusion": "Os ângulos internos medem 44°, 68° e 68°."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t07-l02-tr01",
+      "title": "Multiplicar a base por um lado inclinado como se ele fosse a altura",
+      "mistake": "Num triângulo obtusângulo de base $14\\text{ cm}$, lado inclinado $10\\text{ cm}$ e altura $6\\text{ cm}$, calcular $A = (14 \\times 10)/2 = 70\\text{ cm}^2$ em vez de $(14 \\times 6)/2 = 42\\text{ cm}^2$.",
+      "fix": "Só use um lado como altura se existir um **ângulo reto ($90^\\circ$)** explícito entre ele e a base."
+    },
+    {
+      "id": "mat-n1-t07-l02-tr02",
+      "title": "Incluir os extremos |b − c| ou b + c na desigualdade triangular",
+      "mistake": "Aceitar um triângulo de lados $5, 7$ e $12$ porque $5 + 7 = 12$.",
+      "fix": "A desigualdade triangular é **estrita** ($<$): se a soma dos dois lados menores for igual ao maior, os três pontos ficam em linha reta (triângulo degenerado de área zero)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t07-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Dois lados de um triângulo medem $7\\text{ cm}$ e $12\\text{ cm}$. O **maior valor inteiro** possível, em centímetros, para a medida do terceiro lado é:",
+      "options": {
+        "A": "$19$",
+        "B": "$18$",
+        "C": "$17$",
+        "D": "$20$",
+        "E": "$12$"
+      },
+      "answer": "B",
+      "resolution": "Pela condição de existência dos triângulos: $|12 - 7| < x < 12 + 7 \\implies 5 < x < 19$. Como a desigualdade é estrita, o maior inteiro válido é $18\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t07-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Em um triângulo isósceles, o ângulo oposto à base mede $44^\\circ$. Cada um dos dois ângulos congruentes da base mede:",
+      "options": {
+        "A": "$44^\\circ$",
+        "B": "$56^\\circ$",
+        "C": "$136^\\circ$",
+        "D": "$68^\\circ$",
+        "E": "$72^\\circ$"
+      },
+      "answer": "D",
+      "resolution": "Chamando de $x$ cada ângulo da base: $44^\\circ + 2x = 180^\\circ \\implies 2x = 136^\\circ \\implies x = 68^\\circ$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t07-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Em um triângulo $ABC$, os ângulos internos em $A$ e $B$ medem $(2x + 10)^\\circ$ e $(x + 25)^\\circ$, respectivamente, e o ângulo externo adjacente ao vértice $C$ mede $125^\\circ$. A medida do ângulo interno $\\hat{A}$ é:",
+      "options": {
+        "A": "$30^\\circ$",
+        "B": "$55^\\circ$",
+        "C": "$70^\\circ$",
+        "D": "$65^\\circ$",
+        "E": "$80^\\circ$"
+      },
+      "answer": "C",
+      "resolution": "Pelo teorema do ângulo externo, o ângulo externo em $C$ iguala a soma dos internos não adjacentes $\\hat{A} + \\hat{B}$: $(2x + 10) + (x + 25) = 125 \\implies 3x + 35 = 125 \\implies 3x = 90 \\implies x = 30^\\circ$. Logo, $\\hat{A} = 2(30) + 10 = 70^\\circ$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t07-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um triângulo obtusângulo possui base horizontal de $14\\text{ cm}$, um lado inclinado medindo $10\\text{ cm}$ e altura relativa a essa base (projetada perpendicularmente sobre seu prolongamento) igual a $6\\text{ cm}$. A área desse triângulo é:",
+      "options": {
+        "A": "$70\\text{ cm}^2$",
+        "B": "$84\\text{ cm}^2$",
+        "C": "$30\\text{ cm}^2$",
+        "D": "$42\\text{ cm}^2$",
+        "E": "$60\\text{ cm}^2$"
+      },
+      "answer": "D",
+      "resolution": "A área de qualquer triângulo usa a base e a altura **perpendicular** a ela, ignorando o lado inclinado: $A = \\frac{b \\cdot h}{2} = \\frac{14 \\times 6}{2} = 42\\text{ cm}^2$ (alternativa D; o distrator A usa o lado inclinado de $10\\text{ cm}$)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t07-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Três municípios não alinhados $A$, $B$ e $C$ firmaram um consórcio intermunicipal para erguer uma central de ambulâncias em um ponto $P$ do mapa plano de modo que a distância em linha reta da central até cada um dos três municípios seja rigorosamente a mesma ($PA = PB = PC$).",
+      "command": "Na geometria do triângulo $ABC$, o ponto $P$ que atende a essa exigência de equidistância dos três vértices é o:",
+      "options": {
+        "A": "baricentro (encontro das medianas).",
+        "B": "incentro (encontro das bissetrizes internas).",
+        "C": "ortocentro (encontro das alturas).",
+        "D": "ponto médio do maior lado $BC$.",
+        "E": "circuncentro (encontro das mediatrizes dos lados)."
+      },
+      "answer": "E",
+      "resolution": "Todo ponto da mediatriz de um segmento é equidistante de suas extremidades. Logo, o encontro das três mediatrizes — o **circuncentro** — é o único ponto equidistante dos três vértices $A$, $B$ e $C$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t07-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Na montagem de uma treliça triangular para cobertura de um galpão, um serralheiro já possui duas barras metálicas rígidas medindo $4{,}5\\text{ m}$ e $7{,}2\\text{ m}$ e escolherá no depósito uma terceira barra cujo comprimento seja um número **inteiro** de metros para fechar o triângulo sem cortes.",
+      "command": "Quantos comprimentos inteiros distintos podem ser escolhidos para essa terceira barra de modo a formar um triângulo válido?",
+      "options": {
+        "A": "$9$",
+        "B": "$8$",
+        "C": "$10$",
+        "D": "$11$",
+        "E": "$7$"
+      },
+      "answer": "A",
+      "resolution": "Pela desigualdade triangular, o comprimento $x$ da terceira barra deve satisfazer $7{,}2 - 4{,}5 < x < 7{,}2 + 4{,}5 \\implies 2{,}7 < x < 11{,}7$. Os valores inteiros contidos nesse intervalo são $\\{3, 4, 5, 6, 7, 8, 9, 10, 11\\}$, totalizando $11 - 3 + 1 = 9$ opções (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t07-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Uma área de preservação ambiental tem formato triangular delimitado por três rodovias retilíneas que se cruzam duas a duas. Deseja-se instalar uma torre de observação no interior dessa área de modo que a menor distância perpendicular da torre até cada uma das três rodovias seja idêntica.",
+      "command": "Geometricamente, a torre de observação deve ser posicionada no:",
+      "options": {
+        "A": "circuncentro do triângulo formado pelas rodovias.",
+        "B": "incentro do triângulo (encontro das bissetrizes internas).",
+        "C": "ortocentro do triângulo (encontro das alturas).",
+        "D": "baricentro do triângulo (encontro das medianas).",
+        "E": "vértice oposto à menor rodovia."
+      },
+      "answer": "B",
+      "resolution": "A bissetriz de um ângulo é o lugar geométrico dos pontos equidistantes dos dois lados do ângulo. Assim, o encontro das três bissetrizes internas — o **incentro** — é o centro da circunferência inscrita, equidistante dos três lados (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t07-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um terreno agrícola com formato de triângulo $ABC$ possui área total de $480\\text{ m}^2$. Para planejar a irrigação, o proprietário traçou uma cerca reta unindo o vértice $A$ ao ponto médio $M$ do lado $BC$ e, em seguida, outra cerca reta unindo $M$ ao ponto médio $N$ do lado $AC$.",
+      "command": "A área da parcela triangular $CMN$, em metros quadrados, é igual a:",
+      "options": {
+        "A": "$60$",
+        "B": "$160$",
+        "C": "$120$",
+        "D": "$240$",
+        "E": "$80$"
+      },
+      "answer": "C",
+      "resolution": "Como $M$ é ponto médio de $BC$, $AM$ é mediana de $\\triangle ABC$ e divide sua área exatamente ao meio: $A(\\triangle ACM) = \\frac{480}{2} = 240\\text{ m}^2$. Da mesma forma, como $N$ é ponto médio de $AC$, $MN$ é mediana de $\\triangle ACM$ e divide sua área ao meio: $A(\\triangle CMN) = \\frac{240}{2} = 120\\text{ m}^2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t07-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Na estrutura de sustentação de uma ponte metálica, o triângulo isósceles $ABC$ possui lados laterais iguais ($AB = AC$). Um tirante interno $BD$, ligando o vértice $B$ a um ponto $D$ sobre o lado $AC$, foi projetado de modo que os segmentos $AD$, $BD$ e $BC$ tenham exatamente o mesmo comprimento ($AD = BD = BC$).",
+      "command": "Nessas condições geométricas, qual é a medida do ângulo interno $\\hat{A}$ no topo da estrutura?",
+      "options": {
+        "A": "$30^\\circ$",
+        "B": "$45^\\circ$",
+        "C": "$72^\\circ$",
+        "D": "$36^\\circ$",
+        "E": "$40^\\circ$"
+      },
+      "answer": "D",
+      "resolution": "Chamando $\\hat{A} = \\alpha$: como $AD = BD$, o triângulo $ABD$ é isósceles com $\\widehat{ABD} = \\alpha$, logo o ângulo externo $\\widehat{BDC} = \\alpha + \\alpha = 2\\alpha$. Como $BD = BC$, o triângulo $BDC$ é isósceles com $\\hat{C} = 2\\alpha$. Por fim, como $AB = AC$, temos $\\hat{B} = \\hat{C} = 2\\alpha$. Pela soma interna de $\\triangle ABC$: $\\alpha + 2\\alpha + 2\\alpha = 180^\\circ \\implies 5\\alpha = 180^\\circ \\implies \\alpha = 36^\\circ$ (alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t07-l02-c01",
+      "kind": "formula",
+      "front": "Qual é a **condição de existência** (desigualdade triangular) para três segmentos $a, b, c$ formarem um triângulo?",
+      "back": "$|b - c| < a < b + c$ (cada lado é estritamente menor que a soma e maior que a diferença dos outros dois)."
+    },
+    {
+      "id": "mat-n1-t07-l02-c02",
+      "kind": "formula",
+      "front": "O que afirma o **Teorema do Ângulo Externo** de um triângulo?",
+      "back": "Qualquer ângulo externo de um triângulo é igual à **soma dos dois ângulos internos não adjacentes** a ele."
+    },
+    {
+      "id": "mat-n1-t07-l02-c03",
+      "kind": "definicao",
+      "front": "Qual a diferença entre **Circuncentro**, **Incentro** e **Baricentro** de um triângulo?",
+      "back": "**Circuncentro** (mediatrizes): equidistante dos $3$ vértices · **Incentro** (bissetrizes): equidistante dos $3$ lados · **Baricentro** (medianas): centro de massa."
+    },
+    {
+      "id": "mat-n1-t07-l02-c04",
+      "kind": "relacao",
+      "front": "O que uma **mediana** (segmento do vértice ao ponto médio do lado oposto) faz com a área do triângulo?",
+      "back": "Divide o triângulo em **dois triângulos de áreas exatamente iguais** (mesma base e mesma altura)."
+    },
+    {
+      "id": "mat-n1-t07-l02-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em $A = \\frac{b \\cdot h}{2}$, a altura $h$ pode ser substituída por um lado inclinado de um triângulo não retângulo?",
+      "back": "**Nunca!** A altura $h$ é sempre o segmento **perpendicular ($90^\\circ$)** à reta suporte da base (mesmo que caia fora, no triângulo obtusângulo)."
+    },
+    {
+      "id": "mat-n1-t07-l02-c06",
+      "kind": "definicao",
+      "front": "Quais propriedades angulares caracterizam um triângulo **isósceles** e um triângulo **equilátero**?",
+      "back": "**Isósceles:** dois lados iguais e ângulos da base iguais · **Equilátero:** três lados iguais e três ângulos de $60^\\circ$."
+    }
+  ]
+}

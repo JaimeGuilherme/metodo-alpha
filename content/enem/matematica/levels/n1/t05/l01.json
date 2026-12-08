@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t05-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Dicionário Português → Álgebra e isolamento literal de fórmulas",
+  "subtitle": "Tradução cirúrgica de enunciados verbais, avaliação com sinais negativos e manipulação de fórmulas científicas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Traduzir sentenças em língua portuguesa para expressões algébricas respeitando a hierarquia imposta pela pontuação.",
+    "Calcular o valor numérico de expressões algébricas com substituição segura de números negativos e frações.",
+    "Isolar qualquer incógnita literal em fórmulas de Matemática, Física e Química, inclusive quando ela aparece em dois termos."
+  ],
+  "prerequisites": ["mat-n1-t04-l04"],
+  "theory": {
+    "hook": "Boa parte das questões consideradas difíceis no ENEM nem sequer pede uma conta numérica: o enunciado descreve uma lei científica ou financeira em palavras e as alternativas trazem cinco fórmulas literais parecidas. Dominar o dicionário Português → Álgebra transforma texto denso em equação limpa em segundos.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Dicionário Português → Álgebra: Onde Nascem os Parênteses",
+        "intuition": "A ordem das palavras e a presença de vírgulas definem quem é a operação principal: 'o dobro da soma de x com 5' multiplica o bloco inteiro, $2(x + 5)$, enquanto 'o dobro de x, somado a 5' multiplica apenas $x$, gerando $2x + 5$.",
+        "formalDefinition": "Padrões recorrentes no ENEM: (1) '$A$ excede $B$ em $k$ unidades' equivale a $A = B + k$ (ou $A - B = k$); (2) 'razão entre $x$ e $y$' é $\\frac{x}{y}$ ($y \\neq 0$), na exata ordem citada; (3) 'oposto de $x$' é $-x$, enquanto 'inverso de $x$' é $\\frac{1}{x}$ ($x \\neq 0$); (4) três inteiros consecutivos são $n, n + 1, n + 2$ (ou $n - 1, n, n + 1$, cuja soma simplifica imediatamente para $3n$)."
+      },
+      {
+        "type": "mechanism",
+        "title": "Isolamento Literal Universal (De Fora para Dentro)",
+        "steps": [
+          "Elimine denominadores multiplicando todos os termos de ambos os membros pelo MMC dos denominadores (respeitando as restrições de denominador não nulo).",
+          "Se a variável-alvo aparecer em mais de uma parcela, reúna todas as parcelas que a contêm no mesmo membro e coloque-a em evidência: $a x + b x = c \\implies x(a + b) = c$.",
+          "Desfaça somas e subtrações antes de dividir pelo coeficiente multiplicador e, por último, desfaça potências ou raízes."
+        ],
+        "summary": "Isolar uma letra obedece à mesma propriedade de balança das equações numéricas: nunca 'passe' uma parcela somada dividindo, nem inverta frações somadas termo a termo."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Avaliar numericamente uma expressão com potências e produtos quando variáveis assumem valores negativos (ex.: calcular x² − 2xy para x = −3).",
+        "rule": "Substitua **todo número negativo protegido por parênteses**: para $x = -3$, o termo $x^2$ vale $(-3)^2 = +9$ (e nunca $-3^2 = -9$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t05-l01-ex01",
+      "title": "Isolamento literal em associação de resistores em paralelo",
+      "statement": "Em um circuito elétrico com dois resistores associados em paralelo, a resistência equivalente R satisfaz 1/R = 1/R₁ + 1/R₂ (com R, R₁, R₂ > 0 e R₁ > R). Isole algebricamente R₂ em função de R e R₁.",
+      "extractedData": [
+        "Relação dada: $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$",
+        "Meta: expressar $R_2$ isolado em função apenas de $R$ e $R_1$"
+      ],
+      "strategy": "Isolar primeiro a fração $\\frac{1}{R_2}$, reduzir o segundo membro a um único denominador comum e só então inverter ambos os membros.",
+      "steps": [
+        {
+          "reasoning": "Subtraímos $\\frac{1}{R_1}$ dos dois membros e tiramos o MMC ($R \\cdot R_1$):",
+          "expression": "$\\frac{1}{R_2} = \\frac{1}{R} - \\frac{1}{R_1} = \\frac{R_1 - R}{R \\cdot R_1}$"
+        },
+        {
+          "reasoning": "Agora que cada membro é uma única fração, invertemos ambos os lados:",
+          "expression": "$R_2 = \\frac{R \\cdot R_1}{R_1 - R}$"
+        }
+      ],
+      "sanityCheck": "Testando com valores conhecidos ($R_1 = 6\\,\\Omega$ e $R_2 = 3\\,\\Omega \\implies R = 2\\,\\Omega$): $R_2 = \\frac{2 \\cdot 6}{6 - 2} = \\frac{12}{4} = 3\\,\\Omega$. Confere!",
+      "conclusion": "A expressão isolada é R₂ = (R · R₁) / (R₁ − R)."
+    },
+    {
+      "id": "mat-n1-t05-l01-ex02",
+      "title": "Isolamento com potência na fórmula da energia cinética",
+      "statement": "A energia cinética de um veículo de massa m (m > 0) movendo-se com velocidade escalar v (v ≥ 0) é dada por E_c = (m · v²) / 2. Isole v em função de E_c e m e determine por qual fator v é multiplicada quando E_c quadruplica para a mesma massa m.",
+      "extractedData": [
+        "Equação: $E_c = \\frac{m \\cdot v^2}{2}$ ($m > 0$, $v \\ge 0$)",
+        "Nova condição: $E'_c = 4 E_c$ com $m$ constante"
+      ],
+      "strategy": "Desfazer a divisão por $2$, dividir por $m$, extrair a raiz quadrada positiva e substituir $4 E_c$.",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos por $2$, dividimos por $m$ e extraímos a raiz quadrada ($v \\ge 0$):",
+          "expression": "$2 E_c = m v^2 \\implies v^2 = \\frac{2 E_c}{m} \\implies v = \\sqrt{\\frac{2 E_c}{m}}$"
+        },
+        {
+          "reasoning": "Substituímos $E_c$ por $4 E_c$ e extraímos $\\sqrt{4} = 2$:",
+          "expression": "$v' = \\sqrt{\\frac{2 (4 E_c)}{m}} = 2 \\sqrt{\\frac{2 E_c}{m}} = 2v$"
+        }
+      ],
+      "sanityCheck": "Se a velocidade dobra ($2v$), $(2v)^2 = 4v^2$, logo a energia cinética fica multiplicada por $4$.",
+      "conclusion": "A velocidade isolada é v = √(2E_c / m) e ela dobra (fator 2) quando a energia cinética quadruplica."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t05-l01-tr01",
+      "title": "Ignorar o escopo verbal de 'dobro da soma' versus 'dobro de x somado a'",
+      "mistake": "Escrever $2x + y$ quando o texto diz 'o dobro da soma de $x$ e $y$' — perdendo o fator $2$ que também multiplica $y$ em $2(x + y) = 2x + 2y$.",
+      "fix": "Identifique o substantivo núcleo logo após 'dobro/triplo/quadrado de': se vier 'da soma' ou 'da diferença', abra parênteses imediatamente."
+    },
+    {
+      "id": "mat-n1-t05-l01-tr02",
+      "title": "Inverter frações termo a termo antes de unificar o denominador",
+      "mistake": "Passar de $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$ diretamente para $R = R_1 + R_2$, tratando a inversão como se fosse distributiva na soma.",
+      "fix": "Só inverta uma igualdade quando houver **uma única fração** em cada membro ($\\frac{A}{B} = \\frac{C}{D} \\iff \\frac{B}{A} = \\frac{D}{C}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t05-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "A expressão algébrica que traduz fielmente a sentença 'a terça parte da diferença entre o quadrado de um número real $x$ e o triplo de $y$' é:",
+      "options": {
+        "A": "$\\frac{x^2 - 3y}{3}$",
+        "B": "$\\frac{(x - 3y)^2}{3}$",
+        "C": "$\\frac{x^2}{3} - 3y$",
+        "D": "$3(x^2 - 3y)$",
+        "E": "$\\frac{2x - 3y}{3}$"
+      },
+      "answer": "A",
+      "resolution": "'O quadrado de $x$' é $x^2$ e 'o triplo de $y$' é $3y$; a diferença entre eles é $x^2 - 3y$. Como 'a terça parte' incide sobre toda essa diferença, dividimos o bloco inteiro por $3$: $\\frac{x^2 - 3y}{3}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t05-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "O valor numérico da expressão $E = a^2 - 2ab - b^3$ para $a = -3$ e $b = -2$ é igual a:",
+      "options": {
+        "A": "$-13$",
+        "B": "$29$",
+        "C": "$5$",
+        "D": "$-11$",
+        "E": "$13$"
+      },
+      "answer": "C",
+      "resolution": "Substituindo com parênteses: $a^2 = (-3)^2 = +9$; $-2ab = -2(-3)(-2) = -12$; e $-b^3 = -(-2)^3 = -(-8) = +8$. Somando as parcelas: $E = 9 - 12 + 8 = 5$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t05-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "A área $A$ de um trapézio de base maior $B$, base menor $b$ e altura $h$ ($h > 0$) é calculada por $A = \\frac{(B + b) \\cdot h}{2}$. Isolando a base menor $b$ em função de $A$, $B$ e $h$, obtém-se:",
+      "options": {
+        "A": "$b = \\frac{2A}{h} - B$",
+        "B": "$b = \\frac{2A - B}{h}$",
+        "C": "$b = \\frac{A}{2h} - B$",
+        "D": "$b = 2Ah - B$",
+        "E": "$b = \\frac{2A}{B \\cdot h}$"
+      },
+      "answer": "A",
+      "resolution": "Multiplicando ambos os lados por $2$: $2A = (B + b) \\cdot h$. Dividindo ambos os lados por $h$ ($h > 0$): $\\frac{2A}{h} = B + b$. Subtraindo $B$: $b = \\frac{2A}{h} - B$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t05-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Considere a relação homográfica $y = \\frac{3x + 2}{x - 1}$, definida para $x \\neq 1$ e $y \\neq 3$. Expressando $x$ isoladamente em função de $y$, encontra-se:",
+      "options": {
+        "A": "$x = \\frac{y - 2}{y + 3}$",
+        "B": "$x = \\frac{y + 2}{y - 3}$",
+        "C": "$x = \\frac{y + 2}{3 - y}$",
+        "D": "$x = \\frac{3y + 2}{y - 1}$",
+        "E": "$x = \\frac{y - 1}{3y + 2}$"
+      },
+      "answer": "B",
+      "resolution": "Multiplicando por $(x - 1)$: $y(x - 1) = 3x + 2 \\implies xy - y = 3x + 2$. Agrupando os termos com $x$ no primeiro membro e colocando $x$ em evidência: $xy - 3x = y + 2 \\implies x(y - 3) = y + 2 \\implies x = \\frac{y + 2}{y - 3}$ (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t05-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Uma locadora de utilitários cobra, pelo aluguel de um furgão refrigerado, uma diária fixa $D$ para cada um dos $n$ dias contratados, uma taxa única de limpeza e seguro $S$ por contrato e um adicional de $c$ reais para cada quilômetro que exceder a franquia total de $200\\text{ km}$ do contrato.",
+      "command": "Para uma viagem de $n$ dias em que o furgão percorreu ao todo $k$ quilômetros, com $k > 200$, a expressão algébrica que fornece o custo total $T$ do contrato é:",
+      "options": {
+        "A": "$T = n(D + S) + c \\cdot k - 200$",
+        "B": "$T = n \\cdot D + c \\cdot k + S$",
+        "C": "$T = n \\cdot D + c(k - 200) + S$",
+        "D": "$T = D + n \\cdot c(k - 200) + S$",
+        "E": "$T = n \\cdot D + c(200 - k) + S$"
+      },
+      "answer": "C",
+      "resolution": "As $n$ diárias somam $n \\cdot D$, a taxa única por contrato soma $+S$ (sem multiplicar por $n$) e a quilometragem excedente acima da franquia é $(k - 200)$, custando $c(k - 200)$. Logo, $T = n \\cdot D + c(k - 200) + S$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t05-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um sensor importado registra temperaturas na escala Fahrenheit ($F$), relacionada à escala Celsius ($C$) por $F = \\frac{9}{5}C + 32$. Para alimentar diretamente um modelo termodinâmico no Sistema Internacional, o software do laboratório precisa converter a leitura $F$ para a escala Kelvin ($K$), dada por $K = C + 273$.",
+      "command": "Qual expressão algébrica permite ao software calcular a temperatura $K$ diretamente a partir da leitura $F$?",
+      "options": {
+        "A": "$K = \\frac{9}{5}(F - 32) + 273$",
+        "B": "$K = \\frac{5}{9}F - 32 + 273$",
+        "C": "$K = \\frac{5(F + 32)}{9} + 273$",
+        "D": "$K = \\frac{5(F - 32)}{9} + 273$",
+        "E": "$K = \\frac{5F - 32 + 273}{9}$"
+      },
+      "answer": "D",
+      "resolution": "Isolando $C$ na primeira equação: $F - 32 = \\frac{9}{5}C \\implies C = \\frac{5(F - 32)}{9}$. Substituindo essa expressão em $K = C + 273$, obtemos $K = \\frac{5(F - 32)}{9} + 273$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t05-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Em levantamentos gravimétricos de campo, o período $T$ de pequenas oscilações de um pêndulo simples de comprimento $L$ em um local onde a aceleração da gravidade vale $g$ é modelado pela equação $T = 2\\pi \\sqrt{\\frac{L}{g}}$.",
+      "command": "Para determinar experimentalmente a aceleração da gravidade $g$ a partir das medições de $L$ e de $T$, a fórmula isolada para $g$ é:",
+      "options": {
+        "A": "$g = \\frac{2\\pi L}{T^2}$",
+        "B": "$g = \\frac{4\\pi^2 T^2}{L}$",
+        "C": "$g = \\frac{2\\pi \\sqrt{L}}{T}$",
+        "D": "$g = \\frac{4\\pi L^2}{T^2}$",
+        "E": "$g = \\frac{4\\pi^2 L}{T^2}$"
+      },
+      "answer": "E",
+      "resolution": "Elevando ambos os membros ao quadrado (como $T, L, g > 0$): $T^2 = (2\\pi)^2 \\cdot \\frac{L}{g} = \\frac{4\\pi^2 L}{g}$. Multiplicando por $g$ e dividindo por $T^2$, resulta $g = \\frac{4\\pi^2 L}{T^2}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t05-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na farmacologia clínica, a Regra de Young estima a dose pediátrica $D_i$ (em miligramas) de certos medicamentos a partir da dose padrão de adulto $D_a$ ($D_a > D_i > 0$) e da idade $I$ da criança (em anos) por meio da relação $D_i = \\frac{I}{I + 12} \\cdot D_a$.",
+      "command": "Em um sistema de auditoria de prescrições que recebe $D_i$ e $D_a$, a idade mínima compatível $I$ expressa isoladamente em função de $D_i$ e $D_a$ é:",
+      "options": {
+        "A": "$I = \\frac{12 D_i}{D_a - D_i}$",
+        "B": "$I = \\frac{12 D_a}{D_a - D_i}$",
+        "C": "$I = \\frac{12 D_i}{D_a + D_i}$",
+        "D": "$I = \\frac{D_a - D_i}{12 D_i}$",
+        "E": "$I = \\frac{12 D_i}{D_a}$"
+      },
+      "answer": "A",
+      "resolution": "Eliminando o denominador $(I + 12)$: $D_i(I + 12) = I \\cdot D_a \\implies D_i \\cdot I + 12 D_i = D_a \\cdot I$. Reunindo os termos com $I$ no segundo membro e fatorando: $12 D_i = I(D_a - D_i) \\implies I = \\frac{12 D_i}{D_a - D_i}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t05-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Três unidades operacionais (Alfa, Beta e Gama) de uma cooperativa agrícola colheram, juntas, $P$ toneladas de soja. Registrou-se que a unidade Beta colheu $15$ toneladas a mais que o dobro da produção da unidade Alfa, enquanto a unidade Gama colheu exatamente a metade da soma do que colheram Alfa e Beta juntas.",
+      "command": "Representando por $x$ a quantidade, em toneladas, colhida pela unidade Alfa, a produção total $P$ das três unidades é expressa em função de $x$ por:",
+      "options": {
+        "A": "$P = 4x + 22{,}5$",
+        "B": "$P = \\frac{9x + 45}{2}$",
+        "C": "$P = \\frac{7x + 30}{2}$",
+        "D": "$P = 3x + 15$",
+        "E": "$P = \\frac{9x + 15}{2}$"
+      },
+      "answer": "B",
+      "resolution": "Temos Alfa $= x$ e Beta $= 2x + 15$, cuja soma vale $\\text{Alfa} + \\text{Beta} = 3x + 15$. Como Gama colheu metade dessa soma, Gama $= \\frac{3x + 15}{2}$. Somando as três unidades: $P = (3x + 15) + \\frac{3x + 15}{2} = \\frac{2(3x + 15) + (3x + 15)}{2} = \\frac{9x + 45}{2}$ (alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t05-l01-c01",
+      "kind": "pegadinha",
+      "front": "Qual a diferença algébrica entre 'o dobro da soma de $x$ e $5$' e 'o dobro de $x$, somado a $5$'?",
+      "back": "**Dobro da soma:** $2(x + 5) = 2x + 10$ · **Dobro de $x$, somado a $5$:** $2x + 5$."
+    },
+    {
+      "id": "mat-n1-t05-l01-c02",
+      "kind": "definicao",
+      "front": "Como traduzir '$A$ excede $B$ em $k$ unidades' e 'a soma de três inteiros consecutivos centrados em $n$'?",
+      "back": "$A = B + k$ (ou $A - B = k$) · Consecutivos $(n - 1) + n + (n + 1) = 3n$."
+    },
+    {
+      "id": "mat-n1-t05-l01-c03",
+      "kind": "formula",
+      "front": "Como isolar $x$ quando ele aparece em dois termos, como em $ax + c = bx + d$ ($a \\neq b$)?",
+      "back": "Agrupe os termos com $x$ no mesmo membro e coloque $x$ em evidência: $x(a - b) = d - c \\implies x = \\frac{d - c}{a - b}$."
+    },
+    {
+      "id": "mat-n1-t05-l01-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: de $\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}$, qual é a forma correta de isolar $R$?",
+      "back": "Tire o MMC **antes** de inverter: $\\frac{1}{R} = \\frac{R_1 + R_2}{R_1 R_2} \\implies R = \\frac{R_1 R_2}{R_1 + R_2}$ (nunca $R_1 + R_2$!)."
+    },
+    {
+      "id": "mat-n1-t05-l01-c05",
+      "kind": "pegadinha",
+      "front": "Ao substituir $x = -4$ na expressão $x^2 - 3x$, como evitar o erro clássico de sinal?",
+      "back": "Proteja o número negativo com parênteses: $(-4)^2 - 3(-4) = +16 + 12 = 28$ (nunca escreva $-4^2 = -16$)."
+    },
+    {
+      "id": "mat-n1-t05-l01-c06",
+      "kind": "definicao",
+      "front": "Qual a diferença entre o **oposto** (simétrico) e o **inverso** (recíproco) de um número real $x \\neq 0$?",
+      "back": "**Oposto:** $-x$ (soma dá $0$) · **Inverso:** $\\frac{1}{x}$ (produto dá $1$)."
+    }
+  ]
+}

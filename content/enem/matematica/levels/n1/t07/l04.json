@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t07-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Perímetros e áreas de quadriláteros, círculo e figuras compostas",
+  "subtitle": "Quadriláteros notáveis, circunferência, círculo, coroa e setor circular, e estratégia de decomposição",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular perímetros e áreas de retângulo, quadrado, paralelogramo, trapézio e losango sem trocar fórmulas.",
+    "Determinar comprimento de circunferência ($2\\pi R$), área do círculo ($\\pi R^2$), coroa circular e setor circular.",
+    "Decompor figuras compostas do ENEM por soma e subtração de áreas, blindando-se contra o erro de usar diâmetro no lugar do raio."
+  ],
+  "prerequisites": ["mat-n1-t07-l03"],
+  "theory": {
+    "hook": "Quantas pizzas broto de $20\\text{ cm}$ equivalem a uma pizza grande de $40\\text{ cm}$? Quem responde 'duas' caiu no erro campeão de área no ENEM: dobrar o diâmetro **quadruplica** a área ($2^2 = 4$)! E usar o diâmetro $D$ no lugar do raio $R$ em $\\pi R^2$ gera sempre uma alternativa errada exatamente $4$ vezes maior.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Quadro de Áreas: Quadriláteros Notáveis e Círculo",
+        "latex": "A_{\\text{trap}} = \\frac{(B + b)\\cdot h}{2}, \\quad A_{\\text{los}} = \\frac{D \\cdot d}{2}, \\quad C = 2\\pi R, \\quad A_{\\text{circ}} = \\pi R^2",
+        "variables": [
+          { "symbol": "B, b, h", "meaning": "Base maior, base menor e altura perpendicular do trapézio", "unitSI": "m" },
+          { "symbol": "D, d", "meaning": "Diagonal maior e diagonal menor do losango (perpendiculares entre si)", "unitSI": "m" },
+          { "symbol": "R", "meaning": "Raio do círculo (sempre metade do diâmetro: R = D_circ / 2)", "unitSI": "m" }
+        ],
+        "proportionality": "No retângulo ($b \\cdot h$), quadrado ($L^2$) e paralelogramo ($b \\cdot h$), a área depende sempre da **altura perpendicular**; no círculo, o comprimento cresce linearmente com $R$ ($2\\pi R$), enquanto a área cresce com o **quadrado** de $R$ ($\\pi R^2$).",
+        "conditions": "Adote exatamente a aproximação de $\\pi$ informada no enunciado ($3$, $3{,}1$ ou $3{,}14$); se o enunciado não fornecer aproximação, mantenha o símbolo $\\pi$ na resposta."
+      },
+      {
+        "type": "concept",
+        "title": "Setor Circular, Coroa Circular e Figuras Compostas",
+        "intuition": "Um setor circular de ângulo $\\alpha$ é apenas uma 'fatia de pizza' proporcional à volta inteira de $360^\\circ$, e uma coroa circular é simplesmente a diferença entre o círculo grande externo e o círculo pequeno interno.",
+        "formalDefinition": "As fórmulas derivam diretamente de subtração e proporcionalidade: **Setor circular:** $A_{\\text{setor}} = \\frac{\\alpha}{360^\\circ} \\cdot \\pi R^2$; **Coroa circular:** $A_{\\text{coroa}} = \\pi R^2 - \\pi r^2 = \\pi(R^2 - r^2)$. Em figuras compostas irregulares (praças com canteiros recortados), aplique a **estratégia da subtração**: calcule a área da figura envolvente simples e subtraia os recortes vazios.",
+        "figure": {
+          "src": "figures/t07-areas-compostas-setor.svg",
+          "alt": "Diagrama comparando um setor circular de ângulo α e raio R com uma coroa circular de raios R e r, acompanhado do alerta R = D/2."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado menciona um objeto circular (pizza, roda, fonte, pivô, mesa) informando seu **diâmetro**.",
+        "rule": "Circule a palavra 'diâmetro' no texto e escreva imediatamente no rascunho **$R = D / 2$** antes de tocar em $\\pi R^2$ — essa única pausa impede o erro de multiplicar a área por $4$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t07-l04-ex01",
+      "title": "Área composta por subtração com diâmetro dado",
+      "statement": "Uma placa metálica tem formato de trapézio com bases de 24 cm e 16 cm e altura de 12 cm. No centro dessa placa será recortado um furo circular de diâmetro igual a 8 cm. Adotando π = 3, calcule a área metálica remanescente após o corte.",
+      "extractedData": [
+        "Trapézio envolvente: $B = 24\\text{ cm}$, $b = 16\\text{ cm}$, $h = 12\\text{ cm}$",
+        "Furo circular: diâmetro $D = 8\\text{ cm} \\implies R = 4\\text{ cm}$ · $\\pi = 3$"
+      ],
+      "strategy": "Calcular a área total do trapézio, converter o diâmetro em raio para calcular a área do furo circular e subtrair.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a área da placa trapezoidal inteira:",
+          "expression": "$A_{\\text{trap}} = \\frac{(24 + 16) \\cdot 12}{2} = 40 \\times 6 = 240\\text{ cm}^2$"
+        },
+        {
+          "reasoning": "Calculamos a área do furo circular usando $R = 4\\text{ cm}$ e subtraímos:",
+          "expression": "$A_{\\text{furo}} = 3 \\cdot 4^2 = 48\\text{ cm}^2 \\implies A_{\\text{rest}} = 240 - 48 = 192\\text{ cm}^2$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos usado $D = 8$ por engano, $3 \\times 64 = 192\\text{ cm}^2$ seria quase a placa inteira — absurdo para um furo central!",
+      "conclusion": "A área metálica remanescente mede 192 cm²."
+    },
+    {
+      "id": "mat-n1-t07-l04-ex02",
+      "title": "Setor circular e arco em pista de irrigação",
+      "statement": "Um irrigador rotativo instalado no canto de um gramado cobre um setor circular de raio R = 12 m e ângulo de varredura α = 150°. Adotando π = 3,14, determine a área irrigada.",
+      "extractedData": [
+        "Raio $R = 12\\text{ m}$ · Ângulo central $\\alpha = 150^\\circ$ · $\\pi = 3{,}14$"
+      ],
+      "strategy": "Simplificar a fração angular $\\frac{150^\\circ}{360^\\circ} = \\frac{5}{12}$ antes de multiplicar por $\\pi R^2$.",
+      "steps": [
+        {
+          "reasoning": "Simplificamos a fração do círculo e montamos a área do setor:",
+          "expression": "$A_{\\text{setor}} = \\frac{150^\\circ}{360^\\circ} \\cdot 3{,}14 \\cdot 12^2 = \\frac{5}{12} \\cdot 3{,}14 \\cdot 144$"
+        },
+        {
+          "reasoning": "Cancelamos $144 / 12 = 12$ e efetuamos a multiplicação limpa:",
+          "expression": "$A_{\\text{setor}} = 5 \\cdot 12 \\cdot 3{,}14 = 60 \\times 3{,}14 = 188{,}4\\text{ m}^2$"
+        }
+      ],
+      "sanityCheck": "O círculo inteiro teria $144 \\times 3{,}14 \\approx 452\\text{ m}^2$; $150^\\circ$ é um pouco menos que metade ($180^\\circ \\to 226\\text{ m}^2$), batendo com $188{,}4\\text{ m}^2$.",
+      "conclusion": "A área irrigada pelo aspersor é de 188,4 m²."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t07-l04-tr01",
+      "title": "Substituir o diâmetro D diretamente no lugar do raio R em πR²",
+      "mistake": "Para uma fonte de diâmetro $8\\text{ m}$, calcular $\\pi \\cdot 8^2 = 64\\pi$ em vez de $\\pi \\cdot 4^2 = 16\\pi$ (erro de fator $4\\times$).",
+      "fix": "Leia com lupa se o número dado atravessa o círculo inteiro (diâmetro) ou vai do centro à borda (raio). Se for diâmetro, divida por $2$ imediatamente."
+    },
+    {
+      "id": "mat-n1-t07-l04-tr02",
+      "title": "Confundir comprimento da circunferência (2πR) com área do círculo (πR²)",
+      "mistake": "Usar $\\pi R^2$ quando a questão pede metros de cerca/meio-fio ou voltas de uma roda (que exigem perímetro $C = 2\\pi R$).",
+      "fix": "Cheque a unidade pedida: contorno, cerca, fita e deslocamento de roda são **lineares** ($\\text{m} \\to 2\\pi R$); piso, tinta, grama e tecido são **superficiais** ($\\text{m}^2 \\to \\pi R^2$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t07-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um terreno em formato de trapézio possui base maior de $18\\text{ m}$, base menor de $12\\text{ m}$ e altura perpendicular às bases igual a $7\\text{ m}$. A área desse terreno é:",
+      "options": {
+        "A": "$210\\text{ m}^2$",
+        "B": "$126\\text{ m}^2$",
+        "C": "$105\\text{ m}^2$",
+        "D": "$84\\text{ m}^2$",
+        "E": "$90\\text{ m}^2$"
+      },
+      "answer": "C",
+      "resolution": "Aplicando a área do trapézio: $A = \\frac{(B + b) \\cdot h}{2} = \\frac{(18 + 12) \\cdot 7}{2} = \\frac{30 \\cdot 7}{2} = 15 \\times 7 = 105\\text{ m}^2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t07-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma bandeira decorativa traz um losango central cujas diagonais perpendiculares medem $16\\text{ cm}$ e $11\\text{ cm}$. A área desse losango é igual a:",
+      "options": {
+        "A": "$176\\text{ cm}^2$",
+        "B": "$54\\text{ cm}^2$",
+        "C": "$44\\text{ cm}^2$",
+        "D": "$96\\text{ cm}^2$",
+        "E": "$88\\text{ cm}^2$"
+      },
+      "answer": "E",
+      "resolution": "Pela fórmula da área do losango: $A = \\frac{D \\cdot d}{2} = \\frac{16 \\times 11}{2} = 8 \\times 11 = 88\\text{ cm}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t07-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "command": "A roda de uma bicicleta possui **diâmetro** externo de $70\\text{ cm}$. Adotando $\\pi = 3$, qual distância, em metros, essa bicicleta percorre quando a roda completa exatamente $200$ voltas sem deslizar?",
+      "options": {
+        "A": "$210\\text{ m}$",
+        "B": "$420\\text{ m}$",
+        "C": "$840\\text{ m}$",
+        "D": "$140\\text{ m}$",
+        "E": "$294\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo o diâmetro para metros ($D = 0{,}70\\text{ m}$), uma volta percorre $C = \\pi D = 3 \\times 0{,}70 = 2{,}1\\text{ m}$. Em $200$ voltas, a distância total é $200 \\times 2{,}1 = 420\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t07-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um aspersor de jardim molha um setor circular de raio $6\\text{ m}$ e ângulo central de $120^\\circ$. Adotando $\\pi = 3$, a área molhada por esse aspersor é:",
+      "options": {
+        "A": "$18\\text{ m}^2$",
+        "B": "$54\\text{ m}^2$",
+        "C": "$36\\text{ m}^2$",
+        "D": "$72\\text{ m}^2$",
+        "E": "$108\\text{ m}^2$"
+      },
+      "answer": "C",
+      "resolution": "Como $120^\\circ$ equivale a $\\frac{120^\\circ}{360^\\circ} = \\frac{1}{3}$ do círculo completo: $A_{\\text{setor}} = \\frac{1}{3} \\cdot \\pi R^2 = \\frac{1}{3} \\cdot 3 \\cdot 6^2 = 36\\text{ m}^2$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t07-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma pizzaria artesanal prepara pizzas circulares de mesma espessura de massa e mesma densidade de recheio em dois tamanhos: o tamanho Grande, com $40\\text{ cm}$ de **diâmetro**, e o tamanho Broto, com $20\\text{ cm}$ de **diâmetro**.",
+      "command": "Para consumir exatamente a mesma área de pizza contida em uma unidade Grande, um cliente precisa comprar quantas unidades do tamanho Broto?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$6$",
+        "D": "$4$",
+        "E": "$8$"
+      },
+      "answer": "D",
+      "resolution": "Os raios valem $R_G = 20\\text{ cm}$ e $R_B = 10\\text{ cm}$. A razão entre as áreas é $\\frac{\\pi \\cdot 20^2}{\\pi \\cdot 10^2} = \\frac{400}{100} = 4$ (como o raio dobra, a área quadruplica, alternativa D)."
+    },
+    {
+      "id": "mat-n1-t07-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "No centro de um parque há uma fonte circular com **diâmetro** de $8\\text{ m}$, inteiramente contornada por uma calçada de pedestres em formato de coroa circular com $2\\text{ m}$ de largura uniforme.",
+      "command": "Adotando $\\pi = 3$, a área pavimentada dessa calçada em coroa circular, em metros quadrados, é igual a:",
+      "options": {
+        "A": "$240$",
+        "B": "$108$",
+        "C": "$48$",
+        "D": "$36$",
+        "E": "$60$"
+      },
+      "answer": "E",
+      "resolution": "O raio interno da fonte é $r = 8 / 2 = 4\\text{ m}$. Somando os $2\\text{ m}$ de largura da calçada, o raio externo vale $R = 4 + 2 = 6\\text{ m}$. A área da coroa circular é $\\pi(R^2 - r^2) = 3(6^2 - 4^2) = 3(36 - 16) = 3 \\times 20 = 60\\text{ m}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t07-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "O piso de um auditório retangular de $12\\text{ m}$ por $8\\text{ m}$ será revestido com placas vinílicas, exceto na região ocupada por um palco circular central de raio $2\\text{ m}$. Sabe-se que cada caixa fechada do revestimento cobre exatamente $2\\text{ m}^2$ de piso e adota-se $\\pi = 3$.",
+      "command": "Desprezando perdas de recorte, qual é a quantidade exata de caixas de revestimento necessária para cobrir a área livre do auditório?",
+      "options": {
+        "A": "$42$",
+        "B": "$48$",
+        "C": "$36$",
+        "D": "$24$",
+        "E": "$45$"
+      },
+      "answer": "A",
+      "resolution": "A área total do retângulo é $12 \\times 8 = 96\\text{ m}^2$ e a área do palco circular é $3 \\times 2^2 = 12\\text{ m}^2$. A área livre a revestir mede $96 - 12 = 84\\text{ m}^2$. Dividindo pela cobertura de cada caixa ($2\\text{ m}^2$): $\\frac{84}{2} = 42$ caixas (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t07-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma praça quadrada com $20\\text{ m}$ de lado possui, em cada um de seus quatro cantos internos, um canteiro ajardinado no formato de um setor circular de $90^\\circ$ e raio $5\\text{ m}$. Todo o restante da praça será pavimentado com blocos intertravados.",
+      "command": "Adotando $\\pi = 3{,}14$, qual será a área pavimentada dessa praça, em metros quadrados?",
+      "options": {
+        "A": "$380{,}375$",
+        "B": "$321{,}5$",
+        "C": "$368{,}6$",
+        "D": "$86{,}0$",
+        "E": "$325{,}0$"
+      },
+      "answer": "B",
+      "resolution": "Os quatro setores de $90^\\circ$ nos cantos somam $4 \\times 90^\\circ = 360^\\circ$, compondo exatamente **um círculo inteiro** de raio $5\\text{ m}$, cuja área é $3{,}14 \\times 5^2 = 78{,}5\\text{ m}^2$. Subtraindo da área do quadrado ($20^2 = 400\\text{ m}^2$), obtemos $400 - 78{,}5 = 321{,}5\\text{ m}^2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t07-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em uma propriedade agrícola, um sistema de irrigação por pivô central gira $360^\\circ$ irrigando o maior círculo possível inteiramente inscrito em um talhão quadrado de lado $2R$ (o círculo de raio $R$ tangencia os quatro lados do quadrado).",
+      "command": "Adotando $\\pi = 3{,}14$, qual porcentagem da área total do talhão quadrado permanece **fora** do alcance da irrigação do pivô (nos quatro cantos)?",
+      "options": {
+        "A": "$78{,}5\\%$",
+        "B": "$25{,}0\\%$",
+        "C": "$21{,}5\\%$",
+        "D": "$14{,}0\\%$",
+        "E": "$31{,}4\\%$"
+      },
+      "answer": "C",
+      "resolution": "A área do quadrado é $(2R)^2 = 4R^2$ e a área irrigada pelo círculo é $\\pi R^2 = 3{,}14 R^2$. A fração irrigada vale $\\frac{3{,}14 R^2}{4 R^2} = 0{,}785 = 78{,}5\\%$ (distrator A). Logo, a porcentagem fora do alcance nos quatro cantos é $100\\% - 78{,}5\\% = 21{,}5\\%$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t07-l04-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas de área do **trapézio** e do **losango**?",
+      "back": "**Trapézio:** $A = \\frac{(B + b) \\cdot h}{2}$ · **Losango:** $A = \\frac{D \\cdot d}{2}$."
+    },
+    {
+      "id": "mat-n1-t07-l04-c02",
+      "kind": "formula",
+      "front": "Quais são as fórmulas do **comprimento da circunferência** e da **área do círculo** de raio $R$?",
+      "back": "**Comprimento (perímetro):** $C = 2\\pi R = \\pi D$ · **Área:** $A = \\pi R^2$."
+    },
+    {
+      "id": "mat-n1-t07-l04-c03",
+      "kind": "formula",
+      "front": "Como calcular a área de um **setor circular** (ângulo $\\alpha$, raio $R$) e de uma **coroa circular** (raios $R$ e $r$)?",
+      "back": "**Setor:** $A = \\frac{\\alpha}{360^\\circ}\\cdot \\pi R^2$ · **Coroa:** $A = \\pi(R^2 - r^2)$."
+    },
+    {
+      "id": "mat-n1-t07-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: o que acontece com o resultado de $\\pi R^2$ se você substituir o **diâmetro $D$** no lugar do raio $R$?",
+      "back": "A área fica **quadruplicada** ($4\\times$ maior)! Converta sempre $R = D / 2$ antes de aplicar $\\pi R^2$."
+    },
+    {
+      "id": "mat-n1-t07-l04-c05",
+      "kind": "relacao",
+      "front": "Se o diâmetro de uma pizza ou círculo dobra ($2\\times$), por qual fator sua área é multiplicada?",
+      "back": "Por **$4$** ($2^2 = 4$): uma pizza de $40\\text{ cm}$ tem a mesma área de $4$ pizzas broto de $20\\text{ cm}$."
+    },
+    {
+      "id": "mat-n1-t07-l04-c06",
+      "kind": "relacao",
+      "front": "Em um círculo inscrito em um quadrado de lado $2R$ (usando $\\pi = 3{,}14$), que porcentagem do quadrado o círculo ocupa e quanto sobra nos cantos?",
+      "back": "Círculo ocupa **$78{,}5\\%$** ($\\pi/4$) e os quatro cantos externos somam **$21{,}5\\%$**."
+    }
+  ]
+}

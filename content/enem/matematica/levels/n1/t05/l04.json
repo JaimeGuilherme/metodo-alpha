@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t05-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sistemas lineares 2 × 2: substituição, adição e interpretação",
+  "subtitle": "Modelagem com duas incógnitas, eliminação direta da variável não pedida e interpretação de soluções",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Modelar situações do ENEM com duas incógnitas explícitas separando a equação de quantidade da equação de valor/massa/pontos.",
+    "Resolver sistemas $2 \\times 2$ com fluidez por substituição e por adição direcionada à incógnita pedida.",
+    "Reconhecer algebricamente sistemas com solução única (SPD), infinitas soluções (SPI) e sem solução (SI)."
+  ],
+  "prerequisites": ["mat-n1-t05-l03"],
+  "theory": {
+    "hook": "Bilheterias com inteira e meia-entrada, estacionamentos com carros e motos, ligas metálicas com dois teores e provas que descontam pontos por erro seguem todos a mesma espinha dorsal: dois totais conhecidos governando duas quantidades desconhecidas.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Estrutura do Sistema Linear 2 × 2 e Classificação Rápida",
+        "latex": "\\begin{cases} a_1 x + b_1 y = c_1 \\\\ a_2 x + b_2 y = c_2 \\end{cases}",
+        "variables": [
+          { "symbol": "x, y", "meaning": "Incógnitas reais acopladas (ambas as equações devem ser satisfeitas pelo mesmo par)", "unitSI": "unidades das grandezas modeladas" },
+          { "symbol": "a_1, b_1, a_2, b_2", "meaning": "Coeficientes unitários (preços, massas, rodas, pontos por item)", "unitSI": "unidade de c / unidade de x ou y" },
+          { "symbol": "c_1, c_2", "meaning": "Termos independentes (totais observados de cada equação)", "unitSI": "unidades dos totais" }
+        ],
+        "proportionality": "Para coeficientes não nulos: se $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$, há **solução única (SPD — retas concorrentes)**; se $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$, há **infinitas soluções (SPI — retas coincidentes)**; se $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$, o sistema é **impossível (SI — retas paralelas distintas)**.",
+        "conditions": "Multiplicar uma equação inteira (ambos os membros!) por uma constante não nula e somá-la à outra equação preserva exatamente o mesmo conjunto solução."
+      },
+      {
+        "type": "mechanism",
+        "title": "Adição Direcionada: Elimine Quem o Comando Não Pediu",
+        "steps": [
+          "Monte as duas equações nomeando letras intuitivas (ex.: $I + M = 320$ para quantidade de ingressos e $30I + 15M = 7\\,650$ para arrecadação).",
+          "Verifique qual variável o comando pede: se pedir $I$, mire na eliminação imediata de $M$.",
+          "Multiplique todos os termos da primeira equação (incluindo o segundo membro!) por $-15$, obtendo $-15I - 15M = -4\\,800$, e some membro a membro com a segunda equação para obter $I$ em uma linha."
+        ],
+        "summary": "Eliminar diretamente a incógnita secundária poupa uma substituição inteira e impede a troca acidental entre $x$ e $y$ ao marcar a resposta."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Escolher entre adição, substituição ou soma/diferença direta das equações.",
+        "rule": "Use **substituição** quando uma variável já tiver coeficiente $\\pm 1$ fácil de isolar; use **adição** quando os coeficientes forem distintos de $\\pm 1$; e, se a questão pedir $x + y$ ou $x - y$ em sistemas simétricos (como $2x + 3y$ e $3x + 2y$), **some ou subtraia as duas equações diretamente** sem nem achar $x$ e $y$ separados!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t05-l04-ex01",
+      "title": "Bilheteria com inteira e meia-entrada por adição direcionada",
+      "statement": "Em uma sessão especial de um planetário, foram vendidos ao todo 320 ingressos, entre entradas inteiras a R\\$ 30,00 e meias-entradas a R\\$ 15,00, gerando arrecadação total de R\\$ 7 650,00. Quantas entradas inteiras foram vendidas nessa sessão?",
+      "extractedData": [
+        "Quantidade total: $I + M = 320$",
+        "Arrecadação total: $30I + 15M = 7\\,650$ · Meta: achar $I$"
+      ],
+      "strategy": "Multiplicar a equação da quantidade por $-15$ para cancelar $M$ ao somar com a equação da arrecadação.",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos todos os termos de $I + M = 320$ por $-15$:",
+          "expression": "$-15I - 15M = -4\\,800$"
+        },
+        {
+          "reasoning": "Somamos membro a membro com $30I + 15M = 7\\,650$:",
+          "expression": "$(30I - 15I) + (15M - 15M) = 7\\,650 - 4\\,800 \\implies 15I = 2\\,850 \\implies I = 190$"
+        }
+      ],
+      "sanityCheck": "Se $I = 190$, então $M = 320 - 190 = 130$. Arrecadação: $190 \\times 30 + 130 \\times 15 = 5\\,700 + 1\\,950 = \\text{R\\$ } 7\\,650{,}00$.",
+      "conclusion": "Foram vendidas 190 entradas inteiras."
+    },
+    {
+      "id": "mat-n1-t05-l04-ex02",
+      "title": "Exame com perda de pontos por questão não acertada",
+      "statement": "Um exame de certificação técnica possui 40 questões: cada questão respondida corretamente soma 5 pontos, e cada questão errada ou deixada em branco desconta 2 pontos. Sabendo que um candidato obteve pontuação final líquida de 116 pontos, quantas questões ele acertou?",
+      "extractedData": [
+        "Total de itens ($A =$ acertos, $E =$ erros/brancos): $A + E = 40$",
+        "Saldo líquido de pontos: $5A - 2E = 116$"
+      ],
+      "strategy": "Multiplicar a primeira equação por $+2$ para eliminar $-2E$ na soma direta.",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos $A + E = 40$ por $2$ e somamos com $5A - 2E = 116$:",
+          "expression": "$(2A + 5A) + (2E - 2E) = 80 + 116 \\implies 7A = 196$"
+        },
+        {
+          "reasoning": "Dividimos ambos os membros por $7$:",
+          "expression": "$A = \\frac{196}{7} = 28$"
+        }
+      ],
+      "sanityCheck": "Com $28$ acertos e $40 - 28 = 12$ erros/brancos: $28 \\times 5 - 12 \\times 2 = 140 - 24 = 116$ pontos.",
+      "conclusion": "O candidato acertou 28 questões."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t05-l04-tr01",
+      "title": "Multiplicar apenas o primeiro membro ao preparar o método da adição",
+      "mistake": "Ao multiplicar $x + y = 320$ por $-15$, escrever $-15x - 15y = 320$ (esquecendo de multiplicar também o $320$ por $-15$).",
+      "fix": "Trate a equação inteira como um único pacote entre colchetes: $[-15 \\times (x + y = 320)]$ atinge obrigatoriamente os três termos."
+    },
+    {
+      "id": "mat-n1-t05-l04-tr02",
+      "title": "Trocar a incógnita encontrada pela incógnita pedida (carros vs. motos)",
+      "mistake": "Usar letras genéricas $x$ e $y$ sem anotar quem é quem, achar $x = 33$ (automóveis) e marcar $33$ quando o comando pedia motocicletas ($25$).",
+      "fix": "Prefira iniciais com significado físico ($C$ e $M$, $I$ e $M$, $A$ e $E$) em vez de $x$ e $y$ sempre que possível."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t05-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Se o par ordenado $(x, y)$ é a solução única do sistema linear $\\begin{cases} 3x + 2y = 19 \\\\ 2x - 3y = 4 \\end{cases}$, o valor da soma $x + y$ é igual a:",
+      "options": {
+        "A": "$3$",
+        "B": "$5$",
+        "C": "$7$",
+        "D": "$9$",
+        "E": "$10$"
+      },
+      "answer": "C",
+      "resolution": "Multiplicando a 1ª equação por $3$ ($9x + 6y = 57$) e a 2ª por $2$ ($4x - 6y = 8$) e somando-as: $13x = 65 \\implies x = 5$. Substituindo em $3(5) + 2y = 19$, temos $2y = 4 \\implies y = 2$. Logo, $x + y = 5 + 2 = 7$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t05-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para que o sistema linear $\\begin{cases} 2x - 6y = 5 \\\\ -3x + m y = 4 \\end{cases}$, nas incógnitas $x$ e $y$, seja **impossível** (isto é, não admita solução real), a constante $m$ deve valer:",
+      "options": {
+        "A": "$-9$",
+        "B": "$-4$",
+        "C": "$3$",
+        "D": "$6$",
+        "E": "$9$"
+      },
+      "answer": "E",
+      "resolution": "O sistema é impossível quando os coeficientes de $x$ e $y$ são proporcionais, mas os termos independentes não: $\\frac{2}{-3} = \\frac{-6}{m} \\neq \\frac{5}{4}$. De $2m = (-3)(-6) = 18$, obtemos $m = 9$ (e $-2/3 \\neq 5/4$ confirma a impossibilidade, alternativa E)."
+    },
+    {
+      "id": "mat-n1-t05-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "No pátio de vistoria de um departamento de trânsito há apenas automóveis (de $4$ rodas) e motocicletas (de $2$ rodas), totalizando $58$ veículos e $182$ rodas em contato com o chão. O número de **motocicletas** nesse pátio é:",
+      "options": {
+        "A": "$23$",
+        "B": "$25$",
+        "C": "$29$",
+        "D": "$33$",
+        "E": "$35$"
+      },
+      "answer": "B",
+      "resolution": "Com $A + M = 58$ e $4A + 2M = 182$, multiplicamos a 1ª equação por $-4$ para eliminar $A$: $-4A - 4M = -232$. Somando com a 2ª equação: $-2M = -50 \\implies M = 25$ motocicletas (alternativa B; o distrator D traz os $33$ automóveis)."
+    },
+    {
+      "id": "mat-n1-t05-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Em uma distribuidora de equipamentos, $2$ garrafas térmicas do modelo X e $3$ do modelo Y custam, juntas, R\\$ 390,00, ao passo que $3$ garrafas do modelo X e $2$ do modelo Y custam, juntas, R\\$ 410,00. A diferença de preço unitário $(X - Y)$ entre uma garrafa do modelo X e uma do modelo Y é:",
+      "options": {
+        "A": "R\\$ 10,00",
+        "B": "R\\$ 15,00",
+        "C": "R\\$ 20,00",
+        "D": "R\\$ 70,00",
+        "E": "R\\$ 90,00"
+      },
+      "answer": "C",
+      "resolution": "Subtraindo diretamente a equação $2X + 3Y = 390$ da equação $3X + 2Y = 410$: $(3X - 2X) + (2Y - 3Y) = 410 - 390 \\implies X - Y = \\text{R\\$ } 20{,}00$ sem precisar calcular os preços isolados (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t05-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma cooperativa olivícola envasou integralmente $260\\text{ L}$ de azeite extravirgem utilizando um total de $400$ garrafas de vidro, parte delas com capacidade exata de $0{,}5\\text{ L}$ e as restantes com capacidade exata de $0{,}75\\text{ L}$, todas preenchidas até sua capacidade nominal.",
+      "command": "Quantas garrafas de $0{,}75\\text{ L}$ foram utilizadas nesse lote de envase?",
+      "options": {
+        "A": "$160$",
+        "B": "$180$",
+        "C": "$200$",
+        "D": "$240$",
+        "E": "$260$"
+      },
+      "answer": "D",
+      "resolution": "Sendo $P$ o número de garrafas de $0{,}5\\text{ L}$ e $G$ o de $0{,}75\\text{ L}$, temos $P + G = 400$ e $0{,}5P + 0{,}75G = 260$. Multiplicando a 1ª equação por $-0{,}5$ ($-0{,}5P - 0{,}5G = -200$) e somando com a 2ª: $0{,}25G = 60 \\implies G = 240$ garrafas (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t05-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma metalúrgica recicla dois tipos de sucata para fabricar bronze industrial: o Lingote I possui $80\\%$ de cobre em massa e o Lingote II possui $30\\%$ de cobre em massa. Para atender a uma encomenda de $150\\text{ kg}$ de liga fundida com teor final exato de $60\\%$ de cobre em massa, os dois tipos serão fundidos conjuntamente sem perdas.",
+      "command": "A massa do Lingote I, em quilogramas, que deve entrar nessa fusão é igual a:",
+      "options": {
+        "A": "$50$",
+        "B": "$60$",
+        "C": "$75$",
+        "D": "$80$",
+        "E": "$90$"
+      },
+      "answer": "E",
+      "resolution": "Chamando de $x$ e $y$ as massas dos Lingotes I e II: $x + y = 150$ (massa total) e $0{,}80x + 0{,}30y = 0{,}60 \\times 150 = 90$ (massa de cobre). Multiplicando a 1ª por $-0{,}30$ ($-0{,}30x - 0{,}30y = -45$) e somando com a 2ª: $0{,}50x = 45 \\implies x = 90\\text{ kg}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t05-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "No setor de nutrição clínica de um hospital, combinam-se dois suplementos em pó (Alfa e Beta) no preparo de uma dieta controlada. Cada colher-medida de Alfa fornece $6\\text{ g}$ de proteína e $10\\text{ g}$ de carboidrato, enquanto cada colher-medida de Beta fornece $4\\text{ g}$ de proteína e $15\\text{ g}$ de carboidrato. A prescrição de um paciente exige exatamente $38\\text{ g}$ de proteína e $105\\text{ g}$ de carboidrato nessa refeição.",
+      "command": "Qual é o número total de colheres-medida (somando Alfa e Beta) utilizadas no preparo dessa refeição?",
+      "options": {
+        "A": "$8$",
+        "B": "$7$",
+        "C": "$5$",
+        "D": "$9$",
+        "E": "$10$"
+      },
+      "answer": "A",
+      "resolution": "Sendo $x$ e $y$ as quantidades de medidas de Alfa e Beta: $6x + 4y = 38$ (dividindo por $2$: $3x + 2y = 19$) e $10x + 15y = 105$ (dividindo por $5$: $2x + 3y = 21$). Somando diretamente as duas equações simplificadas: $5x + 5y = 40 \\implies x + y = 8$ colheres-medida ($x = 3$ e $y = 5$, alternativa A)."
+    },
+    {
+      "id": "mat-n1-t05-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma delegação com $64$ atletas ocupou integralmente $26$ acomodações de um centro de treinamento, todas configuradas como quartos duplos ($2$ leitos) ou quartos triplos ($3$ leitos), sem que sobrasse nenhum leito vago nesses quartos. A tarifa diária cobrada pelo centro é de R\\$ 220,00 por quarto duplo e de R\\$ 300,00 por quarto triplo.",
+      "command": "Qual foi o valor total da diária de hospedagem paga por essa delegação?",
+      "options": {
+        "A": "R\\$ 6 500,00",
+        "B": "R\\$ 6 680,00",
+        "C": "R\\$ 6 840,00",
+        "D": "R\\$ 7 020,00",
+        "E": "R\\$ 7 280,00"
+      },
+      "answer": "B",
+      "resolution": "Com $D + T = 26$ e $2D + 3T = 64$, multiplicamos a 1ª por $-2$ ($-2D - 2T = -52$) e somamos com a 2ª, obtendo $T = 12$ quartos triplos e $D = 26 - 12 = 14$ quartos duplos. O custo diário total é $14 \\times 220 + 12 \\times 300 = 3\\,080 + 3\\,600 = \\text{R\\$ } 6\\,680{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t05-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma lancha de monitoramento hidrológico percorre regularmente um trecho retilíneo de $60\\text{ km}$ entre duas estações fluviais. Mantendo sempre a mesma rotação do motor, a lancha gasta $2\\text{ horas}$ na descida a favor da correnteza e $3\\text{ horas}$ na subida contra a correnteza. Admita constantes tanto a velocidade própria da lancha em águas paradas quanto a velocidade da correnteza do rio.",
+      "command": "Se um sensor flutuante sem propulsão própria for solto na água para derivar exclusivamente ao sabor da correnteza, quanto tempo ele levará para percorrer $35\\text{ km}$ nesse trecho?",
+      "options": {
+        "A": "$3{,}5\\text{ h}$",
+        "B": "$1{,}4\\text{ h}$",
+        "C": "$7{,}0\\text{ h}$",
+        "D": "$5{,}0\\text{ h}$",
+        "E": "$6{,}0\\text{ h}$"
+      },
+      "answer": "C",
+      "resolution": "Sendo $v_L$ a velocidade própria da lancha e $v_C$ a da correnteza: na descida, $v_L + v_C = \\frac{60}{2} = 30\\text{ km/h}$; na subida, $v_L - v_C = \\frac{60}{3} = 20\\text{ km/h}$. Subtraindo a 2ª equação da 1ª: $2 v_C = 10 \\implies v_C = 5\\text{ km/h}$ (distrator D). Para derivar $35\\text{ km}$ a $5\\text{ km/h}$, o sensor levará $\\Delta t = \\frac{35}{5} = 7{,}0\\text{ h}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t05-l04-c01",
+      "kind": "definicao",
+      "front": "Em um sistema linear $2 \\times 2$ com coeficientes não nulos, como distinguir SPD, SPI e SI pelas razões dos coeficientes?",
+      "back": "**SPD (única):** $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$ · **SPI (infinitas):** $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$ · **SI (impossível):** $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$."
+    },
+    {
+      "id": "mat-n1-t05-l04-c02",
+      "kind": "relacao",
+      "front": "Em um sistema $2 \\times 2$ do ENEM, se o comando pede apenas a variável $x$, qual variável você deve eliminar no método da adição?",
+      "back": "Elimine diretamente **$y$** (a variável não pedida), achando $x$ em um único passo sem risco de trocar as respostas."
+    },
+    {
+      "id": "mat-n1-t05-l04-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é o erro aritmético mais frequente ao multiplicar uma equação por $k$ no método da adição?",
+      "back": "Esquecer de multiplicar também o **segundo membro** (o termo independente após o sinal de $=$) pelo fator $k$."
+    },
+    {
+      "id": "mat-n1-t05-l04-c04",
+      "kind": "relacao",
+      "front": "Dado um sistema simétrico como $2x + 3y = 390$ e $3x + 2y = 410$, como achar $(x + y)$ ou $(x - y)$ em $5$ segundos?",
+      "back": "**Some** as duas equações para achar $5(x + y) = 800$ ou **subtraia** uma da outra para achar diretamente $x - y = 20$."
+    },
+    {
+      "id": "mat-n1-t05-l04-c05",
+      "kind": "formula",
+      "front": "Em uma prova de $N$ itens que soma $+a$ por acerto ($A$) e desconta $b$ por erro ($E$), qual sistema modela a nota líquida $P$?",
+      "back": "$A + E = N$ e $a A - b E = P$ (atenção ao sinal negativo $-b E$ do desconto!)."
+    },
+    {
+      "id": "mat-n1-t05-l04-c06",
+      "kind": "formula",
+      "front": "Na navegação fluvial com velocidade própria $v_b$ e correnteza $v_c$, quais são as velocidades resultantes na descida e na subida?",
+      "back": "**Descida (a favor):** $v_{\\text{desc}} = v_b + v_c$ · **Subida (contra):** $v_{\\text{sub}} = v_b - v_c$."
+    }
+  ]
+}

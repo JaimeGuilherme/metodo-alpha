@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 186" fill="none" role="img" aria-label="Setor circular de ângulo α e raio R à esquerda e coroa circular entre raios R e r à direita com suas fórmulas de área">
+  <!-- Setor circular à esquerda -->
+  <circle cx="110" cy="96" r="62" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 3" />
+  <path d="M 110 96 L 172 96 A 62 62 0 0 0 141 42 Z" fill="var(--fig-accent, currentColor)" fill-opacity="0.28" stroke="var(--fig-accent, currentColor)" stroke-width="2" />
+  <text x="142" y="112" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">R</text>
+  <text x="134" y="84" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">α</text>
+  <text x="110" y="176" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">A_setor = (α/360°)·πR²</text>
+
+  <!-- Coroa circular no centro -->
+  <circle cx="292" cy="96" r="62" fill="var(--fig-accent, currentColor)" fill-opacity="0.22" stroke="currentColor" stroke-width="2" />
+  <circle cx="292" cy="96" r="32" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3" />
+  <line x1="292" y1="96" x2="354" y2="96" stroke="var(--fig-accent, currentColor)" stroke-width="2" />
+  <line x1="292" y1="96" x2="292" y2="64" stroke="currentColor" stroke-width="1.8" />
+  <text x="336" y="90" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">R</text>
+  <text x="284" y="82" text-anchor="end" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">r</text>
+  <text x="292" y="176" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">A_coroa = π(R² − r²)</text>
+
+  <!-- Nota de alerta à direita -->
+  <rect x="380" y="34" width="128" height="120" rx="8" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4" />
+  <text x="444" y="58" text-anchor="middle" fill="currentColor" font-family="system-ui, sans-serif" font-size="11" font-weight="700">ALERTA ENEM</text>
+  <text x="444" y="84" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="13" font-weight="700">R = D / 2</text>
+  <text x="444" y="108" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="system-ui, sans-serif" font-size="10">Usar o diâmetro D</text>
+  <text x="444" y="122" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="system-ui, sans-serif" font-size="10">no lugar do raio R</text>
+  <text x="444" y="136" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="system-ui, sans-serif" font-size="10" font-weight="700">quadruplica a área!</text>
+</svg>

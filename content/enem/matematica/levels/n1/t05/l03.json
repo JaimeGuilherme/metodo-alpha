@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t05-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Equação do 1º grau e modelagem de problemas contextualizados",
+  "subtitle": "Equações com denominadores fracionários, protocolo de modelagem em 4 etapas e proteção contra fuga ao comando",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Resolver com segurança equações do 1º grau, incluindo frações compostas precedidas por sinal negativo.",
+    "Modelar situações-problema clássicas do ENEM (tarifas com franquia, divisão de despesas com desistentes, misturas e percursos).",
+    "Blindar a etapa final da resolução relendo o comando para não marcar $x$ quando a pergunta pede uma grandeza derivada."
+  ],
+  "prerequisites": ["mat-n1-t05-l02"],
+  "theory": {
+    "hook": "O elaborador do INEP sabe que você vai chamar uma incógnita de $x$, acertar toda a conta e encontrar, digamos, $x = 26$. Por isso, $26$ estará esperando na alternativa A — mesmo que a última linha pergunte o consumo total $26 + 15 = 41$! A equação do 1º grau vence-se tanto na modelagem quanto na releitura final do comando.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Forma Canônica e Discussão da Equação do 1º Grau",
+        "latex": "a x + b = 0 \\iff x = -\\frac{b}{a} \\qquad (a \\neq 0)",
+        "variables": [
+          { "symbol": "a", "meaning": "Coeficiente angular ou taxa unitária que multiplica a incógnita (a ≠ 0 para solução única)", "unitSI": "unidade de b / unidade de x" },
+          { "symbol": "b", "meaning": "Termo independente (saldo fixo inicial ou diferença constante)", "unitSI": "unidade da equação" },
+          { "symbol": "x", "meaning": "Raiz única da equação (valor que torna a igualdade verdadeira)", "unitSI": "unidade escolhida na modelagem" }
+        ],
+        "proportionality": "Se $a = 0$ e $b = 0$ ($0x = 0$), todo real é solução (identidade); se $a = 0$ e $b \\neq 0$ ($0x = -b$), a equação é impossível (conjunto solução vazio).",
+        "conditions": "Ao multiplicar toda a equação por uma constante não nula (como o MMC dos denominadores), o conjunto solução permanece inalterado."
+      },
+      {
+        "type": "mechanism",
+        "title": "Protocolo Alpha de 4 Passos para Problemas Textuais",
+        "steps": [
+          "Batize explicitamente a incógnita com sua unidade: escreva no rascunho o que $x$ representa (ex.: '$x =$ cota individual inicial em reais').",
+          "Identifique o invariante do problema (mesmo orçamento total, mesma massa de soluto, mesma distância total) e iguale as duas formas de expressá-lo.",
+          "Elimine frações multiplicando os dois membros pelo MMC, distribua com atenção os sinais negativos e isole $x$.",
+          "Releia a **última oração do comando** antes de olhar as alternativas: confirme se ela pede $x$ ou uma expressão derivada ($x + 15$, $12x$, $D - x$)."
+        ],
+        "summary": "Definir $x$ por escrito no início e reler o comando no fim elimina os dois maiores focos de erro na prova de Matemática."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Resolver equação com subtração de fração cujo numerador possui mais de um termo, como x/2 − (x − 4)/3 = 5.",
+        "rule": "O traço de fração funciona como parêntese: ao multiplicar pelo MMC ($6$), proteja o numerador subtraído escrevendo $3x - 2(x - 4) = 30 \\implies 3x - 2x + 8 = 30$ (o sinal de menos inverte $-4$ para $+8$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t05-l03-ex01",
+      "title": "Equação fracionária com sinal negativo antes do traço",
+      "statement": "Determine a raiz real da equação (x + 2)/3 − (x − 3)/4 = 2.",
+      "extractedData": [
+        "Equação: $\\frac{x + 2}{3} - \\frac{x - 3}{4} = 2$",
+        "MMC dos denominadores: $\\operatorname{mmc}(3, 4) = 12$"
+      ],
+      "strategy": "Multiplicar todos os termos por $12$ mantendo parênteses nos numeradores compostos para não errar o sinal de $-(x - 3)$.",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos ambos os membros por $12$ com parênteses explícitos:",
+          "expression": "$4(x + 2) - 3(x - 3) = 12 \\cdot 2 \\implies 4x + 8 - 3x + 9 = 24$"
+        },
+        {
+          "reasoning": "Reduzimos os termos semelhantes e isolamos $x$:",
+          "expression": "$x + 17 = 24 \\implies x = 7$"
+        }
+      ],
+      "sanityCheck": "Substituindo $x = 7$ na equação original: $\\frac{7 + 2}{3} - \\frac{7 - 3}{4} = \\frac{9}{3} - \\frac{4}{4} = 3 - 1 = 2$. Exato!",
+      "conclusion": "A raiz da equação é x = 7."
+    },
+    {
+      "id": "mat-n1-t05-l03-ex02",
+      "title": "Rateio de despesa com desistentes e releitura do comando",
+      "statement": "Doze profissionais combinaram dividir em partes iguais o fretamento de uma van para um congresso técnico. Na véspera da viagem, 3 profissionais desistiram e, para cobrir o mesmo valor integral do fretamento, cada um dos 9 participantes restantes precisou desembolsar R\\$ 25,00 a mais do que pagaria originalmente. Qual foi o valor total do fretamento da van?",
+      "extractedData": [
+        "Incógnita auxiliar: $c =$ cota original de cada um dos $12$ profissionais (em R\\$)",
+        "Com $3$ desistências, restam $9$ pagantes com nova cota $(c + 25)$",
+        "Meta final do comando: valor **total** do fretamento ($V_{\\text{total}} = 12c$)"
+      ],
+      "strategy": "Igualar o valor total antes e depois das desistências ($12c = 9(c + 25)$) para achar $c$ e, ao final, multiplicar por $12$.",
+      "steps": [
+        {
+          "reasoning": "Igualamos as duas expressões para o valor integral do fretamento:",
+          "expression": "$12c = 9(c + 25) \\implies 12c = 9c + 225 \\implies 3c = 225 \\implies c = 75$"
+        },
+        {
+          "reasoning": "Relemos o comando: ele pede o valor total da van, e não a cota individual $c$:",
+          "expression": "$V_{\\text{total}} = 12 \\times 75 = \\text{R\\$ } 900{,}00$"
+        }
+      ],
+      "sanityCheck": "$900 / 12 = \\text{R\\$ } 75{,}00$ por pessoa; com $9$ pagantes, $900 / 9 = \\text{R\\$ } 100{,}00$ por pessoa (acréscimo exato de R\\$ 25,00).",
+      "conclusion": "O valor total do fretamento da van foi R\\$ 900,00."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t05-l03-tr01",
+      "title": "Marcar o valor intermediário de x sem responder à pergunta do comando",
+      "mistake": "Achar corretamente o excedente $x = 26\\text{ m}^3$ ou a cota $c = 75$ e marcar a primeira alternativa com esse número, quando o comando pedia o consumo total ($26 + 15 = 41\\text{ m}^3$) ou o aluguel total ($12 \\times 75 = 900$).",
+      "fix": "Crie o hábito físico de sublinhar o substantivo pedido na última linha do comando antes de começar a conta."
+    },
+    {
+      "id": "mat-n1-t05-l03-tr02",
+      "title": "Esquecer de inverter o sinal do segundo termo em −(x − a)/k",
+      "mistake": "Multiplicar $\\frac{2x + 1}{3} - \\frac{x - 4}{2} = 4$ por $6$ escrevendo $4x + 2 - 3x - 12 = 24$ (errando $-3 \\cdot (-4) = +12$).",
+      "fix": "Nunca faça o MMC e a distributiva de cabeça no mesmo passo: escreva primeiro a linha intermediária com parênteses, $-3(x - 4)$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t05-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Resolvendo no conjunto dos números reais a equação $\\frac{2x + 1}{3} - \\frac{x - 4}{2} = 4$, encontra-se para $x$ o valor:",
+      "options": {
+        "A": "$2$",
+        "B": "$6$",
+        "C": "$14$",
+        "D": "$34$",
+        "E": "$10$"
+      },
+      "answer": "E",
+      "resolution": "Multiplicando ambos os lados pelo MMC ($6$): $2(2x + 1) - 3(x - 4) = 24 \\implies 4x + 2 - 3x + 12 = 24 \\implies x + 14 = 24 \\implies x = 10$ (alternativa E; o distrator D decorre do erro de sinal $-12$ no lugar de $+12$)."
+    },
+    {
+      "id": "mat-n1-t05-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A soma de quatro números inteiros pares consecutivos é igual a $140$. O **maior** desses quatro números vale:",
+      "options": {
+        "A": "$38$",
+        "B": "$32$",
+        "C": "$35$",
+        "D": "$36$",
+        "E": "$40$"
+      },
+      "answer": "A",
+      "resolution": "Representando os quatro pares consecutivos por $x, x + 2, x + 4$ e $x + 6$: $4x + 12 = 140 \\implies 4x = 128 \\implies x = 32$ (o menor, distrator B). O maior número pedido é $x + 6 = 38$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t05-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Um tanque industrial continha $V$ litros de água tratada. No turno da manhã utilizou-se $\\frac{1}{4}$ desse volume e, no turno da tarde, utilizaram-se $\\frac{2}{5}$ do volume que havia sobrado, restando ainda $270\\text{ L}$ no tanque. O volume inicial $V$ era de:",
+      "options": {
+        "A": "$450\\text{ L}$",
+        "B": "$540\\text{ L}$",
+        "C": "$720\\text{ L}$",
+        "D": "$771\\text{ L}$",
+        "E": "$600\\text{ L}$"
+      },
+      "answer": "E",
+      "resolution": "Após gastar $\\frac{1}{4}$ pela manhã, restaram $\\frac{3}{4}V$. À tarde gastaram-se $\\frac{2}{5}$ desse restante, logo permaneceram $\\frac{3}{5}$ dele: $\\frac{3}{5} \\cdot \\frac{3}{4} V = 270 \\implies \\frac{9}{20} V = 270 \\implies V = \\frac{270 \\times 20}{9} = 600\\text{ L}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t05-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Sabendo que $x = 4$ é a raiz da equação paramétrica $3(2x - k) = 2(x + 5)$, o valor da constante real $k$ é:",
+      "options": {
+        "A": "$2$",
+        "B": "$-2$",
+        "C": "$4$",
+        "D": "$\\frac{14}{3}$",
+        "E": "$6$"
+      },
+      "answer": "A",
+      "resolution": "Substituindo $x = 4$ na igualdade: $3(2 \\cdot 4 - k) = 2(4 + 5) \\implies 3(8 - k) = 18 \\implies 24 - 3k = 18 \\implies 3k = 6 \\implies k = 2$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t05-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma concessionária de gás canalizado cobra de seus clientes comerciais uma tarifa mínima mensal fixa de R\\$ 48,00, que já dá direito ao consumo de até $15\\text{ m}^3$ no mês, acrescida de R\\$ 6,50 para cada metro cúbico consumido além dessa franquia de $15\\text{ m}^3$.",
+      "command": "Em um mês no qual a fatura de uma panificadora totalizou R\\$ 217,00, o volume **total** de gás consumido por ela foi de:",
+      "options": {
+        "A": "$26\\text{ m}^3$",
+        "B": "$41\\text{ m}^3$",
+        "C": "$33\\text{ m}^3$",
+        "D": "$48\\text{ m}^3$",
+        "E": "$56\\text{ m}^3$"
+      },
+      "answer": "B",
+      "resolution": "Como $217 > 48$, houve consumo total $V > 15$. Montando a equação: $48 + 6{,}50(V - 15) = 217 \\implies 6{,}50(V - 15) = 169 \\implies V - 15 = \\frac{169}{6{,}5} = 26\\text{ m}^3$ (excedente, distrator A). Somando a franquia, o consumo total foi $V = 26 + 15 = 41\\text{ m}^3$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t05-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Para imprimir os manuais técnicos de um simpósio, a comissão organizadora recebeu duas propostas: a Gráfica Alfa cobra uma taxa fixa de preparação de R\\$ 360,00 mais R\\$ 4,20 por manual impresso; a Gráfica Beta isenta a taxa fixa, cobrando R\\$ 6,60 por manual impresso.",
+      "command": "Para qual quantidade exata de manuais impressos as duas gráficas apresentam o mesmo custo total?",
+      "options": {
+        "A": "$120$",
+        "B": "$135$",
+        "C": "$150$",
+        "D": "$160$",
+        "E": "$180$"
+      },
+      "answer": "C",
+      "resolution": "Igualando os custos para $x$ manuais: $360 + 4{,}20x = 6{,}60x \\implies 2{,}40x = 360 \\implies x = \\frac{360}{2{,}4} = \\frac{3\\,600}{24} = 150$ manuais (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t05-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em uma estação de tratamento químico, um tanque contém inicialmente $40\\text{ L}$ de uma solução salina com concentração de $15\\text{ g/L}$. Para ajustar o padrão da solução sem descartar produto, um técnico adicionará $x$ litros de outra solução do mesmo sal, porém mais diluída, com concentração de $5\\text{ g/L}$, até atingir uma mistura final homogênea de $9\\text{ g/L}$.",
+      "command": "Quantos litros $x$ da solução de $5\\text{ g/L}$ devem ser adicionados ao tanque?",
+      "options": {
+        "A": "$30$",
+        "B": "$40$",
+        "C": "$50$",
+        "D": "$60$",
+        "E": "$80$"
+      },
+      "answer": "D",
+      "resolution": "Pela conservação da massa total de sal dissolvido (massa inicial + massa adicionada = massa na mistura final de volume $40 + x$): $40 \\cdot 15 + 5x = 9(40 + x) \\implies 600 + 5x = 360 + 9x \\implies 4x = 240 \\implies x = 60\\text{ L}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t05-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Uma equipe de corrida de aventura cumpriu um circuito completo em três trechos sucessivos: no trecho de canoagem percorreu $\\frac{2}{5}$ da extensão total do circuito; no trecho de corrida em trilha percorreu $\\frac{1}{3}$ da extensão total do circuito; e no trecho final de ciclismo completou os últimos $24\\text{ km}$.",
+      "command": "Qual foi a distância, em quilômetros, percorrida pela equipe **apenas no trecho de canoagem**?",
+      "options": {
+        "A": "$90$",
+        "B": "$54$",
+        "C": "$30$",
+        "D": "$45$",
+        "E": "$36$"
+      },
+      "answer": "E",
+      "resolution": "Chamando de $D$ a extensão total: $\\frac{2}{5}D + \\frac{1}{3}D + 24 = D \\implies \\frac{11}{15}D + 24 = D \\implies \\frac{4}{15}D = 24 \\implies D = 90\\text{ km}$ (distrator A). O comando pede apenas o trecho de canoagem: $\\frac{2}{5} \\times 90 = 36\\text{ km}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t05-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Às $8\\text{h}00$, duas composições ferroviárias partem simultaneamente de terminais distantes $450\\text{ km}$ entre si, deslocando-se em sentidos opostos ao longo de linhas paralelas do mesmo corredor. A composição A desenvolve velocidade constante de $50\\text{ km/h}$, mas realiza uma parada operacional de $36\\text{ minutos}$ em um pátio antes do cruzamento; já a composição B viaja a $70\\text{ km/h}$ constantes, sem paradas.",
+      "command": "A que distância do terminal de partida da composição A ocorre o cruzamento entre as duas composições?",
+      "options": {
+        "A": "$170\\text{ km}$",
+        "B": "$200\\text{ km}$",
+        "C": "$187{,}5\\text{ km}$",
+        "D": "$280\\text{ km}$",
+        "E": "$182\\text{ km}$"
+      },
+      "answer": "A",
+      "resolution": "Sendo $t$ o tempo total decorrido (em horas) desde as $8\\text{h}00$ até o cruzamento e $36\\text{ min} = \\frac{36}{60}\\text{ h} = 0{,}6\\text{ h}$, a composição A roda durante $(t - 0{,}6)\\text{ h}$ e a B durante $t\\text{ h}$. Como a soma das distâncias percorridas é $450\\text{ km}$: $50(t - 0{,}6) + 70t = 450 \\implies 120t - 30 = 450 \\implies 120t = 480 \\implies t = 4\\text{ h}$. Assim, a distância a partir do terminal de A vale $d_A = 50 \\times (4 - 0{,}6) = 50 \\times 3{,}4 = 170\\text{ km}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t05-l03-c01",
+      "kind": "formula",
+      "front": "Na equação do 1º grau $ax + b = 0$, o que ocorre quando $a \\neq 0$, quando $a = b = 0$ e quando $a = 0, b \\neq 0$?",
+      "back": "$a \\neq 0$: raiz única $x = -b/a$ · $a = b = 0$: infinitas soluções (identidade) · $a = 0, b \\neq 0$: impossível (sem solução)."
+    },
+    {
+      "id": "mat-n1-t05-l03-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao eliminar denominadores em $\\frac{x}{2} - \\frac{x - 4}{3} = 5$ multiplicando por $6$, como fica o 1º membro?",
+      "back": "$3x - 2(x - 4) = 3x - 2x + 8$ (o menos antes da fração inverte **todos** os sinais do numerador!)."
+    },
+    {
+      "id": "mat-n1-t05-l03-c03",
+      "kind": "pegadinha",
+      "front": "Qual é o passo obrigatório após achar o valor de $x$ em qualquer questão contextualizada do ENEM?",
+      "back": "**Reler a última frase do comando** para checar se o item pede $x$ ou uma grandeza derivada (ex.: total $x + 15$, restante $D - x$)."
+    },
+    {
+      "id": "mat-n1-t05-l03-c04",
+      "kind": "formula",
+      "front": "Como equacionar a mistura de dois volumes $V_1, V_2$ de concentrações $C_1, C_2$ resultando em $C_f$?",
+      "back": "Conservação da massa de soluto: $C_1 V_1 + C_2 V_2 = C_f (V_1 + V_2)$."
+    },
+    {
+      "id": "mat-n1-t05-l03-c05",
+      "kind": "relacao",
+      "front": "Como representar algebricamente três inteiros pares (ou ímpares) consecutivos em uma equação?",
+      "back": "$x,\\; x + 2,\\; x + 4$ (tanto pares quanto ímpares consecutivos avançam de $2$ em $2$ unidades)."
+    },
+    {
+      "id": "mat-n1-t05-l03-c06",
+      "kind": "relacao",
+      "front": "Se $n$ pessoas dividiam igualmente um custo e $k$ desistem subindo a cota individual em $d$, qual igualdade modela a cota inicial $c$?",
+      "back": "O custo total não muda: $n \\cdot c = (n - k)(c + d)$."
+    }
+  ]
+}

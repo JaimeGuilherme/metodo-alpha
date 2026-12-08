@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 172" fill="none" role="img" aria-label="Comparação de barras mostrando que aumento de 20% seguido de desconto de 20% reduz 100 para 96">
+  <text x="20" y="22" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Fatores multiplicativos sucessivos: 1,20 × 0,80 = 0,96 (queda líquida de 4%)</text>
+
+  <!-- Etapa 0: Valor inicial 100 (largura 300px -> 3px por unidade) -->
+  <text x="20" y="56" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Valor inicial</text>
+  <rect x="126" y="40" width="300" height="24" rx="4" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.5" />
+  <text x="436" y="57" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">100 (100%)</text>
+
+  <!-- Etapa 1: +20% (x 1,20) -> 120 (largura 360px) -->
+  <text x="20" y="100" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Após +20% (×1,20)</text>
+  <rect x="126" y="84" width="300" height="24" rx="4" fill="currentColor" fill-opacity="0.14" />
+  <rect x="426" y="84" width="60" height="24" rx="3" fill="var(--fig-accent, currentColor)" fill-opacity="0.38" />
+  <rect x="126" y="84" width="360" height="24" rx="4" stroke="var(--fig-accent, currentColor)" stroke-width="1.6" />
+  <text x="492" y="101" text-anchor="end" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">120</text>
+
+  <!-- Etapa 2: -20% sobre 120 (x 0,80) -> -24 -> 96 (largura 288px) -->
+  <text x="20" y="144" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Após −20% (×0,80)</text>
+  <rect x="126" y="128" width="288" height="24" rx="4" fill="var(--fig-accent, currentColor)" fill-opacity="0.45" stroke="var(--fig-accent, currentColor)" stroke-width="1.7" />
+  <rect x="414" y="128" width="72" height="24" rx="3" stroke="currentColor" stroke-opacity="0.4" stroke-dasharray="3 3" stroke-width="1.3" />
+  <text x="422" y="165" fill="currentColor" fill-opacity="0.8" font-family="system-ui, sans-serif" font-size="11">−20% de 120 = −24</text>
+  <text x="406" y="145" text-anchor="end" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">96 (−4%)</text>
+
+  <!-- Linha guia vertical do 100 original (x = 426) -->
+  <line x1="426" y1="34" x2="426" y2="156" stroke="currentColor" stroke-opacity="0.5" stroke-dasharray="3 3" stroke-width="1.3" />
+</svg>

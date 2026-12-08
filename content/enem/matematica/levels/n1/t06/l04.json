@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t06-l04",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Introdução à função afim (f(x) = ax + b): taxa a e valor inicial b",
+  "subtitle": "Significado concreto de a e b, equação da reta por dois pontos, raiz e interpolação linear no ENEM",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Interpretar fisicamente o coeficiente angular $a = \\frac{\\Delta y}{\\Delta x}$ (taxa constante) e o linear $b = f(0)$ (valor inicial).",
+    "Determinar a lei de uma função afim e interpolar valores intermediários diretamente a partir de dois pontos do gráfico.",
+    "Calcular a raiz $x = -b/a$ e o ponto de interseção de duas retas em problemas de depreciação, consumo e tarifas."
+  ],
+  "prerequisites": ["mat-n1-t06-l03"],
+  "theory": {
+    "hook": "Se um gráfico do IBGE mostra apenas dois pontos ligados por uma reta — por exemplo, $180\\text{ MW}$ em $2020$ e $360\\text{ MW}$ em $2026$ — você nem precisa montar sistemas complicados para achar o valor de $2024$: basta ler a taxa constante $a = \\Delta y / \\Delta x$ e caminhar passo a passo sobre a reta.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Lei da Função Afim, Taxa Constante e Raiz",
+        "latex": "f(x) = a x + b \\;(a \\neq 0), \\qquad a = \\frac{y_2 - y_1}{x_2 - x_1}, \\qquad f(x_0) = 0 \\iff x_0 = -\\frac{b}{a}",
+        "variables": [
+          { "symbol": "a", "meaning": "Coeficiente angular (taxa de variação constante por unidade de x: a > 0 crescente; a < 0 decrescente)", "unitSI": "unidade de y / unidade de x" },
+          { "symbol": "b", "meaning": "Coeficiente linear = f(0) (custo fixo, estoque inicial ou ordenada do corte no eixo y)", "unitSI": "unidade de y" },
+          { "symbol": "x_0", "meaning": "Raiz ou zero da função (abscissa onde a reta cruza o eixo x, isto é, y = 0)", "unitSI": "unidade de x" }
+        ],
+        "proportionality": "Atenção: $y$ só é diretamente proporcional a $x$ quando $b = 0$ (função linear, reta pela origem). Quando $b \\neq 0$, o que é proporcional é a **variação**: $\\Delta y = a \\cdot \\Delta x$.",
+        "conditions": "Dois pontos distintos $(x_1, y_1)$ e $(x_2, y_2)$ determinam de modo único a reta da função afim."
+      },
+      {
+        "type": "concept",
+        "title": "Leitura Geométrica da Reta: Dois Pontos Bastam",
+        "intuition": "Na função afim, cada passo horizontal de $+1$ unidade em $x$ produz **sempre o mesmo degrau vertical** $a$ em $y$. Por isso, para ir de $x_1$ a qualquer $x$, basta fazer $y = y_1 + a(x - x_1)$ — sem sequer precisar calcular $b$ quando o ponto $(0, b)$ está longe (como nos anos $2020$ e $2026$).",
+        "formalDefinition": "O ponto $(0, b)$ é a interseção da reta com o eixo vertical $y$, e o ponto $(-b/a, 0)$ é a interseção com o eixo horizontal $x$. Duas funções afins $f(x) = a_1 x + b_1$ e $g(x) = a_2 x + b_2$ com $a_1 \\neq a_2$ cruzam-se em um único ponto de equilíbrio obtido resolvendo $f(x) = g(x)$.",
+        "figure": {
+          "src": "figures/t06-funcao-afim-taxa.svg",
+          "alt": "Reta crescente f(x) = ax + b no plano cartesiano indicando o corte b no eixo y, a raiz −b/a no eixo x e o triângulo retângulo de catetos Δx e Δy."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Calcular a taxa de variação a de uma reta que passa por (x₁, y₁) e (x₂, y₂) com b ≠ 0.",
+        "rule": "**Nunca divida $y_2 / x_2$ em um ponto isolado!** Quando a reta não passa pela origem ($b \\neq 0$), a taxa só sai pela razão das **diferenças**: $a = \\frac{y_2 - y_1}{x_2 - x_1}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t06-l04-ex01",
+      "title": "Obtenção da lei f(x) = ax + b e da raiz a partir de dois pontos",
+      "statement": "O gráfico de uma função afim f(x) = ax + b passa pelos pontos A(2, 14) e B(7, 4). Determine a lei de f(x), classifique-a como crescente ou decrescente e encontre sua raiz.",
+      "extractedData": [
+        "Pontos da reta: $(2, 14)$ e $(7, 4)$"
+      ],
+      "strategy": "Calcular primeiro $a = \\frac{\\Delta y}{\\Delta x}$, depois substituir um dos pontos para achar $b$ e resolver $f(x) = 0$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o coeficiente angular $a$:",
+          "expression": "$a = \\frac{4 - 14}{7 - 2} = \\frac{-10}{5} = -2 \\;(\\text{decrescente, pois } a < 0)$"
+        },
+        {
+          "reasoning": "Substituímos $(2, 14)$ em $f(x) = -2x + b$ para achar $b$ e depois zeramos $f(x)$:",
+          "expression": "$14 = -2(2) + b \\implies b = 18 \\implies f(x) = -2x + 18; \\quad -2x + 18 = 0 \\implies x = 9$"
+        }
+      ],
+      "sanityCheck": "Testando no ponto $B(7, 4)$: $f(7) = -2(7) + 18 = -14 + 18 = 4$. Na raiz $x = 9$: $f(9) = -18 + 18 = 0$.",
+      "conclusion": "A lei é f(x) = −2x + 18 (decrescente) e sua raiz é x = 9."
+    },
+    {
+      "id": "mat-n1-t06-l04-ex02",
+      "title": "Interpolação linear rápida entre anos sem calcular b",
+      "statement": "Um relatório ambiental indicou que a área reflorestada de uma bacia cresceu linearmente de 420 ha em 2018 para 660 ha em 2024. Mantendo-se o mesmo ritmo anual, qual era a área reflorestada em 2022?",
+      "extractedData": [
+        "Pontos: $(2018, 420)$ e $(2024, 660)$",
+        "Ano-alvo: $2022$ ($4$ anos após $2018$)"
+      ],
+      "strategy": "Calcular a taxa anual $a = \\frac{\\Delta y}{\\Delta t}$ e somar $4 \\cdot a$ ao valor de $2018$.",
+      "steps": [
+        {
+          "reasoning": "Determinamos o crescimento anual constante $a$:",
+          "expression": "$a = \\frac{660 - 420}{2024 - 2018} = \\frac{240}{6} = 40\\text{ ha/ano}$"
+        },
+        {
+          "reasoning": "Avançamos $4$ anos a partir de $2018$:",
+          "expression": "$A(2022) = 420 + 40 \\times (2022 - 2018) = 420 + 160 = 580\\text{ ha}$"
+        }
+      ],
+      "sanityCheck": "Faltando $2$ anos de $2022$ até $2024$: $580 + 2(40) = 660\\text{ ha}$. Exato!",
+      "conclusion": "Em 2022, a área reflorestada era de 580 ha."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t06-l04-tr01",
+      "title": "Usar regra de três direta (y/x) quando existe parcela fixa b ≠ 0",
+      "mistake": "Dado $f(2) = 11$ e $f(6) = 27$, tentar achar $f(10)$ multiplicando $f(2)$ por $5$ ($55$), ignorando o termo fixo $b = 3$.",
+      "fix": "Na função afim com $b \\neq 0$, a proporcionalidade vale apenas para os **acréscimos** ($\\Delta y = a \\cdot \\Delta x$): calcule $a = (27 - 11)/(6 - 2) = 4$ e faça $f(10) = 27 + 4(10 - 6) = 43$."
+    },
+    {
+      "id": "mat-n1-t06-l04-tr02",
+      "title": "Trocar a ordem da subtração em apenas um dos termos de Δy / Δx",
+      "mistake": "Fazer $a = \\frac{y_2 - y_1}{x_1 - x_2}$, invertendo o sinal do coeficiente angular e transformando uma reta crescente em decrescente.",
+      "fix": "Mantenha rigorosamente o mesmo ponto na frente em cima e embaixo: ou $\\frac{y_2 - y_1}{x_2 - x_1}$, ou $\\frac{y_1 - y_2}{x_1 - x_2}$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t06-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A raiz (zero) da função afim $f(x) = -4x + 18$ é igual a:",
+      "options": {
+        "A": "$-4{,}5$",
+        "B": "$4{,}0$",
+        "C": "$4{,}5$",
+        "D": "$18$",
+        "E": "$-18$"
+      },
+      "answer": "C",
+      "resolution": "Igualando $f(x) = 0$: $-4x + 18 = 0 \\implies 4x = 18 \\implies x = \\frac{18}{4} = 4{,}5$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t06-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Sabendo que o gráfico da função afim $f(x) = ax + b$ passa pelos pontos $(2, 11)$ e $(6, 27)$, a lei algébrica dessa função é:",
+      "options": {
+        "A": "$f(x) = 4x + 3$",
+        "B": "$f(x) = 4x + 11$",
+        "C": "$f(x) = 3x + 5$",
+        "D": "$f(x) = 4{,}5x + 2$",
+        "E": "$f(x) = 16x - 21$"
+      },
+      "answer": "A",
+      "resolution": "Calculando o coeficiente angular: $a = \\frac{27 - 11}{6 - 2} = \\frac{16}{4} = 4$. Substituindo $(2, 11)$ em $f(x) = 4x + b$: $11 = 4(2) + b \\implies b = 3$. Portanto, $f(x) = 4x + 3$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t06-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Um reservatório inicialmente com $800\\text{ L}$ de água é esvaziado por uma válvula de vazão constante de $25\\text{ L/min}$, de modo que o volume restante após $t$ minutos é $V(t) = 800 - 25t$. O tempo total até o reservatório ficar completamente vazio ($V = 0$) é:",
+      "options": {
+        "A": "$25\\text{ min}$",
+        "B": "$28\\text{ min}$",
+        "C": "$30\\text{ min}$",
+        "D": "$32\\text{ min}$",
+        "E": "$40\\text{ min}$"
+      },
+      "answer": "D",
+      "resolution": "O esvaziamento total corresponde à raiz de $V(t)$: $800 - 25t = 0 \\implies 25t = 800 \\implies t = \\frac{800}{25} = 32\\text{ min}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t06-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Em uma função afim $f(x) = ax + b$, conhece-se apenas que $f(3) = 14$ e $f(8) = 29$. Nessas condições, o valor de $f(12)$ é:",
+      "options": {
+        "A": "$35$",
+        "B": "$38$",
+        "C": "$43{,}5$",
+        "D": "$56$",
+        "E": "$41$"
+      },
+      "answer": "E",
+      "resolution": "A taxa de variação constante é $a = \\frac{29 - 14}{8 - 3} = \\frac{15}{5} = 3$. Avançando $12 - 8 = 4$ unidades a partir de $f(8) = 29$: $f(12) = 29 + 3 \\cdot 4 = 29 + 12 = 41$ (alternativa E; o distrator D aplica indevidamente regra de três $4 \\times 14$)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t06-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma empilhadeira elétrica foi adquirida nova por R\\$ 140 000,00. Para fins contábeis, seu valor de mercado deprecia-se segundo uma função afim do tempo de uso $t$ (em anos), atingindo exatamente R\\$ 80 000,00 ao completar $5$ anos de operação.",
+      "command": "Mantido esse modelo linear de depreciação, qual será o valor contábil da empilhadeira ao completar $8$ anos de operação?",
+      "options": {
+        "A": "R\\$ 44 000,00",
+        "B": "R\\$ 48 000,00",
+        "C": "R\\$ 50 000,00",
+        "D": "R\\$ 36 000,00",
+        "E": "R\\$ 60 000,00"
+      },
+      "answer": "A",
+      "resolution": "A taxa anual de depreciação é $a = \\frac{80\\,000 - 140\\,000}{5 - 0} = -12\\,000\\text{ reais/ano}$. Logo, $V(t) = 140\\,000 - 12\\,000t$. Para $t = 8$: $V(8) = 140\\,000 - 12\\,000(8) = 140\\,000 - 96\\,000 = \\text{R\\$ } 44\\,000{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t06-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um gráfico de evolução energética de um estado mostra que a potência instalada de usinas eólicas cresceu linearmente entre $2020$ e $2026$, passando de $180\\text{ MW}$ em $2020$ para $360\\text{ MW}$ em $2026$.",
+      "command": "De acordo com esse modelo linear, a potência instalada em $2024$ foi de:",
+      "options": {
+        "A": "$270\\text{ MW}$",
+        "B": "$300\\text{ MW}$",
+        "C": "$320\\text{ MW}$",
+        "D": "$280\\text{ MW}$",
+        "E": "$240\\text{ MW}$"
+      },
+      "answer": "B",
+      "resolution": "A taxa anual de expansão é $a = \\frac{360 - 180}{2026 - 2020} = \\frac{180}{6} = 30\\text{ MW/ano}$. De $2020$ até $2024$ decorrem $4$ anos, logo $P(2024) = 180 + 4 \\times 30 = 300\\text{ MW}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t06-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Um automóvel inicia uma viagem rodoviária com $52\\text{ L}$ de gasolina no tanque e mantém consumo médio constante de $1\\text{ L}$ a cada $13\\text{ km}$ percorridos.",
+      "command": "A função afim que expressa o volume restante $V(d)$ (em litros) no tanque após $d$ quilômetros rodados e a autonomia máxima do automóvel (distância até o tanque zerar) são, respectivamente:",
+      "options": {
+        "A": "$V(d) = 52 - 13d$ e $4\\text{ km}$",
+        "B": "$V(d) = 52 + \\frac{d}{13}$ e $676\\text{ km}$",
+        "C": "$V(d) = 52 - \\frac{d}{13}$ e $676\\text{ km}$",
+        "D": "$V(d) = 13 - \\frac{d}{52}$ e $676\\text{ km}$",
+        "E": "$V(d) = 52 - \\frac{d}{13}$ e $624\\text{ km}$"
+      },
+      "answer": "C",
+      "resolution": "A cada quilômetro rodado, consome-se $\\frac{1}{13}\\text{ L}$, logo $a = -\\frac{1}{13}$ e $b = 52$, fornecendo $V(d) = 52 - \\frac{d}{13}$. Zerando o volume: $52 - \\frac{d}{13} = 0 \\implies d = 52 \\times 13 = 676\\text{ km}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t06-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Duas operadoras de internet rural por satélite apresentam faturas mensais (em reais) em função do volume $x$ (em gigabytes) consumido além da franquia básica: Operadora Alfa cobra $A(x) = 90 + 3x$ e Operadora Beta cobra $B(x) = 150 + 1{,}5x$.",
+      "command": "No plano cartesiano, as retas que representam os custos $A(x)$ e $B(x)$ intersectam-se no ponto $(x_0, y_0)$ de coordenadas:",
+      "options": {
+        "A": "$(20,\\; 150)$",
+        "B": "$(30,\\; 180)$",
+        "C": "$(40,\\; 180)$",
+        "D": "$(40,\\; 210)$",
+        "E": "$(60,\\; 240)$"
+      },
+      "answer": "D",
+      "resolution": "Igualando as duas funções: $90 + 3x = 150 + 1{,}5x \\implies 1{,}5x = 60 \\implies x_0 = 40\\text{ GB}$. Substituindo em $A(40) = 90 + 3(40) = 210$ (e $B(40) = 150 + 60 = 210$), o ponto de interseção é $(40, 210)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t06-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um termômetro de mercúrio descalibrado com escala arbitrária $^\\circ\\text{X}$ foi aferido em laboratório: no ponto de fusão do gelo ($0\\,^\\circ\\text{C}$) ele marca $4\\,^\\circ\\text{X}$, e no ponto de ebulição da água ($100\\,^\\circ\\text{C}$) ele marca $84\\,^\\circ\\text{X}$, mantendo relação afim entre as duas escalas.",
+      "command": "Quando esse termômetro descalibrado registrar $36\\,^\\circ\\text{X}$, a temperatura real correspondente na escala Celsius será:",
+      "options": {
+        "A": "$32\\,^\\circ\\text{C}$",
+        "B": "$36\\,^\\circ\\text{C}$",
+        "C": "$45\\,^\\circ\\text{C}$",
+        "D": "$50\\,^\\circ\\text{C}$",
+        "E": "$40\\,^\\circ\\text{C}$"
+      },
+      "answer": "E",
+      "resolution": "Modelando $X(C) = aC + b$: como $X(0) = 4$, temos $b = 4$; e $a = \\frac{84 - 4}{100 - 0} = 0{,}8$. Logo, $X(C) = 0{,}8C + 4$. Para $X = 36$: $0{,}8C + 4 = 36 \\implies 0{,}8C = 32 \\implies C = \\frac{32}{0{,}8} = 40\\,^\\circ\\text{C}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t06-l04-c01",
+      "kind": "definicao",
+      "front": "Na função afim $f(x) = ax + b$, o que representam concretamente os coeficientes $a$ e $b$?",
+      "back": "**$a$:** taxa de variação constante por unidade de $x$ ($a > 0$ cresce, $a < 0$ decresce) · **$b = f(0)$:** valor inicial / custo fixo (corte no eixo $y$)."
+    },
+    {
+      "id": "mat-n1-t06-l04-c02",
+      "kind": "formula",
+      "front": "Como calcular o coeficiente angular $a$ de uma função afim conhecidos dois pontos $(x_1, y_1)$ e $(x_2, y_2)$?",
+      "back": "$a = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{\\Delta y}{\\Delta x}$ (sempre mantendo a mesma ordem dos pontos no numerador e no denominador)."
+    },
+    {
+      "id": "mat-n1-t06-l04-c03",
+      "kind": "formula",
+      "front": "Qual é a raiz (zero) da função afim $f(x) = ax + b$ ($a \\neq 0$) e onde ela aparece no gráfico?",
+      "back": "$x_0 = -\\frac{b}{a}$ — é o ponto $(-b/a,\\; 0)$ onde a reta corta o **eixo horizontal $x$**."
+    },
+    {
+      "id": "mat-n1-t06-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quando uma função afim $f(x) = ax + b$ permite usar regra de três direta ($y_2 / x_2 = y_1 / x_1$)?",
+      "back": "**Somente quando $b = 0$** (função linear pela origem). Se $b \\neq 0$, a proporcionalidade vale apenas para $\\Delta y = a \\cdot \\Delta x$."
+    },
+    {
+      "id": "mat-n1-t06-l04-c05",
+      "kind": "relacao",
+      "front": "Como interpolar $f(x)$ entre dois anos conhecidos $(t_1, y_1)$ e $(t_2, y_2)$ sem precisar calcular $b = f(0)$?",
+      "back": "Calcule a taxa anual $a = \\frac{y_2 - y_1}{t_2 - t_1}$ e avance a partir de $t_1$: $f(t) = y_1 + a(t - t_1)$."
+    },
+    {
+      "id": "mat-n1-t06-l04-c06",
+      "kind": "relacao",
+      "front": "Como encontrar o ponto de interseção $(x_0, y_0)$ entre duas funções afins concorrentes $f(x)$ e $g(x)$?",
+      "back": "Resolva $f(x_0) = g(x_0)$ para achar $x_0$ e substitua $x_0$ em qualquer uma das duas leis para obter $y_0$."
+    }
+  ]
+}

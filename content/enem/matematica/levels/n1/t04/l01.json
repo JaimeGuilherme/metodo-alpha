@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t04-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Porcentagem rápida, decomposição mental e participação relativa",
+  "subtitle": "Tríade fração ↔ decimal ↔ taxa, blocos de 10%/5%/1% e balanço de misturas percentuais",
+  "estimatedMinutes": 30,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Transitar instantaneamente entre símbolo percentual, fração irredutível e número decimal ($25\\% = 1/4 = 0{,}25$).",
+    "Calcular porcentagens no papel em poucos segundos decompondo a taxa em blocos de $10\\%$, $5\\%$ e $1\\%$.",
+    "Determinar taxas de participação relativa, médias percentuais ponderadas e massas invariantes em desidratações."
+  ],
+  "prerequisites": ["mat-n1-t03-l02"],
+  "theory": {
+    "hook": "Em uma prova de 45 questões com 3 minutos por item, montar regra de três completa para achar $18\\%$ ou $36\\%$ desperdiça tempo precioso. Tratar porcentagem como fração de denominador $100$ destrava cálculo mental veloz e elimina armadilhas algébricas como $\\sqrt{16\\%}$.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Porcentagem é apenas uma fração centesimal",
+        "intuition": "O símbolo $\\%$ significa literalmente 'dividido por $100$' ($p\\% = \\frac{p}{100}$). Por isso, todas as operações com porcentagens — inclusive potências e raízes! — obedecem às regras das frações e dos decimais.",
+        "formalDefinition": "Equivalências fundamentais para ganho de velocidade: $50\\% = \\frac{1}{2} = 0{,}5$; $25\\% = \\frac{1}{4} = 0{,}25$; $75\\% = \\frac{3}{4} = 0{,}75$; $20\\% = \\frac{1}{5} = 0{,}2$; $12{,}5\\% = \\frac{1}{8} = 0{,}125$; e $5\\% = \\frac{1}{20} = 0{,}05$. Para decomposição mental sobre qualquer valor $V$: $10\\%$ desloca a vírgula $1$ casa à esquerda, $1\\%$ desloca $2$ casas à esquerda e $5\\%$ é exatamente a metade de $10\\%$."
+      },
+      {
+        "type": "equation",
+        "title": "Taxa de Participação Relativa sobre um Total",
+        "latex": "p\\% = \\frac{\\text{Parte}}{\\text{Total de referência}} \\times 100\\%",
+        "variables": [
+          { "symbol": "\\text{Parte}", "meaning": "Subconjunto ou parcela cuja fatia percentual se deseja medir", "unitSI": "mesma unidade do Total" },
+          { "symbol": "\\text{Total}", "meaning": "Base de referência (100%) — indicada no texto após 'de' ou 'em relação a'", "unitSI": "mesma unidade da Parte" }
+        ],
+        "proportionality": "Quando dois lotes de tamanhos diferentes ($N_1$ e $N_2$) possuem taxas internas $p_1$ e $p_2$, a taxa global do conjunto **não** é a média simples, mas a razão entre a soma das partes efetivas e a soma dos totais: $p_{\\text{global}} = \\frac{p_1 N_1 + p_2 N_2}{N_1 + N_2}$.",
+        "conditions": "Numerador e denominador precisam estar expressos rigorosamente na mesma unidade antes da divisão."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Um produto úmido (polpa, grão, minério) perde água por evaporação/secagem, mudando o percentual de umidade, e o comando pede a nova massa total.",
+        "rule": "Ancore a equação na **massa seca sólida**, que permanece **invariante** durante a evaporação: $\\text{Massa seca inicial} = \\text{Massa seca final} \\implies (1 - u_{\\text{ini}}) \\cdot M_{\\text{ini}} = (1 - u_{\\text{fim}}) \\cdot M_{\\text{fim}}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t04-l01-ex01",
+      "title": "Decomposição mental em blocos de 10%, 5% e 1%",
+      "statement": "Sem armar multiplicação longa com vírgula, calcule 36% de R\\$ 2 450,00 utilizando decomposição percentual.",
+      "extractedData": [
+        "Base de cálculo: $V = \\text{R\\$ } 2\\,450{,}00$",
+        "Decomposição da taxa: $36\\% = 30\\% + 5\\% + 1\\%$"
+      ],
+      "strategy": "Extrair imediatamente $10\\%$ e $1\\%$ andando com a vírgula, obter $30\\%$ ($3 \\times 10\\%$) e $5\\%$ (metade de $10\\%$) e somar as três parcelas.",
+      "steps": [
+        {
+          "reasoning": "Calculamos 10%, 30%, 5% e 1% de 2 450,00:",
+          "expression": "$10\\% = 245{,}00 \\implies 30\\% = 735{,}00; \\quad 5\\% = 122{,}50; \\quad 1\\% = 24{,}50$"
+        },
+        {
+          "reasoning": "Somamos os blocos correspondentes a 30% + 5% + 1% = 36%:",
+          "expression": "$735{,}00 + 122{,}50 + 24{,}50 = 735{,}00 + 147{,}00 = \\text{R\\$ } 882{,}00$"
+        }
+      ],
+      "sanityCheck": "Como $36\\%$ fica pouco acima de um terço ($33{,}3\\%$ de $2\\,450 \\approx 817$), o valor $\\text{R\\$ } 882{,}00$ é plenamente coerente.",
+      "conclusion": "36% de R\\$ 2 450,00 equivalem a R\\$ 882,00."
+    },
+    {
+      "id": "mat-n1-t04-l01-ex02",
+      "title": "Participação percentual da parcela complementar",
+      "statement": "Uma cooperativa de reciclagem triou um lote de 1 600 kg de resíduos secos, identificando 380 kg de papelão, 520 kg de plástico rígido, 460 kg de vidro e o restante de latas de alumínio. Qual é a participação percentual do alumínio na massa total do lote?",
+      "extractedData": [
+        "Massa total: $1\\,600\\text{ kg}$",
+        "Massas triadas: $380\\text{ kg}$ (papelão), $520\\text{ kg}$ (plástico) e $460\\text{ kg}$ (vidro)"
+      ],
+      "strategy": "Determinar a massa complementar de alumínio e simplificar a fração $\\frac{m_{\\text{Al}}}{1\\,600}$ até o denominador $100$.",
+      "steps": [
+        {
+          "reasoning": "Somamos os três materiais informados e subtraímos de 1 600 kg:",
+          "expression": "$m_{\\text{Al}} = 1\\,600 - (380 + 520 + 460) = 1\\,600 - 1\\,360 = 240\\text{ kg}$"
+        },
+        {
+          "reasoning": "Dividimos a massa de alumínio pelo total do lote (simplificando por 16):",
+          "expression": "$p = \\frac{240}{1\\,600} = \\frac{15}{100} = 15\\%$"
+        }
+      ],
+      "sanityCheck": "$10\\%$ de $1\\,600\\text{ kg}$ são $160\\text{ kg}$ e $5\\%$ são $80\\text{ kg}$; $160 + 80 = 240\\text{ kg}$ ($15\\%$).",
+      "conclusion": "O alumínio representa 15% da massa total do lote."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t04-l01-tr01",
+      "title": "Elevar ou extrair raiz do número sem incluir o denominador 100",
+      "mistake": "Calcular $\\sqrt{16\\%} = 4\\%$ ou $(30\\%)^2 = 900\\%$ esquecendo que o símbolo $\\%$ também está dentro da operação.",
+      "fix": "Converta sempre para fração ou decimal antes de operar: $\\sqrt{\\frac{16}{100}} = \\frac{4}{10} = \\frac{40}{100} = 40\\%$ e $\\left(\\frac{30}{100}\\right)^2 = \\frac{9}{100} = 9\\%$."
+    },
+    {
+      "id": "mat-n1-t04-l01-tr02",
+      "title": "Fazer média aritmética simples de porcentagens de grupos com tamanhos distintos",
+      "mistake": "Se a Linha A ($8\\,000$ peças) tem $2{,}5\\%$ de defeito e a Linha B ($12\\,000$ peças) tem $1{,}5\\%$, responder que a taxa global é $2{,}0\\%$.",
+      "fix": "Calcule a quantidade real de peças defeituosas de cada grupo, some e divida pelo total geral de peças."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t04-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Utilizando decomposição percentual ($20\\% - 2\\%$ ou $10\\% + 5\\% + 3\\%$), o valor exato de $18\\%$ de $3\\,500$ é:",
+      "options": {
+        "A": "$530$",
+        "B": "$580$",
+        "C": "$615$",
+        "D": "$630$",
+        "E": "$680$"
+      },
+      "answer": "D",
+      "resolution": "Sabendo que $10\\%$ de $3\\,500$ valem $350$, temos $20\\% = 700$ e $1\\% = 35 \\implies 2\\% = 70$. Subtraindo: $18\\% = 20\\% - 2\\% = 700 - 70 = 630$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t04-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Em um simulado diagnóstico composto por $45$ questões objetivas, uma candidata acertou $36$ questões. O aproveitamento percentual dessa candidata na prova foi de:",
+      "options": {
+        "A": "$80\\%$",
+        "B": "$75\\%$",
+        "C": "$82\\%$",
+        "D": "$72\\%$",
+        "E": "$85\\%$"
+      },
+      "answer": "A",
+      "resolution": "Calculando a razão parte/total e simplificando por $\\operatorname{MDC}(36, 45) = 9$: $\\frac{36}{45} = \\frac{4}{5} = \\frac{80}{100} = 80\\%$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t04-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Quando $15\\%$ da capacidade de um silo graneleiro estão ocupados, há exatamente $42\\text{ toneladas}$ de grãos armazenadas. Quantas toneladas estarão armazenadas quando esse silo atingir $65\\%$ de ocupação?",
+      "options": {
+        "A": "$168\\text{ t}$",
+        "B": "$182\\text{ t}$",
+        "C": "$196\\text{ t}$",
+        "D": "$210\\text{ t}$",
+        "E": "$280\\text{ t}$"
+      },
+      "answer": "B",
+      "resolution": "Se $15\\%$ equivalem a $42\\text{ t}$, dividindo por $3$ descobrimos que cada bloco de $5\\%$ equivale a $14\\text{ t}$. Como $65\\% = 13 \\times 5\\%$, a massa armazenada será $13 \\times 14 = 182\\text{ t}$ (alternativa B; o distrator E informa $100\\%$ da capacidade)."
+    },
+    {
+      "id": "mat-n1-t04-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O valor exato da expressão $(30\\%)^2 + \\sqrt{16\\%}$, expresso na forma percentual, é igual a:",
+      "options": {
+        "A": "$13\\%$",
+        "B": "$904\\%$",
+        "C": "$49\\%$",
+        "D": "$40{,}9\\%$",
+        "E": "$940\\%$"
+      },
+      "answer": "C",
+      "resolution": "Convertendo para frações centesimais antes de operar: $(30\\%)^2 = \\left(\\frac{3}{10}\\right)^2 = \\frac{9}{100} = 9\\%$ e $\\sqrt{16\\%} = \\sqrt{\\frac{16}{100}} = \\frac{4}{10} = \\frac{40}{100} = 40\\%$. Somando ambas: $9\\% + 40\\% = 49\\%$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t04-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em cumprimento à legislação de transparência fiscal ao consumidor, o cupom emitido na venda de uma bancada industrial pelo valor final de R\\$ 4 800,00 informa que o montante aproximado de tributos federais e estaduais embutidos naquele preço soma R\\$ 1 152,00.",
+      "command": "A participação percentual dos tributos informados sobre o valor final pago pela bancada é igual a:",
+      "options": {
+        "A": "$19{,}2\\%$",
+        "B": "$22{,}0\\%$",
+        "C": "$25{,}0\\%$",
+        "D": "$24{,}0\\%$",
+        "E": "$31{,}6\\%$"
+      },
+      "answer": "D",
+      "resolution": "Dividindo o valor dos tributos pelo preço total de referência ($1\\%$ de $4\\,800$ é $48$): $p = \\frac{1\\,152}{4\\,800} = \\frac{1\\,152 \\div 48}{100} = \\frac{24}{100} = 24{,}0\\%$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t04-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H25",
+      "context": "Um levantamento sobre mobilidade urbana ouviu $2\\,400$ trabalhadores de um distrito industrial, registrando apenas um meio principal de deslocamento por entrevistado: $45\\%$ utilizam metrô, $32{,}5\\%$ utilizam ônibus expresso, $15\\%$ utilizam trem metropolitano e todos os demais utilizam bicicleta.",
+      "command": "O número exato de trabalhadores entrevistados que utilizam bicicleta como meio principal de deslocamento é:",
+      "options": {
+        "A": "$120$",
+        "B": "$150$",
+        "C": "$160$",
+        "D": "$200$",
+        "E": "$180$"
+      },
+      "answer": "E",
+      "resolution": "Somando as porcentagens dos três modais motorizados: $45\\% + 32{,}5\\% + 15\\% = 92{,}5\\%$. O percentual complementar de ciclistas é $100\\% - 92{,}5\\% = 7{,}5\\%$. Calculando $7{,}5\\%$ de $2\\,400$ ($5\\% = 120$ mais $2{,}5\\% = 60$): $120 + 60 = 180$ trabalhadores (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t04-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Uma fábrica de componentes cerâmicos opera com dois fornos independentes. No último mês, o Forno 1 produziu $8\\,000$ isoladores com índice de descarte por trinca de $2{,}5\\%$, enquanto o Forno 2 produziu $12\\,000$ isoladores do mesmo modelo com índice de descarte de $1{,}5\\%$.",
+      "command": "Considerando conjuntamente toda a produção mensal dos dois fornos, o percentual global de isoladores descartados foi de:",
+      "options": {
+        "A": "$1{,}9\\%$",
+        "B": "$2{,}0\\%$",
+        "C": "$1{,}8\\%$",
+        "D": "$2{,}1\\%$",
+        "E": "$4{,}0\\%$"
+      },
+      "answer": "A",
+      "resolution": "Calculando as unidades descartadas em cada forno: no Forno 1, $2{,}5\\%$ de $8\\,000 = 200$ peças; no Forno 2, $1{,}5\\%$ de $12\\,000 = 180$ peças. No total, foram descartadas $200 + 180 = 380$ peças em uma produção global de $8\\,000 + 12\\,000 = 20\\,000$ peças. A taxa global é $\\frac{380}{20\\,000} = \\frac{19}{1\\,000} = 1{,}9\\%$ (alternativa A; o distrator B faz média simples $2{,}0\\%$)."
+    },
+    {
+      "id": "mat-n1-t04-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Em um laboratório metalúrgico, um técnico funde conjuntamente, sem perda de material, um lingote de $400\\text{ g}$ de solda contendo $63\\%$ de estanho em massa com outro lingote de $600\\text{ g}$ contendo $48\\%$ de estanho em massa.",
+      "command": "A concentração percentual em massa de estanho no lingote resultante de $1\\,000\\text{ g}$ será igual a:",
+      "options": {
+        "A": "$55{,}5\\%$",
+        "B": "$54{,}0\\%$",
+        "C": "$52{,}5\\%$",
+        "D": "$56{,}0\\%$",
+        "E": "$51{,}0\\%$"
+      },
+      "answer": "B",
+      "resolution": "Massa de estanho oriunda do primeiro lingote: $0{,}63 \\times 400 = 252\\text{ g}$. Massa de estanho oriunda do segundo lingote: $0{,}48 \\times 600 = 288\\text{ g}$. Somando as duas massas, há $252 + 288 = 540\\text{ g}$ de estanho em $1\\,000\\text{ g}$ totais, o que equivale exatamente a $\\frac{540}{1\\,000} = 54{,}0\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t04-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H5",
+      "context": "Recém-colhida, uma carga de $50\\text{ kg}$ de cogumelos frescos apresenta $80\\%$ de sua massa constituída por água e os $20\\%$ restantes por matéria seca nutritiva. Após passar por uma câmara de desidratação controlada, na qual apenas água é evaporada, verifica-se que a água passou a representar $60\\%$ da massa total da carga processada.",
+      "command": "Ao sair da câmara de desidratação, a massa total dessa carga de cogumelos passou a ser de:",
+      "options": {
+        "A": "$40\\text{ kg}$",
+        "B": "$30\\text{ kg}$",
+        "C": "$25\\text{ kg}$",
+        "D": "$20\\text{ kg}$",
+        "E": "$37{,}5\\text{ kg}$"
+      },
+      "answer": "C",
+      "resolution": "A massa de matéria seca não evapora e vale inicialmente $20\\%$ de $50\\text{ kg} = 10\\text{ kg}$. Ao final da secagem, se a água representa $60\\%$ da nova massa total $M_f$, então a matéria seca representa os $40\\%$ complementares de $M_f$. Igualando a massa seca invariante: $0{,}40 \\cdot M_f = 10 \\implies M_f = \\frac{10}{0{,}40} = 25\\text{ kg}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t04-l01-c01",
+      "kind": "relacao",
+      "front": "Quais frações irredutíveis equivalem às taxas $25\\%$, $75\\%$, $20\\%$, $12{,}5\\%$ e $5\\%$?",
+      "back": "$25\\% = \\frac{1}{4}$ · $75\\% = \\frac{3}{4}$ · $20\\% = \\frac{1}{5}$ · $12{,}5\\% = \\frac{1}{8}$ · $5\\% = \\frac{1}{20}$."
+    },
+    {
+      "id": "mat-n1-t04-l01-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quanto valem $\\sqrt{16\\%}$ e $(30\\%)^2$ expressos em porcentagem?",
+      "back": "$\\sqrt{16\\%} = \\sqrt{\\frac{16}{100}} = \\frac{4}{10} = 40\\%$ (nunca $4\\%$!) e $(30\\%)^2 = 0{,}3^2 = 0{,}09 = 9\\%$."
+    },
+    {
+      "id": "mat-n1-t04-l01-c03",
+      "kind": "formula",
+      "front": "Como calcular o percentual global de dois grupos de tamanhos $N_1$ e $N_2$ com taxas $p_1$ e $p_2$?",
+      "back": "Pela média ponderada das quantidades reais: $p_{\\text{global}} = \\frac{p_1 N_1 + p_2 N_2}{N_1 + N_2}$ (só é média simples se $N_1 = N_2$)."
+    },
+    {
+      "id": "mat-n1-t04-l01-c04",
+      "kind": "definicao",
+      "front": "Qual grandeza permanece constante em problemas de evaporação/desidratação de alimentos ou polpas?",
+      "back": "A **massa seca sólida**: $(1 - u_{\\text{inicial}}) \\cdot M_{\\text{inicial}} = (1 - u_{\\text{final}}) \\cdot M_{\\text{final}}$."
+    },
+    {
+      "id": "mat-n1-t04-l01-c05",
+      "kind": "definicao",
+      "front": "Como decompor mentalmente taxas como $18\\%$ ou $36\\%$ sem conta armada?",
+      "back": "Use blocos de $10\\%$ (vírgula $1$ casa), $5\\%$ (metade de $10\\%$) e $1\\%$ (vírgula $2$ casas): $18\\% = 20\\% - 2\\%$; $36\\% = 30\\% + 5\\% + 1\\%$."
+    },
+    {
+      "id": "mat-n1-t04-l01-c06",
+      "kind": "formula",
+      "front": "Como responder diretamente à pergunta: '$A$ representa quantos por cento de $B$'?",
+      "back": "Divida $A$ pela base de referência $B$ e multiplique por $100\\%$: $p\\% = \\frac{A}{B} \\times 100\\%$."
+    }
+  ]
+}

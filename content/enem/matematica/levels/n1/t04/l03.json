@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t04-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Variação percentual relativa, pontos percentuais e reversão de taxa",
+  "subtitle": "Diferença crítica entre % e p.p., recuperação do valor original e taxas por dentro",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular a variação percentual relativa ($\\frac{V_f - V_i}{V_i}$) identificando sempre o estado inicial como denominador.",
+    "Distinguir sem hesitação variação em pontos percentuais ($\\text{p.p.}$) de variação percentual relativa ($\\%$).",
+    "Recuperar valores anteriores a aumentos/descontos dividindo pelo fator $(1 \\pm i)$ e precificar vendas com encargos sobre o preço final."
+  ],
+  "prerequisites": ["mat-n1-t04-l02"],
+  "theory": {
+    "hook": "'A intenção de voto subiu de 20% para 25%: crescimento de 5% ou de 25%?' Nos gráficos do IBGE e nas notícias econômicas usadas pelo INEP, confundir pontos percentuais com porcentagem ou tentar desfazer um desconto de 20% somando 20% derruba milhares de candidatos.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Variação Percentual Relativa vs. Pontos Percentuais (p.p.)",
+        "latex": "\\Delta\\% = \\frac{V_{\\text{final}} - V_{\\text{inicial}}}{V_{\\text{inicial}}} = \\frac{V_{\\text{final}}}{V_{\\text{inicial}}} - 1, \\qquad \\Delta_{\\text{p.p.}} = p_{\\text{final}} - p_{\\text{inicial}}",
+        "variables": [
+          { "symbol": "V_{\\text{inicial}}", "meaning": "Valor cronologicamente anterior ou base explícita de comparação (SEMPRE no denominador)", "unitSI": "unidade de V" },
+          { "symbol": "\\Delta_{\\text{p.p.}}", "meaning": "Diferença aritmética simples entre duas taxas percentuais", "unitSI": "pontos percentuais (p.p.)" }
+        ],
+        "proportionality": "Passar uma taxa de $20\\%$ para $25\\%$ representa um avanço absoluto de $+5\\text{ p.p.}$, mas um crescimento relativo de $\\frac{25 - 20}{20} = \\frac{5}{20} = +25\\%$.",
+        "conditions": "O denominador de $\\Delta\\%$ é sempre o ponto de partida ($V_{\\text{inicial}} \\neq 0$), nunca o valor final."
+      },
+      {
+        "type": "concept",
+        "title": "Reversão de taxa e precificação 'por dentro' (margem sobre venda)",
+        "intuition": "Se um preço original $V_0$ sofreu desconto de $20\\%$ ($V_f = 0{,}80 V_0$), os $20\\%$ foram tirados de $V_0$, não de $V_f$. Para desfazer uma multiplicação por $0{,}80$, a única operação exata é **dividir por $0{,}80$**!",
+        "formalDefinition": "• **Recuperação do valor inicial:** $V_0 = \\frac{V_f}{1 \\pm i}$ (ex.: após queda de $20\\%$, é preciso subir $\\frac{1}{0{,}80} - 1 = 1{,}25 - 1 = +25\\%$ para empatar; se o dólar sobe $+25\\%$ frente ao real, o real cai $1 - \\frac{1}{1{,}25} = 20\\%$ frente ao dólar).\n• **Encargos sobre o preço de venda ($V$):** se comissões e tributos consomem uma fração $t$ de $V$, sobra líquido $(1 - t) \\cdot V$; igualando essa sobra à receita líquida desejada $R_{\\text{líq}}$, obtém-se $V = \\frac{R_{\\text{líq}}}{1 - t}$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Uma grandeza composta por quociente $P = \\frac{Q}{H}$ tem o numerador alterado pelo fator $f_Q$ e o denominador alterado pelo fator $f_H$.",
+        "rule": "Divida o fator do numerador pelo fator do denominador: $f_P = \\frac{f_Q}{f_H}$, e extraia a variação percentual de $f_P - 1$ (nunca subtraia as porcentagens!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t04-l03-ex01",
+      "title": "Contraste entre pontos percentuais e variação relativa",
+      "statement": "Em um balanço energético bienal, a fatia da geração solar na matriz de um estado subiu de 16% para 20%. Qual foi o crescimento em pontos percentuais e qual foi o crescimento percentual relativo dessa fatia?",
+      "extractedData": [
+        "Taxa inicial: $p_i = 16\\%$",
+        "Taxa final: $p_f = 20\\%$"
+      ],
+      "strategy": "Subtrair as duas taxas para obter pontos percentuais e dividir essa diferença pela base inicial ($16\\%$) para achar a variação relativa.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a diferença aritmética direta entre as duas porcentagens:",
+          "expression": "$\\Delta_{\\text{p.p.}} = 20\\% - 16\\% = +4\\text{ pontos percentuais (4 p.p.)}$"
+        },
+        {
+          "reasoning": "Dividimos o avanço de 4 pela taxa inicial 16:",
+          "expression": "$\\Delta\\% = \\frac{20 - 16}{16} = \\frac{4}{16} = \\frac{1}{4} = +25\\%$"
+        }
+      ],
+      "sanityCheck": "Multiplicando a taxa inicial pelo fator $+25\\%$: $16\\% \\times 1{,}25 = 20\\%$.",
+      "conclusion": "A fatia cresceu 4 pontos percentuais, o que representa aumento relativo de 25%."
+    },
+    {
+      "id": "mat-n1-t04-l03-ex02",
+      "title": "Reversão de desconto para descobrir o preço original",
+      "statement": "Após receber desconto de 20% na liquidação, um instrumento de medição foi adquirido por R\\$ 1 360,00. Qual era o preço de etiqueta antes do desconto e quantos reais foram economizados?",
+      "extractedData": [
+        "Preço final pago: $V_f = \\text{R\\$ } 1\\,360{,}00$",
+        "Fator aplicado sobre o preço original $V_0$: $1 - 0{,}20 = 0{,}80$"
+      ],
+      "strategy": "Equacionar $0{,}80 \\cdot V_0 = 1\\,360$ e dividir por $0{,}80$.",
+      "steps": [
+        {
+          "reasoning": "Dividimos o valor pago pelo fator de desconto 0,80:",
+          "expression": "$V_0 = \\frac{1\\,360}{0{,}80} = \\frac{13\\,600}{8} = \\text{R\\$ } 1\\,700{,}00$"
+        },
+        {
+          "reasoning": "Calculamos o desconto real em reais:",
+          "expression": "$\\text{Economia} = 1\\,700{,}00 - 1\\,360{,}00 = \\text{R\\$ } 340{,}00$"
+        }
+      ],
+      "sanityCheck": "$20\\%$ de $\\text{R\\$ } 1\\,700{,}00$ são exatamente $\\text{R\\$ } 340{,}00$; $1\\,700 - 340 = 1\\,360{,}00$. Se calculássemos $20\\%$ sobre $1\\,360$ ($272$), erraríamos por $\\text{R\\$ } 68{,}00$.",
+      "conclusion": "O preço original era R\\$ 1 700,00, gerando economia de R\\$ 340,00."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t04-l03-tr01",
+      "title": "Tentar reverter um desconto de 20% aplicando aumento de 20% sobre o valor final",
+      "mistake": "Se após desconto de $20\\%$ custou R\\$ 1 360,00, multiplicar $1\\,360 \\times 1{,}20 = 1\\,632{,}00$.",
+      "fix": "Para voltar no tempo, **divida** pelo fator que gerou o valor final ($V_0 = \\frac{V_f}{0{,}80}$), jamais multiplique por $(1 + i)$!"
+    },
+    {
+      "id": "mat-n1-t04-l03-tr02",
+      "title": "Trocar 'pontos percentuais' por '%' na leitura de gráficos de taxas",
+      "mistake": "Ver a inadimplência cair de $12\\%$ para $9\\%$ e marcar 'queda de $3\\%$' em vez de 'queda de $3\\text{ p.p.}$ (ou $25\\%$ relativos)'.",
+      "fix": "Quando os dados do gráfico **já estão em $\\%$**, a subtração direta tem unidade **p.p.**; a variação em **$\\%$** exige dividir pela taxa inicial."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t04-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "A cotação da tonelada de um insumo agrícola subiu de R\\$ 160,00 para R\\$ 216,00 na entressafra. O aumento percentual relativo ocorrido nessa cotação foi de:",
+      "options": {
+        "A": "$25{,}9\\%$",
+        "B": "$56{,}0\\%$",
+        "C": "$32{,}0\\%$",
+        "D": "$28{,}0\\%$",
+        "E": "$35{,}0\\%$"
+      },
+      "answer": "E",
+      "resolution": "Calculamos o acréscimo absoluto ($216 - 160 = 56$) dividido obrigatoriamente pelo valor inicial ($160$): $\\Delta\\% = \\frac{56}{160} = \\frac{7}{20} = \\frac{35}{100} = 35{,}0\\%$ (alternativa E; o distrator A divide erroneamente pelo valor final $216$)."
+    },
+    {
+      "id": "mat-n1-t04-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Após ser contemplada com uma promoção que elevou sua remuneração em $15\\%$, uma engenheira passou a receber R\\$ 5 520,00 mensais. Sua remuneração mensal imediatamente anterior à promoção era de:",
+      "options": {
+        "A": "R\\$ 4 800,00",
+        "B": "R\\$ 4 692,00",
+        "C": "R\\$ 4 720,00",
+        "D": "R\\$ 4 900,00",
+        "E": "R\\$ 5 370,00"
+      },
+      "answer": "A",
+      "resolution": "Sendo $S_0$ o salário anterior, temos $1{,}15 \\cdot S_0 = 5\\,520 \\implies S_0 = \\frac{5\\,520}{1{,}15} = \\frac{552\\,000}{115} = \\text{R\\$ } 4\\,800{,}00$ (alternativa A; o distrator B tira $15\\%$ de $5\\,520$)."
+    },
+    {
+      "id": "mat-n1-t04-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H25",
+      "command": "O índice de perdas de água tratada em uma rede de distribuição caiu de $12\\%$ para $9\\%$ após o reparo de tubulações. Essa redução equivale, respectivamente, a:",
+      "options": {
+        "A": "$3\\%$ relativos e $25$ pontos percentuais.",
+        "B": "$3$ pontos percentuais e $25\\%$ de queda relativa.",
+        "C": "$3$ pontos percentuais e $33{,}3\\%$ de queda relativa.",
+        "D": "$3$ pontos percentuais e $3\\%$ de queda relativa.",
+        "E": "$25$ pontos percentuais e $75\\%$ de queda relativa."
+      },
+      "answer": "B",
+      "resolution": "A diferença direta entre as taxas é $12\\% - 9\\% = 3\\text{ pontos percentuais}$. Já a queda percentual relativa toma os $12\\%$ iniciais como referência: $\\frac{12 - 9}{12} = \\frac{3}{12} = \\frac{1}{4} = 25\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t04-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "As cotas de um fundo imobiliário sofreram queda de $20\\%$ ao longo de um mês. Para recuperar exatamente o preço que possuíam antes dessa queda, as cotas precisarão subir, sobre a nova cotação:",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$22\\%$",
+        "C": "$25\\%$",
+        "D": "$24\\%$",
+        "E": "$80\\%$"
+      },
+      "answer": "C",
+      "resolution": "Após cair $20\\%$, o fator é $0{,}80$. Para retornar a $1$, o fator de recuperação $(1 + i)$ deve satisfazer $0{,}80 \\cdot (1 + i) = 1 \\implies 1 + i = \\frac{1}{0{,}80} = 1{,}25$, o que exige alta de $25\\%$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t04-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H25",
+      "context": "De acordo com o boletim epidemiológico de uma secretaria estadual, a cobertura vacinal contra determinada enfermidade avançou de $75\\%$ do público-alvo no semestre anterior para $90\\%$ no semestre atual.",
+      "command": "Esse avanço corresponde a um crescimento percentual relativo na taxa de cobertura e a uma variação absoluta em pontos percentuais iguais, respectivamente, a:",
+      "options": {
+        "A": "$15\\%$ e $15\\text{ p.p.}$",
+        "B": "$16{,}7\\%$ e $15\\text{ p.p.}$",
+        "C": "$15\\%$ e $20\\text{ p.p.}$",
+        "D": "$20\\%$ e $15\\text{ p.p.}$",
+        "E": "$25\\%$ e $15\\text{ p.p.}$"
+      },
+      "answer": "D",
+      "resolution": "A variação absoluta entre as taxas é $90\\% - 75\\% = 15\\text{ p.p.}$. O crescimento relativo compara esse avanço com a base inicial de $75\\%$: $\\frac{15}{75} = \\frac{1}{5} = 20\\%$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t04-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Ao adquirir um microscópio óptico diretamente do distribuidor com desconto comercial de $12\\%$ concedido para pagamento à vista, um laboratório de análises clínicas pagou o valor líquido de R\\$ 3 960,00.",
+      "command": "A economia financeira obtida pelo laboratório, em reais, em relação ao preço original de tabela sem desconto foi de:",
+      "options": {
+        "A": "R\\$ 475,20",
+        "B": "R\\$ 480,00",
+        "C": "R\\$ 520,00",
+        "D": "R\\$ 560,00",
+        "E": "R\\$ 540,00"
+      },
+      "answer": "E",
+      "resolution": "Os R\\$ 3 960,00 pagos representam $100\\% - 12\\% = 88\\%$ do preço original $P_0$: $0{,}88 \\cdot P_0 = 3\\,960 \\implies P_0 = \\frac{3\\,960}{0{,}88} = \\frac{360}{0{,}08} = \\text{R\\$ } 4\\,500{,}00$. Logo, o desconto economizado foi $4\\,500 - 3\\,960 = \\text{R\\$ } 540{,}00$ (alternativa E; o distrator A calcula indevidamente $12\\%$ sobre $3\\,960$)."
+    },
+    {
+      "id": "mat-n1-t04-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um marceneiro produz uma luminária cujo custo total de materiais e mão de obra é de R\\$ 210,00 e deseja anunciá-la em um portal eletrônico por um preço bruto de venda $V$. Pelas regras do portal e do regime tributário, descontam-se diretamente sobre o preço de venda $V$ uma comissão de $16\\%$ da plataforma e $14\\%$ de impostos. Ainda assim, o marceneiro exige que o valor líquido recebido após esses dois descontos lhe garanta lucro equivalente a $40\\%$ do custo de produção.",
+      "command": "Para atender simultaneamente a todas essas condições, o preço bruto de venda $V$ anunciado no portal deve ser:",
+      "options": {
+        "A": "R\\$ 420,00",
+        "B": "R\\$ 357,00",
+        "C": "R\\$ 382,20",
+        "D": "R\\$ 400,00",
+        "E": "R\\$ 450,00"
+      },
+      "answer": "A",
+      "resolution": "Para cobrir o custo de R\\$ 210,00 com lucro de $40\\%$ sobre esse custo, o marceneiro precisa receber líquidos $210 \\times 1{,}40 = \\text{R\\$ } 294{,}00$. Como os encargos sobre a venda somam $16\\% + 14\\% = 30\\%$ de $V$, sobram líquidos $70\\%$ de $V$: $0{,}70 \\cdot V = 294 \\implies V = \\frac{294}{0{,}70} = \\text{R\\$ } 420{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t04-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Ao longo de um ciclo cambial, a cotação do dólar norte-americano frente à moeda brasileira subiu de R\\$ 4,80 para R\\$ 6,00, acumulando valorização de $25\\%$ do dólar em reais.",
+      "command": "Medida no sentido inverso — isto é, pela quantidade de dólares que R\\$ 1,00 é capaz de comprar —, a moeda brasileira acumulou nesse mesmo período uma desvalorização frente ao dólar de:",
+      "options": {
+        "A": "$25{,}0\\%$",
+        "B": "$20{,}0\\%$",
+        "C": "$16{,}7\\%$",
+        "D": "$22{,}5\\%$",
+        "E": "$15{,}0\\%$"
+      },
+      "answer": "B",
+      "resolution": "Inicialmente, R\\$ 1,00 comprava $U_i = \\frac{1}{4{,}80}\\text{ dólar}$; ao final, passou a comprar $U_f = \\frac{1}{6{,}00}\\text{ dólar}$. A razão entre o poder de compra final e o inicial é $\\frac{U_f}{U_i} = \\frac{4{,}80}{6{,}00} = 0{,}80$. Como $0{,}80 = 1 - 0{,}20$, o real desvalorizou-se $20{,}0\\%$ frente ao dólar (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t04-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C4-H17",
+      "context": "Em uma planta industrial, o índice de produtividade horária $P$ é definido pela razão $P = \\frac{Q}{H}$, em que $Q$ é a quantidade total de peças fabricadas no mês e $H$ é o total de horas-máquina operadas no mesmo mês. Após a automação de um setor, a quantidade mensal de peças fabricadas $Q$ cresceu $26\\%$, ao mesmo tempo em que o total de horas-máquina $H$ foi reduzido em $10\\%$.",
+      "command": "Como consequência conjunta dessas duas alterações, o índice de produtividade horária $P$ apresentou aumento percentual de:",
+      "options": {
+        "A": "$16\\%$",
+        "B": "$36\\%$",
+        "C": "$40\\%$",
+        "D": "$38{,}6\\%$",
+        "E": "$28\\%$"
+      },
+      "answer": "C",
+      "resolution": "Substituindo os fatores multiplicativos no numerador ($Q' = 1{,}26 Q$) e no denominador ($H' = 0{,}90 H$): $P' = \\frac{1{,}26 Q}{0{,}90 H} = \\left(\\frac{126}{90}\\right) \\cdot \\frac{Q}{H} = 1{,}40 P$. Portanto, a produtividade horária aumentou $40\\%$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t04-l03-c01",
+      "kind": "formula",
+      "front": "Qual a fórmula da variação percentual relativa ($\\Delta\\%$) entre $V_{\\text{inicial}}$ e $V_{\\text{final}}$?",
+      "back": "$\\Delta\\% = \\frac{V_{\\text{final}} - V_{\\text{inicial}}}{V_{\\text{inicial}}} = \\frac{V_{\\text{final}}}{V_{\\text{inicial}}} - 1$ (o valor inicial vai **sempre** no denominador)."
+    },
+    {
+      "id": "mat-n1-t04-l03-c02",
+      "kind": "relacao",
+      "front": "Uma taxa subiu de $20\\%$ para $25\\%$: qual a diferença entre a variação em **p.p.** e em **$\\%$**?",
+      "back": "**Pontos percentuais:** $25 - 20 = +5\\text{ p.p.}$ · **Variação relativa:** $\\frac{25 - 20}{20} = +25\\%$."
+    },
+    {
+      "id": "mat-n1-t04-l03-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: após desconto de $20\\%$, um item custou $\\text{R\\$ } 800{,}00$. Qual era o preço original?",
+      "back": "$V_0 = \\frac{800}{0{,}80} = \\text{R\\$ } 1\\,000{,}00$ (**divida** pelo fator $0{,}80$; nunca multiplique $800 \\times 1{,}20 = 960$!)."
+    },
+    {
+      "id": "mat-n1-t04-l03-c04",
+      "kind": "formula",
+      "front": "Se o preço de venda $V$ sofre encargos de taxa $t$ sobre $V$, como precificar para receber líquido $R_{\\text{líq}}$?",
+      "back": "$(1 - t) \\cdot V = R_{\\text{líq}} \\implies V = \\frac{R_{\\text{líq}}}{1 - t}$ (divisão 'por dentro')."
+    },
+    {
+      "id": "mat-n1-t04-l03-c05",
+      "kind": "relacao",
+      "front": "Se o dólar valoriza $+25\\%$ frente ao real, de quanto o real se desvaloriza frente ao dólar?",
+      "back": "De **$20\\%$**, pois o fator inverso é $\\frac{1}{1{,}25} = 0{,}80 = 1 - 0{,}20$."
+    },
+    {
+      "id": "mat-n1-t04-l03-c06",
+      "kind": "formula",
+      "front": "Em uma razão $P = \\frac{Q}{H}$, se $Q$ muda pelo fator $f_Q$ e $H$ muda pelo fator $f_H$, qual o fator de $P$?",
+      "back": "$f_P = \\frac{f_Q}{f_H}$ (ex.: $Q$ sobe $26\\%$ e $H$ cai $10\\% \\implies \\frac{1{,}26}{0{,}90} = 1{,}40 \\implies +40\\%$)."
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t01-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Divisibilidade, números primos, MMC e MDC aplicados",
+  "subtitle": "Fatoração prima, sincronização de eventos periódicos e divisão exata em partes máximas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar critérios de divisibilidade e fatoração em números primos para obter MMC, MDC e quantidade de divisores.",
+    "Distinguir instantaneamente nos enunciados do ENEM problemas de encontro futuro (MMC) de problemas de partição máxima sem sobra (MDC).",
+    "Evitar as duas maiores armadilhas do INEP neste tema: esquecer o instante inicial t = 0 e confundir o tamanho de cada parte com o total de partes."
+  ],
+  "prerequisites": ["mat-n1-t01-l02"],
+  "theory": {
+    "hook": "Quase todo ano o ENEM apresenta um problema de manutenção de frotas, horários de medicamentos ou divisão de lotes em kits iguais sem sobras. Quem domina o critério de decisão entre MMC e MDC garante esses pontos com 100% de segurança.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Critérios de divisibilidade e Teorema Fundamental da Aritmética",
+        "intuition": "Os números primos ($2, 3, 5, 7, 11, 13, \\dots$, cada qual com exatamente dois divisores naturais distintos: $1$ e ele mesmo; o número $1$ não é primo) funcionam como os 'átomos' multiplicativos dos inteiros.",
+        "formalDefinition": "Critérios rápidos: divisível por $2$ (final par); por $3$ (soma dos algarismos múltipla de $3$); por $4$ (dois últimos algarismos formam múltiplo de $4$); por $5$ (final $0$ ou $5$); por $6$ (por $2$ e por $3$); por $9$ (soma dos algarismos múltipla de $9$). Todo natural $N > 1$ fatora-se de modo único como $N = p_1^{a_1} \\cdot p_2^{a_2} \\cdots p_k^{a_k}$, possuindo exatamente $D(N) = (a_1 + 1)(a_2 + 1)\\cdots(a_k + 1)$ divisores naturais."
+      },
+      {
+        "type": "equation",
+        "title": "Cálculo por Fatoração e Relação Fundamental MMC × MDC",
+        "latex": "\\operatorname{MMC}(a, b) \\cdot \\operatorname{MDC}(a, b) = a \\cdot b",
+        "variables": [
+          { "symbol": "\\operatorname{MMC}(a,b)", "meaning": "Mínimo Múltiplo Comum (produto de todos os fatores primos com os MAIORES expoentes)", "unitSI": "mesma unidade de a e b" },
+          { "symbol": "\\operatorname{MDC}(a,b)", "meaning": "Máximo Divisor Comum (produto apenas dos fatores primos COMUNS com os MENORES expoentes)", "unitSI": "mesma unidade de a e b" }
+        ],
+        "proportionality": "O $\\operatorname{MMC}(a, b)$ é sempre maior ou igual ao maior dos números ($\\ge \\max(a,b)$), enquanto o $\\operatorname{MDC}(a, b)$ é sempre menor ou igual ao menor deles ($\\le \\min(a,b)$).",
+        "conditions": "A identidade $\\operatorname{MMC}(a, b) \\cdot \\operatorname{MDC}(a, b) = a \\cdot b$ vale para dois inteiros positivos $a$ e $b$ (não a estenda diretamente para três ou mais números)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Como decidir em 5 segundos entre MMC e MDC ao ler um enunciado contextualizado do ENEM?",
+        "rule": "• Se há ciclos diferentes que ocorrem juntos agora e a pergunta pede **quando voltarão a coincidir no futuro** (ou o menor múltiplo comum) $\\implies$ **MMC**.\n• Se há quantidades diferentes que serão **repartidas/cortadas em partes iguais, do maior tamanho possível e sem sobras** $\\implies$ **MDC** (e atenção: o MDC dá o tamanho de cada parte ou o número máximo de grupos idênticos, conforme as grandezas divididas!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t01-l03-ex01",
+      "title": "Sincronização periódica com contagem incluindo o instante inicial (MMC)",
+      "statement": "Três válvulas de segurança de uma refinaria acionam testes automáticos a cada 12 min, 18 min e 30 min. Às 8 h 00 min as três acionaram simultaneamente. A que horas ocorrerá a próxima coincidência tripla e quantos acionamentos triplos ocorrem no turno das 8 h 00 min às 20 h 00 min (incluindo os extremos)?",
+      "extractedData": [
+        "Períodos individuais: $12\\text{ min}$, $18\\text{ min}$ e $30\\text{ min}$",
+        "Janela total do turno: das $8\\text{ h}$ às $20\\text{ h}$ ($\\Delta T = 12\\text{ h}$)"
+      ],
+      "strategy": "Fatorar os três períodos para obter o MMC (período da coincidência tripla) e contar os múltiplos no intervalo somando $+1$ pelo disparo inicial das $8\\text{ h}$.",
+      "steps": [
+        {
+          "reasoning": "Fatoramos os períodos em números primos:",
+          "expression": "$12 = 2^2 \\cdot 3, \\quad 18 = 2 \\cdot 3^2, \\quad 30 = 2 \\cdot 3 \\cdot 5$"
+        },
+        {
+          "reasoning": "Tomamos todos os fatores primos com seus maiores expoentes para o MMC:",
+          "expression": "$\\operatorname{MMC}(12, 18, 30) = 2^2 \\cdot 3^2 \\cdot 5 = 4 \\cdot 9 \\cdot 5 = 180\\text{ min} = 3\\text{ h}$"
+        },
+        {
+          "reasoning": "Determinamos o próximo disparo conjunto e o total no intervalo de 12 h:",
+          "expression": "$8\\text{ h} + 3\\text{ h} = 11\\text{ h } 00\\text{ min}; \\quad N = \\frac{12}{3} + 1 = 4 + 1 = 5\\text{ acionamentos}$"
+        }
+      ],
+      "sanityCheck": "Listando todos os horários: $8\\text{ h}, 11\\text{ h}, 14\\text{ h}, 17\\text{ h}$ e $20\\text{ h}$ — exatamente $5$ ocorrências.",
+      "conclusion": "A próxima coincidência ocorrerá às 11 h 00 min, totalizando 5 acionamentos triplos no turno."
+    },
+    {
+      "id": "mat-n1-t01-l03-ex02",
+      "title": "Montagem do maior número de kits idênticos sem sobra (MDC)",
+      "statement": "Uma central solidária arrecadou 168 pacotes de arroz, 210 de feijão e 252 de macarrão. Deseja-se montar o maior número possível de cestas idênticas utilizando todos os pacotes, sem sobras. Quantas cestas serão montadas e quantos pacotes haverá em cada cesta?",
+      "extractedData": [
+        "Quantidades disponíveis: $168$, $210$ e $252$ pacotes",
+        "Restrição: número máximo de cestas iguais ($C$) dividindo exata e simultaneamente os três totais"
+      ],
+      "strategy": "Calcular $C = \\operatorname{MDC}(168, 210, 252)$ e somar os quocientes individuais para achar os pacotes por cesta.",
+      "steps": [
+        {
+          "reasoning": "Fatoramos cada quantidade em primos:",
+          "expression": "$168 = 2^3 \\cdot 3 \\cdot 7, \\quad 210 = 2 \\cdot 3 \\cdot 5 \\cdot 7, \\quad 252 = 2^2 \\cdot 3^2 \\cdot 7$"
+        },
+        {
+          "reasoning": "Tomamos apenas os primos comuns (2, 3 e 7) com seus menores expoentes:",
+          "expression": "$C = \\operatorname{MDC}(168, 210, 252) = 2^1 \\cdot 3^1 \\cdot 7^1 = 42\\text{ cestas}$"
+        },
+        {
+          "reasoning": "Dividimos cada estoque por 42 para obter a composição de cada cesta:",
+          "expression": "$\\frac{168}{42} + \\frac{210}{42} + \\frac{252}{42} = 4 + 5 + 6 = 15\\text{ pacotes por cesta}$"
+        }
+      ],
+      "sanityCheck": "Total de pacotes distribuídos: $42 \\times 15 = 630$. Soma original: $168 + 210 + 252 = 630$. Como $\\operatorname{MDC}(4, 5, 6) = 1$, não é possível montar mais de $42$ cestas iguais.",
+      "conclusion": "Serão montadas 42 cestas, contendo 15 pacotes em cada uma."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t01-l03-tr01",
+      "title": "Parar no valor do MDC quando o comando pede a quantidade total de pedaços",
+      "mistake": "Ao cortar barras de $180\\text{ cm}$, $252\\text{ cm}$ e $324\\text{ cm}$ pelo maior tamanho comum ($\\operatorname{MDC} = 36\\text{ cm}$), assinalar a letra que traz $36$.",
+      "fix": "Confira a unidade do MDC! Se as entradas estão em centímetros, o MDC sai em **centímetros** (tamanho de 1 pedaço). Para achar o **número de pedaços**, divida cada barra pelo MDC e some os quocientes."
+    },
+    {
+      "id": "mat-n1-t01-l03-tr02",
+      "title": "Esquecer o evento inicial t = 0 ou errar estacas em contorno fechado",
+      "mistake": "Dividir a janela de tempo pelo MMC e esquecer de somar $+1$ pela partida inicial; ou somar $+4$ cantos extras num terreno fechado.",
+      "fix": "Na linha do tempo **aberta** com encontro em $t = 0$, o total é $\\lfloor \\Delta T / \\operatorname{MMC} \\rfloor + 1$. Em um polígono **fechado** cercado por estacas espaçadas de $d$, o total de estacas é exatamente $\\text{Perímetro} / d$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t01-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "A quantidade total de divisores naturais positivos do número $360$ é igual a:",
+      "options": {
+        "A": "$12$",
+        "B": "$18$",
+        "C": "$20$",
+        "D": "$36$",
+        "E": "$24$"
+      },
+      "answer": "E",
+      "resolution": "Fatorando $360$ em números primos: $360 = 36 \\times 10 = (2^2 \\cdot 3^2) \\cdot (2 \\cdot 5) = 2^3 \\cdot 3^2 \\cdot 5^1$. Somando $1$ a cada expoente e multiplicando: $D(360) = (3 + 1)(2 + 1)(1 + 1) = 4 \\cdot 3 \\cdot 2 = 24$ divisores naturais (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t01-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Considere o número natural de cinco algarismos $64\\,2a0$, em que $a$ representa o algarismo das dezenas. Para que esse número seja simultaneamente divisível por $4$ e por $9$, o valor de $a$ deve ser:",
+      "options": {
+        "A": "$6$",
+        "B": "$3$",
+        "C": "$5$",
+        "D": "$0$",
+        "E": "$8$"
+      },
+      "answer": "A",
+      "resolution": "Para ser divisível por $9$, a soma dos algarismos deve ser múltipla de $9$: $6 + 4 + 2 + a + 0 = 12 + a$. Como $0 \\le a \\le 9$, a única solução é $12 + a = 18 \\implies a = 6$. Verificando a divisibilidade por $4$: os dois últimos algarismos formam $60$, e $60 \\div 4 = 15$ é exata. Logo, $a = 6$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t01-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Dois números naturais positivos $a$ e $b$ satisfazem $\\operatorname{MDC}(a, b) = 15$ e $a \\cdot b = 4\\,050$. Nessas condições, o valor de $\\operatorname{MMC}(a, b)$ é:",
+      "options": {
+        "A": "$135$",
+        "B": "$180$",
+        "C": "$225$",
+        "D": "$405$",
+        "E": "$270$"
+      },
+      "answer": "E",
+      "resolution": "Pela relação fundamental entre MMC e MDC de dois inteiros positivos, $\\operatorname{MMC}(a, b) \\cdot \\operatorname{MDC}(a, b) = a \\cdot b$. Substituindo os dados: $\\operatorname{MMC}(a, b) = \\frac{4\\,050}{15} = 270$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t01-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Qual é o menor número natural maior que $10$ que, ao ser dividido por $8$, por $10$ ou por $12$, deixa sempre resto igual a $3$?",
+      "options": {
+        "A": "$123$",
+        "B": "$120$",
+        "C": "$117$",
+        "D": "$243$",
+        "E": "$63$"
+      },
+      "answer": "A",
+      "resolution": "Se $N$ deixa resto $3$ na divisão por $8, 10$ e $12$, então $N - 3$ é múltiplo comum positivo desses três divisores. Calculando o mínimo múltiplo comum: $8 = 2^3$, $10 = 2 \\cdot 5$ e $12 = 2^2 \\cdot 3 \\implies \\operatorname{MMC}(8, 10, 12) = 2^3 \\cdot 3 \\cdot 5 = 120$. Logo, o menor valor maior que $10$ satisfaz $N - 3 = 120 \\implies N = 123$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t01-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Sob prescrição médica, um paciente em recuperação pós-cirúrgica deve ingerir um anti-inflamatório exatamente de $6$ em $6$ horas e um antibiótico exatamente de $8$ em $8$ horas. Às $7\\text{ h}$ da manhã de uma segunda-feira, ele tomou as duas medicações simultaneamente.",
+      "command": "Mantendo rigorosamente os intervalos prescritos, a próxima vez em que o paciente tomará os dois medicamentos no mesmo horário ocorrerá na:",
+      "options": {
+        "A": "segunda-feira, às 21 h.",
+        "B": "terça-feira, às 7 h.",
+        "C": "terça-feira, às 19 h.",
+        "D": "quarta-feira, às 7 h.",
+        "E": "segunda-feira, às 15 h."
+      },
+      "answer": "B",
+      "resolution": "O intervalo entre duas administrações simultâneas é dado pelo mínimo múltiplo comum dos períodos: $\\operatorname{MMC}(6, 8)$. Como $6 = 2 \\cdot 3$ e $8 = 2^3$, temos $\\operatorname{MMC}(6, 8) = 2^3 \\cdot 3 = 24\\text{ horas}$. Somando $24\\text{ h}$ às $7\\text{ h}$ de segunda-feira, a próxima coincidência ocorre na terça-feira, às $7\\text{ h}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t01-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Um serralheiro dispõe de três perfis retos de alumínio com comprimentos de $180\\text{ cm}$, $252\\text{ cm}$ e $324\\text{ cm}$. Para padronizar suportes de painéis, ele precisa serrar as três barras em pedaços de mesmo comprimento, sendo esse comprimento o maior possível, sem que sobre nenhum retalho.",
+      "command": "Desprezando a espessura da lâmina de corte, quantos pedaços padronizados serão obtidos ao todo?",
+      "options": {
+        "A": "$36$",
+        "B": "$18$",
+        "C": "$21$",
+        "D": "$27$",
+        "E": "$42$"
+      },
+      "answer": "C",
+      "resolution": "Primeiro determinamos o comprimento máximo comum de cada pedaço pelo MDC: $180 = 2^2 \\cdot 3^2 \\cdot 5$, $252 = 2^2 \\cdot 3^2 \\cdot 7$ e $324 = 2^2 \\cdot 3^4 \\implies \\operatorname{MDC}(180, 252, 324) = 2^2 \\cdot 3^2 = 36\\text{ cm}$ (cuidado: $36$ é o tamanho em cm, posto no distrator A!). A quantidade total de pedaços é $\\frac{180}{36} + \\frac{252}{36} + \\frac{324}{36} = 5 + 7 + 9 = 21$ pedaços (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t01-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Uma área experimental retangular medindo $84\\text{ m}$ de largura por $120\\text{ m}$ de comprimento será integralmente cercada com mourões de concreto fincados ao longo de seu perímetro. O projeto exige que a distância entre dois mourões consecutivos seja sempre a mesma, a maior possível em metros inteiros, e que haja obrigatoriamente um mourão em cada um dos quatro vértices do retângulo.",
+      "command": "O número total de mourões necessários para executar esse cercamento é:",
+      "options": {
+        "A": "$12$",
+        "B": "$30$",
+        "C": "$38$",
+        "D": "$34$",
+        "E": "$17$"
+      },
+      "answer": "D",
+      "resolution": "Para dividir exatamente os lados de $84\\text{ m}$ e $120\\text{ m}$ com espaçamento máximo, calculamos $d = \\operatorname{MDC}(84, 120) = 12\\text{ m}$ (pois $84 = 12 \\times 7$ e $120 = 12 \\times 10$, com $\\operatorname{MDC}(7,10) = 1$). Como o perímetro é um contorno fechado de comprimento $P = 2(84 + 120) = 408\\text{ m}$, o número de vértices/mourões coincide exatamente com o número de intervalos: $\\frac{408}{12} = 34$ mourões (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t01-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Em um terminal de integração, duas linhas expressas iniciam operação pontualmente às $6\\text{ h } 00\\text{ min}$, partindo juntas nesse horário, e encerram as partidas às $22\\text{ h } 00\\text{ min}$ do mesmo dia. A Linha Norte parte rigorosamente a cada $20\\text{ minutos}$, enquanto a Linha Sul parte a cada $35\\text{ minutos}$.",
+      "command": "Contabilizando a saída inicial das $6\\text{ h } 00\\text{ min}$, quantas vezes ao longo desse dia as duas linhas partem simultaneamente do terminal?",
+      "options": {
+        "A": "$5$",
+        "B": "$6$",
+        "C": "$8$",
+        "D": "$14$",
+        "E": "$7$"
+      },
+      "answer": "E",
+      "resolution": "O intervalo entre saídas simultâneas é $\\operatorname{MMC}(20, 35) = 2^2 \\cdot 5 \\cdot 7 = 140\\text{ minutos}$. Das $6\\text{ h}$ às $22\\text{ h}$ transcorrem $16\\text{ h} = 16 \\times 60 = 960\\text{ minutos}$. Dividindo $960$ por $140$, obtemos quociente inteiro $6$ ($6 \\times 140 = 840\\text{ min}$, pois $7 \\times 140 = 980 > 960$). Incluindo a partida inicial em $t = 0$, ocorrem $6 + 1 = 7$ saídas simultâneas (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t01-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H5",
+      "context": "Um armazém logístico recebeu um lote com $N$ módulos fotovoltaicos, sabendo-se que $N$ está compreendido entre $500$ e $600$ unidades. Ao simular a paletização do estoque, o supervisor constatou que, agrupando os módulos de $12$ em $12$, de $15$ em $15$ ou de $18$ em $18$, sobram sempre exatamente $7$ módulos fora dos paletes completos.",
+      "command": "A soma dos algarismos do número total $N$ de módulos recebidos nesse lote é igual a:",
+      "options": {
+        "A": "$16$",
+        "B": "$9$",
+        "C": "$15$",
+        "D": "$18$",
+        "E": "$19$"
+      },
+      "answer": "A",
+      "resolution": "Como sempre sobram $7$ módulos nas divisões por $12, 15$ e $18$, o número $N - 7$ é múltiplo comum dos três valores. Como $12 = 2^2 \\cdot 3$, $15 = 3 \\cdot 5$ e $18 = 2 \\cdot 3^2$, temos $\\operatorname{MMC}(12, 15, 18) = 2^2 \\cdot 3^2 \\cdot 5 = 180$. Os múltiplos positivos de $180$ são $180, 360, 540, 720, \\dots$; o único que situa $N$ entre $500$ e $600$ é $N - 7 = 540 \\implies N = 547$. Portanto, a soma de seus algarismos é $5 + 4 + 7 = 16$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t01-l03-c01",
+      "kind": "relacao",
+      "front": "Como decidir entre MMC e MDC em problemas contextualizados do ENEM?",
+      "back": "**MMC:** ciclos diferentes que voltam a coincidir no futuro. **MDC:** repartir totais diferentes em partes iguais, máximas e sem sobra."
+    },
+    {
+      "id": "mat-n1-t01-l03-c02",
+      "kind": "formula",
+      "front": "Como calcular $\\operatorname{MMC}$ e $\\operatorname{MDC}$ a partir da fatoração prima?",
+      "back": "**MMC:** todos os primos (comuns ou não) com os **maiores** expoentes. **MDC:** apenas os primos **comuns** com os **menores** expoentes."
+    },
+    {
+      "id": "mat-n1-t01-l03-c03",
+      "kind": "formula",
+      "front": "Quantos divisores naturais positivos possui $N = p_1^{a_1} \\cdot p_2^{a_2} \\cdots p_k^{a_k}$?",
+      "back": "$D(N) = (a_1 + 1)(a_2 + 1)\\cdots(a_k + 1)$ (some $1$ a cada expoente da fatoração prima e multiplique)."
+    },
+    {
+      "id": "mat-n1-t01-l03-c04",
+      "kind": "formula",
+      "front": "Qual relação liga $\\operatorname{MMC}(a,b)$, $\\operatorname{MDC}(a,b)$ e o produto $a \\cdot b$?",
+      "back": "$\\operatorname{MMC}(a, b) \\cdot \\operatorname{MDC}(a, b) = a \\cdot b$ (válida para dois inteiros positivos $a$ e $b$)."
+    },
+    {
+      "id": "mat-n1-t01-l03-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quantas estacas espaçadas de $d$ cercam um polígono fechado de perímetro $P$?",
+      "back": "Exatamente $\\frac{P}{d}$ estacas (em circuito fechado o último intervalo fecha no $1^\\circ$ vértice; não some $+1$ nem $+4$)."
+    },
+    {
+      "id": "mat-n1-t01-l03-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quantos encontros periódicos de período $M$ ocorrem em $\\Delta T$ se houve encontro em $t = 0$?",
+      "back": "$\\left\\lfloor \\frac{\\Delta T}{M} \\right\\rfloor + 1$ (nunca esqueça de somar $+1$ referente ao encontro inicial em $t = 0$)."
+    }
+  ]
+}

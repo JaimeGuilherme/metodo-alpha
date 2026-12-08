@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t06-l03",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Conceito de função, notação f(x) e leis a partir de tabelas",
+  "subtitle": "Domínio, contradomínio, imagem, teste da reta vertical, cálculo inverso f(x) = k e funções por partes",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Distinguir relação funcional de não funcional e identificar domínio e imagem diretamente em expressões e gráficos.",
+    "Diferenciar o cálculo direto $f(a)$ (substituir $x = a$) da resolução inversa $f(x) = k$ (descobrir qual $x$ produz a imagem $k$).",
+    "Identificar leis algébricas (lineares, por partes e quadráticas) a partir de tabelas de dados experimentais."
+  ],
+  "prerequisites": ["mat-n1-t06-l02"],
+  "theory": {
+    "hook": "Uma função é uma máquina determinística de entrada e saída: para cada valor permitido de entrada $x$ (domínio), a máquina devolve **exatamente um** valor de saída $y = f(x)$ (imagem). Dominar a diferença entre perguntar 'quanto vale $f(5)$?' e 'para qual $x$ vale $f(x) = 5$?' elimina um dos erros mais frequentes do ENEM.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Definição de Função, Domínio, Imagem e Teste da Reta Vertical",
+        "intuition": "No gráfico cartesiano, o **domínio** é a sombra projetada pela curva no eixo horizontal $x$, e o **conjunto imagem** é a sombra projetada pela curva no eixo vertical $y$.",
+        "formalDefinition": "Uma correspondência $f: A \\to B$ é **função** quando todo elemento $x \\in A$ (domínio $D$) associa-se a um **único** elemento $y = f(x) \\in B$ (contradomínio). O conjunto dos valores efetivamente atingidos forma a **imagem** $\\operatorname{Im}(f) \\subseteq B$. Graficamente, uma curva representa função $y = f(x)$ se, e somente se, toda reta vertical intersectá-la em **no máximo um ponto**.",
+        "figure": {
+          "src": "figures/t06-dominio-imagem-grafico.svg",
+          "alt": "Gráfico de curva destacando sua projeção horizontal no eixo x como domínio [a, b] e sua projeção vertical no eixo y como imagem [c, d], com o ponto (x₀, f(x₀))."
+        }
+      },
+      {
+        "type": "mechanism",
+        "title": "As Duas Perguntas Fundamentais sobre f(x)",
+        "steps": [
+          "**Cálculo direto $f(a)$:** o enunciado entrega a entrada $x = a$ e pede a saída $y$. Substitua cada ocorrência de $x$ na lei por $a$.",
+          "**Cálculo inverso $f(x) = k$:** o enunciado entrega a saída (imagem) $y = k$ e pede a entrada $x$. Iguale a expressão da lei a $k$ e resolva a equação para $x$.",
+          "**Restrições de domínio real:** evite divisão por zero (denominador $\\neq 0$) e raiz de índice par de número negativo (radicando $\\ge 0$)."
+        ],
+        "summary": "Em gráficos e tabelas, nunca troque $x$ por $y$: a grandeza dentro dos parênteses de $f(x)$ está sempre no eixo horizontal."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Descobrir qual dentre 5 fórmulas nas alternativas reproduz uma tabela de dados experimentais do ENEM.",
+        "rule": "Teste primeiro o caso mais simples ($x = 0$ ou $x = 1$) para eliminar $2$ ou $3$ alternativas instantaneamente e confirme com um segundo par da tabela (especialmente o maior $x$) para separar modelos lineares de quadráticos."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t06-l03-ex01",
+      "title": "Cálculo direto f(a) versus cálculo inverso f(x) = k",
+      "statement": "Considere a função real f(x) = (2x + 7) / 3. Calcule f(4) e determine o valor de x pertencente ao domínio cuja imagem é igual a 9.",
+      "extractedData": [
+        "Lei da função: $f(x) = \\frac{2x + 7}{3}$",
+        "Item 1: entrada $x = 4$ · Item 2: saída $f(x) = 9$"
+      ],
+      "strategy": "No item 1, substituir $x$ por $4$; no item 2, igualar toda a fração a $9$ e isolar $x$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos diretamente $f(4)$:",
+          "expression": "$f(4) = \\frac{2(4) + 7}{3} = \\frac{15}{3} = 5$"
+        },
+        {
+          "reasoning": "Resolvemos a equação inversa $f(x) = 9$:",
+          "expression": "$\\frac{2x + 7}{3} = 9 \\implies 2x + 7 = 27 \\implies 2x = 20 \\implies x = 10$"
+        }
+      ],
+      "sanityCheck": "Substituindo $x = 10$ na lei: $f(10) = (20 + 7)/3 = 27/3 = 9$. Confere!",
+      "conclusion": "Temos f(4) = 5, e o elemento do domínio cuja imagem vale 9 é x = 10."
+    },
+    {
+      "id": "mat-n1-t06-l03-ex02",
+      "title": "Função definida por partes em tarifação de estacionamento",
+      "statement": "Um estacionamento cobra tarifa fixa de R\\$ 10,00 para permanências de até 2 horas (0 < t ≤ 2) e, a partir de 2 horas, cobra R\\$ 10,00 mais R\\$ 3,50 por hora (ou fração proporcional contínua) que exceder 2 horas. Escreva a lei C(t) por partes e calcule quanto paga um motorista que permanece 6 horas.",
+      "extractedData": [
+        "1ª faixa ($0 < t \\le 2$): valor constante R\\$ 10,00",
+        "2ª faixa ($t > 2$): R\\$ 10,00 + R\\$ 3,50 por hora excedente $(t - 2)$"
+      ],
+      "strategy": "Separar explicitamente as duas faixas do domínio e aplicar a segunda expressão para $t = 6$.",
+      "steps": [
+        {
+          "reasoning": "Escrevemos a função definida por partes:",
+          "expression": "$C(t) = \\begin{cases} 10, & 0 < t \\le 2 \\\\ 10 + 3{,}5(t - 2), & t > 2 \\end{cases}$"
+        },
+        {
+          "reasoning": "Como $t = 6 > 2$, usamos o segundo ramo:",
+          "expression": "$C(6) = 10 + 3{,}5(6 - 2) = 10 + 3{,}5(4) = 10 + 14 = \\text{R\\$ } 24{,}00$"
+        }
+      ],
+      "sanityCheck": "As primeiras $2\\text{ h}$ custam R\\$ 10,00; as $4\\text{ h}$ adicionais custam $4 \\times 3{,}50 = \\text{R\\$ } 14{,}00$; total R\\$ 24,00.",
+      "conclusion": "O motorista pagará R\\$ 24,00 pelas 6 horas de permanência."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t06-l03-tr01",
+      "title": "Trocar f(5) por f(x) = 5 na leitura do enunciado ou do gráfico",
+      "mistake": "Quando o item pergunta 'em que instante $t$ a temperatura atinge $5\\,^\\circ\\text{C}$?', substituir $t = 5$ na fórmula em vez de resolver $T(t) = 5$.",
+      "fix": "Identifique a unidade do número dado no comando: se vier na unidade do eixo vertical ($^\\circ\\text{C}$, R\\$, $\\text{m}$), ele é $y$ (resolva $f(x) = y$); se vier na unidade do eixo horizontal, ele é $x$ (calcule $f(x)$)."
+    },
+    {
+      "id": "mat-n1-t06-l03-tr02",
+      "title": "Achar que f(2x) é sempre igual a 2 · f(x)",
+      "mistake": "Em $C(x) = 500 + 12x$, supor que dobrar $x$ dobra o custo total (esquecendo que o termo fixo $500$ não dobra).",
+      "fix": "Para calcular $f(2x)$, substitua literalmente $x$ por $(2x)$ na expressão: $C(2x) = 500 + 12(2x) = 500 + 24x \\neq 2 C(x)$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t06-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Pelo critério geométrico da reta vertical, uma curva traçada no plano cartesiano representa o gráfico de uma função $y = f(x)$ se, e somente se, toda reta vertical paralela ao eixo $y$ intersectar a curva em:",
+      "options": {
+        "A": "pelo menos dois pontos distintos.",
+        "B": "no máximo um ponto.",
+        "C": "exatamente dois pontos simétricos.",
+        "D": "nenhum ponto da origem.",
+        "E": "infinitos pontos alinhados."
+      },
+      "answer": "B",
+      "resolution": "A definição de função exige que cada valor de $x$ no domínio tenha uma única imagem $y$. Logo, nenhuma reta vertical pode cortar o gráfico em dois ou mais pontos — ela o corta em no máximo um ponto (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t06-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Considere a função $f: \\mathbb{R} \\to \\mathbb{R}$ definida por $f(x) = 3x^2 - 2x + 1$. O valor numérico da soma $f(-2) + f(1)$ é igual a:",
+      "options": {
+        "A": "$-7$",
+        "B": "$11$",
+        "C": "$15$",
+        "D": "$17$",
+        "E": "$19$"
+      },
+      "answer": "E",
+      "resolution": "Calculando separadamente: $f(-2) = 3(-2)^2 - 2(-2) + 1 = 12 + 4 + 1 = 17$ e $f(1) = 3(1)^2 - 2(1) + 1 = 2$. Somando ambos: $17 + 2 = 19$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t06-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para a função real $f(x) = \\frac{4x - 5}{3}$, qual elemento $x$ do domínio tem imagem igual a $7$?",
+      "options": {
+        "A": "$\\frac{23}{3}$",
+        "B": "$6{,}5$",
+        "C": "$4{,}0$",
+        "D": "$5{,}5$",
+        "E": "$7{,}5$"
+      },
+      "answer": "B",
+      "resolution": "Igualando $f(x) = 7$: $\\frac{4x - 5}{3} = 7 \\implies 4x - 5 = 21 \\implies 4x = 26 \\implies x = \\frac{26}{4} = 6{,}5$ (alternativa B; o distrator A calcula indevidamente $f(7)$)."
+    },
+    {
+      "id": "mat-n1-t06-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "command": "O maior subconjunto dos números reais que pode servir de domínio para a função $g(x) = \\frac{\\sqrt{x - 3}}{x - 8}$ é o conjunto de todos os reais $x$ tais que:",
+      "options": {
+        "A": "$x > 3$",
+        "B": "$x \\ge 3$",
+        "C": "$x \\ge 3 \\text{ e } x \\neq 8$",
+        "D": "$x > 3 \\text{ e } x \\neq 8$",
+        "E": "$x \\neq 8$"
+      },
+      "answer": "C",
+      "resolution": "Duas condições devem vigorar simultaneamente: o radicando da raiz quadrada deve ser não negativo ($x - 3 \\ge 0 \\implies x \\ge 3$) e o denominador não pode anular-se ($x - 8 \\neq 0 \\implies x \\neq 8$). Logo, $x \\ge 3$ e $x \\neq 8$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t06-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Um técnico registrou o custo total $C(n)$ (em reais) para produzir pequenos lotes de $n$ placas eletrônicas em uma impressora de protótipos, obtendo os pares $(n, C(n))$: $(1, 18)$, $(2, 25)$, $(3, 32)$ e $(4, 39)$.",
+      "command": "Mantido o padrão exato observado nos registros, a lei algébrica que expressa $C(n)$ em função do número de placas $n$ é:",
+      "options": {
+        "A": "$C(n) = 18n$",
+        "B": "$C(n) = 11n + 7$",
+        "C": "$C(n) = 7n + 18$",
+        "D": "$C(n) = 7n + 11$",
+        "E": "$C(n) = 8n + 10$"
+      },
+      "answer": "D",
+      "resolution": "A cada acréscimo de $1$ placa, o custo sobe constantemente em $+7$ reais ($25 - 18 = 32 - 25 = 39 - 32 = 7$). Logo, $C(n) = 7n + b$; usando $C(1) = 18$, temos $7(1) + b = 18 \\implies b = 11$, resultando em $C(n) = 7n + 11$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t06-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "O sistema de cobrança de um estacionamento rotativo utiliza uma função definida por partes para o valor $C(t)$ (em reais) em função do tempo $t$ (em horas): para $0 < t \\le 2$, cobra-se o valor fixo $C(t) = 12$; para $t > 2$, aplica-se $C(t) = 12 + 4(t - 2)$.",
+      "command": "Se um motorista pagou exatamente R\\$ 32,00 ao deixar esse estacionamento, durante quantas horas $t$ seu veículo permaneceu estacionado?",
+      "options": {
+        "A": "$5$",
+        "B": "$6$",
+        "C": "$8$",
+        "D": "$10$",
+        "E": "$7$"
+      },
+      "answer": "E",
+      "resolution": "Como o valor pago (R\\$ 32,00) supera a tarifa fixa de R\\$ 12,00, o tempo pertence ao segundo ramo ($t > 2$): $12 + 4(t - 2) = 32 \\implies 4(t - 2) = 20 \\implies t - 2 = 5 \\implies t = 7\\text{ h}$ (alternativa E; o distrator A marca apenas as $5\\text{ h}$ excedentes)."
+    },
+    {
+      "id": "mat-n1-t06-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Um transdutor térmico industrial foi projetado para operar exclusivamente na faixa de temperaturas $x \\in [-10,\\; 40]$ (em graus Celsius), convertendo cada temperatura $x$ em um sinal elétrico de tensão $V(x) = 0{,}1x + 2$, medido em volts.",
+      "command": "Para esse domínio de operação, o conjunto imagem $\\operatorname{Im}(V)$ das tensões elétricas produzidas pelo transdutor (em volts) é o intervalo:",
+      "options": {
+        "A": "$[1,\\; 6]$",
+        "B": "$[-1,\\; 6]$",
+        "C": "$[2,\\; 6]$",
+        "D": "$[0,\\; 4]$",
+        "E": "$[-10,\\; 40]$"
+      },
+      "answer": "A",
+      "resolution": "Como $V(x) = 0{,}1x + 2$ é estritamente crescente e contínua em $[-10, 40]$, seus valores mínimo e máximo ocorrem nos extremos do domínio: $V(-10) = 0{,}1(-10) + 2 = 1\\text{ V}$ e $V(40) = 0{,}1(40) + 2 = 6\\text{ V}$. Logo, $\\operatorname{Im}(V) = [1, 6]$ (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t06-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Em uma oficina de serigrafia, o custo total $C(x)$ (em reais) para estampar um pedido de $x$ camisetas é dado por $C(x) = 500 + 12x$. Ao negociar um contrato ampliado, um cliente decidiu dobrar a quantidade de camisetas do pedido, passando de $x$ para $2x$ unidades.",
+      "command": "O **acréscimo** de custo total $C(2x) - C(x)$ gerado ao dobrar a quantidade do pedido é expresso por:",
+      "options": {
+        "A": "$500 + 12x$",
+        "B": "$12x$",
+        "C": "$24x$",
+        "D": "$1\\,000 + 24x$",
+        "E": "$500 + 24x$"
+      },
+      "answer": "B",
+      "resolution": "Substituindo $x$ por $2x$ na lei: $C(2x) = 500 + 12(2x) = 500 + 24x$. Subtraindo $C(x) = 500 + 12x$, o custo fixo de R\\$ 500,00 se cancela: $C(2x) - C(x) = (500 + 24x) - (500 + 12x) = 12x$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t06-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Em testes de pista seca, engenheiros automotivos mediram a distância total de parada $d(v)$ (em metros) de um veículo de passeio para três velocidades iniciais $v$ (em $\\text{km/h}$), obtendo exatamente: $d(20) = 8\\text{ m}$, $d(40) = 24\\text{ m}$ e $d(60) = 48\\text{ m}$.",
+      "command": "Qual das funções a seguir ajusta com precisão todos os três registros experimentais obtidos na pista?",
+      "options": {
+        "A": "$d(v) = 0{,}4 v$",
+        "B": "$d(v) = 0{,}8 v - 8$",
+        "C": "$d(v) = 0{,}01 v^2 + 0{,}2 v$",
+        "D": "$d(v) = 0{,}02 v^2$",
+        "E": "$d(v) = 0{,}01 v^2 + 4$"
+      },
+      "answer": "C",
+      "resolution": "Como os acréscimos para passos iguais de $+20\\text{ km/h}$ não são constantes ($+16\\text{ m}$ e depois $+24\\text{ m}$), eliminam-se as leis lineares A e B. Testando a alternativa C nos três pontos: $d(20) = 0{,}01(400) + 4 = 8$; $d(40) = 0{,}01(1\\,600) + 8 = 24$; $d(60) = 0{,}01(3\\,600) + 12 = 48$ — ajuste exato (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t06-l03-c01",
+      "kind": "definicao",
+      "front": "Como funciona o **teste da reta vertical** para saber se um gráfico representa uma função $y = f(x)$?",
+      "back": "Toda reta vertical deve intersectar o gráfico em **no máximo um ponto** (cada $x$ só pode ter uma única saída $y$)."
+    },
+    {
+      "id": "mat-n1-t06-l03-c02",
+      "kind": "definicao",
+      "front": "Como ler visualmente o **domínio** e o **conjunto imagem** de uma função a partir do seu gráfico?",
+      "back": "**Domínio ($D$):** projeção (sombra) do gráfico no eixo horizontal $x$ · **Imagem ($\\operatorname{Im}$):** projeção no eixo vertical $y$."
+    },
+    {
+      "id": "mat-n1-t06-l03-c03",
+      "kind": "pegadinha",
+      "front": "Qual a diferença prática entre calcular $f(5)$ e resolver $f(x) = 5$?",
+      "back": "**$f(5)$:** substitua $x = 5$ para achar a saída $y$ · **$f(x) = 5$:** iguale a fórmula a $5$ e resolva a equação para achar a entrada $x$."
+    },
+    {
+      "id": "mat-n1-t06-l03-c04",
+      "kind": "definicao",
+      "front": "Quais são as duas restrições algébricas clássicas ao determinar o domínio real de uma função?",
+      "back": "1) Denominador $\\neq 0$ · 2) Radicando de raiz de índice par $\\ge 0$."
+    },
+    {
+      "id": "mat-n1-t06-l03-c05",
+      "kind": "pegadinha",
+      "front": "Se $C(x) = 500 + 12x$, quanto vale $C(2x)$? Ele é igual a $2 \\cdot C(x)$?",
+      "back": "$C(2x) = 500 + 24x$ (**não** é igual a $2 \\cdot C(x) = 1\\,000 + 24x$, pois o custo fixo $500$ não dobra)."
+    },
+    {
+      "id": "mat-n1-t06-l03-c06",
+      "kind": "relacao",
+      "front": "Como diferenciar rapidamente em uma tabela de passos iguais em $x$ se o modelo é linear ou quadrático?",
+      "back": "Se as diferenças consecutivas $\\Delta y$ forem **constantes**, é linear; se as diferenças crescerem em ritmo constante, é quadrático."
+    }
+  ]
+}

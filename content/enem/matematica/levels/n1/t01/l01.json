@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t01-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sistema decimal, ordens, arredondamento e estimativa rápida",
+  "subtitle": "Valor posicional, leitura sem erros de milhões e bilhões e contagem de algarismos no ENEM",
+  "estimatedMinutes": 30,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Converter sem ambiguidade números escritos com palavras (mil, milhão, bilhão) para a forma decimal completa.",
+    "Aplicar a decomposição posicional em potências de 10 e a contagem estruturada de algarismos em sequências.",
+    "Usar arredondamento controlado e propriedade distributiva para agilizar contas e descartar alternativas absurdas."
+  ],
+  "theory": {
+    "hook": "Quase toda edição do ENEM traz questões fáceis e altamente valorizadas na TRI em que a única barreira é traduzir manchetes como '1,45 milhão' ou '2,38 bilhões' para algarismos sem errar uma única casa decimal.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Ordens, classes e leitura de milhões e bilhões",
+        "intuition": "No sistema decimal (base 10), deslocar um algarismo uma posição para a esquerda multiplica seu valor por 10. Agrupar as ordens de três em três cria as classes: unidades simples ($10^0$), milhares ($10^3$), milhões ($10^6$) e bilhões ($10^9$).",
+        "formalDefinition": "Quando um texto informa um decimal seguido do nome da classe, a parte inteira ocupa a classe nomeada e as casas após a vírgula preenchem imediatamente as ordens da classe vizinha à direita: $1{,}45\\text{ milhão} = 1{,}45 \\times 1\\,000\\,000 = 1\\,450\\,000$ (e nunca $1\\,000\\,045$).",
+        "figure": {
+          "src": "figures/t01-reta-ordens.svg",
+          "alt": "Diagrama das classes de bilhões, milhões, milhares e unidades e reta numérica destacando 1,45 milhão como 1 450 000 entre 1,4 milhão e 1,5 milhão."
+        }
+      },
+      {
+        "type": "equation",
+        "title": "Decomposição Polinomial na Base 10 e Contagem em Intervalo",
+        "latex": "N = d_k \\cdot 10^k + d_{k-1} \\cdot 10^{k-1} + \\dots + d_1 \\cdot 10^1 + d_0 \\cdot 10^0",
+        "variables": [
+          { "symbol": "d_i", "meaning": "Algarismo da ordem i (inteiro de 0 a 9)", "unitSI": "adimensional" },
+          { "symbol": "10^i", "meaning": "Peso posicional da ordem i (1, 10, 100, 1 000...)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "O valor posicional de um algarismo cresce por fatores de $10$ a cada ordem à esquerda; para contar quantos inteiros existem de $A$ até $B$ (incluindo ambos os extremos), a quantidade exata é $Q = B - A + 1$.",
+        "conditions": "A fórmula $Q = B - A + 1$ exige inteiros consecutivos com ambos os extremos $A$ e $B$ incluídos na contagem."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado exige arredondar um número para determinada ordem ou estimar um produto sem calculadora.",
+        "rule": "Para arredondar na ordem $k$, olhe apenas o algarismo imediatamente à direita: se for $0, 1, 2, 3$ ou $4$, mantenha o algarismo da ordem $k$; se for $5, 6, 7, 8$ ou $9$, some $1$ à ordem $k$ e zere as ordens à direita. Em multiplicações próximas de números redondos, reescreva pela distributiva: $398 \\times 503 = (400 - 2)(500 + 3)$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t01-l01-ex01",
+      "title": "Soma de valores em classes diferentes (bilhões + milhões)",
+      "statement": "Um relatório de infraestrutura aponta investimento de R\\$ 2,38 bilhões em ferrovias e R\\$ 450 milhões em portos. Qual é o investimento total escrito em algarismos e em bilhões de reais?",
+      "extractedData": [
+        "Ferrovias: $\\text{R\\$ } 2{,}38\\text{ bilhões}$ ($\\text{bilhão} = 10^9$)",
+        "Portos: $\\text{R\\$ } 450\\text{ milhões}$ ($\\text{milhão} = 10^6$)"
+      ],
+      "strategy": "Converter ambas as parcelas para a mesma unidade (bilhões ou algarismos plenos) alinhando as classes antes de somar.",
+      "steps": [
+        {
+          "reasoning": "Escrevemos 2,38 bilhões deslocando a vírgula 9 casas para a direita:",
+          "expression": "$2{,}38 \\times 1\\,000\\,000\\,000 = 2\\,380\\,000\\,000$"
+        },
+        {
+          "reasoning": "Escrevemos 450 milhões deslocando 6 casas (o que equivale a 0,45 bilhão):",
+          "expression": "$450 \\times 1\\,000\\,000 = 450\\,000\\,000 = 0{,}45\\text{ bilhão}$"
+        },
+        {
+          "reasoning": "Somamos as duas quantias na mesma representação:",
+          "expression": "$2\\,380\\,000\\,000 + 450\\,000\\,000 = 2\\,830\\,000\\,000 = 2{,}83\\text{ bilhões}$"
+        }
+      ],
+      "sanityCheck": "450 milhões é quase meio bilhão ($0{,}50\\text{ bilhão}$); somado a $2{,}38\\text{ bilhões}$, o resultado deve ficar pouco abaixo de $2{,}88\\text{ bilhões}$. O valor $2{,}83\\text{ bilhões}$ confere.",
+      "conclusion": "O investimento total é de R\\$ 2 830 000 000,00 (ou R\\$ 2,83 bilhões)."
+    },
+    {
+      "id": "mat-n1-t01-l01-ex02",
+      "title": "Contagem de algarismos impressos em etiquetas sequenciais",
+      "statement": "Uma gráfica numerou sequencialmente 180 crachás de identificação para um congresso, de 1 até 180. Quantos algarismos individuais foram impressos ao todo nessa numeração?",
+      "extractedData": [
+        "Sequência inteira consecutiva de $1$ até $180$",
+        "Faixas por quantidade de dígitos: 1 dígito ($1$ a $9$), 2 dígitos ($10$ a $99$) e 3 dígitos ($100$ a $180$)"
+      ],
+      "strategy": "Separar a sequência por quantidade de algarismos e aplicar $Q = B - A + 1$ em cada faixa.",
+      "steps": [
+        {
+          "reasoning": "Contamos os crachás de 1 algarismo (de 1 a 9):",
+          "expression": "$(9 - 1 + 1) \\times 1 = 9 \\times 1 = 9\\text{ algarismos}$"
+        },
+        {
+          "reasoning": "Contamos os crachás de 2 algarismos (de 10 a 99):",
+          "expression": "$(99 - 10 + 1) \\times 2 = 90 \\times 2 = 180\\text{ algarismos}$"
+        },
+        {
+          "reasoning": "Contamos os crachás de 3 algarismos (de 100 a 180):",
+          "expression": "$(180 - 100 + 1) \\times 3 = 81 \\times 3 = 243\\text{ algarismos}$"
+        },
+        {
+          "reasoning": "Somamos os algarismos das três faixas:",
+          "expression": "$9 + 180 + 243 = 432\\text{ algarismos}$"
+        }
+      ],
+      "sanityCheck": "Soma da quantidade de crachás contados nas três faixas: $9 + 90 + 81 = 180$ crachás (nenhum crachá faltou ou foi contado em dobro).",
+      "conclusion": "Foram impressos 432 algarismos ao todo."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t01-l01-tr01",
+      "title": "Colocar as casas decimais na classe das unidades simples",
+      "mistake": "Ler '1,45 milhão' e escrever $1\\,000\\,045$ ou $1\\,045\\,000$ por confundir centésimos de milhão com dezenas.",
+      "fix": "Substitua a palavra 'milhão' por $\\times 1\\,000\\,000$ e ande exatamente 6 casas com a vírgula: $1{,}450000 \\to 1\\,450\\,000$."
+    },
+    {
+      "id": "mat-n1-t01-l01-tr02",
+      "title": "Esquecer o +1 ao contar inteiros de A até B",
+      "mistake": "Calcular que de 100 até 180 existem $180 - 100 = 80$ números, perdendo uma unidade inteira (e errando por 3 algarismos no final).",
+      "fix": "Teste sempre num exemplo minúsculo: de 10 até 11 há 2 números ($11 - 10 + 1 = 2$). Quando ambos os extremos entram, some sempre $+1$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t01-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "Em um boletim estatístico, a produção anual de determinado insumo foi registrada como 3,07 bilhões de toneladas. Escrito integralmente com algarismos no sistema decimal, esse número corresponde a:",
+      "options": {
+        "A": "$3\\,070\\,000\\,000$",
+        "B": "$3\\,000\\,000\\,007$",
+        "C": "$3\\,700\\,000\\,000$",
+        "D": "$307\\,000\\,000$",
+        "E": "$3\\,007\\,000\\,000$"
+      },
+      "answer": "A",
+      "resolution": "Como $1\\text{ bilhão} = 10^9 = 1\\,000\\,000\\,000$, multiplicamos $3{,}07$ por $1\\,000\\,000\\,000$ deslocando a vírgula $9$ ordens para a direita: $3{,}07 \\times 10^9 = 3\\,070\\,000\\,000$ (alternativa A). O algarismo $7$ representa centésimos de bilhão, isto é, dezenas de milhão ($70\\,000\\,000$)."
+    },
+    {
+      "id": "mat-n1-t01-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "Considere o número natural $84\\,592\\,130$. A diferença entre o valor posicional do algarismo $5$ e o valor posicional do algarismo $2$ nesse número é igual a:",
+      "options": {
+        "A": "$3$",
+        "B": "$48\\,000$",
+        "C": "$498\\,000$",
+        "D": "$499\\,800$",
+        "E": "$502\\,000$"
+      },
+      "answer": "C",
+      "resolution": "Em $84\\,592\\,130$, o algarismo $5$ ocupa a ordem das centenas de milhar, valendo $5 \\times 100\\,000 = 500\\,000$, enquanto o algarismo $2$ ocupa a ordem das unidades de milhar, valendo $2 \\times 1\\,000 = 2\\,000$. A diferença pedida é $500\\,000 - 2\\,000 = 498\\,000$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t01-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "Ao arredondar a população estimada de $47\\,849\\,620$ habitantes para a centena de milhar mais próxima, obtém-se:",
+      "options": {
+        "A": "$47\\,800\\,000$",
+        "B": "$47\\,850\\,000$",
+        "C": "$47\\,900\\,000$",
+        "D": "$48\\,000\\,000$",
+        "E": "$47\\,000\\,000$"
+      },
+      "answer": "A",
+      "resolution": "O algarismo das centenas de milhar em $47\\,849\\,620$ é o $8$ ($800\\,000$). Observamos apenas o algarismo imediatamente à direita (dezena de milhar), que é $4$. Como $4 < 5$, mantemos o $8$ e zeramos as ordens seguintes, obtendo $47\\,800\\,000$ (alternativa A). Note que não se arredonda em cascata a partir do $9$."
+    },
+    {
+      "id": "mat-n1-t01-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Aplicando a decomposição distributiva em torno de centenas inteiras, o valor exato do produto $398 \\times 503$ é:",
+      "options": {
+        "A": "$199\\,994$",
+        "B": "$200\\,194$",
+        "C": "$200\\,000$",
+        "D": "$201\\,194$",
+        "E": "$202\\,194$"
+      },
+      "answer": "B",
+      "resolution": "Reescrevemos $398 \\times 503 = (400 - 2)(500 + 3)$. Aplicando a propriedade distributiva: $400 \\times 500 + 400 \\times 3 - 2 \\times 500 - 2 \\times 3 = 200\\,000 + 1\\,200 - 1\\,000 - 6 = 200\\,194$ (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t01-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "context": "Um sistema metropolitano de abastecimento iniciou o período de estiagem com $1{,}64\\text{ bilhão}$ de litros de água armazenados em sua represa principal. Após trinta dias sem chuvas significativas, o balanço operacional apontou uma redução líquida de $280\\text{ milhões}$ de litros nesse volume.",
+      "command": "O volume de água restante na represa ao final desses trinta dias, expresso em litros apenas com algarismos, é igual a:",
+      "options": {
+        "A": "$1\\,360\\,000$",
+        "B": "$1\\,612\\,000\\,000$",
+        "C": "$1\\,360\\,000\\,000$",
+        "D": "$13\\,600\\,000\\,000$",
+        "E": "$1\\,460\\,000\\,000$"
+      },
+      "answer": "C",
+      "resolution": "Convertendo ambos os volumes para algarismos na mesma base: $1{,}64\\text{ bilhão} = 1\\,640\\,000\\,000\\text{ L}$ (ou $1\\,640\\text{ milhões}$) e $280\\text{ milhões} = 280\\,000\\,000\\text{ L}$. Subtraindo: $1\\,640 - 280 = 1\\,360\\text{ milhões de litros} = 1\\,360\\,000\\,000\\text{ L}$ (alternativa C). O distrator B erra ao desalinhar as classes subtraindo $28$ milhões."
+    },
+    {
+      "id": "mat-n1-t01-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "context": "No painel digital de acompanhamento de uma campanha de arrecadação de alimentos, uma barra horizontal possui marcações principais em $2{,}7\\text{ milhões}$ de quilogramas e $2{,}8\\text{ milhões}$ de quilogramas. No encerramento do dia, o indicador parou exatamente no ponto médio entre essas duas marcações.",
+      "command": "A massa total arrecadada registrada pelo indicador, em quilogramas, corresponde a:",
+      "options": {
+        "A": "$2\\,075\\,000$",
+        "B": "$2\\,700\\,005$",
+        "C": "$2\\,705\\,000$",
+        "D": "$2\\,750\\,000$",
+        "E": "$27\\,500\\,000$"
+      },
+      "answer": "D",
+      "resolution": "O ponto médio entre $2{,}7\\text{ milhões}$ e $2{,}8\\text{ milhões}$ é $\\frac{2{,}7 + 2{,}8}{2} = 2{,}75\\text{ milhões}$. Multiplicando por $10^6$: $2{,}75 \\times 1\\,000\\,000 = 2\\,750\\,000\\text{ kg}$ (alternativa D). Os distratores A, B e C reproduzem erros clássicos de posicionamento de zeros nas dezenas de milhar."
+    },
+    {
+      "id": "mat-n1-t01-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "O gestor de compras de um laboratório dispõe de uma verba aprovada de R\\$ 120 000,00 para adquirir três equipamentos cujas cotações finais foram R\\$ 19 850,00, R\\$ 30 120,00 e R\\$ 49 910,00.",
+      "command": "Após a compra dos três equipamentos pelos valores cotados, o saldo remanescente da verba aprovada será de:",
+      "options": {
+        "A": "R\\$ 19 880,00",
+        "B": "R\\$ 20 020,00",
+        "C": "R\\$ 20 220,00",
+        "D": "R\\$ 21 120,00",
+        "E": "R\\$ 20 120,00"
+      },
+      "answer": "E",
+      "resolution": "Usando compensação em torno de dezenas de milhar redondas: os três equipamentos custam $(20\\,000 - 150) + (30\\,000 + 120) + (50\\,000 - 90) = 100\\,000 - 120 = \\text{R\\$ } 99\\,880{,}00$. Subtraindo da verba de R\\$ 120 000,00: $120\\,000 - 99\\,880 = 20\\,000 + 120 = \\text{R\\$ } 20\\,120{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t01-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Na diagramação de um catálogo técnico de peças industriais, todas as páginas foram numeradas sequencialmente a partir da página $1$, sem omissões. O software da gráfica contabilizou exatamente $642$ algarismos utilizados exclusivamente para imprimir os números das páginas.",
+      "command": "Qual é o número total de páginas desse catálogo técnico?",
+      "options": {
+        "A": "$250$",
+        "B": "$249$",
+        "C": "$251$",
+        "D": "$214$",
+        "E": "$342$"
+      },
+      "answer": "A",
+      "resolution": "Da página $1$ à $9$ usam-se $9 \\times 1 = 9$ algarismos. Da página $10$ à $99$ usam-se $(99 - 10 + 1) \\times 2 = 180$ algarismos, acumulando $189$ algarismos até a página $99$. Restam $642 - 189 = 453$ algarismos para páginas de $3$ dígitos, o que corresponde a $453 \\div 3 = 151$ páginas de três algarismos. Portanto, o catálogo possui $99 + 151 = 250$ páginas (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t01-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Ao digitar o protocolo numérico $N = 52\\,873$ em um terminal logístico, um operador permutou acidentalmente apenas o algarismo da ordem das unidades de milhar com o algarismo da ordem das dezenas, registrando um novo número $M$.",
+      "command": "O acréscimo $M - N$ gerado por esse erro de digitação foi igual a:",
+      "options": {
+        "A": "$4\\,500$",
+        "B": "$4\\,950$",
+        "C": "$5\\,000$",
+        "D": "$5\\,050$",
+        "E": "$49\\,500$"
+      },
+      "answer": "B",
+      "resolution": "Em $N = 52\\,873$, a unidade de milhar é $2$ (peso $1\\,000$) e a dezena é $7$ (peso $10$). Trocando ambos, obtém-se $M = 57\\,823$. Pelo valor posicional, as demais ordens se cancelam na subtração: $M - N = (7 - 2)\\times 1\\,000 + (2 - 7)\\times 10 = 5\\,000 - 50 = 4\\,950$ (alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t01-l01-c01",
+      "kind": "definicao",
+      "front": "Quais potências de $10$ definem milhar, milhão e bilhão no sistema decimal?",
+      "back": "**Milhar:** $10^3 = 1\\,000$ · **Milhão:** $10^6 = 1\\,000\\,000$ · **Bilhão:** $10^9 = 1\\,000\\,000\\,000$."
+    },
+    {
+      "id": "mat-n1-t01-l01-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: como escrever '1,45 milhão' inteiramente em algarismos?",
+      "back": "$1\\,450\\,000$ (multiplique $1{,}45 \\times 10^6$ deslocando a vírgula $6$ casas; nunca escreva $1\\,000\\,045$)."
+    },
+    {
+      "id": "mat-n1-t01-l01-c03",
+      "kind": "formula",
+      "front": "Quantos números inteiros consecutivos existem de $A$ até $B$, incluindo ambos os extremos?",
+      "back": "$Q = B - A + 1$ (ex.: de $100$ até $180$ há $180 - 100 + 1 = 81$ números)."
+    },
+    {
+      "id": "mat-n1-t01-l01-c04",
+      "kind": "definicao",
+      "front": "Qual a regra exata para arredondar um número natural ou decimal em determinada ordem?",
+      "back": "Olhe **apenas** o algarismo imediatamente à direita: se $< 5$, mantenha; se $\\ge 5$, some $1$ à ordem escolhida (sem arredondar em cascata)."
+    },
+    {
+      "id": "mat-n1-t01-l01-c05",
+      "kind": "relacao",
+      "front": "Valor absoluto vs. valor posicional de um algarismo em um número decimal?",
+      "back": "**Absoluto:** o próprio símbolo ($0$ a $9$). **Posicional:** o algarismo multiplicado pela potência $10^i$ da ordem que ocupa."
+    },
+    {
+      "id": "mat-n1-t01-l01-c06",
+      "kind": "formula",
+      "front": "Quantos números naturais de $1$ dígito, de $2$ dígitos e de $3$ dígitos existem?",
+      "back": "**1 dígito ($1$ a $9$):** $9$ números · **2 dígitos ($10$ a $99$):** $90$ números · **3 dígitos ($100$ a $999$):** $900$ números."
+    }
+  ]
+}

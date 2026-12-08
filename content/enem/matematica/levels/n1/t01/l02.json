@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t01-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Inteiros, hierarquia de operações e divisão euclidiana",
+  "subtitle": "Jogo de sinais sem armadilhas, módulo, fusos horários e problemas de ciclos pelo resto",
+  "estimatedMinutes": 30,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Operar números inteiros respeitando a precedência estrita entre potências, multiplicações/divisões e somas.",
+    "Modelar variações térmicas, saldos financeiros, módulo e diferenças de fuso horário na reta inteira.",
+    "Resolver problemas clássicos de ciclos periódicos do ENEM usando quociente e resto da divisão euclidiana."
+  ],
+  "prerequisites": ["mat-n1-t01-l01"],
+  "theory": {
+    "hook": "Qual dia da semana cairá daqui a 100 dias? Quantas peças faltam para fechar a última caixa de um lote industrial? No ENEM, problemas aparentemente longos de repetição resolvem-se em 20 segundos pelo resto da divisão inteira.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Reta inteira, módulo e precedência operatória",
+        "intuition": "Números negativos orientam sentidos opostos a um referencial zero (abaixo de $0\\,^\\circ\\text{C}$, saldo devedor, fusos a oeste de UTC). Já o módulo $|x|$ mede a distância geométrica até a origem, sendo sempre não negativo.",
+        "formalDefinition": "Em expressões numéricas, a ordem obrigatória é: (1) parênteses/colchetes internos; (2) potências e raízes — atenção: $-a^2 = -(a^2) \\neq (-a)^2$; (3) multiplicações e divisões **na ordem em que aparecem da esquerda para a direita**; (4) adições e subtrações. Para dois estados $x_{\\text{inicial}}$ e $x_{\\text{final}}$, a variação é $\\Delta x = x_{\\text{final}} - x_{\\text{inicial}}$ e a distância é $|x_{\\text{final}} - x_{\\text{inicial}}|$."
+      },
+      {
+        "type": "equation",
+        "title": "Teorema da Divisão Euclidiana",
+        "latex": "D = d \\cdot q + r, \\quad \\text{com } 0 \\le r < d",
+        "variables": [
+          { "symbol": "D", "meaning": "Dividendo (total de elementos ou posição buscada)", "unitSI": "unidades" },
+          { "symbol": "d", "meaning": "Divisor inteiro positivo (tamanho do ciclo ou pacote)", "unitSI": "unidades/ciclo" },
+          { "symbol": "q", "meaning": "Quociente inteiro (quantidade de ciclos completos)", "unitSI": "ciclos" },
+          { "symbol": "r", "meaning": "Resto inteiro (posição dentro do ciclo em aberto; máximo d - 1)", "unitSI": "unidades" }
+        ],
+        "proportionality": "A cada aumento de $d$ unidades em $D$, o quociente $q$ sobe $1$ unidade e o resto $r$ repete periodicamente a sequência $0, 1, 2, \\dots, d - 1$.",
+        "conditions": "O resto $r$ nunca pode ser negativo nem igual ou maior que o divisor positivo $d$; o maior resto possível é sempre $r_{\\max} = d - 1$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado descreve uma sequência que se repete a cada d elementos (turnos, semáforos, dias da semana, painéis) e pergunta qual elemento ocupa a posição N (começando na posição 1).",
+        "rule": "Divida $N$ pelo tamanho $d$ do ciclo e olhe exclusivamente para o **resto** $r$: se $r \\neq 0$, a resposta é o $r$-ésimo item do ciclo; se a divisão for exata ($r = 0$), a resposta é o **último** ($d$-ésimo) item do ciclo."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t01-l02-ex01",
+      "title": "Hierarquia operatória e diferença entre -a² e (-a)²",
+      "statement": "Calcule o valor exato da expressão numérica $E = -4^2 + (-3)^2 \\cdot 2 - [15 - 3 \\cdot (-2)^3 \\div 4]$.",
+      "extractedData": [
+        "Potência sem parênteses no sinal: $-4^2 = -(4^2) = -16$",
+        "Potências com base negativa entre parênteses: $(-3)^2 = +9$ e $(-2)^3 = -8$"
+      ],
+      "strategy": "Resolver primeiro as potências respeitando o escopo dos parênteses, depois o produto/divisão dentro dos colchetes da esquerda para a direita.",
+      "steps": [
+        {
+          "reasoning": "Calculamos cada potência separadamente:",
+          "expression": "$-4^2 = -16, \\quad (-3)^2 = 9, \\quad (-2)^3 = -8$"
+        },
+        {
+          "reasoning": "Avaliamos o interior dos colchetes executando multiplicação e divisão da esquerda para a direita:",
+          "expression": "$15 - 3 \\cdot (-8) \\div 4 = 15 - (-24) \\div 4 = 15 - (-6) = 21$"
+        },
+        {
+          "reasoning": "Substituímos na expressão principal e finalizamos:",
+          "expression": "$E = -16 + 9 \\cdot 2 - 21 = -16 + 18 - 21 = -19$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos trocado $-4^2$ por $+16$, obteríamos $+13$ (erro de $32$ unidades). Como o sinal negativo está fora da potência em $-4^2$, $-19$ está correto.",
+      "conclusion": "O valor da expressão é -19."
+    },
+    {
+      "id": "mat-n1-t01-l02-ex02",
+      "title": "Posição em ciclo repetitivo pela divisão euclidiana",
+      "statement": "Um painel rodoviário exibe continuamente cinco avisos na ordem fixa A1, A2, A3, A4, A5, trocando de aviso a cada minuto. Sabendo que a 1ª exibição foi A1, qual aviso aparecerá na 238ª exibição?",
+      "extractedData": [
+        "Ciclo ordenado de tamanho $d = 5$: $(\\text{A1}, \\text{A2}, \\text{A3}, \\text{A4}, \\text{A5})$",
+        "Posição desejada: $D = 238$"
+      ],
+      "strategy": "Dividir $238$ por $5$ para descartar os ciclos completos e localizar a posição pelo resto $r$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos a divisão euclidiana de 238 por 5:",
+          "expression": "$238 = 5 \\times 47 + 3 \\implies q = 47\\text{ ciclos completos e resto } r = 3$"
+        },
+        {
+          "reasoning": "Mapeamos o resto r = 3 na sequência iniciada na posição 1:",
+          "expression": "$r = 1 \\to \\text{A1}, \\quad r = 2 \\to \\text{A2}, \\quad r = 3 \\to \\text{A3}$"
+        }
+      ],
+      "sanityCheck": "A $235^{\\text{a}}$ exibição ($5 \\times 47$, resto $0$) encerra o $47^\\circ$ ciclo em A5; logo $236 \\to \\text{A1}$, $237 \\to \\text{A2}$ e $238 \\to \\text{A3}$.",
+      "conclusion": "Na 238ª exibição estará ativo o aviso A3."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t01-l02-tr01",
+      "title": "Confundir -3² com (-3)²",
+      "mistake": "Calcular $-3^2 = +9$ aplicando 'menos com menos dá mais' quando o sinal negativo não está elevado ao quadrado.",
+      "fix": "O expoente só atinge o sinal se houver parênteses: $(-3)^2 = (-3)\\cdot(-3) = +9$, mas $-3^2 = -(3 \\cdot 3) = -9$."
+    },
+    {
+      "id": "mat-n1-t01-l02-tr02",
+      "title": "Tratar resto 0 como 'posição inexistente' ou '1º elemento' do ciclo",
+      "mistake": "Ao buscar o 60º termo de um ciclo de 5 itens ($60 \\div 5 = 12$, resto $0$), marcar o 1º item do ciclo.",
+      "fix": "Se a contagem começou em 1, múltiplos exatos de $d$ (resto $0$) fecham o ciclo exatamente no **último** ($d$-ésimo) elemento."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t01-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O resultado correto da expressão numérica $-5^2 - (-5)^2 + (-2)^3$ é:",
+      "options": {
+        "A": "$-8$",
+        "B": "$-58$",
+        "C": "$+8$",
+        "D": "$-42$",
+        "E": "$+42$"
+      },
+      "answer": "B",
+      "resolution": "Resolvendo cada potência com atenção aos parênteses: $-5^2 = -25$; $(-5)^2 = +25$ (precedido do sinal de subtração fica $-25$); e $(-2)^3 = -8$. Somando as parcelas: $-25 - 25 - 8 = -58$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t01-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H1",
+      "command": "Uma câmara criogênica operava a $-18\\,^\\circ\\text{C}$. Para um procedimento técnico, sua temperatura foi elevada em $25\\,^\\circ\\text{C}$ e, concluído o ajuste, reduzida em $14\\,^\\circ\\text{C}$. A temperatura final da câmara passou a ser:",
+      "options": {
+        "A": "$-29\\,^\\circ\\text{C}$",
+        "B": "$+7\\,^\\circ\\text{C}$",
+        "C": "$+21\\,^\\circ\\text{C}$",
+        "D": "$-7\\,^\\circ\\text{C}$",
+        "E": "$-11\\,^\\circ\\text{C}$"
+      },
+      "answer": "D",
+      "resolution": "Partindo de $-18\\,^\\circ\\text{C}$, somamos a elevação e subtraímos o resfriamento: $T_f = -18 + 25 - 14 = 7 - 14 = -7\\,^\\circ\\text{C}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t01-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Na divisão euclidiana de um número natural $N$ por $14$, obtêm-se quociente igual a $23$ e o maior resto inteiro possível. O valor de $N$ é:",
+      "options": {
+        "A": "$322$",
+        "B": "$336$",
+        "C": "$335$",
+        "D": "$323$",
+        "E": "$349$"
+      },
+      "answer": "C",
+      "resolution": "Na divisão por $d = 14$, a condição $0 \\le r < 14$ garante que o maior resto inteiro possível é $r = 13$. Aplicando $N = d \\cdot q + r$: $N = 14 \\times 23 + 13 = 322 + 13 = 335$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t01-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Respeitando a hierarquia das operações aritméticas, o valor de $40 - 12 \\div 3 \\cdot 2 + (-3)^2$ é igual a:",
+      "options": {
+        "A": "$47$",
+        "B": "$23$",
+        "C": "$31$",
+        "D": "$41$",
+        "E": "$29$"
+      },
+      "answer": "D",
+      "resolution": "Multiplicação e divisão têm mesma precedência e devem ser executadas da esquerda para a direita: $12 \\div 3 \\cdot 2 = 4 \\cdot 2 = 8$ (e não $12 \\div 6 = 2$, que geraria o distrator A). Como $(-3)^2 = +9$, temos $40 - 8 + 9 = 41$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t01-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um microempreendedor iniciou a semana com saldo negativo de $-\\text{R\\$ } 340{,}00$ na conta operacional da oficina. Ao longo dos cinco dias úteis, recebeu dois pagamentos idênticos de R\\$ 280,00 cada e teve três boletos de fornecedores, de R\\$ 150,00 cada, debitados automaticamente.",
+      "command": "Sem incidência de encargos adicionais, o saldo da conta ao final desses lançamentos ficou em:",
+      "options": {
+        "A": "$+\\text{R\\$ } 230{,}00$",
+        "B": "$-\\text{R\\$ } 100{,}00$",
+        "C": "$+\\text{R\\$ } 450{,}00$",
+        "D": "$-\\text{R\\$ } 350{,}00$",
+        "E": "$-\\text{R\\$ } 230{,}00$"
+      },
+      "answer": "E",
+      "resolution": "Equacionando as entradas como positivas e as saídas como negativas a partir do saldo inicial: $S = -340 + 2 \\times 280 - 3 \\times 150 = -340 + 560 - 450 = 220 - 450 = -\\text{R\\$ } 230{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t01-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma delegação científica embarca em São Paulo (fuso horário $\\text{UTC}-3$) às $19\\text{ h}$ de uma quinta-feira, no horário local, com destino a Tóquio (fuso horário $\\text{UTC}+9$). O tempo total de viagem entre a decolagem e o pouso, incluindo uma conexão técnica, é de $22\\text{ horas}$.",
+      "command": "Em qual dia da semana e horário local de Tóquio a aeronave pousará?",
+      "options": {
+        "A": "Sábado, às 5 h.",
+        "B": "Sexta-feira, às 17 h.",
+        "C": "Sexta-feira, às 5 h.",
+        "D": "Sábado, às 17 h.",
+        "E": "Domingo, às 5 h."
+      },
+      "answer": "A",
+      "resolution": "A diferença de fuso de São Paulo ($-3$) para Tóquio ($+9$) é $+9 - (-3) = +12\\text{ horas}$. Assim, no instante da decolagem ($19\\text{ h}$ de quinta em SP), já são $19 + 12 = 31\\text{ h} \\equiv 7\\text{ h}$ da manhã de sexta-feira em Tóquio. Somando as $22\\text{ horas}$ de viagem: $7 + 22 = 29\\text{ h}$, o que corresponde às $5\\text{ h}$ da manhã do dia seguinte, sábado (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t01-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Uma linha automatizada embala ampolas farmacêuticas em caixas rígidas com capacidade exata para $24$ unidades cada. Ao término da produção de um lote de $1\\,000$ ampolas, todas as caixas completas são lacradas e a última caixa, parcialmente preenchida, aguarda unidades do lote seguinte para ser completada.",
+      "command": "Quantas ampolas do lote seguinte serão necessárias para completar exatamente essa última caixa?",
+      "options": {
+        "A": "$16$",
+        "B": "$8$",
+        "C": "$41$",
+        "D": "$4$",
+        "E": "$12$"
+      },
+      "answer": "B",
+      "resolution": "Dividindo $1\\,000$ por $24$: como $24 \\times 41 = 984$, temos $1\\,000 = 24 \\times 41 + 16$. Logo, formam-se $41$ caixas completas e sobram $r = 16$ ampolas na caixa parcial (distrator A). Para fechar a capacidade de $24$ unidades dessa caixa, faltam $24 - 16 = 8$ ampolas (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t01-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Um operador de subestação elétrica cumpre regime contínuo de $4$ dias consecutivos de trabalho seguidos por $2$ dias consecutivos de folga, reiniciando o ciclo imediatamente após o segundo dia de descanso. Considere que o Dia 1 de sua escala ocorreu em uma segunda-feira, sendo seu primeiro dia de trabalho.",
+      "command": "Mantida rigorosamente essa escala, no Dia 100 contado a partir desse início o operador estará em:",
+      "options": {
+        "A": "folga, em uma segunda-feira.",
+        "B": "trabalho, em uma quarta-feira.",
+        "C": "trabalho, em uma terça-feira.",
+        "D": "folga, em uma terça-feira.",
+        "E": "trabalho, em uma segunda-feira."
+      },
+      "answer": "C",
+      "resolution": "Temos dois ciclos independentes iniciados no Dia 1: (1) Escala de $6$ dias (T, T, T, T, F, F): $100 = 6 \\times 16 + 4 \\implies$ resto $4$, que cai no $4^\\circ$ dia do ciclo (dia de trabalho). (2) Semana de $7$ dias (resto $1 =$ segunda, resto $2 =$ terça...): $100 = 7 \\times 14 + 2 \\implies$ resto $2$, que corresponde a terça-feira. Portanto, estará em trabalho, em uma terça-feira (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t01-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um algoritmo de calibração de sensores térmicos, duas leituras inteiras $a$ e $b$ (em graus Celsius) são comparadas pelo índice $D = |a - b| - |a + b|$, em que $|x|$ indica o valor absoluto de $x$. Em determinado ensaio, registraram-se $a = -12$ e $b = 5$.",
+      "command": "O valor numérico do índice $D$ obtido nesse ensaio é:",
+      "options": {
+        "A": "$-10$",
+        "B": "$24$",
+        "C": "$0$",
+        "D": "$10$",
+        "E": "$-24$"
+      },
+      "answer": "D",
+      "resolution": "Substituindo $a = -12$ e $b = 5$: primeiro calculamos $|a - b| = |-12 - 5| = |-17| = 17$ (distância entre $-12$ e $5$ na reta). Em seguida, $|a + b| = |-12 + 5| = |-7| = 7$. Logo, $D = 17 - 7 = 10$ (alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t01-l02-c01",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual a diferença entre $-a^2$ e $(-a)^2$ (ex.: $-4^2$ vs. $(-4)^2$)?",
+      "back": "$-4^2 = -(4 \\cdot 4) = -16$ (expoente atinge só o $4$); $(-4)^2 = (-4)\\cdot(-4) = +16$ (parênteses incluem o sinal)."
+    },
+    {
+      "id": "mat-n1-t01-l02-c02",
+      "kind": "formula",
+      "front": "Qual a equação e a condição de validade da Divisão Euclidiana de $D$ por $d > 0$?",
+      "back": "$D = d \\cdot q + r$, com $0 \\le r < d$ (o maior resto inteiro possível é sempre $r_{\\max} = d - 1$)."
+    },
+    {
+      "id": "mat-n1-t01-l02-c03",
+      "kind": "definicao",
+      "front": "Como achar o elemento na posição $N$ de um ciclo repetitivo de tamanho $d$ (iniciado em $1$)?",
+      "back": "Divida $N$ por $d$ e olhe o **resto $r$**: se $r > 0$, é o $r$-ésimo item; se $r = 0$, é o **último** ($d$-ésimo) item do ciclo."
+    },
+    {
+      "id": "mat-n1-t01-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em $12 \\div 3 \\cdot 2$, qual operação deve ser feita primeiro?",
+      "back": "A que vier **primeiro da esquerda para a direita**: $(12 \\div 3) \\cdot 2 = 4 \\cdot 2 = 8$ (divisão e multiplicação têm mesma prioridade)."
+    },
+    {
+      "id": "mat-n1-t01-l02-c05",
+      "kind": "formula",
+      "front": "Como calcular a diferença de horário entre dois fusos $\\text{UTC}_A$ e $\\text{UTC}_B$?",
+      "back": "$\\Delta t = \\text{UTC}_{\\text{destino}} - \\text{UTC}_{\\text{origem}}$ (ex.: de $\\text{UTC}-3$ para $\\text{UTC}+9 \\implies +9 - (-3) = +12\\text{ h}$)."
+    },
+    {
+      "id": "mat-n1-t01-l02-c06",
+      "kind": "relacao",
+      "front": "Se sobram $r$ peças na última caixa de capacidade $d$, quantas peças faltam para completá-la?",
+      "back": "Faltam $d - r$ peças (não confunda o resto $r$ que sobrou com o complemento $d - r$ pedido no comando)."
+    }
+  ]
+}

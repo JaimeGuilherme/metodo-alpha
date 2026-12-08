@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t08-l02",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Média aritmética simples e média aritmética ponderada",
+  "subtitle": "Ponte soma total = n · média, ponderação por pesos e frequências, combinação de grupos e metas inversas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Usar a relação inversa $\\sum x_i = n \\cdot \\bar{x}$ para resolver entrada, saída e substituição de elementos em um grupo.",
+    "Calcular médias ponderadas com pesos ou tabelas de frequência dividindo obrigatoriamente pela soma dos pesos ($\\sum p_i$).",
+    "Resolver problemas de nota mínima na última avaliação, preço médio por lote e média combinada de subgrupos distintos."
+  ],
+  "prerequisites": ["mat-n1-t08-l01"],
+  "theory": {
+    "hook": "Se um setor com $30$ pessoas tem idade média de $28$ anos e outro setor com $20$ pessoas tem idade média de $38$ anos, a média geral dos $50$ profissionais é $33$ anos? **Não — é $32$ anos!** Fazer a 'média das médias' quando os grupos têm tamanhos diferentes é uma das armadilhas clássicas do ENEM.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Média Aritmética Simples, Soma Total e Média Ponderada",
+        "latex": "\\bar{x} = \\frac{x_1 + x_2 + \\cdots + x_n}{n} \\iff \\sum x_i = n \\cdot \\bar{x}, \\qquad \\bar{x}_p = \\frac{\\sum (p_i \\cdot x_i)}{\\sum p_i}",
+        "variables": [
+          { "symbol": "\\bar{x}", "meaning": "Média aritmética simples (equilibra todos os desvios: soma dos desvios em torno da média é zero)", "unitSI": "unidade de x" },
+          { "symbol": "n", "meaning": "Quantidade total de observações na amostra", "unitSI": "adimensional" },
+          { "symbol": "p_i", "meaning": "Peso ou frequência absoluta associada ao valor x_i (o denominador é sempre a soma total dos pesos)", "unitSI": "adimensional ou unidade de peso" }
+        ],
+        "proportionality": "A média é sensível a valores extremos (*outliers*): um único salário muito alto puxa a média do grupo inteiro para cima. Ao somar uma constante $k$ a todos os elementos, a média soma $k$; ao multiplicar todos por $c$, a média multiplica por $c$.",
+        "conditions": "Na combinação de dois grupos de tamanhos $n_1$ e $n_2$ com médias $\\bar{x}_1$ e $\\bar{x}_2$, a média global é ponderada pelos tamanhos: $\\bar{x}_{\\text{geral}} = \\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2}$."
+      },
+      {
+        "type": "mechanism",
+        "title": "Método da Soma Total para Entrada, Saída e Meta Futura",
+        "steps": [
+          "Converta imediatamente toda média dada em **soma acumulada** usando $S = n \\cdot \\bar{x}$.",
+          "Atualize a soma $S$ diretamente: some quem entra, subtraia quem sai ou subtraia a soma atual da soma-meta ($S_{\\text{meta}} = n_{\\text{final}} \\cdot \\bar{x}_{\\text{meta}}$).",
+          "Divida a nova soma pela nova quantidade de elementos (ou leia diretamente o valor que faltava para fechar a meta)."
+        ],
+        "summary": "Transformar médias em somas totais reduz qualquer problema de entrada/saída ou meta final a uma única subtração."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Calcular a média a partir de uma tabela que lista cada valor $x_i$ e a quantidade $f_i$ de vezes em que ele ocorreu.",
+        "rule": "Multiplique cada valor pela sua frequência ($f_i \\cdot x_i$), some tudo e divida pela **soma total das frequências ($\\sum f_i$)** — jamais divida pela quantidade de linhas da tabela!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t08-l02-ex01",
+      "title": "Combinação de médias de dois grupos de tamanhos diferentes",
+      "statement": "Em um campeonato de remo, a equipe A (12 atletas) registrou massa média de 75 kg, enquanto a equipe B (8 atletas) registrou massa média de 85 kg. Qual é a massa média considerando os 20 atletas das duas equipes reunidos?",
+      "extractedData": [
+        "Equipe A: $n_1 = 12$, $\\bar{x}_1 = 75\\text{ kg}$ · Equipe B: $n_2 = 8$, $\\bar{x}_2 = 85\\text{ kg}$",
+        "Total de atletas: $n_1 + n_2 = 20$"
+      ],
+      "strategy": "Converter cada média em massa total do grupo ($S = n \\cdot \\bar{x}$), somar as massas e dividir pelos $20$ atletas.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a massa acumulada de cada equipe:",
+          "expression": "$S_A = 12 \\times 75 = 900\\text{ kg} \\quad \\text{e} \\quad S_B = 8 \\times 85 = 680\\text{ kg}$"
+        },
+        {
+          "reasoning": "Dividimos a massa total acumulada pelo total de atletas:",
+          "expression": "$\\bar{x}_{\\text{geral}} = \\frac{900 + 680}{12 + 8} = \\frac{1\\,580}{20} = 79\\text{ kg}$"
+        }
+      ],
+      "sanityCheck": "Como a equipe A é maior ($12 > 8$), a média global ($79\\text{ kg}$) fica puxada para mais perto de $75\\text{ kg}$ do que da média simples $(75 + 85)/2 = 80\\text{ kg}$.",
+      "conclusion": "A massa média dos 20 atletas reunidos é de 79 kg."
+    },
+    {
+      "id": "mat-n1-t08-l02-ex02",
+      "title": "Meta acumulada na última medição do período",
+      "statement": "Nos quatro primeiros meses do ano, o consumo médio mensal de água de um condomínio foi de 320 m³. Para que o consumo médio dos cinco primeiros meses caia para exatamente 300 m³, qual deve ser o consumo exato no quinto mês?",
+      "extractedData": [
+        "Acumulado em $4$ meses: média $320\\text{ m}^3 \\implies S_4 = 4 \\times 320$",
+        "Meta em $5$ meses: média $300\\text{ m}^3 \\implies S_5 = 5 \\times 300$"
+      ],
+      "strategy": "Subtrair o consumo já acumulado nos $4$ meses ($S_4$) do teto total permitido nos $5$ meses ($S_5$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos o volume já gasto e o volume-meta total:",
+          "expression": "$S_4 = 4 \\times 320 = 1\\,280\\text{ m}^3 \\quad \\text{e} \\quad S_5 = 5 \\times 300 = 1\\,500\\text{ m}^3$"
+        },
+        {
+          "reasoning": "O consumo do 5º mês é a diferença $S_5 - S_4$:",
+          "expression": "$x_5 = 1\\,500 - 1\\,280 = 220\\text{ m}^3$"
+        }
+      ],
+      "sanityCheck": "Verificando: $(1\\,280 + 220) / 5 = 1\\,500 / 5 = 300\\text{ m}^3$. Exato!",
+      "conclusion": "O condomínio deverá consumir exatamente 220 m³ no quinto mês."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t08-l02-tr01",
+      "title": "Fazer a média simples das médias de dois grupos de tamanhos diferentes",
+      "mistake": "Juntar $30$ pessoas com média $28$ e $20$ pessoas com média $38$ respondendo $(28 + 38)/2 = 33$ em vez de ponderar por $30$ e $20$ ($32$).",
+      "fix": "A 'média das médias' só funciona quando os subgrupos possuem **exatamente a mesma quantidade** de elementos ($n_1 = n_2$). Caso contrário, pondere sempre por $n_1$ e $n_2$."
+    },
+    {
+      "id": "mat-n1-t08-l02-tr02",
+      "title": "Dividir a soma ponderada pelo número de linhas da tabela em vez da soma dos pesos",
+      "mistake": "Com notas de pesos $2, 3$ e $5$ (soma $= 10$), dividir $2(6) + 3(8) + 5(9) = 81$ por $3$ (o número de notas) em vez de dividir por $10$.",
+      "fix": "Na média ponderada, cada peso $p_i$ equivale a repetir a nota $p_i$ vezes; portanto, o denominador é obrigatoriamente a **soma de todos os pesos** ($\\sum p_i$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t08-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "A massa média de $6$ atletas de uma seleção de basquete é igual a $74\\text{ kg}$. Com a convocação de um 7º atleta cuja massa é $88\\text{ kg}$, a nova massa média dos $7$ atletas passa a ser:",
+      "options": {
+        "A": "$81\\text{ kg}$",
+        "B": "$75\\text{ kg}$",
+        "C": "$78\\text{ kg}$",
+        "D": "$76\\text{ kg}$",
+        "E": "$80\\text{ kg}$"
+      },
+      "answer": "D",
+      "resolution": "A soma inicial das $6$ massas é $6 \\times 74 = 444\\text{ kg}$. Somando o 7º atleta: $444 + 88 = 532\\text{ kg}$. Dividindo pelos $7$ atletas: $\\frac{532}{7} = 76\\text{ kg}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t08-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Em um processo de certificação, um candidato obteve nota $6{,}0$ na prova de peso $2$, nota $8{,}0$ na prova de peso $3$ e nota $9{,}0$ na prova de peso $5$. Sua média aritmética ponderada final foi:",
+      "options": {
+        "A": "$7{,}67$",
+        "B": "$7{,}80$",
+        "C": "$8{,}30$",
+        "D": "$8{,}10$",
+        "E": "$8{,}50$"
+      },
+      "answer": "D",
+      "resolution": "Ponderando pelas respectivas importâncias e dividindo pela soma dos pesos ($2 + 3 + 5 = 10$): $\\bar{x}_p = \\frac{2(6{,}0) + 3(8{,}0) + 5(9{,}0)}{10} = \\frac{12 + 24 + 45}{10} = \\frac{81}{10} = 8{,}10$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t08-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Um setor técnico de $5$ analistas apresenta salário médio de R\\$ 4 200,00. Quando o analista mais experiente, que recebia R\\$ 5 800,00, transfere-se para outra unidade, o salário médio dos $4$ analistas remanescentes passa a ser:",
+      "options": {
+        "A": "R\\$ 3 600,00",
+        "B": "R\\$ 3 950,00",
+        "C": "R\\$ 4 000,00",
+        "D": "R\\$ 3 750,00",
+        "E": "R\\$ 3 800,00"
+      },
+      "answer": "E",
+      "resolution": "A folha salarial total inicial dos $5$ analistas era $5 \\times 4\\,200 = \\text{R\\$ } 21\\,000{,}00$. Retirando R\\$ 5 800,00, restam $21\\,000 - 5\\,800 = \\text{R\\$ } 15\\,200{,}00$ divididos entre $4$ analistas: $\\frac{15\\,200}{4} = \\text{R\\$ } 3\\,800{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t08-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "command": "No controle anual de manutenção de uma frota de $20$ utilitários, constatou-se que $8$ veículos passaram por $1$ revisão, $7$ veículos passaram por $2$ revisões e $5$ veículos passaram por $3$ revisões. O número médio de revisões por veículo dessa frota foi:",
+      "options": {
+        "A": "$1{,}85$",
+        "B": "$2{,}00$",
+        "C": "$1{,}75$",
+        "D": "$1{,}90$",
+        "E": "$2{,}15$"
+      },
+      "answer": "A",
+      "resolution": "Somando o total de revisões efetuadas e dividindo pelos $20$ veículos ($8 + 7 + 5 = 20$): $\\bar{x} = \\frac{8(1) + 7(2) + 5(3)}{20} = \\frac{8 + 14 + 15}{20} = \\frac{37}{20} = 1{,}85$ revisão por veículo (alternativa A; o distrator B faz média simples de $1, 2$ e $3$)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t08-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Um edital de seleção para analista de dados estabelece média ponderada com pesos $4$ para Exatas, $3$ para Redação Técnica e $3$ para Legislação. Um candidato já obteve nota $7{,}5$ em Exatas e nota $8{,}0$ em Redação Técnica, restando apenas a prova de Legislação.",
+      "command": "Para encerrar o processo com média ponderada final exatamente igual a $8{,}1$, qual nota esse candidato precisa tirar em Legislação?",
+      "options": {
+        "A": "$8{,}5$",
+        "B": "$9{,}0$",
+        "C": "$8{,}8$",
+        "D": "$9{,}2$",
+        "E": "$8{,}2$"
+      },
+      "answer": "B",
+      "resolution": "Com soma dos pesos $4 + 3 + 3 = 10$, montamos $\\frac{4(7{,}5) + 3(8{,}0) + 3x}{10} = 8{,}1 \\implies 30 + 24 + 3x = 81 \\implies 3x = 27 \\implies x = 9{,}0$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t08-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Uma cafeteria especializada adquiriu dois lotes de grãos de café para produzir seu blend da casa: $12\\text{ kg}$ do lote Arábica Clássico a R\\$ 36,00 o quilograma e $8\\text{ kg}$ do lote Especial a R\\$ 51,00 o quilograma, misturando-os integralmente sem perdas.",
+      "command": "Qual foi o custo médio por quilograma do blend obtido?",
+      "options": {
+        "A": "R\\$ 43,50",
+        "B": "R\\$ 40,00",
+        "C": "R\\$ 42,00",
+        "D": "R\\$ 44,50",
+        "E": "R\\$ 41,20"
+      },
+      "answer": "C",
+      "resolution": "O desembolso total foi $12 \\times 36 + 8 \\times 51 = 432 + 408 = \\text{R\\$ } 840{,}00$ para uma massa total de $12 + 8 = 20\\text{ kg}$. Logo, o preço médio ponderado é $\\frac{840}{20} = \\text{R\\$ } 42{,}00/\\text{kg}$ (alternativa C; o distrator A faz a média simples de $36$ e $51$)."
+    },
+    {
+      "id": "mat-n1-t08-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "context": "No levantamento demográfico interno de uma fábrica, o turno da manhã conta com $30$ operadores cuja idade média é de $28$ anos, enquanto o turno da tarde conta com $20$ operadores cuja idade média é de $38$ anos.",
+      "command": "Considerando conjuntamente os $50$ operadores dos dois turnos, a idade média global na fábrica é de:",
+      "options": {
+        "A": "$33{,}0$ anos.",
+        "B": "$31{,}5$ anos.",
+        "C": "$34{,}0$ anos.",
+        "D": "$32{,}0$ anos.",
+        "E": "$30{,}5$ anos."
+      },
+      "answer": "D",
+      "resolution": "Somando as idades dos dois grupos e dividindo pelo total de $50$ operadores: $\\bar{x} = \\frac{30 \\times 28 + 20 \\times 38}{30 + 20} = \\frac{840 + 760}{50} = \\frac{1\\,600}{50} = 32{,}0$ anos (alternativa D; o distrator A calcula indevidamente a média simples $(28 + 38)/2$)."
+    },
+    {
+      "id": "mat-n1-t08-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "A bonificação semestral de uma representante comercial exige faturamento médio mensal mínimo de R\\$ 50 000,00 ao longo dos $6$ meses do semestre. Ao final do quinto mês, seu faturamento médio mensal acumulado nos cinco primeiros meses era de R\\$ 46 400,00.",
+      "command": "Qual deve ser o faturamento mínimo dessa representante no sexto mês para que ela alcance exatamente a meta semestral?",
+      "options": {
+        "A": "R\\$ 53 600,00",
+        "B": "R\\$ 60 000,00",
+        "C": "R\\$ 64 400,00",
+        "D": "R\\$ 72 000,00",
+        "E": "R\\$ 68 000,00"
+      },
+      "answer": "E",
+      "resolution": "A meta acumulada dos $6$ meses é $6 \\times 50\\,000 = \\text{R\\$ } 300\\,000{,}00$. Nos $5$ primeiros meses já foram acumulados $5 \\times 46\\,400 = \\text{R\\$ } 232\\,000{,}00$. Faltam no 6º mês $300\\,000 - 232\\,000 = \\text{R\\$ } 68\\,000{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n1-t08-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "No controle de qualidade de um lote composto por $10$ peças usinadas, a massa média inicial medida foi de $124{,}0\\text{ g}$. Duas peças fora de especificação — de massas $130\\text{ g}$ e $134\\text{ g}$ — foram descartadas e substituídas por duas peças novas idênticas, cada uma com massa $m$, fazendo com que a nova massa média do lote de $10$ peças passasse a ser exatamente $121{,}6\\text{ g}$.",
+      "command": "Qual é a massa $m$, em gramas, de cada uma das duas peças novas colocadas no lote?",
+      "options": {
+        "A": "$120$",
+        "B": "$118$",
+        "C": "$122$",
+        "D": "$124$",
+        "E": "$116$"
+      },
+      "answer": "A",
+      "resolution": "A massa total inicial era $10 \\times 124{,}0 = 1\\,240\\text{ g}$, e a nova massa total passou a $10 \\times 121{,}6 = 1\\,216\\text{ g}$. Como saíram $130 + 134 = 264\\text{ g}$ e entraram $2m$: $1\\,240 - 264 + 2m = 1\\,216 \\implies 976 + 2m = 1\\,216 \\implies 2m = 240 \\implies m = 120\\text{ g}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t08-l02-c01",
+      "kind": "formula",
+      "front": "Como converter rapidamente uma média $\\bar{x}$ de $n$ elementos em soma total para resolver problemas de entrada, saída ou meta?",
+      "back": "Use sempre $\\sum x_i = n \\cdot \\bar{x}$ (some quem entra, subtraia quem sai e divida pelo novo $n$)."
+    },
+    {
+      "id": "mat-n1-t08-l02-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula da **média aritmética ponderada** e qual erro de denominador deve ser evitado?",
+      "back": "$\\bar{x}_p = \\frac{\\sum p_i x_i}{\\sum p_i}$ — o denominador é sempre a **soma dos pesos/frequências**, nunca o número de linhas da tabela."
+    },
+    {
+      "id": "mat-n1-t08-l02-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quando é válido calcular a média geral de dois grupos fazendo simplesmente $(\\bar{x}_1 + \\bar{x}_2) / 2$?",
+      "back": "**Somente quando os dois grupos têm exatamente o mesmo tamanho ($n_1 = n_2$)!** Se $n_1 \\neq n_2$, use $\\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2}$."
+    },
+    {
+      "id": "mat-n1-t08-l02-c04",
+      "kind": "relacao",
+      "front": "Se todos os valores de um conjunto forem acrescidos de $+k$ ou multiplicados por $c$, o que acontece com a média $\\bar{x}$?",
+      "back": "A média acompanha exatamente a mesma operação: vira $\\bar{x} + k$ ou $c \\cdot \\bar{x}$."
+    },
+    {
+      "id": "mat-n1-t08-l02-c05",
+      "kind": "definicao",
+      "front": "Por que a média aritmética é fortemente afetada por valores extremos (*outliers*)?",
+      "back": "Porque todos os valores entram somados diretamente no numerador: um único valor muito alto ou muito baixo desloca toda a média."
+    },
+    {
+      "id": "mat-n1-t08-l02-c06",
+      "kind": "relacao",
+      "front": "Para que a média de $6$ meses alcance a meta $\\bar{x}_{\\text{meta}}$ após $5$ meses de média $\\bar{x}_5$, quanto deve valer o 6º mês?",
+      "back": "$x_6 = 6 \\cdot \\bar{x}_{\\text{meta}} - 5 \\cdot \\bar{x}_5$."
+    }
+  ]
+}

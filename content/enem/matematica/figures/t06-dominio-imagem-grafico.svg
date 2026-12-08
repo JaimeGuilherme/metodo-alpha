@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 194" fill="none" role="img" aria-label="Projeção do domínio no eixo horizontal x e da imagem no eixo vertical y com destaque para o ponto (x₀, f(x₀))">
+  <!-- Eixos -->
+  <line x1="68" y1="158" x2="310" y2="158" stroke="currentColor" stroke-width="1.6" />
+  <line x1="68" y1="158" x2="68" y2="20" stroke="currentColor" stroke-width="1.6" />
+  <polygon points="310,158 302,154 302,162" fill="currentColor" />
+  <polygon points="68,20 64,28 72,28" fill="currentColor" />
+  <text x="316" y="162" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">x</text>
+  <text x="50" y="24" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">y</text>
+
+  <!-- Faixa do Domínio (eixo x) -->
+  <line x1="108" y1="158" x2="278" y2="158" stroke="var(--fig-accent, currentColor)" stroke-width="4.5" stroke-linecap="round" />
+  <!-- Faixa da Imagem (eixo y) -->
+  <line x1="68" y1="42" x2="68" y2="128" stroke="var(--fig-accent, currentColor)" stroke-width="4.5" stroke-linecap="round" />
+
+  <!-- Projeções tracejadas -->
+  <line x1="108" y1="128" x2="108" y2="158" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="4 3" />
+  <line x1="278" y1="74" x2="278" y2="158" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="4 3" />
+  <line x1="68" y1="128" x2="108" y2="128" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="4 3" />
+  <line x1="68" y1="42" x2="196" y2="42" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="4 3" />
+  <line x1="196" y1="42" x2="196" y2="158" stroke="var(--fig-accent, currentColor)" stroke-opacity="0.6" stroke-dasharray="4 3" />
+
+  <!-- Curva da função -->
+  <path d="M 108 128 Q 158 42 196 42 T 278 74" stroke="var(--fig-accent, currentColor)" stroke-width="2.6" fill="none" />
+  <circle cx="108" cy="128" r="3.8" fill="var(--fig-accent, currentColor)" />
+  <circle cx="196" cy="42" r="4.2" fill="var(--fig-accent, currentColor)" />
+  <circle cx="278" cy="74" r="3.8" fill="var(--fig-accent, currentColor)" />
+
+  <!-- Rótulos nos eixos -->
+  <text x="108" y="175" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="11">a</text>
+  <text x="196" y="175" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">x₀</text>
+  <text x="278" y="175" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="11">b</text>
+  <text x="54" y="132" text-anchor="end" fill="currentColor" font-family="ui-monospace, monospace" font-size="11">c</text>
+  <text x="54" y="46" text-anchor="end" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">d</text>
+  <text x="206" y="34" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">(x₀, f(x₀))</text>
+
+  <!-- Legenda lateral -->
+  <rect x="336" y="28" width="168" height="130" rx="8" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4" />
+  <text x="420" y="52" text-anchor="middle" fill="currentColor" font-family="system-ui, sans-serif" font-size="12" font-weight="700">LEITURA DIRETA</text>
+  <text x="350" y="80" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Domínio (D):</text>
+  <text x="350" y="96" fill="currentColor" fill-opacity="0.88" font-family="system-ui, sans-serif" font-size="11">sombra no eixo x: [a, b]</text>
+  <text x="350" y="122" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Imagem (Im):</text>
+  <text x="350" y="138" fill="currentColor" fill-opacity="0.88" font-family="system-ui, sans-serif" font-size="11">sombra no eixo y: [c, d]</text>
+</svg>

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-tfim-l01",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "tfim",
+  "kind": "orientation",
+  "profile": "exatas_natureza",
+  "title": "Checklist do Nível 1 e Estratégia para o Exame de Progressão",
+  "subtitle": "Consolidação dos 8 alicerces, técnica das 2 passadas em 72 minutos, revisão no Anki e transição para o Nível 2",
+  "estimatedMinutes": 8,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Auditar o domínio prático dos 8 tópicos do Nível 1 antes de enfrentar o Exame de Progressão cronometrado.",
+    "Aplicar a técnica das 2 passadas nos 72 minutos (24 questões) do Exame de Progressão para blindar a trava de 80% no estrato fácil.",
+    "Planejar a manutenção do baralho ENEM::Matematica no Anki e a entrada coordenada no Nível 2, em Física N1 e em Química N1."
+  ],
+  "prerequisites": ["mat-n1-t08-l04"],
+  "theory": {
+    "hook": "Você acaba de concluir toda a fundação de Matemática — Nível 1: oito tópicos completos, dezenas de armadilhas reais do INEP mapeadas e mais de duas centenas de questões resolvidas à mão. Agora o foco muda de construir peças isoladas para **executar sob relógio com coerência de TRI**.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Mapa Consolidado dos 8 Alicerces do Nível 1",
+        "intuition": "Quase todas as questões fáceis e médias do ENEM — e boa parte das contas intermediárias de Física e Química — combinam dois ou mais blocos deste Nível 1.",
+        "formalDefinition": "Revise seu checklist de autonomia nos 8 pilares: (T01) ordens decimais, inteiros, MMC/MDC e fração do restante; (T02) potências, notação científica, radicais e escadas SI ($1\\text{ m}^3 = 1\\,000\\text{ L}$); (T03) razões especiais, regra de três direta/inversa e escalas $E, E^2, E^3$; (T04) porcentagem rápida, fatores $(1 \\pm i)$, reversão de taxa e juros simples; (T05) tradução algébrica, produtos notáveis, equações, sistemas $2 \\times 2$ e inequações de limiar; (T06) equação do 2º grau, leitura gráfica, conceito de função e função afim; (T07) ângulos, triângulos, Tales/semelhança, áreas compostas e Pitágoras/trigonometria; (T08) leitura de gráficos, médias, moda/mediana e probabilidade em tabelas."
+      },
+      {
+        "type": "mechanism",
+        "title": "Técnica das 2 Passadas no Exame de Progressão (24 questões · 72 min)",
+        "steps": [
+          "1. Primeira Passada (minutos 0 a 35 — ritmo de ~1,5 a 2 min/item): resolva em sequência todas as questões diretas e de leitura rápida, garantindo **100% de precisão nos itens fáceis**. Se uma questão exigir modelagem longa ou travar por mais de 90 segundos, marque um asterisco no rascunho e pule imediatamente.",
+          "2. Segunda Passada (minutos 35 a 65): retorne aos itens marcados com asterisco — agora sem ansiedade de tempo e com a trava de 80% do estrato fácil já protegida — para resolver as questões médias e difíceis.",
+          "3. Auditoria Final (minutos 65 a 72): releia a última linha do comando das questões mais traiçoeiras (unidades, raio vs. diâmetro, teto vs. piso, $x$ vs. $x + k$) e confira se nenhuma resposta ficou em branco."
+        ],
+        "summary": "O Exame de Progressão (mat-n1-exame) exige simultaneamente aproveitamento global mínimo de 70% (17/24) e pelo menos 80% no estrato fácil — a técnica das 2 passadas foi desenhada exatamente para cumprir essa dupla trava."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O que fazer nos 3 dias antes do Exame de Progressão e após conquistar o desbloqueio do Nível 2.",
+        "rule": "No Anki, filtre suas revisões pelas tags `enem::matematica::n1::*` zerando pendências e reforçando cartões do tipo `pegadinha`. Assim que concluir o Nível 1, avance para **Matemática Nível 2** (juros compostos, funções completas, exponencial/log, geometria espacial e combinatória) — este alicerce já o habilita também a iniciar em paralelo **Física N1** e **Química N1** com fluência algébrica."
+      }
+    ]
+  },
+  "workedExamples": [],
+  "enemTraps": [
+    {
+      "id": "mat-n1-tfim-l01-tr01",
+      "title": "Travar 8 minutos em um único item difícil logo no início do Exame",
+      "mistake": "Insistir por orgulho em uma questão trabalhosa nos primeiros 20 minutos, chegando aos últimos 10 minutos correndo e errando duas questões fáceis por desatenção (o que derruba a trava de 80% no estrato fácil e a TRI).",
+      "fix": "Respeite a regra do corte de 90 segundos na 1ª passada: se o plano de resolução não ficou claro em um minuto e meio, sinalize e avance."
+    },
+    {
+      "id": "mat-n1-tfim-l01-tr02",
+      "title": "Abandonar a revisão espaçada do Nível 1 ao migrar para o Nível 2",
+      "mistake": "Pausar os cartões do baralho ENEM::Matematica referentes ao Nível 1 após passar no exame, esquecendo em 40 dias fórmulas vitais como escalas $E^3$, $1\\text{ m}^3 = 1\\,000\\text{ L}$ ou ângulos notáveis.",
+      "fix": "Mantenha os cartões do Nível 1 ativos no mesmo baralho: como já estão maduros, custarão menos de 3 minutos por dia e sustentarão toda a sua velocidade no Nível 2."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-tfim-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Durante a 1ª passada do Exame de Progressão do Nível 1 (24 questões em 72 minutos), você encontra a 5ª questão com enunciado extenso e modelagem algébrica demorada, levando mais de 90 segundos sem enxergar o caminho limpo. Qual decisão protege melhor seu desempenho e a trava de coerência TRI?",
+      "options": {
+        "A": "Permanecer na questão até terminá-la, mesmo que isso consuma 10 minutos do relógio.",
+        "B": "Chutar uma alternativa imediatamente sem lê-la novamente no restante da prova.",
+        "C": "Sinalizar a questão para retorno na 2ª passada e avançar imediatamente para garantir todos os itens diretos primeiro.",
+        "D": "Abandonar a prova e reiniciar todos os tópicos do Nível 1 desde o T01.",
+        "E": "Resolver apenas as questões pares primeiro e deixar as ímpares para o final."
+      },
+      "answer": "C",
+      "resolution": "A técnica das 2 passadas prioriza coletar todos os itens fáceis e diretos sem pressão de tempo (protegendo a trava de 80% no estrato fácil e a coerência na TRI) e retornar com calma aos itens sinalizados na 2ª passada (alternativa C)."
+    },
+    {
+      "id": "mat-n1-tfim-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Na auditoria dos últimos 7 minutos do Exame de Progressão, qual conjunto de verificações costuma recuperar mais pontos perdidos por descuido no Nível 1?",
+      "options": {
+        "A": "Refazer do zero a multiplicação mais longa de todas as 24 questões.",
+        "B": "Trocar aleatoriamente alternativas marcadas com a mesma letra duas vezes seguidas.",
+        "C": "Apagar todos os rascunhos intermediários antes de conferir o gabarito.",
+        "D": "Memorizar novos cartões no Anki durante o intervalo final do exame.",
+        "E": "Revalidar a pergunta final do comando, checar unidades/conversões (m³ ↔ L, raio vs. diâmetro) e confirmar arredondamentos inteiros (teto vs. piso)."
+      },
+      "answer": "E",
+      "resolution": "Grande parte dos erros em itens dominados concentra-se em fuga ao comando final, troca de unidade/diâmetro por raio ou arredondamento no sentido errado; uma conferência direcionada desses pontos recupera acertos de alto valor na TRI (alternativa E)."
+    },
+    {
+      "id": "mat-n1-tfim-l01-f03",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Após concluir o Nível 1 de Matemática no Método Alpha, qual estratégia garante retenção de longo prazo desses fundamentos enquanto você avança para o Nível 2 e para Ciências da Natureza?",
+      "options": {
+        "A": "Manter ativas as revisões espaçadas no baralho ENEM::Matematica e aproveitar a base de potências, escalas, proporções e isolamento literal ao iniciar Matemática N2, Física N1 e Química N1.",
+        "B": "Excluir todos os cartões do Nível 1 do Anki para começar um baralho zerado no Nível 2.",
+        "C": "Aguardar concluir Matemática N3 inteiro antes de abrir qualquer conteúdo de Física ou Química.",
+        "D": "Substituir os exercícios manuais de fixação por leitura passiva de resumos nos próximos níveis.",
+        "E": "Passar a usar calculadora em todas as lições do Nível 2, já que a aritmética básica foi concluída no Nível 1."
+      },
+      "answer": "A",
+      "resolution": "Manter os cartões maduros do Nível 1 no Anki custa poucos minutos diários e blinda a memória de longo prazo, enquanto o domínio de notação científica, unidades SI, proporções e isolamento de fórmulas já habilita o avanço simultâneo em Matemática N2, Física N1 e Química N1 (alternativa A)."
+    }
+  ],
+  "enemQuestions": [],
+  "ankiCards": []
+}

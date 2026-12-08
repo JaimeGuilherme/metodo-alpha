@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n1-t05-l05",
+  "subjectId": "matematica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Inequações do 1º grau e problemas de limiar",
+  "subtitle": "Inversão do sentido da desigualdade, vocabulário de fronteira do INEP e arredondamento inteiro por teto ou piso",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Resolver inequações lineares simples e simultâneas aplicando sem falhas a inversão do sinal ao multiplicar ou dividir por número negativo.",
+    "Traduzir com exatidão expressões verbais de fronteira ('a partir de', 'pelo menos', 'no máximo', 'superar') em $\\ge, \\le, >, <$.",
+    "Decidir corretamente entre arredondar para o inteiro superior (teto) ou inferior (piso) em problemas discretos de tomada de decisão."
+  ],
+  "prerequisites": ["mat-n1-t05-l04"],
+  "theory": {
+    "hook": "'A partir de quantas unidades vendidas a empresa sai do prejuízo?' Se a inequação resultar em $n > 144{,}4$, arredondar para $144$ deixa a empresa no vermelho! Em problemas de limiar do ENEM, quem decide o arredondamento não é a casa decimal, e sim o sentido físico da desigualdade.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Resolução da Inequação Linear e Regra de Inversão",
+        "latex": "a x + b > 0 \\implies \\begin{cases} x > -\\frac{b}{a}, & \\text{se } a > 0 \\\\ x < -\\frac{b}{a}, & \\text{se } a < 0 \\end{cases}",
+        "variables": [
+          { "symbol": "a", "meaning": "Coeficiente multiplicador de x (seu sinal governa se a desigualdade mantém ou inverte o sentido)", "unitSI": "unidade de b / unidade de x" },
+          { "symbol": "b", "meaning": "Termo independente somado ou subtraído (transpõe de membro sem jamais inverter a desigualdade)", "unitSI": "unidade da inequação" },
+          { "symbol": ">, <, \\ge, \\le", "meaning": "Operadores de ordem estrita (> ou <) ou ampla (≥ ou ≤)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Somar ou subtrair qualquer número real nos dois membros **mantém** o sentido; multiplicar ou dividir por número positivo **mantém** o sentido; multiplicar ou dividir por número **negativo inverte obrigatoriamente** o sentido ($2 < 5 \\implies -2 > -5$).",
+        "conditions": "Em inequações duplas encadeadas ($c_1 < ax + b \\le c_2$), toda operação aplicada ao termo central deve ser aplicada simultaneamente às duas extremidades."
+      },
+      {
+        "type": "concept",
+        "title": "Dicionário de Limiares do ENEM: Estrito versus Incluso",
+        "intuition": "A diferença entre $>$ e $\\ge$ desloca a resposta inteira em uma unidade — e as duas opções vizinhas quase sempre estão nas alternativas A–E.",
+        "formalDefinition": "Traduza literalmente cada comando verbal: (1) **Desigualdade estrita ($>$ ou $<$):** 'superar', 'ultrapassar', 'ser mais vantajoso/econômico que', 'ter lucro positivo' (o ponto de empate não serve!); (2) **Maior ou igual ($\\ge$):** 'no mínimo', 'pelo menos', 'não inferior a', 'atingir ou superar'; (3) **Menor ou igual ($\\le$):** 'no máximo', 'até', 'não exceder', 'respeitar o limite de segurança'."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A inequação fornece um número não inteiro para uma variável inteira discreta (pessoas, caixas, viagens, kWh inteiros), como n ≥ 144,44 ou n ≤ 25,75.",
+        "rule": "**Ignore o arredondamento aritmético para o vizinho mais próximo!** Se a condição exige $n \\ge 144{,}44$ (ou $n > 144$), tome o menor inteiro acima (**teto**: $n = 145$); se a condição exige $n \\le 25{,}75$, tome o maior inteiro abaixo (**piso**: $n = 25$, pois $26$ estoura o limite)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n1-t05-l05-ex01",
+      "title": "Inequação dupla com coeficiente negativo",
+      "statement": "Quantos números inteiros x satisfazem simultaneamente a desigualdade dupla −3 < (5 − 2x)/3 ≤ 3?",
+      "extractedData": [
+        "Inequação encadeada: $-3 < \\frac{5 - 2x}{3} \\le 3$",
+        "Domínio pedido: $x \\in \\mathbb{Z}$ (contagem de soluções inteiras)"
+      ],
+      "strategy": "Multiplicar toda a cadeia por $3$, subtrair $5$ das três partes e dividir por $-2$ invertendo ambos os sinais.",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos por $3$ ($3 > 0$, sinais mantidos) e subtraímos $5$:",
+          "expression": "$-9 < 5 - 2x \\le 9 \\implies -14 < -2x \\le 4$"
+        },
+        {
+          "reasoning": "Dividimos por $-2$ ($-2 < 0$, invertemos ambos os operadores de ordem):",
+          "expression": "$7 > x \\ge -2 \\iff -2 \\le x < 7 \\implies x \\in \\{-2, -1, 0, 1, 2, 3, 4, 5, 6\\}$"
+        }
+      ],
+      "sanityCheck": "Testando extremos: para $x = -2$, $(5 + 4)/3 = 3 \\le 3$ (válido); para $x = 6$, $(5 - 12)/3 = -7/3 > -3$ (válido); para $x = 7$, $(5 - 14)/3 = -3$ (violaria $-3 < \\dots$). Total: $6 - (-2) + 1 = 9$ inteiros.",
+      "conclusion": "Existem 9 números inteiros que satisfazem a inequação."
+    },
+    {
+      "id": "mat-n1-t05-l05-ex02",
+      "title": "Tomada de decisão entre planos tarifários (arredondamento por teto)",
+      "statement": "Uma empresa de logística oferece dois planos mensais a lojistas: o Plano Ilimitado cobra mensalidade única de R\\$ 490,00 para qualquer número de entregas; o Plano Básico cobra assinatura de R\\$ 120,00 mais R\\$ 16,00 por entrega efetuada. A partir de quantas entregas mensais o Plano Ilimitado torna-se estritamente mais econômico que o Plano Básico?",
+      "extractedData": [
+        "Custo Ilimitado: $C_I = 490$ · Custo Básico para $n$ entregas ($n \\in \\mathbb{N}$): $C_B = 120 + 16n$",
+        "Condição 'Ilimitado mais econômico que Básico': $C_I < C_B$"
+      ],
+      "strategy": "Resolver $490 < 120 + 16n$ e escolher o menor inteiro estritamente superior ao limiar encontrado.",
+      "steps": [
+        {
+          "reasoning": "Montamos e resolvemos a inequação linear:",
+          "expression": "$490 < 120 + 16n \\implies 370 < 16n \\implies n > \\frac{370}{16} = 23{,}125$"
+        },
+        {
+          "reasoning": "Como $n$ é inteiro e deve superar $23{,}125$, aplicamos a função teto:",
+          "expression": "$n_{\\min} = 24\\text{ entregas}$"
+        }
+      ],
+      "sanityCheck": "Com $23$ entregas, o Básico custa $120 + 368 = \\text{R\\$ } 488{,}00$ (ainda mais barato que R\\$ 490,00!); com $24$ entregas, o Básico sobe para $120 + 384 = \\text{R\\$ } 504{,}00 > \\text{R\\$ } 490{,}00$.",
+      "conclusion": "O Plano Ilimitado passa a ser mais econômico a partir de 24 entregas mensais."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n1-t05-l05-tr01",
+      "title": "Dividir por coeficiente negativo mantendo o sinal da desigualdade",
+      "mistake": "Passar de $-6x \\ge 18$ para $x \\ge -3$ em vez de inverter para $x \\le -3$.",
+      "fix": "Sempre que o coeficiente de $x$ ficar negativo, ou inverta o sinal ao dividir por $-a$, ou some $6x$ aos dois membros levando $x$ positivo para o outro lado ($0 \\ge 18 + 6x \\implies -18 \\ge 6x \\implies -3 \\ge x$)."
+    },
+    {
+      "id": "mat-n1-t05-l05-tr02",
+      "title": "Marcar o ponto de empate n = k quando o comando exige vantagem estrita (n > k)",
+      "mistake": "Encontrar $x > 70$ na comparação entre dois planos e marcar $70$, esquecendo que em $x = 70$ os dois planos empatam e a vantagem só começa em $71$.",
+      "fix": "Teste mentalmente o inteiro candidato antes de marcar: substitua $70$ e veja se há vantagem real ou apenas igualdade."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n1-t05-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O conjunto solução, no universo dos números reais, da inequação $4 - 3(2x - 1) \\ge 25$ é dado por:",
+      "options": {
+        "A": "$x \\ge -3$",
+        "B": "$x \\le 3$",
+        "C": "$x \\ge 3$",
+        "D": "$x \\le -3$",
+        "E": "$x \\le -\\frac{11}{3}$"
+      },
+      "answer": "D",
+      "resolution": "Distribuindo $-3$: $4 - 6x + 3 \\ge 25 \\implies 7 - 6x \\ge 25 \\implies -6x \\ge 18$. Dividindo ambos os membros por $-6$ e invertendo o sentido da desigualdade, obtemos $x \\le -3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t05-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A quantidade de números inteiros $x$ que verificam simultaneamente a dupla desigualdade $1 \\le \\frac{7 - x}{2} < 5$ é igual a:",
+      "options": {
+        "A": "$7$",
+        "B": "$8$",
+        "C": "$9$",
+        "D": "$6$",
+        "E": "$10$"
+      },
+      "answer": "B",
+      "resolution": "Multiplicando as três partes por $2$: $2 \\le 7 - x < 10$. Subtraindo $7$: $-5 \\le -x < 3$. Multiplicando por $-1$ (invertendo os dois sinais): $5 \\ge x > -3 \\iff -3 < x \\le 5$. Os inteiros são $-2, -1, 0, 1, 2, 3, 4, 5$, totalizando $8$ valores (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t05-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O **maior número inteiro** que pertence ao conjunto solução da inequação $\\frac{x}{3} - \\frac{x + 1}{2} > 1$ é:",
+      "options": {
+        "A": "$-8$",
+        "B": "$-9$",
+        "C": "$8$",
+        "D": "$-10$",
+        "E": "$9$"
+      },
+      "answer": "D",
+      "resolution": "Multiplicando ambos os membros pelo MMC ($6$): $2x - 3(x + 1) > 6 \\implies 2x - 3x - 3 > 6 \\implies -x > 9 \\implies x < -9$. Na reta numérica, o maior inteiro estritamente menor que $-9$ é $-10$ (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t05-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "command": "Uma oficina de marcenaria possui custo fixo mensal de R\\$ 2 400,00 mais custo variável de R\\$ 18,00 por banqueta fabricada, vendendo cada unidade por R\\$ 45,00. Para alcançar um lucro líquido mensal de **pelo menos** R\\$ 1 500,00, o número mínimo inteiro de banquetas fabricadas e vendidas no mês deve ser:",
+      "options": {
+        "A": "$89$",
+        "B": "$140$",
+        "C": "$143$",
+        "D": "$144$",
+        "E": "$145$"
+      },
+      "answer": "E",
+      "resolution": "O lucro líquido para $n$ banquetas é $L(n) = 45n - (2\\,400 + 18n) = 27n - 2\\,400$. Impondo $27n - 2\\,400 \\ge 1\\,500$: $27n \\ge 3\\,900 \\implies n \\ge \\frac{3\\,900}{27} \\approx 144{,}44$. Como $144$ unidades geram apenas R\\$ 1 488,00 de lucro, o mínimo inteiro exigido é o teto $n = 145$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n1-t05-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um elevador de carga em uma obra civil suporta carga máxima total de $1\\,000\\text{ kg}$ por viagem. Um operador com massa corporal de $73\\text{ kg}$ precisa subir acompanhando caixas fechadas de porcelanato, cada uma com massa de $36\\text{ kg}$, respeitando rigorosamente o teto de segurança do equipamento.",
+      "command": "Qual é a quantidade **máxima** de caixas de porcelanato que esse operador pode transportar consigo em uma única viagem?",
+      "options": {
+        "A": "$25$",
+        "B": "$26$",
+        "C": "$27$",
+        "D": "$28$",
+        "E": "$24$"
+      },
+      "answer": "A",
+      "resolution": "Para $n$ caixas, a massa total não pode exceder $1\\,000\\text{ kg}$: $73 + 36n \\le 1\\,000 \\implies 36n \\le 927 \\implies n \\le \\frac{927}{36} = 25{,}75$. Aplicando o piso inteiro (pois $26$ caixas elevariam a carga para $1\\,009\\text{ kg}$), o máximo permitido é $25$ caixas (alternativa A)."
+    },
+    {
+      "id": "mat-n1-t05-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma rede de eletropostos oferece duas modalidades de cobrança mensal para motoristas de veículos elétricos: na Modalidade Avulsa, não há taxa fixa e cobra-se R\\$ 2,40 por quilowatt-hora ($\\text{kWh}$) recarregado; na Modalidade Clube, cobra-se assinatura mensal de R\\$ 63,00 mais R\\$ 1,50 por $\\text{kWh}$ recarregado.",
+      "command": "Considerando valores inteiros de consumo em $\\text{kWh}$, a partir de quantos $\\text{kWh}$ recarregados no mês a Modalidade Clube apresenta gasto total **estritamente menor** que o da Modalidade Avulsa?",
+      "options": {
+        "A": "$70$",
+        "B": "$71$",
+        "C": "$69$",
+        "D": "$63$",
+        "E": "$72$"
+      },
+      "answer": "B",
+      "resolution": "Impondo gasto do Clube estritamente menor que o Avulso para $x$ $\\text{kWh}$: $63 + 1{,}50x < 2{,}40x \\implies 63 < 0{,}90x \\implies x > \\frac{63}{0{,}90} = 70$. Como em $x = 70\\text{ kWh}$ os gastos empatam em R\\$ 168,00 (distrator A), o menor inteiro com vantagem real é $71\\text{ kWh}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n1-t05-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um processo seletivo para residência técnica hospitalar, a pontuação final $M$ do candidato é calculada pela média ponderada de três etapas ($N_1$, $N_2$ e $N_3$), com pesos $2$, $3$ e $5$, respectivamente. O regulamento exige pontuação final mínima $M \\ge 7{,}0$ para habilitação. Uma candidata obteve $N_1 = 5{,}5$ na primeira etapa e $N_2 = 6{,}0$ na segunda etapa.",
+      "command": "Qual é a nota mínima $N_3$ que essa candidata precisa alcançar na terceira etapa para garantir sua habilitação?",
+      "options": {
+        "A": "$7{,}8$",
+        "B": "$8{,}0$",
+        "C": "$8{,}2$",
+        "D": "$8{,}5$",
+        "E": "$9{,}5$"
+      },
+      "answer": "C",
+      "resolution": "Pela definição de média ponderada com soma de pesos $2 + 3 + 5 = 10$: $\\frac{2(5{,}5) + 3(6{,}0) + 5 N_3}{10} \\ge 7{,}0 \\implies 11 + 18 + 5 N_3 \\ge 70 \\implies 5 N_3 \\ge 41 \\implies N_3 \\ge 8{,}2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n1-t05-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma secretaria municipal reservou orçamento máximo de R\\$ 85 000,00 para implantar luminárias fotovoltaicas autônomas ao longo de uma ciclovia. A implantação demanda custo fixo único de R\\$ 11 500,00 com telemetria central, acrescido de R\\$ 2 800,00 por luminária instalada. Por exigência luminotécnica, o trecho deve receber **no mínimo** $22$ luminárias.",
+      "command": "Quantas quantidades inteiras distintas de luminárias atendem simultaneamente à exigência luminotécnica e ao limite orçamentário?",
+      "options": {
+        "A": "$3$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$5$",
+        "E": "$7$"
+      },
+      "answer": "D",
+      "resolution": "Temos $n \\ge 22$ e $11\\,500 + 2\\,800n \\le 85\\,000 \\implies 2\\,800n \\le 73\\,500 \\implies n \\le \\frac{73\\,500}{2\\,800} = 26{,}25$. Como $n$ é inteiro, $22 \\le n \\le 26$, admitindo os valores $\\{22, 23, 24, 25, 26\\}$, ou seja, $26 - 22 + 1 = 5$ quantidades distintas (alternativa D)."
+    },
+    {
+      "id": "mat-n1-t05-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um tanque de resfriamento industrial contém inicialmente $1\\,200\\text{ L}$ de fluido térmico a $82\\,^\\circ\\text{C}$. A partir do instante $t = 0$, um sistema de refrigeração reduz linearmente a temperatura do fluido à razão constante de $1{,}8\\,^\\circ\\text{C}$ por minuto, enquanto uma bomba transfere continuamente $15\\text{ L}$ por minuto para outro setor. A válvula de purga só pode ser acionada em um minuto inteiro $t$ no qual a temperatura já seja **menor ou igual a $40\\,^\\circ\\text{C}$** e o volume remanescente no tanque ainda seja **estritamente superior a $780\\text{ L}$**.",
+      "command": "A soma de todos os instantes inteiros $t$, em minutos, nos quais o protocolo permite acionar a válvula de purga é igual a:",
+      "options": {
+        "A": "$125$",
+        "B": "$130$",
+        "C": "$75$",
+        "D": "$78$",
+        "E": "$102$"
+      },
+      "answer": "E",
+      "resolution": "Condição térmica: $82 - 1{,}8t \\le 40 \\implies -1{,}8t \\le -42 \\implies t \\ge \\frac{42}{1{,}8} = \\frac{70}{3} \\approx 23{,}33 \\implies t \\ge 24$. Condição volumétrica: $1\\,200 - 15t > 780 \\implies -15t > -420 \\implies t < \\frac{420}{15} = 28 \\implies t \\le 27$. Os minutos inteiros válidos são $24, 25, 26$ e $27$, cuja soma vale $24 + 25 + 26 + 27 = 102$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n1-t05-l05-c01",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quais operações algébricas **invertem** o sentido de uma inequação ($>$ vira $<$) e quais **não invertem**?",
+      "back": "**Invertem:** multiplicar ou dividir os dois membros por número **negativo** · **Não invertem:** somar/subtrair qualquer número ou multiplicar/dividir por positivo."
+    },
+    {
+      "id": "mat-n1-t05-l05-c02",
+      "kind": "definicao",
+      "front": "Como traduzir em símbolos de desigualdade: (a) 'pelo menos $k$', (b) 'no máximo $k$' e (c) 'superar $k$'?",
+      "back": "(a) 'pelo menos $k$': $x \\ge k$ · (b) 'no máximo $k$': $x \\le k$ · (c) 'superar $k$': $x > k$ (estrito!)."
+    },
+    {
+      "id": "mat-n1-t05-l05-c03",
+      "kind": "pegadinha",
+      "front": "Se o número inteiro de vendas $n$ para ter lucro satisfaz $n \\ge 144{,}1$, qual é o mínimo inteiro de vendas necessário?",
+      "back": "$n = 145$ (**teto** inteiro! Com $144$ ainda falta receita para atingir a meta, mesmo a parte decimal sendo $0{,}1 < 0{,}5$)."
+    },
+    {
+      "id": "mat-n1-t05-l05-c04",
+      "kind": "pegadinha",
+      "front": "Se o número inteiro de caixas $n$ num elevador satisfaz $n \\le 25{,}9$, qual é a quantidade máxima segura?",
+      "back": "$n = 25$ (**piso** inteiro! Colocar $26$ caixas ultrapassa o limite máximo de segurança)."
+    },
+    {
+      "id": "mat-n1-t05-l05-c05",
+      "kind": "pegadinha",
+      "front": "Na reta negativa, qual é o **maior número inteiro** que satisfaz $x < -9$?",
+      "back": "$-10$ (pois $-9$ está excluído pela desigualdade estrita e $-8$ é **maior** que $-9$)."
+    },
+    {
+      "id": "mat-n1-t05-l05-c06",
+      "kind": "formula",
+      "front": "Quantos números inteiros existem no intervalo fechado $a \\le n \\le b$ (com $a, b \\in \\mathbb{Z}$ e $a \\le b$)?",
+      "back": "$b - a + 1$ inteiros (nunca esqueça de somar $+1$ quando ambos os extremos estão incluídos!)."
+    }
+  ]
+}
