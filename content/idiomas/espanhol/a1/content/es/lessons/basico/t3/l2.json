@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t3-l2",
+  "topicId": "basico-t3",
+  "title": "¿Dónde está?",
+  "summary": "Diga onde estão as pessoas e as coisas com estar, as preposições de lugar e al/del.",
+  "objectives": [
+    "Conjugar estar",
+    "Perguntar ¿Dónde está?",
+    "Usar as preposições de lugar",
+    "Usar al e del"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-lampara",
+      "term": "la lámpara",
+      "meaning": "o abajur; a luminária",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈlampaɾa/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Lámpara é o aparelho. A lâmpada (o bulbo) é la bombilla."
+    },
+    {
+      "id": "v-television",
+      "term": "la televisión",
+      "meaning": "a televisão",
+      "pos": "subst. f.",
+      "transliteration": "/la telebiˈsjon/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "No dia a dia, la tele. O aparelho também é el televisor."
+    },
+    {
+      "id": "v-nevera",
+      "term": "la nevera",
+      "meaning": "a geladeira",
+      "pos": "subst. f.",
+      "transliteration": "/la neˈbeɾa/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Também el frigorífico. América: el refrigerador, la heladera (Argentina)."
+    },
+    {
+      "id": "v-estanteria",
+      "term": "la estantería",
+      "meaning": "a estante",
+      "pos": "subst. f.",
+      "transliteration": "/la estanteˈɾia/",
+      "exampleSentenceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "v-cuadro",
+      "term": "el cuadro",
+      "meaning": "o quadro",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈkwadɾo/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-planta",
+      "term": "la planta",
+      "meaning": "a planta",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈplanta/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "Também quer dizer andar de um prédio: la planta baja (o térreo)."
+    },
+    {
+      "id": "v-suelo",
+      "term": "el suelo",
+      "meaning": "o chão",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈswelo/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "O chão é el suelo, não el piso (piso = apartamento)."
+    },
+    {
+      "id": "v-pared",
+      "term": "la pared",
+      "meaning": "a parede",
+      "pos": "subst. f.",
+      "transliteration": "/la paˈɾed/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "O **d** final é bem fraco. Plural: las paredes."
+    },
+    {
+      "id": "v-puerta",
+      "term": "la puerta",
+      "meaning": "a porta",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈpweɾta/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-armario",
+      "term": "el armario",
+      "meaning": "o armário; o guarda-roupa",
+      "pos": "subst. m.",
+      "transliteration": "/el aɾˈmaɾjo/",
+      "exampleSentenceIds": [
+        "s8"
+      ]
+    },
+    {
+      "id": "v-cajon",
+      "term": "el cajón",
+      "meaning": "a gaveta",
+      "pos": "subst. m.",
+      "transliteration": "/el kaˈxon/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "Cajón é a gaveta, não o caixão do português (el ataúd). Plural: cajones."
+    },
+    {
+      "id": "v-luz",
+      "term": "la luz",
+      "meaning": "a luz",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈluθ/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Plural: las luces."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "O verbo estar",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "estar"
+          ],
+          "rows": [
+            [
+              "yo",
+              "estoy"
+            ],
+            [
+              "tú",
+              "estás"
+            ],
+            [
+              "él, ella, usted",
+              "está"
+            ],
+            [
+              "nosotros, nosotras",
+              "estamos"
+            ],
+            [
+              "vosotros, vosotras",
+              "estáis"
+            ],
+            [
+              "ellos, ellas, ustedes",
+              "están"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**Estar** diz onde alguém ou alguma coisa está: **¿Dónde estás?** **Estoy en la cocina.** Para perguntar a localização de uma coisa: **¿Dónde está…?** / **¿Dónde están…?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ ¿Dónde es el baño? → ✓ ¿Dónde está el baño?\n\n✗ La lámpara es encima de la mesa. → ✓ La lámpara está encima de la mesa.\n\nLocalização de pessoas e coisas é sempre com **estar**."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Preposições de lugar",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Preposição",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "en",
+              "em, dentro de, sobre"
+            ],
+            [
+              "encima de",
+              "em cima de"
+            ],
+            [
+              "debajo de",
+              "debaixo de, embaixo de"
+            ],
+            [
+              "al lado de",
+              "ao lado de"
+            ],
+            [
+              "delante de",
+              "na frente de"
+            ],
+            [
+              "detrás de",
+              "atrás de"
+            ],
+            [
+              "entre … y …",
+              "entre … e …"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ debajo la mesa → ✓ debajo de la mesa.\n\n✗ en frente del sofá → ✓ delante del sofá.\n\nAs preposições compostas levam **de**."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Al e del",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Como **de + el = del**, também **a + el = al**: **al lado del sofá**. Com **la**, **los** e **las**, nada muda: **al lado de la puerta**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ al lado de el armario → ✓ al lado del armario.\n\n✗ a el salón → ✓ al salón."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: o **t** e o **d** nunca viram \"tch\" e \"dj\" antes de **i** e **e**: **detrás** e **delante** têm o t e o d de \"tatu\" e \"dado\"."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e7",
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¿Dónde estás?",
+      "translation": "Onde você está?"
+    },
+    {
+      "id": "s2",
+      "target": "Estoy en la cocina.",
+      "translation": "Estou na cozinha."
+    },
+    {
+      "id": "s3",
+      "target": "La lámpara está encima de la mesa.",
+      "translation": "O abajur está em cima da mesa."
+    },
+    {
+      "id": "s4",
+      "target": "El cuadro está en la pared, detrás de la puerta.",
+      "translation": "O quadro está na parede, atrás da porta."
+    },
+    {
+      "id": "s5",
+      "target": "¿Dónde está la televisión?",
+      "translation": "Onde está a televisão?"
+    },
+    {
+      "id": "s6",
+      "target": "Mis llaves están en el suelo.",
+      "translation": "As minhas chaves estão no chão."
+    },
+    {
+      "id": "s7",
+      "target": "Los libros están en la estantería.",
+      "translation": "Os livros estão na estante."
+    },
+    {
+      "id": "s8",
+      "target": "La planta está entre la ventana y el armario.",
+      "translation": "A planta está entre a janela e o armário."
+    },
+    {
+      "id": "s9",
+      "target": "La nevera está al lado de la puerta.",
+      "translation": "A geladeira está ao lado da porta."
+    },
+    {
+      "id": "s10",
+      "target": "Las llaves están en el cajón del armario.",
+      "translation": "As chaves estão na gaveta do armário."
+    },
+    {
+      "id": "s11",
+      "target": "Hay una luz debajo del cuadro.",
+      "translation": "Tem uma luz embaixo do quadro."
+    },
+    {
+      "id": "s12",
+      "target": "Estamos en el salón.",
+      "translation": "Estamos na sala."
+    },
+    {
+      "id": "s13",
+      "target": "¿Vosotros estáis en casa?",
+      "translation": "Vocês estão em casa?"
+    },
+    {
+      "id": "s14",
+      "target": "El sofá está delante de la televisión.",
+      "translation": "O sofá está na frente da televisão."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Onde estão as coisas?",
+      "context": "Júlia arruma o quarto e não encontra nada. Lucía está na sala.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Lucía, ¿dónde estás?",
+          "translation": "Lucía, onde você está?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Estoy en el salón.",
+          "translation": "Estou na sala.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Dónde está la lámpara de mi habitación?",
+          "translation": "Onde está o abajur do meu quarto?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-4",
+          "target": "Está aquí, encima de la mesa.",
+          "translation": "Está aqui, em cima da mesa.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-5",
+          "target": "¿Y mis llaves?",
+          "translation": "E as minhas chaves?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-6",
+          "target": "Están debajo del sofá.",
+          "translation": "Estão debaixo do sofá.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-7",
+          "target": "¿Y el cuadro?",
+          "translation": "E o quadro?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-8",
+          "target": "Está en el suelo, detrás de la puerta.",
+          "translation": "Está no chão, atrás da porta.",
+          "speaker": "lucia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Na sala de doña Carmen",
+      "context": "Doña Carmen comprou uma planta e pede ajuda à Júlia para decidir onde colocá-la.",
+      "speakers": [
+        {
+          "id": "carmen",
+          "name": "Carmen",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Júlia, ¿y la planta? ¿Dónde?",
+          "translation": "Júlia, e a planta? Onde?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-2",
+          "target": "Entre la ventana y el armario.",
+          "translation": "Entre a janela e o armário.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "¿Y la lámpara?",
+          "translation": "E o abajur?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-4",
+          "target": "Al lado del sofá, delante de la estantería.",
+          "translation": "Ao lado do sofá, na frente da estante.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¡Muy bien! Gracias, Júlia.",
+          "translation": "Muito bem! Obrigada, Júlia.",
+          "speaker": "carmen"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo estar.",
+      "text": "Yo [[a]] en la cocina.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "estoy"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo estar.",
+      "text": "¿Dónde [[a]] mis llaves?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "están"
+          ]
+        }
+      ],
+      "explanation": "Mis llaves: plural, están.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a pergunta certa: \"Onde fica o banheiro?\"",
+      "question": "Onde fica o banheiro?",
+      "options": [
+        "¿Dónde está el baño?",
+        "¿Dónde es el baño?",
+        "¿Dónde hay el baño?"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Localização: estar. Hay não vai com el/la.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "O gato está debaixo da mesa. Qual preposição?",
+      "question": "___ la mesa",
+      "options": [
+        "debajo de",
+        "debajo",
+        "encima de"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Debajo de, com de.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é o oposto de delante de?",
+      "question": "delante de",
+      "options": [
+        "detrás de",
+        "al lado de",
+        "entre"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"A lâmpada está em cima da mesa.\"",
+      "text": "La lámpara está [[a]] de la mesa.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "encima"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com a contração certa.",
+      "text": "La planta está al lado [[a]] sofá.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "del"
+          ]
+        }
+      ],
+      "explanation": "De + el = del.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é el cajón?",
+      "question": "el cajón",
+      "options": [
+        "a gaveta",
+        "o caixão",
+        "a caixa"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Cajón = gaveta. Caixão é el ataúd.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s8",
+      "mode": "choose_text",
+      "options": [
+        "La planta está entre la ventana y el armario.",
+        "La planta está entre la puerta y el armario.",
+        "La planta está debajo de la ventana."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s4",
+      "mode": "choose_translation",
+      "options": [
+        "O quadro está na parede, atrás da porta.",
+        "O quadro está no chão, atrás da porta.",
+        "O quadro está na parede, na frente da porta."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s14",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s2",
+      "mode": "dictation",
+      "accept": [
+        "Estoy en la cocina."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a forma certa.",
+      "question": "ao lado do armário",
+      "options": [
+        "al lado del armario",
+        "al lado de el armario",
+        "a el lado del armario"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A + el = al; de + el = del.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,774 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l9",
+  "topicId": "basico-t4",
+  "title": "Contadores 2: pessoas, objetos e duração (〜人, 〜まい, 〜本, 〜時間)",
+  "summary": "Contar pessoas (ひとり, ふたり…), coisas finas, longas e livros, e dizer quanto tempo algo dura com 間. Kanji: 間.",
+  "objectives": [
+    "Contar pessoas, incluindo ひとり, ふたり e よにん",
+    "Usar 〜まい, 〜本 e 〜さつ conforme o objeto",
+    "Dizer durações com 〜時間, 〜週間 e 〜か月",
+    "Ler e escrever 間"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "間"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-aida",
+      "char": "間",
+      "script": "kanji",
+      "meaning": "intervalo; entre",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "カン",
+            "ケン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "あいだ",
+            "ま"
+          ]
+        }
+      ],
+      "strokeCount": 12,
+      "examples": [
+        {
+          "word": "〜{時間|じかん}",
+          "meaning": "… horas (duração)",
+          "vocabId": "v-jikan"
+        },
+        {
+          "word": "〜{週間|しゅうかん}",
+          "meaning": "… semanas (duração)",
+          "vocabId": "v-shuukan"
+        }
+      ],
+      "mnemonic": "O sol (日) visto entre as portas (門): o intervalo, o espaço entre."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-hitori",
+      "term": "{一人|ひとり}",
+      "meaning": "uma pessoa; sozinho",
+      "pos": "número + contador",
+      "transliteration": "hitori",
+      "exampleSentenceIds": [
+        "s-hitori"
+      ]
+    },
+    {
+      "id": "v-futari",
+      "term": "{二人|ふたり}",
+      "meaning": "duas pessoas",
+      "pos": "número + contador",
+      "transliteration": "futari",
+      "exampleSentenceIds": [
+        "s-futari"
+      ]
+    },
+    {
+      "id": "v-nin",
+      "term": "〜{人|にん}",
+      "meaning": "… pessoas (3 ou mais)",
+      "pos": "contador",
+      "transliteration": "-nin",
+      "exampleSentenceIds": [
+        "s-nin",
+        "s-yonin"
+      ],
+      "note": "4 pessoas = よにん."
+    },
+    {
+      "id": "v-nannin",
+      "term": "{何人|なんにん}",
+      "meaning": "quantas pessoas?",
+      "pos": "interrogativo",
+      "transliteration": "nannin",
+      "exampleSentenceIds": [
+        "s-nannin"
+      ]
+    },
+    {
+      "id": "v-mai",
+      "term": "〜まい",
+      "meaning": "(contador) coisas finas e planas",
+      "pos": "contador",
+      "transliteration": "-mai",
+      "exampleSentenceIds": [
+        "s-mai"
+      ],
+      "note": "Papel, bilhetes, camisas, pratos. Em kanji: 枚 (fora do N5)."
+    },
+    {
+      "id": "v-hon-counter",
+      "term": "〜{本|ほん}（ぼん・ぽん）",
+      "meaning": "(contador) coisas longas e finas",
+      "pos": "contador",
+      "transliteration": "-hon / -bon / -pon",
+      "exampleSentenceIds": [
+        "s-hon",
+        "s-ippon"
+      ],
+      "note": "Canetas, garrafas, guarda-chuvas. Muda de som: いっぽん, さんぼん, ろっぽん."
+    },
+    {
+      "id": "v-satsu",
+      "term": "〜さつ",
+      "meaning": "(contador) livros e cadernos",
+      "pos": "contador",
+      "transliteration": "-satsu",
+      "exampleSentenceIds": [
+        "s-satsu"
+      ],
+      "note": "Em kanji: 冊 (fora do N5)."
+    },
+    {
+      "id": "v-jikan",
+      "term": "〜{時間|じかん}",
+      "meaning": "… horas (duração)",
+      "pos": "sufixo",
+      "transliteration": "-jikan",
+      "exampleSentenceIds": [
+        "s-jikan"
+      ]
+    },
+    {
+      "id": "v-shuukan",
+      "term": "〜{週間|しゅうかん}",
+      "meaning": "… semanas (duração)",
+      "pos": "sufixo",
+      "transliteration": "-shūkan",
+      "exampleSentenceIds": [
+        "s-shuukan"
+      ]
+    },
+    {
+      "id": "v-kagetsu",
+      "term": "〜か{月|げつ}",
+      "meaning": "… meses (duração)",
+      "pos": "sufixo",
+      "transliteration": "-kagetsu",
+      "exampleSentenceIds": [
+        "s-kagetsu"
+      ]
+    },
+    {
+      "id": "v-donogurai",
+      "term": "どのぐらい",
+      "meaning": "quanto tempo?; quanto?",
+      "pos": "interrogativo",
+      "transliteration": "dono gurai",
+      "exampleSentenceIds": [
+        "s-donogurai"
+      ],
+      "note": "Também どのくらい."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-nin",
+      "title": "Contando pessoas: 〜人",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Leitura",
+            "",
+            "Leitura"
+          ],
+          "rows": [
+            [
+              "1",
+              "**ひとり**",
+              "4",
+              "**よ**にん"
+            ],
+            [
+              "2",
+              "**ふたり**",
+              "5",
+              "ごにん"
+            ],
+            [
+              "3",
+              "さんにん",
+              "?",
+              "{何人|なんにん}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "1 e 2 são irregulares (ひとり, ふたり), e 4 pessoas é **よにん**. Do 5 em diante, é número + にん."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nannin"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yonin"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-josuushi",
+      "title": "Contadores pela forma: まい, 本, さつ",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Contador",
+            "Para",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "〜まい",
+              "coisas finas e planas (papel, bilhete, camisa)",
+              "きっぷを {二|に}まい"
+            ],
+            [
+              "〜{本|ほん}",
+              "coisas longas (caneta, garrafa, guarda-chuva)",
+              "ビールを {三本|さんぼん}"
+            ],
+            [
+              "〜さつ",
+              "livros e cadernos",
+              "ノートを {五|ご}さつ"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "〜本 muda de som: いっ**ぽん** (1), に**ほん** (2), さん**ぼん** (3), ろっ**ぽん** (6), はっ**ぽん** (8), じゅっ**ぽん** (10)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Na dúvida sobre objetos, 〜つ sempre funciona."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hon"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-satsu"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-kikan",
+      "title": "Duração: 〜時間, 〜週間, 〜か月",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**間 (かん)** indica um **intervalo**: 二時 = duas horas (o horário), **二時間** = duas horas (de duração)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Unidade",
+            "Exemplo",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "horas",
+              "{二時間|にじかん}",
+              "2 horas"
+            ],
+            [
+              "semanas",
+              "{一週間|いっしゅうかん}",
+              "1 semana"
+            ],
+            [
+              "meses",
+              "{三|さん}か{月|げつ}",
+              "3 meses"
+            ],
+            [
+              "dias",
+              "{三日|みっか}",
+              "3 dias (Lição 6)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para perguntar a duração: **どのぐらい**ですか."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shuukan"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-donogurai"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-jikan",
+          "title": "Horário × duração",
+          "dimensions": [
+            {
+              "key": "tipo",
+              "label": "Tipo",
+              "values": [
+                {
+                  "key": "hora",
+                  "label": "Horário (〜時)"
+                },
+                {
+                  "key": "dur",
+                  "label": "Duração (〜時間)"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "tipo": "hora"
+              },
+              "sentenceId": "s-niji"
+            },
+            {
+              "coords": {
+                "tipo": "dur"
+              },
+              "sentenceId": "s-jikan"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e5",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-hitori",
+      "target": "{一人|ひとり}です。",
+      "translation": "Sou só eu (uma pessoa).",
+      "transliteration": "Hitori desu."
+    },
+    {
+      "id": "s-nannin",
+      "target": "{何人|なんにん}ですか。",
+      "translation": "Quantas pessoas?",
+      "transliteration": "Nannin desu ka."
+    },
+    {
+      "id": "s-futari",
+      "target": "{二人|ふたり}です。",
+      "translation": "Duas pessoas.",
+      "transliteration": "Futari desu."
+    },
+    {
+      "id": "s-nin",
+      "target": "クラスの {学生|がくせい}は {十二人|じゅうににん}です。",
+      "translation": "A turma tem doze alunos.",
+      "transliteration": "Kurasu no gakusei wa jūninin desu."
+    },
+    {
+      "id": "s-yonin",
+      "target": "わたしの かぞくは {四人|よにん}です。",
+      "translation": "A minha família tem quatro pessoas.",
+      "transliteration": "Watashi no kazoku wa yonin desu."
+    },
+    {
+      "id": "s-mai",
+      "target": "きっぷを {二|に}まい ください。",
+      "translation": "Dois bilhetes, por favor.",
+      "transliteration": "Kippu o nimai kudasai."
+    },
+    {
+      "id": "s-hon",
+      "target": "ビールを {三本|さんぼん} ください。",
+      "translation": "Três cervejas (garrafas), por favor.",
+      "transliteration": "Bīru o sanbon kudasai."
+    },
+    {
+      "id": "s-ippon",
+      "target": "ボールペンを {一本|いっぽん} ください。",
+      "translation": "Uma caneta, por favor.",
+      "transliteration": "Bōrupen o ippon kudasai."
+    },
+    {
+      "id": "s-satsu",
+      "target": "ノートを {五|ご}さつ ください。",
+      "translation": "Cinco cadernos, por favor.",
+      "transliteration": "Nōto o gosatsu kudasai."
+    },
+    {
+      "id": "s-niji",
+      "target": "クラスは {二時|にじ}からです。",
+      "translation": "A aula começa às duas.",
+      "transliteration": "Kurasu wa niji kara desu."
+    },
+    {
+      "id": "s-jikan",
+      "target": "クラスは {二時間|にじかん}です。",
+      "translation": "A aula dura duas horas.",
+      "transliteration": "Kurasu wa nijikan desu."
+    },
+    {
+      "id": "s-shuukan",
+      "target": "りょこうは {一週間|いっしゅうかん}です。",
+      "translation": "A viagem é de uma semana.",
+      "transliteration": "Ryokō wa isshūkan desu."
+    },
+    {
+      "id": "s-kagetsu",
+      "target": "{日本|にほん}は {三|さん}か{月|げつ}です。",
+      "translation": "Vou ficar três meses no Japão.",
+      "transliteration": "Nihon wa sankagetsu desu."
+    },
+    {
+      "id": "s-donogurai",
+      "target": "{日本|にほん}は どのぐらいですか。",
+      "translation": "Quanto tempo você vai ficar no Japão?",
+      "transliteration": "Nihon wa dono gurai desu ka."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-museu",
+      "title": "Na bilheteria do museu",
+      "estimatedMinutes": 4,
+      "context": "No domingo, o Pedro leva a Ana e a sobrinha dela ao museu.",
+      "speakers": [
+        {
+          "id": "uke",
+          "name": "Bilheteria",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "bi-1",
+          "speaker": "uke",
+          "target": "いらっしゃいませ。{何人|なんにん}ですか。",
+          "translation": "Bem-vindos. Quantas pessoas?",
+          "transliteration": "Irasshaimase. Nannin desu ka."
+        },
+        {
+          "id": "bi-2",
+          "speaker": "pedro",
+          "target": "おとな {二人|ふたり}と {子|こ}ども {一人|ひとり}です。",
+          "translation": "Dois adultos e uma criança.",
+          "transliteration": "Otona futari to kodomo hitori desu.",
+          "note": "おとな = adulto."
+        },
+        {
+          "id": "bi-3",
+          "speaker": "uke",
+          "target": "おとなは {千二百|せんにひゃく}{円|えん}、{子|こ}どもは {六百|ろっぴゃく}{円|えん}です。",
+          "translation": "Adulto custa mil e duzentos ienes, e criança, seiscentos.",
+          "transliteration": "Otona wa sennihyaku en, kodomo wa roppyaku en desu."
+        },
+        {
+          "id": "bi-4",
+          "speaker": "pedro",
+          "target": "じゃあ、おとな {二|に}まいと {子|こ}ども {一|いち}まい ください。",
+          "translation": "Então, dois de adulto e um de criança, por favor.",
+          "transliteration": "Jā, otona nimai to kodomo ichimai kudasai.",
+          "note": "Ingressos são finos e planos: contador **まい**."
+        },
+        {
+          "id": "bi-5",
+          "speaker": "uke",
+          "target": "{三千|さんぜん}{円|えん}です。",
+          "translation": "São três mil ienes.",
+          "transliteration": "Sanzen en desu."
+        },
+        {
+          "id": "bi-6",
+          "speaker": "pedro",
+          "target": "すみません、ここは {何時|なんじ}までですか。",
+          "translation": "Com licença, até que horas fica aberto?",
+          "transliteration": "Sumimasen, koko wa nanji made desu ka."
+        },
+        {
+          "id": "bi-7",
+          "speaker": "uke",
+          "target": "{午後|ごご}{五時|ごじ}までです。ツアーは {一時間|いちじかん}です。",
+          "translation": "Até as cinco da tarde. O tour guiado dura uma hora.",
+          "transliteration": "Gogo goji made desu. Tsuā wa ichijikan desu."
+        },
+        {
+          "id": "bi-8",
+          "speaker": "pedro",
+          "target": "ありがとうございます。",
+          "translation": "Obrigado.",
+          "transliteration": "Arigatō gozaimasu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "2 pessoas = **ふたり**.",
+      "type": "multiple_choice",
+      "question": "二人",
+      "options": [
+        "ふたり",
+        "ににん",
+        "ふたにん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "4 pessoas = **よにん**.",
+      "type": "multiple_choice",
+      "question": "四人",
+      "options": [
+        "よにん",
+        "よんにん",
+        "しにん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual contador usar para guarda-chuvas?",
+      "explanation": "Coisas longas: **本**.",
+      "type": "multiple_choice",
+      "question": "かさを ___ ください。",
+      "options": [
+        "{二本|にほん}",
+        "{二|に}まい",
+        "{二|に}さつ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual contador usar para camisas?",
+      "explanation": "Coisas finas e planas: **まい**.",
+      "type": "multiple_choice",
+      "question": "シャツを ___ ください。",
+      "options": [
+        "{三|さん}まい",
+        "{三本|さんぼん}",
+        "{三|さん}さつ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Qual frase fala de **duração**?",
+      "explanation": "二時間 = duração; 二時 = horário.",
+      "type": "multiple_choice",
+      "question": "A aula dura duas horas.",
+      "options": [
+        "クラスは {二時間|にじかん}です。",
+        "クラスは {二時|にじ}です。",
+        "クラスは {二時|にじ}からです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "あいだ / かん (intervalo)",
+      "options": [
+        "間",
+        "時",
+        "週"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "どのぐらい",
+      "options": [
+        "quanto tempo?",
+        "quantas pessoas?",
+        "que horas?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro e responda.",
+      "type": "listening",
+      "sentenceId": "bi-2",
+      "mode": "choose_text",
+      "question": "{何人|なんにん}ですか。",
+      "options": [
+        "おとな {二人|ふたり}と {子|こ}ども {一人|ひとり}",
+        "おとな {一人|ひとり}と {子|こ}ども {二人|ふたり}",
+        "おとな {三人|さんにん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a bilheteria e responda.",
+      "type": "listening",
+      "sentenceId": "bi-7",
+      "mode": "choose_text",
+      "question": "ツアーは どのぐらいですか。",
+      "options": [
+        "{一時間|いちじかん}",
+        "{五時間|ごじかん}",
+        "{一週間|いっしゅうかん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-hon",
+      "mode": "choose_text",
+      "options": [
+        "ビールを {三本|さんぼん} ください。",
+        "ビールを {三|さん}まい ください。",
+        "ビルを {三|みっ}つ ください。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-futari",
+      "mode": "dictation",
+      "accept": [
+        "ふたりです。",
+        "二人です。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"A viagem é de uma semana.\"",
+      "type": "ordering",
+      "tokens": [
+        "りょこう",
+        "は",
+        "{一週間|いっしゅうかん}",
+        "です"
+      ],
+      "distractors": [
+        "{一日|ついたち}"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "explanation": "1.200 + 600 × 2 = 2.400 ienes.",
+      "type": "multiple_choice",
+      "passage": "おとな：{千二百|せんにひゃく}{円|えん}\n{子|こ}ども：{六百|ろっぴゃく}{円|えん}",
+      "question": "おとな {一人|ひとり}と {子|こ}ども {二人|ふたり}は いくらですか。",
+      "options": [
+        "{二千四百|にせんよんひゃく}{円|えん}です。",
+        "{三千|さんぜん}{円|えん}です。",
+        "{千八百|せんはっぴゃく}{円|えん}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

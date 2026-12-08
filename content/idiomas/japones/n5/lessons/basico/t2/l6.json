@@ -1,0 +1,593 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l6",
+  "topicId": "basico-t2",
+  "title": "Katakana: sons sonoros G e Z (ガ〜ゾ)",
+  "summary": "O dakuten ゛ no katakana funciona igual ao hiragana: k → g e s → z.",
+  "objectives": [
+    "Ler e escrever ガギグゲゴ e ザジズゼゾ",
+    "Reconhecer z e g em palavras estrangeiras",
+    "Ler palavras como ゲーム, ギター e チーズ"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "k-ga",
+      "char": "ガ",
+      "script": "katakana",
+      "romaji": "ga",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ガソリン",
+          "meaning": "gasolina",
+          "vocabId": "v-gasorin"
+        }
+      ]
+    },
+    {
+      "id": "k-gi",
+      "char": "ギ",
+      "script": "katakana",
+      "romaji": "gi",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "ギター",
+          "meaning": "violão; guitarra",
+          "vocabId": "v-gitaa"
+        }
+      ]
+    },
+    {
+      "id": "k-gu",
+      "char": "グ",
+      "script": "katakana",
+      "romaji": "gu",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "グラス",
+          "meaning": "copo",
+          "vocabId": "v-gurasu"
+        }
+      ]
+    },
+    {
+      "id": "k-ge",
+      "char": "ゲ",
+      "script": "katakana",
+      "romaji": "ge",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "ゲーム",
+          "meaning": "jogo",
+          "vocabId": "v-geemu"
+        }
+      ]
+    },
+    {
+      "id": "k-go",
+      "char": "ゴ",
+      "script": "katakana",
+      "romaji": "go",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ゴルフ",
+          "meaning": "golfe",
+          "vocabId": "v-gorufu"
+        }
+      ]
+    },
+    {
+      "id": "k-za",
+      "char": "ザ",
+      "script": "katakana",
+      "romaji": "za",
+      "strokeCount": 5,
+      "examples": []
+    },
+    {
+      "id": "k-ji",
+      "char": "ジ",
+      "script": "katakana",
+      "romaji": "ji",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "ラジオ",
+          "meaning": "rádio",
+          "vocabId": "v-rajio"
+        },
+        {
+          "word": "ジーンズ",
+          "meaning": "jeans",
+          "vocabId": "v-jiinzu"
+        }
+      ],
+      "mnemonic": "É シ com dakuten: **ji**."
+    },
+    {
+      "id": "k-zu",
+      "char": "ズ",
+      "script": "katakana",
+      "romaji": "zu",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "チーズ",
+          "meaning": "queijo",
+          "vocabId": "v-chiizu"
+        },
+        {
+          "word": "サイズ",
+          "meaning": "tamanho",
+          "vocabId": "v-saizu"
+        }
+      ]
+    },
+    {
+      "id": "k-ze",
+      "char": "ゼ",
+      "script": "katakana",
+      "romaji": "ze",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ゼロ",
+          "meaning": "zero",
+          "vocabId": "v-zero"
+        }
+      ]
+    },
+    {
+      "id": "k-zo",
+      "char": "ゾ",
+      "script": "katakana",
+      "romaji": "zo",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ゾーン",
+          "meaning": "zona"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-geemu",
+      "term": "ゲーム",
+      "meaning": "jogo; videogame",
+      "pos": "substantivo",
+      "transliteration": "gēmu",
+      "exampleSentenceIds": [
+        "s-geemu"
+      ]
+    },
+    {
+      "id": "v-gitaa",
+      "term": "ギター",
+      "meaning": "violão; guitarra",
+      "pos": "substantivo",
+      "transliteration": "gitā",
+      "exampleSentenceIds": [
+        "s-gitaa"
+      ]
+    },
+    {
+      "id": "v-gurasu",
+      "term": "グラス",
+      "meaning": "copo (de vidro); taça",
+      "pos": "substantivo",
+      "transliteration": "gurasu",
+      "exampleSentenceIds": [
+        "s-gurasu"
+      ],
+      "note": "Para copo comum, também se usa コップ."
+    },
+    {
+      "id": "v-gorufu",
+      "term": "ゴルフ",
+      "meaning": "golfe",
+      "pos": "substantivo",
+      "transliteration": "gorufu",
+      "exampleSentenceIds": [
+        "s-gorufu"
+      ]
+    },
+    {
+      "id": "v-rajio",
+      "term": "ラジオ",
+      "meaning": "rádio",
+      "pos": "substantivo",
+      "transliteration": "rajio",
+      "exampleSentenceIds": [
+        "s-rajio"
+      ]
+    },
+    {
+      "id": "v-chiizu",
+      "term": "チーズ",
+      "meaning": "queijo",
+      "pos": "substantivo",
+      "transliteration": "chīzu",
+      "exampleSentenceIds": [
+        "s-chiizu"
+      ]
+    },
+    {
+      "id": "v-saizu",
+      "term": "サイズ",
+      "meaning": "tamanho (de roupa, de produto)",
+      "pos": "substantivo",
+      "transliteration": "saizu",
+      "exampleSentenceIds": [
+        "s-saizu"
+      ]
+    },
+    {
+      "id": "v-zero",
+      "term": "ゼロ",
+      "meaning": "zero",
+      "pos": "substantivo",
+      "transliteration": "zero",
+      "exampleSentenceIds": [
+        "s-zero"
+      ],
+      "note": "Também se diz れい. Você verá os números no Tópico 4."
+    },
+    {
+      "id": "v-gasorin",
+      "term": "ガソリン",
+      "meaning": "gasolina",
+      "pos": "substantivo",
+      "transliteration": "gasorin",
+      "exampleSentenceIds": [
+        "s-gasorin"
+      ]
+    },
+    {
+      "id": "v-jiinzu",
+      "term": "ジーンズ",
+      "meaning": "calça jeans",
+      "pos": "substantivo",
+      "transliteration": "jīnzu",
+      "exampleSentenceIds": [
+        "s-jiinzu"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-dakuten-katakana-gz",
+      "title": "Dakuten no katakana: G e Z",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "K → G",
+              "ガ",
+              "ギ",
+              "グ",
+              "ゲ",
+              "ゴ"
+            ],
+            [
+              "S → Z",
+              "ザ",
+              "ジ",
+              "ズ",
+              "ゼ",
+              "ゾ"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Tudo o que você aprendeu no hiragana vale aqui: **ジ = ji**, e os dois tracinhos ゛ vão no canto superior direito."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O \"s\" com som de **z** no inglês vira ズ: *cheese* → チーズ, *size* → サイズ, *jeans* → ジーンズ."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-chiizu"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-geemu",
+      "target": "ゲーム",
+      "translation": "jogo; videogame",
+      "transliteration": "gēmu"
+    },
+    {
+      "id": "s-gitaa",
+      "target": "ギター",
+      "translation": "violão; guitarra",
+      "transliteration": "gitā"
+    },
+    {
+      "id": "s-gurasu",
+      "target": "グラス",
+      "translation": "copo (de vidro); taça",
+      "transliteration": "gurasu"
+    },
+    {
+      "id": "s-gorufu",
+      "target": "ゴルフ",
+      "translation": "golfe",
+      "transliteration": "gorufu"
+    },
+    {
+      "id": "s-rajio",
+      "target": "ラジオ",
+      "translation": "rádio",
+      "transliteration": "rajio"
+    },
+    {
+      "id": "s-chiizu",
+      "target": "チーズ",
+      "translation": "queijo",
+      "transliteration": "chīzu"
+    },
+    {
+      "id": "s-saizu",
+      "target": "サイズ",
+      "translation": "tamanho (de roupa, de produto)",
+      "transliteration": "saizu"
+    },
+    {
+      "id": "s-zero",
+      "target": "ゼロ",
+      "translation": "zero",
+      "transliteration": "zero"
+    },
+    {
+      "id": "s-gasorin",
+      "target": "ガソリン",
+      "translation": "gasolina",
+      "transliteration": "gasorin"
+    },
+    {
+      "id": "s-jiinzu",
+      "target": "ジーンズ",
+      "translation": "calça jeans",
+      "transliteration": "jīnzu"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "explanation": "ジ é シ com dakuten: **ji**.",
+      "type": "multiple_choice",
+      "question": "ジ",
+      "options": [
+        "ji",
+        "shi",
+        "zu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "type": "multiple_choice",
+      "question": "ゾ",
+      "options": [
+        "zo",
+        "so",
+        "ze"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"gu\"?",
+      "type": "multiple_choice",
+      "question": "gu",
+      "options": [
+        "グ",
+        "ク",
+        "ケ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"ze\"?",
+      "type": "multiple_choice",
+      "question": "ze",
+      "options": [
+        "ゼ",
+        "セ",
+        "ゾ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "type": "multiple_choice",
+      "question": "ゲ",
+      "options": [
+        "げ",
+        "け",
+        "ぐ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-gitaa",
+      "mode": "choose_text",
+      "options": [
+        "ゲーム",
+        "ギター",
+        "グラス"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-chiizu",
+      "mode": "choose_text",
+      "options": [
+        "チーズ",
+        "チズ",
+        "ジーンズ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-gorufu",
+      "mode": "choose_translation",
+      "options": [
+        "rádio",
+        "copo",
+        "golfe"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-zero",
+      "mode": "dictation",
+      "accept": [
+        "ゼロ"
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-saizu",
+      "mode": "dictation",
+      "accept": [
+        "サイズ"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "グラス",
+      "options": [
+        "copo (de vidro)",
+        "gasolina",
+        "tamanho"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"rajio\" (rádio).",
+      "type": "ordering",
+      "tokens": [
+        "ラ",
+        "ジ",
+        "オ"
+      ],
+      "distractors": [
+        "シ",
+        "ヲ"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Complete \"gasorin\" (gasolina).",
+      "type": "fill_blank",
+      "text": "[[1]]ソリン",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ガ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ガ",
+        "カ",
+        "ザ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

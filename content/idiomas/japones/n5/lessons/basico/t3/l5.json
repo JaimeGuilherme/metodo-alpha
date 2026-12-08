@@ -1,0 +1,964 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l5",
+  "topicId": "basico-t3",
+  "title": "Família e amigos: a minha × a dos outros, と e や",
+  "summary": "As duas formas de falar da família (humilde e respeitosa) e as listas com と (fechada) e や〜など (aberta). Kanji: 父, 母, 子, 友, 男 e 女.",
+  "objectives": [
+    "Falar da própria família e da família dos outros com as palavras certas",
+    "Listar substantivos com と e com や〜など",
+    "Ler e escrever 父, 母, 子, 友, 男 e 女"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "父",
+      "母",
+      "子",
+      "友",
+      "男",
+      "女"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-chichi",
+      "char": "父",
+      "script": "kanji",
+      "meaning": "pai",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "フ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ちち"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{父|ちち}",
+          "meaning": "(meu) pai",
+          "vocabId": "v-chichi"
+        },
+        {
+          "word": "お{父|とう}さん",
+          "meaning": "pai (de outra pessoa); papai",
+          "vocabId": "v-otousan"
+        }
+      ],
+      "mnemonic": "Duas mãos com ferramentas cruzadas: o pai trabalhando."
+    },
+    {
+      "id": "k-haha",
+      "char": "母",
+      "script": "kanji",
+      "meaning": "mãe",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ボ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "はは"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{母|はは}",
+          "meaning": "(minha) mãe",
+          "vocabId": "v-haha"
+        },
+        {
+          "word": "お{母|かあ}さん",
+          "meaning": "mãe (de outra pessoa); mamãe",
+          "vocabId": "v-okaasan"
+        }
+      ],
+      "mnemonic": "Uma figura de mulher com dois pontos: a mãe que amamenta."
+    },
+    {
+      "id": "k-ko",
+      "char": "子",
+      "script": "kanji",
+      "meaning": "criança; filho(a)",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シ",
+            "ス"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "こ"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{子|こ}ども",
+          "meaning": "criança; filho(a)",
+          "vocabId": "v-kodomo"
+        },
+        {
+          "word": "{女|おんな}の{子|こ}",
+          "meaning": "menina"
+        },
+        {
+          "word": "{男|おとこ}の{子|こ}",
+          "meaning": "menino"
+        }
+      ],
+      "mnemonic": "Um bebê enrolado, de braços abertos."
+    },
+    {
+      "id": "k-tomo",
+      "char": "友",
+      "script": "kanji",
+      "meaning": "amigo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ユウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "とも"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{友|とも}だち",
+          "meaning": "amigo(a)",
+          "vocabId": "v-tomodachi"
+        }
+      ],
+      "mnemonic": "Duas mãos se apertando: amizade."
+    },
+    {
+      "id": "k-otoko",
+      "char": "男",
+      "script": "kanji",
+      "meaning": "homem",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ダン",
+            "ナン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "おとこ"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{男|おとこ}の{人|ひと}",
+          "meaning": "homem"
+        },
+        {
+          "word": "{男|おとこ}の{子|こ}",
+          "meaning": "menino"
+        }
+      ],
+      "mnemonic": "Força (力) no arrozal (田): o homem que trabalha no campo."
+    },
+    {
+      "id": "k-onna",
+      "char": "女",
+      "script": "kanji",
+      "meaning": "mulher",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ジョ",
+            "ニョ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "おんな"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{女|おんな}の{人|ひと}",
+          "meaning": "mulher"
+        },
+        {
+          "word": "{女|おんな}の{子|こ}",
+          "meaning": "menina"
+        }
+      ],
+      "mnemonic": "Uma mulher ajoelhada, de braços cruzados."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-chichi",
+      "term": "{父|ちち}",
+      "meaning": "(meu) pai",
+      "pos": "substantivo",
+      "transliteration": "chichi",
+      "exampleSentenceIds": [
+        "s-chichi"
+      ],
+      "note": "Para falar do **próprio** pai com outras pessoas."
+    },
+    {
+      "id": "v-haha",
+      "term": "{母|はは}",
+      "meaning": "(minha) mãe",
+      "pos": "substantivo",
+      "transliteration": "haha",
+      "exampleSentenceIds": [
+        "s-haha"
+      ],
+      "note": "Para falar da **própria** mãe com outras pessoas."
+    },
+    {
+      "id": "v-otousan",
+      "term": "お{父|とう}さん",
+      "meaning": "pai (de outra pessoa); papai",
+      "pos": "substantivo",
+      "transliteration": "otōsan",
+      "exampleSentenceIds": [
+        "s-otousan"
+      ],
+      "note": "Leitura especial: **とう**. Também é como se chama o próprio pai em casa."
+    },
+    {
+      "id": "v-okaasan",
+      "term": "お{母|かあ}さん",
+      "meaning": "mãe (de outra pessoa); mamãe",
+      "pos": "substantivo",
+      "transliteration": "okāsan",
+      "exampleSentenceIds": [
+        "s-okaasan"
+      ],
+      "note": "Leitura especial: **かあ**."
+    },
+    {
+      "id": "v-kodomo",
+      "term": "{子|こ}ども",
+      "meaning": "criança; filho(a)",
+      "pos": "substantivo",
+      "transliteration": "kodomo",
+      "exampleSentenceIds": [
+        "s-kodomo"
+      ],
+      "note": "Também se escreve 子供; aqui usamos 子ども, comum em textos escolares."
+    },
+    {
+      "id": "v-tomodachi",
+      "term": "{友|とも}だち",
+      "meaning": "amigo(a)",
+      "pos": "substantivo",
+      "transliteration": "tomodachi",
+      "exampleSentenceIds": [
+        "s-tomodachi"
+      ],
+      "note": "Também se escreve 友達."
+    },
+    {
+      "id": "v-kyoudai",
+      "term": "きょうだい",
+      "meaning": "irmãos (em geral)",
+      "pos": "substantivo",
+      "transliteration": "kyōdai",
+      "exampleSentenceIds": [
+        "s-kyoudai"
+      ]
+    },
+    {
+      "id": "v-ani",
+      "term": "あに",
+      "meaning": "(meu) irmão mais velho",
+      "pos": "substantivo",
+      "transliteration": "ani",
+      "exampleSentenceIds": [
+        "s-ani"
+      ],
+      "note": "De outra pessoa: おにいさん."
+    },
+    {
+      "id": "v-ane",
+      "term": "あね",
+      "meaning": "(minha) irmã mais velha",
+      "pos": "substantivo",
+      "transliteration": "ane",
+      "exampleSentenceIds": [
+        "s-ane"
+      ],
+      "note": "De outra pessoa: おねえさん."
+    },
+    {
+      "id": "v-otouto",
+      "term": "おとうと",
+      "meaning": "(meu) irmão mais novo",
+      "pos": "substantivo",
+      "transliteration": "otōto",
+      "exampleSentenceIds": [
+        "s-otouto"
+      ],
+      "note": "De outra pessoa: おとうとさん."
+    },
+    {
+      "id": "v-imouto",
+      "term": "いもうと",
+      "meaning": "(minha) irmã mais nova",
+      "pos": "substantivo",
+      "transliteration": "imōto",
+      "exampleSentenceIds": [
+        "s-imouto"
+      ],
+      "note": "De outra pessoa: いもうとさん."
+    },
+    {
+      "id": "v-gokazoku",
+      "term": "ごかぞく",
+      "meaning": "família (de outra pessoa)",
+      "pos": "substantivo",
+      "transliteration": "gokazoku",
+      "exampleSentenceIds": [
+        "s-gokazoku"
+      ],
+      "note": "A própria família é かぞく."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-familia",
+      "title": "Família: a minha × a dos outros",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O japonês usa **palavras diferentes** para a própria família (forma humilde) e para a família dos outros (forma respeitosa)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Minha família",
+            "Família de outra pessoa"
+          ],
+          "rows": [
+            [
+              "pai",
+              "{父|ちち}",
+              "お{父|とう}さん"
+            ],
+            [
+              "mãe",
+              "{母|はは}",
+              "お{母|かあ}さん"
+            ],
+            [
+              "irmão mais velho",
+              "あに",
+              "おにいさん"
+            ],
+            [
+              "irmã mais velha",
+              "あね",
+              "おねえさん"
+            ],
+            [
+              "irmão mais novo",
+              "おとうと",
+              "おとうとさん"
+            ],
+            [
+              "irmã mais nova",
+              "いもうと",
+              "いもうとさん"
+            ],
+            [
+              "família",
+              "かぞく",
+              "ごかぞく"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Leituras especiais: お父さん = **おとうさん** e お母さん = **おかあさん**."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em casa, os filhos chamam os pais de おとうさん e おかあさん. Mas, ao falar deles para outras pessoas, dizem ちち e はは."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-familia",
+          "title": "Pai e mãe: os meus × os dos outros",
+          "dimensions": [
+            {
+              "key": "membro",
+              "label": "Membro",
+              "values": [
+                {
+                  "key": "pai",
+                  "label": "Pai"
+                },
+                {
+                  "key": "mae",
+                  "label": "Mãe"
+                }
+              ]
+            },
+            {
+              "key": "quem",
+              "label": "De quem",
+              "values": [
+                {
+                  "key": "meu",
+                  "label": "Minha família"
+                },
+                {
+                  "key": "outro",
+                  "label": "De outra pessoa"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "membro": "pai",
+                "quem": "meu"
+              },
+              "sentenceId": "s-chichi"
+            },
+            {
+              "coords": {
+                "membro": "pai",
+                "quem": "outro"
+              },
+              "sentenceId": "s-otousan"
+            },
+            {
+              "coords": {
+                "membro": "mae",
+                "quem": "meu"
+              },
+              "sentenceId": "s-haha"
+            },
+            {
+              "coords": {
+                "membro": "mae",
+                "quem": "outro"
+              },
+              "sentenceId": "s-okaasan"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-to",
+      "title": "と: \"e\" (lista fechada)",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**AとB** = \"A e B\": uma lista **fechada**, só com esses itens. と liga **substantivos**, não frases."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Para dizer \"e\" entre frases, o japonês usa outras estruturas (Tópico 5)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-to"
+        }
+      ],
+      "practice": [
+        "e2"
+      ]
+    },
+    {
+      "id": "g-ya",
+      "title": "や〜など: \"…, … etc.\" (lista aberta)",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**AやB(など)** = \"A, B e outros\": uma lista **aberta**, com só alguns exemplos. など (\"etc.\") é opcional."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Lista",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "{父|ちち}と {母|はは}",
+              "pai e mãe (só os dois)"
+            ],
+            [
+              "ブラジル{人|じん}や {日本人|にほんじん}など",
+              "brasileiros, japoneses etc. (há outros)"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ya"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-chichi",
+      "target": "わたしの {父|ちち}は エンジニアです。",
+      "translation": "Meu pai é engenheiro.",
+      "transliteration": "Watashi no chichi wa enjinia desu."
+    },
+    {
+      "id": "s-haha",
+      "target": "わたしの {母|はは}は {先生|せんせい}です。",
+      "translation": "Minha mãe é professora.",
+      "transliteration": "Watashi no haha wa sensei desu."
+    },
+    {
+      "id": "s-otousan",
+      "target": "{山田|やまだ}さんの お{父|とう}さんは エンジニアです。",
+      "translation": "O pai do Yamada é engenheiro.",
+      "transliteration": "Yamada-san no otōsan wa enjinia desu."
+    },
+    {
+      "id": "s-okaasan",
+      "target": "{山田|やまだ}さんの お{母|かあ}さんは {先生|せんせい}です。",
+      "translation": "A mãe do Yamada é professora.",
+      "transliteration": "Yamada-san no okāsan wa sensei desu."
+    },
+    {
+      "id": "s-kodomo",
+      "target": "{子|こ}どもは {学生|がくせい}です。",
+      "translation": "Meu filho é estudante.",
+      "transliteration": "Kodomo wa gakusei desu."
+    },
+    {
+      "id": "s-tomodachi",
+      "target": "ペドロさんは わたしの {友|とも}だちです。",
+      "translation": "O Pedro é meu amigo.",
+      "transliteration": "Pedoro-san wa watashi no tomodachi desu."
+    },
+    {
+      "id": "s-kyoudai",
+      "target": "{山川|やまかわ}さんの きょうだいも {学生|がくせい}です。",
+      "translation": "Os irmãos do Yamakawa também são estudantes.",
+      "transliteration": "Yamakawa-san no kyōdai mo gakusei desu."
+    },
+    {
+      "id": "s-ani",
+      "target": "あには ぎんこういんです。",
+      "translation": "Meu irmão mais velho é bancário.",
+      "transliteration": "Ani wa ginkōin desu."
+    },
+    {
+      "id": "s-ane",
+      "target": "あねは かいしゃいんです。",
+      "translation": "Minha irmã mais velha é funcionária de empresa.",
+      "transliteration": "Ane wa kaishain desu."
+    },
+    {
+      "id": "s-otouto",
+      "target": "おとうとは {学生|がくせい}です。",
+      "translation": "Meu irmão mais novo é estudante.",
+      "transliteration": "Otōto wa gakusei desu."
+    },
+    {
+      "id": "s-imouto",
+      "target": "いもうとは こうこうせいです。",
+      "translation": "Minha irmã mais nova está no ensino médio.",
+      "transliteration": "Imōto wa kōkōsei desu.",
+      "note": "こうこうせい = estudante do ensino médio."
+    },
+    {
+      "id": "s-gokazoku",
+      "target": "ごかぞくも ブラジルですか。",
+      "translation": "Sua família também é do Brasil?",
+      "transliteration": "Gokazoku mo Burajiru desu ka."
+    },
+    {
+      "id": "s-to",
+      "target": "{父|ちち}と {母|はは}は ブラジル{人|じん}です。",
+      "translation": "Meu pai e minha mãe são brasileiros.",
+      "transliteration": "Chichi to haha wa burajirujin desu."
+    },
+    {
+      "id": "s-ya",
+      "target": "クラスメートは ブラジル{人|じん}や {日本人|にほんじん}などです。",
+      "translation": "Meus colegas são brasileiros, japoneses etc.",
+      "transliteration": "Kurasumēto wa burajirujin ya nihonjin nado desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-fotos",
+      "title": "A foto da família",
+      "estimatedMinutes": 5,
+      "context": "No intervalo, a Ana mostra ao Yamakawa uma foto da família no celular.",
+      "speakers": [
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "fo-1",
+          "speaker": "yamakawa",
+          "target": "アナさん、それは {何|なん}の しゃしんですか。",
+          "translation": "Ana, que foto é essa?",
+          "transliteration": "Ana-san, sore wa nan no shashin desu ka."
+        },
+        {
+          "id": "fo-2",
+          "speaker": "ana",
+          "target": "かぞくの しゃしんです。これは {父|ちち}と {母|はは}です。",
+          "translation": "É uma foto da minha família. Estes são meu pai e minha mãe.",
+          "transliteration": "Kazoku no shashin desu. Kore wa chichi to haha desu."
+        },
+        {
+          "id": "fo-3",
+          "speaker": "yamakawa",
+          "target": "お{父|とう}さんは {先生|せんせい}ですか。",
+          "translation": "Seu pai é professor?",
+          "transliteration": "Otōsan wa sensei desu ka.",
+          "note": "O Yamakawa diz お父さん (o pai dela); a Ana responde com 父 (o próprio pai)."
+        },
+        {
+          "id": "fo-4",
+          "speaker": "ana",
+          "target": "いいえ、{父|ちち}は エンジニアです。{母|はは}は {先生|せんせい}です。",
+          "translation": "Não, meu pai é engenheiro. Minha mãe é professora.",
+          "transliteration": "Iie, chichi wa enjinia desu. Haha wa sensei desu."
+        },
+        {
+          "id": "fo-5",
+          "speaker": "yamakawa",
+          "target": "この {男|おとこ}の{人|ひと}は だれですか。",
+          "translation": "Quem é este homem?",
+          "transliteration": "Kono otoko no hito wa dare desu ka."
+        },
+        {
+          "id": "fo-6",
+          "speaker": "ana",
+          "target": "あにです。あにも エンジニアです。",
+          "translation": "É meu irmão mais velho. Ele também é engenheiro.",
+          "transliteration": "Ani desu. Ani mo enjinia desu."
+        },
+        {
+          "id": "fo-7",
+          "speaker": "yamakawa",
+          "target": "この {女|おんな}の{子|こ}は いもうとさんですか。",
+          "translation": "Esta menina é sua irmã mais nova?",
+          "transliteration": "Kono onna no ko wa imōto-san desu ka.",
+          "note": "いもうとさん = irmã mais nova **de outra pessoa**."
+        },
+        {
+          "id": "fo-8",
+          "speaker": "ana",
+          "target": "いいえ、いもうとじゃありません。あねの {子|こ}どもです。",
+          "translation": "Não, não é minha irmã. É a filha da minha irmã mais velha.",
+          "transliteration": "Iie, imōto ja arimasen. Ane no kodomo desu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Você fala do **seu** pai para um colega. Qual frase está certa?",
+      "explanation": "Para a própria família, use a forma humilde: 父.",
+      "type": "multiple_choice",
+      "question": "Meu pai é engenheiro.",
+      "options": [
+        "{父|ちち}は エンジニアです。",
+        "お{父|とう}さんは エンジニアです。",
+        "{父|ちち}さんは エンジニアです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete (lista fechada): \"Meu pai e minha mãe são brasileiros.\"",
+      "type": "fill_blank",
+      "text": "{父|ちち}[[1]] {母|はは}は ブラジル{人|じん}です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "と"
+          ]
+        }
+      ],
+      "wordBank": [
+        "と",
+        "や",
+        "の"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Você pergunta pela **mãe do Yamakawa**. Qual frase está certa?",
+      "type": "multiple_choice",
+      "question": "A mãe do Yamakawa é professora?",
+      "options": [
+        "{山川|やまかわ}さんの お{母|かあ}さんは {先生|せんせい}ですか。",
+        "{山川|やまかわ}さんの {母|はは}は {先生|せんせい}ですか。",
+        "{山川|やまかわ}さんの {母|はは}さんは {先生|せんせい}ですか。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete (lista aberta): \"brasileiros, japoneses etc.\"",
+      "type": "fill_blank",
+      "text": "ブラジル{人|じん}[[1]] {日本人|にほんじん}などです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "や"
+          ]
+        }
+      ],
+      "wordBank": [
+        "や",
+        "と",
+        "も"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "Leitura especial: お父さん = おとうさん.",
+      "type": "multiple_choice",
+      "question": "お父さん",
+      "options": [
+        "おとうさん",
+        "おちちさん",
+        "おふさん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "女の子",
+      "options": [
+        "おんなのこ",
+        "じょのこ",
+        "おんなのし"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "とも (amigo)",
+      "options": [
+        "友",
+        "父",
+        "子"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "いもうと",
+      "options": [
+        "(minha) irmã mais nova",
+        "(minha) irmã mais velha",
+        "(meu) irmão mais novo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-to",
+      "mode": "choose_translation",
+      "options": [
+        "Meu pai e minha mãe são brasileiros.",
+        "Meu pai é brasileiro e minha mãe é japonesa.",
+        "Os pais do Yamada são brasileiros."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-ani",
+      "mode": "choose_text",
+      "options": [
+        "あねは ぎんこういんです。",
+        "あには ぎんこういんです。",
+        "おとうとは ぎんこういんです。"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-tomodachi",
+      "mode": "dictation",
+      "accept": [
+        "ペドロさんは わたしの ともだちです。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Esta menina é filha da minha irmã mais velha.\"",
+      "type": "ordering",
+      "tokens": [
+        "この",
+        "{女|おんな}の{子|こ}は",
+        "あねの",
+        "{子|こ}ども",
+        "です"
+      ],
+      "distractors": [
+        "あにの"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "わたしの かぞくは {父|ちち}と {母|はは}と あにです。あには エンジニアです。",
+      "question": "Quem é engenheiro?",
+      "options": [
+        "o irmão mais velho",
+        "o pai",
+        "a mãe"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e14",
+      "skill": "listening",
+      "prompt": "O que a Ana disse?",
+      "type": "listening",
+      "sentenceId": "fo-8",
+      "mode": "choose_translation",
+      "options": [
+        "Não é minha irmã. É a filha da minha irmã mais velha.",
+        "É minha irmã mais nova e a filha dela.",
+        "Não é minha sobrinha. É minha irmã."
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,919 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l1",
+  "topicId": "basico-t5",
+  "title": "Verbos -ます e a partícula を: comer, beber, ver",
+  "summary": "A forma educada dos verbos (〜ます / 〜ません), o objeto com を e a pergunta 何を. Kanji: 食, 飲 e 見.",
+  "objectives": [
+    "Usar verbos na forma educada: afirmativa (〜ます) e negativa (〜ません)",
+    "Marcar o objeto com を (lido \"o\")",
+    "Perguntar \"o quê?\" com 何を",
+    "Ler e escrever 食, 飲 e 見"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "食",
+      "飲",
+      "見"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-taberu",
+      "char": "食",
+      "script": "kanji",
+      "meaning": "comer; comida",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ショク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "た.べる",
+            "く.う"
+          ]
+        }
+      ],
+      "strokeCount": 9,
+      "examples": [
+        {
+          "word": "{食|た}べます",
+          "meaning": "comer",
+          "vocabId": "v-tabemasu"
+        },
+        {
+          "word": "{食|しょく}どう",
+          "meaning": "refeitório"
+        }
+      ],
+      "mnemonic": "Um telhado sobre uma tigela cheia: comida."
+    },
+    {
+      "id": "k-nomu",
+      "char": "飲",
+      "script": "kanji",
+      "meaning": "beber",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "イン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "の.む"
+          ]
+        }
+      ],
+      "strokeCount": 12,
+      "examples": [
+        {
+          "word": "{飲|の}みます",
+          "meaning": "beber",
+          "vocabId": "v-nomimasu"
+        },
+        {
+          "word": "{飲|の}みもの",
+          "meaning": "bebida"
+        }
+      ],
+      "mnemonic": "Comida (飠) e uma boca bem aberta (欠): beber."
+    },
+    {
+      "id": "k-miru",
+      "char": "見",
+      "script": "kanji",
+      "meaning": "ver; olhar",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ケン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "み.る",
+            "み.せる"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{見|み}ます",
+          "meaning": "ver; assistir",
+          "vocabId": "v-mimasu"
+        }
+      ],
+      "mnemonic": "Um olho (目) sobre duas pernas: alguém que anda olhando tudo."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-tabemasu",
+      "term": "{食|た}べます",
+      "meaning": "comer",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "tabemasu",
+      "exampleSentenceIds": [
+        "s-v-tabe-aff"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 食べる."
+    },
+    {
+      "id": "v-nomimasu",
+      "term": "{飲|の}みます",
+      "meaning": "beber; tomar (remédio)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "nomimasu",
+      "exampleSentenceIds": [
+        "s-v-nomi-aff"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 飲む. Remédio também se \"bebe\": くすりを 飲みます."
+    },
+    {
+      "id": "v-mimasu",
+      "term": "{見|み}ます",
+      "meaning": "ver; assistir",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "mimasu",
+      "exampleSentenceIds": [
+        "s-v-mi-aff"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 見る."
+    },
+    {
+      "id": "v-nemasu",
+      "term": "ねます",
+      "meaning": "dormir; deitar-se",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "nemasu",
+      "exampleSentenceIds": [
+        "s-nemasu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): ねる."
+    },
+    {
+      "id": "v-okimasu",
+      "term": "おきます",
+      "meaning": "acordar; levantar-se",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "okimasu",
+      "exampleSentenceIds": [
+        "s-okimasu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): おきる."
+    },
+    {
+      "id": "v-shimasu",
+      "term": "します",
+      "meaning": "fazer",
+      "pos": "verbo (irregular)",
+      "transliteration": "shimasu",
+      "exampleSentenceIds": [
+        "s-shimasu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): する. Com esporte e estudo: テニスを します, べんきょうを します."
+    },
+    {
+      "id": "v-asagohan",
+      "term": "あさごはん",
+      "meaning": "café da manhã",
+      "pos": "substantivo",
+      "transliteration": "asagohan",
+      "exampleSentenceIds": [
+        "s-asagohan"
+      ]
+    },
+    {
+      "id": "v-hirugohan",
+      "term": "ひるごはん",
+      "meaning": "almoço",
+      "pos": "substantivo",
+      "transliteration": "hirugohan",
+      "exampleSentenceIds": [
+        "s-hirugohan"
+      ]
+    },
+    {
+      "id": "v-bangohan",
+      "term": "ばんごはん",
+      "meaning": "jantar",
+      "pos": "substantivo",
+      "transliteration": "bangohan",
+      "exampleSentenceIds": [
+        "s-bangohan"
+      ]
+    },
+    {
+      "id": "v-tamago",
+      "term": "たまご",
+      "meaning": "ovo",
+      "pos": "substantivo",
+      "transliteration": "tamago",
+      "exampleSentenceIds": [
+        "s-tamago"
+      ]
+    },
+    {
+      "id": "v-osake",
+      "term": "おさけ",
+      "meaning": "bebida alcoólica; saquê",
+      "pos": "substantivo",
+      "transliteration": "osake",
+      "exampleSentenceIds": [
+        "s-osake"
+      ]
+    },
+    {
+      "id": "v-manga",
+      "term": "まんが",
+      "meaning": "mangá; história em quadrinhos",
+      "pos": "substantivo",
+      "transliteration": "manga",
+      "exampleSentenceIds": [
+        "s-manga"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-masu",
+      "title": "A forma -ます: afirmativa e negativa",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os verbos japoneses ficam **no fim da frase**. A forma **〜ます** é a forma educada, usada com quem você não tem intimidade. Ela serve para o **presente e o futuro**: たべます = \"como\" ou \"vou comer\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmativa",
+            "Negativa",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "{食|た}べます",
+              "{食|た}べません",
+              "comer"
+            ],
+            [
+              "{飲|の}みます",
+              "{飲|の}みません",
+              "beber"
+            ],
+            [
+              "{見|み}ます",
+              "{見|み}ません",
+              "ver"
+            ],
+            [
+              "ねます",
+              "ねません",
+              "dormir"
+            ],
+            [
+              "おきます",
+              "おきません",
+              "acordar"
+            ],
+            [
+              "します",
+              "しません",
+              "fazer"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para negar, troque **ます** por **ません**. É a mesma regra para todos os verbos."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "O sujeito costuma sumir: パンを たべます já significa \"(eu) como pão\"."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-masu",
+          "title": "Três verbos, afirmativa e negativa",
+          "dimensions": [
+            {
+              "key": "verbo",
+              "label": "Verbo",
+              "values": [
+                {
+                  "key": "taberu",
+                  "label": "comer"
+                },
+                {
+                  "key": "nomu",
+                  "label": "beber"
+                },
+                {
+                  "key": "miru",
+                  "label": "ver"
+                }
+              ]
+            },
+            {
+              "key": "forma",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Afirmativa"
+                },
+                {
+                  "key": "neg",
+                  "label": "Negativa"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "verbo": "taberu",
+                "forma": "aff"
+              },
+              "sentenceId": "s-v-tabe-aff"
+            },
+            {
+              "coords": {
+                "verbo": "taberu",
+                "forma": "neg"
+              },
+              "sentenceId": "s-v-tabe-neg"
+            },
+            {
+              "coords": {
+                "verbo": "nomu",
+                "forma": "aff"
+              },
+              "sentenceId": "s-v-nomi-aff"
+            },
+            {
+              "coords": {
+                "verbo": "nomu",
+                "forma": "neg"
+              },
+              "sentenceId": "s-v-nomi-neg"
+            },
+            {
+              "coords": {
+                "verbo": "miru",
+                "forma": "aff"
+              },
+              "sentenceId": "s-v-mi-aff"
+            },
+            {
+              "coords": {
+                "verbo": "miru",
+                "forma": "neg"
+              },
+              "sentenceId": "s-v-mi-neg"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-wo",
+      "title": "を: o objeto da ação",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "パン",
+              "role": "objeto",
+              "fixed": false
+            },
+            {
+              "text": "を",
+              "role": "partícula",
+              "fixed": true
+            },
+            {
+              "text": "{食|た}べます",
+              "role": "verbo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**を** (lido \"o\") marca **o que** recebe a ação: o que se come, se bebe, se vê, se faz. A ordem é sempre **objeto + を + verbo**."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "ねます e おきます não têm objeto: nunca use を com eles."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shimasu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ocha"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e11"
+      ]
+    },
+    {
+      "id": "g-nanio",
+      "title": "何を: o quê?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar o objeto, ponha **何を (なにを)** no lugar dele e termine com か."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pergunta",
+            "Resposta"
+          ],
+          "rows": [
+            [
+              "{何|なに}を {飲|の}みますか。",
+              "おちゃを {飲|の}みます。"
+            ],
+            [
+              "ひるごはんは {何|なに}を {食|た}べますか。",
+              "おにぎりを {食|た}べます。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Aqui 何 se lê **なに** (antes de を). Antes de です, lembre: なん."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nanio"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hirugohan"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-v-tabe-aff",
+      "target": "パンを {食|た}べます。",
+      "translation": "Eu como pão.",
+      "transliteration": "Pan o tabemasu."
+    },
+    {
+      "id": "s-v-tabe-neg",
+      "target": "パンを {食|た}べません。",
+      "translation": "Eu não como pão.",
+      "transliteration": "Pan o tabemasen."
+    },
+    {
+      "id": "s-v-nomi-aff",
+      "target": "コーヒーを {飲|の}みます。",
+      "translation": "Eu tomo café.",
+      "transliteration": "Kōhī o nomimasu."
+    },
+    {
+      "id": "s-v-nomi-neg",
+      "target": "コーヒーを {飲|の}みません。",
+      "translation": "Eu não tomo café.",
+      "transliteration": "Kōhī o nomimasen."
+    },
+    {
+      "id": "s-v-mi-aff",
+      "target": "テレビを {見|み}ます。",
+      "translation": "Eu assisto TV.",
+      "transliteration": "Terebi o mimasu."
+    },
+    {
+      "id": "s-v-mi-neg",
+      "target": "テレビを {見|み}ません。",
+      "translation": "Eu não assisto TV.",
+      "transliteration": "Terebi o mimasen."
+    },
+    {
+      "id": "s-nemasu",
+      "target": "おやすみなさい。もう ねます。",
+      "translation": "Boa noite. Já vou dormir.",
+      "transliteration": "Oyasuminasai. Mō nemasu."
+    },
+    {
+      "id": "s-okimasu",
+      "target": "{毎日|まいにち} {六時|ろくじ}に おきます。",
+      "translation": "Acordo às seis todo dia.",
+      "transliteration": "Mainichi rokuji ni okimasu.",
+      "note": "に marca o horário: você vê os detalhes na lição 3."
+    },
+    {
+      "id": "s-shimasu",
+      "target": "{土|ど}よう{日|び}は テニスを します。",
+      "translation": "No sábado, jogo tênis.",
+      "transliteration": "Doyōbi wa tenisu o shimasu."
+    },
+    {
+      "id": "s-asagohan",
+      "target": "あさごはんを {食|た}べますか。",
+      "translation": "Você toma café da manhã?",
+      "transliteration": "Asagohan o tabemasu ka."
+    },
+    {
+      "id": "s-tabemasen",
+      "target": "いいえ、{食|た}べません。",
+      "translation": "Não, não tomo.",
+      "transliteration": "Iie, tabemasen."
+    },
+    {
+      "id": "s-hirugohan",
+      "target": "ひるごはんは {何|なに}を {食|た}べますか。",
+      "translation": "O que você come no almoço?",
+      "transliteration": "Hirugohan wa nani o tabemasu ka."
+    },
+    {
+      "id": "s-bangohan",
+      "target": "ばんごはんは カレーを {食|た}べます。",
+      "translation": "No jantar, como curry.",
+      "transliteration": "Bangohan wa karē o tabemasu."
+    },
+    {
+      "id": "s-tamago",
+      "target": "わたしは たまごを {食|た}べません。",
+      "translation": "Eu não como ovo.",
+      "transliteration": "Watashi wa tamago o tabemasen."
+    },
+    {
+      "id": "s-osake",
+      "target": "{山田|やまだ}{先生|せんせい}は おさけを {飲|の}みません。",
+      "translation": "O Prof. Yamada não bebe álcool.",
+      "transliteration": "Yamada-sensei wa osake o nomimasen."
+    },
+    {
+      "id": "s-manga",
+      "target": "{山川|やまかわ}さんは まんがを よみます。",
+      "translation": "O Yamakawa lê mangá.",
+      "transliteration": "Yamakawa-san wa manga o yomimasu."
+    },
+    {
+      "id": "s-nanio",
+      "target": "{何|なに}を {飲|の}みますか。",
+      "translation": "O que você vai beber?",
+      "transliteration": "Nani o nomimasu ka."
+    },
+    {
+      "id": "s-ocha",
+      "target": "おちゃを {飲|の}みます。",
+      "translation": "Vou tomar chá.",
+      "transliteration": "Ocha o nomimasu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-asagohan",
+      "title": "Café da manhã com a família anfitriã",
+      "estimatedMinutes": 4,
+      "context": "A Ana mora com a família Yamada. De manhã, a Sra. Yamada pergunta o que ela vai comer.",
+      "speakers": [
+        {
+          "id": "okusan",
+          "name": "Sra. Yamada",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "yui",
+          "name": "Yui",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "as-1",
+          "speaker": "okusan",
+          "target": "アナさん、あさごはんを {食|た}べますか。",
+          "translation": "Ana, você vai tomar café da manhã?",
+          "transliteration": "Ana-san, asagohan o tabemasu ka."
+        },
+        {
+          "id": "as-2",
+          "speaker": "ana",
+          "target": "はい、{食|た}べます。",
+          "translation": "Sim, vou.",
+          "transliteration": "Hai, tabemasu."
+        },
+        {
+          "id": "as-3",
+          "speaker": "okusan",
+          "target": "パンと ごはん、どちらを {食|た}べますか。",
+          "translation": "Pão ou arroz, qual você vai comer?",
+          "transliteration": "Pan to gohan, dochira o tabemasu ka.",
+          "note": "どちら também pergunta \"qual (de dois)?\"."
+        },
+        {
+          "id": "as-4",
+          "speaker": "ana",
+          "target": "ごはんを {食|た}べます。",
+          "translation": "Vou comer arroz.",
+          "transliteration": "Gohan o tabemasu."
+        },
+        {
+          "id": "as-5",
+          "speaker": "okusan",
+          "target": "{飲|の}みものは？ コーヒーを {飲|の}みますか。",
+          "translation": "E para beber? Vai tomar café?",
+          "transliteration": "Nomimono wa? Kōhī o nomimasu ka."
+        },
+        {
+          "id": "as-6",
+          "speaker": "ana",
+          "target": "いいえ、コーヒーは {飲|の}みません。おちゃを おねがいします。",
+          "translation": "Não, café eu não tomo. Um chá, por favor.",
+          "transliteration": "Iie, kōhī wa nomimasen. Ocha o onegai shimasu.",
+          "note": "コーヒーは 飲みません: は no lugar de を destaca o contraste (\"café, eu não tomo\")."
+        },
+        {
+          "id": "as-7",
+          "speaker": "okusan",
+          "target": "はい、どうぞ。ゆいちゃんは {何|なに}を {食|た}べますか。",
+          "translation": "Aqui está. E você, Yui, o que vai comer?",
+          "transliteration": "Hai, dōzo. Yui-chan wa nani o tabemasu ka."
+        },
+        {
+          "id": "as-8",
+          "speaker": "yui",
+          "target": "わたしは たまごを {食|た}べます！",
+          "translation": "Eu vou comer ovo!",
+          "transliteration": "Watashi wa tamago o tabemasu!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete na negativa: \"Eu não como ovo.\"",
+      "type": "fill_blank",
+      "text": "たまごを {食|た}べ[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ません"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ません",
+        "ます",
+        "ですか"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é a negativa de {見|み}ます?",
+      "type": "multiple_choice",
+      "question": "{見|み}ます",
+      "options": [
+        "{見|み}ません",
+        "{見|み}ませんです",
+        "{見|み}じゃありません"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete com a partícula: \"Tomo café.\"",
+      "type": "fill_blank",
+      "text": "コーヒー[[1]] {飲|の}みます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "を"
+          ]
+        }
+      ],
+      "wordBank": [
+        "を",
+        "は",
+        "の"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"O que você vai beber?\"",
+      "type": "fill_blank",
+      "text": "[[1]]を {飲|の}みますか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{何|なに}",
+            "なに"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{何|なに}",
+        "だれ",
+        "どこ"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "食べます",
+      "options": [
+        "たべます",
+        "しょくべます",
+        "くべます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "飲みます",
+      "options": [
+        "のみます",
+        "いんみます",
+        "よみます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "みます (ver)",
+      "options": [
+        "見",
+        "飲",
+        "食"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "おきます",
+      "options": [
+        "acordar",
+        "dormir",
+        "fazer"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "as-6",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}を {飲|の}みますか。",
+      "options": [
+        "おちゃ",
+        "コーヒー",
+        "ぎゅうにゅう"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-osake",
+      "mode": "choose_text",
+      "options": [
+        "{山田|やまだ}{先生|せんせい}は おさけを {飲|の}みません。",
+        "{山田|やまだ}{先生|せんせい}は おさけを {飲|の}みます。",
+        "{山田|やまだ}{先生|せんせい}は おちゃを {飲|の}みません。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"No sábado, jogo tênis.\"",
+      "type": "ordering",
+      "tokens": [
+        "{土|ど}よう{日|び}は",
+        "テニス",
+        "を",
+        "します"
+      ],
+      "distractors": [
+        "が"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-v-mi-aff",
+      "mode": "dictation",
+      "accept": [
+        "テレビを みます。",
+        "テレビを見ます。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "わたしは {毎日|まいにち} あさごはんを {食|た}べます。パンを {食|た}べます。コーヒーは {飲|の}みません。ぎゅうにゅうを {飲|の}みます。",
+      "question": "この {人|ひと}は あさ {何|なに}を {飲|の}みますか。",
+      "options": [
+        "ぎゅうにゅうです。",
+        "コーヒーです。",
+        "おちゃです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

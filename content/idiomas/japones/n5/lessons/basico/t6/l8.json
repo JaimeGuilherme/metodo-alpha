@@ -1,0 +1,616 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l8",
+  "topicId": "basico-t6",
+  "title": "Integração: minha casa e meu bairro",
+  "summary": "Adjetivos, あります/います, posições e contadores juntos: a Ana mostra o apartamento novo e o aluno lê um anúncio de imóvel.",
+  "objectives": [
+    "Descrever a casa e o bairro com adjetivos e あります/います",
+    "Ligar ideias contrastantes com でも",
+    "Ler um anúncio de apartamento (formato JLPT: busca de informação)"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 45,
+  "vocabulary": [
+    {
+      "id": "v-apaato",
+      "term": "アパート",
+      "meaning": "apartamento (prédio pequeno)",
+      "pos": "substantivo",
+      "transliteration": "apāto",
+      "exampleSentenceIds": [
+        "s-apaato"
+      ]
+    },
+    {
+      "id": "v-manshon",
+      "term": "マンション",
+      "meaning": "apartamento (prédio grande)",
+      "pos": "substantivo",
+      "transliteration": "manshon",
+      "exampleSentenceIds": [
+        "s-manshon"
+      ],
+      "note": "Falso amigo: não é \"mansão\", e sim um prédio de apartamentos."
+    },
+    {
+      "id": "v-erebeetaa",
+      "term": "エレベーター",
+      "meaning": "elevador",
+      "pos": "substantivo",
+      "transliteration": "erebētā",
+      "exampleSentenceIds": [
+        "s-erebeetaa"
+      ]
+    },
+    {
+      "id": "v-kaidan",
+      "term": "かいだん",
+      "meaning": "escada",
+      "pos": "substantivo",
+      "transliteration": "kaidan",
+      "exampleSentenceIds": [
+        "s-erebeetaa"
+      ]
+    },
+    {
+      "id": "v-reizouko",
+      "term": "れいぞうこ",
+      "meaning": "geladeira",
+      "pos": "substantivo",
+      "transliteration": "reizōko",
+      "exampleSentenceIds": [
+        "s-reizouko"
+      ]
+    },
+    {
+      "id": "v-hondana",
+      "term": "{本|ほん}だな",
+      "meaning": "estante de livros",
+      "pos": "substantivo",
+      "transliteration": "hondana",
+      "exampleSentenceIds": [
+        "s-hondana"
+      ]
+    },
+    {
+      "id": "v-teeburu",
+      "term": "テーブル",
+      "meaning": "mesa",
+      "pos": "substantivo",
+      "transliteration": "tēburu",
+      "exampleSentenceIds": [
+        "s-hondana"
+      ]
+    },
+    {
+      "id": "v-totemo",
+      "term": "とても",
+      "meaning": "muito",
+      "pos": "advérbio",
+      "transliteration": "totemo",
+      "exampleSentenceIds": [
+        "s-hiroi"
+      ]
+    },
+    {
+      "id": "v-hiroi",
+      "term": "ひろい",
+      "meaning": "amplo; espaçoso",
+      "pos": "adjetivo い",
+      "transliteration": "hiroi",
+      "exampleSentenceIds": [
+        "s-hiroi"
+      ]
+    },
+    {
+      "id": "v-semai",
+      "term": "せまい",
+      "meaning": "apertado; pequeno (espaço)",
+      "pos": "adjetivo い",
+      "transliteration": "semai",
+      "exampleSentenceIds": [
+        "s-semai"
+      ]
+    },
+    {
+      "id": "v-chikai",
+      "term": "ちかい",
+      "meaning": "perto",
+      "pos": "adjetivo い",
+      "transliteration": "chikai",
+      "exampleSentenceIds": [
+        "s-chikai"
+      ],
+      "note": "〜から ちかい = perto de… Antes de substantivo, prefira ちかくの: ちかくの 店."
+    },
+    {
+      "id": "v-tooi",
+      "term": "とおい",
+      "meaning": "longe",
+      "pos": "adjetivo い",
+      "transliteration": "tōi",
+      "exampleSentenceIds": [
+        "s-tooi"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-demo",
+      "title": "でも: \"mas\" no começo da frase",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**でも** começa uma nova frase com uma ideia contrária: へやは せまいです。でも、きれいです。 Já **が** liga as duas ideias numa frase só: へやは せまいですが、きれいです."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-demo"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-erebeetaa"
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-kara-chikai",
+      "title": "〜から ちかい / とおい",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**[lugar] から ちかい / とおい** = perto de / longe de: 駅から ちかいです (é perto da estação)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "No Japão, os anúncios de imóvel destacam a distância até a estação a pé (駅から あるいて 五分). É o principal fator do preço."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-apaato"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tooi"
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-apaato",
+      "target": "わたしの アパートは {駅|えき}から ちかいです。",
+      "translation": "O meu apartamento fica perto da estação.",
+      "transliteration": "Watashi no apāto wa eki kara chikai desu."
+    },
+    {
+      "id": "s-manshon",
+      "target": "あの マンションは {新|あたら}しいです。",
+      "translation": "Aquele prédio de apartamentos é novo.",
+      "transliteration": "Ano manshon wa atarashii desu."
+    },
+    {
+      "id": "s-erebeetaa",
+      "target": "エレベーターは ありませんが、かいだんが あります。",
+      "translation": "Não há elevador, mas há escada.",
+      "transliteration": "Erebētā wa arimasen ga, kaidan ga arimasu."
+    },
+    {
+      "id": "s-reizouko",
+      "target": "だいどころに {大|おお}きい れいぞうこが あります。",
+      "translation": "Há uma geladeira grande na cozinha.",
+      "transliteration": "Daidokoro ni ookii reizōko ga arimasu."
+    },
+    {
+      "id": "s-hondana",
+      "target": "テーブルの {右|みぎ}に {本|ほん}だなが あります。",
+      "translation": "À direita da mesa há uma estante.",
+      "transliteration": "Tēburu no migi ni hondana ga arimasu."
+    },
+    {
+      "id": "s-hiroi",
+      "target": "この へやは とても ひろいです。",
+      "translation": "Este quarto é muito espaçoso.",
+      "transliteration": "Kono heya wa totemo hiroi desu."
+    },
+    {
+      "id": "s-semai",
+      "target": "おふろは ちょっと せまいです。",
+      "translation": "O banheiro é um pouco apertado.",
+      "transliteration": "Ofuro wa chotto semai desu."
+    },
+    {
+      "id": "s-chikai",
+      "target": "スーパーは うちから ちかいです。",
+      "translation": "O supermercado fica perto de casa.",
+      "transliteration": "Sūpā wa uchi kara chikai desu."
+    },
+    {
+      "id": "s-tooi",
+      "target": "{会社|かいしゃ}は {駅|えき}から とおいです。",
+      "translation": "A empresa fica longe da estação.",
+      "transliteration": "Kaisha wa eki kara tōi desu."
+    },
+    {
+      "id": "s-demo",
+      "target": "へやは せまいです。でも、きれいです。",
+      "translation": "O quarto é pequeno. Mas é limpo.",
+      "transliteration": "Heya wa semai desu. Demo, kirei desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-apartamento",
+      "title": "O apartamento novo da Ana",
+      "estimatedMinutes": 5,
+      "context": "A Ana se mudou para um apartamento só dela e mostra o lugar ao Pedro.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ap-1",
+          "speaker": "pedro",
+          "target": "わあ、きれいな アパートですね。",
+          "translation": "Uau, que apartamento bonito!",
+          "transliteration": "Wā, kirei na apāto desu ne."
+        },
+        {
+          "id": "ap-2",
+          "speaker": "ana",
+          "target": "ありがとう。でも、ちょっと せまいです。",
+          "translation": "Obrigada. Mas é um pouco apertado.",
+          "transliteration": "Arigatō. Demo, chotto semai desu."
+        },
+        {
+          "id": "ap-3",
+          "speaker": "pedro",
+          "target": "{駅|えき}から ちかいですか。",
+          "translation": "Fica perto da estação?",
+          "transliteration": "Eki kara chikai desu ka."
+        },
+        {
+          "id": "ap-4",
+          "speaker": "ana",
+          "target": "ええ、あるいて {五分|ごふん}ぐらいです。ちかくに スーパーも ありますよ。",
+          "translation": "Sim, uns cinco minutos a pé. Tem um supermercado perto também.",
+          "transliteration": "Ē, aruite gofun gurai desu. Chikaku ni sūpā mo arimasu yo."
+        },
+        {
+          "id": "ap-5",
+          "speaker": "pedro",
+          "target": "べんりですね。{何|なん}がいですか。",
+          "translation": "Que prático. Fica em que andar?",
+          "transliteration": "Benri desu ne. Nangai desu ka."
+        },
+        {
+          "id": "ap-6",
+          "speaker": "ana",
+          "target": "{三|さん}がいです。エレベーターは ありませんが、かいだんが あります。",
+          "translation": "No terceiro. Não tem elevador, mas tem escada.",
+          "transliteration": "Sangai desu. Erebētā wa arimasen ga, kaidan ga arimasu."
+        },
+        {
+          "id": "ap-7",
+          "speaker": "pedro",
+          "target": "あ、ねこが いますね！",
+          "translation": "Ah, tem um gato!",
+          "transliteration": "A, neko ga imasu ne!"
+        },
+        {
+          "id": "ap-8",
+          "speaker": "ana",
+          "target": "となりの {人|ひと}の ねこです。よく {来|き}ますよ。",
+          "translation": "É o gato do vizinho. Ele vem sempre.",
+          "transliteration": "Tonari no hito no neko desu. Yoku kimasu yo."
+        }
+      ]
+    },
+    {
+      "id": "sit-bairro",
+      "title": "Como é o seu bairro?",
+      "estimatedMinutes": 3,
+      "context": "Na aula, o Prof. Yamada pede que a Ana descreva o bairro novo.",
+      "speakers": [
+        {
+          "id": "yamada",
+          "name": "Prof. Yamada",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "br-1",
+          "speaker": "yamada",
+          "target": "アナさんの まちは どんな まちですか。",
+          "translation": "Ana, como é o seu bairro?",
+          "transliteration": "Ana-san no machi wa donna machi desu ka."
+        },
+        {
+          "id": "br-2",
+          "speaker": "ana",
+          "target": "しずかな まちです。こうえんが {多|おお}いです。",
+          "translation": "É um bairro tranquilo. Tem muitos parques.",
+          "transliteration": "Shizuka na machi desu. Kōen ga ōi desu."
+        },
+        {
+          "id": "br-3",
+          "speaker": "ana",
+          "target": "でも、レストランは {少|すく}ないです。",
+          "translation": "Mas tem poucos restaurantes.",
+          "transliteration": "Demo, resutoran wa sukunai desu."
+        },
+        {
+          "id": "br-4",
+          "speaker": "yamada",
+          "target": "そうですか。{駅|えき}の {前|まえ}は にぎやかですか。",
+          "translation": "Entendo. E a frente da estação é movimentada?",
+          "transliteration": "Sō desu ka. Eki no mae wa nigiyaka desu ka."
+        },
+        {
+          "id": "br-5",
+          "speaker": "ana",
+          "target": "はい。{駅|えき}の {前|まえ}に {大|おお}きい デパートが あります。",
+          "translation": "Sim. Em frente à estação há uma loja de departamentos grande.",
+          "transliteration": "Hai. Eki no mae ni ookii depāto ga arimasu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"O quarto é pequeno. Mas é limpo.\"",
+      "type": "fill_blank",
+      "text": "へやは せまいです。[[1]]、きれいです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "でも"
+          ]
+        }
+      ],
+      "wordBank": [
+        "でも",
+        "そして",
+        "それから"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Fica perto da estação.\"",
+      "type": "fill_blank",
+      "text": "{駅|えき}[[1]] ちかいです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "から"
+          ]
+        }
+      ],
+      "wordBank": [
+        "から",
+        "に",
+        "で"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual é o oposto de とおい?",
+      "type": "multiple_choice",
+      "question": "とおい ↔ ?",
+      "options": [
+        "ちかい",
+        "ひろい",
+        "せまい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "explanation": "Falso amigo: マンション é um **prédio de apartamentos**.",
+      "type": "multiple_choice",
+      "question": "マンション",
+      "options": [
+        "prédio de apartamentos",
+        "mansão",
+        "casa térrea"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "せまい",
+      "options": [
+        "apertado",
+        "espaçoso",
+        "longe"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "type": "multiple_choice",
+      "question": "Há uma geladeira grande na cozinha.",
+      "options": [
+        "だいどころに {大|おお}きい れいぞうこが あります。",
+        "だいどころに {大|おお}きい れいぞうこが います。",
+        "だいどころで {大|おお}きい れいぞうこが あります。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "ap-4",
+      "mode": "choose_text",
+      "question": "アナさんの アパートは {駅|えき}から あるいて {何分|なんぷん}ぐらいですか。",
+      "options": [
+        "{五分|ごふん}",
+        "{十分|じゅっぷん}",
+        "{三分|さんぷん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "ap-6",
+      "mode": "choose_text",
+      "question": "アナさんの へやは {何|なん}がいですか。",
+      "options": [
+        "{三|さん}がい",
+        "{一|いっ}かい",
+        "{五|ご}かい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "br-3",
+      "mode": "choose_text",
+      "question": "アナさんの まちは {何|なに}が {少|すく}ないですか。",
+      "options": [
+        "レストラン",
+        "こうえん",
+        "デパート"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-hiroi",
+      "mode": "dictation",
+      "accept": [
+        "この へやは とても ひろいです。"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"À direita da mesa há uma estante.\"",
+      "type": "ordering",
+      "tokens": [
+        "テーブルの",
+        "{右|みぎ}に",
+        "{本|ほん}だなが",
+        "あります"
+      ],
+      "distractors": [
+        "います"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "explanation": "A é perto, mas apertado; B é espaçoso, mas fica a 15 minutos. Só **C** é espaçoso e fica a 8 minutos.",
+      "type": "multiple_choice",
+      "passage": "【アパート A】{駅|えき}から あるいて {三分|さんぷん}・{二|に}かい・{六万|ろくまん}{円|えん}・せまい\n【アパート B】{駅|えき}から あるいて {十五分|じゅうごふん}・{一|いっ}かい・{四万|よんまん}{円|えん}・ひろい\n【アパート C】{駅|えき}から あるいて {八分|はっぷん}・{三|さん}がい・{五万|ごまん}{円|えん}・ひろい",
+      "question": "ひろい アパートが いいです。{駅|えき}から あるいて {十分|じゅっぷん}ぐらいまでが いいです。どれが いいですか。",
+      "options": [
+        "C",
+        "A",
+        "B"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "explanation": "B custa 40 mil ienes (四万円).",
+      "type": "multiple_choice",
+      "passage": "【アパート A】{駅|えき}から あるいて {三分|さんぷん}・{二|に}かい・{六万|ろくまん}{円|えん}・せまい\n【アパート B】{駅|えき}から あるいて {十五分|じゅうごふん}・{一|いっ}かい・{四万|よんまん}{円|えん}・ひろい\n【アパート C】{駅|えき}から あるいて {八分|はっぷん}・{三|さん}がい・{五万|ごまん}{円|えん}・ひろい",
+      "question": "{四万|よんまん}{円|えん}の アパートは どれですか。",
+      "options": [
+        "B",
+        "A",
+        "C"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

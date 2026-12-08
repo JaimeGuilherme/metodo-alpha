@@ -1,0 +1,733 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l5",
+  "topicId": "basico-t2",
+  "title": "Família",
+  "summary": "Os parentes mais próximos, o 's com pessoas (Carol's husband), o falso cognato parents e Who is he?",
+  "objectives": [
+    "Falar da própria família e da família dos outros",
+    "Usar possessivos e 's com parentes",
+    "Não confundir parents (pais) com relatives (parentes)"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-family",
+      "term": "family",
+      "meaning": "família",
+      "pos": "substantivo",
+      "transliteration": "/ˈfæməli/",
+      "exampleSentenceIds": [
+        "t2l5-s1"
+      ],
+      "note": "Sílaba forte na primeira: \"FÉ-mə-li\"."
+    },
+    {
+      "id": "v-mother",
+      "term": "mother",
+      "meaning": "mãe",
+      "pos": "substantivo",
+      "transliteration": "/ˈmʌðɚ/",
+      "exampleSentenceIds": [
+        "t2l5-s2"
+      ],
+      "note": "No dia a dia: *mom* /mɑːm/ (EUA). Como nome, com maiúscula: *Hi, Mom!*"
+    },
+    {
+      "id": "v-father",
+      "term": "father",
+      "meaning": "pai",
+      "pos": "substantivo",
+      "transliteration": "/ˈfɑːðɚ/",
+      "exampleSentenceIds": [
+        "t2l5-s2"
+      ],
+      "note": "No dia a dia: *dad* /dæd/. *Hi, Dad!*"
+    },
+    {
+      "id": "v-parents",
+      "term": "parents",
+      "meaning": "pais (pai e mãe)",
+      "pos": "substantivo (plural)",
+      "transliteration": "/ˈperənts/",
+      "exampleSentenceIds": [
+        "t2l5-s3"
+      ],
+      "note": "**Falso cognato:** *parents* = pai e mãe. \"Parentes\" é *relatives*."
+    },
+    {
+      "id": "v-brother",
+      "term": "brother",
+      "meaning": "irmão",
+      "pos": "substantivo",
+      "transliteration": "/ˈbrʌðɚ/",
+      "exampleSentenceIds": [
+        "t2l5-s4"
+      ]
+    },
+    {
+      "id": "v-sister",
+      "term": "sister",
+      "meaning": "irmã",
+      "pos": "substantivo",
+      "transliteration": "/ˈsɪstɚ/",
+      "exampleSentenceIds": [
+        "t2l5-s5"
+      ]
+    },
+    {
+      "id": "v-son",
+      "term": "son",
+      "meaning": "filho",
+      "pos": "substantivo",
+      "transliteration": "/sʌn/",
+      "exampleSentenceIds": [
+        "t2l5-s9"
+      ],
+      "note": "Mesmo som de *sun* (sol)."
+    },
+    {
+      "id": "v-daughter",
+      "term": "daughter",
+      "meaning": "filha",
+      "pos": "substantivo",
+      "transliteration": "/ˈdɑːtɚ/",
+      "exampleSentenceIds": [
+        "t2l5-s9"
+      ],
+      "note": "O *gh* é mudo: \"DÁA-tər\"."
+    },
+    {
+      "id": "v-husband",
+      "term": "husband",
+      "meaning": "marido",
+      "pos": "substantivo",
+      "transliteration": "/ˈhʌzbənd/",
+      "exampleSentenceIds": [
+        "t2l5-s6"
+      ],
+      "note": "O *s* soa /z/: \"HÂZ-bənd\"."
+    },
+    {
+      "id": "v-wife",
+      "term": "wife",
+      "meaning": "esposa, mulher (casada)",
+      "pos": "substantivo",
+      "transliteration": "/waɪf/",
+      "exampleSentenceIds": [
+        "t2l5-s7"
+      ],
+      "note": "Plural irregular: *wives*."
+    },
+    {
+      "id": "v-child",
+      "term": "child",
+      "meaning": "criança; filho, filha",
+      "pos": "substantivo",
+      "transliteration": "/tʃaɪld/",
+      "exampleSentenceIds": [
+        "t2l5-s14"
+      ],
+      "note": "Plural irregular: *children* /ˈtʃɪldrən/. *Children* também é \"filhos\" (meninos e meninas)."
+    },
+    {
+      "id": "v-grandparents",
+      "term": "grandparents",
+      "meaning": "avós",
+      "pos": "substantivo (plural)",
+      "transliteration": "/ˈɡrænperənts/",
+      "exampleSentenceIds": [
+        "t2l5-s10"
+      ],
+      "note": "Avó = *grandmother* (*grandma*); avô = *grandfather* (*grandpa*)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-familia",
+      "title": "Falar da família",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para falar da família, junte o que você já sabe: **possessivo** + parente, ou **nome + 's** + parente."
+        },
+        {
+          "type": "pattern",
+          "label": "Com possessivo",
+          "slots": [
+            {
+              "text": "my / his / her / their",
+              "fixed": true
+            },
+            {
+              "text": "parente",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Com 's",
+          "slots": [
+            {
+              "text": "<nome>'s",
+              "fixed": true
+            },
+            {
+              "text": "parente",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**Falso cognato:** *parents* são **pai e mãe**. Para \"parentes\" (tios, primos…), use *relatives*.\n\n- ✗ *My parents are my uncles and cousins.*\n- ✓ *My parents are Helena and Paulo.*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *mother*, *father* e *brother* têm /ð/ no meio (língua entre os dentes, com voz). E *daughter* tem o *gh* mudo."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-who-family",
+      "title": "Quem é? Who is he? / Who is she?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar sobre alguém numa foto, use **Who is he?** / **Who is she?** A resposta normalmente traz o parentesco e mais um detalhe (profissão, idade, origem)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, os filhos costumam chamar os pais de *Mom* e *Dad*, com letra maiúscula quando a palavra é usada como nome: *Thank you, Mom!*"
+        }
+      ],
+      "practice": [
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t2l5-s1",
+      "target": "This is my family.",
+      "translation": "Esta é a minha família."
+    },
+    {
+      "id": "t2l5-s2",
+      "target": "My mother is a teacher, and my father is a doctor.",
+      "translation": "A minha mãe é professora, e o meu pai é médico."
+    },
+    {
+      "id": "t2l5-s3",
+      "target": "My parents are from Belo Horizonte.",
+      "translation": "Os meus pais são de Belo Horizonte.",
+      "highlight": [
+        "parents"
+      ]
+    },
+    {
+      "id": "t2l5-s4",
+      "target": "Davi is my brother. He's a student.",
+      "translation": "O Davi é o meu irmão. Ele é estudante."
+    },
+    {
+      "id": "t2l5-s5",
+      "target": "Carol is my sister. She's a nurse.",
+      "translation": "A Carol é a minha irmã. Ela é enfermeira."
+    },
+    {
+      "id": "t2l5-s6",
+      "target": "Carol's husband is Marcos.",
+      "translation": "O marido da Carol é o Marcos."
+    },
+    {
+      "id": "t2l5-s7",
+      "target": "Tom's wife is Kate.",
+      "translation": "A esposa do Tom é a Kate."
+    },
+    {
+      "id": "t2l5-s8",
+      "target": "Their children are Ben and Lily.",
+      "translation": "Os filhos deles são o Ben e a Lily.",
+      "note": "*Children* = filhos (meninos e meninas juntos) ou crianças."
+    },
+    {
+      "id": "t2l5-s9",
+      "target": "Ben is Tom's son, and Lily is his daughter.",
+      "translation": "O Ben é o filho do Tom, e a Lily é a filha dele."
+    },
+    {
+      "id": "t2l5-s10",
+      "target": "My grandparents are from Brazil, too.",
+      "translation": "Os meus avós também são do Brasil."
+    },
+    {
+      "id": "t2l5-s11",
+      "target": "Is she your sister? No, she's my mother!",
+      "translation": "Ela é a sua irmã? Não, ela é a minha mãe!"
+    },
+    {
+      "id": "t2l5-s12",
+      "target": "Who is he? He's my brother.",
+      "translation": "Quem é ele? Ele é o meu irmão."
+    },
+    {
+      "id": "t2l5-s13",
+      "target": "My family is Brazilian.",
+      "translation": "A minha família é brasileira."
+    },
+    {
+      "id": "t2l5-s14",
+      "target": "Lily is a child. She's five.",
+      "translation": "A Lily é uma criança. Ela tem cinco anos."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t2l5-d1",
+      "title": "A família da Bia",
+      "context": "No intervalo, a Bia mostra à Emma, no celular, uma foto da família dela.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l5-d1-1",
+          "target": "Bia, who is she?",
+          "translation": "Bia, quem é ela?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-2",
+          "target": "She's my mother, Helena. She's a teacher.",
+          "translation": "É a minha mãe, a Helena. Ela é professora.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-3",
+          "target": "And who is he?",
+          "translation": "E quem é ele?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-4",
+          "target": "He's my father, Paulo. He's a doctor.",
+          "translation": "É o meu pai, o Paulo. Ele é médico.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-5",
+          "target": "Is she your sister?",
+          "translation": "Ela é a sua irmã?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-6",
+          "target": "Yes, she is. Her name is Carol. She's a nurse.",
+          "translation": "Sim, é. O nome dela é Carol. Ela é enfermeira.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-7",
+          "target": "And who is he? Your brother?",
+          "translation": "E quem é ele? O seu irmão?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-8",
+          "target": "No, he isn't. He's Carol's husband, Marcos. My brother is Davi. He's nineteen.",
+          "translation": "Não, não é. É o marido da Carol, o Marcos. O meu irmão é o Davi. Ele tem dezenove anos.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-9",
+          "target": "Nineteen! Is he a student?",
+          "translation": "Dezenove! Ele é estudante?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-10",
+          "target": "Yes, he is.",
+          "translation": "Sim, é.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t2l5-d2",
+      "title": "A família do Tom",
+      "context": "Na mesa do Tom há um porta-retratos. A Bia pergunta sobre ele.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l5-d2-1",
+          "target": "Bia, this is my family.",
+          "translation": "Bia, esta é a minha família.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l5-d2-2",
+          "target": "This is my wife, Kate. She's a doctor.",
+          "translation": "Esta é a minha esposa, a Kate. Ela é médica.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l5-d2-3",
+          "target": "And these children?",
+          "translation": "E estas crianças?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d2-4",
+          "target": "They're our children, Ben and Lily. Ben is eight, and Lily is five.",
+          "translation": "São os nossos filhos, o Ben e a Lily. O Ben tem oito anos, e a Lily tem cinco.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l5-d2-5",
+          "target": "Oh, nice!",
+          "translation": "Ah, que legal!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *parents*?",
+      "question": "my parents",
+      "options": [
+        "meus pais (pai e mãe)",
+        "meus parentes",
+        "meus avós"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso cognato: *parents* = pai e mãe; parentes = *relatives*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"O marido da Carol é o Marcos.\"",
+      "text": "Carol's [[1]] is Marcos.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "husband"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "O Ben é filho do Tom. Complete.",
+      "question": "Ben is Tom's ___.",
+      "options": [
+        "son",
+        "daughter",
+        "wife"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o plural de *child*?",
+      "question": "one child, two…",
+      "options": [
+        "children",
+        "childs",
+        "childrens"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"A Lily é a filha dele.\"",
+      "text": "Lily is [[1]] daughter.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "his"
+          ]
+        }
+      ],
+      "explanation": "A filha é do Tom (homem) → *his*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Os meus pais são de Belo Horizonte.\"",
+      "sentenceId": "t2l5-s3",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t2l5-s5",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Carol is my sister. She's a nurse.",
+        "Carol is my sister. She's a teacher.",
+        "Carol is my mother. She's a nurse."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você aponta para um homem numa foto. Como pergunta quem é?",
+      "question": "Escolha a pergunta.",
+      "options": [
+        "Who is he?",
+        "Who is she?",
+        "What is he?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t2l5-s9",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O Ben é o filho do Tom, e a Lily é a filha dele.",
+        "O Ben é o irmão do Tom, e a Lily é a irmã dele.",
+        "O Ben é o filho da Kate, e a Lily é a filha dela."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em qual palavra o *gh* é mudo?",
+      "question": "Escolha a palavra.",
+      "options": [
+        "daughter",
+        "brother",
+        "mother"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t2l5-s1",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "This is my family."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"avós\"?",
+      "question": "avós",
+      "options": [
+        "grandparents",
+        "parents",
+        "children"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O Davi é o meu irmão. Ele é estudante.\"",
+      "sentenceId": "t2l5-s4",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t2l5-s1",
+        "t2l5-s2",
+        "t2l5-s3",
+        "t2l5-s4",
+        "t2l5-s5",
+        "t2l5-s6",
+        "t2l5-s7",
+        "t2l5-s8",
+        "t2l5-s9",
+        "t2l5-s10",
+        "t2l5-s11",
+        "t2l5-s12",
+        "t2l5-s13",
+        "t2l5-s14",
+        "t2l5-d1-1",
+        "t2l5-d1-2",
+        "t2l5-d1-3",
+        "t2l5-d1-4",
+        "t2l5-d1-5",
+        "t2l5-d1-6",
+        "t2l5-d1-7",
+        "t2l5-d1-8",
+        "t2l5-d1-9",
+        "t2l5-d1-10",
+        "t2l5-d2-1",
+        "t2l5-d2-2",
+        "t2l5-d2-3",
+        "t2l5-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

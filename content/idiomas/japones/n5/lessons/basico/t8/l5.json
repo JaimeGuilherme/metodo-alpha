@@ -1,0 +1,724 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t8-l5",
+  "topicId": "basico-t8",
+  "title": "Antes, depois e quando: 〜前に, 〜た 後で e 〜とき",
+  "summary": "Situar ações no tempo: antes de fazer (dicionário + 前に), depois de fazer (た + 後で) e quando (〜とき).",
+  "objectives": [
+    "Dizer \"antes de fazer…\" com dicionário + 前に",
+    "Dizer \"depois de fazer…\" com た + 後で",
+    "Dizer \"quando…\" com 〜とき (verbos, adjetivos e substantivos)"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-maeni",
+      "term": "〜{前|まえ}に",
+      "meaning": "antes de…",
+      "pos": "expressão",
+      "transliteration": "mae ni",
+      "exampleSentenceIds": [
+        "s-maeni"
+      ],
+      "note": "Verbo na forma de dicionário + 前に; substantivo + の 前に."
+    },
+    {
+      "id": "v-atode",
+      "term": "〜{後|あと}で",
+      "meaning": "depois de…",
+      "pos": "expressão",
+      "transliteration": "ato de",
+      "exampleSentenceIds": [
+        "s-atode"
+      ],
+      "note": "Verbo na forma た + 後で; substantivo + の 後で."
+    },
+    {
+      "id": "v-toki",
+      "term": "〜とき",
+      "meaning": "quando…; na época em que…",
+      "pos": "substantivo",
+      "transliteration": "toki",
+      "exampleSentenceIds": [
+        "s-toki"
+      ],
+      "note": "Em kanji: 時 (aqui em kana, como é comum)."
+    },
+    {
+      "id": "v-junbi",
+      "term": "じゅんび",
+      "meaning": "preparação; preparativos",
+      "pos": "substantivo",
+      "transliteration": "junbi",
+      "exampleSentenceIds": [
+        "s-junbi"
+      ],
+      "note": "じゅんびを します = preparar(-se)."
+    },
+    {
+      "id": "v-yoyaku",
+      "term": "よやく",
+      "meaning": "reserva",
+      "pos": "substantivo",
+      "transliteration": "yoyaku",
+      "exampleSentenceIds": [
+        "s-yoyaku"
+      ],
+      "note": "よやくします = reservar."
+    },
+    {
+      "id": "v-shirabemasu",
+      "term": "しらべます",
+      "meaning": "pesquisar; verificar",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "shirabemasu",
+      "exampleSentenceIds": [
+        "s-shiraberu"
+      ],
+      "note": "Forma de dicionário: しらべる."
+    },
+    {
+      "id": "v-kimemasu",
+      "term": "きめます",
+      "meaning": "decidir",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "kimemasu",
+      "exampleSentenceIds": [
+        "s-kimeru"
+      ],
+      "note": "Forma de dicionário: きめる."
+    },
+    {
+      "id": "v-hajimemasu",
+      "term": "はじめます",
+      "meaning": "começar (algo)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "hajimemasu",
+      "exampleSentenceIds": [
+        "s-hajimeru"
+      ],
+      "note": "Forma de dicionário: はじめる."
+    },
+    {
+      "id": "v-owarimasu",
+      "term": "おわります",
+      "meaning": "terminar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "owarimasu",
+      "exampleSentenceIds": [
+        "s-owaru"
+      ],
+      "note": "Forma de dicionário: おわる."
+    },
+    {
+      "id": "v-mukashi",
+      "term": "むかし",
+      "meaning": "antigamente; há muito tempo",
+      "pos": "substantivo",
+      "transliteration": "mukashi",
+      "exampleSentenceIds": [
+        "s-mukashi"
+      ]
+    },
+    {
+      "id": "v-kakarimasu",
+      "term": "かかります",
+      "meaning": "levar (tempo); custar (dinheiro)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "kakarimasu",
+      "exampleSentenceIds": [
+        "s-toki"
+      ],
+      "note": "Forma de dicionário: かかる. どのぐらい かかりますか = quanto tempo leva?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-maeni",
+      "title": "〜前に: antes de…",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Verbo",
+              "forma de **dicionário** + 前に",
+              "ねる {前|まえ}に (antes de dormir)"
+            ],
+            [
+              "Substantivo",
+              "+ の 前に",
+              "しょくじの {前|まえ}に (antes da refeição)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Antes de 前に, o verbo fica **sempre** na forma de dicionário, mesmo falando do passado: 日本へ 来る 前に、日本語を べんきょうしました."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-maeni"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-maeni-n"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shiraberu"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-atode",
+      "title": "〜た 後で: depois de…",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Verbo",
+              "forma **た** + 後で",
+              "おわった {後|あと}で (depois de terminar)"
+            ],
+            [
+              "Substantivo",
+              "+ の 後で",
+              "しごとの {後|あと}で (depois do trabalho)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Compare com 〜てから (Tópico 7): os dois significam \"depois\", mas てから destaca a ordem imediata; 後で é mais neutro."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-atode"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-atode-n"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-mae-ato",
+          "title": "Antes × depois",
+          "dimensions": [
+            {
+              "key": "quando",
+              "label": "Quando",
+              "values": [
+                {
+                  "key": "mae",
+                  "label": "Antes (前に)"
+                },
+                {
+                  "key": "ato",
+                  "label": "Depois (後で)"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "quando": "mae"
+              },
+              "sentenceId": "s-maeni-n"
+            },
+            {
+              "coords": {
+                "quando": "ato"
+              },
+              "sentenceId": "s-atode-n"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-toki",
+      "title": "〜とき: quando…",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Verbo",
+              "dicionário / た + とき",
+              "{日本|にほん}へ {来|く}る とき"
+            ],
+            [
+              "Adjetivo い",
+              "+ とき",
+              "さむい とき"
+            ],
+            [
+              "Adjetivo な",
+              "+ な とき",
+              "ひまな とき"
+            ],
+            [
+              "Substantivo",
+              "+ の とき",
+              "{子|こ}どもの とき"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "{子|こ}どもの とき (quando era criança) é uma das frases mais úteis para contar histórias."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-toki-n"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-toki-adj"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-toki-i"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-maeni",
+      "target": "ねる {前|まえ}に、はを みがきます。",
+      "translation": "Escovo os dentes antes de dormir.",
+      "transliteration": "Neru mae ni, ha o migakimasu."
+    },
+    {
+      "id": "s-maeni-n",
+      "target": "しょくじの {前|まえ}に、{手|て}を あらいます。",
+      "translation": "Lavo as mãos antes das refeições.",
+      "transliteration": "Shokuji no mae ni, te o araimasu."
+    },
+    {
+      "id": "s-atode",
+      "target": "じゅぎょうが おわった {後|あと}で、{友|とも}だちと カフェへ {行|い}きます。",
+      "translation": "Depois que a aula termina, vou ao café com amigos.",
+      "transliteration": "Jugyō ga owatta ato de, tomodachi to kafe e ikimasu."
+    },
+    {
+      "id": "s-atode-n",
+      "target": "しごとの {後|あと}で、ジムへ {行|い}きます。",
+      "translation": "Depois do trabalho, vou à academia.",
+      "transliteration": "Shigoto no ato de, jimu e ikimasu."
+    },
+    {
+      "id": "s-toki",
+      "target": "{日本|にほん}へ {来|く}る とき、ひこうきで {二十四時間|にじゅうよじかん} かかりました。",
+      "translation": "Quando vim ao Japão, levei 24 horas de avião.",
+      "transliteration": "Nihon e kuru toki, hikōki de nijūyojikan kakarimashita."
+    },
+    {
+      "id": "s-toki-n",
+      "target": "{子|こ}どもの とき、サッカーが すきでした。",
+      "translation": "Quando era criança, gostava de futebol.",
+      "transliteration": "Kodomo no toki, sakkā ga suki deshita."
+    },
+    {
+      "id": "s-toki-adj",
+      "target": "ひまな とき、えいがを {見|み}ます。",
+      "translation": "Quando estou livre, vejo filmes.",
+      "transliteration": "Hima na toki, eiga o mimasu."
+    },
+    {
+      "id": "s-toki-i",
+      "target": "さむい とき、おんせんに {入|はい}りたいです。",
+      "translation": "Quando está frio, dá vontade de entrar numa fonte termal.",
+      "transliteration": "Samui toki, onsen ni hairitai desu."
+    },
+    {
+      "id": "s-junbi",
+      "target": "りょこうの じゅんびを しています。",
+      "translation": "Estou preparando a viagem.",
+      "transliteration": "Ryokō no junbi o shite imasu."
+    },
+    {
+      "id": "s-yoyaku",
+      "target": "ホテルを よやくしました。",
+      "translation": "Reservei o hotel.",
+      "transliteration": "Hoteru o yoyaku shimashita."
+    },
+    {
+      "id": "s-shiraberu",
+      "target": "{行|い}く {前|まえ}に、インターネットで しらべます。",
+      "translation": "Antes de ir, pesquiso na internet.",
+      "transliteration": "Iku mae ni, intānetto de shirabemasu."
+    },
+    {
+      "id": "s-kimeru",
+      "target": "りょこうの {日|ひ}を きめましょう。",
+      "translation": "Vamos decidir o dia da viagem.",
+      "transliteration": "Ryokō no hi o kimemashō."
+    },
+    {
+      "id": "s-hajimeru",
+      "target": "{九時|くじ}に しごとを はじめます。",
+      "translation": "Começo a trabalhar às nove.",
+      "transliteration": "Kuji ni shigoto o hajimemasu."
+    },
+    {
+      "id": "s-owaru",
+      "target": "じゅぎょうは {九時|くじ}に おわります。",
+      "translation": "A aula termina às nove.",
+      "transliteration": "Jugyō wa kuji ni owarimasu."
+    },
+    {
+      "id": "s-mukashi",
+      "target": "むかし、ここに {古|ふる}い おてらが ありました。",
+      "translation": "Antigamente, havia um templo antigo aqui.",
+      "transliteration": "Mukashi, koko ni furui otera ga arimashita."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-antes",
+      "title": "Antes de vir ao Japão",
+      "estimatedMinutes": 4,
+      "context": "A Sra. Sato pergunta à Ana como foi a preparação para vir ao Japão.",
+      "speakers": [
+        {
+          "id": "satou",
+          "name": "Sra. Sato",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "mk-1",
+          "speaker": "satou",
+          "target": "アナさんは {日本|にほん}へ {来|く}る {前|まえ}に、{日本語|にほんご}を べんきょうしましたか。",
+          "translation": "Ana, você estudou japonês antes de vir ao Japão?",
+          "transliteration": "Ana-san wa Nihon e kuru mae ni, nihongo o benkyō shimashita ka."
+        },
+        {
+          "id": "mk-2",
+          "speaker": "ana",
+          "target": "はい、{少|すこ}し べんきょうしました。ひらがなと カタカナを おぼえました。",
+          "translation": "Sim, estudei um pouco. Decorei o hiragana e o katakana.",
+          "transliteration": "Hai, sukoshi benkyō shimashita. Hiragana to katakana o oboemashita."
+        },
+        {
+          "id": "mk-3",
+          "speaker": "satou",
+          "target": "{子|こ}どもの とき、{日本|にほん}の アニメを {見|み}ましたか。",
+          "translation": "Quando era criança, você via anime japonês?",
+          "transliteration": "Kodomo no toki, Nihon no anime o mimashita ka."
+        },
+        {
+          "id": "mk-4",
+          "speaker": "ana",
+          "target": "ええ、{毎日|まいにち} {見|み}ました！ だから、{日本|にほん}に {来|き}たかったです。",
+          "translation": "Sim, todo dia! Por isso eu queria vir ao Japão.",
+          "transliteration": "Ē, mainichi mimashita! Dakara, Nihon ni kitakatta desu."
+        },
+        {
+          "id": "mk-5",
+          "speaker": "satou",
+          "target": "{日本|にほん}へ {来|き}た {後|あと}で、いちばん びっくりした ことは {何|なん}ですか。",
+          "translation": "Depois que chegou, o que mais te surpreendeu?",
+          "transliteration": "Nihon e kita ato de, ichiban bikkuri shita koto wa nan desu ka.",
+          "note": "びっくりした こと = o que (me) surpreendeu (forma た + こと)."
+        },
+        {
+          "id": "mk-6",
+          "speaker": "ana",
+          "target": "{電車|でんしゃ}です。{時間|じかん}が とても せいかくですから。",
+          "translation": "Os trens. Porque são muito pontuais.",
+          "transliteration": "Densha desu. Jikan ga totemo seikaku desu kara.",
+          "note": "せいかく = preciso, pontual."
+        },
+        {
+          "id": "mk-7",
+          "speaker": "satou",
+          "target": "そうですね。でも、あさは {人|ひと}が {多|おお}くて たいへんですよ。",
+          "translation": "É verdade. Mas de manhã ficam lotados, é puxado.",
+          "transliteration": "Sō desu ne. Demo, asa wa hito ga ōkute taihen desu yo."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Escovo os dentes antes de dormir.\"",
+      "explanation": "Antes de 前に: forma de **dicionário**.",
+      "type": "fill_blank",
+      "text": "[[1]] {前|まえ}に、はを みがきます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ねる"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ねる",
+        "ねた",
+        "ねて"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Lavo as mãos antes das refeições.\"",
+      "type": "fill_blank",
+      "text": "しょくじ[[1]] {前|まえ}に、{手|て}を あらいます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "の"
+          ]
+        }
+      ],
+      "wordBank": [
+        "の",
+        "な",
+        "を"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Depois que a aula termina, vou ao café.\"",
+      "explanation": "Antes de 後で: forma **た**.",
+      "type": "fill_blank",
+      "text": "じゅぎょうが [[1]] {後|あと}で、カフェへ {行|い}きます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "おわった"
+          ]
+        }
+      ],
+      "wordBank": [
+        "おわった",
+        "おわる",
+        "おわって"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "type": "multiple_choice",
+      "question": "Depois do trabalho, vou à academia.",
+      "options": [
+        "しごとの {後|あと}で、ジムへ {行|い}きます。",
+        "しごと {後|あと}で、ジムへ {行|い}きます。",
+        "しごとた {後|あと}で、ジムへ {行|い}きます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete: \"Quando estou livre, vejo filmes.\"",
+      "type": "fill_blank",
+      "text": "ひま[[1]] とき、えいがを {見|み}ます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "な"
+          ]
+        }
+      ],
+      "wordBank": [
+        "な",
+        "の",
+        "い"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "よやく",
+      "options": [
+        "reserva",
+        "preparação",
+        "pesquisa"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "むかし",
+      "options": [
+        "antigamente",
+        "depois",
+        "um dia"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "mk-2",
+      "mode": "choose_text",
+      "question": "アナさんは {日本|にほん}へ {来|く}る {前|まえ}に {何|なに}を おぼえましたか。",
+      "options": [
+        "ひらがなと カタカナ",
+        "かんじ",
+        "{日本|にほん}の うた"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "mk-6",
+      "mode": "choose_text",
+      "question": "アナさんは {日本|にほん}で {何|なに}に いちばん びっくりしましたか。",
+      "options": [
+        "{電車|でんしゃ}",
+        "アニメ",
+        "{人|ひと}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-toki-n",
+      "mode": "choose_text",
+      "options": [
+        "{子|こ}どもの とき、サッカーが すきでした。",
+        "{子|こ}どもの {前|まえ}に、サッカーが すきでした。",
+        "{子|こ}どもと いっしょに、サッカーが すきでした。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-yoyaku",
+      "mode": "dictation",
+      "accept": [
+        "ホテルを よやくしました。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Quando vim ao Japão, levei 24 horas de avião.\"",
+      "type": "ordering",
+      "tokens": [
+        "{日本|にほん}へ {来|く}る とき、",
+        "ひこうきで",
+        "{二十四時間|にじゅうよじかん}",
+        "かかりました"
+      ],
+      "distractors": [
+        "{来|き}た {前|まえ}に、"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{毎日|まいにち} {七時|しちじ}に おきます。あさごはんを {食|た}べる {前|まえ}に、シャワーを あびます。{会社|かいしゃ}の {後|あと}で、ジムへ {行|い}きます。",
+      "question": "シャワーは いつ あびますか。",
+      "options": [
+        "あさごはんの {前|まえ}です。",
+        "{会社|かいしゃ}の {後|あと}です。",
+        "ジムの {後|あと}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

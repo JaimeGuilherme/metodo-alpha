@@ -1,0 +1,1028 @@
+{
+  "$schema": "../_schema/manifest.schema.json",
+  "schemaVersion": 3,
+  "id": "ja-pt",
+  "version": "0.4.0",
+  "title": "Japonês do Zero ao N1",
+  "targetLanguage": "ja-JP",
+  "instructionLanguage": "pt-BR",
+  "proficiency": {
+    "name": "JLPT",
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  "script": {
+    "tokenization": "explicit",
+    "fontFamilies": [
+      "Noto Sans JP"
+    ],
+    "phonetic": {
+      "kind": "furigana",
+      "label": "Furigana",
+      "defaultMode": "progressive",
+      "knownUnit": "char",
+      "transliterationLabel": "Romaji",
+      "graceLessons": 3
+    },
+    "strokeOrder": {
+      "provider": "kanjivg",
+      "basePath": "strokes",
+      "attribution": "Ordem dos traços: KanjiVG © Ulrich Apel (CC BY-SA 3.0)",
+      "attributionUrl": "https://kanjivg.tagaini.net"
+    },
+    "answer": {
+      "ignorePunctuation": true,
+      "kanaInsensitive": true
+    }
+  },
+  "assessment": {
+    "furigana": "learner",
+    "skillMix": {
+      "grammar": 3,
+      "vocabulary": 2,
+      "listening": 2,
+      "reading": 1,
+      "phonetic": 1
+    },
+    "vocabularyQuestions": [
+      "meaning",
+      "reverse",
+      "reading",
+      "listening"
+    ]
+  },
+  "anki": {
+    "rootDeck": "Japones",
+    "decks": [
+      {
+        "key": "frases",
+        "name": "Frases",
+        "description": "Frases completas com furigana: foco em estrutura e sentido."
+      },
+      {
+        "key": "kanji-kana",
+        "name": "Kanji_e_Kana",
+        "description": "Kana, kanji isolados, compostos e palavras mistas: leituras, significado e traços."
+      }
+    ],
+    "routing": {
+      "sentence": "frases",
+      "word": "kanji-kana",
+      "character": "kanji-kana"
+    }
+  },
+  "pedagogy": {
+    "maxNewPerLesson": {
+      "vocabulary": 12,
+      "characters": 10,
+      "grammarPoints": 3
+    },
+    "maxNewItemsPerDay": 20
+  },
+  "theme": {
+    "accent": "#FB7185"
+  },
+  "series": [
+    {
+      "id": "basico",
+      "order": 1,
+      "title": "Básico",
+      "subtitle": "Primeiros passos",
+      "description": "Hiragana e katakana, frases do dia a dia, verbos em -ます, adjetivos, forma て e os primeiros kanji.",
+      "proficiencyLevel": "N5",
+      "topics": [
+        {
+          "id": "basico-t00",
+          "kind": "orientation",
+          "order": 0,
+          "title": "Comece por Aqui",
+          "summary": "Como estudar pelo Método Alpha: ritmo diário, Pomodoro, Anki e provas.",
+          "lessons": [
+            {
+              "id": "basico-t00-l1",
+              "title": "Comece por aqui: como estudar pelo Método Alpha",
+              "file": "lessons/basico/t00/l1.json",
+              "estimatedMinutes": 5,
+              "xp": 10,
+              "access": "free"
+            }
+          ]
+        },
+        {
+          "id": "basico-t1",
+          "order": 1,
+          "title": "Hiragana",
+          "summary": "Os 46 sinais básicos, os sons sonoros, o っ pequeno, as vogais longas e as combinações, fechando com as saudações do dia a dia.",
+          "lessons": [
+            {
+              "id": "basico-t1-l1",
+              "title": "Hiragana: as 5 vogais (あいうえお)",
+              "file": "lessons/basico/t1/l1.json",
+              "estimatedMinutes": 15,
+              "xp": 30,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l2",
+              "title": "Hiragana: fileiras K e S (か〜そ)",
+              "file": "lessons/basico/t1/l2.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l3",
+              "title": "Hiragana: fileiras T e N (た〜の)",
+              "file": "lessons/basico/t1/l3.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l4",
+              "title": "Hiragana: fileiras H e M (は〜も)",
+              "file": "lessons/basico/t1/l4.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l5",
+              "title": "Hiragana: fileiras Y e R (や〜ろ)",
+              "file": "lessons/basico/t1/l5.json",
+              "estimatedMinutes": 18,
+              "xp": 30,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l6",
+              "title": "Hiragana: わ, を, ん, o っ pequeno e as vogais longas",
+              "file": "lessons/basico/t1/l6.json",
+              "estimatedMinutes": 22,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l7",
+              "title": "Hiragana: sons sonoros G e Z (が〜ぞ)",
+              "file": "lessons/basico/t1/l7.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l8",
+              "title": "Hiragana: sons sonoros D e B (だ〜ぼ)",
+              "file": "lessons/basico/t1/l8.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l9",
+              "title": "Hiragana: o som P (ぱ〜ぽ) e as combinações (きゃ, しゅ, ちょ…)",
+              "file": "lessons/basico/t1/l9.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t1-l10",
+              "title": "Integração: saudações do dia a dia",
+              "file": "lessons/basico/t1/l10.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 80,
+            "timeLimitSec": 900,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t2",
+          "order": 2,
+          "title": "Katakana",
+          "summary": "Os 46 sinais do katakana, o ー, os sonoros, as combinações e o katakana estendido, fechando com nomes brasileiros, países e cardápio.",
+          "lessons": [
+            {
+              "id": "basico-t2-l1",
+              "title": "Katakana: ア〜コ (vogais e fileira K)",
+              "file": "lessons/basico/t2/l1.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l2",
+              "title": "Katakana: サ〜ト (fileiras S e T)",
+              "file": "lessons/basico/t2/l2.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l3",
+              "title": "Katakana: ナ〜ホ (fileiras N e H)",
+              "file": "lessons/basico/t2/l3.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l4",
+              "title": "Katakana: マ〜ヨ e o traço de alongamento ー",
+              "file": "lessons/basico/t2/l4.json",
+              "estimatedMinutes": 22,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l5",
+              "title": "Katakana: ラ〜ン e o ッ pequeno",
+              "file": "lessons/basico/t2/l5.json",
+              "estimatedMinutes": 22,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l6",
+              "title": "Katakana: sons sonoros G e Z (ガ〜ゾ)",
+              "file": "lessons/basico/t2/l6.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l7",
+              "title": "Katakana: sons sonoros D e B (ダ〜ボ)",
+              "file": "lessons/basico/t2/l7.json",
+              "estimatedMinutes": 20,
+              "xp": 35,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l8",
+              "title": "Katakana: o som P (パ〜ポ) e as combinações (シャ, ジュ, ニュ…)",
+              "file": "lessons/basico/t2/l8.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l9",
+              "title": "Katakana estendido: ファ, ティ, シェ, ウィ e ヴ",
+              "file": "lessons/basico/t2/l9.json",
+              "estimatedMinutes": 22,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t2-l10",
+              "title": "Integração: seu nome, o Brasil e o cardápio",
+              "file": "lessons/basico/t2/l10.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 80,
+            "timeLimitSec": 900,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t3",
+          "order": 3,
+          "title": "Apresentações e Primeiros Contatos",
+          "summary": "は〜です, negação e perguntas, の e も, こそあど, família e autoapresentação. Primeiros 22 kanji.",
+          "lessons": [
+            {
+              "id": "basico-t3-l1",
+              "title": "Eu sou…: は〜です, negação e perguntas",
+              "file": "lessons/basico/t3/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t3-l2",
+              "title": "Estudantes e professores: の, も e os sufixos さん/くん/ちゃん",
+              "file": "lessons/basico/t3/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t3-l3",
+              "title": "Isto e aquilo: これ・それ・あれ, この・その・あの e as perguntas 何/だれ",
+              "file": "lessons/basico/t3/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t3-l4",
+              "title": "Onde fica? ここ・そこ・あそこ, こちら e 〜語/〜人",
+              "file": "lessons/basico/t3/l4.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t3-l5",
+              "title": "Família e amigos: a minha × a dos outros, と e や",
+              "file": "lessons/basico/t3/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t3-l6",
+              "title": "Integração: autoapresentação e as partículas ね e よ",
+              "file": "lessons/basico/t3/l6.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 25,
+            "passPercent": 70,
+            "timeLimitSec": 1200,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t4",
+          "order": 4,
+          "title": "Números, Horas e Compras",
+          "summary": "Números até 99.999, preços e compras, horas, dias da semana, datas, contadores e duração. 31 kanji.",
+          "lessons": [
+            {
+              "id": "basico-t4-l1",
+              "title": "Números de 0 a 5, 〜ばん e as primeiras contas",
+              "file": "lessons/basico/t4/l1.json",
+              "estimatedMinutes": 22,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l2",
+              "title": "Números de 6 a 100 e o número de telefone",
+              "file": "lessons/basico/t4/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l3",
+              "title": "Milhares, preços e compras: 千, 万, 円 e 〜をください",
+              "file": "lessons/basico/t4/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l4",
+              "title": "Que horas são? 〜時〜分, 午前・午後 e 〜から〜まで",
+              "file": "lessons/basico/t4/l4.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l5",
+              "title": "Dias da semana, hoje/amanhã/ontem e o passado でした",
+              "file": "lessons/basico/t4/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l6",
+              "title": "Datas: os meses, os dias do mês e o ano (年)",
+              "file": "lessons/basico/t4/l6.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l7",
+              "title": "Esta semana, este ano: 毎日, 今週, 先週 e いつ",
+              "file": "lessons/basico/t4/l7.json",
+              "estimatedMinutes": 22,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l8",
+              "title": "Contadores 1: o contador universal 〜つ",
+              "file": "lessons/basico/t4/l8.json",
+              "estimatedMinutes": 22,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l9",
+              "title": "Contadores 2: pessoas, objetos e duração (〜人, 〜まい, 〜本, 〜時間)",
+              "file": "lessons/basico/t4/l9.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t4-l10",
+              "title": "Integração: no restaurante e na loja de conveniência",
+              "file": "lessons/basico/t4/l10.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 25,
+            "passPercent": 70,
+            "timeLimitSec": 1200,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t5",
+          "order": 5,
+          "title": "Rotina: Verbos em -ます",
+          "summary": "Verbos na forma educada (presente, negativa e passado), as partículas を, へ/に, で e と, convites, frequência e o objetivo (〜に 行きます). 20 kanji.",
+          "lessons": [
+            {
+              "id": "basico-t5-l1",
+              "title": "Verbos -ます e a partícula を: comer, beber, ver",
+              "file": "lessons/basico/t5/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t5-l2",
+              "title": "Ir, vir e voltar: へ/に, で (meio de transporte) e と (companhia)",
+              "file": "lessons/basico/t5/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t5-l3",
+              "title": "Onde e quando: で (local da ação), に (horário) e ごろ",
+              "file": "lessons/basico/t5/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t5-l4",
+              "title": "O passado: 〜ました / 〜ませんでした",
+              "file": "lessons/basico/t5/l4.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t5-l5",
+              "title": "Convites: 〜ませんか, 〜ましょう e 〜ましょうか",
+              "file": "lessons/basico/t5/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t5-l6",
+              "title": "Com que frequência? いつも, よく, ときどき, あまり, ぜんぜん e が (mas)",
+              "file": "lessons/basico/t5/l6.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t5-l7",
+              "title": "Ir fazer algo: radical + に 行きます, 〜に 会います e 〜に のります",
+              "file": "lessons/basico/t5/l7.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t5-l8",
+              "title": "Integração: um dia na vida — そして e それから",
+              "file": "lessons/basico/t5/l8.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 25,
+            "passPercent": 70,
+            "timeLimitSec": 1200,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t6",
+          "order": 6,
+          "title": "Descrevendo o Mundo",
+          "summary": "Adjetivos い e な (presente e passado), gostos e habilidades, あります/います, posições, direções e contadores. 27 kanji.",
+          "lessons": [
+            {
+              "id": "basico-t6-l1",
+              "title": "Adjetivos い: 大きい, 高い, 新しい…",
+              "file": "lessons/basico/t6/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t6-l2",
+              "title": "Adjetivos な, o tempo e a natureza: しずか, きれい, 天気",
+              "file": "lessons/basico/t6/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t6-l3",
+              "title": "O passado dos adjetivos: 〜かったです / 〜でした e どうでしたか",
+              "file": "lessons/basico/t6/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t6-l4",
+              "title": "Gostos e habilidades: 〜が すき, 〜が 上手, どんな e 〜は〜が",
+              "file": "lessons/basico/t6/l4.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t6-l5",
+              "title": "Existe, há: あります・います e as posições (上・中・右・左…)",
+              "file": "lessons/basico/t6/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t6-l6",
+              "title": "No mapa: 東西南北, 〜は〜に あります e pedir direções",
+              "file": "lessons/basico/t6/l6.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t6-l7",
+              "title": "Contadores 2: animais, máquinas, copos, vezes, idade e andares",
+              "file": "lessons/basico/t6/l7.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t6-l8",
+              "title": "Integração: minha casa e meu bairro",
+              "file": "lessons/basico/t6/l8.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 25,
+            "passPercent": 70,
+            "timeLimitSec": 1200,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t7",
+          "order": 7,
+          "title": "Forma て e Pedidos",
+          "summary": "Grupos de verbos e forma de dicionário, a forma て e seus usos: てください, ています, てもいい/てはいけない, てから, 〜て〜, くて/で e なります. Fecha os 104 kanji do N5.",
+          "lessons": [
+            {
+              "id": "basico-t7-l1",
+              "title": "Os 3 grupos de verbos e a forma de dicionário",
+              "file": "lessons/basico/t7/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t7-l2",
+              "title": "Construindo a forma て",
+              "file": "lessons/basico/t7/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t7-l3",
+              "title": "Pedidos: 〜てください (e o corpo: 目, 口, 耳, 足)",
+              "file": "lessons/basico/t7/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t7-l4",
+              "title": "〜ています: ações em andamento e estados",
+              "file": "lessons/basico/t7/l4.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t7-l5",
+              "title": "Permissão e proibição: 〜てもいいです / 〜てはいけません",
+              "file": "lessons/basico/t7/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t7-l6",
+              "title": "Ações em sequência: 〜て、〜て、〜 e 〜てから",
+              "file": "lessons/basico/t7/l6.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t7-l7",
+              "title": "Ligando descrições (〜くて / 〜で) e mudanças (〜くなります / 〜になります)",
+              "file": "lessons/basico/t7/l7.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t7-l8",
+              "title": "Integração: na estação e no hospital",
+              "file": "lessons/basico/t7/l8.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 25,
+            "passPercent": 70,
+            "timeLimitSec": 1200,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t8",
+          "order": 8,
+          "title": "Forma ない, forma た e Desejos",
+          "summary": "A forma ない (〜ないでください), desejos (たい, ほしい), comparações (より, ほうが, いちばん), a forma た (たり〜たり) e o tempo relativo (前に, 後で, とき).",
+          "lessons": [
+            {
+              "id": "basico-t8-l1",
+              "title": "A forma ない e o pedido 〜ないでください",
+              "file": "lessons/basico/t8/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t8-l2",
+              "title": "Desejos: 〜たいです e 〜が ほしいです",
+              "file": "lessons/basico/t8/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t8-l3",
+              "title": "Comparações: より, どちらが・〜の ほうが e 〜の 中で いちばん",
+              "file": "lessons/basico/t8/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t8-l4",
+              "title": "A forma た e 〜たり 〜たり します",
+              "file": "lessons/basico/t8/l4.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t8-l5",
+              "title": "Antes, depois e quando: 〜前に, 〜た 後で e 〜とき",
+              "file": "lessons/basico/t8/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t8-l6",
+              "title": "Integração: planejando uma viagem a Kyoto",
+              "file": "lessons/basico/t8/l6.json",
+              "estimatedMinutes": 25,
+              "xp": 45,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 25,
+            "passPercent": 70,
+            "timeLimitSec": 1200,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t9",
+          "order": 9,
+          "title": "Razões, Opiniões e Conversa Casual",
+          "summary": "Razões e contraste (から, けど), a forma comum para falar com amigos, もう/まだ e indefinidos, suposição e conselho (でしょう, と おもいます, ほうが いい, ながら), だけ/しか e leitura no estilo JLPT.",
+          "lessons": [
+            {
+              "id": "basico-t9-l1",
+              "title": "Razões e contraste: 〜から, どうして e 〜が/〜けど",
+              "file": "lessons/basico/t9/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t9-l2",
+              "title": "A forma comum: falando com amigos e família",
+              "file": "lessons/basico/t9/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t9-l3",
+              "title": "Já, ainda e indefinidos: もう, まだ, {何|なに}か e {何|なに}も",
+              "file": "lessons/basico/t9/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t9-l4",
+              "title": "Suposição, opinião e conselho: でしょう, と おもいます, ほうが いい e ながら",
+              "file": "lessons/basico/t9/l4.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t9-l5",
+              "title": "Limites e quantidades: だけ, しか〜ない e 〜中",
+              "file": "lessons/basico/t9/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 40,
+              "access": "free"
+            },
+            {
+              "id": "basico-t9-l6",
+              "title": "Integração: bilhetes, avisos e conversa casual",
+              "file": "lessons/basico/t9/l6.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free"
+            }
+          ],
+          "challenge": {
+            "questionCount": 25,
+            "passPercent": 70,
+            "timeLimitSec": 1200,
+            "xp": 50
+          }
+        },
+        {
+          "id": "basico-t10",
+          "kind": "orientation",
+          "order": 10,
+          "title": "Reta Final N5",
+          "summary": "Parabéns pelo N5, estratégia para o Exame e o Simulado de 90 min e o próximo passo: N4.",
+          "lessons": [
+            {
+              "id": "basico-t10-l1",
+              "title": "Reta final N5: parabéns e estratégia de prova",
+              "file": "lessons/basico/t10/l1.json",
+              "estimatedMinutes": 3,
+              "xp": 10,
+              "access": "free"
+            }
+          ]
+        }
+      ],
+      "exam": {
+        "id": "basico-exame",
+        "title": "Exame de Progressão — Série Básico (N5)",
+        "file": "exams/progression/basico.json",
+        "timeLimitSec": 3900,
+        "passPercent": 60,
+        "xp": 100,
+        "access": "free"
+      }
+    },
+    {
+      "id": "pre-intermediario",
+      "order": 2,
+      "title": "Pré-Intermediário",
+      "description": "Forma potencial, condicionais (たら・ば・と・なら), dar e receber, passiva e causativa, obrigação e keigo básico.",
+      "proficiencyLevel": "N4",
+      "topics": [
+        {
+          "id": "pre-intermediario-t1",
+          "order": 1,
+          "title": "Habilidade e possibilidade",
+          "summary": "Dizer o que você consegue fazer.",
+          "lessons": [],
+          "challenge": {
+            "questionCount": 8,
+            "passPercent": 70,
+            "xp": 50
+          }
+        },
+        {
+          "id": "pre-intermediario-t2",
+          "order": 2,
+          "title": "Condições e hipóteses",
+          "summary": "As quatro condicionais e quando usar cada uma.",
+          "lessons": [],
+          "challenge": {
+            "questionCount": 8,
+            "passPercent": 70,
+            "xp": 50
+          }
+        },
+        {
+          "id": "pre-intermediario-t3",
+          "order": 3,
+          "title": "Dar e receber",
+          "summary": "Verbos de dar e receber, e favores com a forma て.",
+          "lessons": [],
+          "challenge": {
+            "questionCount": 8,
+            "passPercent": 70,
+            "xp": 50
+          }
+        },
+        {
+          "id": "pre-intermediario-t4",
+          "order": 4,
+          "title": "Passiva e causativa",
+          "summary": "Voz passiva, causativa e passiva-causativa.",
+          "lessons": [],
+          "challenge": {
+            "questionCount": 8,
+            "passPercent": 70,
+            "xp": 50
+          }
+        },
+        {
+          "id": "pre-intermediario-t5",
+          "order": 5,
+          "title": "Obrigação, decisão e expectativa",
+          "summary": "Expressar dever, dispensa, decisões e expectativas.",
+          "lessons": [],
+          "challenge": {
+            "questionCount": 8,
+            "passPercent": 70,
+            "xp": 50
+          }
+        },
+        {
+          "id": "pre-intermediario-t6",
+          "order": 6,
+          "title": "Keigo básico",
+          "summary": "Linguagem honorífica e humilde do dia a dia.",
+          "lessons": [],
+          "challenge": {
+            "questionCount": 8,
+            "passPercent": 70,
+            "xp": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "intermediario",
+      "order": 3,
+      "title": "Intermediário",
+      "description": "Mudança e intenção (ようになる・ようにする), suposições (はず・わけ・らしい), conectivos de texto e notícias simples.",
+      "proficiencyLevel": "N3",
+      "topics": []
+    },
+    {
+      "id": "avancado",
+      "order": 4,
+      "title": "Avançado",
+      "description": "Expressões formais da escrita (〜に関して・〜にもかかわらず・〜に伴って), textos argumentativos e artigos de jornal.",
+      "proficiencyLevel": "N2",
+      "topics": []
+    },
+    {
+      "id": "dominio",
+      "order": 5,
+      "title": "Domínio",
+      "description": "Gramática literária e acadêmica (〜をもって・〜ならでは・〜といえども), keigo completo e textos complexos.",
+      "proficiencyLevel": "N1",
+      "topics": []
+    }
+  ],
+  "mockExams": [
+    {
+      "id": "jlpt-n5-1",
+      "title": "Simulado JLPT N5 #1",
+      "file": "exams/mock/jlpt-n5-1.json",
+      "proficiencyLevel": "N5",
+      "timeLimitSec": 5400,
+      "access": "free"
+    },
+    {
+      "id": "jlpt-n5-2",
+      "title": "Simulado JLPT N5 #2",
+      "file": "exams/mock/jlpt-n5-2.json",
+      "proficiencyLevel": "N5",
+      "timeLimitSec": 5400,
+      "access": "free"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "kanji",
+      "title": "Kanji",
+      "icon": "pen-tool",
+      "lessonIds": [
+        "basico-t3-l1",
+        "basico-t3-l2",
+        "basico-t3-l3",
+        "basico-t3-l4",
+        "basico-t3-l5",
+        "basico-t4-l1",
+        "basico-t4-l2",
+        "basico-t4-l3",
+        "basico-t4-l4",
+        "basico-t4-l5",
+        "basico-t4-l6",
+        "basico-t4-l7",
+        "basico-t4-l9",
+        "basico-t5-l1",
+        "basico-t5-l2",
+        "basico-t5-l3",
+        "basico-t5-l4",
+        "basico-t5-l5",
+        "basico-t5-l6",
+        "basico-t5-l7",
+        "basico-t6-l1",
+        "basico-t6-l2",
+        "basico-t6-l3",
+        "basico-t6-l4",
+        "basico-t6-l5",
+        "basico-t6-l6",
+        "basico-t7-l3"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ja-first-topic",
+      "title": "Primeiro passo no japonês",
+      "description": "Conclua seu primeiro Tópico de japonês.",
+      "icon": "sparkles",
+      "criteria": {
+        "metric": "topics_completed",
+        "threshold": 1
+      }
+    },
+    {
+      "id": "ja-chars-10",
+      "title": "Mão firme",
+      "description": "Aprenda a escrever 10 caracteres (kana ou kanji).",
+      "icon": "pen-tool",
+      "criteria": {
+        "metric": "characters_learned",
+        "threshold": 10
+      }
+    }
+  ]
+}

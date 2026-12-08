@@ -1,0 +1,650 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l7",
+  "topicId": "basico-t1",
+  "title": "Hiragana: sons sonoros G e Z (が〜ぞ)",
+  "summary": "Os dois tracinhos ゛ (dakuten) transformam k em g e s em z.",
+  "objectives": [
+    "Ler e escrever がぎぐげご e ざじずぜぞ",
+    "Entender o dakuten ゛ (surdo × sonoro)",
+    "Diferenciar pares como かき (caqui) × かぎ (chave)"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "c-ga",
+      "char": "が",
+      "script": "hiragana",
+      "romaji": "ga",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "えいが",
+          "meaning": "filme",
+          "vocabId": "v-eiga"
+        },
+        {
+          "word": "めがね",
+          "meaning": "óculos",
+          "vocabId": "v-megane"
+        }
+      ]
+    },
+    {
+      "id": "c-gi",
+      "char": "ぎ",
+      "script": "hiragana",
+      "romaji": "gi",
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "かぎ",
+          "meaning": "chave",
+          "vocabId": "v-kagi"
+        },
+        {
+          "word": "ぎんこう",
+          "meaning": "banco",
+          "vocabId": "v-ginkou"
+        }
+      ]
+    },
+    {
+      "id": "c-gu",
+      "char": "ぐ",
+      "script": "hiragana",
+      "romaji": "gu",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "かぐ",
+          "meaning": "móveis"
+        }
+      ]
+    },
+    {
+      "id": "c-ge",
+      "char": "げ",
+      "script": "hiragana",
+      "romaji": "ge",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "げんかん",
+          "meaning": "entrada da casa",
+          "vocabId": "v-genkan"
+        }
+      ]
+    },
+    {
+      "id": "c-go",
+      "char": "ご",
+      "script": "hiragana",
+      "romaji": "go",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ごはん",
+          "meaning": "refeição; arroz",
+          "vocabId": "v-gohan"
+        }
+      ]
+    },
+    {
+      "id": "c-za",
+      "char": "ざ",
+      "script": "hiragana",
+      "romaji": "za",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "ざっし",
+          "meaning": "revista",
+          "vocabId": "v-zasshi"
+        }
+      ]
+    },
+    {
+      "id": "c-ji",
+      "char": "じ",
+      "script": "hiragana",
+      "romaji": "ji",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "ふじさん",
+          "meaning": "monte Fuji"
+        }
+      ],
+      "mnemonic": "É し com dakuten: **ji** (não \"zi\")."
+    },
+    {
+      "id": "c-zu",
+      "char": "ず",
+      "script": "hiragana",
+      "romaji": "zu",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ちず",
+          "meaning": "mapa",
+          "vocabId": "v-chizu"
+        }
+      ]
+    },
+    {
+      "id": "c-ze",
+      "char": "ぜ",
+      "script": "hiragana",
+      "romaji": "ze",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "かぜ",
+          "meaning": "vento; resfriado",
+          "vocabId": "v-kaze"
+        }
+      ]
+    },
+    {
+      "id": "c-zo",
+      "char": "ぞ",
+      "script": "hiragana",
+      "romaji": "zo",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "かぞく",
+          "meaning": "família",
+          "vocabId": "v-kazoku"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-gohan",
+      "term": "ごはん",
+      "meaning": "refeição; arroz cozido",
+      "pos": "substantivo",
+      "transliteration": "gohan",
+      "exampleSentenceIds": [
+        "s-gohan"
+      ],
+      "note": "あさごはん = café da manhã, ひるごはん = almoço, ばんごはん = jantar."
+    },
+    {
+      "id": "v-kagi",
+      "term": "かぎ",
+      "meaning": "chave",
+      "pos": "substantivo",
+      "transliteration": "kagi",
+      "exampleSentenceIds": [
+        "s-kagi"
+      ]
+    },
+    {
+      "id": "v-ginkou",
+      "term": "ぎんこう",
+      "meaning": "banco (instituição)",
+      "pos": "substantivo",
+      "transliteration": "ginkō",
+      "exampleSentenceIds": [
+        "s-ginkou"
+      ]
+    },
+    {
+      "id": "v-kaze",
+      "term": "かぜ",
+      "meaning": "vento; resfriado",
+      "pos": "substantivo",
+      "transliteration": "kaze",
+      "exampleSentenceIds": [
+        "s-kaze"
+      ],
+      "note": "かぜを ひく = pegar um resfriado."
+    },
+    {
+      "id": "v-chizu",
+      "term": "ちず",
+      "meaning": "mapa",
+      "pos": "substantivo",
+      "transliteration": "chizu",
+      "exampleSentenceIds": [
+        "s-chizu"
+      ]
+    },
+    {
+      "id": "v-kazoku",
+      "term": "かぞく",
+      "meaning": "família (a própria)",
+      "pos": "substantivo",
+      "transliteration": "kazoku",
+      "exampleSentenceIds": [
+        "s-kazoku"
+      ]
+    },
+    {
+      "id": "v-eiga",
+      "term": "えいが",
+      "meaning": "filme (de cinema)",
+      "pos": "substantivo",
+      "transliteration": "eiga",
+      "exampleSentenceIds": [
+        "s-eiga"
+      ]
+    },
+    {
+      "id": "v-megane",
+      "term": "めがね",
+      "meaning": "óculos",
+      "pos": "substantivo",
+      "transliteration": "megane",
+      "exampleSentenceIds": [
+        "s-megane"
+      ]
+    },
+    {
+      "id": "v-zasshi",
+      "term": "ざっし",
+      "meaning": "revista",
+      "pos": "substantivo",
+      "transliteration": "zasshi",
+      "exampleSentenceIds": [
+        "s-zasshi"
+      ]
+    },
+    {
+      "id": "v-genkan",
+      "term": "げんかん",
+      "meaning": "entrada da casa",
+      "pos": "substantivo",
+      "transliteration": "genkan",
+      "exampleSentenceIds": [
+        "s-genkan"
+      ],
+      "note": "É o degrau logo na porta, onde se **tiram os sapatos** antes de entrar."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-dakuten",
+      "title": "Dakuten ゛: os sons sonoros",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os dois tracinhos **゛ (dakuten)** no canto superior direito \"sonorizam\" a consoante: a garganta vibra. **k → g** e **s → z**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "K → G",
+              "が",
+              "ぎ",
+              "ぐ",
+              "げ",
+              "ご"
+            ],
+            [
+              "S → Z",
+              "ざ",
+              "じ",
+              "ず",
+              "ぜ",
+              "ぞ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**じ = ji** (como \"dji\"), assim como し = shi. Não existe \"zi\"."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O が no meio da palavra às vezes soa nasal (\"nga\") na fala de Tóquio. As duas pronúncias estão certas."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kazoku"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-pares-gz",
+      "title": "Pares surdo × sonoro",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O dakuten muda a palavra inteira. Ouça e compare:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sem ゛",
+            "Com ゛"
+          ],
+          "rows": [
+            [
+              "かき (caqui)",
+              "かぎ (chave)"
+            ],
+            [
+              "さる (macaco)",
+              "ざる (peneira)"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kaki"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kagi"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-gohan",
+      "target": "ごはん",
+      "translation": "refeição; arroz cozido",
+      "transliteration": "gohan"
+    },
+    {
+      "id": "s-kagi",
+      "target": "かぎ",
+      "translation": "chave",
+      "transliteration": "kagi"
+    },
+    {
+      "id": "s-ginkou",
+      "target": "ぎんこう",
+      "translation": "banco (instituição)",
+      "transliteration": "ginkō"
+    },
+    {
+      "id": "s-kaze",
+      "target": "かぜ",
+      "translation": "vento; resfriado",
+      "transliteration": "kaze"
+    },
+    {
+      "id": "s-chizu",
+      "target": "ちず",
+      "translation": "mapa",
+      "transliteration": "chizu"
+    },
+    {
+      "id": "s-kazoku",
+      "target": "かぞく",
+      "translation": "família (a própria)",
+      "transliteration": "kazoku"
+    },
+    {
+      "id": "s-eiga",
+      "target": "えいが",
+      "translation": "filme (de cinema)",
+      "transliteration": "eiga"
+    },
+    {
+      "id": "s-megane",
+      "target": "めがね",
+      "translation": "óculos",
+      "transliteration": "megane"
+    },
+    {
+      "id": "s-zasshi",
+      "target": "ざっし",
+      "translation": "revista",
+      "transliteration": "zasshi"
+    },
+    {
+      "id": "s-genkan",
+      "target": "げんかん",
+      "translation": "entrada da casa",
+      "transliteration": "genkan"
+    },
+    {
+      "id": "s-kaki",
+      "target": "かき",
+      "translation": "caqui",
+      "transliteration": "kaki"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "じ é **ji**, a versão sonora de し (shi).",
+      "type": "multiple_choice",
+      "question": "じ",
+      "options": [
+        "ji",
+        "zi",
+        "shi"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "ぞ",
+      "options": [
+        "zo",
+        "so",
+        "ze"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"ge\"?",
+      "type": "multiple_choice",
+      "question": "ge",
+      "options": [
+        "げ",
+        "け",
+        "ぜ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"gu\"?",
+      "type": "multiple_choice",
+      "question": "gu",
+      "options": [
+        "ぐ",
+        "く",
+        "ご"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "explanation": "Com dakuten: **ka-gi** (chave). かき é caqui.",
+      "type": "listening",
+      "sentenceId": "s-kagi",
+      "mode": "choose_text",
+      "options": [
+        "かき",
+        "かぎ",
+        "かぐ"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kaze",
+      "mode": "choose_text",
+      "options": [
+        "かぜ",
+        "かせ",
+        "かぞ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-ginkou",
+      "mode": "choose_translation",
+      "options": [
+        "família",
+        "revista",
+        "banco"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-chizu",
+      "mode": "dictation",
+      "accept": [
+        "ちず"
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-gohan",
+      "mode": "dictation",
+      "accept": [
+        "ごはん"
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "めがね",
+      "options": [
+        "óculos",
+        "filme",
+        "chave"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"zasshi\" (revista).",
+      "type": "ordering",
+      "tokens": [
+        "ざ",
+        "っ",
+        "し"
+      ],
+      "distractors": [
+        "さ",
+        "じ"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete \"eiga\" (filme).",
+      "type": "fill_blank",
+      "text": "えい[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "が"
+          ]
+        }
+      ],
+      "wordBank": [
+        "が",
+        "か",
+        "ご"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "げんかん",
+      "options": [
+        "entrada da casa",
+        "banco",
+        "mapa"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

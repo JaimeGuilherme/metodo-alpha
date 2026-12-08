@@ -1,0 +1,938 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l4",
+  "topicId": "basico-t3",
+  "title": "Onde fica? ここ・そこ・あそこ, こちら e 〜語/〜人",
+  "summary": "Perguntar onde fica algo, a versão educada こちら/どちら, as línguas (〜語) e a origem das coisas (どこの〜). Kanji: 国, 語, 社 e 会.",
+  "objectives": [
+    "Perguntar e indicar lugares com ここ/そこ/あそこ/どこ",
+    "Usar こちら/どちら em situações formais",
+    "Falar de países, línguas e empresas (〜語, どこの〜)",
+    "Ler e escrever 国, 語, 社 e 会"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "国",
+      "語",
+      "社",
+      "会"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-kuni",
+      "char": "国",
+      "script": "kanji",
+      "meaning": "país",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "コク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "くに"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{国|くに}",
+          "meaning": "país",
+          "vocabId": "v-kuni"
+        },
+        {
+          "word": "お{国|くに}",
+          "meaning": "seu país (educado)"
+        }
+      ],
+      "mnemonic": "Uma fronteira (囗) protegendo um tesouro (玉): o país."
+    },
+    {
+      "id": "k-go",
+      "char": "語",
+      "script": "kanji",
+      "meaning": "língua; palavra",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ゴ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "かた.る"
+          ]
+        }
+      ],
+      "strokeCount": 14,
+      "examples": [
+        {
+          "word": "{日本語|にほんご}",
+          "meaning": "língua japonesa",
+          "vocabId": "v-nihongo"
+        },
+        {
+          "word": "ポルトガル{語|ご}",
+          "meaning": "português (a língua)"
+        }
+      ],
+      "mnemonic": "Palavras (言) da minha boca: a língua."
+    },
+    {
+      "id": "k-sha",
+      "char": "社",
+      "script": "kanji",
+      "meaning": "empresa; santuário",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シャ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "やしろ"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{会社|かいしゃ}",
+          "meaning": "empresa",
+          "vocabId": "v-kaisha"
+        },
+        {
+          "word": "{社会|しゃかい}",
+          "meaning": "sociedade"
+        }
+      ],
+      "mnemonic": "Um altar (礻) sobre a terra (土): santuário. Depois, \"sociedade\" e \"empresa\"."
+    },
+    {
+      "id": "k-kai",
+      "char": "会",
+      "script": "kanji",
+      "meaning": "encontro; reunir",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "カイ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "あ.う"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{会社|かいしゃ}",
+          "meaning": "empresa",
+          "vocabId": "v-kaisha"
+        },
+        {
+          "word": "{会|あ}う",
+          "meaning": "encontrar (alguém)"
+        }
+      ],
+      "mnemonic": "Pessoas sob o mesmo telhado: um encontro."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-kuni",
+      "term": "{国|くに}",
+      "meaning": "país",
+      "pos": "substantivo",
+      "transliteration": "kuni",
+      "exampleSentenceIds": [
+        "s-dochira"
+      ]
+    },
+    {
+      "id": "v-nihongo",
+      "term": "{日本語|にほんご}",
+      "meaning": "língua japonesa",
+      "pos": "substantivo",
+      "transliteration": "nihongo",
+      "exampleSentenceIds": [
+        "s-nihongo"
+      ]
+    },
+    {
+      "id": "v-go",
+      "term": "〜{語|ご}",
+      "meaning": "(sufixo) língua de…",
+      "pos": "sufixo",
+      "transliteration": "-go",
+      "exampleSentenceIds": [
+        "s-go"
+      ],
+      "note": "País + 語: 日本語, ポルトガル語, スペイン語."
+    },
+    {
+      "id": "v-kaisha",
+      "term": "{会社|かいしゃ}",
+      "meaning": "empresa",
+      "pos": "substantivo",
+      "transliteration": "kaisha",
+      "exampleSentenceIds": [
+        "s-kaisha"
+      ]
+    },
+    {
+      "id": "v-koko",
+      "term": "ここ",
+      "meaning": "aqui",
+      "pos": "pronome (lugar)",
+      "transliteration": "koko",
+      "exampleSentenceIds": [
+        "s-koko",
+        "s-toire-koko"
+      ]
+    },
+    {
+      "id": "v-soko",
+      "term": "そこ",
+      "meaning": "aí",
+      "pos": "pronome (lugar)",
+      "transliteration": "soko",
+      "exampleSentenceIds": [
+        "s-toire-soko"
+      ]
+    },
+    {
+      "id": "v-asoko",
+      "term": "あそこ",
+      "meaning": "ali; lá",
+      "pos": "pronome (lugar)",
+      "transliteration": "asoko",
+      "exampleSentenceIds": [
+        "s-toire-asoko"
+      ],
+      "note": "Repare: あ**そ**こ, e não あこ."
+    },
+    {
+      "id": "v-doko",
+      "term": "どこ",
+      "meaning": "onde",
+      "pos": "interrogativo",
+      "transliteration": "doko",
+      "exampleSentenceIds": [
+        "s-toire-doko"
+      ]
+    },
+    {
+      "id": "v-kochira",
+      "term": "こちら",
+      "meaning": "aqui; por aqui; este(a) (educado)",
+      "pos": "pronome (educado)",
+      "transliteration": "kochira",
+      "exampleSentenceIds": [
+        "s-kochira"
+      ]
+    },
+    {
+      "id": "v-dochira",
+      "term": "どちら",
+      "meaning": "onde; qual (educado)",
+      "pos": "interrogativo (educado)",
+      "transliteration": "dochira",
+      "exampleSentenceIds": [
+        "s-dochira"
+      ]
+    },
+    {
+      "id": "v-eigo",
+      "term": "えいご",
+      "meaning": "língua inglesa",
+      "pos": "substantivo",
+      "transliteration": "eigo",
+      "exampleSentenceIds": [
+        "s-eigo"
+      ],
+      "note": "Em kanji: 英語 (o 英 não é do N5)."
+    },
+    {
+      "id": "v-chuugoku",
+      "term": "ちゅうごく",
+      "meaning": "China",
+      "pos": "substantivo (país)",
+      "transliteration": "Chūgoku",
+      "exampleSentenceIds": [
+        "s-chuugoku"
+      ],
+      "note": "Em kanji: 中国. O 中 você aprende no Tópico 6."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-koko",
+      "title": "ここ・そこ・あそこ・どこ (lugares)",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A mesma lógica こ/そ/あ/ど, agora para **lugares**. Para perguntar onde algo fica: **[coisa] は どこですか**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Perto de mim",
+            "Perto de você",
+            "Longe",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "Lugar",
+              "ここ",
+              "そこ",
+              "あそこ",
+              "どこ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "É **あそこ**, e não あこ."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-toire-doko"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-koko",
+          "title": "Onde é o banheiro?",
+          "dimensions": [
+            {
+              "key": "dist",
+              "label": "Distância",
+              "values": [
+                {
+                  "key": "ko",
+                  "label": "Perto de mim"
+                },
+                {
+                  "key": "so",
+                  "label": "Perto de você"
+                },
+                {
+                  "key": "a",
+                  "label": "Longe"
+                },
+                {
+                  "key": "do",
+                  "label": "Pergunta"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "dist": "ko"
+              },
+              "sentenceId": "s-toire-koko"
+            },
+            {
+              "coords": {
+                "dist": "so"
+              },
+              "sentenceId": "s-toire-soko"
+            },
+            {
+              "coords": {
+                "dist": "a"
+              },
+              "sentenceId": "s-toire-asoko"
+            },
+            {
+              "coords": {
+                "dist": "do"
+              },
+              "sentenceId": "s-toire-doko"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-kochira",
+      "title": "こちら・そちら・あちら・どちら (educado)",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em lojas, recepções e com desconhecidos, ここ/そこ/あそこ/どこ viram **こちら/そちら/あちら/どちら**. Elas também servem para pessoas e para o país de alguém."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Comum",
+            "Educado"
+          ],
+          "rows": [
+            [
+              "ここ",
+              "こちら"
+            ],
+            [
+              "そこ",
+              "そちら"
+            ],
+            [
+              "あそこ",
+              "あちら"
+            ],
+            [
+              "どこ",
+              "どちら"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Ao apresentar alguém: こちらは やまだせんせいです (\"Este é o Prof. Yamada\"). Para perguntar a nacionalidade com educação: おくには どちらですか."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kochira"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dochira"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    },
+    {
+      "id": "g-go-doko",
+      "title": "〜語, 〜人 e どこの〜",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "País + **語** = língua; país + **人** = pessoa (nacionalidade). E **どこの + coisa** pergunta a origem ou a marca."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "País",
+            "Pessoa",
+            "Língua"
+          ],
+          "rows": [
+            [
+              "{日本|にほん}",
+              "{日本人|にほんじん}",
+              "{日本語|にほんご}"
+            ],
+            [
+              "ブラジル",
+              "ブラジル{人|じん}",
+              "ポルトガル{語|ご}"
+            ],
+            [
+              "アメリカ",
+              "アメリカ{人|じん}",
+              "えいご"
+            ],
+            [
+              "ちゅうごく",
+              "ちゅうごく{人|じん}",
+              "ちゅうごく{語|ご}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "No Brasil se fala ポルトガル語, não \"ブラジル語\"!"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-go"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dokono"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-suisu"
+        }
+      ],
+      "practice": [
+        "e2",
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-koko",
+      "target": "ここは さくらスクールです。",
+      "translation": "Aqui é a Escola Sakura.",
+      "transliteration": "Koko wa Sakura Sukūru desu."
+    },
+    {
+      "id": "s-toire-koko",
+      "target": "トイレは ここです。",
+      "translation": "O banheiro é aqui.",
+      "transliteration": "Toire wa koko desu."
+    },
+    {
+      "id": "s-toire-soko",
+      "target": "トイレは そこです。",
+      "translation": "O banheiro é aí.",
+      "transliteration": "Toire wa soko desu."
+    },
+    {
+      "id": "s-toire-asoko",
+      "target": "トイレは あそこです。",
+      "translation": "O banheiro é ali.",
+      "transliteration": "Toire wa asoko desu."
+    },
+    {
+      "id": "s-toire-doko",
+      "target": "トイレは どこですか。",
+      "translation": "Onde é o banheiro?",
+      "transliteration": "Toire wa doko desu ka."
+    },
+    {
+      "id": "s-kochira",
+      "target": "こちらは {山田|やまだ}{先生|せんせい}です。",
+      "translation": "Este é o Prof. Yamada.",
+      "transliteration": "Kochira wa Yamada-sensei desu.",
+      "note": "Ao apresentar alguém, こちら = \"este(a) é…\" (educado)."
+    },
+    {
+      "id": "s-dochira",
+      "target": "お{国|くに}は どちらですか。",
+      "translation": "De que país você é?",
+      "transliteration": "Okuni wa dochira desu ka."
+    },
+    {
+      "id": "s-nihongo",
+      "target": "{山田|やまだ}{先生|せんせい}は {日本語|にほんご}の {先生|せんせい}です。",
+      "translation": "O Prof. Yamada é professor de japonês.",
+      "transliteration": "Yamada-sensei wa nihongo no sensei desu."
+    },
+    {
+      "id": "s-go",
+      "target": "ブラジルの ことばは ポルトガル{語|ご}です。",
+      "translation": "A língua do Brasil é o português.",
+      "transliteration": "Burajiru no kotoba wa porutogarugo desu."
+    },
+    {
+      "id": "s-eigo",
+      "target": "ジョンさんは えいごの {先生|せんせい}です。",
+      "translation": "O John é professor de inglês.",
+      "transliteration": "Jon-san wa eigo no sensei desu."
+    },
+    {
+      "id": "s-kaisha",
+      "target": "{山川|やまかわ}さんの {会社|かいしゃ}は どこですか。",
+      "translation": "Onde fica a empresa do Yamakawa?",
+      "transliteration": "Yamakawa-san no kaisha wa doko desu ka."
+    },
+    {
+      "id": "s-dokono",
+      "target": "それは どこの とけいですか。",
+      "translation": "Esse relógio é de onde?",
+      "transliteration": "Sore wa doko no tokei desu ka."
+    },
+    {
+      "id": "s-suisu",
+      "target": "スイスの とけいです。",
+      "translation": "É um relógio suíço.",
+      "transliteration": "Suisu no tokei desu."
+    },
+    {
+      "id": "s-chuugoku",
+      "target": "ワンさんは ちゅうごく{人|じん}です。",
+      "translation": "O Wang é chinês.",
+      "transliteration": "Wan-san wa chūgokujin desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-recepcao",
+      "title": "Na recepção",
+      "estimatedMinutes": 3,
+      "context": "Antes da aula, a Ana procura o banheiro e a sala de japonês no centro cultural.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "uke",
+          "name": "Recepcionista",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "re-1",
+          "speaker": "ana",
+          "target": "すみません、トイレは どこですか。",
+          "translation": "Com licença, onde é o banheiro?",
+          "transliteration": "Sumimasen, toire wa doko desu ka."
+        },
+        {
+          "id": "re-2",
+          "speaker": "uke",
+          "target": "トイレですか。あそこです。",
+          "translation": "O banheiro? É ali.",
+          "transliteration": "Toire desu ka. Asoko desu."
+        },
+        {
+          "id": "re-3",
+          "speaker": "ana",
+          "target": "ありがとうございます。{日本語|にほんご}の きょうしつは どちらですか。",
+          "translation": "Obrigada. E onde fica a sala de japonês?",
+          "transliteration": "Arigatō gozaimasu. Nihongo no kyōshitsu wa dochira desu ka.",
+          "note": "きょうしつ = sala de aula. Com a recepcionista, a Ana usa どちら (educado)."
+        },
+        {
+          "id": "re-4",
+          "speaker": "uke",
+          "target": "こちらです。どうぞ。",
+          "translation": "É por aqui. Por favor.",
+          "transliteration": "Kochira desu. Dōzo."
+        }
+      ]
+    },
+    {
+      "id": "sit-intervalo",
+      "title": "No intervalo",
+      "estimatedMinutes": 4,
+      "context": "No intervalo, o Yamakawa conversa com o Pedro.",
+      "speakers": [
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "iv-1",
+          "speaker": "yamakawa",
+          "target": "ペドロさん、お{国|くに}は どちらですか。",
+          "translation": "Pedro, de que país você é?",
+          "transliteration": "Pedoro-san, okuni wa dochira desu ka."
+        },
+        {
+          "id": "iv-2",
+          "speaker": "pedro",
+          "target": "ブラジルです。",
+          "translation": "Do Brasil.",
+          "transliteration": "Burajiru desu."
+        },
+        {
+          "id": "iv-3",
+          "speaker": "yamakawa",
+          "target": "ブラジルの ことばは スペイン{語|ご}ですか。",
+          "translation": "A língua do Brasil é o espanhol?",
+          "transliteration": "Burajiru no kotoba wa supeingo desu ka.",
+          "note": "Pergunta que todo brasileiro ouve no Japão. Responda com calma: ポルトガル語です."
+        },
+        {
+          "id": "iv-4",
+          "speaker": "pedro",
+          "target": "いいえ、ちがいます。ポルトガル{語|ご}です。",
+          "translation": "Não, não é. É o português.",
+          "transliteration": "Iie, chigaimasu. Porutogarugo desu."
+        },
+        {
+          "id": "iv-5",
+          "speaker": "yamakawa",
+          "target": "そうですか。ペドロさんの {会社|かいしゃ}は どこの {会社|かいしゃ}ですか。",
+          "translation": "Entendo. E a sua empresa é de onde?",
+          "transliteration": "Sō desu ka. Pedoro-san no kaisha wa doko no kaisha desu ka."
+        },
+        {
+          "id": "iv-6",
+          "speaker": "pedro",
+          "target": "アメリカの {会社|かいしゃ}です。",
+          "translation": "É uma empresa americana.",
+          "transliteration": "Amerika no kaisha desu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "O banheiro está longe dos dois. Complete: \"O banheiro é ali.\"",
+      "type": "fill_blank",
+      "text": "トイレは [[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "あそこ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "あそこ",
+        "そこ",
+        "ここ"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Ele é professor de japonês.\"",
+      "type": "fill_blank",
+      "text": "{日本語|にほんご}[[1]] {先生|せんせい}です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "の"
+          ]
+        }
+      ],
+      "wordBank": [
+        "の",
+        "は",
+        "も"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Na recepção de um hotel, qual pergunta é mais educada?",
+      "explanation": "どちら é a forma educada de どこ.",
+      "type": "multiple_choice",
+      "question": "Onde fica o restaurante?",
+      "options": [
+        "レストランは どちらですか。",
+        "レストランは どこ？",
+        "レストランは どれですか。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual é a língua do Brasil?",
+      "type": "multiple_choice",
+      "question": "ブラジルの ことばは？",
+      "options": [
+        "ポルトガル{語|ご}です。",
+        "ブラジル{語|ご}です。",
+        "スペイン{語|ご}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "会社",
+      "options": [
+        "かいしゃ",
+        "かいじゃ",
+        "あいしゃ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "日本語",
+      "options": [
+        "にほんご",
+        "にほんごう",
+        "にっぽんじん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "くに (país)",
+      "options": [
+        "国",
+        "語",
+        "社"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "どちら",
+      "options": [
+        "onde; qual (educado)",
+        "aqui (educado)",
+        "ali (comum)"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-toire-doko",
+      "mode": "choose_translation",
+      "options": [
+        "Onde é o banheiro?",
+        "O banheiro é ali.",
+        "De quem é o banheiro?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kochira",
+      "mode": "choose_text",
+      "options": [
+        "そちらは {山田|やまだ}{先生|せんせい}です。",
+        "ここは {山田|やまだ}{先生|せんせい}です。",
+        "こちらは {山田|やまだ}{先生|せんせい}です。"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-dochira",
+      "mode": "dictation",
+      "accept": [
+        "おくには どちらですか。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Esse relógio é de onde?\"",
+      "type": "ordering",
+      "tokens": [
+        "それは",
+        "どこの",
+        "とけい",
+        "ですか"
+      ],
+      "distractors": [
+        "どれ"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "ワンさんは ちゅうごく{人|じん}です。{会社|かいしゃ}は アメリカの {会社|かいしゃ}です。",
+      "question": "ワンさんの {会社|かいしゃ}は どこの {会社|かいしゃ}ですか。",
+      "options": [
+        "アメリカの {会社|かいしゃ}です。",
+        "ちゅうごくの {会社|かいしゃ}です。",
+        "{日本|にほん}の {会社|かいしゃ}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e14",
+      "skill": "listening",
+      "prompt": "O que o Pedro respondeu?",
+      "type": "listening",
+      "sentenceId": "iv-4",
+      "mode": "choose_translation",
+      "options": [
+        "Não. É o português.",
+        "Sim, é o espanhol.",
+        "Não, é o inglês."
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

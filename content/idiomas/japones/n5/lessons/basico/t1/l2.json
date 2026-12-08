@@ -1,0 +1,623 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l2",
+  "topicId": "basico-t1",
+  "title": "Hiragana: fileiras K e S (か〜そ)",
+  "summary": "Consoante + vogal: as fileiras か e さ, com a exceção し (shi).",
+  "objectives": [
+    "Ler e escrever かきくけこ e さしすせそ",
+    "Entender a organização da tabela em fileiras",
+    "Ler palavras do dia a dia como すし, えき e かさ"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "c-ka",
+      "char": "か",
+      "script": "hiragana",
+      "romaji": "ka",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "かお",
+          "meaning": "rosto",
+          "vocabId": "v-kao"
+        },
+        {
+          "word": "かさ",
+          "meaning": "guarda-chuva",
+          "vocabId": "v-kasa"
+        }
+      ]
+    },
+    {
+      "id": "c-ki",
+      "char": "き",
+      "script": "hiragana",
+      "romaji": "ki",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "あき",
+          "meaning": "outono",
+          "vocabId": "v-aki"
+        },
+        {
+          "word": "えき",
+          "meaning": "estação",
+          "vocabId": "v-eki"
+        }
+      ],
+      "mnemonic": "Parece uma **chave** (key) com dois dentes: **ki**."
+    },
+    {
+      "id": "c-ku",
+      "char": "く",
+      "script": "hiragana",
+      "romaji": "ku",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "きく",
+          "meaning": "ouvir"
+        }
+      ],
+      "mnemonic": "Um bico de passarinho: \"**ku**, ku\"."
+    },
+    {
+      "id": "c-ke",
+      "char": "け",
+      "script": "hiragana",
+      "romaji": "ke",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "いけ",
+          "meaning": "lago",
+          "vocabId": "v-ike"
+        }
+      ]
+    },
+    {
+      "id": "c-ko",
+      "char": "こ",
+      "script": "hiragana",
+      "romaji": "ko",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ここ",
+          "meaning": "aqui"
+        }
+      ],
+      "mnemonic": "Duas linhas paralelas, como dois **co**legas lado a lado."
+    },
+    {
+      "id": "c-sa",
+      "char": "さ",
+      "script": "hiragana",
+      "romaji": "sa",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "あさ",
+          "meaning": "manhã",
+          "vocabId": "v-asa"
+        },
+        {
+          "word": "かさ",
+          "meaning": "guarda-chuva",
+          "vocabId": "v-kasa"
+        }
+      ],
+      "mnemonic": "Igual a き, mas com **um** traço horizontal só."
+    },
+    {
+      "id": "c-shi",
+      "char": "し",
+      "script": "hiragana",
+      "romaji": "shi",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "すし",
+          "meaning": "sushi",
+          "vocabId": "v-sushi"
+        },
+        {
+          "word": "しお",
+          "meaning": "sal",
+          "vocabId": "v-shio"
+        }
+      ],
+      "mnemonic": "Um anzol: **shi**. Atenção: é \"shi\", não \"si\"."
+    },
+    {
+      "id": "c-su",
+      "char": "す",
+      "script": "hiragana",
+      "romaji": "su",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "すし",
+          "meaning": "sushi",
+          "vocabId": "v-sushi"
+        },
+        {
+          "word": "いす",
+          "meaning": "cadeira",
+          "vocabId": "v-isu"
+        }
+      ]
+    },
+    {
+      "id": "c-se",
+      "char": "せ",
+      "script": "hiragana",
+      "romaji": "se",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "せき",
+          "meaning": "assento"
+        }
+      ]
+    },
+    {
+      "id": "c-so",
+      "char": "そ",
+      "script": "hiragana",
+      "romaji": "so",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "そこ",
+          "meaning": "aí"
+        }
+      ],
+      "mnemonic": "Um zigue-zague de **so**rriso torto."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-kao",
+      "term": "かお",
+      "meaning": "rosto",
+      "pos": "substantivo",
+      "transliteration": "kao",
+      "exampleSentenceIds": [
+        "s-kao"
+      ]
+    },
+    {
+      "id": "v-aki",
+      "term": "あき",
+      "meaning": "outono",
+      "pos": "substantivo",
+      "transliteration": "aki",
+      "exampleSentenceIds": [
+        "s-aki"
+      ]
+    },
+    {
+      "id": "v-eki",
+      "term": "えき",
+      "meaning": "estação (de trem)",
+      "pos": "substantivo",
+      "transliteration": "eki",
+      "exampleSentenceIds": [
+        "s-eki"
+      ]
+    },
+    {
+      "id": "v-sushi",
+      "term": "すし",
+      "meaning": "sushi",
+      "pos": "substantivo",
+      "transliteration": "sushi",
+      "exampleSentenceIds": [
+        "s-sushi"
+      ]
+    },
+    {
+      "id": "v-asa",
+      "term": "あさ",
+      "meaning": "manhã",
+      "pos": "substantivo",
+      "transliteration": "asa",
+      "exampleSentenceIds": [
+        "s-asa"
+      ]
+    },
+    {
+      "id": "v-kasa",
+      "term": "かさ",
+      "meaning": "guarda-chuva",
+      "pos": "substantivo",
+      "transliteration": "kasa",
+      "exampleSentenceIds": [
+        "s-kasa"
+      ]
+    },
+    {
+      "id": "v-isu",
+      "term": "いす",
+      "meaning": "cadeira",
+      "pos": "substantivo",
+      "transliteration": "isu",
+      "exampleSentenceIds": [
+        "s-isu"
+      ]
+    },
+    {
+      "id": "v-shio",
+      "term": "しお",
+      "meaning": "sal",
+      "pos": "substantivo",
+      "transliteration": "shio",
+      "exampleSentenceIds": [
+        "s-shio"
+      ]
+    },
+    {
+      "id": "v-ike",
+      "term": "いけ",
+      "meaning": "lago (pequeno)",
+      "pos": "substantivo",
+      "transliteration": "ike",
+      "exampleSentenceIds": [
+        "s-ike"
+      ]
+    },
+    {
+      "id": "v-ushi",
+      "term": "うし",
+      "meaning": "vaca; boi",
+      "pos": "substantivo",
+      "transliteration": "ushi",
+      "exampleSentenceIds": [
+        "s-ushi"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras",
+      "title": "Fileiras: consoante + vogal",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A partir daqui, cada sinal junta uma **consoante** a uma das 5 vogais. A tabela do hiragana é organizada em **fileiras**: a fileira K (か き く け こ) e a fileira S (さ し す せ そ)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "K",
+              "か",
+              "き",
+              "く",
+              "け",
+              "こ"
+            ],
+            [
+              "S",
+              "さ",
+              "し",
+              "す",
+              "せ",
+              "そ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**し** se lê \"shi\", e não \"si\". É a única irregular da fileira S."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Entre consoantes surdas, o \"u\" de す e く quase some: すし soa \"s'shi\"."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sushi"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e3",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-kao",
+      "target": "かお",
+      "translation": "rosto",
+      "transliteration": "kao"
+    },
+    {
+      "id": "s-aki",
+      "target": "あき",
+      "translation": "outono",
+      "transliteration": "aki"
+    },
+    {
+      "id": "s-eki",
+      "target": "えき",
+      "translation": "estação (de trem)",
+      "transliteration": "eki"
+    },
+    {
+      "id": "s-sushi",
+      "target": "すし",
+      "translation": "sushi",
+      "transliteration": "sushi"
+    },
+    {
+      "id": "s-asa",
+      "target": "あさ",
+      "translation": "manhã",
+      "transliteration": "asa"
+    },
+    {
+      "id": "s-kasa",
+      "target": "かさ",
+      "translation": "guarda-chuva",
+      "transliteration": "kasa"
+    },
+    {
+      "id": "s-isu",
+      "target": "いす",
+      "translation": "cadeira",
+      "transliteration": "isu"
+    },
+    {
+      "id": "s-shio",
+      "target": "しお",
+      "translation": "sal",
+      "transliteration": "shio"
+    },
+    {
+      "id": "s-ike",
+      "target": "いけ",
+      "translation": "lago (pequeno)",
+      "transliteration": "ike"
+    },
+    {
+      "id": "s-ushi",
+      "target": "うし",
+      "translation": "vaca; boi",
+      "transliteration": "ushi"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "し é **shi**: a única irregular da fileira S.",
+      "type": "multiple_choice",
+      "question": "し",
+      "options": [
+        "si",
+        "shi",
+        "chi"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "き",
+      "options": [
+        "ki",
+        "sa",
+        "ke"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"so\"?",
+      "type": "multiple_choice",
+      "question": "so",
+      "options": [
+        "そ",
+        "せ",
+        "さ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-eki",
+      "mode": "choose_text",
+      "options": [
+        "えき",
+        "あき",
+        "いけ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kasa",
+      "mode": "choose_translation",
+      "options": [
+        "manhã",
+        "guarda-chuva",
+        "estação"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"sushi\".",
+      "type": "ordering",
+      "tokens": [
+        "す",
+        "し"
+      ],
+      "distractors": [
+        "さ",
+        "せ"
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "writing",
+      "prompt": "Complete \"aki\" (outono).",
+      "type": "fill_blank",
+      "text": "あ[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "き"
+          ]
+        }
+      ],
+      "wordBank": [
+        "き",
+        "く",
+        "け"
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "さ e き se parecem: き tem **dois** traços horizontais; さ tem só um.",
+      "type": "multiple_choice",
+      "question": "さ",
+      "options": [
+        "sa",
+        "ki",
+        "so"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"su\"?",
+      "type": "multiple_choice",
+      "question": "su",
+      "options": [
+        "す",
+        "そ",
+        "し"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-shio",
+      "mode": "dictation",
+      "accept": [
+        "しお"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-asa",
+      "mode": "choose_text",
+      "options": [
+        "かさ",
+        "あき",
+        "あさ"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "いす",
+      "options": [
+        "cadeira",
+        "sal",
+        "lago"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"kasa\" (guarda-chuva).",
+      "type": "ordering",
+      "tokens": [
+        "か",
+        "さ"
+      ],
+      "distractors": [
+        "き",
+        "そ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

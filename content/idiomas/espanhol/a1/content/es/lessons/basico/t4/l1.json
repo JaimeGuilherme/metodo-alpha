@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t4-l1",
+  "topicId": "basico-t4",
+  "title": "Que horas são?",
+  "summary": "Diga e pergunte as horas, marque horários e entenda o horário espanhol.",
+  "objectives": [
+    "Dizer as horas com es la una e son las…",
+    "Perguntar ¿A qué hora…?",
+    "Usar de la mañana e por la mañana",
+    "Ler as 24 horas"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-que-hora-es",
+      "term": "¿Qué hora es?",
+      "meaning": "Que horas são?",
+      "pos": "expressão",
+      "transliteration": "/ˈke ˈoɾa ˈes/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "No singular, diferente do português. Na América também se ouve ¿Qué horas son?"
+    },
+    {
+      "id": "v-hora",
+      "term": "la hora",
+      "meaning": "a hora",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈoɾa/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "O **h** é mudo: /ˈoɾa/."
+    },
+    {
+      "id": "v-en-punto",
+      "term": "en punto",
+      "meaning": "em ponto",
+      "pos": "expressão",
+      "transliteration": "/en ˈpunto/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-y-cuarto",
+      "term": "y cuarto",
+      "meaning": "e quinze",
+      "pos": "expressão",
+      "transliteration": "/i ˈkwaɾto/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-y-media",
+      "term": "y media",
+      "meaning": "e meia",
+      "pos": "expressão",
+      "transliteration": "/i ˈmedja/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "v-menos-cuarto",
+      "term": "menos cuarto",
+      "meaning": "quinze para (a hora)",
+      "pos": "expressão",
+      "transliteration": "/ˈmenos ˈkwaɾto/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Las cinco menos cuarto = 4h45 (literalmente, cinco menos um quarto)."
+    },
+    {
+      "id": "v-manana",
+      "term": "la mañana",
+      "meaning": "a manhã",
+      "pos": "subst. f.",
+      "transliteration": "/la maˈɲana/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "Sem artigo, **mañana** é \"amanhã\": Hasta mañana. E mañana por la mañana = amanhã de manhã."
+    },
+    {
+      "id": "v-mediodia",
+      "term": "el mediodía",
+      "meaning": "o meio-dia",
+      "pos": "subst. m.",
+      "transliteration": "/el medjoˈdia/",
+      "exampleSentenceIds": [
+        "s12"
+      ]
+    },
+    {
+      "id": "v-tarde",
+      "term": "la tarde",
+      "meaning": "a tarde",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈtaɾde/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Sem artigo, **tarde** também é o advérbio \"tarde\": Es tarde."
+    },
+    {
+      "id": "v-noche",
+      "term": "la noche",
+      "meaning": "a noite",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈnotʃe/",
+      "exampleSentenceIds": [
+        "s14"
+      ]
+    },
+    {
+      "id": "v-medianoche",
+      "term": "la medianoche",
+      "meaning": "a meia-noite",
+      "pos": "subst. f.",
+      "transliteration": "/la medjaˈnotʃe/",
+      "exampleSentenceIds": [
+        "s13"
+      ]
+    },
+    {
+      "id": "v-minuto",
+      "term": "el minuto",
+      "meaning": "o minuto",
+      "pos": "subst. m.",
+      "transliteration": "/el miˈnuto/",
+      "exampleSentenceIds": [
+        "s15"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "¿Qué hora es?",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer as horas, use **es la una** (1 hora, singular) e **son las** + número (de 2 em diante)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hora",
+            "Em espanhol"
+          ],
+          "rows": [
+            [
+              "1:00",
+              "Es la una."
+            ],
+            [
+              "2:00",
+              "Son las dos en punto."
+            ],
+            [
+              "3:15",
+              "Son las tres y cuarto."
+            ],
+            [
+              "4:30",
+              "Son las cuatro y media."
+            ],
+            [
+              "4:45",
+              "Son las cinco menos cuarto."
+            ],
+            [
+              "6:10",
+              "Son las seis y diez."
+            ],
+            [
+              "7:40",
+              "Son las ocho menos veinte."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Até a meia hora, **y** + minutos; depois dela, a hora seguinte **menos** os minutos que faltam."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Son la una. → ✓ Es la una.\n\n✗ Es las dos. → ✓ Son las dos.\n\n✗ Son las dos e media. → ✓ Son las dos y media."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "América: além de **¿Qué horas son?**, no México se diz **un cuarto para las cinco** (4h45), e em vários países os minutos depois da meia hora são ditos direto: **las cuatro y cuarenta y cinco**."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "¿A qué hora…? e as partes do dia",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar e dizer a hora de algo: **¿A qué hora…?** **A las ocho.** (Com 1 hora: **a la una**.)"
+        },
+        {
+          "type": "text",
+          "md": "Com hora marcada, use **de**: **a las ocho de la mañana**, **a las cinco de la tarde**, **a las diez de la noche**. Sem hora, use **por**: **por la mañana**, **por la tarde**, **por la noche**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Estoy en la oficina a la tarde. → ✓ Estoy en la oficina por la tarde.\n\n✗ a las una → ✓ a la una."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: o **ñ** de **mañana** é o nh do português, e o **ch** de **noche** é o tch de tchau. E **hora** não tem o h: /ˈoɾa/."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e5",
+        "e6",
+        "e12"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "As 24 horas e os horários da Espanha",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Por escrito (horários de lojas, trens, convites), a Espanha usa as 24 horas: **15:45**, **21:00**. Na conversa, as pessoas dizem a hora de 1 a 12 com **de la tarde** ou **de la noche**: 15:45 = **las cuatro menos cuarto de la tarde**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Os horários espanhóis são mais tarde que os brasileiros: o almoço é por volta das 14h e o jantar, entre 21h e 22h. Por isso, **buenas tardes** vale até umas 20h. E **mañana** é manhã e amanhã: **mañana por la mañana** = amanhã de manhã."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e7",
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¿Qué hora es?",
+      "translation": "Que horas são?"
+    },
+    {
+      "id": "s2",
+      "target": "Es la una.",
+      "translation": "É uma hora."
+    },
+    {
+      "id": "s3",
+      "target": "Son las dos en punto.",
+      "translation": "São duas em ponto."
+    },
+    {
+      "id": "s4",
+      "target": "Son las tres y cuarto.",
+      "translation": "São três e quinze."
+    },
+    {
+      "id": "s5",
+      "target": "Son las cuatro y media.",
+      "translation": "São quatro e meia."
+    },
+    {
+      "id": "s6",
+      "target": "Son las cinco menos cuarto.",
+      "translation": "São quinze para as cinco."
+    },
+    {
+      "id": "s7",
+      "target": "¿A qué hora tienes que coger el metro?",
+      "translation": "A que horas você tem que pegar o metrô?"
+    },
+    {
+      "id": "s8",
+      "target": "A las ocho de la mañana.",
+      "translation": "Às oito da manhã."
+    },
+    {
+      "id": "s9",
+      "target": "Por la tarde estoy en la oficina.",
+      "translation": "À tarde estou no escritório."
+    },
+    {
+      "id": "s10",
+      "target": "Son las 15:45: las cuatro menos cuarto.",
+      "translation": "São 15h45: quinze para as quatro.",
+      "audio": {
+        "ttsText": "Son las quince cuarenta y cinco: las cuatro menos cuarto."
+      }
+    },
+    {
+      "id": "s11",
+      "target": "¡Hasta mañana, Lucía!",
+      "translation": "Até amanhã, Lucía!"
+    },
+    {
+      "id": "s12",
+      "target": "Son las doce del mediodía.",
+      "translation": "É meio-dia."
+    },
+    {
+      "id": "s13",
+      "target": "A medianoche estoy en casa.",
+      "translation": "À meia-noite estou em casa."
+    },
+    {
+      "id": "s14",
+      "target": "Son las diez y veinte de la noche.",
+      "translation": "São dez e vinte da noite."
+    },
+    {
+      "id": "s15",
+      "target": "Tengo cinco minutos.",
+      "translation": "Tenho cinco minutos."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Atrasada para o metrô",
+      "context": "De manhã, no apartamento. A Júlia não sabe que horas são.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Lucía, ¿qué hora es?",
+          "translation": "Lucía, que horas são?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Son las ocho y cuarto.",
+          "translation": "São oito e quinze.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¡Las ocho y cuarto! Tengo que coger el metro a las ocho y media.",
+          "translation": "Oito e quinze! Tenho que pegar o metrô às oito e meia.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-4",
+          "target": "Tienes quince minutos.",
+          "translation": "Você tem quinze minutos.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-5",
+          "target": "¡Hasta luego!",
+          "translation": "Até mais!",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-6",
+          "target": "¡Hasta la noche!",
+          "translation": "Até a noite!",
+          "speaker": "lucia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Diferença de fuso",
+      "context": "À noite, o Thiago, que ainda está no Brasil, liga por vídeo para a Júlia.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Júlia, ¿qué hora es en Madrid?",
+          "translation": "Júlia, que horas são em Madrid?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-2",
+          "target": "Son las diez de la noche. ¿Y en Brasil?",
+          "translation": "São dez da noite. E no Brasil?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "Aquí son las cinco de la tarde.",
+          "translation": "Aqui são cinco da tarde.",
+          "note": "A diferença entre Madrid e Brasília é de 4 ou 5 horas, conforme a época do ano.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-4",
+          "target": "¡Cinco horas menos!",
+          "translation": "Cinco horas a menos!",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¿Y mañana? ¿A qué hora tienes que coger el metro?",
+          "translation": "E amanhã? A que horas você tem que pegar o metrô?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-6",
+          "target": "A las ocho y media de la mañana. ¡Buenas noches, Thiago!",
+          "translation": "Às oito e meia da manhã. Boa noite, Thiago!",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-7",
+          "target": "¡Hasta mañana, Júlia!",
+          "translation": "Até amanhã, Júlia!",
+          "speaker": "thiago"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Que horas são?",
+      "question": "3:15",
+      "options": [
+        "Son las tres y cuarto.",
+        "Son las tres menos cuarto.",
+        "Es las tres y cuarto."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Que horas são?",
+      "question": "4:45",
+      "options": [
+        "Son las cinco menos cuarto.",
+        "Son las cuatro menos cuarto.",
+        "Son las cuatro y cuarto."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Depois da meia hora: a hora seguinte menos os minutos que faltam.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Que horas são?",
+      "question": "1:00",
+      "options": [
+        "Es la una.",
+        "Son la una.",
+        "Es las una."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Uma hora: singular.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: 2:30",
+      "text": "Son las dos y [[a]].",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "media"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"À tarde estou no escritório.\" (sem hora marcada)",
+      "text": "[[a]] la tarde estoy en la oficina.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Por"
+          ]
+        }
+      ],
+      "explanation": "Sem hora: por la tarde.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Às oito da manhã.\" (com hora marcada)",
+      "text": "A las ocho [[a]] la mañana.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "de"
+          ]
+        }
+      ],
+      "explanation": "Com hora: de la mañana.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que quer dizer \"mañana por la mañana\"?",
+      "question": "mañana por la mañana",
+      "options": [
+        "amanhã de manhã",
+        "de manhã cedo",
+        "toda manhã"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s14",
+      "mode": "choose_text",
+      "options": [
+        "Son las diez y veinte de la noche.",
+        "Son las doce y veinte de la noche.",
+        "Son las diez menos veinte de la noche."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s6",
+      "mode": "choose_translation",
+      "options": [
+        "São quinze para as cinco.",
+        "São cinco e quinze.",
+        "São quinze para as quatro."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta.",
+      "sentenceId": "s7",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a pergunta.",
+      "sentenceId": "s1",
+      "mode": "dictation",
+      "accept": [
+        "¿Qué hora es?"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Estudo à noite.\"",
+      "question": "à noite",
+      "options": [
+        "por la noche",
+        "a la noche",
+        "en la noche"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Sem hora marcada: por la noche.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Um horário de loja diz 14:00. Na conversa, como se diz?",
+      "question": "14:00",
+      "options": [
+        "las dos de la tarde",
+        "las catorce de la noche",
+        "las dos de la mañana"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-6",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6",
+        "d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

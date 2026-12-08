@@ -1,0 +1,803 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l2",
+  "topicId": "basico-t5",
+  "title": "Does she…? She doesn't…",
+  "summary": "A negativa com doesn't, as perguntas com Does…?, os parentes e animais, also × too e o phrasal verb go back.",
+  "objectives": [
+    "Negar com doesn't + verbo base",
+    "Perguntar com Does…? e responder com Yes, she does / No, she doesn't",
+    "Diferenciar go back e come back",
+    "Usar also antes do verbo e too no fim da frase"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-go-back",
+      "term": "go back",
+      "meaning": "voltar (para lá, para onde se estava antes)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡoʊ ˈbæk/",
+      "exampleSentenceIds": [
+        "t5l2-s1"
+      ],
+      "note": "*Go* = ir; *back* = de volta. Quem fala está **longe** do destino: *He goes back to Mexico.* Compare com *come back* (T4), quando a pessoa volta para onde quem fala está.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-uncle",
+      "term": "uncle",
+      "meaning": "tio",
+      "pos": "substantivo",
+      "transliteration": "/ˈʌŋkəl/",
+      "exampleSentenceIds": [
+        "t5l2-s6"
+      ]
+    },
+    {
+      "id": "v-aunt",
+      "term": "aunt",
+      "meaning": "tia",
+      "pos": "substantivo",
+      "transliteration": "/ænt/",
+      "exampleSentenceIds": [
+        "t5l2-s6"
+      ],
+      "note": "No americano, soa igual a *ant* (formiga): \"ént\"."
+    },
+    {
+      "id": "v-cousin",
+      "term": "cousin",
+      "meaning": "primo, prima",
+      "pos": "substantivo",
+      "transliteration": "/ˈkʌzən/",
+      "exampleSentenceIds": [
+        "t5l2-s11"
+      ],
+      "note": "Serve para homem e mulher. O *s* soa /z/: \"KÂ-zən\"."
+    },
+    {
+      "id": "v-relatives",
+      "term": "relatives",
+      "meaning": "parentes",
+      "pos": "substantivo (plural)",
+      "transliteration": "/ˈrelətɪvz/",
+      "exampleSentenceIds": [
+        "t5l2-s11"
+      ],
+      "note": "O \"parentes\" do português. *Parents* (T2) é só pai e mãe."
+    },
+    {
+      "id": "v-dog",
+      "term": "dog",
+      "meaning": "cachorro",
+      "pos": "substantivo",
+      "transliteration": "/dɑːɡ/",
+      "exampleSentenceIds": [
+        "t5l2-s2"
+      ],
+      "note": "Termina em /ɡ/ seco: \"dóg\", não \"dógui\"."
+    },
+    {
+      "id": "v-cat",
+      "term": "cat",
+      "meaning": "gato",
+      "pos": "substantivo",
+      "transliteration": "/kæt/",
+      "exampleSentenceIds": [
+        "t5l2-s3"
+      ]
+    },
+    {
+      "id": "v-pet",
+      "term": "pet",
+      "meaning": "bicho de estimação",
+      "pos": "substantivo",
+      "transliteration": "/pet/",
+      "exampleSentenceIds": [
+        "t5l2-s15"
+      ]
+    },
+    {
+      "id": "v-bike",
+      "term": "bike",
+      "meaning": "bicicleta",
+      "pos": "substantivo",
+      "transliteration": "/baɪk/",
+      "exampleSentenceIds": [
+        "t5l2-s8"
+      ],
+      "note": "Forma curta de *bicycle*. *By bike* = de bicicleta."
+    },
+    {
+      "id": "v-together",
+      "term": "together",
+      "meaning": "juntos, juntas",
+      "pos": "advérbio",
+      "transliteration": "/təˈɡeðɚ/",
+      "exampleSentenceIds": [
+        "t5l2-s12"
+      ],
+      "note": "Sílaba forte no meio: \"tə-GUÉ-dhər\"."
+    },
+    {
+      "id": "v-only",
+      "term": "only",
+      "meaning": "só, somente; único",
+      "pos": "advérbio / adjetivo",
+      "transliteration": "/ˈoʊnli/",
+      "exampleSentenceIds": [
+        "t5l2-s13"
+      ],
+      "note": "Vem antes do verbo: *She **only** has a bike.*"
+    },
+    {
+      "id": "v-also",
+      "term": "also",
+      "meaning": "também",
+      "pos": "advérbio",
+      "transliteration": "/ˈɑːlsoʊ/",
+      "exampleSentenceIds": [
+        "t5l2-s14"
+      ],
+      "note": "Vem **antes do verbo** (e depois de *be*): *he **also** works*. O *too* (T1) vai no **fim** da frase."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-doesnt",
+      "title": "Negativa: doesn't",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Com *he*, *she*, *it*, a negativa usa **doesn't** (= *does not*). O -s **sai** do verbo e fica no *doesn't*: o verbo volta para a forma básica."
+        },
+        {
+          "type": "pattern",
+          "label": "Negativa",
+          "slots": [
+            {
+              "text": "He / She / It",
+              "fixed": true
+            },
+            {
+              "text": "doesn't",
+              "fixed": true
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmativa",
+            "Negativa"
+          ],
+          "rows": [
+            [
+              "She has a cat.",
+              "She doesn't have a dog."
+            ],
+            [
+              "He works on Monday.",
+              "He doesn't work on Saturday."
+            ],
+            [
+              "It opens at seven.",
+              "It doesn't open on Sunday."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *She don't have a car.* → ✓ *She **doesn't** have a car.*\n- ✗ *She doesn't **has** a car.* → ✓ *She doesn't **have** a car.* (o -s não aparece duas vezes)"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-does",
+      "title": "Perguntas: Does…? e respostas curtas",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar sobre *he*, *she* ou *it*, use **Does** antes do sujeito, com o verbo na forma básica. A resposta curta repete o *does*: **Yes, she does.** / **No, she doesn't.** Com palavra de pergunta: *Where **does** Tom live?*"
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Does",
+              "fixed": true
+            },
+            {
+              "text": "he / she / it",
+              "fixed": true
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Does she works?* → ✓ *Does she **work**?*\n- ✗ *Sam lives here?* → ✓ *Does Sam live here?*\n- ✗ *Yes, she has.* → ✓ *Yes, she **does**.*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *does* forte soa /dʌz/ (\"dâz\"); no começo da pergunta, fica fraco: /dəz/. *Doesn't* soa \"DÂ-zənt\"."
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-go-back-also",
+      "title": "Go back × come back; also × too",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Go back** = voltar para um lugar **longe** de quem fala (*Sam goes back to Mexico*). **Come back** (T4) = voltar para **perto** de quem fala (*I come back home at six*).\n\n**Also** e **too** são \"também\": *also* vai antes do verbo, *too* vai no fim da frase."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Animais de estimação fazem parte da família nos EUA: muitos prédios anunciam se são *pet-friendly* (aceitam bichos)."
+        }
+      ],
+      "practice": [
+        "e8",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l2-s1",
+      "target": "She goes back home at nine.",
+      "translation": "Ela volta para casa às nove.",
+      "highlight": [
+        "goes back"
+      ]
+    },
+    {
+      "id": "t5l2-s2",
+      "target": "Linda doesn't have a dog.",
+      "translation": "A Linda não tem cachorro.",
+      "highlight": [
+        "doesn't have"
+      ]
+    },
+    {
+      "id": "t5l2-s3",
+      "target": "She has a cat.",
+      "translation": "Ela tem um gato."
+    },
+    {
+      "id": "t5l2-s4",
+      "target": "Does Sam live with his family?",
+      "translation": "O Sam mora com a família?",
+      "highlight": [
+        "Does"
+      ]
+    },
+    {
+      "id": "t5l2-s5",
+      "target": "Yes, he does.",
+      "translation": "Sim, mora."
+    },
+    {
+      "id": "t5l2-s6",
+      "target": "His uncle and aunt live in Mexico.",
+      "translation": "O tio e a tia dele moram no México."
+    },
+    {
+      "id": "t5l2-s7",
+      "target": "Does he go back to Mexico every year? Yes, he does.",
+      "translation": "Ele volta para o México todo ano? Volta, sim."
+    },
+    {
+      "id": "t5l2-s8",
+      "target": "Emma doesn't have a car. She has a bike.",
+      "translation": "A Emma não tem carro. Ela tem uma bicicleta."
+    },
+    {
+      "id": "t5l2-s9",
+      "target": "Where does Tom live?",
+      "translation": "Onde o Tom mora?",
+      "highlight": [
+        "does"
+      ]
+    },
+    {
+      "id": "t5l2-s10",
+      "target": "What time does the café open?",
+      "translation": "A que horas o café abre?"
+    },
+    {
+      "id": "t5l2-s11",
+      "target": "My cousins are my relatives, too.",
+      "translation": "Os meus primos também são meus parentes."
+    },
+    {
+      "id": "t5l2-s12",
+      "target": "Tom and his family go to the park together.",
+      "translation": "O Tom e a família vão juntos ao parque."
+    },
+    {
+      "id": "t5l2-s13",
+      "target": "Rafa only has one bag.",
+      "translation": "O Rafa só tem uma mala."
+    },
+    {
+      "id": "t5l2-s14",
+      "target": "Davi is a student, and he also works on Saturday.",
+      "translation": "O Davi é estudante e também trabalha no sábado.",
+      "highlight": [
+        "also"
+      ]
+    },
+    {
+      "id": "t5l2-s15",
+      "target": "Do you have a pet? No, I don't.",
+      "translation": "Você tem um bicho de estimação? Não, não tenho."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l2-d1",
+      "title": "Perguntas do Rafa",
+      "context": "Domingo à tarde. O Rafa, ainda dormindo no sofá da Bia, quer saber tudo sobre os vizinhos.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l2-d1-1",
+          "target": "Bia, does Linda have a dog?",
+          "translation": "Bia, a Linda tem cachorro?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-2",
+          "target": "No, she doesn't. She has a cat.",
+          "translation": "Não, não tem. Ela tem um gato.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l2-d1-3",
+          "target": "And does Sam live here?",
+          "translation": "E o Sam mora aqui?",
+          "note": "O Rafa quase disse *Sam lives here?*. Na pergunta, o -s vai para o *does*, e o verbo volta à forma básica: *Does Sam **live**…?*",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-4",
+          "target": "No, he doesn't. He lives with his family. His uncle and aunt live in Mexico.",
+          "translation": "Não, não mora. Ele mora com a família. O tio e a tia dele moram no México.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l2-d1-5",
+          "target": "Does he go back to Mexico in December?",
+          "translation": "Ele volta para o México em dezembro?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-6",
+          "target": "Yes, he does. He goes back every December.",
+          "translation": "Volta, sim. Ele volta todo dezembro.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l2-d1-7",
+          "target": "And Emma? Does she have a car?",
+          "translation": "E a Emma? Ela tem carro?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-8",
+          "target": "No, she doesn't. She only has a bike. She goes to work by bike.",
+          "translation": "Não, não tem. Ela só tem uma bicicleta. Ela vai trabalhar de bicicleta.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t5l2-d2",
+      "title": "O sábado do Tom",
+      "context": "Sexta à tarde, no escritório. A Bia e a Emma falam do fim de semana do chefe.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l2-d2-1",
+          "target": "Emma, does Tom work on Saturday?",
+          "translation": "Emma, o Tom trabalha no sábado?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l2-d2-2",
+          "target": "No, he doesn't. On Saturday, Tom and his family go to the park together.",
+          "translation": "Não, não trabalha. No sábado, o Tom e a família vão juntos ao parque.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l2-d2-3",
+          "target": "What time does he go back home?",
+          "translation": "A que horas ele volta para casa?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l2-d2-4",
+          "target": "He goes back home at five. The children are tired!",
+          "translation": "Ele volta para casa às cinco. As crianças voltam cansadas!",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Linda ___ have a dog.",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Linda* = *she* → **doesn't**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "She doesn't have a car.",
+        "She doesn't has a car.",
+        "She don't have a car."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O Sam mora com a família?\"",
+      "text": "[[1]] Sam live with his family?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Does"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta: *Does Emma have a car?* Ela não tem. Responda.",
+      "question": "Does Emma have a car?",
+      "options": [
+        "No, she doesn't.",
+        "No, she isn't.",
+        "No, she don't."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pergunta está correta?",
+      "question": "Escolha a pergunta certa.",
+      "options": [
+        "Where does Tom live?",
+        "Where does Tom lives?",
+        "Where Tom lives?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"A Emma não tem carro. Ela tem uma bicicleta.\"",
+      "sentenceId": "t5l2-s8",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *relatives*?",
+      "question": "my relatives",
+      "options": [
+        "parentes",
+        "pais",
+        "primos"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Relatives* = parentes. *Parents* = pai e mãe.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O Sam mora em Chicago e vai visitar o México. Ele…",
+      "question": "Sam ___ to Mexico every December.",
+      "options": [
+        "goes back",
+        "comes back",
+        "gets back"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Quem fala está em Chicago, longe do México → *go back*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete com *also*: \"Ele também trabalha no sábado.\"",
+      "text": "He [[1]] works on Saturday.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "also"
+          ]
+        }
+      ],
+      "explanation": "*Also* vai antes do verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l2-s6",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "His uncle and aunt live in Mexico.",
+        "His uncle and aunt lives in Mexico.",
+        "His cousin and aunt live in Mexico."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l2-s12",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O Tom e a família vão juntos ao parque.",
+        "O Tom e a família não vão ao parque.",
+        "O Tom vai sozinho ao parque."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l2-s1",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "She goes back home at nine.",
+        "She goes back home at 9."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Onde o Tom mora?\"",
+      "sentenceId": "t5l2-s9",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l2-s1",
+        "t5l2-s2",
+        "t5l2-s3",
+        "t5l2-s4",
+        "t5l2-s5",
+        "t5l2-s6",
+        "t5l2-s7",
+        "t5l2-s8",
+        "t5l2-s9",
+        "t5l2-s10",
+        "t5l2-s11",
+        "t5l2-s12",
+        "t5l2-s13",
+        "t5l2-s14",
+        "t5l2-s15",
+        "t5l2-d1-1",
+        "t5l2-d1-2",
+        "t5l2-d1-3",
+        "t5l2-d1-4",
+        "t5l2-d1-5",
+        "t5l2-d1-6",
+        "t5l2-d1-7",
+        "t5l2-d1-8",
+        "t5l2-d2-1",
+        "t5l2-d2-2",
+        "t5l2-d2-3",
+        "t5l2-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l1",
+  "topicId": "basico-t4",
+  "title": "Que horas são?",
+  "summary": "What time is it?, as horas no jeito digital e no tradicional (o'clock, half past, quarter past/to), at + hora, as partes do dia e a.m./p.m.",
+  "objectives": [
+    "Perguntar e dizer as horas",
+    "Usar at para o horário de algo",
+    "Usar in the morning, in the afternoon, in the evening e at night",
+    "Entender o relógio de 12 horas com a.m. e p.m."
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-what-time-is-it",
+      "term": "What time is it?",
+      "meaning": "Que horas são?",
+      "pos": "expressão",
+      "transliteration": "/ˌwʌt ˈtaɪm ɪz ɪt/",
+      "exampleSentenceIds": [
+        "t4l1-s1"
+      ],
+      "note": "Em inglês, a hora é \"uma\" só: *time* no singular. ✗ *What hours are they?*"
+    },
+    {
+      "id": "v-oclock",
+      "term": "o'clock",
+      "meaning": "em ponto (hora exata)",
+      "pos": "advérbio",
+      "transliteration": "/əˈklɑːk/",
+      "exampleSentenceIds": [
+        "t4l1-s2"
+      ],
+      "note": "Só para hora exata: *seven o'clock*. ✗ *seven thirty o'clock*."
+    },
+    {
+      "id": "v-half-past",
+      "term": "half past",
+      "meaning": "e meia",
+      "pos": "expressão",
+      "transliteration": "/ˌhæf ˈpæst/",
+      "exampleSentenceIds": [
+        "t4l1-s3"
+      ],
+      "note": "*Half past eight* = 8:30. No dia a dia americano, é comum dizer só *eight thirty*."
+    },
+    {
+      "id": "v-quarter",
+      "term": "quarter",
+      "meaning": "quarto (de hora: quinze minutos)",
+      "pos": "substantivo",
+      "transliteration": "/ˈkwɔːrtɚ/",
+      "exampleSentenceIds": [
+        "t4l1-s4"
+      ],
+      "note": "*Quarter past* = e quinze; *quarter to* = quinze para. Nos EUA, *quarter* também é a moeda de 25 centavos."
+    },
+    {
+      "id": "v-thirty",
+      "term": "thirty",
+      "meaning": "trinta",
+      "pos": "numeral",
+      "transliteration": "/ˈθɝːti/",
+      "exampleSentenceIds": [
+        "t4l1-s7"
+      ],
+      "note": "/θ/ no começo e sílaba forte na **primeira**: \"THÊR-ri\". Compare com *thirTEEN*."
+    },
+    {
+      "id": "v-forty",
+      "term": "forty",
+      "meaning": "quarenta",
+      "pos": "numeral",
+      "transliteration": "/ˈfɔːrti/",
+      "exampleSentenceIds": [
+        "t4l1-s8"
+      ],
+      "note": "Escreve-se **sem u**: *forty* (e não *fourty*), mesmo com *four* e *fourteen*."
+    },
+    {
+      "id": "v-fifty",
+      "term": "fifty",
+      "meaning": "cinquenta",
+      "pos": "numeral",
+      "transliteration": "/ˈfɪfti/",
+      "exampleSentenceIds": [
+        "t4l1-s14"
+      ],
+      "note": "*Fif-*, como em *fifteen*."
+    },
+    {
+      "id": "v-morning",
+      "term": "morning",
+      "meaning": "manhã",
+      "pos": "substantivo",
+      "transliteration": "/ˈmɔːrnɪŋ/",
+      "exampleSentenceIds": [
+        "t4l1-s12"
+      ],
+      "note": "*In the morning* = de manhã."
+    },
+    {
+      "id": "v-afternoon",
+      "term": "afternoon",
+      "meaning": "tarde",
+      "pos": "substantivo",
+      "transliteration": "/ˌæftɚˈnuːn/",
+      "exampleSentenceIds": [
+        "t4l1-s12"
+      ],
+      "note": "Do meio-dia até umas 6 da tarde. *In the afternoon* = à tarde."
+    },
+    {
+      "id": "v-evening",
+      "term": "evening",
+      "meaning": "noite (início da noite)",
+      "pos": "substantivo",
+      "transliteration": "/ˈiːvnɪŋ/",
+      "exampleSentenceIds": [
+        "t4l1-s13"
+      ],
+      "note": "Das 6 até a hora de dormir. *Good evening* cumprimenta; *good night* despede."
+    },
+    {
+      "id": "v-night",
+      "term": "night",
+      "meaning": "noite (tarde da noite)",
+      "pos": "substantivo",
+      "transliteration": "/naɪt/",
+      "exampleSentenceIds": [
+        "t4l1-s11"
+      ],
+      "note": "*At night* = à noite (com *at*, não *in*)."
+    },
+    {
+      "id": "v-am",
+      "term": "a.m.",
+      "meaning": "da manhã (da meia-noite ao meio-dia)",
+      "pos": "abreviação",
+      "transliteration": "/ˌeɪ ˈem/",
+      "exampleSentenceIds": [
+        "t4l1-s9"
+      ],
+      "note": "O par é **p.m.** /ˌpiː ˈem/: do meio-dia à meia-noite. *7 a.m.* = 7h; *7 p.m.* = 19h."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-horas",
+      "title": "Dizer as horas",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A pergunta é **What time is it?** e a resposta começa com **It's…**. Há dois jeitos de dizer a hora:\n\n1. **Digital** (o mais comum nos EUA): hora + minutos → *seven fifteen* (7:15), *eight forty-five* (8:45).\n2. **Tradicional**: minutos + *past* / *to* + hora → *quarter past nine* (9:15), *half past eight* (8:30), *quarter to ten* (9:45)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hora",
+            "Digital",
+            "Tradicional"
+          ],
+          "rows": [
+            [
+              "7:00",
+              "seven",
+              "seven o'clock"
+            ],
+            [
+              "9:15",
+              "nine fifteen",
+              "quarter past nine"
+            ],
+            [
+              "8:30",
+              "eight thirty",
+              "half past eight"
+            ],
+            [
+              "9:45",
+              "nine forty-five",
+              "quarter to ten"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s8"
+        },
+        {
+          "type": "text",
+          "md": "De 31 a 59, junte a dezena e o número com hífen, como no T2: *forty-five*, *fifty-two*."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *It's 7 hours.* → ✓ *It's seven (o'clock).*\n- ✗ *What hours are they?* → ✓ *What time is it?*\n- *O'clock* só para hora exata: ✗ *seven thirty o'clock*."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *thirty* (30) tem a força na primeira sílaba, \"THÊR-ri\"; *thirteen* (13), na última, \"thêr-TIIN\". No americano, o *t* de *thirty* e *forty* vira um \"r\" rápido."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-at-partes-dia",
+      "title": "At + hora e as partes do dia",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer **a que horas** algo acontece, use **at**: *at seven*, *at 8:15*. Para as partes do dia:\n\n- **in** the morning / **in** the afternoon / **in** the evening\n- **at** night"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, o relógio do dia a dia é de **12 horas**, com **a.m.** (manhã) e **p.m.** (tarde e noite): *7 p.m.* = 19h. O relógio de 24 horas é chamado de *military time*."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l1-s1",
+      "target": "What time is it?",
+      "translation": "Que horas são?",
+      "literal": "Que hora é?"
+    },
+    {
+      "id": "t4l1-s2",
+      "target": "It's seven o'clock.",
+      "translation": "São sete horas.",
+      "highlight": [
+        "o'clock"
+      ]
+    },
+    {
+      "id": "t4l1-s3",
+      "target": "It's half past eight.",
+      "translation": "São oito e meia.",
+      "highlight": [
+        "half past"
+      ]
+    },
+    {
+      "id": "t4l1-s4",
+      "target": "It's quarter past nine.",
+      "translation": "São nove e quinze.",
+      "highlight": [
+        "quarter past"
+      ]
+    },
+    {
+      "id": "t4l1-s5",
+      "target": "It's quarter to ten.",
+      "translation": "São quinze para as dez.",
+      "highlight": [
+        "quarter to"
+      ]
+    },
+    {
+      "id": "t4l1-s6",
+      "target": "It's seven fifteen.",
+      "translation": "São sete e quinze."
+    },
+    {
+      "id": "t4l1-s7",
+      "target": "It's twelve thirty.",
+      "translation": "É meio-dia e meia.",
+      "note": "*Twelve thirty* também pode ser meia-noite e meia; o contexto (ou *a.m./p.m.*) decide."
+    },
+    {
+      "id": "t4l1-s8",
+      "target": "It's eight forty-five.",
+      "translation": "São oito e quarenta e cinco."
+    },
+    {
+      "id": "t4l1-s9",
+      "target": "The café is open at seven a.m.",
+      "translation": "O café abre às sete da manhã.",
+      "literal": "O café está aberto às sete da manhã.",
+      "highlight": [
+        "at",
+        "a.m."
+      ]
+    },
+    {
+      "id": "t4l1-s10",
+      "target": "The bus is at 8:15.",
+      "translation": "O ônibus é às 8:15.",
+      "audio": {
+        "ttsText": "The bus is at eight fifteen."
+      }
+    },
+    {
+      "id": "t4l1-s11",
+      "target": "It's ten p.m. Good night!",
+      "translation": "São dez da noite. Boa noite!",
+      "note": "*Good night* é só para se despedir ou ir dormir. Para cumprimentar à noite: *Good evening.*"
+    },
+    {
+      "id": "t4l1-s12",
+      "target": "The museum is open in the morning and in the afternoon.",
+      "translation": "O museu abre de manhã e à tarde."
+    },
+    {
+      "id": "t4l1-s13",
+      "target": "It's nine o'clock in the evening.",
+      "translation": "São nove horas da noite."
+    },
+    {
+      "id": "t4l1-s14",
+      "target": "It's eleven fifty.",
+      "translation": "São onze e cinquenta."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l1-d1",
+      "title": "O trem é às cinco!",
+      "context": "Fim da tarde de sexta no escritório. A Bia vai pegar o trem para o museu.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l1-d1-1",
+          "target": "Emma, what time is it?",
+          "translation": "Emma, que horas são?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-2",
+          "target": "It's quarter to five.",
+          "translation": "São quinze para as cinco.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l1-d1-3",
+          "target": "Quarter to five? My train is at five o'clock!",
+          "translation": "Quinze para as cinco? O meu trem é às cinco em ponto!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-4",
+          "target": "The station is near here. Go!",
+          "translation": "A estação é aqui perto. Vai!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l1-d1-5",
+          "target": "OK. Goodbye, Emma!",
+          "translation": "Tá bom. Tchau, Emma!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-6",
+          "target": "Bye, Bia!",
+          "translation": "Tchau, Bia!",
+          "note": "*Bye* é a forma curta e informal de *goodbye*.",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t4l1-d2",
+      "title": "O café abre às sete",
+      "context": "À noite, a Bia passa na frente do café do Sam, que está fechando.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l1-d2-1",
+          "target": "Hi, Sam! What time is it?",
+          "translation": "Oi, Sam! Que horas são?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d2-2",
+          "target": "It's nine o'clock in the evening.",
+          "translation": "São nove horas da noite.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-3",
+          "target": "Is the café open in the morning?",
+          "translation": "O café abre de manhã?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d2-4",
+          "target": "Yes, it is. The café is open at seven a.m.",
+          "translation": "Abre, sim. O café abre às sete da manhã.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-5",
+          "target": "Seven a.m. OK! Good night, Sam!",
+          "translation": "Sete da manhã. Certo! Boa noite, Sam!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d2-6",
+          "target": "Good night, Bia!",
+          "translation": "Boa noite, Bia!",
+          "speaker": "sam"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz 8:30 no jeito tradicional?",
+      "question": "8:30",
+      "options": [
+        "half past eight",
+        "half past nine",
+        "eight half"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Que horas são? *Quarter to ten.*",
+      "question": "quarter to ten",
+      "options": [
+        "9:45",
+        "10:15",
+        "10:45"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Quarter to ten* = quinze para as dez.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"São sete horas em ponto.\"",
+      "text": "It's seven [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "o'clock",
+            "oclock"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como se pergunta as horas?",
+      "question": "Escolha a pergunta.",
+      "options": [
+        "What time is it?",
+        "What hours are they?",
+        "What hour is?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O ônibus é às 8:15.\"",
+      "text": "The bus is [[1]] 8:15.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "at"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I'm here ___ the morning.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*In the morning*, mas *at night*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se escreve 40?",
+      "question": "40",
+      "options": [
+        "forty",
+        "fourty",
+        "fourteen"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Quarenta é *forty*, sem *u*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual hora você ouviu?",
+      "sentenceId": "t4l1-s8",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "It's eight forty-five.",
+        "It's eight fifteen.",
+        "It's nine forty-five."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l1-s9",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O café abre às sete da manhã.",
+        "O café abre às sete da noite.",
+        "O café fecha às sete da manhã."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "São 19h. Como se diz no relógio de 12 horas?",
+      "question": "19:00",
+      "options": [
+        "seven p.m.",
+        "seven a.m.",
+        "nineteen o'clock"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l1-s3",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "It's half past eight.",
+        "It is half past eight."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "São 21h e você vai embora de uma festa. Como se despede?",
+      "question": "Escolha a despedida.",
+      "options": [
+        "Good night!",
+        "Good evening!",
+        "Good morning!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Good night* despede; *good evening* cumprimenta.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Que horas são?\"",
+      "sentenceId": "t4l1-s1",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l1-s1",
+        "t4l1-s2",
+        "t4l1-s3",
+        "t4l1-s4",
+        "t4l1-s5",
+        "t4l1-s6",
+        "t4l1-s7",
+        "t4l1-s8",
+        "t4l1-s9",
+        "t4l1-s10",
+        "t4l1-s11",
+        "t4l1-s12",
+        "t4l1-s13",
+        "t4l1-s14",
+        "t4l1-d1-1",
+        "t4l1-d1-2",
+        "t4l1-d1-3",
+        "t4l1-d1-4",
+        "t4l1-d1-5",
+        "t4l1-d2-1",
+        "t4l1-d2-3",
+        "t4l1-d2-4",
+        "t4l1-d2-5",
+        "t4l1-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

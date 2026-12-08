@@ -1,0 +1,633 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t8-l6",
+  "topicId": "basico-t8",
+  "title": "Integração: planejando uma viagem a Kyoto",
+  "summary": "Desejos, comparações, たり e 前に/後で juntos: a Ana e o Pedro planejam uma viagem e depois contam como foi.",
+  "objectives": [
+    "Planejar uma viagem com たい, より/ほうが e 前に",
+    "Perguntar quanto tempo e quanto custa (どのぐらい かかりますか)",
+    "Contar uma viagem com たり e た 後で"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 45,
+  "vocabulary": [
+    {
+      "id": "v-ryokan",
+      "term": "りょかん",
+      "meaning": "pousada tradicional japonesa",
+      "pos": "substantivo",
+      "transliteration": "ryokan",
+      "exampleSentenceIds": [
+        "s-ryokan"
+      ]
+    },
+    {
+      "id": "v-kankou",
+      "term": "かんこう",
+      "meaning": "turismo",
+      "pos": "substantivo",
+      "transliteration": "kankō",
+      "exampleSentenceIds": [
+        "s-kankou"
+      ]
+    },
+    {
+      "id": "v-pasupooto",
+      "term": "パスポート",
+      "meaning": "passaporte",
+      "pos": "substantivo",
+      "transliteration": "pasupōto",
+      "exampleSentenceIds": [
+        "s-pasupooto"
+      ]
+    },
+    {
+      "id": "v-nimotsu",
+      "term": "にもつ",
+      "meaning": "bagagem",
+      "pos": "substantivo",
+      "transliteration": "nimotsu",
+      "exampleSentenceIds": [
+        "s-nimotsu"
+      ]
+    },
+    {
+      "id": "v-suutsukeesu",
+      "term": "スーツケース",
+      "meaning": "mala (de rodinhas)",
+      "pos": "substantivo",
+      "transliteration": "sūtsukēsu",
+      "exampleSentenceIds": [
+        "s-nimotsu"
+      ]
+    },
+    {
+      "id": "v-gaidobukku",
+      "term": "ガイドブック",
+      "meaning": "guia turístico (livro)",
+      "pos": "substantivo",
+      "transliteration": "gaidobukku",
+      "exampleSentenceIds": [
+        "s-gaidobukku"
+      ]
+    },
+    {
+      "id": "v-shinkansen",
+      "term": "しんかんせん",
+      "meaning": "trem-bala (shinkansen)",
+      "pos": "substantivo",
+      "transliteration": "shinkansen",
+      "exampleSentenceIds": [
+        "s-kakaru"
+      ]
+    },
+    {
+      "id": "v-hoka",
+      "term": "ほか",
+      "meaning": "outro; outra coisa",
+      "pos": "substantivo",
+      "transliteration": "hoka",
+      "exampleSentenceIds": [
+        "s-hoka"
+      ],
+      "note": "ほかの 店 = outra loja."
+    },
+    {
+      "id": "v-tanoshimi",
+      "term": "たのしみ",
+      "meaning": "expectativa alegre; \"mal posso esperar\"",
+      "pos": "substantivo/adjetivo な",
+      "transliteration": "tanoshimi",
+      "exampleSentenceIds": [
+        "s-tanoshimi"
+      ]
+    },
+    {
+      "id": "v-otera",
+      "term": "おてら",
+      "meaning": "templo budista",
+      "pos": "substantivo",
+      "transliteration": "otera",
+      "exampleSentenceIds": [
+        "s-kankou"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-ryokou-matome",
+      "title": "Planejando e contando uma viagem (resumo do Tópico 8)",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Objetivo",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "dizer o que quer fazer",
+              "radical + たい",
+              "りょかんに とまりたいです。"
+            ],
+            [
+              "escolher entre opções",
+              "どちらが / 〜の ほうが",
+              "バスより しんかんせんの ほうが はやいです。"
+            ],
+            [
+              "preparar",
+              "dicionário + 前に",
+              "{行|い}く {前|まえ}に、ホテルを よやくします。"
+            ],
+            [
+              "proibir/lembrar",
+              "〜ないでください",
+              "パスポートを わすれないでください。"
+            ],
+            [
+              "contar o que fez",
+              "〜たり〜たり しました",
+              "おてらを {見|み}たり、きものを きたり しました。"
+            ],
+            [
+              "depois de",
+              "た + 後で",
+              "かんこうした {後|あと}で、りょかんで {休|やす}みました。"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-kakaru",
+      "title": "どのぐらい かかりますか: tempo e custo",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**かかります** = \"leva\" (tempo) ou \"custa\" (dinheiro): しんかんせんで 二時間 かかります; いくら かかりますか (quanto custa?)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kakaru"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ryokan",
+      "target": "きょうとでは りょかんに とまりたいです。",
+      "translation": "Em Kyoto, quero ficar numa pousada tradicional.",
+      "transliteration": "Kyōto de wa ryokan ni tomaritai desu."
+    },
+    {
+      "id": "s-kankou",
+      "target": "きょうとは かんこうの まちで、おてらが {多|おお}いです。",
+      "translation": "Kyoto é uma cidade turística e tem muitos templos.",
+      "transliteration": "Kyōto wa kankō no machi de, otera ga ōi desu."
+    },
+    {
+      "id": "s-pasupooto",
+      "target": "りょこうの {前|まえ}に、パスポートを わすれないでください。",
+      "translation": "Antes da viagem, não esqueça o passaporte.",
+      "transliteration": "Ryokō no mae ni, pasupōto o wasurenaide kudasai."
+    },
+    {
+      "id": "s-nimotsu",
+      "target": "にもつが {多|おお}いですから、スーツケースを もって {行|い}きます。",
+      "translation": "Como tenho muita bagagem, vou levar uma mala.",
+      "transliteration": "Nimotsu ga ōi desu kara, sūtsukēsu o motte ikimasu."
+    },
+    {
+      "id": "s-gaidobukku",
+      "target": "ガイドブックで ゆうめいな おてらを しらべました。",
+      "translation": "Pesquisei templos famosos no guia.",
+      "transliteration": "Gaidobukku de yūmei na otera o shirabemashita."
+    },
+    {
+      "id": "s-kakaru",
+      "target": "しんかんせんで {二時間|にじかん}ぐらい かかります。",
+      "translation": "Leva umas duas horas de trem-bala.",
+      "transliteration": "Shinkansen de nijikan gurai kakarimasu."
+    },
+    {
+      "id": "s-hoka",
+      "target": "ほかの {日|ひ}は どうですか。",
+      "translation": "Que tal outro dia?",
+      "transliteration": "Hoka no hi wa dō desu ka."
+    },
+    {
+      "id": "s-tanoshimi",
+      "target": "りょこうが たのしみです。",
+      "translation": "Mal posso esperar pela viagem.",
+      "transliteration": "Ryokō ga tanoshimi desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-plano",
+      "title": "Planejando a viagem",
+      "estimatedMinutes": 5,
+      "context": "A Ana e o Pedro planejam um fim de semana em Kyoto.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "pl-1",
+          "speaker": "ana",
+          "target": "{来週|らいしゅう}の しゅうまつ、きょうとへ {行|い}きたいです。いっしょに {行|い}きませんか。",
+          "translation": "No fim de semana que vem, quero ir a Kyoto. Vamos juntos?",
+          "transliteration": "Raishū no shūmatsu, Kyōto e ikitai desu. Issho ni ikimasen ka."
+        },
+        {
+          "id": "pl-2",
+          "speaker": "pedro",
+          "target": "いいですね。バスと しんかんせんと どちらが いいですか。",
+          "translation": "Boa ideia. O que é melhor, ônibus ou trem-bala?",
+          "transliteration": "Ii desu ne. Basu to shinkansen to dochira ga ii desu ka."
+        },
+        {
+          "id": "pl-3",
+          "speaker": "ana",
+          "target": "バスの ほうが {安|やす}いです。でも、しんかんせんの ほうが ずっと はやいです。",
+          "translation": "O ônibus é mais barato. Mas o trem-bala é muito mais rápido.",
+          "transliteration": "Basu no hō ga yasui desu. Demo, shinkansen no hō ga zutto hayai desu."
+        },
+        {
+          "id": "pl-4",
+          "speaker": "pedro",
+          "target": "しんかんせんで どのぐらい かかりますか。",
+          "translation": "Quanto tempo leva de trem-bala?",
+          "transliteration": "Shinkansen de dono gurai kakarimasu ka."
+        },
+        {
+          "id": "pl-5",
+          "speaker": "ana",
+          "target": "{二時間|にじかん}ぐらいです。じゃあ、しんかんせんに しましょう。",
+          "translation": "Umas duas horas. Então vamos de trem-bala.",
+          "transliteration": "Nijikan gurai desu. Jā, shinkansen ni shimashō.",
+          "note": "〜に しましょう = \"vamos de…\" (decisão, Tópico 4)."
+        },
+        {
+          "id": "pl-6",
+          "speaker": "pedro",
+          "target": "{行|い}く {前|まえ}に、りょかんを よやくしましょう。",
+          "translation": "Antes de ir, vamos reservar uma pousada.",
+          "transliteration": "Iku mae ni, ryokan o yoyaku shimashō."
+        },
+        {
+          "id": "pl-7",
+          "speaker": "ana",
+          "target": "ええ。きょうとで おてらを {見|み}たり、きものを きたり したいです。",
+          "translation": "Sim. Em Kyoto, quero ver templos, vestir quimono…",
+          "transliteration": "Ē. Kyōto de otera o mitari, kimono o kitari shitai desu."
+        },
+        {
+          "id": "pl-8",
+          "speaker": "pedro",
+          "target": "たのしみですね！",
+          "translation": "Mal posso esperar!",
+          "transliteration": "Tanoshimi desu ne!"
+        }
+      ]
+    },
+    {
+      "id": "sit-volta",
+      "title": "Como foi Kyoto?",
+      "estimatedMinutes": 4,
+      "context": "De volta da viagem, a Ana conta ao Prof. Yamada como foi.",
+      "speakers": [
+        {
+          "id": "yamada",
+          "name": "Prof. Yamada",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "vt-1",
+          "speaker": "yamada",
+          "target": "アナさん、きょうとは どうでしたか。",
+          "translation": "Ana, como foi Kyoto?",
+          "transliteration": "Ana-san, Kyōto wa dō deshita ka."
+        },
+        {
+          "id": "vt-2",
+          "speaker": "ana",
+          "target": "とても よかったです。おてらを {見|み}たり、きものを きたり しました。",
+          "translation": "Foi ótimo. Vimos templos, vestimos quimono…",
+          "transliteration": "Totemo yokatta desu. Otera o mitari, kimono o kitari shimashita."
+        },
+        {
+          "id": "vt-3",
+          "speaker": "yamada",
+          "target": "どこが いちばん よかったですか。",
+          "translation": "Que lugar foi o melhor?",
+          "transliteration": "Doko ga ichiban yokatta desu ka."
+        },
+        {
+          "id": "vt-4",
+          "speaker": "ana",
+          "target": "きんかくじが いちばん きれいでした。",
+          "translation": "O Kinkaku-ji foi o mais bonito.",
+          "transliteration": "Kinkakuji ga ichiban kirei deshita.",
+          "note": "きんかくじ (金閣寺): o Pavilhão Dourado, em Kyoto."
+        },
+        {
+          "id": "vt-5",
+          "speaker": "ana",
+          "target": "かんこうした {後|あと}で、りょかんで おんせんに {入|はい}りました。",
+          "translation": "Depois de passear, entramos nas termas da pousada.",
+          "transliteration": "Kankō shita ato de, ryokan de onsen ni hairimashita."
+        },
+        {
+          "id": "vt-6",
+          "speaker": "yamada",
+          "target": "いいですね。これは？",
+          "translation": "Que bom. E isto?",
+          "transliteration": "Ii desu ne. Kore wa?"
+        },
+        {
+          "id": "vt-7",
+          "speaker": "ana",
+          "target": "{先生|せんせい}への おみやげです。どうぞ。",
+          "translation": "É uma lembrancinha para o senhor. Aceite, por favor.",
+          "transliteration": "Sensei e no omiyage desu. Dōzo.",
+          "note": "おみやげ para colegas e professores é um costume forte no Japão."
+        },
+        {
+          "id": "vt-8",
+          "speaker": "yamada",
+          "target": "ありがとう。うれしいです。",
+          "translation": "Obrigado. Fico feliz.",
+          "transliteration": "Arigatō. Ureshii desu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Para dizer que quer ficar numa pousada tradicional, qual frase usa?",
+      "type": "multiple_choice",
+      "question": "Quero ficar numa pousada.",
+      "options": [
+        "りょかんに とまりたいです。",
+        "りょかんが とまりたいです。",
+        "りょかんに とまるたいです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Antes de ir, vamos reservar uma pousada.\"",
+      "type": "fill_blank",
+      "text": "{行|い}く [[1]]、りょかんを よやくしましょう。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{前|まえ}に",
+            "まえに"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{前|まえ}に",
+        "{後|あと}で",
+        "とき"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não esqueça o passaporte.\"",
+      "type": "fill_blank",
+      "text": "パスポートを わすれ[[1]]ください。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ないで"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ないで",
+        "て",
+        "なくて"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Quanto tempo leva?\"",
+      "type": "fill_blank",
+      "text": "どのぐらい [[1]]か。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "かかります"
+          ]
+        }
+      ],
+      "wordBank": [
+        "かかります",
+        "あります",
+        "します"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "にもつ",
+      "options": [
+        "bagagem",
+        "passaporte",
+        "pousada"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "たのしみです",
+      "options": [
+        "mal posso esperar",
+        "estou cansado",
+        "que pena"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "pl-3",
+      "mode": "choose_text",
+      "question": "バスと しんかんせんと どちらが はやいですか。",
+      "options": [
+        "しんかんせん",
+        "バス",
+        "どちらも"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "pl-5",
+      "mode": "choose_text",
+      "question": "しんかんせんで どのぐらい かかりますか。",
+      "options": [
+        "{二時間|にじかん}ぐらい",
+        "{二十分|にじゅっぷん}ぐらい",
+        "{四時間|よじかん}ぐらい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "vt-4",
+      "mode": "choose_text",
+      "question": "どこが いちばん きれいでしたか。",
+      "options": [
+        "きんかくじ",
+        "りょかん",
+        "おんせん"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "O que a Ana disse?",
+      "type": "listening",
+      "sentenceId": "vt-5",
+      "mode": "choose_translation",
+      "options": [
+        "Depois de passear, entramos nas termas da pousada.",
+        "Antes de passear, entramos nas termas da pousada.",
+        "Quando passeamos, entramos nas termas."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Leva umas duas horas de trem-bala.\"",
+      "type": "ordering",
+      "tokens": [
+        "しんかんせんで",
+        "{二時間|にじかん}ぐらい",
+        "かかります"
+      ],
+      "distractors": [
+        "あります"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "【きょうと {二日|ふつか}の りょこう】\n{一日目|いちにちめ}：しんかんせん → おてら → りょかん（おんせん）\n{二日目|ふつかめ}：きもの → {買|か}いもの → しんかんせんで かえる",
+      "question": "{二日目|ふつかめ}に {何|なに}を しますか。",
+      "options": [
+        "きものを きたり、{買|か}いものを したり します。",
+        "おてらを {見|み}たり、おんせんに {入|はい}ったり します。",
+        "りょかんに とまります。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "【きょうと {二日|ふつか}の りょこう】\n{一日目|いちにちめ}：しんかんせん → おてら → りょかん（おんせん）\n{二日目|ふつかめ}：きもの → {買|か}いもの → しんかんせんで かえる",
+      "question": "おんせんに {入|はい}るのは いつですか。",
+      "options": [
+        "{一日目|いちにちめ}の よるです。",
+        "{二日目|ふつかめ}の あさです。",
+        "かえる {前|まえ}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l5",
+  "topicId": "basico-t5",
+  "title": "Convites: 〜ませんか, 〜ましょう e 〜ましょうか",
+  "summary": "Convidar com educação, aceitar, propor e oferecer ajuda, e recusar sem dizer \"não\". Kanji: 話 e 言.",
+  "objectives": [
+    "Convidar com 〜ませんか",
+    "Aceitar e propor com 〜ましょう",
+    "Sugerir e oferecer com 〜ましょうか",
+    "Recusar com educação (ちょっと…)",
+    "Ler e escrever 話 e 言"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "話",
+      "言"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-hanasu",
+      "char": "話",
+      "script": "kanji",
+      "meaning": "falar; conversa",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ワ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "はな.す",
+            "はなし"
+          ]
+        }
+      ],
+      "strokeCount": 13,
+      "examples": [
+        {
+          "word": "{話|はな}します",
+          "meaning": "falar",
+          "vocabId": "v-hanashimasu"
+        },
+        {
+          "word": "{電話|でんわ}",
+          "meaning": "telefone",
+          "vocabId": "v-denwa"
+        },
+        {
+          "word": "{会話|かいわ}",
+          "meaning": "conversação"
+        }
+      ],
+      "mnemonic": "Palavras (言) saindo pela língua (舌): falar."
+    },
+    {
+      "id": "k-iu",
+      "char": "言",
+      "script": "kanji",
+      "meaning": "dizer; palavra",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ゲン",
+            "ゴン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "い.う",
+            "こと"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{言|い}います",
+          "meaning": "dizer",
+          "vocabId": "v-iimasu"
+        }
+      ],
+      "mnemonic": "Palavras saindo da boca (口)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-hanashimasu",
+      "term": "{話|はな}します",
+      "meaning": "falar; conversar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "hanashimasu",
+      "exampleSentenceIds": [
+        "s-hanasu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 話す."
+    },
+    {
+      "id": "v-iimasu",
+      "term": "{言|い}います",
+      "meaning": "dizer",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "iimasu",
+      "exampleSentenceIds": [
+        "s-iu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 言う (いう)."
+    },
+    {
+      "id": "v-denwa",
+      "term": "{電話|でんわ}",
+      "meaning": "telefone; telefonema",
+      "pos": "substantivo",
+      "transliteration": "denwa",
+      "exampleSentenceIds": [
+        "s-hanasu"
+      ],
+      "note": "電話します = telefonar."
+    },
+    {
+      "id": "v-konsaato",
+      "term": "コンサート",
+      "meaning": "show; concerto",
+      "pos": "substantivo",
+      "transliteration": "konsāto",
+      "exampleSentenceIds": [
+        "s-konsaato"
+      ]
+    },
+    {
+      "id": "v-bijutsukan",
+      "term": "びじゅつかん",
+      "meaning": "museu de arte",
+      "pos": "substantivo",
+      "transliteration": "bijutsukan",
+      "exampleSentenceIds": [
+        "s-bijutsukan"
+      ]
+    },
+    {
+      "id": "v-chotto",
+      "term": "ちょっと",
+      "meaning": "um pouco; (recusa) é que…",
+      "pos": "advérbio",
+      "transliteration": "chotto",
+      "exampleSentenceIds": [
+        "s-chotto"
+      ],
+      "note": "Sozinho, com pausa (ちょっと…), é uma recusa educada."
+    },
+    {
+      "id": "v-zannen",
+      "term": "ざんねんです",
+      "meaning": "que pena",
+      "pos": "expressão",
+      "transliteration": "zannen desu",
+      "exampleSentenceIds": [
+        "s-zannen"
+      ]
+    },
+    {
+      "id": "v-iidesune",
+      "term": "いいですね",
+      "meaning": "que bom!; boa ideia!",
+      "pos": "expressão",
+      "transliteration": "ii desu ne",
+      "exampleSentenceIds": [
+        "s-iidesune"
+      ]
+    },
+    {
+      "id": "v-zehi",
+      "term": "ぜひ",
+      "meaning": "com certeza; sem falta",
+      "pos": "advérbio",
+      "transliteration": "zehi",
+      "exampleSentenceIds": [
+        "s-zehi"
+      ]
+    },
+    {
+      "id": "v-matakondo",
+      "term": "また こんど",
+      "meaning": "fica para a próxima",
+      "pos": "expressão",
+      "transliteration": "mata kondo",
+      "exampleSentenceIds": [
+        "s-zannen"
+      ]
+    },
+    {
+      "id": "v-hanabi",
+      "term": "はなび",
+      "meaning": "fogos de artifício",
+      "pos": "substantivo",
+      "transliteration": "hanabi",
+      "exampleSentenceIds": [
+        "s-hanabi"
+      ]
+    },
+    {
+      "id": "v-omatsuri",
+      "term": "おまつり",
+      "meaning": "festival (matsuri)",
+      "pos": "substantivo",
+      "transliteration": "omatsuri",
+      "exampleSentenceIds": [
+        "s-omatsuri"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-masenka",
+      "title": "〜ませんか: convidar",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Verbo + ませんか** (literalmente \"não vai…?\") é o convite educado mais comum: いっしょに 行きませんか = \"vamos juntos?\"."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O convite na forma negativa soa mais gentil, porque deixa a pessoa livre para recusar."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-masenka"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-konsaato"
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-mashou",
+      "title": "〜ましょう: vamos!",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Verbo + ましょう** = \"vamos…!\". Serve para aceitar um convite (ええ、行きましょう) ou para propor algo com entusiasmo."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mashou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-bijutsukan"
+        }
+      ],
+      "practice": [
+        "e2"
+      ]
+    },
+    {
+      "id": "g-mashouka",
+      "title": "〜ましょうか: vamos? / quer que eu…?",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Verbo + ましょうか** tem dois usos: (1) decidir junto (何時に 会いましょうか = a que horas nos encontramos?); (2) oferecer ajuda (まどを あけましょうか = quer que eu abra a janela?)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Para recusar, os japoneses quase nunca dizem いいえ. Dizem **ちょっと…** com uma pausa, e completam com ざんねんです / また こんど."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mashouka"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mashouka2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-chotto"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-hanasu",
+      "target": "{毎週|まいしゅう} {母|はは}と {電話|でんわ}で {話|はな}します。",
+      "translation": "Toda semana falo com minha mãe por telefone.",
+      "transliteration": "Maishū haha to denwa de hanashimasu."
+    },
+    {
+      "id": "s-iu",
+      "target": "「サンキュー」は {日本語|にほんご}で {何|なん}と {言|い}いますか。",
+      "translation": "Como se diz \"thank you\" em japonês?",
+      "transliteration": "\"Sankyū\" wa nihongo de nan to iimasu ka.",
+      "note": "〜と 言います = \"dizer …\" (a citação vem antes de と)."
+    },
+    {
+      "id": "s-iu2",
+      "target": "「ありがとう」と {言|い}います。",
+      "translation": "Diz-se \"arigatō\".",
+      "transliteration": "\"Arigatō\" to iimasu."
+    },
+    {
+      "id": "s-masenka",
+      "target": "いっしょに えいがを {見|み}ませんか。",
+      "translation": "Que tal assistirmos a um filme juntos?",
+      "transliteration": "Issho ni eiga o mimasen ka."
+    },
+    {
+      "id": "s-mashou",
+      "target": "ええ、{見|み}ましょう。",
+      "translation": "Sim, vamos assistir.",
+      "transliteration": "Ē, mimashō."
+    },
+    {
+      "id": "s-mashouka",
+      "target": "{何時|なんじ}に {会|あ}いましょうか。",
+      "translation": "A que horas nos encontramos?",
+      "transliteration": "Nanji ni aimashō ka."
+    },
+    {
+      "id": "s-mashouka2",
+      "target": "まどを あけましょうか。",
+      "translation": "Quer que eu abra a janela?",
+      "transliteration": "Mado o akemashō ka."
+    },
+    {
+      "id": "s-konsaato",
+      "target": "{土|ど}よう{日|び}に コンサートへ {行|い}きませんか。",
+      "translation": "Que tal irmos a um show no sábado?",
+      "transliteration": "Doyōbi ni konsāto e ikimasen ka."
+    },
+    {
+      "id": "s-bijutsukan",
+      "target": "びじゅつかんへ {行|い}きましょう。",
+      "translation": "Vamos ao museu de arte.",
+      "transliteration": "Bijutsukan e ikimashō."
+    },
+    {
+      "id": "s-chotto",
+      "target": "{土|ど}よう{日|び}は ちょっと…。",
+      "translation": "Sábado é que… (fica difícil).",
+      "transliteration": "Doyōbi wa chotto…"
+    },
+    {
+      "id": "s-zannen",
+      "target": "ざんねんです。また こんど。",
+      "translation": "Que pena. Fica para a próxima.",
+      "transliteration": "Zannen desu. Mata kondo."
+    },
+    {
+      "id": "s-iidesune",
+      "target": "いいですね。",
+      "translation": "Boa ideia!",
+      "transliteration": "Ii desu ne."
+    },
+    {
+      "id": "s-zehi",
+      "target": "ええ、ぜひ。",
+      "translation": "Sim, com certeza.",
+      "transliteration": "Ē, zehi."
+    },
+    {
+      "id": "s-hanabi",
+      "target": "はなびを {見|み}ませんか。",
+      "translation": "Que tal irmos ver os fogos?",
+      "transliteration": "Hanabi o mimasen ka."
+    },
+    {
+      "id": "s-omatsuri",
+      "target": "おまつりへ {行|い}きましょう。",
+      "translation": "Vamos ao festival.",
+      "transliteration": "Omatsuri e ikimashō."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-convite",
+      "title": "Convite para o festival",
+      "estimatedMinutes": 4,
+      "context": "Na quinta, o Pedro convida a Ana para o festival de verão do bairro.",
+      "speakers": [
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "cv-1",
+          "speaker": "pedro",
+          "target": "アナさん、{土|ど}よう{日|び}は ひまですか。",
+          "translation": "Ana, você está livre no sábado?",
+          "transliteration": "Ana-san, doyōbi wa hima desu ka."
+        },
+        {
+          "id": "cv-2",
+          "speaker": "ana",
+          "target": "ええ、ひまです。",
+          "translation": "Sim, estou livre.",
+          "transliteration": "Ē, hima desu."
+        },
+        {
+          "id": "cv-3",
+          "speaker": "pedro",
+          "target": "いっしょに おまつりへ {行|い}きませんか。はなびも {見|み}ましょう。",
+          "translation": "Que tal irmos juntos ao festival? Vamos ver os fogos também.",
+          "transliteration": "Issho ni omatsuri e ikimasen ka. Hanabi mo mimashō."
+        },
+        {
+          "id": "cv-4",
+          "speaker": "ana",
+          "target": "いいですね。{行|い}きましょう。{山川|やまかわ}さんも さそいましょうか。",
+          "translation": "Boa ideia. Vamos. Convidamos o Yamakawa também?",
+          "transliteration": "Ii desu ne. Ikimashō. Yamakawa-san mo sasoimashō ka.",
+          "note": "さそいます = convidar."
+        },
+        {
+          "id": "cv-5",
+          "speaker": "pedro",
+          "target": "ええ、ぜひ。{今日|きょう} {山川|やまかわ}さんと {電話|でんわ}で {話|はな}します。",
+          "translation": "Sim, claro. Hoje falo com ele por telefone.",
+          "transliteration": "Ē, zehi. Kyō Yamakawa-san to denwa de hanashimasu."
+        },
+        {
+          "id": "cv-6",
+          "speaker": "ana",
+          "target": "{何時|なんじ}に {会|あ}いましょうか。",
+          "translation": "A que horas nos encontramos?",
+          "transliteration": "Nanji ni aimashō ka."
+        },
+        {
+          "id": "cv-7",
+          "speaker": "pedro",
+          "target": "{六時|ろくじ}に {駅|えき}の {前|まえ}で {会|あ}いましょう。",
+          "translation": "Vamos nos encontrar às seis, em frente à estação.",
+          "transliteration": "Rokuji ni eki no mae de aimashō."
+        },
+        {
+          "id": "cv-8",
+          "speaker": "ana",
+          "target": "はい。じゃあ、{土|ど}よう{日|び}に！",
+          "translation": "Combinado. Então, até sábado!",
+          "transliteration": "Hai. Jā, doyōbi ni!"
+        }
+      ]
+    },
+    {
+      "id": "sit-recusa",
+      "title": "Recusando com educação",
+      "estimatedMinutes": 2,
+      "context": "A Sra. Sato convida o Yamakawa para um museu.",
+      "speakers": [
+        {
+          "id": "satou",
+          "name": "Sra. Sato",
+          "voice": "female"
+        },
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "rc-1",
+          "speaker": "satou",
+          "target": "{山川|やまかわ}さん、{日|にち}よう{日|び}に びじゅつかんへ {行|い}きませんか。",
+          "translation": "Yamakawa, que tal irmos ao museu de arte no domingo?",
+          "transliteration": "Yamakawa-san, nichiyōbi ni bijutsukan e ikimasen ka."
+        },
+        {
+          "id": "rc-2",
+          "speaker": "yamakawa",
+          "target": "{日|にち}よう{日|び}ですか。{日|にち}よう{日|び}は ちょっと…。",
+          "translation": "Domingo? Domingo é que…",
+          "transliteration": "Nichiyōbi desu ka. Nichiyōbi wa chotto…",
+          "note": "ちょっと… com pausa = recusa educada. Não é preciso explicar o motivo."
+        },
+        {
+          "id": "rc-3",
+          "speaker": "satou",
+          "target": "そうですか。ざんねんです。",
+          "translation": "Entendo. Que pena.",
+          "transliteration": "Sō desu ka. Zannen desu."
+        },
+        {
+          "id": "rc-4",
+          "speaker": "yamakawa",
+          "target": "すみません。また こんど おねがいします。",
+          "translation": "Desculpe. Fica para a próxima, por favor.",
+          "transliteration": "Sumimasen. Mata kondo onegai shimasu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete o convite: \"Que tal assistirmos a um filme?\"",
+      "type": "fill_blank",
+      "text": "えいがを {見|み}[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ませんか"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ませんか",
+        "ました",
+        "ません"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Aceite o convite: \"Sim, vamos!\"",
+      "type": "fill_blank",
+      "text": "ええ、{行|い}き[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ましょう"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ましょう",
+        "ませんか",
+        "ません"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Você quer **oferecer** ajuda para abrir a janela. O que diz?",
+      "type": "multiple_choice",
+      "question": "Quer que eu abra a janela?",
+      "options": [
+        "まどを あけましょうか。",
+        "まどを あけませんか。",
+        "まどを あけました。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Alguém te convida, mas você não pode ir. Qual resposta é a mais natural em japonês?",
+      "explanation": "ちょっと… é a recusa educada; いいえ、行きません soa seco demais.",
+      "type": "multiple_choice",
+      "question": "{日|にち}よう{日|び}に {行|い}きませんか。",
+      "options": [
+        "{日|にち}よう{日|び}は ちょっと…。",
+        "いいえ、{行|い}きません。",
+        "いいえ、ちがいます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "話します",
+      "options": [
+        "はなします",
+        "わします",
+        "いいます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "電話",
+      "options": [
+        "でんわ",
+        "でんはなし",
+        "てんわ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "いいます (dizer)",
+      "options": [
+        "言",
+        "話",
+        "語"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ざんねんです",
+      "options": [
+        "que pena",
+        "que bom",
+        "com certeza"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro e responda.",
+      "type": "listening",
+      "sentenceId": "cv-7",
+      "mode": "choose_text",
+      "question": "{何時|なんじ}に どこで {会|あ}いますか。",
+      "options": [
+        "{六時|ろくじ}に {駅|えき}の {前|まえ}",
+        "{七時|しちじ}に {駅|えき}の {前|まえ}",
+        "{六時|ろくじ}に おまつり"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça o Yamakawa: ele aceita o convite?",
+      "type": "listening",
+      "sentenceId": "rc-2",
+      "mode": "choose_text",
+      "question": "{山川|やまかわ}さんは {行|い}きますか。",
+      "options": [
+        "{日|にち}よう{日|び}は ちょっと",
+        "ええ、{行|い}きましょう",
+        "ぜひ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-iu",
+      "mode": "choose_translation",
+      "options": [
+        "Como se diz \"thank you\" em japonês?",
+        "Você fala inglês?",
+        "O que significa \"arigatō\"?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte o convite: \"Que tal irmos a um show no sábado?\"",
+      "type": "ordering",
+      "tokens": [
+        "{土|ど}よう{日|び}に",
+        "コンサート",
+        "へ",
+        "{行|い}きませんか"
+      ],
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-zehi",
+      "mode": "dictation",
+      "accept": [
+        "ええ、ぜひ。"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

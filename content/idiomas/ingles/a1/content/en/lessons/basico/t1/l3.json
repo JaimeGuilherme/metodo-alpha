@@ -1,0 +1,840 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l3",
+  "topicId": "basico-t1",
+  "title": "Números de 0 a 10, telefone e he/she/it",
+  "summary": "Contar de 0 a 10, ditar um telefone e falar de outras pessoas com he's, she's e it's.",
+  "objectives": [
+    "Dizer e entender os números de 0 a 10",
+    "Ditar e anotar um número de telefone",
+    "Usar he is, she is e it is (e as contrações)",
+    "Nunca deixar a frase sem sujeito"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-zero",
+      "term": "zero",
+      "meaning": "zero",
+      "pos": "numeral",
+      "transliteration": "/ˈzɪroʊ/",
+      "exampleSentenceIds": [
+        "t1l3-s7"
+      ],
+      "note": "Em telefones, o 0 costuma ser lido *oh* /oʊ/."
+    },
+    {
+      "id": "v-one",
+      "term": "one",
+      "meaning": "um, uma",
+      "pos": "numeral",
+      "transliteration": "/wʌn/",
+      "exampleSentenceIds": [
+        "t1l3-s7"
+      ],
+      "note": "Soa \"uân\", como *won*."
+    },
+    {
+      "id": "v-two",
+      "term": "two",
+      "meaning": "dois, duas",
+      "pos": "numeral",
+      "transliteration": "/tuː/",
+      "exampleSentenceIds": [
+        "t1l3-s7"
+      ],
+      "note": "Mesmo som de *to* e *too*: \"tuu\", com o *t* seco e o *u* longo."
+    },
+    {
+      "id": "v-three",
+      "term": "three",
+      "meaning": "três",
+      "pos": "numeral",
+      "transliteration": "/θriː/",
+      "exampleSentenceIds": [
+        "t1l3-s7"
+      ],
+      "note": "/θ/: ponta da língua entre os dentes. Não confunda com *tree* (árvore) nem *free* (livre)."
+    },
+    {
+      "id": "v-four",
+      "term": "four",
+      "meaning": "quatro",
+      "pos": "numeral",
+      "transliteration": "/fɔːr/",
+      "exampleSentenceIds": [
+        "t1l3-s8"
+      ],
+      "note": "Mesmo som de *for*."
+    },
+    {
+      "id": "v-five",
+      "term": "five",
+      "meaning": "cinco",
+      "pos": "numeral",
+      "transliteration": "/faɪv/",
+      "exampleSentenceIds": [
+        "t1l3-s8"
+      ],
+      "note": "Termina em /v/ vibrado: \"fáiv\", sem \"i\" no fim."
+    },
+    {
+      "id": "v-six",
+      "term": "six",
+      "meaning": "seis",
+      "pos": "numeral",
+      "transliteration": "/sɪks/",
+      "exampleSentenceIds": [
+        "t1l3-s8"
+      ],
+      "note": "/ɪ/ é um \"i\" curto e relaxado."
+    },
+    {
+      "id": "v-seven",
+      "term": "seven",
+      "meaning": "sete",
+      "pos": "numeral",
+      "transliteration": "/ˈsevən/",
+      "exampleSentenceIds": [
+        "t1l3-s8"
+      ]
+    },
+    {
+      "id": "v-eight",
+      "term": "eight",
+      "meaning": "oito",
+      "pos": "numeral",
+      "transliteration": "/eɪt/",
+      "exampleSentenceIds": [
+        "t1l3-s9"
+      ],
+      "note": "O *gh* é mudo: \"eit\"."
+    },
+    {
+      "id": "v-nine",
+      "term": "nine",
+      "meaning": "nove",
+      "pos": "numeral",
+      "transliteration": "/naɪn/",
+      "exampleSentenceIds": [
+        "t1l3-s9"
+      ]
+    },
+    {
+      "id": "v-ten",
+      "term": "ten",
+      "meaning": "dez",
+      "pos": "numeral",
+      "transliteration": "/ten/",
+      "exampleSentenceIds": [
+        "t1l3-s9"
+      ]
+    },
+    {
+      "id": "v-ok",
+      "term": "OK",
+      "meaning": "certo; tudo bem; ok",
+      "pos": "interjeição",
+      "transliteration": "/ˌoʊˈkeɪ/",
+      "exampleSentenceIds": [
+        "t1l3-s6"
+      ],
+      "note": "Como resposta a *How are you?*, *I'm OK* = estou bem (sem entusiasmo)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-numeros-0-10",
+      "title": "Números de 0 a 10 e o telefone",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os números de 0 a 10 são a base de tudo: telefones, preços e horários. Em telefones, cada dígito é lido **separado**, em blocos com uma pequena pausa."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "rows": [
+            [
+              "zero",
+              "one",
+              "two",
+              "three",
+              "four",
+              "five",
+              "six",
+              "seven",
+              "eight",
+              "nine",
+              "ten"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Telefone em voz alta",
+          "slots": [
+            {
+              "text": "three one two",
+              "fixed": true
+            },
+            {
+              "text": "five five five",
+              "fixed": true
+            },
+            {
+              "text": "oh one four seven",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *three* /θriː/ tem a língua entre os dentes; *two* /tuː/ tem o *t* seco, sem virar \"tch\"; e *eight* /eɪt/ tem o *gh* mudo."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e11"
+      ]
+    },
+    {
+      "id": "g-he-she-it",
+      "title": "He, she, it + is",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para falar de outra pessoa ou de uma coisa, o verbo *to be* vira **is**:\n\n- **he** = ele → *He is* / **He's**\n- **she** = ela → *She is* / **She's**\n- **it** = ele/ela para coisas, números e animais → *It is* / **It's**\n\nCom um nome, também é *is*: *Tom is OK.*"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "Forma cheia",
+            "Contração"
+          ],
+          "rows": [
+            [
+              "eu",
+              "I am",
+              "I'm"
+            ],
+            [
+              "você",
+              "you are",
+              "you're"
+            ],
+            [
+              "ele",
+              "he is",
+              "he's"
+            ],
+            [
+              "ela",
+              "she is",
+              "she's"
+            ],
+            [
+              "coisa, número",
+              "it is",
+              "it's"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l3-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Em inglês, a frase **sempre** tem sujeito. O português aceita \"É a Emma\" ou \"Está bem\", mas o inglês não:\n\n- ✗ *Is Emma.* → ✓ *She's Emma.*\n- ✗ *Is fine.* → ✓ *She's fine.* ou *It's fine.*"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-he-she-it",
+          "title": "Uma pessoa, duas, uma coisa",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Sujeito",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "She's"
+                },
+                {
+                  "key": "k1",
+                  "label": "He's"
+                },
+                {
+                  "key": "k2",
+                  "label": "It's"
+                },
+                {
+                  "key": "k3",
+                  "label": "She's / he's"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t1l3-s1"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t1l3-s2"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t1l3-s10"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t1l3-s11"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l3-s1",
+      "target": "She's Emma Clark.",
+      "translation": "Ela é a Emma Clark.",
+      "highlight": [
+        "She's"
+      ]
+    },
+    {
+      "id": "t1l3-s2",
+      "target": "He's Tom Wilson.",
+      "translation": "Ele é o Tom Wilson.",
+      "highlight": [
+        "He's"
+      ]
+    },
+    {
+      "id": "t1l3-s3",
+      "target": "It's 312-555-0147.",
+      "translation": "É 312-555-0147.",
+      "note": "Telefones americanos têm 10 dígitos: 3 do código de área (312 = Chicago) + 7. Os números 555-01xx são reservados para exemplos.",
+      "audio": {
+        "ttsText": "It's three one two, five five five, oh one four seven."
+      },
+      "highlight": [
+        "It's"
+      ]
+    },
+    {
+      "id": "t1l3-s4",
+      "target": "My phone number is 312-555-0198.",
+      "translation": "Meu telefone é 312-555-0198.",
+      "audio": {
+        "ttsText": "My phone number is three one two, five five five, oh one nine eight."
+      }
+    },
+    {
+      "id": "t1l3-s5",
+      "target": "She's fine, thank you.",
+      "translation": "Ela está bem, obrigada.",
+      "highlight": [
+        "She's"
+      ]
+    },
+    {
+      "id": "t1l3-s6",
+      "target": "Tom is OK.",
+      "translation": "O Tom está bem.",
+      "note": "*OK* = bem, tudo certo; é menos entusiasmado que *fine*."
+    },
+    {
+      "id": "t1l3-s7",
+      "target": "Zero, one, two, three.",
+      "translation": "Zero, um, dois, três."
+    },
+    {
+      "id": "t1l3-s8",
+      "target": "Four, five, six, seven.",
+      "translation": "Quatro, cinco, seis, sete."
+    },
+    {
+      "id": "t1l3-s9",
+      "target": "Eight, nine, ten!",
+      "translation": "Oito, nove, dez!"
+    },
+    {
+      "id": "t1l3-s10",
+      "target": "OK, it's eight.",
+      "translation": "Certo, é o oito.",
+      "highlight": [
+        "it's"
+      ]
+    },
+    {
+      "id": "t1l3-s11",
+      "target": "She's Linda, and he's Sam.",
+      "translation": "Ela é a Linda, e ele é o Sam."
+    },
+    {
+      "id": "t1l3-s12",
+      "target": "Bia is fine, and Tom is OK.",
+      "translation": "A Bia está bem, e o Tom está ok."
+    },
+    {
+      "id": "t1l3-s13",
+      "target": "Two, four, six, eight, ten!",
+      "translation": "Dois, quatro, seis, oito, dez!"
+    },
+    {
+      "id": "t1l3-s14",
+      "target": "He's fine, and she's OK.",
+      "translation": "Ele está bem, e ela está ok."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l3-d1",
+      "title": "Trocando telefones",
+      "context": "No fim do dia, a Emma e a Bia trocam números de telefone.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l3-d1-1",
+          "target": "Bia, what's your phone number?",
+          "translation": "Bia, qual é o seu telefone?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-2",
+          "target": "My phone number is 312-555-0147.",
+          "translation": "Meu telefone é 312-555-0147.",
+          "audio": {
+            "ttsText": "My phone number is three one two, five five five, oh one four seven."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d1-3",
+          "target": "Sorry? Three, one, two…",
+          "translation": "Como? Três, um, dois…",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-4",
+          "target": "Three, one, two, five, five, five, oh, one, four, seven.",
+          "translation": "Três, um, dois, cinco, cinco, cinco, zero, um, quatro, sete.",
+          "note": "No telefone, o 0 costuma ser lido *oh* /oʊ/, como a letra O.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d1-5",
+          "target": "OK. Thank you!",
+          "translation": "Certo. Obrigada!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-6",
+          "target": "And your phone number?",
+          "translation": "E o seu telefone?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d1-7",
+          "target": "It's 312-555-0198.",
+          "translation": "É 312-555-0198.",
+          "audio": {
+            "ttsText": "It's three one two, five five five, oh one nine eight."
+          },
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l3-d1-8",
+          "target": "OK, thank you.",
+          "translation": "Certo, obrigada.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t1l3-d2",
+      "title": "A foto no celular",
+      "context": "De manhã, a Linda encontra a Bia na porta do prédio. A Bia mostra no celular uma foto com a equipe.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l3-d2-1",
+          "target": "Good morning, Bia! How are you?",
+          "translation": "Bom dia, Bia! Como vai?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l3-d2-2",
+          "target": "I'm fine, thank you. And you?",
+          "translation": "Estou bem, obrigada. E você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d2-3",
+          "target": "I'm OK. Emma?",
+          "translation": "Estou bem. A Emma?",
+          "note": "A Linda aponta para a foto. Uma palavra só, com entonação de pergunta, já funciona como pergunta.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l3-d2-4",
+          "target": "Yes, she's Emma. And he's Tom.",
+          "translation": "Sim, ela é a Emma. E ele é o Tom.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l3-d2-5",
+          "target": "Tom and Emma. OK!",
+          "translation": "Tom e Emma. Certo!",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual número é *seven*?",
+      "question": "seven",
+      "options": [
+        "7",
+        "6",
+        "9"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz o número 8?",
+      "question": "8",
+      "options": [
+        "eight",
+        "nine",
+        "six"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Eight* /eɪt/: o *gh* é mudo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual sequência você ouviu?",
+      "sentenceId": "t1l3-s13",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Two, four, six, eight, ten!",
+        "Two, three, six, eight, ten!",
+        "Two, four, five, eight, nine!"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual telefone você ouviu?",
+      "sentenceId": "t1l3-s3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "It's 312-555-0147.",
+        "It's 312-555-0174.",
+        "It's 213-555-0147."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Ela é a Emma Clark.\"",
+      "text": "[[1]] Emma Clark.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "She's",
+            "She is"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Ele é o Tom Wilson.\"",
+      "text": "[[1]] Tom Wilson.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "He's",
+            "He is"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "She's fine.",
+        "Is fine.",
+        "She fine."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Em inglês, a frase precisa de sujeito (*she*) e de verbo (*'s* = *is*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Ela é a Linda, e ele é o Sam.\"",
+      "sentenceId": "t1l3-s11",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "No telefone, como o 0 costuma ser lido, além de *zero*?",
+      "question": "312-555-0147",
+      "options": [
+        "oh",
+        "dot",
+        "at"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "No telefone, o 0 vira *oh* /oʊ/, como a letra O.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l3-s12",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "A Bia está bem, e o Tom está ok.",
+        "A Bia é a Emma, e o Tom é o Sam.",
+        "A Bia está bem, e o Tom também."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em qual número o *th* soa /θ/ (língua entre os dentes)?",
+      "question": "/θ/",
+      "options": [
+        "three",
+        "two",
+        "ten"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Escreva por extenso: \"É o 9.\"",
+      "text": "It's [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "nine"
+          ]
+        }
+      ],
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l3-s1",
+        "t1l3-s2",
+        "t1l3-s4",
+        "t1l3-s5",
+        "t1l3-s6",
+        "t1l3-s7",
+        "t1l3-s8",
+        "t1l3-s9",
+        "t1l3-s10",
+        "t1l3-s11",
+        "t1l3-s12",
+        "t1l3-s13",
+        "t1l3-s14",
+        "t1l3-d1-1",
+        "t1l3-d1-2",
+        "t1l3-d1-3",
+        "t1l3-d1-4",
+        "t1l3-d1-5",
+        "t1l3-d1-6",
+        "t1l3-d2-1",
+        "t1l3-d2-3",
+        "t1l3-d2-4",
+        "t1l3-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

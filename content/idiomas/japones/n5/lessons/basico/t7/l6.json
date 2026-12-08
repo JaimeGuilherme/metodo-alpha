@@ -1,0 +1,616 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l6",
+  "topicId": "basico-t7",
+  "title": "Ações em sequência: 〜て、〜て、〜 e 〜てから",
+  "summary": "Ligar várias ações numa frase com a forma て e dizer \"depois de fazer…\" com 〜てから.",
+  "objectives": [
+    "Ligar ações em ordem com 〜て、〜て、〜",
+    "Dizer \"depois de fazer A, faço B\" com 〜てから",
+    "Organizar um relato com まず, つぎに e さいごに"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-tsukurimasu",
+      "term": "つくります",
+      "meaning": "fazer; preparar (comida)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "tsukurimasu",
+      "exampleSentenceIds": [
+        "s-tsukuru"
+      ],
+      "note": "Forma de dicionário: つくる. て: つくって."
+    },
+    {
+      "id": "v-soujishimasu",
+      "term": "そうじします",
+      "meaning": "limpar; faxinar",
+      "pos": "verbo (grupo 3)",
+      "transliteration": "sōji shimasu",
+      "exampleSentenceIds": [
+        "s-renyou1"
+      ]
+    },
+    {
+      "id": "v-sentakushimasu",
+      "term": "せんたくします",
+      "meaning": "lavar roupa",
+      "pos": "verbo (grupo 3)",
+      "transliteration": "sentaku shimasu",
+      "exampleSentenceIds": [
+        "s-renyou1"
+      ]
+    },
+    {
+      "id": "v-tsukimasu",
+      "term": "つきます",
+      "meaning": "chegar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "tsukimasu",
+      "exampleSentenceIds": [
+        "s-tsuku"
+      ],
+      "note": "Forma de dicionário: つく. O lugar leva に: 駅に つきます. て: ついて."
+    },
+    {
+      "id": "v-shuppatsu",
+      "term": "しゅっぱつします",
+      "meaning": "partir; sair (de viagem)",
+      "pos": "verbo (grupo 3)",
+      "transliteration": "shuppatsu shimasu",
+      "exampleSentenceIds": [
+        "s-shuppatsu"
+      ]
+    },
+    {
+      "id": "v-narabimasu",
+      "term": "ならびます",
+      "meaning": "fazer fila; enfileirar-se",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "narabimasu",
+      "exampleSentenceIds": [
+        "s-narabu"
+      ],
+      "note": "Forma de dicionário: ならぶ. て: ならんで."
+    },
+    {
+      "id": "v-hirune",
+      "term": "ひるね",
+      "meaning": "cochilo",
+      "pos": "substantivo",
+      "transliteration": "hirune",
+      "exampleSentenceIds": [
+        "s-hirune"
+      ],
+      "note": "ひるねを します = tirar um cochilo."
+    },
+    {
+      "id": "v-mazu",
+      "term": "まず",
+      "meaning": "primeiro; antes de tudo",
+      "pos": "advérbio",
+      "transliteration": "mazu",
+      "exampleSentenceIds": [
+        "s-mazu"
+      ]
+    },
+    {
+      "id": "v-tsugini",
+      "term": "つぎに",
+      "meaning": "em seguida",
+      "pos": "advérbio",
+      "transliteration": "tsugi ni",
+      "exampleSentenceIds": [
+        "s-mazu"
+      ]
+    },
+    {
+      "id": "v-saigoni",
+      "term": "さいごに",
+      "meaning": "por último",
+      "pos": "advérbio",
+      "transliteration": "saigo ni",
+      "exampleSentenceIds": [
+        "s-mazu"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-te-renzoku",
+      "title": "〜て、〜て、〜: ações em sequência",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para ligar ações **na ordem em que acontecem**, coloque os verbos na **forma て** e só o **último** na forma normal. O tempo (presente ou passado) é dado pelo último verbo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Frase",
+            "Tempo"
+          ],
+          "rows": [
+            [
+              "おきて、シャワーを あびて、{会社|かいしゃ}へ {行|い}きます。",
+              "presente/hábito"
+            ],
+            [
+              "デパートへ {行|い}って、シャツを {買|か}いました。",
+              "passado (pelo último verbo)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Agora as direções do Tópico 6 viram uma frase só: この道を まっすぐ 行って、二ばんめの しんごうを 右へ まがってください."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-renyou1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-renyou3"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e11"
+      ]
+    },
+    {
+      "id": "g-tekara",
+      "title": "〜てから: depois de fazer…",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Forma て + から** = \"depois de fazer A, (faço) B\". Destaca que **A vem antes de B**, uma condição para B."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Não confunda com から (\"de/a partir de\", Tópico 4) nem com から (\"porque\", Tópico 9): aqui ele vem **depois da forma て**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tekara"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tekara2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tsuku"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-tekara",
+          "title": "Primeiro A, depois B",
+          "dimensions": [
+            {
+              "key": "par",
+              "label": "Ações",
+              "values": [
+                {
+                  "key": "te",
+                  "label": "lavar as mãos → comer"
+                },
+                {
+                  "key": "shukudai",
+                  "label": "lição → videogame"
+                },
+                {
+                  "key": "hiru",
+                  "label": "almoçar → cochilar"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "par": "te"
+              },
+              "sentenceId": "s-tekara"
+            },
+            {
+              "coords": {
+                "par": "shukudai"
+              },
+              "sentenceId": "s-tekara2"
+            },
+            {
+              "coords": {
+                "par": "hiru"
+              },
+              "sentenceId": "s-hirune"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-renyou1",
+      "target": "{土|ど}よう{日|び}は そうじして、せんたくして、{買|か}いものに {行|い}きます。",
+      "translation": "No sábado, faço faxina, lavo roupa e vou às compras.",
+      "transliteration": "Doyōbi wa sōji shite, sentaku shite, kaimono ni ikimasu."
+    },
+    {
+      "id": "s-renyou2",
+      "target": "あさ おきて、シャワーを あびて、{会社|かいしゃ}へ {行|い}きます。",
+      "translation": "De manhã, acordo, tomo banho e vou para a empresa.",
+      "transliteration": "Asa okite, shawā o abite, kaisha e ikimasu."
+    },
+    {
+      "id": "s-renyou3",
+      "target": "きのうは デパートへ {行|い}って、シャツを {買|か}いました。",
+      "translation": "Ontem fui à loja de departamentos e comprei uma camisa.",
+      "transliteration": "Kinō wa depāto e itte, shatsu o kaimashita."
+    },
+    {
+      "id": "s-tsukuru",
+      "target": "{母|はは}は ばんごはんを つくって、テレビを {見|み}ました。",
+      "translation": "Minha mãe fez o jantar e assistiu TV.",
+      "transliteration": "Haha wa bangohan o tsukutte, terebi o mimashita."
+    },
+    {
+      "id": "s-tekara",
+      "target": "{手|て}を あらってから、{食|た}べてください。",
+      "translation": "Lave as mãos antes de comer, por favor.",
+      "transliteration": "Te o aratte kara, tabete kudasai.",
+      "note": "Literalmente: \"depois de lavar as mãos, coma\"."
+    },
+    {
+      "id": "s-tekara2",
+      "target": "しゅくだいを してから、ゲームを します。",
+      "translation": "Depois de fazer a lição de casa, jogo videogame.",
+      "transliteration": "Shukudai o shite kara, gēmu o shimasu."
+    },
+    {
+      "id": "s-tsuku",
+      "target": "{駅|えき}に ついてから、{電話|でんわ}してください。",
+      "translation": "Quando chegar à estação, me ligue.",
+      "transliteration": "Eki ni tsuite kara, denwa shite kudasai."
+    },
+    {
+      "id": "s-shuppatsu",
+      "target": "ひこうきは {十時|じゅうじ}に しゅっぱつします。",
+      "translation": "O avião parte às dez.",
+      "transliteration": "Hikōki wa jūji ni shuppatsu shimasu."
+    },
+    {
+      "id": "s-narabu",
+      "target": "ラーメンやの {前|まえ}に {人|ひと}が ならんでいます。",
+      "translation": "Há gente fazendo fila em frente à casa de lámen.",
+      "transliteration": "Rāmen'ya no mae ni hito ga narande imasu."
+    },
+    {
+      "id": "s-hirune",
+      "target": "ひるごはんを {食|た}べてから、ひるねを します。",
+      "translation": "Depois do almoço, tiro um cochilo.",
+      "transliteration": "Hirugohan o tabete kara, hirune o shimasu."
+    },
+    {
+      "id": "s-mazu",
+      "target": "まず、{手|て}を あらいます。つぎに、ごはんを {食|た}べます。さいごに、はを みがきます。",
+      "translation": "Primeiro, lavo as mãos. Em seguida, como. Por último, escovo os dentes.",
+      "transliteration": "Mazu, te o araimasu. Tsugi ni, gohan o tabemasu. Saigo ni, ha o migakimasu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-sabado",
+      "title": "O sábado da Ana",
+      "estimatedMinutes": 4,
+      "context": "A Sra. Sato convida a Ana para um passeio no sábado.",
+      "speakers": [
+        {
+          "id": "satou",
+          "name": "Sra. Sato",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "sb-1",
+          "speaker": "satou",
+          "target": "アナさん、{土|ど}よう{日|び}に いっしょに あさくさへ {行|い}きませんか。",
+          "translation": "Ana, vamos juntas a Asakusa no sábado?",
+          "transliteration": "Ana-san, doyōbi ni issho ni Asakusa e ikimasen ka.",
+          "note": "あさくさ: bairro de Tóquio famoso pelo templo Sensō-ji."
+        },
+        {
+          "id": "sb-2",
+          "speaker": "ana",
+          "target": "いいですね。でも、{午前|ごぜん}は そうじして、せんたくします。",
+          "translation": "Boa ideia. Mas de manhã vou fazer faxina e lavar roupa.",
+          "transliteration": "Ii desu ne. Demo, gozen wa sōji shite, sentaku shimasu."
+        },
+        {
+          "id": "sb-3",
+          "speaker": "satou",
+          "target": "じゃあ、ひるごはんを {食|た}べてから、{行|い}きましょう。",
+          "translation": "Então vamos depois do almoço.",
+          "transliteration": "Jā, hirugohan o tabete kara, ikimashō."
+        },
+        {
+          "id": "sb-4",
+          "speaker": "ana",
+          "target": "はい。どこで {会|あ}いましょうか。",
+          "translation": "Certo. Onde nos encontramos?",
+          "transliteration": "Hai. Doko de aimashō ka."
+        },
+        {
+          "id": "sb-5",
+          "speaker": "satou",
+          "target": "{一時|いちじ}に あさくさ{駅|えき}の {出口|でぐち}で {会|あ}いましょう。",
+          "translation": "Vamos nos encontrar à uma, na saída da estação de Asakusa.",
+          "transliteration": "Ichiji ni Asakusa-eki no deguchi de aimashō."
+        },
+        {
+          "id": "sb-6",
+          "speaker": "satou",
+          "target": "おてらを {見|み}て、それから {買|か}いものを して、おいしい おだんごを {食|た}べましょう。",
+          "translation": "Vamos ver o templo, depois fazer compras e comer um dango gostoso.",
+          "transliteration": "Otera o mite, sorekara kaimono o shite, oishii odango o tabemashō.",
+          "note": "おだんご: bolinho de arroz no espeto."
+        },
+        {
+          "id": "sb-7",
+          "speaker": "ana",
+          "target": "たのしみです！ {駅|えき}に ついてから、{電話|でんわ}します。",
+          "translation": "Mal posso esperar! Ligo quando chegar à estação.",
+          "transliteration": "Tanoshimi desu! Eki ni tsuite kara, denwa shimasu.",
+          "note": "たのしみです = \"estou ansiosa (de alegria)\", \"mal posso esperar\"."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Acordo, tomo banho e vou para a empresa.\"",
+      "type": "fill_blank",
+      "text": "おきて、シャワーを [[1]]、{会社|かいしゃ}へ {行|い}きます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "あびて"
+          ]
+        }
+      ],
+      "wordBank": [
+        "あびて",
+        "あびます",
+        "あんで"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual frase está no **passado**?",
+      "explanation": "O tempo é dado pelo **último** verbo.",
+      "type": "multiple_choice",
+      "question": "Fui à loja e comprei uma camisa.",
+      "options": [
+        "デパートへ {行|い}って、シャツを {買|か}いました。",
+        "デパートへ {行|い}きました、シャツを {買|か}います。",
+        "デパートへ {行|い}って、シャツを {買|か}います。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Depois de fazer a lição, jogo videogame.\"",
+      "type": "fill_blank",
+      "text": "しゅくだいを して[[1]]、ゲームを します。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "から"
+          ]
+        }
+      ],
+      "wordBank": [
+        "から",
+        "まで",
+        "も"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual frase significa \"Lave as mãos antes de comer\"?",
+      "type": "multiple_choice",
+      "question": "Lave as mãos antes de comer.",
+      "options": [
+        "{手|て}を あらってから、{食|た}べてください。",
+        "{食|た}べてから、{手|て}を あらってください。",
+        "{手|て}を あらいますから、{食|た}べてください。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "せんたくします",
+      "options": [
+        "lavar roupa",
+        "fazer faxina",
+        "cozinhar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "つきます",
+      "options": [
+        "chegar",
+        "partir",
+        "fazer fila"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "grammar",
+      "prompt": "Qual é a forma て de つくります?",
+      "explanation": "り → **って**.",
+      "type": "multiple_choice",
+      "question": "つくります",
+      "options": [
+        "つくって",
+        "つくいて",
+        "つくんで"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "sb-2",
+      "mode": "choose_text",
+      "question": "アナさんは {午前|ごぜん} {何|なに}を しますか。",
+      "options": [
+        "そうじして、せんたく",
+        "{買|か}いもの",
+        "ひるね"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Sra. Sato e responda.",
+      "type": "listening",
+      "sentenceId": "sb-5",
+      "mode": "choose_text",
+      "question": "どこで {会|あ}いますか。",
+      "options": [
+        "あさくさ{駅|えき}の {出口|でぐち}",
+        "おてらの {前|まえ}",
+        "アナさんの うち"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-tsuku",
+      "mode": "choose_translation",
+      "options": [
+        "Quando chegar à estação, me ligue.",
+        "Ligue antes de chegar à estação.",
+        "Cheguei à estação e liguei."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"No sábado, faço faxina e lavo roupa.\"",
+      "type": "ordering",
+      "tokens": [
+        "{土|ど}よう{日|び}は",
+        "そうじして、",
+        "せんたくします"
+      ],
+      "distractors": [
+        "そうじします、"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-hirune",
+      "mode": "dictation",
+      "accept": [
+        "ひるごはんを たべてから、ひるねを します。",
+        "ひるごはんを食べてから、ひるねをします。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "まず、{駅|えき}の {東口|ひがしぐち}を {出|で}てください。つぎに、まっすぐ {行|い}って、こうさてんを {右|みぎ}へ まがってください。さいごに、{道|みち}を わたってください。ホテルは ぎんこうの となりです。",
+      "question": "こうさてんで どちらへ まがりますか。",
+      "options": [
+        "{右|みぎ}です。",
+        "{左|ひだり}です。",
+        "まっすぐです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

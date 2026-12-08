@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 3,
+  "id": "es-pt",
+  "version": "0.1.0",
+  "title": "Espanhol",
+  "targetLanguage": "es-ES",
+  "instructionLanguage": "pt-BR",
+  "proficiency": {
+    "name": "CEFR",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+    ]
+  },
+  "script": {
+    "tokenization": "whitespace",
+    "fontFamilies": [
+      "Inter"
+    ],
+    "answer": {
+      "caseSensitive": false,
+      "ignorePunctuation": true
+    }
+  },
+  "assessment": {
+    "furigana": "hidden",
+    "skillMix": {
+      "vocabulary": 3,
+      "grammar": 3,
+      "listening": 2,
+      "reading": 2
+    },
+    "vocabularyQuestions": [
+      "meaning",
+      "reverse",
+      "listening"
+    ]
+  },
+  "anki": {
+    "rootDeck": "Espanhol",
+    "decks": [
+      {
+        "key": "frases",
+        "name": "Frases",
+        "description": "Frases das lições e falas dos diálogos com 3 palavras ou mais, sem repetição no Nível."
+      },
+      {
+        "key": "vocabulario",
+        "name": "Vocabulario",
+        "description": "Palavras e expressões, com artigo, IPA, nota de uso e frase de exemplo."
+      }
+    ],
+    "routing": {
+      "sentence": "frases",
+      "word": "vocabulario"
+    }
+  },
+  "pedagogy": {
+    "maxNewPerLesson": {
+      "vocabulary": 12,
+      "grammarPoints": 3
+    },
+    "maxNewItemsPerDay": 20
+  },
+  "series": [
+    {
+      "id": "basico",
+      "order": 1,
+      "title": "Básico",
+      "subtitle": "Nível A1",
+      "description": "Do zero ao A1: cumprimentos, a casa e a cidade, a rotina, compras, gostos e planos, só no presente. Equivalente ao CEFR A1, com Simulados no formato do DELE A1.",
+      "proficiencyLevel": "A1",
+      "topics": [
+        {
+          "id": "basico-t00",
+          "kind": "orientation",
+          "order": 0,
+          "title": "Comece por Aqui",
+          "summary": "Guia rápido: como estudar pelo Método Alpha, a rotina diária, o Anki e as provas.",
+          "lessons": [
+            {
+              "id": "basico-t00-l1",
+              "title": "Como estudar pelo Método Alpha",
+              "file": "lessons/basico/t00/l1.json",
+              "estimatedMinutes": 5,
+              "xp": 20,
+              "access": "free",
+              "newItems": 0
+            }
+          ]
+        },
+        {
+          "id": "basico-t1",
+          "order": 1,
+          "title": "Primeros Contactos",
+          "summary": "Cumprimentos, apresentações, o alfabeto, números de 0 a 10, países e nacionalidades e o verbo ser.",
+          "lessons": [
+            {
+              "id": "basico-t1-l1",
+              "title": "¡Hola! Eu sou…",
+              "file": "lessons/basico/t1/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t1-l2",
+              "title": "O alfabeto e como soletrar",
+              "file": "lessons/basico/t1/l2.json",
+              "estimatedMinutes": 25,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t1-l3",
+              "title": "Números 0–10, telefone e él/ella",
+              "file": "lessons/basico/t1/l3.json",
+              "estimatedMinutes": 25,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t1-l4",
+              "title": "Países e nacionalidades",
+              "file": "lessons/basico/t1/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t1-l5",
+              "title": "Integração: boas-vindas ao escritório",
+              "file": "lessons/basico/t1/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 6
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t2",
+          "order": 2,
+          "title": "Personas y Objetos",
+          "summary": "Profissões, objetos, artigos e gênero, demonstrativos, idade, possessivos e família.",
+          "lessons": [
+            {
+              "id": "basico-t2-l1",
+              "title": "Profissões",
+              "file": "lessons/basico/t2/l1.json",
+              "estimatedMinutes": 25,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t2-l2",
+              "title": "Objetos, artigos e demonstrativos",
+              "file": "lessons/basico/t2/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t2-l3",
+              "title": "Números 11–29, tener e a idade",
+              "file": "lessons/basico/t2/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t2-l4",
+              "title": "Possessivos",
+              "file": "lessons/basico/t2/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 11
+            },
+            {
+              "id": "basico-t2-l5",
+              "title": "Família",
+              "file": "lessons/basico/t2/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t2-l6",
+              "title": "Integração: as fotos de doña Carmen",
+              "file": "lessons/basico/t2/l6.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 8
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t3",
+          "order": 3,
+          "title": "La Casa y la Ciudad",
+          "summary": "A casa, hay × está, preposições de lugar, o bairro e como chegar.",
+          "lessons": [
+            {
+              "id": "basico-t3-l1",
+              "title": "Meu apartamento",
+              "file": "lessons/basico/t3/l1.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t3-l2",
+              "title": "¿Dónde está?",
+              "file": "lessons/basico/t3/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t3-l3",
+              "title": "No bairro",
+              "file": "lessons/basico/t3/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t3-l4",
+              "title": "Como chegar",
+              "file": "lessons/basico/t3/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t3-l5",
+              "title": "Integração: um bairro novo",
+              "file": "lessons/basico/t3/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 6
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t4",
+          "order": 4,
+          "title": "Rutina y Tiempo",
+          "summary": "Horas, dias, meses, datas, frequência e o presente dos verbos regulares e reflexivos.",
+          "lessons": [
+            {
+              "id": "basico-t4-l1",
+              "title": "Que horas são?",
+              "file": "lessons/basico/t4/l1.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t4-l2",
+              "title": "Dias da semana e verbos em -ar",
+              "file": "lessons/basico/t4/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t4-l3",
+              "title": "Verbos em -er e -ir, negativa e perguntas",
+              "file": "lessons/basico/t4/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t4-l4",
+              "title": "Meu dia",
+              "file": "lessons/basico/t4/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 11
+            },
+            {
+              "id": "basico-t4-l5",
+              "title": "Meses",
+              "file": "lessons/basico/t4/l5.json",
+              "estimatedMinutes": 25,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t4-l6",
+              "title": "Datas e frequência",
+              "file": "lessons/basico/t4/l6.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t4-l7",
+              "title": "Integração: o Thiago chega a Barajas",
+              "file": "lessons/basico/t4/l7.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 6
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t5",
+          "order": 5,
+          "title": "Verbos Irregulares en Acción",
+          "summary": "Os irregulares do presente: e>ie, o>ue, e>i, hago e salgo, ir, venir e decir.",
+          "lessons": [
+            {
+              "id": "basico-t5-l1",
+              "title": "Querer e preferir: e > ie",
+              "file": "lessons/basico/t5/l1.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 11
+            },
+            {
+              "id": "basico-t5-l2",
+              "title": "Poder e voltar: o > ue",
+              "file": "lessons/basico/t5/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 10
+            },
+            {
+              "id": "basico-t5-l3",
+              "title": "Pedir e repetir: e > i",
+              "file": "lessons/basico/t5/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 11
+            },
+            {
+              "id": "basico-t5-l4",
+              "title": "Hago, salgo, conozco",
+              "file": "lessons/basico/t5/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t5-l5",
+              "title": "Ir, venir e decir",
+              "file": "lessons/basico/t5/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 10
+            },
+            {
+              "id": "basico-t5-l6",
+              "title": "Integração: o sábado do Thiago",
+              "file": "lessons/basico/t5/l6.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 6
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t6",
+          "order": 6,
+          "title": "Comida y Compras",
+          "summary": "Comida, no bar, preços, no mercado com lo/la/los/las e o menú del día.",
+          "lessons": [
+            {
+              "id": "basico-t6-l1",
+              "title": "Comida e bebida",
+              "file": "lessons/basico/t6/l1.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t6-l2",
+              "title": "No bar",
+              "file": "lessons/basico/t6/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t6-l3",
+              "title": "Números grandes e preços",
+              "file": "lessons/basico/t6/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 11
+            },
+            {
+              "id": "basico-t6-l4",
+              "title": "No mercado",
+              "file": "lessons/basico/t6/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t6-l5",
+              "title": "Integração: o menú del día",
+              "file": "lessons/basico/t6/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 8
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t7",
+          "order": 7,
+          "title": "Gustos y Tiempo Libre",
+          "summary": "Gustar e encantar, esportes e hobbies, conmigo e contigo, opiniões e planos de fim de semana.",
+          "lessons": [
+            {
+              "id": "basico-t7-l1",
+              "title": "Me gusta",
+              "file": "lessons/basico/t7/l1.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 10
+            },
+            {
+              "id": "basico-t7-l2",
+              "title": "Esportes e passatempos",
+              "file": "lessons/basico/t7/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t7-l3",
+              "title": "Conmigo, contigo",
+              "file": "lessons/basico/t7/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 8
+            },
+            {
+              "id": "basico-t7-l4",
+              "title": "Opiniões",
+              "file": "lessons/basico/t7/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t7-l5",
+              "title": "Integração: um sábado no Retiro",
+              "file": "lessons/basico/t7/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 6
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t8",
+          "order": 8,
+          "title": "Describir y Sentir",
+          "summary": "Ser × estar, aparência, estados, o corpo, roupas e cores, e o clima.",
+          "lessons": [
+            {
+              "id": "basico-t8-l1",
+              "title": "¿Cómo es?",
+              "file": "lessons/basico/t8/l1.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t8-l2",
+              "title": "¿Cómo estás?",
+              "file": "lessons/basico/t8/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t8-l3",
+              "title": "Me duele…",
+              "file": "lessons/basico/t8/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t8-l4",
+              "title": "Roupas e cores",
+              "file": "lessons/basico/t8/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t8-l5",
+              "title": "Clima e estações",
+              "file": "lessons/basico/t8/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 12
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t9",
+          "order": 9,
+          "title": "Planes y Proyectos",
+          "summary": "Ir a + infinitivo, obrigações, saber × poder, convites, e-mails e formulários.",
+          "lessons": [
+            {
+              "id": "basico-t9-l1",
+              "title": "Ir a + infinitivo",
+              "file": "lessons/basico/t9/l1.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 10
+            },
+            {
+              "id": "basico-t9-l2",
+              "title": "Obrigações",
+              "file": "lessons/basico/t9/l2.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 12
+            },
+            {
+              "id": "basico-t9-l3",
+              "title": "Sé nadar / ¿Puedo…?",
+              "file": "lessons/basico/t9/l3.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 10
+            },
+            {
+              "id": "basico-t9-l4",
+              "title": "Convites",
+              "file": "lessons/basico/t9/l4.json",
+              "estimatedMinutes": 30,
+              "xp": 50,
+              "access": "free",
+              "newItems": 8
+            },
+            {
+              "id": "basico-t9-l5",
+              "title": "Integração: um e-mail e um formulário",
+              "file": "lessons/basico/t9/l5.json",
+              "estimatedMinutes": 30,
+              "xp": 60,
+              "access": "free",
+              "newItems": 6
+            }
+          ],
+          "challenge": {
+            "questionCount": 20,
+            "passPercent": 70,
+            "timeLimitSec": 900
+          }
+        },
+        {
+          "id": "basico-t10",
+          "kind": "orientation",
+          "order": 10,
+          "title": "Reta Final A1",
+          "summary": "Marcos do A1, estratégia para o Exame e os Simulados e roteiro de autoavaliação da escrita e da fala.",
+          "lessons": [
+            {
+              "id": "basico-t10-l1",
+              "title": "Parabéns e estratégia de prova",
+              "file": "lessons/basico/t10/l1.json",
+              "estimatedMinutes": 3,
+              "xp": 20,
+              "access": "free",
+              "newItems": 0
+            }
+          ]
+        }
+      ],
+      "exam": {
+        "id": "basico-exame",
+        "title": "Exame de Progressão — Nível Básico (A1)",
+        "file": "exams/progression/basico.json",
+        "timeLimitSec": 3600,
+        "passPercent": 60,
+        "xp": 100,
+        "access": "free"
+      }
+    },
+    {
+      "id": "pre-intermediario",
+      "order": 2,
+      "title": "Pré-Intermediário",
+      "subtitle": "Nível A2",
+      "proficiencyLevel": "A2",
+      "topics": []
+    },
+    {
+      "id": "intermediario",
+      "order": 3,
+      "title": "Intermediário",
+      "subtitle": "Nível B1",
+      "proficiencyLevel": "B1",
+      "topics": []
+    },
+    {
+      "id": "pos-intermediario",
+      "order": 4,
+      "title": "Pós-Intermediário",
+      "subtitle": "Nível B2",
+      "proficiencyLevel": "B2",
+      "topics": []
+    },
+    {
+      "id": "avancado",
+      "order": 5,
+      "title": "Avançado",
+      "subtitle": "Nível C1",
+      "proficiencyLevel": "C1",
+      "topics": []
+    },
+    {
+      "id": "dominio",
+      "order": 6,
+      "title": "Domínio",
+      "subtitle": "Nível C2",
+      "proficiencyLevel": "C2",
+      "topics": []
+    }
+  ],
+  "mockExams": [
+    {
+      "id": "dele-a1-1",
+      "title": "Simulado no formato do DELE A1 #1",
+      "file": "exams/mock/dele-a1-1.json",
+      "proficiencyLevel": "A1",
+      "timeLimitSec": 4200,
+      "access": "free"
+    },
+    {
+      "id": "dele-a1-2",
+      "title": "Simulado no formato do DELE A1 #2",
+      "file": "exams/mock/dele-a1-2.json",
+      "proficiencyLevel": "A1",
+      "timeLimitSec": 4200,
+      "access": "free"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "falsos-amigos",
+      "title": "Falsos Amigos",
+      "icon": "shield-alert",
+      "lessonIds": [
+        "basico-t1-l1",
+        "basico-t1-l2",
+        "basico-t2-l1",
+        "basico-t2-l2",
+        "basico-t2-l3",
+        "basico-t2-l4",
+        "basico-t2-l6",
+        "basico-t3-l1",
+        "basico-t3-l3",
+        "basico-t4-l4",
+        "basico-t4-l6",
+        "basico-t5-l1",
+        "basico-t5-l2",
+        "basico-t6-l1",
+        "basico-t6-l2",
+        "basico-t6-l5",
+        "basico-t7-l2",
+        "basico-t8-l1",
+        "basico-t8-l2",
+        "basico-t8-l4",
+        "basico-t8-l5",
+        "basico-t9-l4"
+      ]
+    }
+  ]
+}

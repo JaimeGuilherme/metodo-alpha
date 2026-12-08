@@ -1,0 +1,699 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t9-l3",
+  "topicId": "basico-t9",
+  "title": "Já, ainda e indefinidos: もう, まだ, {何|なに}か e {何|なに}も",
+  "summary": "Dizer o que já fez (もう〜ました) e o que ainda não fez (まだ〜ていません), e falar de \"algo/alguém/algum lugar\" e \"nada/ninguém/lugar nenhum\".",
+  "objectives": [
+    "Responder もう〜ましたか com もう〜ました ou まだ〜ていません",
+    "Usar {何|なに}か, だれか e どこか em perguntas e afirmações",
+    "Negar tudo com {何|なに}も, だれも e どこへも + negativa"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-mou",
+      "term": "もう",
+      "meaning": "já",
+      "pos": "advérbio",
+      "transliteration": "mō",
+      "exampleSentenceIds": [
+        "s-mou"
+      ],
+      "note": "Com negativa, もう〜ない = não… mais."
+    },
+    {
+      "id": "v-mada",
+      "term": "まだ",
+      "meaning": "ainda",
+      "pos": "advérbio",
+      "transliteration": "mada",
+      "exampleSentenceIds": [
+        "s-mada"
+      ]
+    },
+    {
+      "id": "v-nanika",
+      "term": "{何|なに}か",
+      "meaning": "algo; alguma coisa",
+      "pos": "pronome",
+      "transliteration": "nanika",
+      "exampleSentenceIds": [
+        "s-nanika"
+      ]
+    },
+    {
+      "id": "v-dareka",
+      "term": "だれか",
+      "meaning": "alguém",
+      "pos": "pronome",
+      "transliteration": "dareka",
+      "exampleSentenceIds": [
+        "s-dareka"
+      ]
+    },
+    {
+      "id": "v-dokoka",
+      "term": "どこか",
+      "meaning": "algum lugar",
+      "pos": "pronome",
+      "transliteration": "dokoka",
+      "exampleSentenceIds": [
+        "s-dokoka"
+      ]
+    },
+    {
+      "id": "v-nanimo",
+      "term": "{何|なに}も",
+      "meaning": "nada (com negativa)",
+      "pos": "pronome",
+      "transliteration": "nanimo",
+      "exampleSentenceIds": [
+        "s-nanimo"
+      ]
+    },
+    {
+      "id": "v-daremo",
+      "term": "だれも",
+      "meaning": "ninguém (com negativa)",
+      "pos": "pronome",
+      "transliteration": "daremo",
+      "exampleSentenceIds": [
+        "s-daremo"
+      ]
+    },
+    {
+      "id": "v-sakki",
+      "term": "さっき",
+      "meaning": "agora há pouco",
+      "pos": "advérbio",
+      "transliteration": "sakki",
+      "exampleSentenceIds": [
+        "s-sakki"
+      ]
+    },
+    {
+      "id": "v-henji",
+      "term": "へんじ",
+      "meaning": "resposta (a mensagem ou carta)",
+      "pos": "substantivo",
+      "transliteration": "henji",
+      "exampleSentenceIds": [
+        "s-henji"
+      ],
+      "note": "へんじを します = responder."
+    },
+    {
+      "id": "v-todokimasu",
+      "term": "とどきます",
+      "meaning": "chegar (carta, encomenda)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "todokimasu",
+      "exampleSentenceIds": [
+        "s-sakki"
+      ],
+      "note": "Forma de dicionário: とどく."
+    },
+    {
+      "id": "v-korekara",
+      "term": "これから",
+      "meaning": "a partir de agora; daqui a pouco",
+      "pos": "advérbio",
+      "transliteration": "korekara",
+      "exampleSentenceIds": [
+        "s-henji"
+      ]
+    },
+    {
+      "id": "v-mousugu",
+      "term": "もうすぐ",
+      "meaning": "logo; daqui a pouco",
+      "pos": "advérbio",
+      "transliteration": "mōsugu",
+      "exampleSentenceIds": [
+        "s-mousugu"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-mou-mada",
+      "title": "もう〜ました × まだ〜ていません",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Pergunta",
+            "Já fiz",
+            "Ainda não fiz"
+          ],
+          "rows": [
+            [
+              "もう {食|た}べましたか。",
+              "はい、もう {食|た}べました。",
+              "いいえ、まだ {食|た}べていません。 / まだです。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "\"Ainda não fiz\" usa **まだ〜ていません** (estado), e **não** まだ〜ませんでした. A ação ainda pode acontecer."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Casual: もう {食|た}べた？ → うん、{食|た}べた。 / ううん、まだ。"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mou-a"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mada"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-ka",
+      "title": "{何|なに}か / だれか / どこか: algo, alguém, algum lugar",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Interrogativo",
+            "+ か",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "{何|なに}",
+              "{何|なに}か (algo)",
+              "{何|なに}か {飲|の}みますか。"
+            ],
+            [
+              "だれ",
+              "だれか (alguém)",
+              "だれか {来|き}ましたか。"
+            ],
+            [
+              "どこ",
+              "どこか (algum lugar)",
+              "どこかへ {行|い}きましたか。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Com {何|なに}か e だれか, as partículas を e が costumam sumir: {何|なに}か(を) {飲|の}みます. A partícula de lugar fica: どこか**へ**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nanika"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dareka"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dokoka"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-mo",
+      "title": "{何|なに}も / だれも / どこへも + negativa",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Interrogativo + **も** + verbo **negativo** = \"nada\", \"ninguém\", \"lugar nenhum\". A partícula de lugar fica entre os dois: どこ**へ**も, どこ**に**も."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nanimo"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-daremo"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dokomo"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-ka-mo",
+          "title": "Algo × nada",
+          "dimensions": [
+            {
+              "key": "polaridade",
+              "label": "Sentido",
+              "values": [
+                {
+                  "key": "ka",
+                  "label": "か (algo / alguém)"
+                },
+                {
+                  "key": "mo",
+                  "label": "も + negativa (nada / ninguém)"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "polaridade": "ka"
+              },
+              "sentenceId": "s-dareka"
+            },
+            {
+              "coords": {
+                "polaridade": "mo"
+              },
+              "sentenceId": "s-daremo"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e5",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-mou",
+      "target": "もう ばんごはんを {食|た}べましたか。",
+      "translation": "Você já jantou?",
+      "transliteration": "Mō bangohan o tabemashita ka."
+    },
+    {
+      "id": "s-mou-a",
+      "target": "はい、もう {食|た}べました。",
+      "translation": "Sim, já jantei.",
+      "transliteration": "Hai, mō tabemashita."
+    },
+    {
+      "id": "s-mada",
+      "target": "いいえ、まだ {食|た}べていません。",
+      "translation": "Não, ainda não jantei.",
+      "transliteration": "Iie, mada tabete imasen."
+    },
+    {
+      "id": "s-madadesu",
+      "target": "いいえ、まだです。",
+      "translation": "Não, ainda não.",
+      "transliteration": "Iie, mada desu."
+    },
+    {
+      "id": "s-nanika",
+      "target": "{何|なに}か {飲|の}みますか。",
+      "translation": "Quer beber alguma coisa?",
+      "transliteration": "Nanika nomimasu ka."
+    },
+    {
+      "id": "s-dareka",
+      "target": "だれか {来|き}ましたか。",
+      "translation": "Veio alguém?",
+      "transliteration": "Dareka kimashita ka."
+    },
+    {
+      "id": "s-dokoka",
+      "target": "しゅうまつ、どこかへ {行|い}きましたか。",
+      "translation": "No fim de semana, você foi a algum lugar?",
+      "transliteration": "Shūmatsu, dokoka e ikimashita ka."
+    },
+    {
+      "id": "s-nanimo",
+      "target": "いいえ、{何|なに}も {飲|の}みません。",
+      "translation": "Não, não quero beber nada.",
+      "transliteration": "Iie, nanimo nomimasen."
+    },
+    {
+      "id": "s-daremo",
+      "target": "いいえ、だれも {来|き}ませんでした。",
+      "translation": "Não, não veio ninguém.",
+      "transliteration": "Iie, daremo kimasen deshita."
+    },
+    {
+      "id": "s-dokomo",
+      "target": "いいえ、どこへも {行|い}きませんでした。",
+      "translation": "Não, não fui a lugar nenhum.",
+      "transliteration": "Iie, doko e mo ikimasen deshita."
+    },
+    {
+      "id": "s-sakki",
+      "target": "さっき {母|はは}から にもつが とどきました。",
+      "translation": "Agora há pouco chegou uma encomenda da minha mãe.",
+      "transliteration": "Sakki haha kara nimotsu ga todokimashita."
+    },
+    {
+      "id": "s-henji",
+      "target": "メールの へんじは これから します。",
+      "translation": "Vou responder ao e-mail agora.",
+      "transliteration": "Mēru no henji wa korekara shimasu."
+    },
+    {
+      "id": "s-mousugu",
+      "target": "もうすぐ なつやすみです。",
+      "translation": "Logo serão as férias de verão.",
+      "transliteration": "Mōsugu natsuyasumi desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-yoru",
+      "title": "À noite, na casa dos Yamada",
+      "estimatedMinutes": 4,
+      "context": "A Ana volta tarde para casa. A Sra. Yamada pergunta se ela já jantou e avisa que chegou uma encomenda.",
+      "speakers": [
+        {
+          "id": "okusan",
+          "name": "Sra. Yamada",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "yr-1",
+          "speaker": "okusan",
+          "target": "アナさん、おかえりなさい。もう ばんごはんを {食|た}べましたか。",
+          "translation": "Ana, bem-vinda. Já jantou?",
+          "transliteration": "Ana-san, okaerinasai. Mō bangohan o tabemashita ka."
+        },
+        {
+          "id": "yr-2",
+          "speaker": "ana",
+          "target": "いいえ、まだ {食|た}べていません。おなかが すきました。",
+          "translation": "Não, ainda não. Estou com fome.",
+          "transliteration": "Iie, mada tabete imasen. Onaka ga sukimashita.",
+          "note": "おなかが すきました = estou com fome."
+        },
+        {
+          "id": "yr-3",
+          "speaker": "okusan",
+          "target": "じゃあ、{何|なに}か つくりましょうか。",
+          "translation": "Então, quer que eu faça alguma coisa?",
+          "transliteration": "Jā, nanika tsukurimashō ka.",
+          "note": "つくりましょうか = quer que eu faça? (oferta, Tópico 5)."
+        },
+        {
+          "id": "yr-4",
+          "speaker": "ana",
+          "target": "ありがとうございます。あ、だれか {来|き}ましたか。",
+          "translation": "Obrigada. Ah, veio alguém?",
+          "transliteration": "Arigatō gozaimasu. A, dareka kimashita ka."
+        },
+        {
+          "id": "yr-5",
+          "speaker": "okusan",
+          "target": "いいえ、だれも {来|き}ませんでした。でも、さっき アナさんの にもつが とどきましたよ。",
+          "translation": "Não, ninguém veio. Mas agora há pouco chegou uma encomenda para você.",
+          "transliteration": "Iie, daremo kimasen deshita. Demo, sakki Ana-san no nimotsu ga todokimashita yo."
+        },
+        {
+          "id": "yr-6",
+          "speaker": "ana",
+          "target": "あ、{母|はは}からです！ もう {電話|でんわ}を しましたか。",
+          "translation": "Ah, é da minha mãe! Ela já ligou?",
+          "transliteration": "A, haha kara desu! Mō denwa o shimashita ka."
+        },
+        {
+          "id": "yr-7",
+          "speaker": "okusan",
+          "target": "いいえ。でも、メールが {来|き}ていましたよ。",
+          "translation": "Não. Mas chegou um e-mail.",
+          "transliteration": "Iie. Demo, mēru ga kite imashita yo."
+        },
+        {
+          "id": "yr-8",
+          "speaker": "ana",
+          "target": "じゃあ、これから へんじを します。",
+          "translation": "Então vou responder agora.",
+          "transliteration": "Jā, korekara henji o shimasu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Sim, já jantei.\"",
+      "type": "fill_blank",
+      "text": "はい、[[1]] {食|た}べました。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "もう"
+          ]
+        }
+      ],
+      "wordBank": [
+        "もう",
+        "まだ",
+        "{何|なに}か"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não, ainda não jantei.\"",
+      "explanation": "Ainda não: **まだ〜ていません**.",
+      "type": "fill_blank",
+      "text": "いいえ、まだ {食|た}べて[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "いません"
+          ]
+        }
+      ],
+      "wordBank": [
+        "いません",
+        "ませんでした",
+        "います"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual resposta curta significa \"ainda não\"?",
+      "type": "multiple_choice",
+      "question": "もう しゅくだいを しましたか。",
+      "options": [
+        "いいえ、まだです。",
+        "いいえ、もうです。",
+        "いいえ、{何|なに}もです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Quer beber alguma coisa?\"",
+      "type": "fill_blank",
+      "text": "[[1]] {飲|の}みますか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{何|なに}か"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{何|なに}か",
+        "{何|なに}も",
+        "なに"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não, não veio ninguém.\"",
+      "type": "fill_blank",
+      "text": "いいえ、[[1]] {来|き}ませんでした。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "だれも"
+          ]
+        }
+      ],
+      "wordBank": [
+        "だれも",
+        "だれか",
+        "だれが"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "grammar",
+      "prompt": "Qual frase diz \"Não fui a lugar nenhum\"?",
+      "type": "multiple_choice",
+      "question": "Não fui a lugar nenhum.",
+      "options": [
+        "どこへも {行|い}きませんでした。",
+        "どこかへ {行|い}きませんでした。",
+        "どこへも {行|い}きました。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "さっき",
+      "options": [
+        "agora há pouco",
+        "logo mais",
+        "ainda"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "yr-2",
+      "mode": "choose_text",
+      "question": "アナさんは もう ばんごはんを {食|た}べましたか。",
+      "options": [
+        "まだ {食|た}べていません",
+        "もう {食|た}べました",
+        "{何|なに}も {食|た}べません"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Sra. Yamada e responda.",
+      "type": "listening",
+      "sentenceId": "yr-5",
+      "mode": "choose_text",
+      "question": "だれが {来|き}ましたか。",
+      "options": [
+        "だれも {来|き}ませんでした",
+        "アナさんの {母|はは}",
+        "ペドロさん"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-dokomo",
+      "mode": "choose_text",
+      "options": [
+        "いいえ、どこへも {行|い}きませんでした。",
+        "はい、どこかへ {行|い}きました。",
+        "いいえ、どこも ありませんでした。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-madadesu",
+      "mode": "dictation",
+      "accept": [
+        "いいえ、まだです。",
+        "いいえまだです"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Não, não quero beber nada.\"",
+      "type": "ordering",
+      "tokens": [
+        "いいえ、",
+        "{何|なに}も",
+        "{飲|の}みません"
+      ],
+      "distractors": [
+        "{何|なに}か"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "ペドロさんへ\nしゅくだいの レポートは もう {書|か}きましたか。わたしは まだ {書|か}いていません。あした いっしょに としょかんで {書|か}きませんか。\nアナ",
+      "question": "アナさんは レポートを {書|か}きましたか。",
+      "options": [
+        "まだ {書|か}いていません。",
+        "もう {書|か}きました。",
+        "としょかんで {書|か}きました。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

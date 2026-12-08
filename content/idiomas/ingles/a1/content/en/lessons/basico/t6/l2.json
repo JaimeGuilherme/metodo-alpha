@@ -1,0 +1,773 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l2",
+  "topicId": "basico-t6",
+  "title": "No café",
+  "summary": "Pedir no balcão com I'd like e Can I have, entender as ofertas com Would you like e responder a For here or to go?",
+  "objectives": [
+    "Pedir com I'd like… e Can I have…?",
+    "Entender Would you like…? e responder com Yes, please / No, thank you",
+    "Escolher o tamanho e dizer se é para comer aqui ou para viagem"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-coffee",
+      "term": "coffee",
+      "meaning": "café (a bebida)",
+      "pos": "substantivo",
+      "transliteration": "/ˈkɑːfi/",
+      "exampleSentenceIds": [
+        "t6l2-s1"
+      ],
+      "note": "O lugar é *café* (T3). Pronúncia: \"CÁ-fi\". No pedido, *a coffee* = um copo de café."
+    },
+    {
+      "id": "v-tea",
+      "term": "tea",
+      "meaning": "chá",
+      "pos": "substantivo",
+      "transliteration": "/tiː/",
+      "exampleSentenceIds": [
+        "t6l2-s8"
+      ],
+      "note": "Soa igual à letra T: \"tí\"."
+    },
+    {
+      "id": "v-milk",
+      "term": "milk",
+      "meaning": "leite",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/mɪlk/",
+      "exampleSentenceIds": [
+        "t6l2-s3"
+      ],
+      "note": "Incontável: *some milk*. O *l* final soa como \"u\": \"míuk\"."
+    },
+    {
+      "id": "v-juice",
+      "term": "juice",
+      "meaning": "suco",
+      "pos": "substantivo",
+      "transliteration": "/dʒuːs/",
+      "exampleSentenceIds": [
+        "t6l2-s9"
+      ],
+      "note": "\"djús\". *Apple juice* = suco de maçã (o sabor vem antes)."
+    },
+    {
+      "id": "v-sugar",
+      "term": "sugar",
+      "meaning": "açúcar",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/ˈʃʊɡɚ/",
+      "exampleSentenceIds": [
+        "t6l2-s4"
+      ],
+      "note": "Começa com som de *sh*: \"CHÚ-gər\"."
+    },
+    {
+      "id": "v-sandwich",
+      "term": "sandwich",
+      "meaning": "sanduíche",
+      "pos": "substantivo",
+      "transliteration": "/ˈsænwɪtʃ/",
+      "exampleSentenceIds": [
+        "t6l2-s12"
+      ],
+      "note": "O *d* quase some: \"SÉN-uitch\"."
+    },
+    {
+      "id": "v-cookie",
+      "term": "cookie",
+      "meaning": "biscoito doce, cookie",
+      "pos": "substantivo",
+      "transliteration": "/ˈkʊki/",
+      "exampleSentenceIds": [
+        "t6l2-s11"
+      ],
+      "note": "No Reino Unido, *biscuit*."
+    },
+    {
+      "id": "v-medium",
+      "term": "medium",
+      "meaning": "médio (tamanho)",
+      "pos": "adjetivo",
+      "transliteration": "/ˈmiːdiəm/",
+      "exampleSentenceIds": [
+        "t6l2-s8"
+      ],
+      "note": "\"MÍ-di-əm\". Os tamanhos: *small*, *medium*, *large*."
+    },
+    {
+      "id": "v-large",
+      "term": "large",
+      "meaning": "grande (tamanho)",
+      "pos": "adjetivo",
+      "transliteration": "/lɑːrdʒ/",
+      "exampleSentenceIds": [
+        "t6l2-s2"
+      ],
+      "note": "Falso cognato: *large* é **grande**, não \"largo\" (largo = *wide*). Para tamanho de bebida e de roupa, *large* é mais comum que *big*."
+    },
+    {
+      "id": "v-for-here",
+      "term": "for here",
+      "meaning": "para comer (ou beber) aqui",
+      "pos": "expressão",
+      "transliteration": "/fɚ ˈhɪr/",
+      "exampleSentenceIds": [
+        "t6l2-s7"
+      ]
+    },
+    {
+      "id": "v-to-go",
+      "term": "to go",
+      "meaning": "para viagem, para levar",
+      "pos": "expressão",
+      "transliteration": "/tə ˈɡoʊ/",
+      "exampleSentenceIds": [
+        "t6l2-s6"
+      ],
+      "note": "Pergunta do atendente: *For here or to go?*"
+    },
+    {
+      "id": "v-would-you-like",
+      "term": "Would you like…?",
+      "meaning": "Você quer…? Você gostaria de…?",
+      "pos": "expressão",
+      "transliteration": "/wʊd jə ˈlaɪk/",
+      "exampleSentenceIds": [
+        "t6l2-s3"
+      ],
+      "note": "Oferta educada. Responda *Yes, please.* ou *No, thank you.*"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-id-like",
+      "title": "Pedir com educação: I'd like…",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**I'd like** (= *I would like*) é o jeito educado de pedir: \"eu queria\", \"eu gostaria de\". Depois vem o que você quer, com *a/an* (contável) ou *some* (incontável)."
+        },
+        {
+          "type": "pattern",
+          "label": "Pedido",
+          "slots": [
+            {
+              "text": "I'd like",
+              "fixed": true
+            },
+            {
+              "text": "a/an + item",
+              "fixed": false
+            },
+            {
+              "text": "please.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I like a coffee.* → ✓ *I'd like a coffee.* (*I like coffee* = eu gosto de café; o *'d* muda tudo)\n- ✗ *Give me a coffee.* (\"me dá um café\" soa rude em inglês) → ✓ *Can I have a coffee, please?*\n- *I want a coffee.* não é errado, mas soa seco. No balcão, prefira *I'd like* ou *Can I have*."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** o *'d* de *I'd like* é curtinho, quase um toque de língua: \"AID-laik\". Preste atenção: é ele que separa *I'd like* (eu queria) de *I like* (eu gosto)."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-can-i-have",
+      "title": "Can I have…? (fórmula de pedido)",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Can I have…?** é a outra fórmula de pedido mais comum no balcão: \"me vê um…?\". Por enquanto, use o bloco inteiro; o verbo *can* tem a lição própria no Tópico 8. O atendente costuma responder entregando o pedido: *Here you are.* (T2)."
+        },
+        {
+          "type": "pattern",
+          "label": "Pedido",
+          "slots": [
+            {
+              "text": "Can I have",
+              "fixed": true
+            },
+            {
+              "text": "a/an + item",
+              "fixed": false
+            },
+            {
+              "text": "please?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s9"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e8"
+      ]
+    },
+    {
+      "id": "g-would-you-like",
+      "title": "Would you like…? e For here or to go?",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O atendente oferece com **Would you like…?** (você quer…?). Nas ofertas, o inglês usa **some** mesmo na pergunta: *Would you like **some** milk?* Responda **Yes, please.** ou **No, thank you.**\n\nPara saber se você vai comer ali ou levar: **For here or to go?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Yes, I would like.* → ✓ *Yes, please.*\n- ✗ *Yes, I like.* (= sim, eu gosto) → ✓ *Yes, please.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos cafés americanos, você pede e paga no balcão, diz o tamanho (*small*, *medium*, *large*) e muitas vezes o atendente escreve seu nome no copo. Ao lado do caixa costuma ter um potinho de gorjeta (*tip jar*): deixar o troco é comum, mas não obrigatório."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l2-s1",
+      "target": "I'd like a coffee, please.",
+      "translation": "Eu queria um café, por favor.",
+      "literal": "Eu gostaria de um café, por favor.",
+      "highlight": [
+        "I'd like"
+      ]
+    },
+    {
+      "id": "t6l2-s2",
+      "target": "Can I have a large coffee, please?",
+      "translation": "Me vê um café grande, por favor?",
+      "literal": "Posso ter um café grande, por favor?",
+      "highlight": [
+        "Can I have"
+      ]
+    },
+    {
+      "id": "t6l2-s3",
+      "target": "Would you like some milk?",
+      "translation": "Você quer leite?",
+      "literal": "Você gostaria de algum leite?",
+      "highlight": [
+        "Would you like"
+      ]
+    },
+    {
+      "id": "t6l2-s4",
+      "target": "No sugar, thank you.",
+      "translation": "Sem açúcar, obrigado."
+    },
+    {
+      "id": "t6l2-s5",
+      "target": "Is that for here or to go?",
+      "translation": "É para comer aqui ou para viagem?"
+    },
+    {
+      "id": "t6l2-s6",
+      "target": "To go, please.",
+      "translation": "Para viagem, por favor.",
+      "highlight": [
+        "To go"
+      ]
+    },
+    {
+      "id": "t6l2-s7",
+      "target": "For here, please.",
+      "translation": "Para comer aqui, por favor.",
+      "highlight": [
+        "For here"
+      ]
+    },
+    {
+      "id": "t6l2-s8",
+      "target": "I'd like a medium tea.",
+      "translation": "Eu queria um chá médio."
+    },
+    {
+      "id": "t6l2-s9",
+      "target": "Can I have an apple juice, please?",
+      "translation": "Me vê um suco de maçã, por favor?"
+    },
+    {
+      "id": "t6l2-s10",
+      "target": "Tom drinks coffee with milk and sugar.",
+      "translation": "O Tom toma café com leite e açúcar."
+    },
+    {
+      "id": "t6l2-s11",
+      "target": "Would you like a cookie? No, thank you.",
+      "translation": "Você quer um biscoito? Não, obrigado."
+    },
+    {
+      "id": "t6l2-s12",
+      "target": "A sandwich and a small coffee, please.",
+      "translation": "Um sanduíche e um café pequeno, por favor."
+    },
+    {
+      "id": "t6l2-s13",
+      "target": "What would you like?",
+      "translation": "O que você vai querer?",
+      "literal": "O que você gostaria?"
+    },
+    {
+      "id": "t6l2-s14",
+      "target": "I'd like a cup of tea.",
+      "translation": "Eu queria uma xícara de chá."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l2-d1",
+      "title": "O café de sempre",
+      "context": "Oito e meia da manhã, no café do Sam, embaixo do prédio da Bia.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l2-d1-1",
+          "target": "Good morning, Bia! What would you like?",
+          "translation": "Bom dia, Bia! O que vai ser?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d1-2",
+          "target": "Good morning, Sam! I'd like a large coffee, please.",
+          "translation": "Bom dia, Sam! Eu queria um café grande, por favor.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l2-d1-3",
+          "target": "Would you like some milk?",
+          "translation": "Quer leite?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d1-4",
+          "target": "Yes, please. No sugar, thank you.",
+          "translation": "Quero, sim. Sem açúcar, obrigada.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l2-d1-5",
+          "target": "For here or to go?",
+          "translation": "Para tomar aqui ou para viagem?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d1-6",
+          "target": "To go, please. I start work at nine.",
+          "translation": "Para viagem, por favor. Eu começo a trabalhar às nove.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l2-d1-7",
+          "target": "Here you are.",
+          "translation": "Aqui está.",
+          "speaker": "sam"
+        }
+      ]
+    },
+    {
+      "id": "t6l2-d2",
+      "title": "O primeiro café do Rafa",
+      "context": "Sábado de manhã. O Rafa vai sozinho ao café do Sam pela primeira vez.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l2-d2-1",
+          "target": "Hi, Sam! Can I have a coffee and a sandwich, please?",
+          "translation": "Oi, Sam! Me vê um café e um sanduíche, por favor?",
+          "note": "O Rafa quase disse *Give me a coffee*, tradução de \"me dá um café\". Em inglês, isso soa rude. *Can I have…?* e *I'd like…* são o jeito normal de pedir.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d2-2",
+          "target": "A small, medium or large coffee?",
+          "translation": "Café pequeno, médio ou grande?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d2-3",
+          "target": "Medium, please.",
+          "translation": "Médio, por favor.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d2-4",
+          "target": "Would you like a cookie, too?",
+          "translation": "Quer um biscoito também?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d2-5",
+          "target": "No, thank you. For here, please.",
+          "translation": "Não, obrigado. Para comer aqui, por favor.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d2-6",
+          "target": "OK. Here you are, Rafa.",
+          "translation": "Beleza. Aqui está, Rafa.",
+          "speaker": "sam"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é o jeito educado de pedir um café?",
+      "question": "Escolha o pedido.",
+      "options": [
+        "I'd like a coffee, please.",
+        "I like a coffee, please.",
+        "Give me a coffee."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*I'd like* = eu queria. *I like* = eu gosto. *Give me* soa rude.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu queria um chá médio.\"",
+      "text": "[[1]] like a medium tea.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "I'd",
+            "I would"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Me vê um café grande, por favor?\"",
+      "text": "Can I [[1]] a large coffee, please?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "have"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "O Sam pergunta: *Would you like some milk?* Você quer. Responda.",
+      "question": "Would you like some milk?",
+      "options": [
+        "Yes, please.",
+        "Yes, I would like.",
+        "Yes, I like."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"para viagem\" num café americano?",
+      "question": "For here or ___?",
+      "options": [
+        "to go",
+        "to travel",
+        "for go"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *large*?",
+      "question": "a large coffee",
+      "options": [
+        "grande",
+        "largo",
+        "comprido"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso cognato: *large* = grande.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Me vê um suco de maçã, por favor?\"",
+      "text": "Can I have an apple [[1]], please?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "juice"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte o pedido: \"Um sanduíche e um café pequeno, por favor.\"",
+      "sentenceId": "t6l2-s12",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a oferta.",
+      "question": "Would you like ___ milk?",
+      "options": [
+        "some",
+        "a",
+        "an"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Milk* é incontável, e nas ofertas usamos *some*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t6l2-s2",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Can I have a large coffee, please?",
+        "Can I have a small coffee, please?",
+        "I'd like a large tea, please."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t6l2-s5",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "É para comer aqui ou para viagem?",
+        "É para você ou para ela?",
+        "Você quer leite ou açúcar?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l2-s1",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "I'd like a coffee, please.",
+        "I would like a coffee, please."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"O que você vai querer?\"",
+      "sentenceId": "t6l2-s13",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l2-s1",
+        "t6l2-s2",
+        "t6l2-s3",
+        "t6l2-s4",
+        "t6l2-s5",
+        "t6l2-s6",
+        "t6l2-s7",
+        "t6l2-s8",
+        "t6l2-s9",
+        "t6l2-s10",
+        "t6l2-s11",
+        "t6l2-s12",
+        "t6l2-s13",
+        "t6l2-s14",
+        "t6l2-d1-1",
+        "t6l2-d1-2",
+        "t6l2-d1-4",
+        "t6l2-d1-5",
+        "t6l2-d1-6",
+        "t6l2-d2-1",
+        "t6l2-d2-2",
+        "t6l2-d2-4",
+        "t6l2-d2-5",
+        "t6l2-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

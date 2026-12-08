@@ -1,0 +1,804 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l4",
+  "topicId": "basico-t6",
+  "title": "No supermercado",
+  "summary": "How much × How many, as embalagens (a bottle of, a can of, a box of), frutas, legumes e carne, e need/buy com some/any.",
+  "objectives": [
+    "Escolher entre How much e How many",
+    "Contar incontáveis pela embalagem: a bottle of, a can of, a box of",
+    "Fazer a lista de compras com need, buy, some e any"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-buy",
+      "term": "buy",
+      "meaning": "comprar",
+      "pos": "verbo",
+      "transliteration": "/baɪ/",
+      "exampleSentenceIds": [
+        "t6l4-s4"
+      ],
+      "note": "Soa igual a *bye* (tchau): \"bái\". 3ª pessoa: *she buys*."
+    },
+    {
+      "id": "v-need",
+      "term": "need",
+      "meaning": "precisar (de)",
+      "pos": "verbo",
+      "transliteration": "/niːd/",
+      "exampleSentenceIds": [
+        "t6l4-s1"
+      ],
+      "note": "Sem preposição: *I need milk* (✗ *I need of milk*)."
+    },
+    {
+      "id": "v-money",
+      "term": "money",
+      "meaning": "dinheiro",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/ˈmʌni/",
+      "exampleSentenceIds": [
+        "t6l4-s3"
+      ],
+      "note": "Incontável: *How much money?* (✗ *How many money?*). Soa \"MÂ-ni\"."
+    },
+    {
+      "id": "v-bottle",
+      "term": "bottle",
+      "meaning": "garrafa",
+      "pos": "substantivo",
+      "transliteration": "/ˈbɑːɾəl/",
+      "exampleSentenceIds": [
+        "t6l4-s5"
+      ],
+      "note": "O *tt* vira um *r* rápido no americano: \"BÁ-dəl\"."
+    },
+    {
+      "id": "v-can",
+      "term": "can",
+      "meaning": "lata",
+      "pos": "substantivo",
+      "transliteration": "/kæn/",
+      "exampleSentenceIds": [
+        "t6l4-s6"
+      ],
+      "note": "*A can of tomatoes* = uma lata de tomate. O verbo *can* (poder) é outra palavra, no Tópico 8."
+    },
+    {
+      "id": "v-box",
+      "term": "box",
+      "meaning": "caixa",
+      "pos": "substantivo",
+      "transliteration": "/bɑːks/",
+      "exampleSentenceIds": [
+        "t6l4-s7"
+      ],
+      "note": "Plural com -es: *boxes*."
+    },
+    {
+      "id": "v-fruit",
+      "term": "fruit",
+      "meaning": "fruta, frutas",
+      "pos": "substantivo",
+      "transliteration": "/fruːt/",
+      "exampleSentenceIds": [
+        "t6l4-s4"
+      ],
+      "note": "Em geral, incontável: *some fruit*, *I eat fruit*."
+    },
+    {
+      "id": "v-vegetables",
+      "term": "vegetables",
+      "meaning": "legumes e verduras",
+      "pos": "substantivo (plural)",
+      "transliteration": "/ˈvedʒtəbəlz/",
+      "exampleSentenceIds": [
+        "t6l4-s4"
+      ],
+      "note": "Três sílabas: \"VÉDJ-tə-bəls\". Não confunda com *vegetarian* (vegetariano)."
+    },
+    {
+      "id": "v-meat",
+      "term": "meat",
+      "meaning": "carne",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/miːt/",
+      "exampleSentenceIds": [
+        "t6l4-s8"
+      ],
+      "note": "Soa igual a *meet* (conhecer): \"mít\"."
+    },
+    {
+      "id": "v-banana",
+      "term": "banana",
+      "meaning": "banana",
+      "pos": "substantivo",
+      "transliteration": "/bəˈnænə/",
+      "exampleSentenceIds": [
+        "t6l4-s2"
+      ],
+      "note": "Sílaba forte no meio, com /æ/: \"bə-NÉ-nə\"."
+    },
+    {
+      "id": "v-tomato",
+      "term": "tomato",
+      "meaning": "tomate",
+      "pos": "substantivo",
+      "transliteration": "/təˈmeɪɾoʊ/",
+      "exampleSentenceIds": [
+        "t6l4-s6"
+      ],
+      "note": "Plural com -es: *tomatoes*. No americano: \"tə-MÊI-dou\"."
+    },
+    {
+      "id": "v-potato",
+      "term": "potato",
+      "meaning": "batata",
+      "pos": "substantivo",
+      "transliteration": "/pəˈteɪɾoʊ/",
+      "exampleSentenceIds": [
+        "t6l4-s9"
+      ],
+      "note": "Plural com -es: *potatoes*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-much-many",
+      "title": "How many × How much",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As duas perguntas significam \"quanto(s)\". A escolha depende do substantivo:\n\n- **How many** + contável no plural: *How many bananas?* *How many children?*\n- **How much** + incontável: *How much milk?* *How much money?*\n\nVocê já conhece *How much is it?* (preço, T6-l3): é o mesmo *much*, porque *money* é incontável."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "How many (contável)",
+            "How much (incontável)"
+          ],
+          "rows": [
+            [
+              "How many bananas?",
+              "How much milk?"
+            ],
+            [
+              "How many eggs?",
+              "How much water?"
+            ],
+            [
+              "How many cans?",
+              "How much money?"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *How many money?* → ✓ *How much money?*\n- ✗ *How much bananas?* → ✓ *How many bananas?*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-embalagens",
+      "title": "A bottle of, a can of, a box of",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para contar um incontável, conte a **embalagem**: *a bottle of water*, *a box of cookies*, *two bottles of juice*. O plural vai na embalagem.\n\nPalavras terminadas em **-o** depois de consoante costumam fazer o plural com **-es**: *tomatoes*, *potatoes*. (Exceção do T2: *photos*.)"
+        },
+        {
+          "type": "pattern",
+          "label": "Embalagem",
+          "slots": [
+            {
+              "text": "a / two / three",
+              "fixed": false
+            },
+            {
+              "text": "bottle / can / box",
+              "fixed": false
+            },
+            {
+              "text": "of",
+              "fixed": true
+            },
+            {
+              "text": "item",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *two waters* (no mercado) → ✓ *two bottles of water*\n- ✗ *tomatos* → ✓ *tomatoes*\n- ✗ *a bottle water* → ✓ *a bottle **of** water*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** no americano, o *t* entre vogais vira um *r* rápido: *bottle* \"BÁ-dəl\", *tomato* \"tə-MÊI-dou\", *potato* \"pə-TÊI-dou\"."
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-need",
+      "title": "Need e buy com some/any",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Need** (precisar) e **buy** (comprar) vêm direto antes da coisa, **sem preposição**. Com eles, vale a regra de sempre: *some* na afirmativa, *any* na negativa e na pergunta.\n\n- *We need **some** milk.*\n- *We don't need **any** potatoes.*\n- *Do we need **any** bread?*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I need of milk.* → ✓ *I need milk.* (\"precisar **de**\" não leva preposição em inglês)"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos supermercados americanos (*grocery stores*), é comum ter caixas de autoatendimento (*self-checkout*), e a sacola pode ser cobrada. Lembre: o imposto (*sales tax*) é somado no caixa."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l4-s1",
+      "target": "We need some milk.",
+      "translation": "A gente precisa de leite.",
+      "highlight": [
+        "need"
+      ]
+    },
+    {
+      "id": "t6l4-s2",
+      "target": "How many bananas do we need?",
+      "translation": "Quantas bananas a gente precisa?",
+      "highlight": [
+        "How many"
+      ]
+    },
+    {
+      "id": "t6l4-s3",
+      "target": "How much money do you have?",
+      "translation": "Quanto dinheiro você tem?",
+      "highlight": [
+        "How much money"
+      ]
+    },
+    {
+      "id": "t6l4-s4",
+      "target": "I buy fruit and vegetables on Saturday.",
+      "translation": "Eu compro frutas e legumes no sábado."
+    },
+    {
+      "id": "t6l4-s5",
+      "target": "A bottle of water, please.",
+      "translation": "Uma garrafa de água, por favor.",
+      "highlight": [
+        "A bottle of"
+      ]
+    },
+    {
+      "id": "t6l4-s6",
+      "target": "There are two cans of tomatoes in the kitchen.",
+      "translation": "Tem duas latas de tomate na cozinha.",
+      "highlight": [
+        "cans of"
+      ]
+    },
+    {
+      "id": "t6l4-s7",
+      "target": "Linda buys a box of cookies twice a month.",
+      "translation": "A Linda compra uma caixa de biscoitos duas vezes por mês.",
+      "highlight": [
+        "a box of"
+      ]
+    },
+    {
+      "id": "t6l4-s8",
+      "target": "Emma doesn't eat meat.",
+      "translation": "A Emma não come carne."
+    },
+    {
+      "id": "t6l4-s9",
+      "target": "We don't need any potatoes.",
+      "translation": "A gente não precisa de batata."
+    },
+    {
+      "id": "t6l4-s10",
+      "target": "How much is a bottle of juice?",
+      "translation": "Quanto custa uma garrafa de suco?"
+    },
+    {
+      "id": "t6l4-s11",
+      "target": "Do we need any bread? No, we don't.",
+      "translation": "A gente precisa de pão? Não, não precisa."
+    },
+    {
+      "id": "t6l4-s12",
+      "target": "How many cans of tomatoes do we need?",
+      "translation": "De quantas latas de tomate a gente precisa?"
+    },
+    {
+      "id": "t6l4-s13",
+      "target": "Sam buys meat and vegetables for the restaurant.",
+      "translation": "O Sam compra carne e legumes para o restaurante."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l4-d1",
+      "title": "A lista de compras",
+      "context": "Domingo de manhã, no supermercado perto do metrô. A Bia está com a lista; o Rafa empurra o carrinho.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l4-d1-1",
+          "target": "OK, Rafa. We need some milk, some bread and some fruit.",
+          "translation": "Bom, Rafa. A gente precisa de leite, pão e frutas.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-2",
+          "target": "How many bananas do we need?",
+          "translation": "Quantas bananas a gente precisa?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l4-d1-3",
+          "target": "Six.",
+          "translation": "Seis.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-4",
+          "target": "And how much milk?",
+          "translation": "E quanto de leite?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l4-d1-5",
+          "target": "One bottle.",
+          "translation": "Uma garrafa.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-6",
+          "target": "Do we need any meat?",
+          "translation": "A gente precisa de carne?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l4-d1-7",
+          "target": "Yes, we do. Chicken for dinner. And two cans of tomatoes.",
+          "translation": "Precisa, sim. Frango para o jantar. E duas latas de tomate.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-8",
+          "target": "How much money do you have?",
+          "translation": "Quanto dinheiro você tem?",
+          "note": "O Rafa quase disse *How many money?*. *Money* é incontável: a pergunta é com *How much*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l4-d1-9",
+          "target": "Forty dollars. That's OK.",
+          "translation": "Quarenta dólares. Dá.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t6l4-d2",
+      "title": "A Linda no supermercado",
+      "context": "No mesmo supermercado, a Bia encontra a Linda com um carrinho cheio.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l4-d2-1",
+          "target": "Hi, Linda! What do you need today?",
+          "translation": "Oi, Linda! Do que você precisa hoje?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d2-2",
+          "target": "I need some fruit and a box of cookies. They're for my son and his children.",
+          "translation": "Preciso de frutas e de uma caixa de biscoitos. São para o meu filho e os filhos dele.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t6l4-d2-3",
+          "target": "How many children does he have?",
+          "translation": "Quantos filhos ele tem?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d2-4",
+          "target": "Two. Leo and Mia.",
+          "translation": "Dois. O Leo e a Mia.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t6l4-d2-5",
+          "target": "Do they eat vegetables?",
+          "translation": "Eles comem legumes?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d2-6",
+          "target": "Leo eats vegetables. Mia only eats bananas!",
+          "translation": "O Leo come legumes. A Mia só come banana!",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "How ___ apples do we need?",
+      "options": [
+        "many",
+        "much",
+        "a lot"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Apples* é contável no plural → *How many*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "How ___ money do you have?",
+      "options": [
+        "much",
+        "many",
+        "a lot"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Money* é incontável → *How much*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Uma garrafa de água, por favor.\"",
+      "text": "A [[1]] of water, please.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "bottle"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é o plural certo de *tomato*?",
+      "question": "two ___",
+      "options": [
+        "tomatoes",
+        "tomatos",
+        "tomato"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"A gente não precisa de batata.\"",
+      "text": "We don't need [[1]] potatoes.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "any"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "How much money do you have?",
+        "How many money do you have?",
+        "How much moneys do you have?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *vegetables*?",
+      "question": "fruit and vegetables",
+      "options": [
+        "legumes e verduras",
+        "vegetarianos",
+        "frutas"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com *buy*: \"A Linda compra uma caixa de biscoitos duas vezes por mês.\"",
+      "text": "Linda [[1]] a box of cookies twice a month.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "buys"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Quantas bananas a gente precisa?\"",
+      "sentenceId": "t6l4-s2",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t6l4-s1",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "We need some milk.",
+        "We need some meat.",
+        "We don't need any milk."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t6l4-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "A Emma não come carne.",
+        "A Emma não compra carne.",
+        "A Emma come muita carne."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l4-s10",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "How much is a bottle of juice?"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia a lista e responda.",
+      "passage": "Bia's list: We need some milk, six bananas and two cans of tomatoes. We don't need any bread.",
+      "question": "How many bananas do they need?",
+      "options": [
+        "Six.",
+        "Two.",
+        "They don't need any."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l4-s1",
+        "t6l4-s2",
+        "t6l4-s3",
+        "t6l4-s4",
+        "t6l4-s5",
+        "t6l4-s6",
+        "t6l4-s7",
+        "t6l4-s8",
+        "t6l4-s9",
+        "t6l4-s10",
+        "t6l4-s11",
+        "t6l4-s12",
+        "t6l4-s13",
+        "t6l4-d1-1",
+        "t6l4-d1-4",
+        "t6l4-d1-6",
+        "t6l4-d1-7",
+        "t6l4-d1-9",
+        "t6l4-d2-1",
+        "t6l4-d2-2",
+        "t6l4-d2-3",
+        "t6l4-d2-4",
+        "t6l4-d2-5",
+        "t6l4-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

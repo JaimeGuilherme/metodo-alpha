@@ -1,0 +1,710 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l7",
+  "topicId": "basico-t4",
+  "title": "Esta semana, este ano: 毎日, 今週, 先週 e いつ",
+  "summary": "As palavras de tempo (todo dia, esta semana, semana passada, este ano…) e a pergunta いつ (quando?). Kanji: 週 e 毎.",
+  "objectives": [
+    "Usar 毎日, 毎週, 毎月 e 毎年",
+    "Usar 先〜・今〜・らい〜 para semana, mês e ano",
+    "Perguntar \"quando?\" com いつ",
+    "Ler e escrever 週 e 毎"
+  ],
+  "estimatedMinutes": 22,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "週",
+      "毎"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-shuu",
+      "char": "週",
+      "script": "kanji",
+      "meaning": "semana",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シュウ"
+          ]
+        }
+      ],
+      "strokeCount": 11,
+      "examples": [
+        {
+          "word": "{今週|こんしゅう}",
+          "meaning": "esta semana",
+          "vocabId": "v-konshuu"
+        },
+        {
+          "word": "{毎週|まいしゅう}",
+          "meaning": "toda semana",
+          "vocabId": "v-maishuu"
+        }
+      ],
+      "mnemonic": "Caminhar (辶) dando uma volta completa (周): a semana."
+    },
+    {
+      "id": "k-mai",
+      "char": "毎",
+      "script": "kanji",
+      "meaning": "cada; todo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "マイ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ごと"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{毎日|まいにち}",
+          "meaning": "todo dia",
+          "vocabId": "v-mainichi"
+        },
+        {
+          "word": "{毎年|まいとし}",
+          "meaning": "todo ano",
+          "vocabId": "v-maitoshi"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-mainichi",
+      "term": "{毎日|まいにち}",
+      "meaning": "todo dia",
+      "pos": "substantivo",
+      "transliteration": "mainichi",
+      "exampleSentenceIds": [
+        "s-mainichi"
+      ]
+    },
+    {
+      "id": "v-maishuu",
+      "term": "{毎週|まいしゅう}",
+      "meaning": "toda semana",
+      "pos": "substantivo",
+      "transliteration": "maishū",
+      "exampleSentenceIds": [
+        "s-maishuu"
+      ]
+    },
+    {
+      "id": "v-maitsuki",
+      "term": "{毎月|まいつき}",
+      "meaning": "todo mês",
+      "pos": "substantivo",
+      "transliteration": "maitsuki",
+      "exampleSentenceIds": [
+        "s-maitsuki"
+      ],
+      "note": "Também まいげつ."
+    },
+    {
+      "id": "v-maitoshi",
+      "term": "{毎年|まいとし}",
+      "meaning": "todo ano",
+      "pos": "substantivo",
+      "transliteration": "maitoshi",
+      "exampleSentenceIds": [
+        "s-maitoshi"
+      ],
+      "note": "Também まいねん."
+    },
+    {
+      "id": "v-konshuu",
+      "term": "{今週|こんしゅう}",
+      "meaning": "esta semana",
+      "pos": "substantivo",
+      "transliteration": "konshū",
+      "exampleSentenceIds": [
+        "s-konshuu"
+      ]
+    },
+    {
+      "id": "v-senshuu",
+      "term": "{先週|せんしゅう}",
+      "meaning": "semana passada",
+      "pos": "substantivo",
+      "transliteration": "senshū",
+      "exampleSentenceIds": [
+        "s-senshuu"
+      ]
+    },
+    {
+      "id": "v-raishuu",
+      "term": "らいしゅう",
+      "meaning": "semana que vem",
+      "pos": "substantivo",
+      "transliteration": "raishū",
+      "exampleSentenceIds": [
+        "s-raishuu"
+      ],
+      "note": "Em kanji: 来週. O 来 você aprende no Tópico 5."
+    },
+    {
+      "id": "v-kongetsu",
+      "term": "{今月|こんげつ}",
+      "meaning": "este mês",
+      "pos": "substantivo",
+      "transliteration": "kongetsu",
+      "exampleSentenceIds": [
+        "s-kongetsu"
+      ]
+    },
+    {
+      "id": "v-sengetsu",
+      "term": "{先月|せんげつ}",
+      "meaning": "mês passado",
+      "pos": "substantivo",
+      "transliteration": "sengetsu",
+      "exampleSentenceIds": [
+        "s-sengetsu"
+      ]
+    },
+    {
+      "id": "v-kotoshi",
+      "term": "{今年|ことし}",
+      "meaning": "este ano",
+      "pos": "substantivo",
+      "transliteration": "kotoshi",
+      "exampleSentenceIds": [
+        "s-kotoshi"
+      ],
+      "note": "Leitura especial: 今年 = **ことし**."
+    },
+    {
+      "id": "v-rainen",
+      "term": "らいねん",
+      "meaning": "ano que vem",
+      "pos": "substantivo",
+      "transliteration": "rainen",
+      "exampleSentenceIds": [
+        "s-rainen"
+      ],
+      "note": "Em kanji: 来年."
+    },
+    {
+      "id": "v-itsu",
+      "term": "いつ",
+      "meaning": "quando?",
+      "pos": "interrogativo",
+      "transliteration": "itsu",
+      "exampleSentenceIds": [
+        "s-itsu"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-sen-kon-rai",
+      "title": "Passado, atual e próximo: 先〜・今〜・らい〜",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Passado",
+            "Atual",
+            "Próximo"
+          ],
+          "rows": [
+            [
+              "semana",
+              "{先週|せんしゅう}",
+              "{今週|こんしゅう}",
+              "らいしゅう"
+            ],
+            [
+              "mês",
+              "{先月|せんげつ}",
+              "{今月|こんげつ}",
+              "らいげつ"
+            ],
+            [
+              "ano",
+              "きょねん",
+              "{今年|ことし}",
+              "らいねん"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O ano é irregular: **きょねん** (ano passado) e **今年 = ことし** (este ano)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-senshuu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kongetsu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-rainen"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-mai",
+      "title": "毎〜: todo(a)…",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Palavra",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "{毎日|まいにち}",
+              "todo dia"
+            ],
+            [
+              "{毎週|まいしゅう}",
+              "toda semana"
+            ],
+            [
+              "{毎月|まいつき}",
+              "todo mês"
+            ],
+            [
+              "{毎年|まいとし}",
+              "todo ano"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Palavras de tempo relativas (毎日, 今週, らいねん…) **não levam partícula de tempo**: 毎日 しごとです."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mainichi"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-maishuu"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-itsu",
+      "title": "いつ: quando?",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**いつ** pergunta \"quando\". A resposta pode ser data, dia da semana ou expressão de tempo."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-itsu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-itsu2"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-mainichi",
+      "target": "{毎日|まいにち} しごとです。",
+      "translation": "Trabalho todos os dias.",
+      "transliteration": "Mainichi shigoto desu."
+    },
+    {
+      "id": "s-maishuu",
+      "target": "{毎週|まいしゅう} {土|ど}よう{日|び}は テニスです。",
+      "translation": "Todo sábado tem tênis.",
+      "transliteration": "Maishū doyōbi wa tenisu desu."
+    },
+    {
+      "id": "s-maitsuki",
+      "target": "{毎月|まいつき} {二十五日|にじゅうごにち}は きゅうりょうびです。",
+      "translation": "Todo dia 25 é dia de pagamento.",
+      "transliteration": "Maitsuki nijūgonichi wa kyūryōbi desu."
+    },
+    {
+      "id": "s-maitoshi",
+      "target": "{毎年|まいとし} {八月|はちがつ}は りょこうです。",
+      "translation": "Todo ano, em agosto, viajo.",
+      "transliteration": "Maitoshi hachigatsu wa ryokō desu."
+    },
+    {
+      "id": "s-konshuu",
+      "target": "{今週|こんしゅう}は テストです。",
+      "translation": "Esta semana tem prova.",
+      "transliteration": "Konshū wa tesuto desu."
+    },
+    {
+      "id": "s-senshuu",
+      "target": "{先週|せんしゅう}は やすみでした。",
+      "translation": "Semana passada foi de folga.",
+      "transliteration": "Senshū wa yasumi deshita."
+    },
+    {
+      "id": "s-raishuu",
+      "target": "らいしゅうの {月|げつ}よう{日|び}は やすみです。",
+      "translation": "A segunda da semana que vem é feriado.",
+      "transliteration": "Raishū no getsuyōbi wa yasumi desu."
+    },
+    {
+      "id": "s-kongetsu",
+      "target": "{今月|こんげつ}は {十二月|じゅうにがつ}です。",
+      "translation": "Este mês é dezembro.",
+      "transliteration": "Kongetsu wa jūnigatsu desu."
+    },
+    {
+      "id": "s-sengetsu",
+      "target": "{先月|せんげつ}は {十一月|じゅういちがつ}でした。",
+      "translation": "Mês passado foi novembro.",
+      "transliteration": "Sengetsu wa jūichigatsu deshita."
+    },
+    {
+      "id": "s-kotoshi",
+      "target": "{今年|ことし}は {二千二十六年|にせんにじゅうろくねん}です。",
+      "translation": "Este ano é 2026.",
+      "transliteration": "Kotoshi wa nisen nijūroku-nen desu."
+    },
+    {
+      "id": "s-rainen",
+      "target": "らいねんは {二千二十七年|にせんにじゅうななねん}です。",
+      "translation": "O ano que vem é 2027.",
+      "transliteration": "Rainen wa nisen nijūnana-nen desu."
+    },
+    {
+      "id": "s-itsu",
+      "target": "テストは いつですか。",
+      "translation": "Quando é a prova?",
+      "transliteration": "Tesuto wa itsu desu ka."
+    },
+    {
+      "id": "s-itsu2",
+      "target": "らいしゅうの {水|すい}よう{日|び}です。",
+      "translation": "É na quarta da semana que vem.",
+      "transliteration": "Raishū no suiyōbi desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-prova",
+      "title": "Quando é a prova?",
+      "estimatedMinutes": 4,
+      "context": "Depois da aula, o Pedro pergunta ao Yamakawa sobre a prova de japonês.",
+      "speakers": [
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ag-1",
+          "speaker": "pedro",
+          "target": "{山川|やまかわ}さん、{日本語|にほんご}の テストは いつですか。",
+          "translation": "Yamakawa, quando é a prova de japonês?",
+          "transliteration": "Yamakawa-san, nihongo no tesuto wa itsu desu ka."
+        },
+        {
+          "id": "ag-2",
+          "speaker": "yamakawa",
+          "target": "らいしゅうの {金|きん}よう{日|び}ですよ。",
+          "translation": "Na sexta da semana que vem, viu?",
+          "transliteration": "Raishū no kin'yōbi desu yo."
+        },
+        {
+          "id": "ag-3",
+          "speaker": "pedro",
+          "target": "え、{今週|こんしゅう}じゃありませんか。",
+          "translation": "Ué, não é esta semana?",
+          "transliteration": "E, konshū ja arimasen ka."
+        },
+        {
+          "id": "ag-4",
+          "speaker": "yamakawa",
+          "target": "いいえ、らいしゅうです。{今週|こんしゅう}は しゅくだいです。",
+          "translation": "Não, é na semana que vem. Esta semana é só lição de casa.",
+          "transliteration": "Iie, raishū desu. Konshū wa shukudai desu."
+        },
+        {
+          "id": "ag-5",
+          "speaker": "pedro",
+          "target": "よかった。テストは {毎月|まいつき}ですか。",
+          "translation": "Que bom. A prova é todo mês?",
+          "transliteration": "Yokatta. Tesuto wa maitsuki desu ka."
+        },
+        {
+          "id": "ag-6",
+          "speaker": "yamakawa",
+          "target": "ええ、{毎月|まいつき}です。でも、{今月|こんげつ}は {二|に}かいです。",
+          "translation": "Sim, todo mês. Mas este mês são duas.",
+          "transliteration": "Ē, maitsuki desu. Demo, kongetsu wa nikai desu.",
+          "note": "〜かい = … vezes (contador que você vê no Tópico 6)."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "Leitura especial: **ことし**.",
+      "type": "multiple_choice",
+      "question": "今年",
+      "options": [
+        "ことし",
+        "こんねん",
+        "いまとし"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é o oposto de 先週 (semana passada)?",
+      "type": "multiple_choice",
+      "question": "{先週|せんしゅう} ↔ ?",
+      "options": [
+        "らいしゅう",
+        "{今週|こんしゅう}",
+        "{毎週|まいしゅう}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Como se diz \"ano passado\"?",
+      "explanation": "O ano é irregular: **きょねん**.",
+      "type": "multiple_choice",
+      "question": "ano passado",
+      "options": [
+        "きょねん",
+        "{先年|せんねん}",
+        "らいねん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "毎日",
+      "options": [
+        "まいにち",
+        "まいひ",
+        "まいび"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"Quando é a prova?\"",
+      "type": "fill_blank",
+      "text": "テストは [[1]]ですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "いつ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "いつ",
+        "いくら",
+        "どこ"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "しゅう (semana)",
+      "options": [
+        "週",
+        "毎",
+        "年"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "{毎月|まいつき}",
+      "options": [
+        "todo mês",
+        "este mês",
+        "mês passado"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça o Yamakawa e responda.",
+      "type": "listening",
+      "sentenceId": "ag-2",
+      "mode": "choose_text",
+      "question": "テストは いつですか。",
+      "options": [
+        "らいしゅうの {金|きん}よう{日|び}",
+        "{今週|こんしゅう}の {金|きん}よう{日|び}",
+        "らいしゅうの {水|すい}よう{日|び}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-senshuu",
+      "mode": "choose_text",
+      "options": [
+        "{先週|せんしゅう}は やすみでした。",
+        "{今週|こんしゅう}は やすみでした。",
+        "{先月|せんげつ}は やすみでした。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-maishuu",
+      "mode": "choose_translation",
+      "options": [
+        "Todo sábado tem tênis.",
+        "Este sábado tem tênis.",
+        "No sábado passado teve tênis."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-kongetsu",
+      "mode": "dictation",
+      "accept": [
+        "こんげつは じゅうにがつです。",
+        "今月は十二月です。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Semana passada foi de folga.\"",
+      "type": "ordering",
+      "tokens": [
+        "{先週|せんしゅう}",
+        "は",
+        "やすみ",
+        "でした"
+      ],
+      "distractors": [
+        "{毎週|まいしゅう}"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "explanation": "Do dia 2 ao dia 9 há 7 dias: a prova é na **semana que vem**.",
+      "type": "multiple_choice",
+      "passage": "{今日|きょう}は {十二月|じゅうにがつ}{二日|ふつか}です。テストは {十二月|じゅうにがつ}{九日|ここのか}です。",
+      "question": "テストは いつですか。",
+      "options": [
+        "らいしゅうです。",
+        "{今週|こんしゅう}です。",
+        "{先週|せんしゅう}でした。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

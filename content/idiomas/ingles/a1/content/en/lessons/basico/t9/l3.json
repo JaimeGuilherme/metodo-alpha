@@ -1,0 +1,732 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t9-l3",
+  "topicId": "basico-t9",
+  "title": "Roupas",
+  "summary": "I'm wearing… para a roupa de agora, os plurais pants/clothes/shoes, os phrasal verbs put on, take off e try on, e os tamanhos americanos.",
+  "objectives": [
+    "Dizer o que está vestindo com I'm wearing…",
+    "Usar put on, take off e try on",
+    "Perguntar e dizer o tamanho com What size?"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-wear",
+      "term": "wear",
+      "meaning": "usar, vestir (roupa)",
+      "pos": "verbo",
+      "transliteration": "/wer/",
+      "exampleSentenceIds": [
+        "t9l3-s1"
+      ],
+      "note": "Para roupa, sapato e óculos: *wear*. ✗ *use a jacket*. Soa igual a *where*: \"uér\"."
+    },
+    {
+      "id": "v-clothes",
+      "term": "clothes",
+      "meaning": "roupas",
+      "pos": "substantivo (plural)",
+      "transliteration": "/kloʊz/",
+      "exampleSentenceIds": [
+        "t9l3-s8"
+      ],
+      "note": "Sempre plural. Soa quase \"klôuz\": o *th* praticamente some."
+    },
+    {
+      "id": "v-shirt",
+      "term": "shirt",
+      "meaning": "camisa",
+      "pos": "substantivo",
+      "transliteration": "/ʃɝːt/",
+      "exampleSentenceIds": [
+        "t9l3-s4"
+      ],
+      "note": "\"chârt\". Camiseta é *T-shirt*."
+    },
+    {
+      "id": "v-pants",
+      "term": "pants",
+      "meaning": "calça",
+      "pos": "substantivo (plural)",
+      "transliteration": "/pænts/",
+      "exampleSentenceIds": [
+        "t9l3-s6"
+      ],
+      "note": "Plural, como *glasses*: *my pants are…*. No Reino Unido, *pants* é cueca e calça é *trousers*."
+    },
+    {
+      "id": "v-dress",
+      "term": "dress",
+      "meaning": "vestido",
+      "pos": "substantivo",
+      "transliteration": "/dres/",
+      "exampleSentenceIds": [
+        "t9l3-s7"
+      ]
+    },
+    {
+      "id": "v-shoes",
+      "term": "shoes",
+      "meaning": "sapatos, calçados",
+      "pos": "substantivo (plural)",
+      "transliteration": "/ʃuːz/",
+      "exampleSentenceIds": [
+        "t9l3-s10"
+      ],
+      "note": "Singular: *a shoe*. O *s* final soa /z/."
+    },
+    {
+      "id": "v-jacket",
+      "term": "jacket",
+      "meaning": "jaqueta",
+      "pos": "substantivo",
+      "transliteration": "/ˈdʒækɪt/",
+      "exampleSentenceIds": [
+        "t9l3-s1"
+      ],
+      "note": "\"DJÉ-kit\". Mais leve que *coat*."
+    },
+    {
+      "id": "v-coat",
+      "term": "coat",
+      "meaning": "casaco (pesado)",
+      "pos": "substantivo",
+      "transliteration": "/koʊt/",
+      "exampleSentenceIds": [
+        "t9l3-s2"
+      ],
+      "note": "O casaco de inverno. \"kôut\"."
+    },
+    {
+      "id": "v-size",
+      "term": "size",
+      "meaning": "tamanho",
+      "pos": "substantivo",
+      "transliteration": "/saɪz/",
+      "exampleSentenceIds": [
+        "t9l3-s5"
+      ],
+      "note": "*What size are you?* As letras: *small* (P), *medium* (M), *large* (G)."
+    },
+    {
+      "id": "v-put-on",
+      "term": "put on",
+      "meaning": "vestir, pôr (roupa)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌpʊt ˈɑːn/",
+      "exampleSentenceIds": [
+        "t9l3-s2"
+      ],
+      "note": "*Put* = pôr; *on* = em cima, sobre o corpo. É o movimento de vestir; *wear* é estar com a roupa.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-take-off",
+      "term": "take off",
+      "meaning": "tirar (roupa, sapato)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌteɪk ˈɑːf/",
+      "exampleSentenceIds": [
+        "t9l3-s3"
+      ],
+      "note": "*Take* = pegar, levar; *off* = para fora, longe. O contrário de *put on*. (Avião decolando também é *take off*.)",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-try-on",
+      "term": "try on",
+      "meaning": "experimentar (roupa)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌtraɪ ˈɑːn/",
+      "exampleSentenceIds": [
+        "t9l3-s4"
+      ],
+      "note": "*Try* = tentar; *on* = sobre o corpo. Comida se experimenta com *try* sozinho (*try the tacos*).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-wear",
+      "title": "I'm wearing… × I wear…",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Wear** é usar roupa, sapato ou óculos. Com o present continuous, é a roupa de **agora**: *I'm wearing a black jacket.* Com o present simple, é o **costume**: *Tom usually wears a shirt to work.*\n\n*Clothes*, *pants* e *shoes* são **plurais**: *These pants are big.* *My shoes are under the bed.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I'm using a jacket.* → ✓ *I'm wearing a jacket.*\n- ✗ *This pant is big.* → ✓ *These pants are big.*\n- ✗ *a clothes* → ✓ *clothes* / *some clothes*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-put-take-try",
+      "title": "Put on, take off, try on",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Três phrasal verbs de roupa, sempre na ordem **verbo + partícula + roupa**:\n\n- **put on** = vestir (o movimento): *Put on your coat.*\n- **take off** = tirar: *Take off your shoes.*\n- **try on** = experimentar na loja: *Can I try on this shirt?*\n\n*Put on* é a ação de vestir; *wear* é estar vestido. Você *puts on* o casaco às 8h e *is wearing* o casaco o dia inteiro."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Dress your coat.* (\"vista o casaco\") → ✓ *Put on your coat.*\n- ✗ *Can I prove this shirt?* (\"provar\") → ✓ *Can I try on this shirt?*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** nos phrasal verbs, a força vai na **partícula**: *put ON*, *take OFF*, *try ON*. E o *t* de *put on* liga na vogal: \"pu-RÓN\"."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-size",
+      "title": "What size? Tamanhos americanos",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na loja: **What size are you?** → *I'm a medium.* / *I'm a large.* Para pedir outro tamanho: **Do you have this jacket in a large?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l3-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Os tamanhos americanos costumam ser maiores que os brasileiros: quem veste M no Brasil muitas vezes veste S nos EUA. Calçados usam outra numeração (um 40 brasileiro é por volta de 9 masculino ou 10 feminino). Na dúvida, *try on*."
+        }
+      ],
+      "practice": [
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t9l3-s1",
+      "target": "I'm wearing a black jacket.",
+      "translation": "Estou usando uma jaqueta preta.",
+      "highlight": [
+        "I'm wearing"
+      ]
+    },
+    {
+      "id": "t9l3-s2",
+      "target": "Put on your coat. It's cold.",
+      "translation": "Põe o casaco. Está frio.",
+      "highlight": [
+        "Put on"
+      ]
+    },
+    {
+      "id": "t9l3-s3",
+      "target": "Take off your shoes, please.",
+      "translation": "Tire os sapatos, por favor.",
+      "highlight": [
+        "Take off"
+      ]
+    },
+    {
+      "id": "t9l3-s4",
+      "target": "Can I try on this shirt?",
+      "translation": "Posso experimentar esta camisa?",
+      "highlight": [
+        "try on"
+      ]
+    },
+    {
+      "id": "t9l3-s5",
+      "target": "What size are you? I'm a medium.",
+      "translation": "Qual é o seu tamanho? Sou M.",
+      "literal": "Que tamanho você é? Sou médio."
+    },
+    {
+      "id": "t9l3-s6",
+      "target": "These pants are really big.",
+      "translation": "Esta calça está muito grande."
+    },
+    {
+      "id": "t9l3-s7",
+      "target": "Emma is wearing a green dress.",
+      "translation": "A Emma está usando um vestido verde."
+    },
+    {
+      "id": "t9l3-s8",
+      "target": "Bia needs new clothes for the winter.",
+      "translation": "A Bia precisa de roupas novas para o inverno."
+    },
+    {
+      "id": "t9l3-s9",
+      "target": "Tom usually wears a shirt to work.",
+      "translation": "O Tom costuma usar camisa para trabalhar."
+    },
+    {
+      "id": "t9l3-s10",
+      "target": "My shoes are under the bed.",
+      "translation": "Os meus sapatos estão debaixo da cama."
+    },
+    {
+      "id": "t9l3-s11",
+      "target": "Rafa is trying on a winter coat.",
+      "translation": "O Rafa está experimentando um casaco de inverno."
+    },
+    {
+      "id": "t9l3-s12",
+      "target": "Do you have this jacket in a large?",
+      "translation": "Vocês têm esta jaqueta no tamanho G?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t9l3-d1",
+      "title": "Um casaco para o Rafa",
+      "context": "Sábado à tarde, numa loja de roupas. O Rafa só trouxe uma mala do Brasil, e o inverno de Chicago está chegando.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t9l3-d1-1",
+          "target": "Rafa, it's really cold. You need a coat!",
+          "translation": "Rafa, está muito frio. Você precisa de um casaco!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l3-d1-2",
+          "target": "Look, I'm wearing my jacket.",
+          "translation": "Olha, estou usando a minha jaqueta.",
+          "note": "O Rafa quase disse *I'm using my jacket*. Para roupa, \"usar\" é ***wear***. *Use* é usar um objeto (*use a pen*).",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l3-d1-3",
+          "target": "A jacket? For a Chicago winter? Try on this coat.",
+          "translation": "Uma jaqueta? Para um inverno de Chicago? Experimenta este casaco.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l3-d1-4",
+          "target": "What size is it?",
+          "translation": "Que tamanho é?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l3-d1-5",
+          "target": "It's a medium. What size are you?",
+          "translation": "É M. Qual é o seu tamanho?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l3-d1-6",
+          "target": "Large. I'm really tall!",
+          "translation": "G. Eu sou muito alto!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l3-d1-7",
+          "target": "OK. Here's a large. And take off your jacket!",
+          "translation": "Tá. Aqui está um G. E tira a jaqueta!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l3-d1-8",
+          "target": "Can I try on this black coat, too?",
+          "translation": "Posso experimentar este casaco preto também?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l3-d1-9",
+          "target": "Sure. Black is nice!",
+          "translation": "Claro. Preto é bonito!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t9l3-d2",
+      "title": "Um vestido na neve",
+      "context": "Segunda de manhã, na porta do escritório. A Emma vê a Bia chegando.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t9l3-d2-1",
+          "target": "Bia, you're wearing a dress! It's snowing!",
+          "translation": "Bia, você está de vestido! Está nevando!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t9l3-d2-2",
+          "target": "I know. My coat is in my bag!",
+          "translation": "Eu sei. O meu casaco está na bolsa!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l3-d2-3",
+          "target": "Put on your coat. It's cold.",
+          "translation": "Põe o casaco. Está frio.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t9l3-d2-4",
+          "target": "OK, OK!",
+          "translation": "Tá bom, tá bom!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como se diz \"Estou usando uma jaqueta preta\"?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I'm wearing a black jacket.",
+        "I'm using a black jacket.",
+        "I'm wearing a jacket black."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Roupa: *wear*. Cor antes do substantivo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "These pants ___ really big.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Pants* é plural.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com *wear*: \"O Tom costuma usar camisa para trabalhar.\"",
+      "text": "Tom usually [[1]] a shirt to work.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "wears"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Está frio. O que você diz para um amigo?",
+      "question": "___ your coat.",
+      "options": [
+        "Put on",
+        "Take off",
+        "Try on"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Tire os sapatos, por favor.\"",
+      "text": "[[1]] off your shoes, please.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Take"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Na loja, você quer provar uma camisa. O que pergunta?",
+      "question": "Escolha a pergunta.",
+      "options": [
+        "Can I try on this shirt?",
+        "Can I prove this shirt?",
+        "Can I put on this shirt?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *size*?",
+      "question": "What size are you?",
+      "options": [
+        "tamanho",
+        "cor",
+        "preço"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você quer a jaqueta no tamanho G. O que pergunta?",
+      "question": "Escolha a pergunta.",
+      "options": [
+        "Do you have this jacket in a large?",
+        "Do you have this jacket in big?",
+        "Do you have a large this jacket?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Põe o casaco. Está frio.\"",
+      "sentenceId": "t9l3-s2",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t9l3-s7",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Emma is wearing a green dress.",
+        "Emma is wearing a green shirt.",
+        "Emma usually wears a green dress."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t9l3-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O Rafa está experimentando um casaco de inverno.",
+        "O Rafa está comprando um casaco de inverno.",
+        "O Rafa está tirando o casaco de inverno."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t9l3-s3",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Take off your shoes, please."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Posso experimentar esta camisa?\"",
+      "sentenceId": "t9l3-s4",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t9l3-s1",
+        "t9l3-s2",
+        "t9l3-s3",
+        "t9l3-s4",
+        "t9l3-s5",
+        "t9l3-s6",
+        "t9l3-s7",
+        "t9l3-s8",
+        "t9l3-s9",
+        "t9l3-s10",
+        "t9l3-s11",
+        "t9l3-s12",
+        "t9l3-d1-1",
+        "t9l3-d1-2",
+        "t9l3-d1-3",
+        "t9l3-d1-4",
+        "t9l3-d1-5",
+        "t9l3-d1-6",
+        "t9l3-d1-7",
+        "t9l3-d1-8",
+        "t9l3-d1-9",
+        "t9l3-d2-1",
+        "t9l3-d2-2"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

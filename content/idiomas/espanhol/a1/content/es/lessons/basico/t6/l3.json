@@ -1,0 +1,897 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t6-l3",
+  "topicId": "basico-t6",
+  "title": "Números grandes e preços",
+  "summary": "As centenas (cien, ciento, quinientos), mil, os preços em euro e o verbo costar.",
+  "objectives": [
+    "Ler e dizer números até 9.999",
+    "Perguntar e dizer preços com costar",
+    "Escrever preços no formato espanhol (3,50 €)",
+    "Usar caro e barato com muy"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-cien",
+      "term": "cien",
+      "meaning": "cem",
+      "pos": "num.",
+      "transliteration": "/ˈθjen/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Cien sozinho ou antes de substantivo e de mil (cien euros, cien mil); ciento antes de outro número (ciento uno, ciento veinte)."
+    },
+    {
+      "id": "v-quinientos",
+      "term": "quinientos, quinientas",
+      "meaning": "quinhentos, quinhentas",
+      "pos": "num.",
+      "transliteration": "/kiˈnjentos, kiˈnjentas/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "Irregular: quinientos (e não cinco + cientos). Concorda com o substantivo: quinientas personas."
+    },
+    {
+      "id": "v-setecientos",
+      "term": "setecientos, setecientas",
+      "meaning": "setecentos, setecentas",
+      "pos": "num.",
+      "transliteration": "/seteˈθjentos, seteˈθjentas/",
+      "exampleSentenceIds": [
+        "s16"
+      ],
+      "note": "Irregular: sete-, sem o i de siete."
+    },
+    {
+      "id": "v-novecientos",
+      "term": "novecientos, novecientas",
+      "meaning": "novecentos, novecentas",
+      "pos": "num.",
+      "transliteration": "/nobeˈθjentos, nobeˈθjentas/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Irregular: nove-, sem o ue de nueve."
+    },
+    {
+      "id": "v-mil",
+      "term": "mil",
+      "meaning": "mil",
+      "pos": "num.",
+      "transliteration": "/ˈmil/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Sem un (mil euros) e invariável (dos mil, tres mil)."
+    },
+    {
+      "id": "v-euro",
+      "term": "el euro",
+      "meaning": "o euro",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈewɾo/",
+      "exampleSentenceIds": [
+        "s14"
+      ],
+      "note": "Un euro, veintiún euros (uno vira un antes do substantivo masculino)."
+    },
+    {
+      "id": "v-centimo",
+      "term": "el céntimo",
+      "meaning": "o centavo (de euro)",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈθentimo/",
+      "exampleSentenceIds": [
+        "s15"
+      ],
+      "note": "Cem céntimos = um euro. Na leitura do preço: tres euros con cincuenta (céntimos)."
+    },
+    {
+      "id": "v-precio",
+      "term": "el precio",
+      "meaning": "o preço",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈpɾeθjo/",
+      "exampleSentenceIds": [
+        "s13"
+      ]
+    },
+    {
+      "id": "v-costar",
+      "term": "costar (o>ue)",
+      "meaning": "custar",
+      "pos": "verbo",
+      "transliteration": "/kosˈtaɾ/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Presente: cuesto, cuestas, cuesta, costamos, costáis, cuestan. Quase sempre na 3ª pessoa: ¿Cuánto cuesta? ¿Cuánto cuestan?"
+    },
+    {
+      "id": "v-caro",
+      "term": "caro, cara",
+      "meaning": "caro, cara",
+      "pos": "adj.",
+      "transliteration": "/ˈkaɾo, ˈkaɾa/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Muy caro, nunca ✗ mucho caro: antes de adjetivo, muy."
+    },
+    {
+      "id": "v-barato",
+      "term": "barato, barata",
+      "meaning": "barato, barata",
+      "pos": "adj.",
+      "transliteration": "/baˈɾato, baˈɾata/",
+      "exampleSentenceIds": [
+        "d2-6"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "As centenas",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Cien** é o 100 exato e o 100 antes de substantivo (cien euros). Antes de outro número, vira **ciento** (ciento uno, ciento veinte). De 200 a 900, a centena tem masculino e feminino, e concorda com o substantivo (doscientos euros, doscientas personas). Três são irregulares: **quinientos, setecientos, novecientos**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Em espanhol"
+          ],
+          "rows": [
+            [
+              "100",
+              "cien"
+            ],
+            [
+              "101 / 120",
+              "ciento uno / ciento veinte"
+            ],
+            [
+              "200",
+              "doscientos, doscientas"
+            ],
+            [
+              "300",
+              "trescientos, trescientas"
+            ],
+            [
+              "400",
+              "cuatrocientos, cuatrocientas"
+            ],
+            [
+              "500",
+              "quinientos, quinientas"
+            ],
+            [
+              "600",
+              "seiscientos, seiscientas"
+            ],
+            [
+              "700",
+              "setecientos, setecientas"
+            ],
+            [
+              "800",
+              "ochocientos, ochocientas"
+            ],
+            [
+              "900",
+              "novecientos, novecientas"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Entre a centena e o resto não há **y**: ciento veinte, trescientos cincuenta. O **y** só aparece entre dezena e unidade: trescientos cincuenta y cinco."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s16"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Cincocientos. → ✓ Quinientos.\n\n✗ Ciento euros. → ✓ Cien euros.\n\n✗ Cien veinte. → ✓ Ciento veinte.\n\n✗ Quinientos personas. → ✓ Quinientas personas."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: **cien** e **-cientos** têm o /θ/ peninsular: /ˈθjen/, /seteˈθjentos/. E nenhuma vogal fica nasal: cien termina num n limpo."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e6"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Mil",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Mil** não leva un e não vai para o plural: mil, dos mil, tres mil. Depois dele, o número segue sem y: mil quinientos, mil doscientos."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Un mil euros. → ✓ Mil euros.\n\n✗ Dos miles. → ✓ Dos mil.\n\n✗ Mil y quinientos. → ✓ Mil quinientos."
+        }
+      ],
+      "estimatedMinutes": 3,
+      "practice": [
+        "e4",
+        "e13",
+        "e14"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Preços e costar",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar o preço: **¿Cuánto cuesta?** (uma coisa) e **¿Cuánto cuestan?** (várias). Costar é o > ue. Para o total da conta: **¿Cuánto es?**\n\nNa escrita, o preço vem com vírgula decimal e o € depois, separado por um espaço: **3,50 €**. Na fala: **tres euros con cincuenta**. Com 1 e 21, o uno vira **un**: un euro, veintiún euros."
+        },
+        {
+          "type": "pattern",
+          "label": "¿Cuánto cuesta(n) + coisa?",
+          "slots": [
+            {
+              "text": "¿Cuánto",
+              "fixed": true
+            },
+            {
+              "text": "cuestan",
+              "role": "costar conjugado",
+              "fixed": false
+            },
+            {
+              "text": "los huevos?",
+              "role": "a coisa",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ ¿Cuánto cuesta los huevos? → ✓ ¿Cuánto cuestan los huevos?\n\n✗ ¿Cuántos cuesta? → ✓ ¿Cuánto cuesta?\n\n✗ € 3.50 → ✓ 3,50 €\n\n✗ Uno euro. → ✓ Un euro."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em Madrid, um café no bar custa por volta de 1,50 €, e um quarto num apartamento compartilhado no centro passa fácil dos 450 € por mês. Os preços nas lojas já incluem o imposto (IVA)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e5",
+        "e7",
+        "e8",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¿Cuánto cuesta el café?",
+      "translation": "Quanto custa o café?"
+    },
+    {
+      "id": "s2",
+      "target": "El café cuesta 1,50 €.",
+      "translation": "O café custa 1,50 €.",
+      "audio": {
+        "ttsText": "El café cuesta un euro con cincuenta."
+      }
+    },
+    {
+      "id": "s3",
+      "target": "¿Cuánto cuestan los huevos?",
+      "translation": "Quanto custam os ovos?"
+    },
+    {
+      "id": "s4",
+      "target": "Los huevos cuestan 2,20 €.",
+      "translation": "Os ovos custam 2,20 €.",
+      "audio": {
+        "ttsText": "Los huevos cuestan dos euros con veinte."
+      }
+    },
+    {
+      "id": "s5",
+      "target": "Este móvil cuesta 350 €.",
+      "translation": "Este celular custa 350 €.",
+      "audio": {
+        "ttsText": "Este móvil cuesta trescientos cincuenta euros."
+      }
+    },
+    {
+      "id": "s6",
+      "target": "Es muy caro.",
+      "translation": "É muito caro."
+    },
+    {
+      "id": "s7",
+      "target": "Un piso en Lavapiés cuesta 900 € al mes.",
+      "translation": "Um apartamento em Lavapiés custa 900 € por mês.",
+      "audio": {
+        "ttsText": "Un piso en Lavapiés cuesta novecientos euros al mes."
+      }
+    },
+    {
+      "id": "s9",
+      "target": "Tengo cien euros.",
+      "translation": "Tenho cem euros."
+    },
+    {
+      "id": "s10",
+      "target": "Hay quinientas personas en la plaza.",
+      "translation": "Tem quinhentas pessoas na praça."
+    },
+    {
+      "id": "s11",
+      "target": "El billete de avión cuesta 1.200 €.",
+      "translation": "A passagem de avião custa 1.200 €.",
+      "audio": {
+        "ttsText": "El billete de avión cuesta mil doscientos euros."
+      }
+    },
+    {
+      "id": "s12",
+      "target": "La mochila cuesta 120 €.",
+      "translation": "A mochila custa 120 €.",
+      "audio": {
+        "ttsText": "La mochila cuesta ciento veinte euros."
+      }
+    },
+    {
+      "id": "s13",
+      "target": "El precio es 21 €.",
+      "translation": "O preço é 21 €.",
+      "audio": {
+        "ttsText": "El precio es veintiún euros."
+      }
+    },
+    {
+      "id": "s14",
+      "target": "Una caña cuesta 2 €.",
+      "translation": "Um chope custa 2 €.",
+      "audio": {
+        "ttsText": "Una caña cuesta dos euros."
+      }
+    },
+    {
+      "id": "s15",
+      "target": "El pan cuesta 80 céntimos.",
+      "translation": "O pão custa 80 centavos.",
+      "audio": {
+        "ttsText": "El pan cuesta ochenta céntimos."
+      }
+    },
+    {
+      "id": "s16",
+      "target": "El ordenador cuesta 700 €.",
+      "translation": "O computador custa 700 €.",
+      "audio": {
+        "ttsText": "El ordenador cuesta setecientos euros."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Quanto custa morar em Lavapiés?",
+      "context": "Quinta, 22 de outubro, à noite. O Thiago ainda dorme no sofá e quer um lugar para ele. Ele pergunta os preços para a Lucía.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Lucía, ¿cuánto cuesta un piso en Lavapiés?",
+          "translation": "Lucía, quanto custa um apartamento em Lavapiés?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-2",
+          "target": "Un piso pequeño cuesta 900 € al mes.",
+          "translation": "Um apartamento pequeno custa 900 € por mês.",
+          "audio": {
+            "ttsText": "Un piso pequeño cuesta novecientos euros al mes."
+          },
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¡Novecientos euros! Es muy caro.",
+          "translation": "Novecentos euros! É muito caro.",
+          "note": "O Thiago quase disse ✗ Es mucho caro. Antes de adjetivo, muy.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí. Una habitación cuesta 450 €.",
+          "translation": "É. Um quarto custa 450 €.",
+          "audio": {
+            "ttsText": "Sí. Una habitación cuesta cuatrocientos cincuenta euros."
+          },
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Prefiero una habitación.",
+          "translation": "Prefiro um quarto.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-6",
+          "target": "En el barrio hay muchas habitaciones.",
+          "translation": "No bairro tem muitos quartos.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-7",
+          "target": "¿Y cuánto cuesta el metro?",
+          "translation": "E quanto custa o metrô?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-8",
+          "target": "Un billete cuesta 1,50 €.",
+          "translation": "Uma passagem custa 1,50 €.",
+          "audio": {
+            "ttsText": "Un billete cuesta un euro con cincuenta."
+          },
+          "speaker": "lucia"
+        }
+      ],
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d2",
+      "title": "A mochila nova",
+      "context": "Sexta, 23 de outubro, sete da tarde, no centro. O Thiago e a Júlia olham as vitrines de uma loja de mochilas.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Júlia, ¿cuánto cuesta esta mochila?",
+          "translation": "Júlia, quanto custa esta mochila?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-2",
+          "target": "Cuesta 120 €.",
+          "translation": "Custa 120 €.",
+          "audio": {
+            "ttsText": "Cuesta ciento veinte euros."
+          },
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "¿Ciento veinte? ¡Es muy cara!",
+          "translation": "Cento e vinte? É muito cara!",
+          "note": "O Thiago quase disse ✗ ciento y veinte. Depois da centena não há y.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-4",
+          "target": "¿Y esta? Cuesta 35 €.",
+          "translation": "E esta? Custa 35 €.",
+          "audio": {
+            "ttsText": "¿Y esta? Cuesta treinta y cinco euros."
+          },
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¿Treinta y cinco euros? Muy bien.",
+          "translation": "Trinta e cinco euros? Muito bem.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-6",
+          "target": "Es barata. Prefiero esta mochila.",
+          "translation": "É barata. Prefiro esta mochila.",
+          "speaker": "thiago"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se escreve 500 por extenso?",
+      "question": "500",
+      "options": [
+        "quinientos",
+        "cincocientos",
+        "cinco cientos"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Irregular: quinientos.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se lê 100 €?",
+      "question": "100 €",
+      "options": [
+        "cien euros",
+        "ciento euros",
+        "un ciento euros"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Antes de substantivo, cien.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a leitura de 120 €.",
+      "text": "Cuesta [[a]] veinte euros.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "ciento"
+          ]
+        }
+      ],
+      "explanation": "Antes de outro número, ciento.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se lê 1.000 €?",
+      "question": "1.000 €",
+      "options": [
+        "mil euros",
+        "un mil euros",
+        "uno mil euros"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Mil não leva un.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa?",
+      "question": "¿Cuánto ___ los huevos?",
+      "options": [
+        "cuestan",
+        "cuesta",
+        "costan"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Os huevos são o sujeito, no plural: cuestan.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa? (500 pessoas)",
+      "question": "Hay ___ personas en la plaza.",
+      "options": [
+        "quinientas",
+        "quinientos",
+        "cincocientas"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Personas é feminino: quinientas.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete com o contrário de barato.",
+      "text": "Es muy [[a]].",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "caro"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se lê 1,50 €?",
+      "question": "1,50 €",
+      "options": [
+        "un euro con cincuenta",
+        "uno euro con cincuenta",
+        "un euros con cincuenta"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Uno vira un antes de euro, e euro fica no singular.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s5",
+      "mode": "choose_text",
+      "options": [
+        "Este móvil cuesta 350 €.",
+        "Este móvil cuesta 250 €.",
+        "Este móvil cuesta 530 €."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s3",
+      "mode": "choose_translation",
+      "options": [
+        "Quanto custam os ovos?",
+        "Quanto custa o ovo?",
+        "Quantos ovos tem?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta.",
+      "sentenceId": "s1",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s6",
+      "mode": "dictation",
+      "accept": [
+        "Es muy caro."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz dois mil euros?",
+      "question": "2.000 €",
+      "options": [
+        "dos mil euros",
+        "dos miles euros",
+        "dos mil de euros"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Mil é invariável.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se lê 1.500?",
+      "question": "1.500",
+      "options": [
+        "mil quinientos",
+        "mil y quinientos",
+        "un mil quinientos"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Sem un e sem y.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

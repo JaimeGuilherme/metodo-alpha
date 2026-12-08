@@ -1,0 +1,721 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l3",
+  "topicId": "basico-t5",
+  "title": "Descrevendo pessoas",
+  "summary": "Altura, cabelo, olhos e cores com be e have/has, o have got para reconhecer e os intensificadores very e really.",
+  "objectives": [
+    "Descrever a aparência de alguém",
+    "Usar be para o corpo e have/has para cabelo e olhos",
+    "Pôr o adjetivo antes do substantivo",
+    "Reconhecer have got e usar very e really"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-tall",
+      "term": "tall",
+      "meaning": "alto, alta (pessoa, prédio)",
+      "pos": "adjetivo",
+      "transliteration": "/tɑːl/",
+      "exampleSentenceIds": [
+        "t5l3-s1"
+      ],
+      "note": "Para pessoas, \"alto\" é *tall*, não *high*."
+    },
+    {
+      "id": "v-short",
+      "term": "short",
+      "meaning": "baixo; curto",
+      "pos": "adjetivo",
+      "transliteration": "/ʃɔːrt/",
+      "exampleSentenceIds": [
+        "t5l3-s8"
+      ],
+      "note": "Dois sentidos: pessoa baixa (*a short girl*) e cabelo curto (*short hair*)."
+    },
+    {
+      "id": "v-hair",
+      "term": "hair",
+      "meaning": "cabelo",
+      "pos": "substantivo",
+      "transliteration": "/her/",
+      "exampleSentenceIds": [
+        "t5l3-s2"
+      ],
+      "note": "Incontável e no singular: *her hair **is** long*. ✗ *hairs*. Não confunda com *here* /hɪr/."
+    },
+    {
+      "id": "v-eyes",
+      "term": "eyes",
+      "meaning": "olhos",
+      "pos": "substantivo (plural)",
+      "transliteration": "/aɪz/",
+      "exampleSentenceIds": [
+        "t5l3-s4"
+      ],
+      "note": "Singular: *eye* /aɪ/, igual ao som de *I*."
+    },
+    {
+      "id": "v-long",
+      "term": "long",
+      "meaning": "comprido, longo",
+      "pos": "adjetivo",
+      "transliteration": "/lɑːŋ/",
+      "exampleSentenceIds": [
+        "t5l3-s2"
+      ],
+      "note": "O *ng* final é um som só, /ŋ/: não pronuncie o *g*."
+    },
+    {
+      "id": "v-blond",
+      "term": "blond",
+      "meaning": "loiro, loira",
+      "pos": "adjetivo",
+      "transliteration": "/blɑːnd/",
+      "exampleSentenceIds": [
+        "t5l3-s2"
+      ],
+      "note": "Também se escreve *blonde* (sobretudo para mulheres)."
+    },
+    {
+      "id": "v-dark",
+      "term": "dark",
+      "meaning": "escuro",
+      "pos": "adjetivo",
+      "transliteration": "/dɑːrk/",
+      "exampleSentenceIds": [
+        "t5l3-s3"
+      ],
+      "note": "*Dark hair* = cabelo escuro; também \"escuro\" para lugares e cores."
+    },
+    {
+      "id": "v-brown",
+      "term": "brown",
+      "meaning": "marrom; castanho",
+      "pos": "adjetivo",
+      "transliteration": "/braʊn/",
+      "exampleSentenceIds": [
+        "t5l3-s4"
+      ],
+      "note": "Para olhos e cabelo, *brown* = castanho."
+    },
+    {
+      "id": "v-blue",
+      "term": "blue",
+      "meaning": "azul",
+      "pos": "adjetivo",
+      "transliteration": "/bluː/",
+      "exampleSentenceIds": [
+        "t5l3-s2"
+      ]
+    },
+    {
+      "id": "v-green",
+      "term": "green",
+      "meaning": "verde",
+      "pos": "adjetivo",
+      "transliteration": "/ɡriːn/",
+      "exampleSentenceIds": [
+        "t5l3-s5"
+      ]
+    },
+    {
+      "id": "v-black",
+      "term": "black",
+      "meaning": "preto",
+      "pos": "adjetivo",
+      "transliteration": "/blæk/",
+      "exampleSentenceIds": [
+        "t5l3-s4"
+      ],
+      "note": "/æ/ aberto: \"blék\"."
+    },
+    {
+      "id": "v-red",
+      "term": "red",
+      "meaning": "vermelho; (cabelo) ruivo",
+      "pos": "adjetivo",
+      "transliteration": "/red/",
+      "exampleSentenceIds": [
+        "t5l3-s8"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-have-aparencia",
+      "title": "Descrever a aparência: be e have",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para descrever uma pessoa, use **be** para o corpo como um todo (*She's tall*) e **have/has** para cabelo e olhos (*She has blue eyes*)."
+        },
+        {
+          "type": "pattern",
+          "label": "Com be",
+          "slots": [
+            {
+              "text": "pessoa",
+              "fixed": false
+            },
+            {
+              "text": "is",
+              "fixed": true
+            },
+            {
+              "text": "<adjetivo>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Com have",
+          "slots": [
+            {
+              "text": "pessoa",
+              "fixed": false
+            },
+            {
+              "text": "has",
+              "fixed": true
+            },
+            {
+              "text": "adjetivo",
+              "fixed": false
+            },
+            {
+              "text": "hair / eyes.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *She is long hair.* → ✓ *She **has** long hair.*\n- ✗ *eyes blue* → ✓ ***blue** eyes* (o adjetivo vem **antes** do substantivo).\n- ✗ *She has long hairs.* → ✓ *She has long **hair**.* (cabelo é singular)\n- Adjetivos não têm plural: ✗ *blues eyes* → ✓ *blue eyes*."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-have-got",
+      "title": "Have got: só para reconhecer",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No inglês britânico (e às vezes no americano), aparece **have got / has got** com o mesmo sentido de *have / has*:\n\n- *She's got blue eyes.* = *She has blue eyes.*\n- *I've got a cat.* = *I have a cat.*\n\nVocê **não precisa usar** essa forma no inglês americano; só reconheça quando ouvir. Cuidado: em *She's got*, o *'s* é *has*, não *is*."
+        }
+      ],
+      "practice": [
+        "e9"
+      ]
+    },
+    {
+      "id": "g-very-really",
+      "title": "Very e really: intensificadores",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Very** e **really** reforçam o adjetivo e vêm **antes** dele: *very long hair*, *really tall*. *Really* é mais comum na fala."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *hair* /her/ (\"hér\") × *here* /hɪr/ (\"hír\"): a vogal muda o sentido. E o *h* dos dois é aspirado."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, comentários sobre o corpo de alguém (peso, altura, idade) são evitados. Descrever cabelo, olhos e roupas é o normal, por exemplo para reconhecer alguém num lugar cheio."
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l3-s1",
+      "target": "Emma is tall.",
+      "translation": "A Emma é alta."
+    },
+    {
+      "id": "t5l3-s2",
+      "target": "She has long blond hair and blue eyes.",
+      "translation": "Ela tem cabelo loiro comprido e olhos azuis.",
+      "highlight": [
+        "has",
+        "long blond hair",
+        "blue eyes"
+      ]
+    },
+    {
+      "id": "t5l3-s3",
+      "target": "Tom has short dark hair.",
+      "translation": "O Tom tem cabelo escuro curto."
+    },
+    {
+      "id": "t5l3-s4",
+      "target": "Sam has black hair and brown eyes.",
+      "translation": "O Sam tem cabelo preto e olhos castanhos."
+    },
+    {
+      "id": "t5l3-s5",
+      "target": "Linda has short hair and green eyes.",
+      "translation": "A Linda tem cabelo curto e olhos verdes."
+    },
+    {
+      "id": "t5l3-s6",
+      "target": "Rafa is really tall.",
+      "translation": "O Rafa é muito alto.",
+      "highlight": [
+        "really"
+      ]
+    },
+    {
+      "id": "t5l3-s7",
+      "target": "Bia has very long dark hair.",
+      "translation": "A Bia tem o cabelo escuro muito comprido.",
+      "highlight": [
+        "very"
+      ]
+    },
+    {
+      "id": "t5l3-s8",
+      "target": "Lily is short, and she has red hair.",
+      "translation": "A Lily é baixinha e tem cabelo ruivo.",
+      "note": "Cabelo ruivo em inglês é *red hair*."
+    },
+    {
+      "id": "t5l3-s9",
+      "target": "Do you have brown eyes? Yes, I do.",
+      "translation": "Você tem olhos castanhos? Tenho, sim."
+    },
+    {
+      "id": "t5l3-s10",
+      "target": "Does Tom have blue eyes? No, he doesn't. He has green eyes.",
+      "translation": "O Tom tem olhos azuis? Não. Ele tem olhos verdes."
+    },
+    {
+      "id": "t5l3-s11",
+      "target": "My hair is long, and my sister's hair is short.",
+      "translation": "O meu cabelo é comprido, e o da minha irmã é curto."
+    },
+    {
+      "id": "t5l3-s12",
+      "target": "Rafa has a black bag and a blue bike.",
+      "translation": "O Rafa tem uma mochila preta e uma bicicleta azul."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l3-d1",
+      "title": "Como ele é?",
+      "context": "Sexta-feira. O Rafa vai sair com a equipe pela primeira vez, e a Emma quer reconhecê-lo no bar.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l3-d1-1",
+          "target": "Bia, is Rafa tall?",
+          "translation": "Bia, o Rafa é alto?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l3-d1-2",
+          "target": "Yes, he's really tall.",
+          "translation": "É, ele é muito alto.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d1-3",
+          "target": "Does he have dark hair?",
+          "translation": "Ele tem cabelo escuro?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l3-d1-4",
+          "target": "No, he doesn't. He has short brown hair and brown eyes.",
+          "translation": "Não. Ele tem cabelo castanho curto e olhos castanhos.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d1-5",
+          "target": "Does he have glasses?",
+          "translation": "Ele usa óculos?",
+          "note": "Para óculos, também se diz *wear glasses* (\"usar\"). O verbo *wear* chega no Tópico 9.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l3-d1-6",
+          "target": "No, he doesn't. And he has a black bag.",
+          "translation": "Não. E ele tem uma mochila preta.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d1-7",
+          "target": "Really tall, short brown hair, a black bag. OK!",
+          "translation": "Muito alto, cabelo castanho curto, mochila preta. Certo!",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t5l3-d2",
+      "title": "A foto da Lily",
+      "context": "No escritório, o Tom mostra uma foto nova da filha.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l3-d2-1",
+          "target": "Look at this photo. This is Lily.",
+          "translation": "Olhe esta foto. Esta é a Lily.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t5l3-d2-2",
+          "target": "Oh! She has red hair!",
+          "translation": "Ah! Ela tem cabelo ruivo!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d2-3",
+          "target": "Yes, and green eyes. She's short. She's only five!",
+          "translation": "É, e olhos verdes. Ela é baixinha. Só tem cinco anos!",
+          "speaker": "tom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "She ___ long blond hair.",
+      "options": [
+        "has",
+        "is",
+        "have"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Cabelo e olhos → **have/has**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Sam has brown eyes.",
+        "Sam has eyes brown.",
+        "Sam is brown eyes."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Bia has long hair.",
+        "Bia has long hairs.",
+        "Bia has longs hair."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Hair* é singular, e o adjetivo não vai para o plural.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"A Emma é alta.\"",
+      "text": "Emma [[1]] tall.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "is"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O Rafa é muito alto.\"",
+      "text": "Rafa is [[1]] tall.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "really",
+            "very"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"cabelo ruivo\"?",
+      "question": "cabelo ruivo",
+      "options": [
+        "red hair",
+        "brown hair",
+        "orange hair"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *short* em *short hair*?",
+      "question": "short hair",
+      "options": [
+        "curto",
+        "baixo",
+        "escuro"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Para cabelo, *short* = curto; para pessoa, *short* = baixa.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Ela tem cabelo loiro comprido e olhos azuis.\"",
+      "sentenceId": "t5l3-s2",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "*She's got green eyes.* significa…",
+      "question": "She's got green eyes.",
+      "options": [
+        "Ela tem olhos verdes.",
+        "Ela está com olhos verdes agora.",
+        "Ela era de olhos verdes."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Has got* = *has*. O *'s* aqui é *has*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l3-s4",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Sam has black hair and brown eyes.",
+        "Sam has brown hair and black eyes.",
+        "Sam has black hair and blue eyes."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l3-s5",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "A Linda tem cabelo curto e olhos verdes.",
+        "A Linda tem cabelo comprido e olhos verdes.",
+        "A Linda é baixa e tem olhos azuis."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l3-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Emma is tall."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O Tom tem cabelo escuro curto.\"",
+      "sentenceId": "t5l3-s3",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l3-s1",
+        "t5l3-s2",
+        "t5l3-s3",
+        "t5l3-s4",
+        "t5l3-s5",
+        "t5l3-s6",
+        "t5l3-s7",
+        "t5l3-s8",
+        "t5l3-s9",
+        "t5l3-s10",
+        "t5l3-s11",
+        "t5l3-s12",
+        "t5l3-d1-1",
+        "t5l3-d1-2",
+        "t5l3-d1-3",
+        "t5l3-d1-4",
+        "t5l3-d1-5",
+        "t5l3-d1-6",
+        "t5l3-d1-7",
+        "t5l3-d2-1",
+        "t5l3-d2-2",
+        "t5l3-d2-3"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

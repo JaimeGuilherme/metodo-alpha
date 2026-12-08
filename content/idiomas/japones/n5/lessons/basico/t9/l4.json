@@ -1,0 +1,705 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t9-l4",
+  "topicId": "basico-t9",
+  "title": "Suposição, opinião e conselho: でしょう, と おもいます, ほうが いい e ながら",
+  "summary": "Supor (たぶん〜でしょう), dar opinião (〜と おもいます), aconselhar (〜た ほうが いい / 〜ない ほうが いい) e fazer duas coisas ao mesmo tempo (〜ながら).",
+  "objectives": [
+    "Fazer suposições com でしょう, たぶん e きっと",
+    "Dar opinião com forma comum + と おもいます",
+    "Aconselhar com 〜た ほうが いいです e 〜ない ほうが いいです",
+    "Fazer duas ações ao mesmo tempo com radical + ながら"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-deshou",
+      "term": "〜でしょう",
+      "meaning": "provavelmente…; não é?",
+      "pos": "auxiliar",
+      "transliteration": "deshō",
+      "exampleSentenceIds": [
+        "s-deshou"
+      ],
+      "note": "Casual: 〜だろう."
+    },
+    {
+      "id": "v-tabun",
+      "term": "たぶん",
+      "meaning": "talvez; provavelmente",
+      "pos": "advérbio",
+      "transliteration": "tabun",
+      "exampleSentenceIds": [
+        "s-deshou"
+      ]
+    },
+    {
+      "id": "v-kitto",
+      "term": "きっと",
+      "meaning": "com certeza (aposto que)",
+      "pos": "advérbio",
+      "transliteration": "kitto",
+      "exampleSentenceIds": [
+        "s-kitto"
+      ]
+    },
+    {
+      "id": "v-omoimasu",
+      "term": "〜と おもいます",
+      "meaning": "acho que…",
+      "pos": "expressão",
+      "transliteration": "to omoimasu",
+      "exampleSentenceIds": [
+        "s-omou"
+      ],
+      "note": "Forma comum + と おもいます. (Em kanji: 思います; o 思 fica fora do N5.)"
+    },
+    {
+      "id": "v-hougaii",
+      "term": "〜た ほうが いいです",
+      "meaning": "é melhor (fazer)…",
+      "pos": "expressão",
+      "transliteration": "-ta hō ga ii desu",
+      "exampleSentenceIds": [
+        "s-hougaii"
+      ],
+      "note": "Negativo: 〜ない ほうが いいです (é melhor não…)."
+    },
+    {
+      "id": "v-nagara",
+      "term": "〜ながら",
+      "meaning": "enquanto…; ao mesmo tempo que…",
+      "pos": "sufixo",
+      "transliteration": "-nagara",
+      "exampleSentenceIds": [
+        "s-nagara"
+      ]
+    },
+    {
+      "id": "v-yohou",
+      "term": "よほう",
+      "meaning": "previsão",
+      "pos": "substantivo",
+      "transliteration": "yohō",
+      "exampleSentenceIds": [
+        "s-yohou"
+      ],
+      "note": "{天気|てんき}よほう = previsão do tempo."
+    },
+    {
+      "id": "v-nodo",
+      "term": "のど",
+      "meaning": "garganta",
+      "pos": "substantivo",
+      "transliteration": "nodo",
+      "exampleSentenceIds": [
+        "s-nodo"
+      ],
+      "note": "のどが かわきました = estou com sede."
+    },
+    {
+      "id": "v-seki",
+      "term": "せき",
+      "meaning": "tosse",
+      "pos": "substantivo",
+      "transliteration": "seki",
+      "exampleSentenceIds": [
+        "s-seki"
+      ],
+      "note": "せきが {出|で}ます = estar com tosse."
+    },
+    {
+      "id": "v-naorimasu",
+      "term": "なおります",
+      "meaning": "sarar; ficar bom",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "naorimasu",
+      "exampleSentenceIds": [
+        "s-naoru"
+      ],
+      "note": "Forma de dicionário: なおる."
+    },
+    {
+      "id": "v-undou",
+      "term": "うんどう",
+      "meaning": "exercício físico",
+      "pos": "substantivo",
+      "transliteration": "undō",
+      "exampleSentenceIds": [
+        "s-undou"
+      ],
+      "note": "うんどうします = fazer exercício."
+    },
+    {
+      "id": "v-jogingu",
+      "term": "ジョギング",
+      "meaning": "corrida leve; cooper",
+      "pos": "substantivo",
+      "transliteration": "jogingu",
+      "exampleSentenceIds": [
+        "s-nagara"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-deshou-omou",
+      "title": "Suposição e opinião: でしょう e と おもいます",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Uso",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "(たぶん) forma comum + **でしょう**",
+              "suposição, previsão",
+              "あしたは たぶん {雨|あめ}でしょう。"
+            ],
+            [
+              "forma comum + **と おもいます**",
+              "opinião pessoal",
+              "むずかしいと おもいます。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Os dois usam a **forma comum** (Lição 2). Com adjetivo な e substantivo: でしょう entra direto (しずか**でしょう**), mas と おもいます pede **だ** (しずか**だ**と おもいます)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**たぶん** (talvez) e **きっと** (com certeza) reforçam o grau de certeza."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-deshou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-omou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-omou-na"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-hougaii",
+      "title": "〜た ほうが いい / 〜ない ほうが いい: conselho",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Conselho",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "é melhor fazer",
+              "forma **た** + ほうが いいです",
+              "はやく ねた ほうが いいです。"
+            ],
+            [
+              "é melhor não fazer",
+              "forma **ない** + ほうが いいです",
+              "{入|はい}らない ほうが いいです。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "No negativo, use **ない** (e não なかった): {入|はい}らない ほうが いい."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hougaii"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nai-hou"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-hou",
+          "title": "Fazer × não fazer",
+          "dimensions": [
+            {
+              "key": "conselho",
+              "label": "Conselho",
+              "values": [
+                {
+                  "key": "ta",
+                  "label": "た ほうが いい"
+                },
+                {
+                  "key": "nai",
+                  "label": "ない ほうが いい"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "conselho": "ta"
+              },
+              "sentenceId": "s-hougaii"
+            },
+            {
+              "coords": {
+                "conselho": "nai"
+              },
+              "sentenceId": "s-nai-hou"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-nagara",
+      "title": "Radical + ながら: enquanto…",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Radical do verbo (forma -ます sem ます) + ながら** = fazer duas coisas ao mesmo tempo. A ação **principal** fica no fim da frase, e o sujeito é o mesmo."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nagara"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nagara2"
+        }
+      ],
+      "practice": [
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-yohou",
+      "target": "{天気|てんき}よほうを {見|み}ましたか。",
+      "translation": "Você viu a previsão do tempo?",
+      "transliteration": "Tenki yohō o mimashita ka."
+    },
+    {
+      "id": "s-deshou",
+      "target": "あしたは たぶん {雨|あめ}でしょう。",
+      "translation": "Amanhã provavelmente vai chover.",
+      "transliteration": "Ashita wa tabun ame deshō."
+    },
+    {
+      "id": "s-kitto",
+      "target": "ペドロさんは きっと {来|き}ますよ。",
+      "translation": "Aposto que o Pedro vem.",
+      "transliteration": "Pedoro-san wa kitto kimasu yo."
+    },
+    {
+      "id": "s-omou",
+      "target": "{日本語|にほんご}の しけんは むずかしいと おもいます。",
+      "translation": "Acho que a prova de japonês é difícil.",
+      "transliteration": "Nihongo no shiken wa muzukashii to omoimasu."
+    },
+    {
+      "id": "s-omou-v",
+      "target": "{山川|やまかわ}さんは もう かえったと おもいます。",
+      "translation": "Acho que o Yamakawa já foi para casa.",
+      "transliteration": "Yamakawa-san wa mō kaetta to omoimasu."
+    },
+    {
+      "id": "s-omou-na",
+      "target": "この まちは しずかだと おもいます。",
+      "translation": "Acho que esta cidade é tranquila.",
+      "transliteration": "Kono machi wa shizuka da to omoimasu.",
+      "note": "Adjetivo な e substantivo levam だ antes de と おもいます."
+    },
+    {
+      "id": "s-hougaii",
+      "target": "かぜですから、はやく ねた ほうが いいですよ。",
+      "translation": "Como você está resfriado, é melhor dormir cedo.",
+      "transliteration": "Kaze desu kara, hayaku neta hō ga ii desu yo."
+    },
+    {
+      "id": "s-nai-hou",
+      "target": "おふろに {入|はい}らない ほうが いいです。",
+      "translation": "É melhor não tomar banho de ofurô.",
+      "transliteration": "Ofuro ni hairanai hō ga ii desu."
+    },
+    {
+      "id": "s-nagara",
+      "target": "まいあさ、おんがくを {聞|き}きながら、ジョギングを します。",
+      "translation": "Toda manhã corro ouvindo música.",
+      "transliteration": "Maiasa, ongaku o kikinagara, jogingu o shimasu."
+    },
+    {
+      "id": "s-nagara2",
+      "target": "テレビを {見|み}ながら、ごはんを {食|た}べないでください。",
+      "translation": "Não coma vendo TV, por favor.",
+      "transliteration": "Terebi o minagara, gohan o tabenaide kudasai."
+    },
+    {
+      "id": "s-nodo",
+      "target": "のどが いたいです。",
+      "translation": "Estou com dor de garganta.",
+      "transliteration": "Nodo ga itai desu."
+    },
+    {
+      "id": "s-seki",
+      "target": "せきも {出|で}ます。",
+      "translation": "Também estou com tosse.",
+      "transliteration": "Seki mo demasu."
+    },
+    {
+      "id": "s-naoru",
+      "target": "くすりを {飲|の}みましたから、すぐ なおるでしょう。",
+      "translation": "Como você tomou o remédio, logo vai sarar.",
+      "transliteration": "Kusuri o nomimashita kara, sugu naoru deshō."
+    },
+    {
+      "id": "s-undou",
+      "target": "もっと うんどうした ほうが いいですね。",
+      "translation": "É melhor fazer mais exercício, né?",
+      "transliteration": "Motto undō shita hō ga ii desu ne."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-kaze",
+      "title": "A Ana está resfriada",
+      "estimatedMinutes": 4,
+      "context": "A Ana acorda com dor de garganta na véspera de uma prova. A Sra. Yamada dá conselhos.",
+      "speakers": [
+        {
+          "id": "okusan",
+          "name": "Sra. Yamada",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "kz-1",
+          "speaker": "ana",
+          "target": "おはようございます。のどが いたくて、せきも {出|で}ます。",
+          "translation": "Bom dia. Estou com dor de garganta e com tosse.",
+          "transliteration": "Ohayō gozaimasu. Nodo ga itakute, seki mo demasu."
+        },
+        {
+          "id": "kz-2",
+          "speaker": "okusan",
+          "target": "かぜでしょう。ねつは ありますか。",
+          "translation": "Deve ser resfriado. Está com febre?",
+          "transliteration": "Kaze deshō. Netsu wa arimasu ka."
+        },
+        {
+          "id": "kz-3",
+          "speaker": "ana",
+          "target": "{少|すこ}し あると おもいます。",
+          "translation": "Acho que um pouco.",
+          "transliteration": "Sukoshi aru to omoimasu.",
+          "note": "あると おもいます: forma comum (ある) + と おもいます."
+        },
+        {
+          "id": "kz-4",
+          "speaker": "okusan",
+          "target": "{今日|きょう}は {学校|がっこう}を {休|やす}んだ ほうが いいですよ。",
+          "translation": "Hoje é melhor faltar à escola.",
+          "transliteration": "Kyō wa gakkō o yasunda hō ga ii desu yo.",
+          "note": "{休|やす}んだ: forma た de {休|やす}む."
+        },
+        {
+          "id": "kz-5",
+          "speaker": "ana",
+          "target": "でも、あしたは テストが ありますから…。",
+          "translation": "Mas amanhã tem prova…",
+          "transliteration": "Demo, ashita wa tesuto ga arimasu kara…"
+        },
+        {
+          "id": "kz-6",
+          "speaker": "okusan",
+          "target": "だいじょうぶですよ。くすりを {飲|の}んで、ゆっくり {休|やす}んでください。",
+          "translation": "Não se preocupe. Tome o remédio e descanse bastante.",
+          "transliteration": "Daijōbu desu yo. Kusuri o nonde, yukkuri yasunde kudasai."
+        },
+        {
+          "id": "kz-7",
+          "speaker": "okusan",
+          "target": "おふろには {入|はい}らない ほうが いいですね。あしたは きっと なおりますよ。",
+          "translation": "É melhor não entrar no ofurô. Amanhã você com certeza vai estar boa.",
+          "transliteration": "Ofuro ni wa hairanai hō ga ii desu ne. Ashita wa kitto naorimasu yo."
+        },
+        {
+          "id": "kz-8",
+          "speaker": "ana",
+          "target": "ありがとうございます。おちゃを {飲|の}みながら、{少|すこ}し べんきょうします。",
+          "translation": "Obrigada. Vou estudar um pouco enquanto tomo chá.",
+          "transliteration": "Arigatō gozaimasu. Ocha o nominagara, sukoshi benkyō shimasu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Amanhã provavelmente vai chover.\"",
+      "type": "fill_blank",
+      "text": "あしたは たぶん {雨|あめ}[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "でしょう"
+          ]
+        }
+      ],
+      "wordBank": [
+        "でしょう",
+        "と おもいます",
+        "ほうが いい"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Acho que a prova é difícil.\"",
+      "type": "fill_blank",
+      "text": "しけんは むずかしい[[1]] おもいます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "と"
+          ]
+        }
+      ],
+      "wordBank": [
+        "と",
+        "を",
+        "が"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "explanation": "Adjetivo な + **だ** + と おもいます.",
+      "type": "multiple_choice",
+      "question": "Acho que esta cidade é tranquila.",
+      "options": [
+        "この まちは しずかだと おもいます。",
+        "この まちは しずかと おもいます。",
+        "この まちは しずかですと おもいます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"É melhor dormir cedo.\"",
+      "type": "fill_blank",
+      "text": "はやく [[1]] ほうが いいですよ。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ねた"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ねた",
+        "ねる",
+        "ねて"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Como aconselhar \"É melhor não entrar no ofurô\"?",
+      "type": "multiple_choice",
+      "question": "É melhor não entrar no ofurô.",
+      "options": [
+        "おふろに {入|はい}らない ほうが いいです。",
+        "おふろに {入|はい}らなかった ほうが いいです。",
+        "おふろに {入|はい}った ほうが いいです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "なおります",
+      "options": [
+        "sarar",
+        "piorar",
+        "tossir"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "きっと",
+      "options": [
+        "com certeza",
+        "talvez",
+        "ainda"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "kz-1",
+      "mode": "choose_text",
+      "question": "アナさんは どこが いたいですか。",
+      "options": [
+        "のど",
+        "あたま",
+        "おなか"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Sra. Yamada e responda.",
+      "type": "listening",
+      "sentenceId": "kz-4",
+      "mode": "choose_text",
+      "question": "アナさんは {今日|きょう} どう した ほうが いいですか。",
+      "options": [
+        "{学校|がっこう}を {休|やす}んだ ほうが いい",
+        "テストを した ほうが いい",
+        "ジョギングを した ほうが いい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "kz-8",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}を {飲|の}みながら べんきょうしますか。",
+      "options": [
+        "おちゃ",
+        "くすり",
+        "コーヒー"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-naoru",
+      "mode": "choose_text",
+      "options": [
+        "くすりを {飲|の}みましたから、すぐ なおるでしょう。",
+        "くすりを {飲|の}みましたけど、なおりませんでした。",
+        "くすりを {飲|の}んだ ほうが いいでしょう。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Toda manhã corro ouvindo música.\"",
+      "type": "ordering",
+      "tokens": [
+        "まいあさ、",
+        "おんがくを {聞|き}きながら、",
+        "ジョギングを します"
+      ],
+      "distractors": [
+        "{聞|き}いて"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "【{天気|てんき}よほう】\n{今日|きょう}：はれ\nあした：くもり、{午後|ごご}から {雨|あめ}\nあさって：{雨|あめ}",
+      "question": "あしたの {午後|ごご}は どうでしょう。",
+      "options": [
+        "{雨|あめ}でしょう。",
+        "はれでしょう。",
+        "ゆきでしょう。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

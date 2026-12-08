@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t6-l5",
+  "topicId": "basico-t6",
+  "title": "Integração: o menú del día",
+  "summary": "O menú del día com o Javier: pedir em etapas, convidar, pagar, a sobremesa e a propina.",
+  "objectives": [
+    "Pedir o menú del día em etapas (de primero, de segundo, de postre)",
+    "Convidar e pagar a conta",
+    "Usar os falsos amigos sobremesa e propina",
+    "Ler um texto curto sobre um almoço"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 60,
+  "vocabulary": [
+    {
+      "id": "v-menu-del-dia",
+      "term": "el menú del día",
+      "meaning": "o prato feito do dia (menu executivo)",
+      "pos": "subst. m.",
+      "transliteration": "/el meˈnu del ˈdia/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Primeiro prato, segundo prato, sobremesa ou café, pão e bebida, por um preço fixo. Só no almoço, de segunda a sexta."
+    },
+    {
+      "id": "v-plato",
+      "term": "el plato",
+      "meaning": "o prato",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈplato/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "De primero (primer plato), de segundo (segundo plato)."
+    },
+    {
+      "id": "v-postre",
+      "term": "el postre",
+      "meaning": "a sobremesa (o doce)",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈpostɾe/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-sobremesa",
+      "term": "la sobremesa",
+      "meaning": "a conversa à mesa depois de comer",
+      "pos": "subst. f.",
+      "transliteration": "/la sobɾeˈmesa/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "La sobremesa é ficar conversando à mesa depois de comer ≠ sobremesa (o doce), que em espanhol é el postre.",
+      "tags": [
+        "falso-amigo"
+      ]
+    },
+    {
+      "id": "v-propina",
+      "term": "la propina",
+      "meaning": "a gorjeta",
+      "pos": "subst. f.",
+      "transliteration": "/la pɾoˈpina/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "La propina é a gorjeta ≠ propina (suborno), que em espanhol é el soborno.",
+      "tags": [
+        "falso-amigo"
+      ]
+    },
+    {
+      "id": "v-invitar",
+      "term": "invitar",
+      "meaning": "convidar; pagar para alguém",
+      "pos": "verbo",
+      "transliteration": "/inbiˈtaɾ/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Regular. Hoy invito yo = hoje é por minha conta. Te invito a un café = eu te pago um café."
+    },
+    {
+      "id": "v-dejar",
+      "term": "dejar",
+      "meaning": "deixar",
+      "pos": "verbo",
+      "transliteration": "/deˈxaɾ/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "Regular: dejo, dejas, deja…"
+    },
+    {
+      "id": "v-pagar",
+      "term": "pagar",
+      "meaning": "pagar",
+      "pos": "verbo",
+      "transliteration": "/paˈɡaɾ/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Regular: pago, pagas, paga…"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Pedir o menú del día",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O menú del día se pede em etapas: **de primero**, **de segundo** e **de postre**. Para saber as opções: **¿Qué hay de primero?**, **¿Qué hay de postre?** Para pedir: **Para mí, …** ou **Yo prefiero…**. E para pagar por todos: **Hoy invito yo** ou **Te invito**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ ¿Qué hay de sobremesa? → ✓ ¿Qué hay de postre?\n\nLa sobremesa não se come: é a conversa depois de comer.\n\n✗ Dejo una propina grande para el policía. A propina é só gorjeta; suborno é el soborno."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: **menú** com a força no ú e sem nasal: /meˈnu/. Em **postre**, o s fica surdo e o r é simples."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e4",
+        "e5",
+        "e7"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Pagar, deixar gorjeta e a sobremesa",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Junte tudo o que você viu no Tópico: preços (**El menú cuesta 12 €**), pronomes (**¿La cuenta? La pago yo.**) e os falsos amigos da mesa: **la sobremesa** (a conversa) e **la propina** (a gorjeta)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Na Espanha, o menú del día é uma instituição: um almoço completo por um preço fixo, de segunda a sexta. A gorjeta não é obrigatória nem vem na conta; deixar uns trocados (un euro, dos euros) já é gentileza. E a **sobremesa** pode durar mais que o almoço."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e2",
+        "e3",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "El menú del día cuesta 12 €.",
+      "translation": "O menu do dia custa 12 €.",
+      "audio": {
+        "ttsText": "El menú del día cuesta doce euros."
+      }
+    },
+    {
+      "id": "s2",
+      "target": "De primero, verdura; de segundo, pollo.",
+      "translation": "De primeiro prato, verdura; de segundo, frango."
+    },
+    {
+      "id": "s3",
+      "target": "¿Qué hay de postre?",
+      "translation": "O que tem de sobremesa?"
+    },
+    {
+      "id": "s4",
+      "target": "El segundo plato es pescado.",
+      "translation": "O segundo prato é peixe."
+    },
+    {
+      "id": "s5",
+      "target": "Hoy invito yo.",
+      "translation": "Hoje é por minha conta."
+    },
+    {
+      "id": "s6",
+      "target": "Te invito a un café.",
+      "translation": "Eu te pago um café."
+    },
+    {
+      "id": "s7",
+      "target": "En la sobremesa hablamos mucho.",
+      "translation": "Na conversa depois do almoço, a gente fala muito."
+    },
+    {
+      "id": "s8",
+      "target": "¿Dejamos propina?",
+      "translation": "Deixamos gorjeta?"
+    },
+    {
+      "id": "s9",
+      "target": "Hoy pago yo.",
+      "translation": "Hoje eu pago."
+    },
+    {
+      "id": "s10",
+      "target": "¿La cuenta? La pago yo.",
+      "translation": "A conta? Eu pago."
+    },
+    {
+      "id": "s11",
+      "target": "Dejo un euro de propina.",
+      "translation": "Deixo um euro de gorjeta."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "O menú del día com o Javier",
+      "context": "Segunda, 26 de outubro, duas da tarde. O Javier conhece o Thiago hoje e convida os dois amigos para o menú del día num restaurante perto do escritório.",
+      "speakers": [
+        {
+          "id": "javier",
+          "name": "Javier",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Hoy invito yo. El menú del día cuesta 12 €.",
+          "translation": "Hoje é por minha conta. O menu do dia custa 12 €.",
+          "audio": {
+            "ttsText": "Hoy invito yo. El menú del día cuesta doce euros."
+          },
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-2",
+          "target": "¡Gracias, Javier! ¿Qué hay de primero?",
+          "translation": "Obrigada, Javier! O que tem de primeiro prato?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "Hay verdura o huevos con patatas.",
+          "translation": "Tem verdura ou ovos com batatas.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-4",
+          "target": "Para mí, verdura. ¿Y de segundo?",
+          "translation": "Para mim, verdura. E de segundo?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-5",
+          "target": "De segundo, pollo o pescado.",
+          "translation": "De segundo, frango ou peixe.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-6",
+          "target": "Yo prefiero el pescado.",
+          "translation": "Eu prefiro o peixe.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-7",
+          "target": "Y yo, el pollo. ¿Qué hay de postre?",
+          "translation": "E eu, o frango. O que tem de sobremesa?",
+          "note": "O Thiago quase disse ✗ ¿Qué hay de sobremesa? O doce é el postre; la sobremesa é a conversa depois de comer.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-8",
+          "target": "De postre, fruta o café.",
+          "translation": "De sobremesa, fruta ou café.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-9",
+          "target": "Para mí, café.",
+          "translation": "Para mim, café.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-10",
+          "target": "Y fruta para mí.",
+          "translation": "E fruta para mim.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-11",
+          "target": "¿Y para beber? ¿Vino o agua?",
+          "translation": "E para beber? Vinho ou água?",
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-12",
+          "target": "Agua, por favor. Esta tarde trabajamos.",
+          "translation": "Água, por favor. À tarde a gente trabalha.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-13",
+          "target": "Muy bien. Una botella de agua para todos.",
+          "translation": "Muito bem. Uma garrafa de água para todos.",
+          "speaker": "javier"
+        }
+      ],
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "d2",
+      "title": "Texto: o almoço de segunda",
+      "context": "À noite, a Júlia escreve no diário dela sobre o almoço de segunda com o Javier e o Thiago.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Normalmente como el menú del día con Javier.",
+          "translation": "Normalmente eu almoço o menu do dia com o Javier.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Hoy Thiago come con nosotros.",
+          "translation": "Hoje o Thiago almoça com a gente.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "Después de comer, hablamos mucho: es la sobremesa.",
+          "translation": "Depois de comer, a gente conversa muito: é a sobremesa espanhola.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-4",
+          "target": "Javier paga la cuenta y deja un euro de propina.",
+          "translation": "O Javier paga a conta e deixa um euro de gorjeta.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "En España la propina es pequeña.",
+          "translation": "Na Espanha a gorjeta é pequena.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-6",
+          "target": "¡Gracias por la comida, Javier!",
+          "translation": "Obrigada pelo almoço, Javier!",
+          "speaker": "julia"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Você quer saber qual é o doce do menu. O que pergunta?",
+      "question": "O que tem de sobremesa?",
+      "options": [
+        "¿Qué hay de postre?",
+        "¿Qué hay de sobremesa?",
+        "¿Qué hay de propina?"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "O doce é el postre. La sobremesa é a conversa depois de comer.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: na Espanha, la sobremesa é…",
+      "question": "la sobremesa",
+      "options": [
+        "a conversa à mesa depois de comer",
+        "o doce depois da refeição",
+        "a toalha de mesa"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: la propina é…",
+      "question": "la propina",
+      "options": [
+        "a gorjeta",
+        "o suborno",
+        "a conta"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Suborno é el soborno.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Hoje é por minha conta.\"",
+      "text": "Hoy [[a]] yo.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "invito"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete com o doce do fim da refeição.",
+      "text": "De [[a]], fruta o café.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "postre"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pronome completa?",
+      "question": "¿Y la cuenta? ___ pago yo.",
+      "options": [
+        "La",
+        "Lo",
+        "Le"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Cuenta é feminino singular: la.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se lê 12 €?",
+      "question": "12 €",
+      "options": [
+        "doce euros",
+        "doce euro",
+        "dos euros"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o texto da Júlia. Quem paga a conta?",
+      "passage": "Normalmente como el menú del día con Javier. Hoy Thiago come con nosotros. Después de comer, hablamos mucho: es la sobremesa. Javier paga la cuenta y deja un euro de propina.",
+      "question": "Quem paga a conta?",
+      "options": [
+        "O Javier",
+        "A Júlia",
+        "O Thiago"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia de novo. O que é la sobremesa no texto?",
+      "passage": "Normalmente como el menú del día con Javier. Hoy Thiago come con nosotros. Después de comer, hablamos mucho: es la sobremesa. Javier paga la cuenta y deja un euro de propina.",
+      "question": "O que é la sobremesa?",
+      "options": [
+        "Conversar depois de comer",
+        "Comer fruta",
+        "Pagar a conta"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s3",
+      "mode": "choose_text",
+      "options": [
+        "¿Qué hay de postre?",
+        "¿Qué hay de primero?",
+        "¿Qué hay de segundo?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s5",
+      "mode": "choose_translation",
+      "options": [
+        "Hoje é por minha conta.",
+        "Hoje você paga.",
+        "Hoje eu almoço em casa."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s11",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s9",
+      "mode": "dictation",
+      "accept": [
+        "Hoy pago yo."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d1-9",
+        "d1-10",
+        "d1-11",
+        "d1-12",
+        "d1-13",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

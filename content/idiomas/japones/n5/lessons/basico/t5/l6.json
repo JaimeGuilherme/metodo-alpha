@@ -1,0 +1,838 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l6",
+  "topicId": "basico-t5",
+  "title": "Com que frequência? いつも, よく, ときどき, あまり, ぜんぜん e が (mas)",
+  "summary": "Os advérbios de frequência (e os que pedem negativa), o \"mas\" que liga frases (が) e os verbos 出ます, 入ります e 立ちます. Kanji: 出, 入 e 立.",
+  "objectives": [
+    "Dizer com que frequência você faz algo",
+    "Usar あまり e ぜんぜん com a forma negativa",
+    "Ligar duas frases com が (mas)",
+    "Usar 〜を 出ます e 〜に 入ります",
+    "Ler e escrever 出, 入 e 立"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "出",
+      "入",
+      "立"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-deru",
+      "char": "出",
+      "script": "kanji",
+      "meaning": "sair",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シュツ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "で.る",
+            "だ.す"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{出|で}ます",
+          "meaning": "sair",
+          "vocabId": "v-demasu"
+        },
+        {
+          "word": "{出|で}かけます",
+          "meaning": "sair (passear)",
+          "vocabId": "v-dekakemasu"
+        }
+      ],
+      "mnemonic": "Uma planta brotando duas vezes para fora: sair."
+    },
+    {
+      "id": "k-hairu",
+      "char": "入",
+      "script": "kanji",
+      "meaning": "entrar",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ニュウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "はい.る",
+            "い.れる"
+          ]
+        }
+      ],
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "{入|はい}ります",
+          "meaning": "entrar",
+          "vocabId": "v-hairimasu"
+        }
+      ],
+      "mnemonic": "Uma pessoa se abaixando para entrar por uma porta baixa."
+    },
+    {
+      "id": "k-tatsu",
+      "char": "立",
+      "script": "kanji",
+      "meaning": "ficar de pé",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "リツ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "た.つ"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{立|た}ちます",
+          "meaning": "levantar-se; ficar de pé",
+          "vocabId": "v-tachimasu"
+        }
+      ],
+      "mnemonic": "Uma pessoa de pé, com os pés firmes no chão."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-demasu",
+      "term": "{出|で}ます",
+      "meaning": "sair (de um lugar)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "demasu",
+      "exampleSentenceIds": [
+        "s-deru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 出る. O lugar de onde se sai leva を: うちを 出ます."
+    },
+    {
+      "id": "v-hairimasu",
+      "term": "{入|はい}ります",
+      "meaning": "entrar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "hairimasu",
+      "exampleSentenceIds": [
+        "s-hairu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 入る. O lugar leva に: へやに 入ります. Banho de ofurô: おふろに 入ります."
+    },
+    {
+      "id": "v-tachimasu",
+      "term": "{立|た}ちます",
+      "meaning": "levantar-se; ficar de pé",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "tachimasu",
+      "exampleSentenceIds": [
+        "s-tatsu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 立つ."
+    },
+    {
+      "id": "v-suwarimasu",
+      "term": "すわります",
+      "meaning": "sentar-se",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "suwarimasu",
+      "exampleSentenceIds": [
+        "s-suwaru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): すわる. いすに すわります."
+    },
+    {
+      "id": "v-dekakemasu",
+      "term": "{出|で}かけます",
+      "meaning": "sair (para passear, fazer algo)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "dekakemasu",
+      "exampleSentenceIds": [
+        "s-dekakeru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 出かける."
+    },
+    {
+      "id": "v-itsumo",
+      "term": "いつも",
+      "meaning": "sempre",
+      "pos": "advérbio",
+      "transliteration": "itsumo",
+      "exampleSentenceIds": [
+        "s-f1"
+      ]
+    },
+    {
+      "id": "v-yoku",
+      "term": "よく",
+      "meaning": "com frequência; muito",
+      "pos": "advérbio",
+      "transliteration": "yoku",
+      "exampleSentenceIds": [
+        "s-f2"
+      ]
+    },
+    {
+      "id": "v-tokidoki",
+      "term": "ときどき",
+      "meaning": "às vezes",
+      "pos": "advérbio",
+      "transliteration": "tokidoki",
+      "exampleSentenceIds": [
+        "s-f3"
+      ]
+    },
+    {
+      "id": "v-amari",
+      "term": "あまり",
+      "meaning": "(+ negativa) não muito",
+      "pos": "advérbio",
+      "transliteration": "amari",
+      "exampleSentenceIds": [
+        "s-f4"
+      ],
+      "note": "Sempre com a forma negativa: あまり 飲みません."
+    },
+    {
+      "id": "v-zenzen",
+      "term": "ぜんぜん",
+      "meaning": "(+ negativa) nada; nunca",
+      "pos": "advérbio",
+      "transliteration": "zenzen",
+      "exampleSentenceIds": [
+        "s-f5"
+      ],
+      "note": "Sempre com a forma negativa: ぜんぜん 飲みません."
+    },
+    {
+      "id": "v-ofuro",
+      "term": "おふろ",
+      "meaning": "banho de ofurô; banheira",
+      "pos": "substantivo",
+      "transliteration": "ofuro",
+      "exampleSentenceIds": [
+        "s-hairu"
+      ]
+    },
+    {
+      "id": "v-ga",
+      "term": "〜が、〜",
+      "meaning": "…, mas …",
+      "pos": "conjunção",
+      "transliteration": "~ga, ~",
+      "exampleSentenceIds": [
+        "s-ga"
+      ],
+      "note": "Liga duas frases com ideias contrastantes."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-hindo",
+      "title": "Frequência: de いつも a ぜんぜん",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Advérbio",
+            "Frequência",
+            "Forma do verbo"
+          ],
+          "rows": [
+            [
+              "いつも",
+              "sempre (100%)",
+              "afirmativa"
+            ],
+            [
+              "よく",
+              "com frequência",
+              "afirmativa"
+            ],
+            [
+              "ときどき",
+              "às vezes",
+              "afirmativa"
+            ],
+            [
+              "あまり",
+              "não muito",
+              "**negativa**"
+            ],
+            [
+              "ぜんぜん",
+              "nunca / nada",
+              "**negativa**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "あまり e ぜんぜん **exigem** a negativa: あまり 飲みません (e nunca あまり 飲みます)."
+        },
+        {
+          "type": "text",
+          "md": "O advérbio costuma vir **antes do verbo** ou no começo da frase."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-hindo",
+          "title": "Com que frequência você toma café?",
+          "dimensions": [
+            {
+              "key": "freq",
+              "label": "Frequência",
+              "values": [
+                {
+                  "key": "itsumo",
+                  "label": "Sempre"
+                },
+                {
+                  "key": "yoku",
+                  "label": "Com frequência"
+                },
+                {
+                  "key": "tokidoki",
+                  "label": "Às vezes"
+                },
+                {
+                  "key": "amari",
+                  "label": "Não muito"
+                },
+                {
+                  "key": "zenzen",
+                  "label": "Nunca"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "freq": "itsumo"
+              },
+              "sentenceId": "s-f1"
+            },
+            {
+              "coords": {
+                "freq": "yoku"
+              },
+              "sentenceId": "s-f2"
+            },
+            {
+              "coords": {
+                "freq": "tokidoki"
+              },
+              "sentenceId": "s-f3"
+            },
+            {
+              "coords": {
+                "freq": "amari"
+              },
+              "sentenceId": "s-f4"
+            },
+            {
+              "coords": {
+                "freq": "zenzen"
+              },
+              "sentenceId": "s-f5"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-ga-mas",
+      "title": "が: \"mas\" entre frases",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Frase 1 + が、 + frase 2** = \"…, mas …\". É comum trocar を por は nas duas partes, para marcar o contraste."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ga"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ga2"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    },
+    {
+      "id": "g-deru-hairu",
+      "title": "を 出ます × に 入ります",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo",
+            "Partícula do lugar",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "{出|で}ます (sair)",
+              "を (de onde)",
+              "うちを {出|で}ます。"
+            ],
+            [
+              "{入|はい}ります (entrar)",
+              "に (onde)",
+              "へやに {入|はい}ります。"
+            ],
+            [
+              "すわります (sentar)",
+              "に (onde)",
+              "いすに すわります。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "No Japão, banho de ofurô (おふろに 入ります) é um hábito noturno para relaxar: o corpo é lavado antes, fora da banheira."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-deru"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hairu"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-deru",
+      "target": "まいあさ {八時|はちじ}に うちを {出|で}ます。",
+      "translation": "Saio de casa às oito toda manhã.",
+      "transliteration": "Maiasa hachiji ni uchi o demasu."
+    },
+    {
+      "id": "s-hairu",
+      "target": "まいばん おふろに {入|はい}ります。",
+      "translation": "Tomo banho de ofurô toda noite.",
+      "transliteration": "Maiban ofuro ni hairimasu."
+    },
+    {
+      "id": "s-hairu2",
+      "target": "きょうしつに {入|はい}ります。",
+      "translation": "Entro na sala de aula.",
+      "transliteration": "Kyōshitsu ni hairimasu."
+    },
+    {
+      "id": "s-tatsu",
+      "target": "ペドロさんは {立|た}ちました。",
+      "translation": "O Pedro se levantou.",
+      "transliteration": "Pedoro-san wa tachimashita."
+    },
+    {
+      "id": "s-suwaru",
+      "target": "アナさんは いすに すわりました。",
+      "translation": "A Ana se sentou na cadeira.",
+      "transliteration": "Ana-san wa isu ni suwarimashita."
+    },
+    {
+      "id": "s-dekakeru",
+      "target": "{日|にち}よう{日|び}は よく {出|で}かけます。",
+      "translation": "No domingo, saio com frequência.",
+      "transliteration": "Nichiyōbi wa yoku dekakemasu."
+    },
+    {
+      "id": "s-f1",
+      "target": "いつも コーヒーを {飲|の}みます。",
+      "translation": "Sempre tomo café.",
+      "transliteration": "Itsumo kōhī o nomimasu."
+    },
+    {
+      "id": "s-f2",
+      "target": "よく コーヒーを {飲|の}みます。",
+      "translation": "Tomo café com frequência.",
+      "transliteration": "Yoku kōhī o nomimasu."
+    },
+    {
+      "id": "s-f3",
+      "target": "ときどき コーヒーを {飲|の}みます。",
+      "translation": "Às vezes tomo café.",
+      "transliteration": "Tokidoki kōhī o nomimasu."
+    },
+    {
+      "id": "s-f4",
+      "target": "あまり コーヒーを {飲|の}みません。",
+      "translation": "Não tomo muito café.",
+      "transliteration": "Amari kōhī o nomimasen."
+    },
+    {
+      "id": "s-f5",
+      "target": "ぜんぜん コーヒーを {飲|の}みません。",
+      "translation": "Não tomo café nunca.",
+      "transliteration": "Zenzen kōhī o nomimasen."
+    },
+    {
+      "id": "s-ga",
+      "target": "{日本語|にほんご}は {話|はな}しますが、かんじは {読|よ}みません。",
+      "translation": "Falo japonês, mas não leio kanji.",
+      "transliteration": "Nihongo wa hanashimasu ga, kanji wa yomimasen."
+    },
+    {
+      "id": "s-ga2",
+      "target": "にくは {食|た}べますが、さかなは {食|た}べません。",
+      "translation": "Como carne, mas não como peixe.",
+      "transliteration": "Niku wa tabemasu ga, sakana wa tabemasen."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-ofuro",
+      "title": "Ofurô todo dia?",
+      "estimatedMinutes": 4,
+      "context": "Depois da aula, o Yamakawa pergunta à Ana sobre os hábitos dela no Japão.",
+      "speakers": [
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "of-1",
+          "speaker": "yamakawa",
+          "target": "アナさんは まいばん おふろに {入|はい}りますか。",
+          "translation": "Ana, você toma ofurô toda noite?",
+          "transliteration": "Ana-san wa maiban ofuro ni hairimasu ka."
+        },
+        {
+          "id": "of-2",
+          "speaker": "ana",
+          "target": "いいえ、あまり {入|はい}りません。いつも シャワーです。",
+          "translation": "Não, não muito. Sempre tomo chuveiro.",
+          "transliteration": "Iie, amari hairimasen. Itsumo shawā desu."
+        },
+        {
+          "id": "of-3",
+          "speaker": "yamakawa",
+          "target": "そうですか。{日本人|にほんじん}は よく おふろに {入|はい}りますよ。",
+          "translation": "Ah, é? Os japoneses tomam ofurô com frequência, viu?",
+          "transliteration": "Sō desu ka. Nihonjin wa yoku ofuro ni hairimasu yo."
+        },
+        {
+          "id": "of-4",
+          "speaker": "ana",
+          "target": "{山川|やまかわ}さんは？",
+          "translation": "E você?",
+          "transliteration": "Yamakawa-san wa?"
+        },
+        {
+          "id": "of-5",
+          "speaker": "yamakawa",
+          "target": "わたしは {毎日|まいにち} {入|はい}ります。おんせんにも ときどき {行|い}きます。",
+          "translation": "Eu tomo todo dia. Também vou às termas de vez em quando.",
+          "transliteration": "Watashi wa mainichi hairimasu. Onsen ni mo tokidoki ikimasu.",
+          "note": "おんせん = fonte termal. おんせんにも = às termas **também**."
+        },
+        {
+          "id": "of-6",
+          "speaker": "ana",
+          "target": "おんせんですか。わたしは ぜんぜん {行|い}きませんが、きょうみが あります。",
+          "translation": "Termas? Eu nunca fui, mas tenho interesse.",
+          "transliteration": "Onsen desu ka. Watashi wa zenzen ikimasen ga, kyōmi ga arimasu.",
+          "note": "きょうみが あります = tenho interesse. あります você vê no Tópico 6."
+        },
+        {
+          "id": "of-7",
+          "speaker": "yamakawa",
+          "target": "じゃあ、こんど いっしょに {行|い}きませんか。",
+          "translation": "Então, que tal irmos juntos da próxima vez?",
+          "transliteration": "Jā, kondo issho ni ikimasen ka."
+        },
+        {
+          "id": "of-8",
+          "speaker": "ana",
+          "target": "ええ、ぜひ！",
+          "translation": "Sim, com certeza!",
+          "transliteration": "Ē, zehi!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não tomo muito café.\"",
+      "explanation": "あまり sempre pede a **negativa**.",
+      "type": "fill_blank",
+      "text": "あまり コーヒーを {飲|の}み[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ません"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ません",
+        "ます",
+        "ました"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "type": "multiple_choice",
+      "question": "Às vezes vejo filmes.",
+      "options": [
+        "ときどき えいがを {見|み}ます。",
+        "ときどき えいがを {見|み}ません。",
+        "ぜんぜん えいがを {見|み}ます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Como carne, mas não como peixe.\"",
+      "type": "fill_blank",
+      "text": "にくは {食|た}べます[[1]]、さかなは {食|た}べません。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "が"
+          ]
+        }
+      ],
+      "wordBank": [
+        "が",
+        "と",
+        "も"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Saio de casa às oito.\"",
+      "type": "fill_blank",
+      "text": "{八時|はちじ}に うち[[1]] {出|で}ます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "を"
+          ]
+        }
+      ],
+      "wordBank": [
+        "を",
+        "に",
+        "で"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete: \"Entro na sala.\"",
+      "type": "fill_blank",
+      "text": "へや[[1]] {入|はい}ります。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "に"
+          ]
+        }
+      ],
+      "wordBank": [
+        "に",
+        "を",
+        "で"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "入ります",
+      "options": [
+        "はいります",
+        "いります",
+        "にゅうります"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "たちます (levantar-se)",
+      "options": [
+        "立",
+        "出",
+        "入"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ぜんぜん",
+      "options": [
+        "(+ negativa) nunca; nada",
+        "sempre",
+        "às vezes"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "of-2",
+      "mode": "choose_text",
+      "question": "アナさんは よく おふろに {入|はい}りますか。",
+      "options": [
+        "あまり {入|はい}りません",
+        "{毎日|まいにち} {入|はい}ります",
+        "ときどき {入|はい}ります"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça o Yamakawa e responda.",
+      "type": "listening",
+      "sentenceId": "of-5",
+      "mode": "choose_text",
+      "question": "{山川|やまかわ}さんは おふろに いつ {入|はい}りますか。",
+      "options": [
+        "{毎日|まいにち}",
+        "ときどき",
+        "あまり"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-f5",
+      "mode": "choose_text",
+      "options": [
+        "ぜんぜん コーヒーを {飲|の}みません。",
+        "よく コーヒーを {飲|の}みます。",
+        "あまり コーヒーを {飲|の}みません。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Falo japonês, mas não leio kanji.\"",
+      "type": "ordering",
+      "tokens": [
+        "{日本語|にほんご}は",
+        "{話|はな}しますが、",
+        "かんじは",
+        "{読|よ}みません"
+      ],
+      "distractors": [
+        "と"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-tatsu",
+      "mode": "dictation",
+      "accept": [
+        "ペドロさんは たちました。",
+        "ペドロさんは立ちました。"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,1590 @@
+{
+  "$schema": "../../../_schema/exam.schema.json",
+  "schemaVersion": 3,
+  "id": "jlpt-n5-1",
+  "kind": "mock",
+  "proficiencyLevel": "N5",
+  "title": "Simulado JLPT N5 #1",
+  "instructions": "Simulado no **formato oficial do JLPT N5** (desde dezembro de 2020): 67 questões em 90 minutos, em 3 partes com cronômetro próprio.\n\n- **Pontuação como no JLPT:** 言語知識（文字・語彙・文法）・読解 vale 0–120 (mínimo **38**) e 聴解 vale 0–60 (mínimo **19**). Aprovação: **80 de 180** e os dois mínimos.\n- Na escuta, **cada áudio toca uma vez só**, como na prova real. Leia a pergunta antes de dar o play.\n- Nas もんだい3 e 4 da escuta, as alternativas são faladas no áudio: responda 1, 2 ou 3.\n- Você pode pausar (a questão fica oculta e o tempo para). A correção e a revisão comentada aparecem no fim.",
+  "timeLimitSec": 5400,
+  "passPercent": 44.44,
+  "scoring": {
+    "scaleMax": 180,
+    "passScore": 80
+  },
+  "sections": [
+    {
+      "id": "moji-goi",
+      "title": "言語知識（文字・語彙）",
+      "timeLimitSec": 1200,
+      "weight": 1,
+      "exerciseIds": [
+        "m1-1",
+        "m1-2",
+        "m1-3",
+        "m1-4",
+        "m1-5",
+        "m1-6",
+        "m1-7",
+        "m2-1",
+        "m2-2",
+        "m2-3",
+        "m2-4",
+        "m2-5",
+        "m3-1",
+        "m3-2",
+        "m3-3",
+        "m3-4",
+        "m3-5",
+        "m3-6",
+        "m4-1",
+        "m4-2",
+        "m4-3"
+      ],
+      "shuffle": false,
+      "maxScore": 60
+    },
+    {
+      "id": "bunpou-dokkai",
+      "title": "言語知識（文法）・読解",
+      "timeLimitSec": 2400,
+      "weight": 1,
+      "exerciseIds": [
+        "b1-1",
+        "b1-2",
+        "b1-3",
+        "b1-4",
+        "b1-5",
+        "b1-6",
+        "b1-7",
+        "b1-8",
+        "b1-9",
+        "b2-1",
+        "b2-2",
+        "b2-3",
+        "b2-4",
+        "b3-1",
+        "b3-2",
+        "b3-3",
+        "b3-4",
+        "b4-1",
+        "b4-2",
+        "b5-1",
+        "b5-2",
+        "b6-1"
+      ],
+      "shuffle": false,
+      "maxScore": 60
+    },
+    {
+      "id": "choukai",
+      "title": "聴解",
+      "skill": "listening",
+      "timeLimitSec": 1800,
+      "weight": 1,
+      "exerciseIds": [
+        "c1-1",
+        "c1-2",
+        "c1-3",
+        "c1-4",
+        "c1-5",
+        "c1-6",
+        "c1-7",
+        "c2-1",
+        "c2-2",
+        "c2-3",
+        "c2-4",
+        "c2-5",
+        "c2-6",
+        "resp-c3-1",
+        "resp-c3-2",
+        "resp-c3-3",
+        "resp-c3-4",
+        "resp-c3-5",
+        "resp-c4-1",
+        "resp-c4-2",
+        "resp-c4-3",
+        "resp-c4-4",
+        "resp-c4-5",
+        "resp-c4-6"
+      ],
+      "shuffle": false,
+      "maxScore": 60
+    }
+  ],
+  "scoreGroups": [
+    {
+      "id": "gengo-dokkai",
+      "title": "言語知識（文字・語彙・文法）・読解",
+      "sectionIds": [
+        "moji-goi",
+        "bunpou-dokkai"
+      ],
+      "minScore": 38
+    },
+    {
+      "id": "choukai",
+      "title": "聴解",
+      "sectionIds": [
+        "choukai"
+      ],
+      "minScore": 19
+    }
+  ],
+  "sentences": [
+    {
+      "id": "au-c1-1",
+      "target": "{女|おんな}：コンビニへ {行|い}きますか。じゃあ、パンを {買|か}って きて ください。\n{男|おとこ}：ぎゅうにゅうも {買|か}いますか。\n{女|おんな}：ぎゅうにゅうは まだ ありますから、いいです。ジュースを おねがいします。\n{男|おとこ}：パンと ジュースですね。",
+      "translation": "Mulher: Você vai à loja de conveniência? Então traga pão. / Homem: Compro leite também? / Mulher: Leite ainda tem, não precisa. Suco, por favor. / Homem: Pão e suco, então.",
+      "audio": {
+        "ttsText": "コンビニの 前で、女の人と 男の人が 話しています。　男の人は 何を 買いますか。　コンビニへ 行きますか。じゃあ、パンを 買って きて ください。　ぎゅうにゅうも 買いますか。　ぎゅうにゅうは まだ ありますから、いいです。ジュースを おねがいします。　パンと ジュースですね。　男の人は 何を 買いますか。"
+      }
+    },
+    {
+      "id": "au-c1-2",
+      "target": "{男|おとこ}：あしたの えいがは {二時|にじ}からですね。{一時半|いちじはん}に {駅|えき}で {会|あ}いましょうか。\n{女|おんな}：{駅|えき}から えいがかんまで {三十分|さんじゅっぷん} かかりますよ。{一時|いちじ}に しましょう。\n{男|おとこ}：{分|わ}かりました。",
+      "translation": "Homem: O filme de amanhã é às duas, né? Vamos nos encontrar na estação à uma e meia? / Mulher: Da estação até o cinema leva trinta minutos. Vamos marcar à uma. / Homem: Entendido.",
+      "audio": {
+        "ttsText": "女の人と 男の人が 話しています。　二人は 何時に 駅で 会いますか。　あしたの えいがは 二時からですね。一時半に 駅で 会いましょうか。　駅から えいがかんまで 三十分 かかりますよ。一時に しましょう。　分かりました。　二人は 何時に 駅で 会いますか。"
+      }
+    },
+    {
+      "id": "au-c1-3",
+      "target": "{女|おんな}：すみません、さくらびょういんへ {行|い}きたいです。{何|なん}ばんの バスですか。\n{男|おとこ}：{三|さん}ばんです。あ、でも {三|さん}ばんは {今|いま} ありません。{五|ご}ばんに のって、みどりこうえんで おりて ください。\n{女|おんな}：{五|ご}ばんですね。ありがとうございます。",
+      "translation": "Mulher: Com licença, quero ir ao Hospital Sakura. Qual é o ônibus? / Homem: É o 3. Ah, mas agora não tem o 3. Pegue o 5 e desça no Parque Midori. / Mulher: O 5, então. Obrigada.",
+      "audio": {
+        "ttsText": "バスていで、女の人と 男の人が 話しています。　女の人は 何ばんの バスに のりますか。　すみません、さくらびょういんへ 行きたいです。何ばんの バスですか。　三ばんです。あ、でも 三ばんは 今 ありません。五ばんに のって、みどりこうえんで おりて ください。　五ばんですね。ありがとうございます。　女の人は 何ばんの バスに のりますか。"
+      }
+    },
+    {
+      "id": "au-c1-4",
+      "target": "{女|おんな}：あしたの ピクニック、{何|なに}を もって {行|い}きますか。\n{男|おとこ}：おべんとうと {飲|の}みものを もって {行|い}きます。\n{女|おんな}：かさは？\n{男|おとこ}：あしたは はれですから、いりません。",
+      "translation": "Mulher: O que você vai levar ao piquenique de amanhã? / Homem: Vou levar marmita e bebida. / Mulher: E guarda-chuva? / Homem: Amanhã vai fazer sol, não precisa.",
+      "audio": {
+        "ttsText": "女の人と 男の人が 話しています。　男の人は 何を もって 行きますか。　あしたの ピクニック、何を もって 行きますか。　おべんとうと 飲みものを もって 行きます。　かさは？　あしたは はれですから、いりません。　男の人は 何を もって 行きますか。"
+      }
+    },
+    {
+      "id": "au-c1-5",
+      "target": "{先生|せんせい}：{今日|きょう}は {二十五|にじゅうご}ページから はじめます。{二十四|にじゅうよん}ページは しゅくだいですから、うちで して ください。",
+      "translation": "Professor: Hoje começamos pela página vinte e cinco. A página vinte e quatro é lição de casa: façam em casa.",
+      "audio": {
+        "ttsText": "学校で、先生が 話しています。　学生は 今日 学校で 何ページから しますか。　今日は 二十五ページから はじめます。二十四ページは しゅくだいですから、うちで して ください。　学生は 今日 学校で 何ページから しますか。"
+      }
+    },
+    {
+      "id": "au-c1-6",
+      "target": "{男|おとこ}：その {本|ほん}は つくえの {上|うえ}に おいて ください。あ、つくえの {上|うえ}は ちょっと…。ほんだなに おねがいします。\n{女|おんな}：ほんだなの {上|うえ}ですか。\n{男|おとこ}：いいえ、{中|なか}です。",
+      "translation": "Homem: Ponha esse livro em cima da mesa. Ah, em cima da mesa não dá… Na estante, por favor. / Mulher: Em cima da estante? / Homem: Não, dentro.",
+      "audio": {
+        "ttsText": "うちで、女の人と 男の人が 話しています。　女の人は 本を どこに おきますか。　その 本は つくえの 上に おいて ください。あ、つくえの 上は ちょっと…。ほんだなに おねがいします。　ほんだなの 上ですか。　いいえ、中です。　女の人は 本を どこに おきますか。"
+      }
+    },
+    {
+      "id": "au-c1-7",
+      "target": "{男|おとこ}：アナさん、これから かいぎですから、この しりょうを コピーして ください。\n{女|おんな}：はい。{何|なん}まいですか。\n{男|おとこ}：{十|じゅう}まいです。あ、その {前|まえ}に、かいぎしつの まどを あけて ください。\n{女|おんな}：{分|わ}かりました。じゃあ、まどを あけます。",
+      "translation": "Homem: Ana, agora tem reunião, então tire cópia deste material. / Mulher: Certo. Quantas folhas? / Homem: Dez. Ah, antes disso, abra as janelas da sala de reunião. / Mulher: Entendido. Então vou abrir as janelas.",
+      "audio": {
+        "ttsText": "会社で、女の人と 男の人が 話しています。　女の人は はじめに 何を しますか。　アナさん、これから かいぎですから、この しりょうを コピーして ください。　はい。何まいですか。　十まいです。あ、その 前に、かいぎしつの まどを あけて ください。　分かりました。じゃあ、まどを あけます。　女の人は はじめに 何を しますか。"
+      }
+    },
+    {
+      "id": "au-c2-1",
+      "target": "{男|おとこ}：おそかったですね。\n{女|おんな}：すみません。{電車|でんしゃ}は おくれませんでしたが、{駅|えき}で さいふを さがしましたから。",
+      "translation": "Homem: Você demorou, hein. / Mulher: Desculpe. O trem não atrasou, mas é que procurei minha carteira na estação.",
+      "audio": {
+        "ttsText": "女の人と 男の人が 話しています。　女の人は どうして おそく なりましたか。　おそかったですね。　すみません。電車は おくれませんでしたが、駅で さいふを さがしましたから。　女の人は どうして おそく なりましたか。"
+      }
+    },
+    {
+      "id": "au-c2-2",
+      "target": "{女|おんな}：きのうは {何|なに}を しましたか。\n{男|おとこ}：テニスを する よていでしたが、{雨|あめ}でしたから、うちで ゲームを しました。",
+      "translation": "Mulher: O que você fez ontem? / Homem: Eu ia jogar tênis, mas choveu, então joguei videogame em casa.",
+      "audio": {
+        "ttsText": "女の人と 男の人が 話しています。　男の人は きのう 何を しましたか。　きのうは 何を しましたか。　テニスを する よていでしたが、雨でしたから、うちで ゲームを しました。　男の人は きのう 何を しましたか。"
+      }
+    },
+    {
+      "id": "au-c2-3",
+      "target": "{男|おとこ}：アナさんの かばんは どれですか。\n{女|おんな}：あの {小|ちい}さい かばんです。\n{男|おとこ}：ポケットが ありますか。\n{女|おんな}：いいえ、ポケットは ありません。",
+      "translation": "Homem: Qual é a sua bolsa, Ana? / Mulher: Aquela pequena. / Homem: Tem bolso? / Mulher: Não, não tem bolso.",
+      "audio": {
+        "ttsText": "女の人と 男の人が 話しています。　アナさんの かばんは どれですか。　アナさんの かばんは どれですか。　あの 小さい かばんです。　ポケットが ありますか。　いいえ、ポケットは ありません。　アナさんの かばんは どれですか。"
+      }
+    },
+    {
+      "id": "au-c2-4",
+      "target": "{男|おとこ}：アナさんの たんじょうびは いつですか。\n{女|おんな}：{七月|しちがつ}{八日|ようか}です。\n{男|おとこ}：あ、{来週|らいしゅう}の {土|ど}よう{日|び}ですね。",
+      "translation": "Homem: Quando é o seu aniversário, Ana? / Mulher: Dia 8 de julho. / Homem: Ah, é sábado da semana que vem.",
+      "audio": {
+        "ttsText": "女の人と 男の人が 話しています。　アナさんの たんじょうびは いつですか。　アナさんの たんじょうびは いつですか。　七月八日です。　あ、来週の 土よう日ですね。　アナさんの たんじょうびは いつですか。"
+      }
+    },
+    {
+      "id": "au-c2-5",
+      "target": "{女|おんな}：{今日|きょう}は {車|くるま}で {来|き}ましたか。\n{男|おとこ}：いいえ、{車|くるま}は {父|ちち}が つかっていますから、じてんしゃで {来|き}ました。",
+      "translation": "Mulher: Hoje você veio de carro? / Homem: Não, meu pai está usando o carro, então vim de bicicleta.",
+      "audio": {
+        "ttsText": "女の人と 男の人が 話しています。　男の人は 何で 来ましたか。　今日は 車で 来ましたか。　いいえ、車は 父が つかっていますから、じてんしゃで 来ました。　男の人は 何で 来ましたか。"
+      }
+    },
+    {
+      "id": "au-c2-6",
+      "target": "{店|みせ}の{人|ひと}：{今日|きょう}は {安|やす}いですよ。この Tシャツは {一|いち}まい {千円|せんえん}です。\n{女|おんな}：じゃあ、{二|に}まい ください。\n{店|みせ}の{人|ひと}：ありがとうございます。{二千円|にせんえん}です。",
+      "translation": "Atendente: Hoje está barato. Esta camiseta custa mil ienes cada. / Mulher: Então, duas, por favor. / Atendente: Obrigado. São dois mil ienes.",
+      "audio": {
+        "ttsText": "店で、女の人と 店の人が 話しています。　女の人は ぜんぶで いくら はらいますか。　今日は 安いですよ。この Tシャツは 一まい 千円です。　じゃあ、二まい ください。　ありがとうございます。二千円です。　女の人は ぜんぶで いくら はらいますか。"
+      }
+    },
+    {
+      "id": "au-c3-1",
+      "target": "{友|とも}だちの うちに {入|はい}ります。{何|なん}と {言|い}いますか。\n１　おじゃまします。\n２　いってきます。\n３　ただいま。",
+      "translation": "Você vai entrar na casa de um amigo. O que diz? 1 Com licença (おじゃまします). 2 Estou saindo. 3 Cheguei.",
+      "audio": {
+        "ttsText": "友だちの うちに 入ります。何と 言いますか。　１　おじゃまします。　２　いってきます。　３　ただいま。"
+      }
+    },
+    {
+      "id": "au-c3-2",
+      "target": "ごはんを {食|た}べます。{何|なん}と {言|い}いますか。\n１　ごちそうさまでした。\n２　いただきます。\n３　おやすみなさい。",
+      "translation": "Você vai comer. O que diz? 1 Obrigado pela refeição (depois). 2 Itadakimasu. 3 Boa noite.",
+      "audio": {
+        "ttsText": "ごはんを 食べます。何と 言いますか。　１　ごちそうさまでした。　２　いただきます。　３　おやすみなさい。"
+      }
+    },
+    {
+      "id": "au-c3-3",
+      "target": "{友|とも}だちの ペンを つかいたいです。{何|なん}と {言|い}いますか。\n１　ペンを かして ください。\n２　ペンを かりて ください。\n３　ペンを つかいましょう。",
+      "translation": "Você quer usar a caneta do colega. O que diz? 1 Me empresta a caneta? 2 Pegue a caneta emprestada. 3 Vamos usar a caneta.",
+      "audio": {
+        "ttsText": "友だちの ペンを つかいたいです。何と 言いますか。　１　ペンを かして ください。　２　ペンを かりて ください。　３　ペンを つかいましょう。"
+      }
+    },
+    {
+      "id": "au-c3-4",
+      "target": "{先|さき}に かえります。{何|なん}と {言|い}いますか。\n１　おかえりなさい。\n２　いってらっしゃい。\n３　おさきに しつれいします。",
+      "translation": "Você vai embora antes dos colegas. O que diz? 1 Bem-vindo de volta. 2 Vá e volte. 3 Com licença, vou indo na frente.",
+      "audio": {
+        "ttsText": "先に かえります。何と 言いますか。　１　おかえりなさい。　２　いってらっしゃい。　３　おさきに しつれいします。"
+      }
+    },
+    {
+      "id": "au-c3-5",
+      "target": "{店|みせ}で かばんを {見|み}たいです。{何|なん}と {言|い}いますか。\n１　その かばんを {見|み}せて ください。\n２　その かばんを {見|み}て ください。\n３　その かばんは {見|み}ますか。",
+      "translation": "Na loja, você quer ver uma bolsa. O que diz? 1 Me mostre essa bolsa. 2 Olhe essa bolsa. 3 Você vai olhar essa bolsa?",
+      "audio": {
+        "ttsText": "店で かばんを 見たいです。何と 言いますか。　１　その かばんを 見せて ください。　２　その かばんを 見て ください。　３　その かばんは 見ますか。"
+      }
+    },
+    {
+      "id": "au-c4-1",
+      "target": "おなまえは？\n１　ブラジルです。\n２　アナです。\n３　{学生|がくせい}です。",
+      "translation": "Qual é o seu nome? 1 Sou do Brasil. 2 Ana. 3 Sou estudante.",
+      "audio": {
+        "ttsText": "おなまえは？　１　ブラジルです。　２　アナです。　３　学生です。"
+      }
+    },
+    {
+      "id": "au-c4-2",
+      "target": "しゅくだいは もう おわりましたか。\n１　いいえ、まだです。\n２　いいえ、もうです。\n３　はい、まだです。",
+      "translation": "Já terminou a lição? 1 Não, ainda não. 2 (errado) 3 (errado)",
+      "audio": {
+        "ttsText": "しゅくだいは もう おわりましたか。　１　いいえ、まだです。　２　いいえ、もうです。　３　はい、まだです。"
+      }
+    },
+    {
+      "id": "au-c4-3",
+      "target": "ここに すわっても いいですか。\n１　いいえ、すわりません。\n２　はい、すわります。\n３　はい、どうぞ。",
+      "translation": "Posso sentar aqui? 1 Não, não sento. 2 Sim, eu sento. 3 Sim, à vontade.",
+      "audio": {
+        "ttsText": "ここに すわっても いいですか。　１　いいえ、すわりません。　２　はい、すわります。　３　はい、どうぞ。"
+      }
+    },
+    {
+      "id": "au-c4-4",
+      "target": "コーヒーと こうちゃと どちらが いいですか。\n１　こうちゃを おねがいします。\n２　はい、どちらも。\n３　コーヒーが {飲|の}みたかったです。",
+      "translation": "Café ou chá? 1 Chá, por favor. 2 (sem sentido) 3 Eu queria tomar café (passado).",
+      "audio": {
+        "ttsText": "コーヒーと こうちゃと どちらが いいですか。　１　こうちゃを おねがいします。　２　はい、どちらも。　３　コーヒーが 飲みたかったです。"
+      }
+    },
+    {
+      "id": "au-c4-5",
+      "target": "きのうの パーティーは どうでしたか。\n１　あしたです。\n２　とても たのしかったです。\n３　たのしいです。",
+      "translation": "Como foi a festa de ontem? 1 É amanhã. 2 Foi muito divertida. 3 É divertida (tempo errado).",
+      "audio": {
+        "ttsText": "きのうの パーティーは どうでしたか。　１　あしたです。　２　とても たのしかったです。　３　たのしいです。"
+      }
+    },
+    {
+      "id": "au-c4-6",
+      "target": "すみません、トイレは どこですか。\n１　トイレです。\n２　はい、そうです。\n３　あちらです。",
+      "translation": "Com licença, onde é o banheiro? 1 É o banheiro. 2 Sim, é isso. 3 É ali.",
+      "audio": {
+        "ttsText": "すみません、トイレは どこですか。　１　トイレです。　２　はい、そうです。　３　あちらです。"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "m1-1",
+      "skill": "phonetic",
+      "prompt": "もんだい1 (漢字読み) — Como se lê a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "{毎日|まいにち} ［七時］に おきます。",
+      "options": [
+        "ななじ",
+        "ひちじ",
+        "しちじ",
+        "しちじい"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m1-2",
+      "skill": "phonetic",
+      "prompt": "もんだい1 (漢字読み) — Como se lê a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "この ［白い］ かばんは いくらですか。",
+      "options": [
+        "しろい",
+        "しるい",
+        "しらい",
+        "しおい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m1-3",
+      "skill": "phonetic",
+      "prompt": "もんだい1 (漢字読み) — Como se lê a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "［先週］ {友|とも}だちと えいがを {見|み}ました。",
+      "options": [
+        "せんしゅ",
+        "せいしゅう",
+        "せんしゅう",
+        "せんじゅう"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m1-4",
+      "skill": "phonetic",
+      "prompt": "もんだい1 (漢字読み) — Como se lê a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "ぎんこうは あの {店|みせ}の ［右］に あります。",
+      "options": [
+        "ひだり",
+        "みぎ",
+        "みき",
+        "うえ"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m1-5",
+      "skill": "phonetic",
+      "prompt": "もんだい1 (漢字読み) — Como se lê a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "［電車］で {会社|かいしゃ}へ {行|い}きます。",
+      "options": [
+        "てんしゃ",
+        "でんじゃ",
+        "でしゃ",
+        "でんしゃ"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m1-6",
+      "skill": "phonetic",
+      "prompt": "もんだい1 (漢字読み) — Como se lê a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "この {本|ほん}は ［六百円］です。",
+      "options": [
+        "ろくひゃくえん",
+        "ろっぴゃくえん",
+        "ろっひゃくえん",
+        "ろくぴゃくえん"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m1-7",
+      "skill": "phonetic",
+      "prompt": "もんだい1 (漢字読み) — Como se lê a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "［休み］の {日|ひ}に としょかんへ {行|い}きます。",
+      "options": [
+        "やずみ",
+        "きゅうみ",
+        "やすい",
+        "やすみ"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m2-1",
+      "skill": "reading",
+      "prompt": "もんだい2 (表記) — Como se escreve a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "きのう ［やま］に のぼりました。",
+      "options": [
+        "川",
+        "田",
+        "出",
+        "山"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m2-2",
+      "skill": "reading",
+      "prompt": "もんだい2 (表記) — Como se escreve a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "まいばん ［ほん］を {読|よ}みます。",
+      "options": [
+        "木",
+        "本",
+        "休",
+        "大"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m2-3",
+      "skill": "reading",
+      "prompt": "もんだい2 (表記) — Como se escreve a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "よる ［テレビ］を {見|み}ます。",
+      "options": [
+        "テレビー",
+        "テルビ",
+        "デレビ",
+        "テレビ"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m2-4",
+      "skill": "reading",
+      "prompt": "もんだい2 (表記) — Como se escreve a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "［みみ］が いたいです。",
+      "options": [
+        "耳",
+        "目",
+        "口",
+        "手"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m2-5",
+      "skill": "reading",
+      "prompt": "もんだい2 (表記) — Como se escreve a palavra entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "ずいぶん ［ながい］ はしですね。",
+      "options": [
+        "長がい",
+        "高い",
+        "長い",
+        "古い"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m3-1",
+      "skill": "vocabulary",
+      "prompt": "もんだい3 (文脈規定) — Qual palavra completa （　　）?",
+      "type": "multiple_choice",
+      "question": "さむいですから、まどを （　　） ください。",
+      "options": [
+        "しめて",
+        "あけて",
+        "つけて",
+        "けして"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m3-2",
+      "skill": "vocabulary",
+      "prompt": "もんだい3 (文脈規定) — Qual palavra completa （　　）?",
+      "type": "multiple_choice",
+      "question": "わたしは まいあさ コーヒーを （　　） {飲|の}みます。",
+      "options": [
+        "いちまい",
+        "いっぽん",
+        "いっぱい",
+        "いっさつ"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m3-3",
+      "skill": "vocabulary",
+      "prompt": "もんだい3 (文脈規定) — Qual palavra completa （　　）?",
+      "type": "multiple_choice",
+      "question": "きのうは （　　）でしたから、どこへも {行|い}きませんでした。",
+      "options": [
+        "びょうき",
+        "げんき",
+        "{上手|じょうず}",
+        "ゆうめい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m3-4",
+      "skill": "vocabulary",
+      "prompt": "もんだい3 (文脈規定) — Qual palavra completa （　　）?",
+      "type": "multiple_choice",
+      "question": "この （　　）は とても あまいです。",
+      "options": [
+        "ペン",
+        "ノート",
+        "テレビ",
+        "ケーキ"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m3-5",
+      "skill": "vocabulary",
+      "prompt": "もんだい3 (文脈規定) — Qual palavra completa （　　）?",
+      "type": "multiple_choice",
+      "question": "あしたは テストが ありますから、{今|いま}から （　　）します。",
+      "options": [
+        "さんぽ",
+        "べんきょう",
+        "りょこう",
+        "せんたく"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m3-6",
+      "skill": "vocabulary",
+      "prompt": "もんだい3 (文脈規定) — Qual palavra completa （　　）?",
+      "type": "multiple_choice",
+      "question": "（　　）が ふっていますから、かさを もって {行|い}きます。",
+      "options": [
+        "かぜ",
+        "{空|そら}",
+        "はれ",
+        "{雨|あめ}"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m4-1",
+      "skill": "vocabulary",
+      "prompt": "もんだい4 (言い換え類義) — Qual frase tem quase o mesmo sentido da frase entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "［この へやは くらいです。］",
+      "options": [
+        "この へやは あかるいです。",
+        "この へやは あかるくないです。",
+        "この へやは ひろくないです。",
+        "この へやは せまいです。"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m4-2",
+      "skill": "vocabulary",
+      "prompt": "もんだい4 (言い換え類義) — Qual frase tem quase o mesmo sentido da frase entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "［おととい デパートへ {行|い}きました。］",
+      "options": [
+        "きのう デパートへ {行|い}きました。",
+        "{二日|ふつか} {後|あと}に デパートへ {行|い}きます。",
+        "あした デパートへ {行|い}きます。",
+        "{二日|ふつか} {前|まえ}に デパートへ {行|い}きました。"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "m4-3",
+      "skill": "vocabulary",
+      "prompt": "もんだい4 (言い換え類義) — Qual frase tem quase o mesmo sentido da frase entre ［ ］?",
+      "type": "multiple_choice",
+      "question": "［まいばん おふろに {入|はい}ります。］",
+      "options": [
+        "あさは いつも おふろに {入|はい}ります。",
+        "よるは いつも おふろに {入|はい}ります。",
+        "よるは ときどき おふろに {入|はい}ります。",
+        "ひるは いつも おふろに {入|はい}ります。"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-1",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "Meio de transporte: で.",
+      "type": "multiple_choice",
+      "question": "わたしは {毎日|まいにち} バス（　　）{学校|がっこう}へ {行|い}きます。",
+      "options": [
+        "で",
+        "を",
+        "に",
+        "が"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-2",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "Lugar onde algo existe: に あります.",
+      "type": "multiple_choice",
+      "question": "つくえの {上|うえ}（　　）{本|ほん}が あります。",
+      "options": [
+        "で",
+        "を",
+        "に",
+        "へ"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-3",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "type": "multiple_choice",
+      "question": "きのうは さむかったですが、{今日|きょう}は （　　）です。",
+      "options": [
+        "あたたかい",
+        "あたたかく",
+        "あたたかかった",
+        "あたたかくて"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-4",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "の substitui o substantivo: くろいの = o preto.",
+      "type": "multiple_choice",
+      "question": "A「どの くつが いいですか。」B「その くろい （　　）が いいです。」",
+      "options": [
+        "を",
+        "な",
+        "で",
+        "の"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-5",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "〜てから = depois de…",
+      "type": "multiple_choice",
+      "question": "へやを そうじして （　　）、{出|で}かけます。",
+      "options": [
+        "まで",
+        "から",
+        "より",
+        "だけ"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-6",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "〜で + preço: o total por essa quantidade.",
+      "type": "multiple_choice",
+      "question": "この りんごは {三|みっ}つ（　　）{三百円|さんびゃくえん}です。",
+      "options": [
+        "に",
+        "を",
+        "が",
+        "で"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-7",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "Ainda não: まだ〜ていません.",
+      "type": "multiple_choice",
+      "question": "まだ ひるごはんを （　　）。",
+      "options": [
+        "{食|た}べませんでした",
+        "{食|た}べていません",
+        "{食|た}べています",
+        "{食|た}べました"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-8",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "Convite: 〜ませんか.",
+      "type": "multiple_choice",
+      "question": "あした いっしょに こうえんへ （　　）か。",
+      "options": [
+        "{行|い}きません",
+        "{行|い}きませんでした",
+        "{行|い}って",
+        "{行|い}く"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b1-9",
+      "skill": "grammar",
+      "prompt": "もんだい1 (文法) — O que entra em （　　）?",
+      "explanation": "Radical + たい.",
+      "type": "multiple_choice",
+      "question": "わたしは {日本|にほん}へ （　　）たいです。",
+      "options": [
+        "{行|い}く",
+        "{行|い}って",
+        "{行|い}き",
+        "{行|い}った"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b2-1",
+      "skill": "grammar",
+      "prompt": "もんだい2 (文の組み立て) — Ponha as 4 palavras na ordem certa. Qual delas fica no ★?",
+      "explanation": "Frase completa: つくえの {上|うえ}に ［ある］ {本|ほん}は わたしのです。",
+      "type": "multiple_choice",
+      "question": "＿＿ ＿＿ ★ ＿＿ わたしのです。",
+      "options": [
+        "つくえの",
+        "ある",
+        "{上|うえ}に",
+        "{本|ほん}は"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b2-2",
+      "skill": "grammar",
+      "prompt": "もんだい2 (文の組み立て) — Ponha as 4 palavras na ordem certa. Qual delas fica no ★?",
+      "explanation": "Frase completa: これは {山田|やまだ} さん ［の］ あかい かさです。",
+      "type": "multiple_choice",
+      "question": "これは ＿＿ ＿＿ ★ ＿＿ かさです。",
+      "options": [
+        "{山田|やまだ}",
+        "さん",
+        "あかい",
+        "の"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b2-3",
+      "skill": "grammar",
+      "prompt": "もんだい2 (文の組み立て) — Ponha as 4 palavras na ordem certa. Qual delas fica no ★?",
+      "explanation": "Frase completa: これは わたしの {母|はは}が ［つくった］ ケーキ です。",
+      "type": "multiple_choice",
+      "question": "これは ＿＿ ＿＿ ★ ＿＿ です。",
+      "options": [
+        "わたしの",
+        "つくった",
+        "{母|はは}が",
+        "ケーキ"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b2-4",
+      "skill": "grammar",
+      "prompt": "もんだい2 (文の組み立て) — Ponha as 4 palavras na ordem certa. Qual delas fica no ★?",
+      "explanation": "Frase completa: あそこで {新聞|しんぶん}を {読|よ}んで ［いる］ {男|おとこ}の {人|ひと}は だれですか。",
+      "type": "multiple_choice",
+      "question": "あそこで ＿＿ ＿＿ ★ ＿＿ {人|ひと}は だれですか。",
+      "options": [
+        "{新聞|しんぶん}を",
+        "{読|よ}んで",
+        "いる",
+        "{男|おとこ}の"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b3-1",
+      "skill": "grammar",
+      "prompt": "もんだい3 (文章の文法) — Leia o texto. O que entra no espaço indicado?",
+      "type": "multiple_choice",
+      "passage": "わたしは {日|にち}よう{日|び}に よく こうえんへ {行|い}きます。こうえんは うちから あるいて {十分|じゅっぷん}ぐらいです。こうえんには {大|おお}きい いけが あります。わたしは （１） いけの まわりを さんぽします。さんぽの {後|あと}で、ベンチ（２）{本|ほん}を {読|よ}みます。こうえんは しずかで、とても （３） ところです。{先週|せんしゅう}の {日|にち}よう{日|び}は {雨|あめ}でしたから、こうえんへ （４）。うちで テレビを {見|み}ました。\n（ペドロ）",
+      "question": "（１）に {何|なに}を {入|い}れますか。",
+      "options": [
+        "もう",
+        "まだ",
+        "いつも",
+        "ぜんぜん"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b3-2",
+      "skill": "grammar",
+      "prompt": "もんだい3 (文章の文法) — Leia o texto. O que entra no espaço indicado?",
+      "type": "multiple_choice",
+      "passage": "わたしは {日|にち}よう{日|び}に よく こうえんへ {行|い}きます。こうえんは うちから あるいて {十分|じゅっぷん}ぐらいです。こうえんには {大|おお}きい いけが あります。わたしは （１） いけの まわりを さんぽします。さんぽの {後|あと}で、ベンチ（２）{本|ほん}を {読|よ}みます。こうえんは しずかで、とても （３） ところです。{先週|せんしゅう}の {日|にち}よう{日|び}は {雨|あめ}でしたから、こうえんへ （４）。うちで テレビを {見|み}ました。\n（ペドロ）",
+      "question": "（２）に {何|なに}を {入|い}れますか。",
+      "options": [
+        "で",
+        "を",
+        "へ",
+        "が"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b3-3",
+      "skill": "grammar",
+      "prompt": "もんだい3 (文章の文法) — Leia o texto. O que entra no espaço indicado?",
+      "type": "multiple_choice",
+      "passage": "わたしは {日|にち}よう{日|び}に よく こうえんへ {行|い}きます。こうえんは うちから あるいて {十分|じゅっぷん}ぐらいです。こうえんには {大|おお}きい いけが あります。わたしは （１） いけの まわりを さんぽします。さんぽの {後|あと}で、ベンチ（２）{本|ほん}を {読|よ}みます。こうえんは しずかで、とても （３） ところです。{先週|せんしゅう}の {日|にち}よう{日|び}は {雨|あめ}でしたから、こうえんへ （４）。うちで テレビを {見|み}ました。\n（ペドロ）",
+      "question": "（３）に {何|なに}を {入|い}れますか。",
+      "options": [
+        "よく",
+        "よくて",
+        "いい",
+        "よかった"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b3-4",
+      "skill": "grammar",
+      "prompt": "もんだい3 (文章の文法) — Leia o texto. O que entra no espaço indicado?",
+      "type": "multiple_choice",
+      "passage": "わたしは {日|にち}よう{日|び}に よく こうえんへ {行|い}きます。こうえんは うちから あるいて {十分|じゅっぷん}ぐらいです。こうえんには {大|おお}きい いけが あります。わたしは （１） いけの まわりを さんぽします。さんぽの {後|あと}で、ベンチ（２）{本|ほん}を {読|よ}みます。こうえんは しずかで、とても （３） ところです。{先週|せんしゅう}の {日|にち}よう{日|び}は {雨|あめ}でしたから、こうえんへ （４）。うちで テレビを {見|み}ました。\n（ペドロ）",
+      "question": "（４）に {何|なに}を {入|い}れますか。",
+      "options": [
+        "{行|い}きます",
+        "{行|い}きませんでした",
+        "{行|い}きましょう",
+        "{行|い}きたいです"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b4-1",
+      "skill": "reading",
+      "prompt": "もんだい4 (読解・短文) — Leia o texto e responda.",
+      "explanation": "O bilhete pede dois lápis; o dicionário não é necessário (いりません).",
+      "type": "multiple_choice",
+      "passage": "ペドロさんへ\nあしたの テストは {九時|くじ}からです。{八時半|はちじはん}までに きょうしつに {来|き}てください。じしょは いりませんが、えんぴつを {二本|にほん} もって きて ください。\n{山田|やまだ}",
+      "question": "ペドロさんは あした {何|なに}を もって {行|い}きますか。",
+      "options": [
+        "じしょ",
+        "えんぴつと じしょ",
+        "{何|なに}も もって {行|い}きません",
+        "えんぴつ"
+      ],
+      "correct": [
+        3
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b4-2",
+      "skill": "reading",
+      "prompt": "もんだい4 (読解・短文) — Leia o texto e responda.",
+      "type": "multiple_choice",
+      "passage": "アナさん\nこんどの {土|ど}よう{日|び}、いっしょに {山|やま}へ {行|い}きませんか。あさ {七時|しちじ}に {駅|えき}で {会|あ}いましょう。おべんとうは わたしが つくります。アナさんは {飲|の}みものを {買|か}って きて ください。\n{山川|やまかわ}",
+      "question": "アナさんは {土|ど}よう{日|び}に {何|なに}を しますか。",
+      "options": [
+        "おべんとうを つくって、{七時|しちじ}に {駅|えき}へ {行|い}きます。",
+        "{飲|の}みものを {買|か}って、{七時|しちじ}に {駅|えき}へ {行|い}きます。",
+        "{飲|の}みものを {買|か}って、{七時|しちじ}に {山川|やまかわ}さんの うちへ {行|い}きます。",
+        "おべんとうと {飲|の}みものを {買|か}います。"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b5-1",
+      "skill": "reading",
+      "prompt": "もんだい5 (読解・中文) — Leia o texto e responda.",
+      "type": "multiple_choice",
+      "passage": "{日本|にほん}に {来|き}て、もうすぐ {一年|いちねん}です。はじめは {日本語|にほんご}が ぜんぜん {分|わ}かりませんでした。{店|みせ}で {買|か}いものを する ときも、とても こまりました。でも、{毎日|まいにち} {学校|がっこう}で べんきょうしましたから、{今|いま}は {店|みせ}で こまりません。{友|とも}だちも たくさん できました。{休|やす}みの {日|ひ}は、{友|とも}だちと いっしょに りょうりを つくったり、カラオケに {行|い}ったり します。{来年|らいねん}の はるに ブラジルへ かえりますが、また {日本|にほん}へ {来|き}たいです。\n（アナ）",
+      "question": "アナさんは はじめ {何|なに}が たいへんでしたか。",
+      "options": [
+        "{店|みせ}で {買|か}いものを する とき",
+        "{学校|がっこう}で べんきょうする とき",
+        "{友|とも}だちと りょうりを つくる とき",
+        "ブラジルへ かえる とき"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b5-2",
+      "skill": "reading",
+      "prompt": "もんだい5 (読解・中文) — Leia o texto e responda.",
+      "type": "multiple_choice",
+      "passage": "{日本|にほん}に {来|き}て、もうすぐ {一年|いちねん}です。はじめは {日本語|にほんご}が ぜんぜん {分|わ}かりませんでした。{店|みせ}で {買|か}いものを する ときも、とても こまりました。でも、{毎日|まいにち} {学校|がっこう}で べんきょうしましたから、{今|いま}は {店|みせ}で こまりません。{友|とも}だちも たくさん できました。{休|やす}みの {日|ひ}は、{友|とも}だちと いっしょに りょうりを つくったり、カラオケに {行|い}ったり します。{来年|らいねん}の はるに ブラジルへ かえりますが、また {日本|にほん}へ {来|き}たいです。\n（アナ）",
+      "question": "アナさんは {休|やす}みの {日|ひ}に {何|なに}を しますか。",
+      "options": [
+        "{一人|ひとり}で {学校|がっこう}で べんきょうします。",
+        "{店|みせ}で アルバイトを します。",
+        "{友|とも}だちと りょうりを つくったり、カラオケに {行|い}ったり します。",
+        "ブラジルの かぞくに {電話|でんわ}を します。"
+      ],
+      "correct": [
+        2
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "b6-1",
+      "skill": "reading",
+      "prompt": "もんだい6 (情報検索) — Procure a informação e responda.",
+      "explanation": "Sábado de manhã ele trabalha (exclui o dia 6). O quimono custa 2.000 ienes (não é mais barato) e o dia 14 é domingo e custa 5.000.",
+      "type": "multiple_choice",
+      "passage": "【さくら{日本語学校|にほんごがっこう}　なつの イベント】\n・7{月|がつ}6{日|むいか}（{土|ど}）すしを つくりましょう　10:00〜12:00　1,000{円|えん}\n・7{月|がつ}13{日|にち}（{土|ど}）きものを きましょう　14:00〜16:00　2,000{円|えん}\n・7{月|がつ}14{日|にち}（{日|にち}）ふじ{山|さん}へ {行|い}きましょう　7:00〜18:00　5,000{円|えん}\n・7{月|がつ}20{日|はつか}（{土|ど}）なつまつりへ {行|い}きましょう　18:00〜21:00　500{円|えん}",
+      "question": "ペドロさんは {土|ど}よう{日|び}の {午前|ごぜん}は アルバイトが あります。2,000{円|えん}より {安|やす}い イベントに {行|い}きたいです。どれに {行|い}きますか。",
+      "options": [
+        "7{月|がつ}6{日|むいか}の すし",
+        "7{月|がつ}20{日|はつか}の なつまつり",
+        "7{月|がつ}13{日|にち}の きもの",
+        "7{月|がつ}14{日|にち}の ふじ{山|さん}"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "c1-1",
+      "skill": "listening",
+      "prompt": "もんだい1 (課題理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c1-1",
+      "mode": "choose_text",
+      "question": "{男|おとこ}の{人|ひと}は {何|なに}を {買|か}いますか。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1,
+      "optionFigures": [
+        {
+          "src": "exams/mock/figures/n5-1-k1-1.svg",
+          "alt": "Pão e caixa de leite"
+        },
+        {
+          "src": "exams/mock/figures/n5-1-k1-2.svg",
+          "alt": "Onigiri e garrafa de suco"
+        },
+        {
+          "src": "exams/mock/figures/n5-1-k1-3.svg",
+          "alt": "Pão e garrafa de suco"
+        },
+        {
+          "src": "exams/mock/figures/n5-1-k1-4.svg",
+          "alt": "Onigiri e caixa de leite"
+        }
+      ]
+    },
+    {
+      "id": "c1-2",
+      "skill": "listening",
+      "prompt": "もんだい1 (課題理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c1-2",
+      "mode": "choose_text",
+      "question": "{二人|ふたり}は {何時|なんじ}に {駅|えき}で {会|あ}いますか。",
+      "options": [
+        "{一時半|いちじはん}",
+        "{二時|にじ}",
+        "{二時半|にじはん}",
+        "{一時|いちじ}"
+      ],
+      "correct": [
+        3
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c1-3",
+      "skill": "listening",
+      "prompt": "もんだい1 (課題理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c1-3",
+      "mode": "choose_text",
+      "question": "{女|おんな}の{人|ひと}は {何|なん}ばんの バスに のりますか。",
+      "options": [
+        "{三|さん}ばん",
+        "{五|ご}ばん",
+        "{四|よん}ばん",
+        "{八|はち}ばん"
+      ],
+      "correct": [
+        1
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c1-4",
+      "skill": "listening",
+      "prompt": "もんだい1 (課題理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c1-4",
+      "mode": "choose_text",
+      "question": "{男|おとこ}の{人|ひと}は {何|なに}を もって {行|い}きますか。",
+      "options": [
+        "おべんとうと かさ",
+        "{飲|の}みものと かさ",
+        "おべんとうと {飲|の}みもの",
+        "かさだけ"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c1-5",
+      "skill": "listening",
+      "prompt": "もんだい1 (課題理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c1-5",
+      "mode": "choose_text",
+      "question": "{学生|がくせい}は {今日|きょう} {学校|がっこう}で {何|なん}ページから しますか。",
+      "options": [
+        "{二十五|にじゅうご}ページ",
+        "{二十四|にじゅうよん}ページ",
+        "{二十|にじゅう}ページ",
+        "{四十五|よんじゅうご}ページ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c1-6",
+      "skill": "listening",
+      "prompt": "もんだい1 (課題理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "explanation": "Dentro (中) da estante: posição 3.",
+      "type": "listening",
+      "sentenceId": "au-c1-6",
+      "mode": "choose_text",
+      "question": "{女|おんな}の{人|ひと}は {本|ほん}を どこに おきますか。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1,
+      "figure": {
+        "src": "exams/mock/figures/n5-1-k6.svg",
+        "alt": "Quarto com 4 posições: 1 em cima da escrivaninha, 2 em cima da cama, 3 dentro da estante, 4 em cima da estante"
+      }
+    },
+    {
+      "id": "c1-7",
+      "skill": "listening",
+      "prompt": "もんだい1 (課題理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c1-7",
+      "mode": "choose_text",
+      "question": "{女|おんな}の{人|ひと}は はじめに {何|なに}を しますか。",
+      "options": [
+        "まどを あけます",
+        "コピーを します",
+        "かいぎに {出|で}ます",
+        "{電話|でんわ}を します"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c2-1",
+      "skill": "listening",
+      "prompt": "もんだい2 (ポイント理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c2-1",
+      "mode": "choose_text",
+      "question": "{女|おんな}の{人|ひと}は どうして おそく なりましたか。",
+      "options": [
+        "さいふを さがしましたから",
+        "{電車|でんしゃ}が おくれましたから",
+        "ねぼうしましたから",
+        "{道|みち}が {分|わ}かりませんでしたから"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c2-2",
+      "skill": "listening",
+      "prompt": "もんだい2 (ポイント理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c2-2",
+      "mode": "choose_text",
+      "question": "{男|おとこ}の{人|ひと}は きのう {何|なに}を しましたか。",
+      "options": [
+        "テニスを しました",
+        "えいがを {見|み}ました",
+        "うちで ゲームを しました",
+        "べんきょうしました"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c2-3",
+      "skill": "listening",
+      "prompt": "もんだい2 (ポイント理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c2-3",
+      "mode": "choose_text",
+      "question": "アナさんの かばんは どれですか。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1,
+      "optionFigures": [
+        {
+          "src": "exams/mock/figures/n5-1-p3-1.svg",
+          "alt": "Bolsa grande com bolso"
+        },
+        {
+          "src": "exams/mock/figures/n5-1-p3-2.svg",
+          "alt": "Bolsa pequena com bolso"
+        },
+        {
+          "src": "exams/mock/figures/n5-1-p3-3.svg",
+          "alt": "Bolsa pequena sem bolso"
+        },
+        {
+          "src": "exams/mock/figures/n5-1-p3-4.svg",
+          "alt": "Bolsa grande sem bolso"
+        }
+      ]
+    },
+    {
+      "id": "c2-4",
+      "skill": "listening",
+      "prompt": "もんだい2 (ポイント理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c2-4",
+      "mode": "choose_text",
+      "question": "アナさんの たんじょうびは いつですか。",
+      "options": [
+        "{七月|しちがつ}{四日|よっか}",
+        "{八月|はちがつ}{七日|なのか}",
+        "{四月|しがつ}{八日|ようか}",
+        "{七月|しちがつ}{八日|ようか}"
+      ],
+      "correct": [
+        3
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c2-5",
+      "skill": "listening",
+      "prompt": "もんだい2 (ポイント理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c2-5",
+      "mode": "choose_text",
+      "question": "{男|おとこ}の{人|ひと}は {何|なに}で {来|き}ましたか。",
+      "options": [
+        "{車|くるま}",
+        "じてんしゃ",
+        "バス",
+        "{電車|でんしゃ}"
+      ],
+      "correct": [
+        1
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "c2-6",
+      "skill": "listening",
+      "prompt": "もんだい2 (ポイント理解) — Leia a pergunta, ouça a conversa e escolha a resposta.",
+      "type": "listening",
+      "sentenceId": "au-c2-6",
+      "mode": "choose_text",
+      "question": "{女|おんな}の{人|ひと}は ぜんぶで いくら はらいますか。",
+      "options": [
+        "{千円|せんえん}",
+        "{千五百円|せんごひゃくえん}",
+        "{三千円|さんぜんえん}",
+        "{二千円|にせんえん}"
+      ],
+      "correct": [
+        3
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "resp-c3-1",
+      "skill": "listening",
+      "prompt": "もんだい3 (発話表現) — Olhe a figura e ouça. O que a pessoa da seta (↓) diz? Escolha 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c3-1",
+      "mode": "choose_text",
+      "question": "{何|なん}と {言|い}いますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1,
+      "figure": {
+        "src": "exams/mock/figures/n5-1-h1.svg",
+        "alt": "Pessoa (seta) na porta da casa de um amigo, que a recebe."
+      }
+    },
+    {
+      "id": "resp-c3-2",
+      "skill": "listening",
+      "prompt": "もんだい3 (発話表現) — Olhe a figura e ouça. O que a pessoa da seta (↓) diz? Escolha 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c3-2",
+      "mode": "choose_text",
+      "question": "{何|なん}と {言|い}いますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        1
+      ],
+      "maxPlays": 1,
+      "figure": {
+        "src": "exams/mock/figures/n5-1-h2.svg",
+        "alt": "Pessoa (seta) sentada à mesa diante de uma tigela e hashis, antes de comer."
+      }
+    },
+    {
+      "id": "resp-c3-3",
+      "skill": "listening",
+      "prompt": "もんだい3 (発話表現) — Olhe a figura e ouça. O que a pessoa da seta (↓) diz? Escolha 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c3-3",
+      "mode": "choose_text",
+      "question": "{何|なん}と {言|い}いますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1,
+      "figure": {
+        "src": "exams/mock/figures/n5-1-h3.svg",
+        "alt": "Pessoa (seta) na carteira ao lado de um colega que tem uma caneta."
+      }
+    },
+    {
+      "id": "resp-c3-4",
+      "skill": "listening",
+      "prompt": "もんだい3 (発話表現) — Olhe a figura e ouça. O que a pessoa da seta (↓) diz? Escolha 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c3-4",
+      "mode": "choose_text",
+      "question": "{何|なん}と {言|い}いますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1,
+      "figure": {
+        "src": "exams/mock/figures/n5-1-h4.svg",
+        "alt": "Pessoa (seta) com a bolsa, saindo pela porta do escritório; um colega continua na mesa."
+      }
+    },
+    {
+      "id": "resp-c3-5",
+      "skill": "listening",
+      "prompt": "もんだい3 (発話表現) — Olhe a figura e ouça. O que a pessoa da seta (↓) diz? Escolha 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c3-5",
+      "mode": "choose_text",
+      "question": "{何|なん}と {言|い}いますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1,
+      "figure": {
+        "src": "exams/mock/figures/n5-1-h5.svg",
+        "alt": "Cliente (seta) apontando para bolsas numa prateleira da loja, perto do atendente."
+      }
+    },
+    {
+      "id": "resp-c4-1",
+      "skill": "listening",
+      "prompt": "もんだい4 (即時応答) — Ouça a frase e as respostas. Escolha a melhor resposta: 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c4-1",
+      "mode": "choose_text",
+      "question": "{何|なん}と こたえますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        1
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "resp-c4-2",
+      "skill": "listening",
+      "prompt": "もんだい4 (即時応答) — Ouça a frase e as respostas. Escolha a melhor resposta: 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c4-2",
+      "mode": "choose_text",
+      "question": "{何|なん}と こたえますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "resp-c4-3",
+      "skill": "listening",
+      "prompt": "もんだい4 (即時応答) — Ouça a frase e as respostas. Escolha a melhor resposta: 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c4-3",
+      "mode": "choose_text",
+      "question": "{何|なん}と こたえますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "resp-c4-4",
+      "skill": "listening",
+      "prompt": "もんだい4 (即時応答) — Ouça a frase e as respostas. Escolha a melhor resposta: 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c4-4",
+      "mode": "choose_text",
+      "question": "{何|なん}と こたえますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "resp-c4-5",
+      "skill": "listening",
+      "prompt": "もんだい4 (即時応答) — Ouça a frase e as respostas. Escolha a melhor resposta: 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c4-5",
+      "mode": "choose_text",
+      "question": "{何|なん}と こたえますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        1
+      ],
+      "maxPlays": 1
+    },
+    {
+      "id": "resp-c4-6",
+      "skill": "listening",
+      "prompt": "もんだい4 (即時応答) — Ouça a frase e as respostas. Escolha a melhor resposta: 1, 2 ou 3.",
+      "type": "listening",
+      "sentenceId": "au-c4-6",
+      "mode": "choose_text",
+      "question": "{何|なん}と こたえますか。",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [
+        2
+      ],
+      "maxPlays": 1
+    }
+  ]
+}

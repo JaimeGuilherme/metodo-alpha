@@ -1,0 +1,780 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l4",
+  "topicId": "basico-t3",
+  "title": "Direções e transporte",
+  "summary": "Turn left, turn right, go straight, on the left/right, by bus e by train, os ordinais first, second e third e os phrasal verbs get on e get off.",
+  "objectives": [
+    "Dar e entender direções simples",
+    "Dizer o meio de transporte com by",
+    "Usar get on e get off com ônibus e trem",
+    "Usar first, second e third"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-left",
+      "term": "left",
+      "meaning": "esquerda",
+      "pos": "substantivo / advérbio",
+      "transliteration": "/left/",
+      "exampleSentenceIds": [
+        "t3l4-s1"
+      ],
+      "note": "*Turn left* = vire à esquerda; *on the left* = à esquerda."
+    },
+    {
+      "id": "v-right",
+      "term": "right",
+      "meaning": "direita",
+      "pos": "substantivo / advérbio",
+      "transliteration": "/raɪt/",
+      "exampleSentenceIds": [
+        "t3l4-s2"
+      ],
+      "note": "*Right* também é \"certo, correto\". O *gh* é mudo: \"ráit\"."
+    },
+    {
+      "id": "v-go-straight",
+      "term": "go straight",
+      "meaning": "seguir reto",
+      "pos": "expressão",
+      "transliteration": "/ˌɡoʊ ˈstreɪt/",
+      "exampleSentenceIds": [
+        "t3l4-s3"
+      ],
+      "note": "Também se diz *go straight ahead*. O *gh* é mudo: \"streit\"."
+    },
+    {
+      "id": "v-bus",
+      "term": "bus",
+      "meaning": "ônibus",
+      "pos": "substantivo",
+      "transliteration": "/bʌs/",
+      "exampleSentenceIds": [
+        "t3l4-s6"
+      ],
+      "note": "/ʌ/ curto: \"bâs\". Plural: *buses*."
+    },
+    {
+      "id": "v-train",
+      "term": "train",
+      "meaning": "trem",
+      "pos": "substantivo",
+      "transliteration": "/treɪn/",
+      "exampleSentenceIds": [
+        "t3l4-s9"
+      ]
+    },
+    {
+      "id": "v-stop",
+      "term": "stop",
+      "meaning": "ponto, parada (de ônibus, trem)",
+      "pos": "substantivo",
+      "transliteration": "/stɑːp/",
+      "exampleSentenceIds": [
+        "t3l4-s7"
+      ],
+      "note": "Ponto de ônibus: *bus stop*. Como verbo, *stop* = parar."
+    },
+    {
+      "id": "v-walk",
+      "term": "walk",
+      "meaning": "andar, ir a pé",
+      "pos": "verbo",
+      "transliteration": "/wɑːk/",
+      "exampleSentenceIds": [
+        "t3l4-s8"
+      ],
+      "note": "O *l* é mudo: \"wóok\". Não confunda com *work* /wɝːk/ (trabalhar)."
+    },
+    {
+      "id": "v-first",
+      "term": "first",
+      "meaning": "primeiro, primeira",
+      "pos": "numeral ordinal",
+      "transliteration": "/fɝːst/",
+      "exampleSentenceIds": [
+        "t3l4-s4"
+      ],
+      "note": "1st. O *first name* do T1 é o \"primeiro nome\"."
+    },
+    {
+      "id": "v-second",
+      "term": "second",
+      "meaning": "segundo, segunda",
+      "pos": "numeral ordinal",
+      "transliteration": "/ˈsekənd/",
+      "exampleSentenceIds": [
+        "t3l4-s5"
+      ],
+      "note": "2nd. Também é \"segundo\" de tempo."
+    },
+    {
+      "id": "v-third",
+      "term": "third",
+      "meaning": "terceiro, terceira",
+      "pos": "numeral ordinal",
+      "transliteration": "/θɝːd/",
+      "exampleSentenceIds": [
+        "t3l4-s7"
+      ],
+      "note": "3rd. Começa com /θ/, como *three*."
+    },
+    {
+      "id": "v-get-on",
+      "term": "get on",
+      "meaning": "embarcar, entrar (em ônibus, trem)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡet ˈɑːn/",
+      "exampleSentenceIds": [
+        "t3l4-s6"
+      ],
+      "note": "*Get* = chegar, pegar; *on* = em cima, para dentro. Para ônibus, trem e avião. Para carro e táxi, o normal é *get in*.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-get-off",
+      "term": "get off",
+      "meaning": "descer, desembarcar (de ônibus, trem)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡet ˈɑːf/",
+      "exampleSentenceIds": [
+        "t3l4-s7"
+      ],
+      "note": "O contrário de *get on*: *Get off at the third stop.* Para carro e táxi, *get out*.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-direcoes",
+      "title": "Dar direções com o imperativo",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Direções usam o imperativo do Tópico 2: **turn left**, **turn right**, **go straight**, **walk to…**. Para dizer onde algo fica: **on the left** / **on the right**."
+        },
+        {
+          "type": "pattern",
+          "label": "Virar",
+          "slots": [
+            {
+              "text": "Turn",
+              "fixed": true
+            },
+            {
+              "text": "left / right",
+              "fixed": true
+            },
+            {
+              "text": "on / at",
+              "fixed": true
+            },
+            {
+              "text": "<lugar>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Posição",
+          "slots": [
+            {
+              "text": "It's",
+              "fixed": true
+            },
+            {
+              "text": "on the",
+              "fixed": true
+            },
+            {
+              "text": "left / right.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- Rua com nome: *turn left **on** Main Street*. Ponto de referência: *turn right **at** the bank*.\n- ✗ *in the left* → ✓ ***on** the left*."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *walk* /wɑːk/ (o *l* é mudo, \"wóok\") e *work* /wɝːk/ (com *r*, \"wêrk\") são palavras diferentes. Abra bem a boca em *walk*."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-transporte",
+      "title": "Transporte: by bus, get on, get off",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer o meio de transporte, use **by** + o meio, sem artigo: *by bus*, *by train*, *by car*. Ir a pé é **walk**.\n\nPara entrar e sair do ônibus ou do trem: **get on** e **get off**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em Chicago, o trem urbano se chama **the L** (de *elevated*: boa parte corre em trilhos suspensos). Nas paradas, o aviso é *Doors closing*: hora de *get on* ou *get off*."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e7"
+      ]
+    },
+    {
+      "id": "g-ordinais-1-3",
+      "title": "Primeiro, segundo, terceiro",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os 3 primeiros ordinais são irregulares: **first** (1st), **second** (2nd), **third** (3rd). Eles vêm depois de *the*: *the first street*, *the third stop*. Os outros ordinais chegam no Tópico 4, com as datas."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s13"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t3l4-s1",
+      "target": "Turn left on Main Street.",
+      "translation": "Vire à esquerda na Main Street.",
+      "highlight": [
+        "Turn left"
+      ]
+    },
+    {
+      "id": "t3l4-s2",
+      "target": "Turn right at the bank.",
+      "translation": "Vire à direita no banco.",
+      "highlight": [
+        "Turn right"
+      ]
+    },
+    {
+      "id": "t3l4-s3",
+      "target": "Go straight to the park.",
+      "translation": "Siga reto até o parque.",
+      "highlight": [
+        "Go straight"
+      ]
+    },
+    {
+      "id": "t3l4-s4",
+      "target": "It's the first street on the left.",
+      "translation": "É a primeira rua à esquerda.",
+      "highlight": [
+        "first",
+        "on the left"
+      ]
+    },
+    {
+      "id": "t3l4-s5",
+      "target": "The station is the second street on the right.",
+      "translation": "A estação é na segunda rua à direita.",
+      "highlight": [
+        "second"
+      ]
+    },
+    {
+      "id": "t3l4-s6",
+      "target": "Get on the bus at Main Street.",
+      "translation": "Pegue o ônibus na Main Street.",
+      "highlight": [
+        "Get on"
+      ]
+    },
+    {
+      "id": "t3l4-s7",
+      "target": "Get off at the third stop.",
+      "translation": "Desça no terceiro ponto.",
+      "highlight": [
+        "Get off",
+        "third"
+      ]
+    },
+    {
+      "id": "t3l4-s8",
+      "target": "Walk to the bank and turn left.",
+      "translation": "Vá a pé até o banco e vire à esquerda."
+    },
+    {
+      "id": "t3l4-s9",
+      "target": "Go by train. It's the third stop.",
+      "translation": "Vá de trem. É a terceira parada.",
+      "highlight": [
+        "by train"
+      ]
+    },
+    {
+      "id": "t3l4-s10",
+      "target": "The bus stop is on the right.",
+      "translation": "O ponto de ônibus fica à direita."
+    },
+    {
+      "id": "t3l4-s11",
+      "target": "Don't turn right. Turn left.",
+      "translation": "Não vire à direita. Vire à esquerda."
+    },
+    {
+      "id": "t3l4-s12",
+      "target": "Is the station on the left? No, it's on the right.",
+      "translation": "A estação fica à esquerda? Não, fica à direita."
+    },
+    {
+      "id": "t3l4-s13",
+      "target": "The second bus stop is in front of the hospital.",
+      "translation": "O segundo ponto de ônibus fica na frente do hospital."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t3l4-d1",
+      "title": "Como chego ao museu?",
+      "context": "Domingo. A Bia quer ir ao museu e pede ajuda à Linda.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l4-d1-1",
+          "target": "Linda, where is the museum?",
+          "translation": "Linda, onde fica o museu?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-2",
+          "target": "Walk to Clark Street and turn left.",
+          "translation": "Vá a pé até a Clark Street e vire à esquerda.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t3l4-d1-3",
+          "target": "Turn left on Clark Street. OK.",
+          "translation": "Virar à esquerda na Clark Street. Certo.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-4",
+          "target": "The bus stop is on the right, in front of the bank. Get on the bus at the stop.",
+          "translation": "O ponto de ônibus fica à direita, na frente do banco. Pegue o ônibus no ponto.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t3l4-d1-5",
+          "target": "And the museum?",
+          "translation": "E o museu?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-6",
+          "target": "Get off at the third stop. The museum is on the left.",
+          "translation": "Desça no terceiro ponto. O museu fica à esquerda.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t3l4-d1-7",
+          "target": "The third stop, on the left. Thank you!",
+          "translation": "Terceiro ponto, à esquerda. Obrigada!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t3l4-d2",
+      "title": "No ônibus",
+      "context": "A Bia já está no ônibus e liga para a Emma para conferir o caminho.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l4-d2-1",
+          "target": "Bia, where are you?",
+          "translation": "Bia, onde você está?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-2",
+          "target": "I'm on the bus. Is the museum at the second stop?",
+          "translation": "Estou no ônibus. O museu fica no segundo ponto?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-3",
+          "target": "No, it isn't. Get off at the third stop.",
+          "translation": "Não. Desça no terceiro ponto.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-4",
+          "target": "OK. The third stop.",
+          "translation": "Certo. O terceiro ponto.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-5",
+          "target": "And turn right at the bank. The museum is next to the bank.",
+          "translation": "E vire à direita no banco. O museu fica ao lado do banco.",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *Turn right*?",
+      "question": "Turn right.",
+      "options": [
+        "Vire à direita.",
+        "Vire à esquerda.",
+        "Siga reto."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"É a primeira rua à esquerda.\"",
+      "text": "It's the first street on the [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "left"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "The bus stop is ___ the right.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Posição: ***on** the left / right*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como dizer \"Siga reto até o parque\"?",
+      "question": "Escolha a frase.",
+      "options": [
+        "Go straight to the park.",
+        "Turn straight to the park.",
+        "Get on the park."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual ordinal é *third*?",
+      "question": "third",
+      "options": [
+        "3º (terceiro)",
+        "1º (primeiro)",
+        "2º (segundo)"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Desça no terceiro ponto.\"",
+      "text": "Get [[1]] at the third stop.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "off"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como dizer \"Vá de trem\"?",
+      "question": "Escolha a frase.",
+      "options": [
+        "Go by train.",
+        "Go by the train.",
+        "Go in train."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Meio de transporte: *by* + meio, sem artigo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Vá a pé até o banco e vire à esquerda.\"",
+      "sentenceId": "t3l4-s8",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t3l4-s5",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "The station is the second street on the right.",
+        "The station is the first street on the right.",
+        "The station is the second street on the left."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t3l4-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Não vire à direita. Vire à esquerda.",
+        "Vire à direita. Não vire à esquerda.",
+        "Siga reto. Vire à esquerda."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em qual palavra o *l* é mudo?",
+      "question": "Escolha a palavra.",
+      "options": [
+        "walk",
+        "left",
+        "plant"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t3l4-s6",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Get on the bus at Main Street."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O ponto de ônibus fica à direita.\"",
+      "sentenceId": "t3l4-s10",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t3l4-s1",
+        "t3l4-s2",
+        "t3l4-s3",
+        "t3l4-s4",
+        "t3l4-s5",
+        "t3l4-s6",
+        "t3l4-s7",
+        "t3l4-s8",
+        "t3l4-s9",
+        "t3l4-s10",
+        "t3l4-s11",
+        "t3l4-s12",
+        "t3l4-s13",
+        "t3l4-d1-1",
+        "t3l4-d1-2",
+        "t3l4-d1-3",
+        "t3l4-d1-4",
+        "t3l4-d1-5",
+        "t3l4-d1-6",
+        "t3l4-d1-7",
+        "t3l4-d2-1",
+        "t3l4-d2-2",
+        "t3l4-d2-3",
+        "t3l4-d2-4",
+        "t3l4-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

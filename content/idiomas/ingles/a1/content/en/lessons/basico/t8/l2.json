@@ -1,0 +1,764 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t8-l2",
+  "topicId": "basico-t8",
+  "title": "Pedidos e permissão",
+  "summary": "Can I…? para pedir permissão, Can you…? para pedir favores, as respostas (Sure, Of course, No problem, Sorry, I can't) e as palavras de cortesia.",
+  "objectives": [
+    "Pedir permissão com Can I…?",
+    "Pedir favores com Can you…, please?",
+    "Aceitar, recusar e agradecer com educação"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-sure",
+      "term": "sure",
+      "meaning": "claro, com certeza",
+      "pos": "advérbio / adjetivo",
+      "transliteration": "/ʃʊr/",
+      "exampleSentenceIds": [
+        "t8l2-s1"
+      ],
+      "note": "Resposta rápida e informal a um pedido. \"chur\"."
+    },
+    {
+      "id": "v-of-course",
+      "term": "of course",
+      "meaning": "claro, é claro",
+      "pos": "expressão",
+      "transliteration": "/əv ˈkɔːrs/",
+      "exampleSentenceIds": [
+        "t8l2-s3"
+      ],
+      "note": "Para aceitar um pedido. Cuidado: como resposta a uma pergunta de informação (*Do you speak English?*), *Of course!* pode soar como \"é óbvio\"."
+    },
+    {
+      "id": "v-no-problem",
+      "term": "no problem",
+      "meaning": "sem problema; de nada",
+      "pos": "expressão",
+      "transliteration": "/ˌnoʊ ˈprɑːbləm/",
+      "exampleSentenceIds": [
+        "t8l2-s7"
+      ],
+      "note": "Também responde a *Thanks!* de modo informal."
+    },
+    {
+      "id": "v-youre-welcome",
+      "term": "You're welcome.",
+      "meaning": "De nada.",
+      "pos": "expressão",
+      "transliteration": "/jʊr ˈwelkəm/",
+      "exampleSentenceIds": [
+        "t8l2-s10"
+      ],
+      "note": "A resposta padrão a *Thank you*. *Welcome* sozinho (T1) é \"bem-vindo\"."
+    },
+    {
+      "id": "v-say",
+      "term": "say",
+      "meaning": "dizer",
+      "pos": "verbo",
+      "transliteration": "/seɪ/",
+      "exampleSentenceIds": [
+        "t8l2-s4"
+      ],
+      "note": "*Say* + o que foi dito; *tell* (T7) + a pessoa: *say hello*, *tell her*."
+    },
+    {
+      "id": "v-again",
+      "term": "again",
+      "meaning": "de novo, outra vez",
+      "pos": "advérbio",
+      "transliteration": "/əˈɡen/",
+      "exampleSentenceIds": [
+        "t8l2-s4"
+      ],
+      "note": "\"ə-GUÉN\". *Can you say that again?* = pode repetir?"
+    },
+    {
+      "id": "v-take",
+      "term": "take",
+      "meaning": "pegar, levar; tirar (foto)",
+      "pos": "verbo",
+      "transliteration": "/teɪk/",
+      "exampleSentenceIds": [
+        "t8l2-s7"
+      ],
+      "note": "*Take a photo* = tirar uma foto (✗ *make a photo*). Você já viu *take a shower* (T4)."
+    },
+    {
+      "id": "v-bring",
+      "term": "bring",
+      "meaning": "trazer",
+      "pos": "verbo",
+      "transliteration": "/brɪŋ/",
+      "exampleSentenceIds": [
+        "t8l2-s8"
+      ],
+      "note": "*Bring* = trazer (para cá); *take* = levar (para lá)."
+    },
+    {
+      "id": "v-question",
+      "term": "question",
+      "meaning": "pergunta",
+      "pos": "substantivo",
+      "transliteration": "/ˈkwestʃən/",
+      "exampleSentenceIds": [
+        "t8l2-s5"
+      ],
+      "note": "*Ask a question* = fazer uma pergunta (✗ *make a question*)."
+    },
+    {
+      "id": "v-minute",
+      "term": "minute",
+      "meaning": "minuto",
+      "pos": "substantivo",
+      "transliteration": "/ˈmɪnɪt/",
+      "exampleSentenceIds": [
+        "t8l2-s6"
+      ],
+      "note": "\"MÍ-nit\". *Wait a minute* = espera um minuto."
+    },
+    {
+      "id": "v-thanks",
+      "term": "Thanks",
+      "meaning": "valeu, obrigado (informal)",
+      "pos": "interjeição",
+      "transliteration": "/θæŋks/",
+      "exampleSentenceIds": [
+        "t8l2-s9"
+      ],
+      "note": "Mais informal que *Thank you*. Começa com /θ/."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-can-i",
+      "title": "Pedir permissão: Can I…?",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para pedir permissão (\"posso…?\"), use **Can I** + verbo base. Você já usava *Can I have…?* (T6) como fórmula: agora ela é só um caso de *Can I…?*.\n\nRespostas: **Sure.** / **Of course.** / **No problem.** Para negar com educação: **Sorry, you can't.** ou explique o motivo."
+        },
+        {
+          "type": "pattern",
+          "label": "Permissão",
+          "slots": [
+            {
+              "text": "Can I",
+              "fixed": true
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I can use your pen?* → ✓ *Can I use your pen?*\n- ✗ *Can I to use…?* → ✓ *Can I use…?*\n- ✗ *make a photo*, ✗ *make a question* → ✓ *take a photo*, *ask a question*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e7"
+      ]
+    },
+    {
+      "id": "g-can-you",
+      "title": "Pedir um favor: Can you…?",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para pedir que **outra pessoa** faça algo, use **Can you** + verbo base, quase sempre com **please**: *Can you help me, please?*\n\nPara recusar: **Sorry, I can't.** + o motivo (*I'm busy*). Para agradecer: **Thank you** / **Thanks!** → **You're welcome.** / **No problem.**"
+        },
+        {
+          "type": "pattern",
+          "label": "Pedido",
+          "slots": [
+            {
+              "text": "Can you",
+              "fixed": true
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>,",
+              "fixed": true
+            },
+            {
+              "text": "please?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Repeat, please.* (soa como ordem) → ✓ *Can you say that again, please?*\n- *Could you…?* é ainda mais educado; ele chega no A2."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** em *Can you…?*, o *can* é fraco e se junta ao *you*: \"kən-iu\". E *Can I* vira \"kə-nai\": *kə-nai ask a question?*"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-cortesia",
+      "title": "Please, thank you, sorry e excuse me",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As quatro palavras de cortesia têm momentos certos:\n\n- **Excuse me** antes de abordar ou interromper\n- **please** no pedido\n- **thank you / thanks** depois do favor\n- **sorry** para se desculpar ou pedir para repetir (*Sorry?*)"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l2-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, *please* e *thank you* aparecem em toda interação, até com o atendente do café. Pedidos diretos, sem *Can you…?* nem *please*, soam como ordem. E *You're welcome* muitas vezes vira *No problem* ou *Sure*."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e8",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t8l2-s1",
+      "target": "Can I use your pen? Sure.",
+      "translation": "Posso usar a sua caneta? Claro.",
+      "highlight": [
+        "Can I"
+      ]
+    },
+    {
+      "id": "t8l2-s2",
+      "target": "Can you help me, please?",
+      "translation": "Você pode me ajudar, por favor?",
+      "highlight": [
+        "Can you"
+      ]
+    },
+    {
+      "id": "t8l2-s3",
+      "target": "Yes, of course.",
+      "translation": "Sim, claro."
+    },
+    {
+      "id": "t8l2-s4",
+      "target": "Can you say that again, please?",
+      "translation": "Você pode repetir, por favor?",
+      "literal": "Você pode dizer isso de novo, por favor?"
+    },
+    {
+      "id": "t8l2-s5",
+      "target": "Can I ask a question?",
+      "translation": "Posso fazer uma pergunta?"
+    },
+    {
+      "id": "t8l2-s6",
+      "target": "Can you wait a minute?",
+      "translation": "Você pode esperar um minuto?"
+    },
+    {
+      "id": "t8l2-s7",
+      "target": "Can I take a photo? No problem.",
+      "translation": "Posso tirar uma foto? Sem problema."
+    },
+    {
+      "id": "t8l2-s8",
+      "target": "Can you bring the menu, please?",
+      "translation": "Você pode trazer o cardápio, por favor?"
+    },
+    {
+      "id": "t8l2-s9",
+      "target": "Thanks for your help!",
+      "translation": "Obrigado pela ajuda!"
+    },
+    {
+      "id": "t8l2-s10",
+      "target": "Thank you, Linda. You're welcome.",
+      "translation": "Obrigada, Linda. De nada."
+    },
+    {
+      "id": "t8l2-s11",
+      "target": "Sorry, I can't. I'm busy.",
+      "translation": "Desculpa, não posso. Estou ocupado."
+    },
+    {
+      "id": "t8l2-s12",
+      "target": "Excuse me, can you help me?",
+      "translation": "Com licença, você pode me ajudar?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t8l2-d1",
+      "title": "Um pedido ao chefe",
+      "context": "Quinta de manhã, no escritório. A Bia quer trabalhar de casa na sexta.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t8l2-d1-1",
+          "target": "Excuse me, Tom. Can I ask a question?",
+          "translation": "Com licença, Tom. Posso fazer uma pergunta?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l2-d1-2",
+          "target": "Sure.",
+          "translation": "Claro.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t8l2-d1-3",
+          "target": "Can I work from home on Friday?",
+          "translation": "Posso trabalhar de casa na sexta?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l2-d1-4",
+          "target": "Yes, of course. No problem.",
+          "translation": "Sim, claro. Sem problema.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t8l2-d1-5",
+          "target": "Thanks, Tom!",
+          "translation": "Obrigada, Tom!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l2-d1-6",
+          "target": "You're welcome. Bia, can you write the email to the team?",
+          "translation": "De nada. Bia, você pode escrever o e-mail para a equipe?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t8l2-d1-7",
+          "target": "Of course!",
+          "translation": "Claro!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t8l2-d2",
+      "title": "No café, sem pressa",
+      "context": "Sábado de manhã. O Rafa chega ao café do Sam, cansado do futebol no parque.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t8l2-d2-1",
+          "target": "Sam, can I use the bathroom?",
+          "translation": "Sam, posso usar o banheiro?",
+          "note": "O Rafa quase disse *Can I to use the bathroom?*. Depois de *can*, o verbo vem sem *to*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l2-d2-2",
+          "target": "Sure. It's on the left.",
+          "translation": "Claro. Fica à esquerda.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l2-d2-3",
+          "target": "Thanks! And can you bring me some water, please?",
+          "translation": "Valeu! E você pode me trazer água, por favor?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l2-d2-4",
+          "target": "No problem. Can you wait a minute?",
+          "translation": "Sem problema. Você pode esperar um minuto?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l2-d2-5",
+          "target": "Sorry? Can you say that again, please?",
+          "translation": "Desculpa? Você pode repetir, por favor?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l2-d2-6",
+          "target": "Can you wait a minute? It's busy today!",
+          "translation": "Você pode esperar um minuto? Hoje está cheio!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l2-d2-7",
+          "target": "Oh! Yes, of course.",
+          "translation": "Ah! Sim, claro.",
+          "speaker": "rafa"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como se pede \"Posso usar a sua caneta?\"",
+      "question": "Escolha a pergunta certa.",
+      "options": [
+        "Can I use your pen?",
+        "I can use your pen?",
+        "Can I to use your pen?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Posso fazer uma pergunta?\"",
+      "text": "Can I [[1]] a question?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ask"
+          ]
+        }
+      ],
+      "explanation": "*Ask a question* (✗ *make a question*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você precisa de ajuda. O que diz?",
+      "question": "Escolha o pedido.",
+      "options": [
+        "Can you help me, please?",
+        "You help me?",
+        "Help me now."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você não entendeu o que a pessoa disse. O que pede?",
+      "question": "Escolha o pedido.",
+      "options": [
+        "Can you say that again, please?",
+        "Repeat.",
+        "Say again you."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Recuse o pedido com educação.",
+      "question": "Can you help me today?",
+      "options": [
+        "Sorry, I can't. I'm busy.",
+        "No.",
+        "I don't can."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Alguém diz *Thank you!*. O que você responde?",
+      "question": "Thank you!",
+      "options": [
+        "You're welcome.",
+        "Welcome.",
+        "Of course."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Welcome* sozinho é \"bem-vindo\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Posso tirar uma foto?\"",
+      "text": "Can I [[1]] a photo?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "take"
+          ]
+        }
+      ],
+      "explanation": "*Take a photo* (✗ *make a photo*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é a diferença entre *bring* e *take*?",
+      "question": "bring × take",
+      "options": [
+        "trazer × levar",
+        "levar × trazer",
+        "comprar × pegar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Você quer chamar a atenção de alguém para pedir ajuda. Como começa?",
+      "question": "___, can you help me?",
+      "options": [
+        "Excuse me",
+        "Sorry",
+        "Thanks"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t8l2-s6",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Can you wait a minute?",
+        "Can you wait a moment?",
+        "Can I wait a minute?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t8l2-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Você pode trazer o cardápio, por favor?",
+        "Posso levar o cardápio, por favor?",
+        "Você pode ler o cardápio, por favor?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t8l2-s2",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Can you help me, please?"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Com licença, você pode me ajudar?\"",
+      "sentenceId": "t8l2-s12",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t8l2-s1",
+        "t8l2-s2",
+        "t8l2-s3",
+        "t8l2-s4",
+        "t8l2-s5",
+        "t8l2-s6",
+        "t8l2-s7",
+        "t8l2-s8",
+        "t8l2-s9",
+        "t8l2-s10",
+        "t8l2-s11",
+        "t8l2-s12",
+        "t8l2-d1-1",
+        "t8l2-d1-3",
+        "t8l2-d1-4",
+        "t8l2-d1-6",
+        "t8l2-d2-1",
+        "t8l2-d2-2",
+        "t8l2-d2-3",
+        "t8l2-d2-4",
+        "t8l2-d2-5",
+        "t8l2-d2-6",
+        "t8l2-d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

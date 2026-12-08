@@ -1,0 +1,1299 @@
+{
+  "$schema": "../../_schema/exam.schema.json",
+  "schemaVersion": 3,
+  "id": "cefr-a1-1",
+  "kind": "mock",
+  "proficiencyLevel": "A1",
+  "title": "Simulado CEFR A1 #1",
+  "instructions": "Simulado no formato das provas de nível básico (CEFR A1): 55 questões em 60 minutos, em 2 partes com cronômetro próprio.\n\n- **Reading & Use of English**: 30 questões, 35 minutos, de 0 a 60 pontos (mínimo de 24). Partes: placas e avisos, palavra e definição, texto com lacunas, respostas em minidiálogos, leitura de um texto e um formulário para completar.\n- **Listening**: 25 questões, 25 minutos, de 0 a 40 pontos (mínimo de 16). Cada áudio toca até 2 vezes. Partes: escolha a figura, anote nomes e números, minidiálogos, onde está (figura numerada) e uma conversa mais longa.\n\nPara ser aprovado, você precisa de 60 de 100 pontos e do mínimo de cada parte. Questão em branco vale erro. Na escuta, leia a pergunta e olhe as figuras antes de dar o play.",
+  "timeLimitSec": 3600,
+  "passPercent": 60,
+  "scoring": {
+    "scaleMax": 100,
+    "passScore": 60
+  },
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading & Use of English",
+      "skill": "reading",
+      "timeLimitSec": 2100,
+      "weight": 60,
+      "exerciseIds": [
+        "rp1-q1",
+        "rp1-q2",
+        "rp1-q3",
+        "rp1-q4",
+        "rp1-q5",
+        "rp2-q1",
+        "rp2-q2",
+        "rp2-q3",
+        "rp2-q4",
+        "rp2-q5",
+        "rp3-q1",
+        "rp3-q2",
+        "rp3-q3",
+        "rp3-q4",
+        "rp3-q5",
+        "rp3-q6",
+        "rp4-q1",
+        "rp4-q2",
+        "rp4-q3",
+        "rp4-q4",
+        "rp4-q5",
+        "rp5-q1",
+        "rp5-q2",
+        "rp5-q3",
+        "rp5-q4",
+        "rp5-q5",
+        "rp6-q1",
+        "rp6-q2",
+        "rp6-q3",
+        "rp6-q4"
+      ],
+      "shuffle": false,
+      "maxScore": 60,
+      "minScore": 24
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "skill": "listening",
+      "timeLimitSec": 1500,
+      "weight": 40,
+      "exerciseIds": [
+        "lp1-q1",
+        "lp1-q2",
+        "lp1-q3",
+        "lp1-q4",
+        "lp1-q5",
+        "lp2-q1",
+        "lp2-q2",
+        "lp2-q3",
+        "lp2-q4",
+        "lp2-q5",
+        "lp3-q1",
+        "lp3-q2",
+        "lp3-q3",
+        "lp3-q4",
+        "lp3-q5",
+        "lp4-q1",
+        "lp4-q2",
+        "lp4-q3",
+        "lp4-q4",
+        "lp4-q5",
+        "lp5-q1",
+        "lp5-q2",
+        "lp5-q3",
+        "lp5-q4",
+        "lp5-q5"
+      ],
+      "shuffle": false,
+      "maxScore": 40,
+      "minScore": 16
+    }
+  ],
+  "sentences": [
+    {
+      "id": "cefr-a1-1-lp1-1",
+      "target": "Emma: Rafa, what time do you take the train?\nRafa: I usually take it at eight fifteen.",
+      "translation": "Diálogo: escolha a figura.",
+      "audio": {
+        "ttsText": "Rafa, what time do you take the train? I usually take it at eight fifteen."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp1-2",
+      "target": "Bia: Rafa, look at this umbrella! It's twenty dollars.\nRafa: Twenty? That's cheap!",
+      "translation": "Diálogo: escolha a figura.",
+      "audio": {
+        "ttsText": "Rafa, look at this umbrella! It's twenty dollars. Twenty? That's cheap!"
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp1-3",
+      "target": "Tom: Good morning, Emma! How's the weather?\nEmma: It's raining, and it's really cold. I'm wearing my coat!",
+      "translation": "Diálogo: escolha a figura.",
+      "audio": {
+        "ttsText": "Good morning, Emma! How's the weather? It's raining, and it's really cold. I'm wearing my coat!"
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp1-4",
+      "target": "Rafa: Is that your friend, Bia? The woman with short hair?\nBia: No, that's Kate. Emma has long hair, and she isn't wearing glasses today.",
+      "translation": "Diálogo: escolha a figura.",
+      "audio": {
+        "ttsText": "Is that your friend, Bia? The woman with short hair? No, that's Kate. Emma has long hair, and she isn't wearing glasses today."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp1-5",
+      "target": "Rafa: What do you need, Bia? A new dress?\nBia: No, I have a dress. I need new shoes.",
+      "translation": "Diálogo: escolha a figura.",
+      "audio": {
+        "ttsText": "What do you need, Bia? A new dress? No, I have a dress. I need new shoes."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp2-1",
+      "target": "Linda: The new teacher at my school is Ms. Novak.\nBia: How do you spell that?\nLinda: N-O-V-A-K.",
+      "translation": "Diálogo: nomes e números.",
+      "audio": {
+        "ttsText": "The new teacher at my school is Ms. Novak. How do you spell that? N. O. V. A. K."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp2-2",
+      "target": "Bia: Sam, what's your phone number?\nSam: It's 312-555-0172.",
+      "translation": "Diálogo: nomes e números.",
+      "audio": {
+        "ttsText": "Sam, what's your phone number? It's three one two, five five five, oh one seven two."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp2-3",
+      "target": "Rafa: How much is this black coat?\nBia: It's ninety-five dollars.",
+      "translation": "Diálogo: nomes e números.",
+      "audio": {
+        "ttsText": "How much is this black coat? It's ninety-five dollars."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp2-4",
+      "target": "Emma: What time does the museum open on Sunday?\nLinda: At ten thirty.",
+      "translation": "Diálogo: nomes e números.",
+      "audio": {
+        "ttsText": "What time does the museum open on Sunday? At ten thirty."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp2-5",
+      "target": "Tom: The new restaurant is on Kedzie Avenue.\nBia: Can you spell that, please?\nTom: K-E-D-Z-I-E.",
+      "translation": "Diálogo: nomes e números.",
+      "audio": {
+        "ttsText": "The new restaurant is on Kedzie Avenue. Can you spell that, please? K. E. D. Z. I. E."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp3-1",
+      "target": "Sam: Hi, Rafa! Would you like a coffee?\nRafa: No, thank you. Can I have an apple juice?",
+      "translation": "Diálogo: minidiálogo.",
+      "audio": {
+        "ttsText": "Hi, Rafa! Would you like a coffee? No, thank you. Can I have an apple juice?"
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp3-2",
+      "target": "Bia: Where's Tom today?\nEmma: He's working at home. His car isn't working.",
+      "translation": "Diálogo: minidiálogo.",
+      "audio": {
+        "ttsText": "Where's Tom today? He's working at home. His car isn't working."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp3-3",
+      "target": "Linda: Do you play the piano, Rafa?\nRafa: No, I can't play the piano. But I can play the guitar a little.",
+      "translation": "Diálogo: minidiálogo.",
+      "audio": {
+        "ttsText": "Do you play the piano, Rafa? No, I can't play the piano. But I can play the guitar a little."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp3-4",
+      "target": "Emma: How often do you go swimming, Bia?\nBia: Once a week, on Saturday.",
+      "translation": "Diálogo: minidiálogo.",
+      "audio": {
+        "ttsText": "How often do you go swimming, Bia? Once a week, on Saturday."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp3-5",
+      "target": "Tom: Is your birthday in May, Bia?\nBia: Yes, it's on May fifth.",
+      "translation": "Diálogo: minidiálogo.",
+      "audio": {
+        "ttsText": "Is your birthday in May, Bia? Yes, it's on May fifth."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp4-1",
+      "target": "Bia: Rafa, where are my keys?\nRafa: They're under the table.",
+      "translation": "Diálogo: onde está.",
+      "audio": {
+        "ttsText": "Rafa, where are my keys? They're under the table."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp4-2",
+      "target": "Rafa: Where's my phone?\nBia: It's on the shelf.",
+      "translation": "Diálogo: onde está.",
+      "audio": {
+        "ttsText": "Where's my phone? It's on the shelf."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp4-3",
+      "target": "Bia: Where's your bag, Rafa?\nRafa: It's next to the sofa.",
+      "translation": "Diálogo: onde está.",
+      "audio": {
+        "ttsText": "Where's your bag, Rafa? It's next to the sofa."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp4-4",
+      "target": "Rafa: Where's the umbrella?\nBia: It's in front of the door.",
+      "translation": "Diálogo: onde está.",
+      "audio": {
+        "ttsText": "Where's the umbrella? It's in front of the door."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp4-5",
+      "target": "Bia: Is my book on the sofa?\nRafa: No, it's on the table.",
+      "translation": "Diálogo: onde está.",
+      "audio": {
+        "ttsText": "Is my book on the sofa? No, it's on the table."
+      }
+    },
+    {
+      "id": "cefr-a1-1-lp5",
+      "target": "Emma: Rafa, your birthday is on December twelfth, right?\nRafa: Yes! It's on Saturday.\nEmma: Let's have a party at Sam's family's restaurant!\nRafa: Sam isn't here. He's in Mexico.\nEmma: OK. Let's have a party at my house, then.\nRafa: Great! Can I bring my soccer friends?\nEmma: Sure. How many friends?\nRafa: Five. And Bia, of course!\nEmma: I can make a cake. Do you like apple cake?\nRafa: I love apple cake! Let's start at seven.",
+      "translation": "Diálogo: conversa mais longa.",
+      "audio": {
+        "ttsText": "Rafa, your birthday is on December twelfth, right? Yes! It's on Saturday. Let's have a party at Sam's family's restaurant! Sam isn't here. He's in Mexico. OK. Let's have a party at my house, then. Great! Can I bring my soccer friends? Sure. How many friends? Five. And Bia, of course! I can make a cake. Do you like apple cake? I love apple cake! Let's start at seven."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rp1-q1",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 1 — Leia o aviso. O que ele quer dizer?",
+      "passage": "PHARMACY\nOpen: Monday to Saturday, 8 a.m. to 8 p.m.\nSunday: closed",
+      "question": "What does this sign mean?",
+      "options": [
+        "The pharmacy is closed on Sunday.",
+        "The pharmacy opens at 8 p.m.",
+        "The pharmacy is open every day."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp1-q2",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 1 — Leia o aviso. O que ele quer dizer?",
+      "passage": "GYM POOL\nPlease take off your shoes here.",
+      "question": "What does this sign mean?",
+      "options": [
+        "You can't wear shoes in this place.",
+        "You can buy shoes at the pool.",
+        "Your shoes are at the pool."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp1-q3",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 1 — Leia o aviso. O que ele quer dizer?",
+      "passage": "LINCOLN PARK\nNo dogs in the park, please.",
+      "question": "What does this sign mean?",
+      "options": [
+        "You can't walk your dog here.",
+        "There are a lot of dogs in the park.",
+        "Dogs are free in the park."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp1-q4",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 1 — Leia o aviso. O que ele quer dizer?",
+      "passage": "CLARK STREET CAFÉ\nCoffee: $2.50\nToday only: a coffee and a cookie for $3.00",
+      "question": "What does this sign mean?",
+      "options": [
+        "Today, a coffee and a cookie are three dollars.",
+        "A cookie is two fifty today.",
+        "The coffee is free today."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp1-q5",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 1 — Leia o aviso. O que ele quer dizer?",
+      "passage": "BUS STOP\nBus 22 to the airport: every 20 minutes",
+      "question": "What does this sign mean?",
+      "options": [
+        "You can take a bus to the airport here.",
+        "The bus to the airport is at 8 p.m.",
+        "There's no bus to the airport."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp2-q1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Parte 2 — Leia a definição. Qual é a palavra?",
+      "question": "You sleep in this room.",
+      "options": [
+        "bedroom",
+        "kitchen",
+        "bathroom"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp2-q2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Parte 2 — Leia a definição. Qual é a palavra?",
+      "question": "People have dinner here, and a waiter brings the food.",
+      "options": [
+        "restaurant",
+        "library",
+        "bank"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp2-q3",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Parte 2 — Leia a definição. Qual é a palavra?",
+      "question": "This person works at a hospital and helps the doctors.",
+      "options": [
+        "nurse",
+        "teacher",
+        "driver"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp2-q4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Parte 2 — Leia a definição. Qual é a palavra?",
+      "question": "You wear these on your feet.",
+      "options": [
+        "shoes",
+        "coats",
+        "dresses"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp2-q5",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Parte 2 — Leia a definição. Qual é a palavra?",
+      "question": "It's the month after February.",
+      "options": [
+        "March",
+        "January",
+        "April"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp3-q1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 3 — Leia o texto. Escolha a palavra certa para a lacuna.",
+      "passage": "Hi, Mom! Chicago (1) ___ really cold today, and I (2) ___ wearing my new coat. Rafa is (3) ___ work. Emma and I are at a café. Emma (4) ___ have a car. We (5) ___ the bus to work every day. Call (6) ___ on Sunday! Love, Bia",
+      "question": "Gap (1)",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "rp3-q2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 3 — Leia o texto. Escolha a palavra certa para a lacuna.",
+      "passage": "Hi, Mom! Chicago (1) ___ really cold today, and I (2) ___ wearing my new coat. Rafa is (3) ___ work. Emma and I are at a café. Emma (4) ___ have a car. We (5) ___ the bus to work every day. Call (6) ___ on Sunday! Love, Bia",
+      "question": "Gap (2)",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "rp3-q3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 3 — Leia o texto. Escolha a palavra certa para a lacuna.",
+      "passage": "Hi, Mom! Chicago (1) ___ really cold today, and I (2) ___ wearing my new coat. Rafa is (3) ___ work. Emma and I are at a café. Emma (4) ___ have a car. We (5) ___ the bus to work every day. Call (6) ___ on Sunday! Love, Bia",
+      "question": "Gap (3)",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "rp3-q4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 3 — Leia o texto. Escolha a palavra certa para a lacuna.",
+      "passage": "Hi, Mom! Chicago (1) ___ really cold today, and I (2) ___ wearing my new coat. Rafa is (3) ___ work. Emma and I are at a café. Emma (4) ___ have a car. We (5) ___ the bus to work every day. Call (6) ___ on Sunday! Love, Bia",
+      "question": "Gap (4)",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "rp3-q5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 3 — Leia o texto. Escolha a palavra certa para a lacuna.",
+      "passage": "Hi, Mom! Chicago (1) ___ really cold today, and I (2) ___ wearing my new coat. Rafa is (3) ___ work. Emma and I are at a café. Emma (4) ___ have a car. We (5) ___ the bus to work every day. Call (6) ___ on Sunday! Love, Bia",
+      "question": "Gap (5)",
+      "options": [
+        "take",
+        "takes",
+        "taking"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "rp3-q6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 3 — Leia o texto. Escolha a palavra certa para a lacuna.",
+      "passage": "Hi, Mom! Chicago (1) ___ really cold today, and I (2) ___ wearing my new coat. Rafa is (3) ___ work. Emma and I are at a café. Emma (4) ___ have a car. We (5) ___ the bus to work every day. Call (6) ___ on Sunday! Love, Bia",
+      "question": "Gap (6)",
+      "options": [
+        "me",
+        "I",
+        "my"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "rp4-q1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 4 — Escolha a melhor resposta.",
+      "question": "Can I sit here?",
+      "options": [
+        "Sure, no problem.",
+        "Yes, I'm sitting.",
+        "It's a chair."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp4-q2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 4 — Escolha a melhor resposta.",
+      "question": "How's the weather in Chicago today?",
+      "options": [
+        "It's snowing.",
+        "It's Tuesday.",
+        "Yes, it is."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp4-q3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 4 — Escolha a melhor resposta.",
+      "question": "Thank you for the cookies, Linda!",
+      "options": [
+        "You're welcome.",
+        "Yes, please.",
+        "I'm fine, thanks."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp4-q4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 4 — Escolha a melhor resposta.",
+      "question": "How often do you go to the gym?",
+      "options": [
+        "Twice a week.",
+        "At the gym.",
+        "By bus."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp4-q5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Parte 4 — Escolha a melhor resposta.",
+      "question": "Would you like some milk in your coffee?",
+      "options": [
+        "No, thank you.",
+        "No, I wouldn't like.",
+        "Yes, I like."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp5-q1",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 5 — Leia o texto e responda.",
+      "passage": "Dear Bia,\n\nLeo and Mia, my son's children, are at my apartment this weekend. On Saturday, we want to go to the zoo. Do you and Rafa want to come? We can meet at the bus stop on Clark Street at ten. Leo loves soccer, and Mia loves cats! Please bring an umbrella. It's raining a lot this week.\n\nThanks,\nLinda",
+      "question": "Where are Leo and Mia this weekend?",
+      "options": [
+        "At Linda's apartment.",
+        "At the zoo.",
+        "At school."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp5-q2",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 5 — Leia o texto e responda.",
+      "passage": "Dear Bia,\n\nLeo and Mia, my son's children, are at my apartment this weekend. On Saturday, we want to go to the zoo. Do you and Rafa want to come? We can meet at the bus stop on Clark Street at ten. Leo loves soccer, and Mia loves cats! Please bring an umbrella. It's raining a lot this week.\n\nThanks,\nLinda",
+      "question": "When do they want to go to the zoo?",
+      "options": [
+        "On Saturday.",
+        "On Sunday.",
+        "On Friday."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp5-q3",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 5 — Leia o texto e responda.",
+      "passage": "Dear Bia,\n\nLeo and Mia, my son's children, are at my apartment this weekend. On Saturday, we want to go to the zoo. Do you and Rafa want to come? We can meet at the bus stop on Clark Street at ten. Leo loves soccer, and Mia loves cats! Please bring an umbrella. It's raining a lot this week.\n\nThanks,\nLinda",
+      "question": "Where can they meet?",
+      "options": [
+        "At the bus stop on Clark Street.",
+        "At the zoo.",
+        "At Bia's apartment."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp5-q4",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 5 — Leia o texto e responda.",
+      "passage": "Dear Bia,\n\nLeo and Mia, my son's children, are at my apartment this weekend. On Saturday, we want to go to the zoo. Do you and Rafa want to come? We can meet at the bus stop on Clark Street at ten. Leo loves soccer, and Mia loves cats! Please bring an umbrella. It's raining a lot this week.\n\nThanks,\nLinda",
+      "question": "What does Mia love?",
+      "options": [
+        "Cats.",
+        "Soccer.",
+        "Umbrellas."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp5-q5",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Parte 5 — Leia o texto e responda.",
+      "passage": "Dear Bia,\n\nLeo and Mia, my son's children, are at my apartment this weekend. On Saturday, we want to go to the zoo. Do you and Rafa want to come? We can meet at the bus stop on Clark Street at ten. Leo loves soccer, and Mia loves cats! Please bring an umbrella. It's raining a lot this week.\n\nThanks,\nLinda",
+      "question": "Why does Bia need an umbrella?",
+      "options": [
+        "It's raining a lot this week.",
+        "The zoo is far.",
+        "Mia hates the sun."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "rp6-q1",
+      "type": "fill_blank",
+      "skill": "writing",
+      "prompt": "Parte 6 — Leia a mensagem e complete o formulário.",
+      "text": "Sam's message: Hi! I'm Sam Rivera. My date of birth is June 8, 2004. I live at 45 Main Street, Chicago. My phone number is 312-555-0172.\n\nClark Street Gym — Form\nLast name: [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Rivera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp6-q2",
+      "type": "fill_blank",
+      "skill": "writing",
+      "prompt": "Parte 6 — Leia a mensagem e complete o formulário.",
+      "text": "Sam's message: Hi! I'm Sam Rivera. My date of birth is June 8, 2004. I live at 45 Main Street, Chicago. My phone number is 312-555-0172.\n\nClark Street Gym — Form\nDate of birth (month/day/year): [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "06/08/2004",
+            "6/8/2004",
+            "June 8, 2004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp6-q3",
+      "type": "fill_blank",
+      "skill": "writing",
+      "prompt": "Parte 6 — Leia a mensagem e complete o formulário.",
+      "text": "Sam's message: Hi! I'm Sam Rivera. My date of birth is June 8, 2004. I live at 45 Main Street, Chicago. My phone number is 312-555-0172.\n\nClark Street Gym — Form\nAddress: [[1]] Main Street, Chicago",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp6-q4",
+      "type": "fill_blank",
+      "skill": "writing",
+      "prompt": "Parte 6 — Leia a mensagem e complete o formulário.",
+      "text": "Sam's message: Hi! I'm Sam Rivera. My date of birth is June 8, 2004. I live at 45 Main Street, Chicago. My phone number is 312-555-0172.\n\nClark Street Gym — Form\nPhone: 312-555-[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "0172"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lp1-q1",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 1 — Ouça e escolha a figura certa.",
+      "sentenceId": "cefr-a1-1-lp1-1",
+      "mode": "choose_text",
+      "question": "What time does Rafa usually take the train?",
+      "maxPlays": 2,
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": [
+        1
+      ],
+      "optionFigures": [
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q1-a.svg",
+          "alt": "Relógio marcando 7h45."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q1-b.svg",
+          "alt": "Relógio marcando 8h15."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q1-c.svg",
+          "alt": "Relógio marcando 9h15."
+        }
+      ]
+    },
+    {
+      "id": "lp1-q2",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 1 — Ouça e escolha a figura certa.",
+      "sentenceId": "cefr-a1-1-lp1-2",
+      "mode": "choose_text",
+      "question": "How much is the umbrella?",
+      "maxPlays": 2,
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": [
+        1
+      ],
+      "optionFigures": [
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q2-a.svg",
+          "alt": "Etiqueta de preço: 12 dólares."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q2-b.svg",
+          "alt": "Etiqueta de preço: 20 dólares."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q2-c.svg",
+          "alt": "Etiqueta de preço: 22 dólares."
+        }
+      ]
+    },
+    {
+      "id": "lp1-q3",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 1 — Ouça e escolha a figura certa.",
+      "sentenceId": "cefr-a1-1-lp1-3",
+      "mode": "choose_text",
+      "question": "What's the weather like this morning?",
+      "maxPlays": 2,
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": [
+        1
+      ],
+      "optionFigures": [
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q3-a.svg",
+          "alt": "Nuvem com neve."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q3-b.svg",
+          "alt": "Nuvem com chuva."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q3-c.svg",
+          "alt": "Sol, sem nuvens."
+        }
+      ]
+    },
+    {
+      "id": "lp1-q4",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 1 — Ouça e escolha a figura certa.",
+      "sentenceId": "cefr-a1-1-lp1-4",
+      "mode": "choose_text",
+      "question": "Which woman is Emma?",
+      "maxPlays": 2,
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": [
+        2
+      ],
+      "optionFigures": [
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q4-a.svg",
+          "alt": "Mulher de cabelo curto, sem óculos."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q4-b.svg",
+          "alt": "Mulher de cabelo comprido, de óculos."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q4-c.svg",
+          "alt": "Mulher de cabelo comprido, sem óculos."
+        }
+      ]
+    },
+    {
+      "id": "lp1-q5",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 1 — Ouça e escolha a figura certa.",
+      "sentenceId": "cefr-a1-1-lp1-5",
+      "mode": "choose_text",
+      "question": "What does Bia need?",
+      "maxPlays": 2,
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": [
+        1
+      ],
+      "optionFigures": [
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q5-a.svg",
+          "alt": "Um vestido."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q5-b.svg",
+          "alt": "Um par de sapatos."
+        },
+        {
+          "src": "exams/mock/figures/cefr-a1-1-lp1-q5-c.svg",
+          "alt": "Um casaco comprido."
+        }
+      ]
+    },
+    {
+      "id": "lp2-q1",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 2 — Ouça e escreva a resposta.",
+      "sentenceId": "cefr-a1-1-lp2-1",
+      "mode": "dictation",
+      "question": "What's the new teacher's last name?",
+      "maxPlays": 2,
+      "accept": [
+        "Novak",
+        "Ms. Novak"
+      ]
+    },
+    {
+      "id": "lp2-q2",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 2 — Ouça e escreva a resposta.",
+      "sentenceId": "cefr-a1-1-lp2-2",
+      "mode": "dictation",
+      "question": "Sam's phone number: 312-555-____",
+      "maxPlays": 2,
+      "accept": [
+        "0172"
+      ]
+    },
+    {
+      "id": "lp2-q3",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 2 — Ouça e escreva a resposta.",
+      "sentenceId": "cefr-a1-1-lp2-3",
+      "mode": "dictation",
+      "question": "How much is the coat? ($)",
+      "maxPlays": 2,
+      "accept": [
+        "95",
+        "ninety-five",
+        "$95"
+      ]
+    },
+    {
+      "id": "lp2-q4",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 2 — Ouça e escreva a resposta.",
+      "sentenceId": "cefr-a1-1-lp2-4",
+      "mode": "dictation",
+      "question": "What time does the museum open on Sunday?",
+      "maxPlays": 2,
+      "accept": [
+        "10:30",
+        "ten thirty",
+        "half past ten",
+        "10:30 a.m."
+      ]
+    },
+    {
+      "id": "lp2-q5",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 2 — Ouça e escreva a resposta.",
+      "sentenceId": "cefr-a1-1-lp2-5",
+      "mode": "dictation",
+      "question": "What street is the restaurant on?",
+      "maxPlays": 2,
+      "accept": [
+        "Kedzie",
+        "Kedzie Avenue"
+      ]
+    },
+    {
+      "id": "lp3-q1",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 3 — Ouça o minidiálogo e responda.",
+      "sentenceId": "cefr-a1-1-lp3-1",
+      "mode": "choose_text",
+      "question": "What does Rafa want?",
+      "maxPlays": 2,
+      "options": [
+        "An apple juice.",
+        "A coffee.",
+        "A cookie."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp3-q2",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 3 — Ouça o minidiálogo e responda.",
+      "sentenceId": "cefr-a1-1-lp3-2",
+      "mode": "choose_text",
+      "question": "Where is Tom today?",
+      "maxPlays": 2,
+      "options": [
+        "At home.",
+        "At the office.",
+        "At the café."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp3-q3",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 3 — Ouça o minidiálogo e responda.",
+      "sentenceId": "cefr-a1-1-lp3-3",
+      "mode": "choose_text",
+      "question": "What can Rafa play?",
+      "maxPlays": 2,
+      "options": [
+        "The guitar.",
+        "The piano.",
+        "Nothing."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp3-q4",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 3 — Ouça o minidiálogo e responda.",
+      "sentenceId": "cefr-a1-1-lp3-4",
+      "mode": "choose_text",
+      "question": "How often does Bia go swimming?",
+      "maxPlays": 2,
+      "options": [
+        "Once a week.",
+        "Twice a week.",
+        "Every day."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp3-q5",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 3 — Ouça o minidiálogo e responda.",
+      "sentenceId": "cefr-a1-1-lp3-5",
+      "mode": "choose_text",
+      "question": "When is Bia's birthday?",
+      "maxPlays": 2,
+      "options": [
+        "May 5.",
+        "May 15.",
+        "March 5."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp4-q1",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 4 — Ouça e escolha o número certo na figura.",
+      "sentenceId": "cefr-a1-1-lp4-1",
+      "mode": "choose_text",
+      "question": "Where are Bia's keys?",
+      "maxPlays": 2,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": [
+        1
+      ],
+      "figure": {
+        "src": "exams/mock/figures/cefr-a1-1-lp4-scene.svg",
+        "alt": "Sala com estante na parede da esquerda, sofá embaixo dela, janela, mesa e porta à direita. Números: 1 em cima da mesa, 2 debaixo da mesa, 3 ao lado do sofá, 4 na estante, 5 na frente da porta, 6 em cima do sofá."
+      }
+    },
+    {
+      "id": "lp4-q2",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 4 — Ouça e escolha o número certo na figura.",
+      "sentenceId": "cefr-a1-1-lp4-2",
+      "mode": "choose_text",
+      "question": "Where is Rafa's phone?",
+      "maxPlays": 2,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": [
+        3
+      ],
+      "figure": {
+        "src": "exams/mock/figures/cefr-a1-1-lp4-scene.svg",
+        "alt": "Sala com estante na parede da esquerda, sofá embaixo dela, janela, mesa e porta à direita. Números: 1 em cima da mesa, 2 debaixo da mesa, 3 ao lado do sofá, 4 na estante, 5 na frente da porta, 6 em cima do sofá."
+      }
+    },
+    {
+      "id": "lp4-q3",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 4 — Ouça e escolha o número certo na figura.",
+      "sentenceId": "cefr-a1-1-lp4-3",
+      "mode": "choose_text",
+      "question": "Where is Rafa's bag?",
+      "maxPlays": 2,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": [
+        2
+      ],
+      "figure": {
+        "src": "exams/mock/figures/cefr-a1-1-lp4-scene.svg",
+        "alt": "Sala com estante na parede da esquerda, sofá embaixo dela, janela, mesa e porta à direita. Números: 1 em cima da mesa, 2 debaixo da mesa, 3 ao lado do sofá, 4 na estante, 5 na frente da porta, 6 em cima do sofá."
+      }
+    },
+    {
+      "id": "lp4-q4",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 4 — Ouça e escolha o número certo na figura.",
+      "sentenceId": "cefr-a1-1-lp4-4",
+      "mode": "choose_text",
+      "question": "Where is the umbrella?",
+      "maxPlays": 2,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": [
+        4
+      ],
+      "figure": {
+        "src": "exams/mock/figures/cefr-a1-1-lp4-scene.svg",
+        "alt": "Sala com estante na parede da esquerda, sofá embaixo dela, janela, mesa e porta à direita. Números: 1 em cima da mesa, 2 debaixo da mesa, 3 ao lado do sofá, 4 na estante, 5 na frente da porta, 6 em cima do sofá."
+      }
+    },
+    {
+      "id": "lp4-q5",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 4 — Ouça e escolha o número certo na figura.",
+      "sentenceId": "cefr-a1-1-lp4-5",
+      "mode": "choose_text",
+      "question": "Where is Bia's book?",
+      "maxPlays": 2,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": [
+        0
+      ],
+      "figure": {
+        "src": "exams/mock/figures/cefr-a1-1-lp4-scene.svg",
+        "alt": "Sala com estante na parede da esquerda, sofá embaixo dela, janela, mesa e porta à direita. Números: 1 em cima da mesa, 2 debaixo da mesa, 3 ao lado do sofá, 4 na estante, 5 na frente da porta, 6 em cima do sofá."
+      }
+    },
+    {
+      "id": "lp5-q1",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 5 — Ouça a conversa e responda.",
+      "sentenceId": "cefr-a1-1-lp5",
+      "mode": "choose_text",
+      "question": "When is Rafa's birthday?",
+      "maxPlays": 2,
+      "options": [
+        "On December 12.",
+        "On December 2.",
+        "On December 20."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp5-q2",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 5 — Ouça a conversa e responda.",
+      "sentenceId": "cefr-a1-1-lp5",
+      "mode": "choose_text",
+      "question": "Where is the party?",
+      "maxPlays": 2,
+      "options": [
+        "At Emma's house.",
+        "At Sam's family's restaurant.",
+        "At Bia's apartment."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp5-q3",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 5 — Ouça a conversa e responda.",
+      "sentenceId": "cefr-a1-1-lp5",
+      "mode": "choose_text",
+      "question": "Why isn't the party at the restaurant?",
+      "maxPlays": 2,
+      "options": [
+        "Sam is in Mexico.",
+        "The restaurant is closed.",
+        "It's expensive."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp5-q4",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 5 — Ouça a conversa e responda.",
+      "sentenceId": "cefr-a1-1-lp5",
+      "mode": "choose_text",
+      "question": "How many soccer friends can Rafa bring?",
+      "maxPlays": 2,
+      "options": [
+        "Five.",
+        "Two.",
+        "Nine."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "lp5-q5",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Parte 5 — Ouça a conversa e responda.",
+      "sentenceId": "cefr-a1-1-lp5",
+      "mode": "choose_text",
+      "question": "What cake can Emma make?",
+      "maxPlays": 2,
+      "options": [
+        "An apple cake.",
+        "A banana cake.",
+        "A coffee cake."
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ]
+}

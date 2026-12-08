@@ -1,0 +1,867 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l2",
+  "topicId": "basico-t2",
+  "title": "No escritório: objetos e instruções",
+  "summary": "Objetos do escritório, os primeiros phrasal verbs (come in, sit down, stand up, look at, listen to, write down), o imperativo e this/that.",
+  "objectives": [
+    "Dar e entender instruções com o imperativo",
+    "Proibir com Don't",
+    "Usar os 6 primeiros phrasal verbs como blocos",
+    "Apontar coisas com this e that e apresentar alguém com This is…"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-pen",
+      "term": "pen",
+      "meaning": "caneta",
+      "pos": "substantivo",
+      "transliteration": "/pen/",
+      "exampleSentenceIds": [
+        "t2l2-s8"
+      ]
+    },
+    {
+      "id": "v-notebook",
+      "term": "notebook",
+      "meaning": "caderno",
+      "pos": "substantivo",
+      "transliteration": "/ˈnoʊtbʊk/",
+      "exampleSentenceIds": [
+        "t2l2-s4"
+      ],
+      "note": "**Falso cognato:** *notebook* é **caderno**. O computador portátil é *laptop*."
+    },
+    {
+      "id": "v-laptop",
+      "term": "laptop",
+      "meaning": "notebook (computador portátil)",
+      "pos": "substantivo",
+      "transliteration": "/ˈlæptɑːp/",
+      "exampleSentenceIds": [
+        "t2l2-s10"
+      ]
+    },
+    {
+      "id": "v-desk",
+      "term": "desk",
+      "meaning": "mesa de trabalho, escrivaninha",
+      "pos": "substantivo",
+      "transliteration": "/desk/",
+      "exampleSentenceIds": [
+        "t2l2-s9"
+      ],
+      "note": "Mesa de trabalho ou de estudo. Mesa de jantar é *table*."
+    },
+    {
+      "id": "v-chair",
+      "term": "chair",
+      "meaning": "cadeira",
+      "pos": "substantivo",
+      "transliteration": "/tʃer/",
+      "exampleSentenceIds": [
+        "t2l2-s9"
+      ],
+      "note": "Soa \"tchér\"."
+    },
+    {
+      "id": "v-door",
+      "term": "door",
+      "meaning": "porta",
+      "pos": "substantivo",
+      "transliteration": "/dɔːr/",
+      "exampleSentenceIds": [
+        "t2l2-s11"
+      ]
+    },
+    {
+      "id": "v-come-in",
+      "term": "come in",
+      "meaning": "entrar (no lugar onde está quem fala)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌkʌm ˈɪn/",
+      "exampleSentenceIds": [
+        "t2l2-s1"
+      ],
+      "note": "*Come* = vir; *in* = para dentro. *Come in!* é a resposta-padrão para quem bate na porta.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-sit-down",
+      "term": "sit down",
+      "meaning": "sentar-se",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌsɪt ˈdaʊn/",
+      "exampleSentenceIds": [
+        "t2l2-s2"
+      ],
+      "note": "*Sit* = sentar; *down* = para baixo. Com *please*, é um convite educado.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-stand-up",
+      "term": "stand up",
+      "meaning": "levantar-se, ficar de pé",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌstænd ˈʌp/",
+      "exampleSentenceIds": [
+        "t2l2-s3"
+      ],
+      "note": "*Stand* = estar de pé; *up* = para cima. Para \"levantar da cama\", o phrasal verb é outro (*get up*, no Tópico 4).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-look-at",
+      "term": "look at",
+      "meaning": "olhar para",
+      "pos": "phrasal verb",
+      "transliteration": "/ˈlʊk æt/",
+      "exampleSentenceIds": [
+        "t2l2-s4"
+      ],
+      "note": "*Look* = olhar; o que se olha vem depois de *at*: ✗ *Look this.* → ✓ *Look at this.* (Tecnicamente, verbo + preposição; no A1, aprenda como bloco.)",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-listen-to",
+      "term": "listen to",
+      "meaning": "escutar, ouvir (com atenção)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˈlɪsən tuː/",
+      "exampleSentenceIds": [
+        "t2l2-s5"
+      ],
+      "note": "O *t* de *listen* é mudo: \"LÍ-sən\". O que se escuta vem depois de *to*: ✗ *Listen Tom.* → ✓ *Listen to Tom.*",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-write-down",
+      "term": "write down",
+      "meaning": "anotar",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌraɪt ˈdaʊn/",
+      "exampleSentenceIds": [
+        "t2l2-s6"
+      ],
+      "note": "*Write* = escrever (o *w* é mudo: \"ráit\"); *down* = no papel. Anotar algo para não esquecer.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-imperativo",
+      "title": "Instruções: o imperativo",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dar uma instrução, use o verbo **sem sujeito**: *Sit down.* / *Listen to Tom.* Para proibir, coloque **Don't** antes: *Don't stand up.*\n\nO imperativo é igual para \"você\" e \"vocês\"."
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativo",
+          "slots": [
+            {
+              "text": "verbo",
+              "fixed": false
+            },
+            {
+              "text": "resto",
+              "fixed": false
+            },
+            {
+              "text": "please.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Negativo",
+          "slots": [
+            {
+              "text": "Don't",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            },
+            {
+              "text": "<resto>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Com **please** (no início ou no fim), a ordem vira um pedido educado: *Please come in.* / *Sit down here, please.*"
+        },
+        {
+          "type": "text",
+          "md": "**Phrasal verbs.** Repare que muitas instruções têm **duas partes**: um verbo + uma partícula (*in*, *down*, *up*, *at*, *to*). Juntas, elas formam um sentido próprio, e por isso entram no vocabulário como um bloco só: *come in*, *sit down*, *stand up*, *look at*, *listen to*, *write down*. Eles vão aparecer em todos os Níveis."
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-this-that",
+      "title": "This e that",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**This** aponta para algo **perto** de quem fala (este, esta, isto). **That** aponta para algo **longe** (aquele, aquela, aquilo, e muitas vezes \"esse/isso\")."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s11"
+        },
+        {
+          "type": "pattern",
+          "label": "Perguntar o que é",
+          "slots": [
+            {
+              "text": "What's",
+              "fixed": true
+            },
+            {
+              "text": "this / that",
+              "fixed": true
+            },
+            {
+              "text": "?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O *th* de *this* e *that* é /ð/, com a voz vibrando: \"dhis\", \"dhét\". Não é \"dis\" nem \"zis\"."
+        }
+      ],
+      "practice": [
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "id": "g-this-is",
+      "title": "Apresentar alguém: This is…",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para apresentar uma pessoa, o inglês usa **This is** (e não *He is* / *She is*): *This is Emma.* Depois, continue com *she* ou *he*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l2-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Numa apresentação, a pessoa apresentada costuma responder *Nice to meet you*, e quem ouve responde *Nice to meet you, too*."
+        }
+      ],
+      "practice": [
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t2l2-s1",
+      "target": "Please come in.",
+      "translation": "Entre, por favor.",
+      "highlight": [
+        "come in"
+      ]
+    },
+    {
+      "id": "t2l2-s2",
+      "target": "Sit down here, please.",
+      "translation": "Sente-se aqui, por favor.",
+      "highlight": [
+        "Sit down"
+      ]
+    },
+    {
+      "id": "t2l2-s3",
+      "target": "Stand up, please.",
+      "translation": "Fique de pé, por favor.",
+      "highlight": [
+        "Stand up"
+      ]
+    },
+    {
+      "id": "t2l2-s4",
+      "target": "Look at this notebook.",
+      "translation": "Olhe para este caderno.",
+      "highlight": [
+        "Look at"
+      ]
+    },
+    {
+      "id": "t2l2-s5",
+      "target": "Listen to Tom, please.",
+      "translation": "Escute o Tom, por favor.",
+      "highlight": [
+        "Listen to"
+      ]
+    },
+    {
+      "id": "t2l2-s6",
+      "target": "Write down your email, please.",
+      "translation": "Anote o seu e-mail, por favor.",
+      "highlight": [
+        "Write down"
+      ]
+    },
+    {
+      "id": "t2l2-s7",
+      "target": "Don't stand up, Emma.",
+      "translation": "Não se levante, Emma.",
+      "highlight": [
+        "Don't"
+      ]
+    },
+    {
+      "id": "t2l2-s8",
+      "target": "What's this? It's a pen.",
+      "translation": "O que é isto? É uma caneta.",
+      "highlight": [
+        "this"
+      ]
+    },
+    {
+      "id": "t2l2-s9",
+      "target": "That's my desk, and this is your chair.",
+      "translation": "Aquela é a minha mesa, e esta é a sua cadeira.",
+      "highlight": [
+        "That's",
+        "this"
+      ]
+    },
+    {
+      "id": "t2l2-s10",
+      "target": "This is a laptop, not a notebook.",
+      "translation": "Isto é um laptop, não um caderno."
+    },
+    {
+      "id": "t2l2-s11",
+      "target": "Is that a door?",
+      "translation": "Aquilo é uma porta?"
+    },
+    {
+      "id": "t2l2-s12",
+      "target": "This is Emma. She's an engineer.",
+      "translation": "Esta é a Emma. Ela é engenheira.",
+      "highlight": [
+        "This is"
+      ]
+    },
+    {
+      "id": "t2l2-s13",
+      "target": "Don't look at the laptop. Listen to Emma.",
+      "translation": "Não olhe para o laptop. Escute a Emma."
+    },
+    {
+      "id": "t2l2-s14",
+      "target": "Sit down and write down the phone number.",
+      "translation": "Sente-se e anote o número de telefone."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t2l2-d1",
+      "title": "A mesa nova da Bia",
+      "context": "A Bia bate na porta da sala do Tom. Ele mostra onde ela vai trabalhar.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l2-d1-1",
+          "target": "Please come in, Bia!",
+          "translation": "Entre, por favor, Bia!",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l2-d1-2",
+          "target": "Thank you, Tom.",
+          "translation": "Obrigada, Tom.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l2-d1-3",
+          "target": "Sit down here, please. This is your desk, and that's your chair.",
+          "translation": "Sente-se aqui, por favor. Esta é a sua mesa, e aquela é a sua cadeira.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l2-d1-4",
+          "target": "And is this my laptop?",
+          "translation": "E este é o meu laptop?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l2-d1-5",
+          "target": "Yes, it is. And this is your notebook.",
+          "translation": "Sim, é. E este é o seu caderno.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l2-d1-6",
+          "target": "Emma, come in!",
+          "translation": "Emma, entre!",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l2-d1-7",
+          "target": "Hi, Tom! Hi, Bia!",
+          "translation": "Oi, Tom! Oi, Bia!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l2-d1-8",
+          "target": "Hi, Emma! Please sit down.",
+          "translation": "Oi, Emma! Sente-se, por favor.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l2-d1-9",
+          "target": "Bia, listen to Emma. She's an engineer, and the laptop is new.",
+          "translation": "Bia, escute a Emma. Ela é engenheira, e o laptop é novo.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t2l2-d1-10",
+          "target": "Look at this, Bia. Write down the email, please: help@example.com.",
+          "translation": "Olhe isto, Bia. Anote o e-mail, por favor: help@example.com.",
+          "audio": {
+            "ttsText": "Look at this, Bia. Write down the email, please: help at example dot com."
+          },
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l2-d1-11",
+          "target": "OK. Help at example dot com.",
+          "translation": "Certo. Help arroba example ponto com.",
+          "note": "*help* = ajuda. É o e-mail do suporte técnico.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t2l2-d2",
+      "title": "Não se levante!",
+      "context": "Mais tarde, a Bia vai até a mesa da Emma. A Emma começa a se levantar.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l2-d2-1",
+          "target": "Don't stand up, Emma!",
+          "translation": "Não se levante, Emma!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l2-d2-2",
+          "target": "OK! What's that, Bia?",
+          "translation": "Tá bom! O que é isso, Bia?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l2-d2-3",
+          "target": "It's a phone number. Write down the number, please.",
+          "translation": "É um número de telefone. Anote o número, por favor.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l2-d2-4",
+          "target": "OK. Three, one, two, five, five, five, oh, one, two, two.",
+          "translation": "Certo. Três, um, dois, cinco, cinco, cinco, zero, um, dois, dois.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l2-d2-5",
+          "target": "Yes. Thank you!",
+          "translation": "Isso. Obrigada!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *notebook* em inglês?",
+      "question": "notebook",
+      "options": [
+        "caderno",
+        "computador portátil",
+        "mesa"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso cognato: *notebook* = caderno; computador portátil = *laptop*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Alguém bate na porta da sua sala. O que você diz?",
+      "question": "Escolha a resposta.",
+      "options": [
+        "Come in!",
+        "Stand up!",
+        "Write down!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Sente-se aqui, por favor.\"",
+      "text": "[[1]] down here, please.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Sit"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Escute o Tom, por favor.\"",
+      "text": "Listen [[1]] Tom, please.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "to"
+          ]
+        }
+      ],
+      "explanation": "*Listen* sempre pede *to* antes do que se escuta.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não se levante, Emma.\"",
+      "text": "[[1]] stand up, Emma.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Don't",
+            "Do not"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Anote o seu e-mail, por favor.\"",
+      "sentenceId": "t2l2-s6",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "A caneta está na sua mão. Como você pergunta o que ela é?",
+      "question": "Escolha a pergunta.",
+      "options": [
+        "What's this?",
+        "What's that?",
+        "Who is this?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Perto de quem fala → **this**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Look at this notebook.",
+        "Look this notebook.",
+        "Look to this notebook."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Look* pede *at* antes do que se olha.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como apresentar a Emma para o Sam?",
+      "question": "Sam, ___ Emma.",
+      "options": [
+        "this is",
+        "she is",
+        "it's"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Para apresentar alguém: *This is…*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t2l2-s13",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Don't look at the laptop. Listen to Emma.",
+        "Look at the laptop. Listen to Emma.",
+        "Don't look at the notebook. Listen to Emma."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t2l2-s9",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Aquela é a minha mesa, e esta é a sua cadeira.",
+        "Esta é a minha mesa, e aquela é a sua cadeira.",
+        "Aquela é a sua mesa, e esta é a minha cadeira."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual phrasal verb significa \"anotar\"?",
+      "question": "anotar",
+      "options": [
+        "write down",
+        "sit down",
+        "look at"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t2l2-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Please come in."
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Fique de pé, por favor.\"",
+      "sentenceId": "t2l2-s3",
+      "distractors": [
+        "down"
+      ],
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t2l2-s1",
+        "t2l2-s2",
+        "t2l2-s3",
+        "t2l2-s4",
+        "t2l2-s5",
+        "t2l2-s6",
+        "t2l2-s7",
+        "t2l2-s8",
+        "t2l2-s9",
+        "t2l2-s10",
+        "t2l2-s11",
+        "t2l2-s12",
+        "t2l2-s13",
+        "t2l2-s14",
+        "t2l2-d1-1",
+        "t2l2-d1-3",
+        "t2l2-d1-4",
+        "t2l2-d1-5",
+        "t2l2-d1-6",
+        "t2l2-d1-7",
+        "t2l2-d1-8",
+        "t2l2-d1-9",
+        "t2l2-d1-10",
+        "t2l2-d1-11",
+        "t2l2-d2-2",
+        "t2l2-d2-3",
+        "t2l2-d2-4",
+        "t2l2-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t6-l4",
+  "topicId": "basico-t6",
+  "title": "No mercado",
+  "summary": "Quantidades com de, os pronomes de objeto direto lo, la, los, las e muy caro × cuesta mucho.",
+  "objectives": [
+    "Pedir quantidades: un kilo de, una botella de, medio kilo de",
+    "Usar lo, la, los, las antes do verbo e colado ao infinitivo",
+    "Concordar o pronome com o substantivo",
+    "Usar muy antes de adjetivo"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-mercado",
+      "term": "el mercado",
+      "meaning": "o mercado (a feira coberta)",
+      "pos": "subst. m.",
+      "transliteration": "/el meɾˈkado/",
+      "exampleSentenceIds": [
+        "s14"
+      ],
+      "note": "O mercado de bairro: bancas de fruta, carne, peixe e queijo sob o mesmo teto."
+    },
+    {
+      "id": "v-kilo",
+      "term": "el kilo",
+      "meaning": "o quilo",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈkilo/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Un kilo de…, medio kilo de…"
+    },
+    {
+      "id": "v-botella",
+      "term": "la botella",
+      "meaning": "a garrafa",
+      "pos": "subst. f.",
+      "transliteration": "/la boˈteʝa/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Garrafa é la botella; garrafa em espanhol é um garrafão grande."
+    },
+    {
+      "id": "v-lata",
+      "term": "la lata",
+      "meaning": "a lata",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈlata/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-paquete",
+      "term": "el paquete",
+      "meaning": "o pacote",
+      "pos": "subst. m.",
+      "transliteration": "/el paˈkete/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "v-fruta",
+      "term": "la fruta",
+      "meaning": "a fruta",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈfɾuta/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "No singular, para falar de fruta em geral: Como mucha fruta."
+    },
+    {
+      "id": "v-verdura",
+      "term": "la verdura",
+      "meaning": "a verdura; os legumes",
+      "pos": "subst. f.",
+      "transliteration": "/la beɾˈduɾa/",
+      "exampleSentenceIds": [
+        "s12"
+      ]
+    },
+    {
+      "id": "v-manzana",
+      "term": "la manzana",
+      "meaning": "a maçã",
+      "pos": "subst. f.",
+      "transliteration": "/la manˈθana/",
+      "exampleSentenceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "v-naranja",
+      "term": "la naranja",
+      "meaning": "a laranja",
+      "pos": "subst. f.",
+      "transliteration": "/la naˈɾanxa/",
+      "exampleSentenceIds": [
+        "s8"
+      ]
+    },
+    {
+      "id": "v-tomate",
+      "term": "el tomate",
+      "meaning": "o tomate",
+      "pos": "subst. m.",
+      "transliteration": "/el toˈmate/",
+      "exampleSentenceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "v-patata",
+      "term": "la patata",
+      "meaning": "a batata",
+      "pos": "subst. f.",
+      "transliteration": "/la paˈtata/",
+      "exampleSentenceIds": [
+        "s13"
+      ],
+      "note": "Na Espanha, la patata; na América, la papa."
+    },
+    {
+      "id": "v-comprar",
+      "term": "comprar",
+      "meaning": "comprar",
+      "pos": "verbo",
+      "transliteration": "/komˈpɾaɾ/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Regular: compro, compras, compra…"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Quantidades",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A quantidade vem com **de** antes do produto: **un kilo de tomates**, **medio kilo de manzanas**, **una botella de agua**, **una lata de tomate**, **un paquete de café**. Medio não leva un: medio kilo."
+        },
+        {
+          "type": "pattern",
+          "label": "quantidade + de + produto",
+          "slots": [
+            {
+              "text": "un kilo",
+              "role": "quantidade",
+              "fixed": false
+            },
+            {
+              "text": "de",
+              "fixed": true
+            },
+            {
+              "text": "tomates",
+              "role": "produto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Un kilo tomates. → ✓ Un kilo de tomates.\n\n✗ Un medio kilo. → ✓ Medio kilo.\n\n✗ Una garrafa de agua. → ✓ Una botella de agua."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: **manzana** e **naranja** sem nasal: man-za-na /manˈθana/, na-ran-ja /naˈɾanxa/, com o j forte."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e2",
+        "e8"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Lo, la, los, las: o objeto direto",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para não repetir a coisa, use o pronome de objeto direto. Ele concorda com o substantivo:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Substantivo",
+            "Pronome",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "el queso (masc.)",
+              "lo",
+              "Lo compro yo."
+            ],
+            [
+              "la fruta (fem.)",
+              "la",
+              "La compro yo."
+            ],
+            [
+              "los tomates (masc. pl.)",
+              "los",
+              "Los compro en el mercado."
+            ],
+            [
+              "las naranjas (fem. pl.)",
+              "las",
+              "Las tengo en casa."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "O pronome vem **antes do verbo conjugado** (lo compro, no lo como) ou **colado ao infinitivo**, sem hífen (puedo comprarlo). Com pessoas, o espanhol usa os mesmos pronomes: la llamo (a Lucía)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "d2-4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Sí, compro ellas. → ✓ Sí, las compro.\n\n✗ Compro lo. → ✓ Lo compro.\n\n✗ Puedo comprar-lo. → ✓ Puedo comprarlo.\n\n✗ ¿El queso? La compro. → ✓ ¿El queso? Lo compro (queso é masculino)."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Muy caro, cuesta mucho",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Antes de adjetivo, **muy**: muy caro, muy baratas. **Mucho** fica depois do verbo (cuesta mucho) ou antes de substantivo, concordando (mucha fruta)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Las naranjas son mucho baratas. → ✓ Las naranjas son muy baratas.\n\n✗ Es mucho caro. → ✓ Es muy caro."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Lavapiés tem um mercado coberto de bairro, com bancas de fruta, verdura, peixe e queijo. Nas bancas, a fruta se compra por kilo e se pede a vez: **¿Quién es el último?** (quem é o último da fila?)."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e7",
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Compro un kilo de tomates.",
+      "translation": "Compro um quilo de tomates."
+    },
+    {
+      "id": "s2",
+      "target": "Quería medio kilo de manzanas.",
+      "translation": "Queria meio quilo de maçãs."
+    },
+    {
+      "id": "s3",
+      "target": "Una botella de agua, por favor.",
+      "translation": "Uma garrafa de água, por favor."
+    },
+    {
+      "id": "s4",
+      "target": "Hay una lata de tomate en la nevera.",
+      "translation": "Tem uma lata de tomate na geladeira."
+    },
+    {
+      "id": "s5",
+      "target": "Un paquete de café cuesta 3 €.",
+      "translation": "Um pacote de café custa 3 €.",
+      "audio": {
+        "ttsText": "Un paquete de café cuesta tres euros."
+      }
+    },
+    {
+      "id": "s6",
+      "target": "¿Y la fruta? La compro yo.",
+      "translation": "E a fruta? Eu compro."
+    },
+    {
+      "id": "s7",
+      "target": "¿Los tomates? Los compro en el mercado.",
+      "translation": "Os tomates? Compro no mercado."
+    },
+    {
+      "id": "s8",
+      "target": "¿Tienes las naranjas? Sí, las tengo.",
+      "translation": "Você está com as laranjas? Sim, estou com elas."
+    },
+    {
+      "id": "s9",
+      "target": "El pescado no lo como.",
+      "translation": "Peixe eu não como."
+    },
+    {
+      "id": "s10",
+      "target": "¿El pan? Puedo comprarlo yo.",
+      "translation": "O pão? Eu posso comprar."
+    },
+    {
+      "id": "s11",
+      "target": "Las naranjas son muy baratas.",
+      "translation": "As laranjas são muito baratas."
+    },
+    {
+      "id": "s12",
+      "target": "La verdura cuesta mucho.",
+      "translation": "A verdura custa caro."
+    },
+    {
+      "id": "s13",
+      "target": "Las patatas están en la cocina.",
+      "translation": "As batatas estão na cozinha."
+    },
+    {
+      "id": "s14",
+      "target": "El mercado abre a las nueve.",
+      "translation": "O mercado abre às nove."
+    },
+    {
+      "id": "s15",
+      "target": "Como mucha fruta.",
+      "translation": "Como muita fruta."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Sábado no mercado",
+      "context": "Sábado, 24 de outubro, dez da manhã. A Júlia e o Thiago fazem as compras da semana no mercado do bairro.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "¿Qué compramos hoy?",
+          "translation": "O que a gente compra hoje?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Fruta, verdura y un paquete de café.",
+          "translation": "Fruta, verdura e um pacote de café.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Y las manzanas? ¿Las compras tú?",
+          "translation": "E as maçãs? Você compra?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí, las compro yo. ¿Cuánto cuestan?",
+          "translation": "Sim, eu compro. Quanto custam?",
+          "note": "O Thiago quase disse ✗ Sí, compro ellas. O objeto direto é las, antes do verbo.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-5",
+          "target": "Cuestan 2 € el kilo.",
+          "translation": "Custam 2 € o quilo.",
+          "audio": {
+            "ttsText": "Cuestan dos euros el kilo."
+          },
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-6",
+          "target": "Un kilo de manzanas, por favor.",
+          "translation": "Um quilo de maçãs, por favor.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-7",
+          "target": "Y yo compro las naranjas. Son muy baratas.",
+          "translation": "E eu compro as laranjas. São muito baratas.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-8",
+          "target": "¿Y el agua?",
+          "translation": "E a água?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-9",
+          "target": "El agua la compramos en el supermercado.",
+          "translation": "A água a gente compra no supermercado.",
+          "note": "El agua é feminina: la compramos.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-10",
+          "target": "¿Y las patatas?",
+          "translation": "E as batatas?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-11",
+          "target": "Las tenemos en casa.",
+          "translation": "A gente tem em casa.",
+          "speaker": "julia"
+        }
+      ],
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d2",
+      "title": "Guardando as compras",
+      "context": "Meio-dia, em casa. A Lucía ajuda o Thiago a guardar as compras.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Thiago, ¿dónde está el queso?",
+          "translation": "Thiago, onde está o queijo?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Lo tengo yo. Está en la mochila.",
+          "translation": "Está comigo. Está na mochila.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-3",
+          "target": "¿Y los tomates?",
+          "translation": "E os tomates?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-4",
+          "target": "Los pongo en la nevera.",
+          "translation": "Ponho na geladeira.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-5",
+          "target": "¿Cuánto es?",
+          "translation": "Quanto deu?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-6",
+          "target": "Son 18 €.",
+          "translation": "Deu 18 €.",
+          "audio": {
+            "ttsText": "Son dieciocho euros."
+          },
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-7",
+          "target": "¡Es muy barato!",
+          "translation": "É muito barato!",
+          "speaker": "lucia"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com a preposição da quantidade.",
+      "text": "Compro un kilo [[a]] tomates.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "de"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz meio quilo de maçãs?",
+      "question": "meio quilo de maçãs",
+      "options": [
+        "medio kilo de manzanas",
+        "medio kilo manzanas",
+        "un medio kilo de manzanas"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pronome completa?",
+      "question": "¿Y la fruta? ___ compro yo.",
+      "options": [
+        "La",
+        "Lo",
+        "Ella"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Fruta é feminino singular: la.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pronome completa?",
+      "question": "¿Los tomates? ___ compro en el mercado.",
+      "options": [
+        "Los",
+        "Las",
+        "Lo"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Tomates é masculino plural: los.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"As laranjas? Estou com elas.\"",
+      "question": "As laranjas? Estou com elas.",
+      "options": [
+        "¿Las naranjas? Las tengo.",
+        "¿Las naranjas? Tengo ellas.",
+        "¿Las naranjas? Tengo las."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "O pronome de objeto direto vem antes do verbo conjugado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o infinitivo de comprar e o pronome colado (o pão).",
+      "text": "¿El pan? Puedo [[a]] yo.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "comprarlo"
+          ]
+        }
+      ],
+      "explanation": "Com infinitivo, o pronome vem colado e sem hífen.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"As laranjas são muito baratas.\"",
+      "question": "As laranjas são muito baratas.",
+      "options": [
+        "Las naranjas son muy baratas.",
+        "Las naranjas son mucho baratas.",
+        "Las naranjas son muchas baratas."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Antes de adjetivo, muy.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz uma garrafa de água?",
+      "question": "uma garrafa de água",
+      "options": [
+        "una botella de agua",
+        "una garrafa de agua",
+        "una lata de agua"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s2",
+      "mode": "choose_text",
+      "options": [
+        "Quería medio kilo de manzanas.",
+        "Quería un kilo de manzanas.",
+        "Quería medio kilo de naranjas."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s6",
+      "mode": "choose_translation",
+      "options": [
+        "E a fruta? Eu compro.",
+        "E a fruta? Você compra.",
+        "E a verdura? Eu compro."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s9",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva o pedido.",
+      "sentenceId": "s3",
+      "mode": "dictation",
+      "accept": [
+        "Una botella de agua, por favor."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"As batatas estão na cozinha.\"",
+      "text": "Las [[a]] están en la cocina.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "patatas"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d1-9",
+        "d1-10",
+        "d1-11",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-6",
+        "d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

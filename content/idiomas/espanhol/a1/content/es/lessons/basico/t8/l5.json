@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t8-l5",
+  "topicId": "basico-t8",
+  "title": "Clima e estações",
+  "summary": "O tempo com hace, llueve e está nublado, hace frío × tengo frío, as estações e os itens da trilha ¿Qué tiempo hace? e abrigo.",
+  "objectives": [
+    "Perguntar e dizer como está o tempo",
+    "Distinguir hace frío (tempo) de tengo frío (pessoa)",
+    "Falar das estações",
+    "Não cair em está calor nem em abrigo"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 60,
+  "vocabulary": [
+    {
+      "id": "v-calor",
+      "term": "el calor",
+      "meaning": "o calor",
+      "pos": "subst. m.",
+      "transliteration": "/el kaˈloɾ/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Masculino: mucho calor. Hace calor (o tempo); tengo calor (a pessoa)."
+    },
+    {
+      "id": "v-frio",
+      "term": "el frío",
+      "meaning": "o frio",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈfɾio/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Com acento: frío. Hace frío (o tempo); tengo frío (a pessoa)."
+    },
+    {
+      "id": "v-sol",
+      "term": "el sol",
+      "meaning": "o sol",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈsol/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Hace sol: está fazendo sol."
+    },
+    {
+      "id": "v-viento",
+      "term": "el viento",
+      "meaning": "o vento",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈbjento/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Com ditongo: viento. Hace viento."
+    },
+    {
+      "id": "v-llover",
+      "term": "llover (o>ue; impessoal)",
+      "meaning": "chover",
+      "pos": "verbo",
+      "transliteration": "/ʝoˈbeɾ/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Verbo do tempo: só se usa llueve (chove), como vuelve, de volver."
+    },
+    {
+      "id": "v-nublado",
+      "term": "nublado, nublada",
+      "meaning": "nublado, nublada",
+      "pos": "adj.",
+      "transliteration": "/nuˈblado, nuˈblada/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Com estar: hoy está nublado."
+    },
+    {
+      "id": "v-primavera",
+      "term": "la primavera",
+      "meaning": "a primavera",
+      "pos": "subst. f.",
+      "transliteration": "/la pɾimaˈbeɾa/",
+      "exampleSentenceIds": [
+        "s10"
+      ]
+    },
+    {
+      "id": "v-verano",
+      "term": "el verano",
+      "meaning": "o verão",
+      "pos": "subst. m.",
+      "transliteration": "/el beˈɾano/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-otono",
+      "term": "el otoño",
+      "meaning": "o outono",
+      "pos": "subst. m.",
+      "transliteration": "/el oˈtoɲo/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Com ñ: otoño."
+    },
+    {
+      "id": "v-invierno",
+      "term": "el invierno",
+      "meaning": "o inverno",
+      "pos": "subst. m.",
+      "transliteration": "/el inˈbjeɾno/",
+      "exampleSentenceIds": [
+        "s12"
+      ],
+      "note": "Com ditongo: invierno."
+    },
+    {
+      "id": "v-que-tiempo-hace",
+      "term": "¿Qué tiempo hace?",
+      "meaning": "como está o tempo?",
+      "pos": "expressão",
+      "transliteration": "/ˈke ˈtjempo ˈaθe/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "≠ português: o tempo (clima) se faz em espanhol: hace calor, hace frío (✗ está calor).",
+      "tags": [
+        "expresion"
+      ]
+    },
+    {
+      "id": "v-abrigo",
+      "term": "el abrigo",
+      "meaning": "o casaco (de inverno)",
+      "pos": "subst. m.",
+      "transliteration": "/el aˈbɾiɡo/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "≠ português: abrigo é casaco. Abrigo, no sentido de refúgio, é el refugio.",
+      "tags": [
+        "falso-amigo"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "¿Qué tiempo hace? Hace calor, llueve, está nublado",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para o tempo (clima), o espanhol usa três estruturas: **hace** + substantivo (**hace calor**, **hace frío**, **hace sol**, **hace viento**, **hace buen tiempo**), **llueve** (chove) e **está** + adjetivo (**está nublado**). A pergunta é **¿Qué tiempo hace?**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "hace + substantivo",
+              "hace calor, hace frío, hace sol, hace viento"
+            ],
+            [
+              "verbo",
+              "llueve"
+            ],
+            [
+              "está + adjetivo",
+              "está nublado"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Hoy está calor. → ✓ Hoy hace calor.\n\n✗ Está frío y viento. → ✓ Hace frío y viento.\n\n✗ Hace nublado. → ✓ Está nublado."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Heterotônicos do tempo: **la atmósfera** (at-MÓS-fe-ra; em português at-mos-FE-ra). E atenção a **frío**, com acento no í: são duas sílabas, FRÍ-o."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Hace frío × tengo frío",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O tempo **faz** frio; a pessoa **tem** frio: **Hace frío** (o dia está frio) × **Tengo frío** (eu estou com frio). Com mucho: **hace mucho calor**, **tengo mucho frío** (calor e frío são masculinos)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Estoy con frío. → ✓ Tengo frío.\n\n✗ Hace mucha calor. → ✓ Hace mucho calor."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e4",
+        "e5",
+        "e13"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "As estações",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**La primavera**, **el verano**, **el otoño**, **el invierno**: em + estação, sem artigo, como os meses (**en verano**, **en invierno**). As estações ficam invertidas entre a Espanha e o Brasil: em novembro é outono em Madrid e primavera em Salvador."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Madrid tem clima continental: verão muito quente e seco (mais de 35 graus em julho) e inverno frio, com manhãs abaixo de zero. Por isso o **abrigo** é peça obrigatória de novembro a março."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¿Qué tiempo hace hoy?",
+      "translation": "Como está o tempo hoje?"
+    },
+    {
+      "id": "s2",
+      "target": "Hoy hace frío y viento.",
+      "translation": "Hoje está frio e ventando."
+    },
+    {
+      "id": "s3",
+      "target": "En verano hace mucho calor en Madrid.",
+      "translation": "No verão faz muito calor em Madrid."
+    },
+    {
+      "id": "s4",
+      "target": "En Madrid no llueve mucho.",
+      "translation": "Em Madrid não chove muito."
+    },
+    {
+      "id": "s5",
+      "target": "Hoy está nublado.",
+      "translation": "Hoje está nublado."
+    },
+    {
+      "id": "s6",
+      "target": "Hace sol, pero hace frío.",
+      "translation": "Está fazendo sol, mas está frio."
+    },
+    {
+      "id": "s7",
+      "target": "Tienes que comprar un abrigo.",
+      "translation": "Você tem que comprar um casaco."
+    },
+    {
+      "id": "s8",
+      "target": "Tengo mucho frío.",
+      "translation": "Estou com muito frio."
+    },
+    {
+      "id": "s9",
+      "target": "En Salvador nunca hace frío.",
+      "translation": "Em Salvador nunca faz frio."
+    },
+    {
+      "id": "s10",
+      "target": "La primavera es muy bonita en Madrid.",
+      "translation": "A primavera é muito bonita em Madrid."
+    },
+    {
+      "id": "s11",
+      "target": "Me encanta el otoño.",
+      "translation": "Adoro o outono."
+    },
+    {
+      "id": "s12",
+      "target": "En diciembre es invierno en España.",
+      "translation": "Em dezembro é inverno na Espanha."
+    },
+    {
+      "id": "s13",
+      "target": "Hace buen tiempo.",
+      "translation": "O tempo está bom."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Frio em Madrid",
+      "context": "Sábado, 7 de novembro, às 10h. O Thiago, já sem febre, quer sair de camiseta.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Buenos días. ¿Qué tiempo hace hoy?",
+          "translation": "Bom dia. Como está o tempo hoje?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-2",
+          "target": "Hace sol, pero hace mucho frío.",
+          "translation": "Está fazendo sol, mas está muito frio.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Frío? En Brasil ahora es primavera.",
+          "translation": "Frio? No Brasil agora é primavera.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí, pero aquí es otoño, y en diciembre es invierno.",
+          "translation": "É, mas aqui é outono, e em dezembro é inverno.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Yo llevo una camiseta. No tengo frío.",
+          "translation": "Eu vou de camiseta. Não estou com frio.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-6",
+          "target": "¿Una camiseta? ¿No tienes abrigo?",
+          "translation": "De camiseta? Você não tem casaco?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-7",
+          "target": "No. En Brasil hace calor.",
+          "translation": "Não. No Brasil faz calor.",
+          "note": "O Thiago quase disse ✗ En Brasil está calor. Para o tempo, é hace: hace calor, hace frío.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-8",
+          "target": "Thiago, tienes que comprar un abrigo hoy.",
+          "translation": "Thiago, você tem que comprar um casaco hoje.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-9",
+          "target": "Vale. ¿Vamos al centro?",
+          "translation": "Tá bom. Vamos ao centro?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-10",
+          "target": "Sí. Creo que por la tarde llueve.",
+          "translation": "Vamos. Acho que à tarde chove.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-11",
+          "target": "Y en invierno hace mucho viento.",
+          "translation": "E no inverno venta muito.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-12",
+          "target": "¡Qué frío! Vamos.",
+          "translation": "Que frio! Vamos.",
+          "speaker": "thiago"
+        }
+      ],
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "d2",
+      "title": "Texto: a mensagem da Júlia para a família",
+      "context": "À noite, a Júlia escreve para a família, em Salvador.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Hola, familia. En Madrid ahora es otoño.",
+          "translation": "Oi, família. Em Madrid agora é outono.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Hoy hace sol, pero hace mucho frío.",
+          "translation": "Hoje está fazendo sol, mas está muito frio.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "Thiago no tiene abrigo y hoy compramos uno en el centro.",
+          "translation": "O Thiago não tem casaco, e hoje a gente compra um no centro.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-4",
+          "target": "¿Qué tiempo hace en Salvador?",
+          "translation": "Como está o tempo em Salvador?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¡Hasta luego!",
+          "translation": "Até mais!",
+          "speaker": "julia"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual verbo completa?",
+      "question": "Hoy ___ calor.",
+      "options": [
+        "hace",
+        "está",
+        "es"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Para o tempo: hace calor.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual verbo completa?",
+      "question": "Hoy ___ nublado.",
+      "options": [
+        "está",
+        "hace",
+        "tiene"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Com o adjetivo nublado: está.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Chove muito.\"",
+      "question": "Chove muito.",
+      "options": [
+        "Llueve mucho.",
+        "Llove mucho.",
+        "Hace lluvia mucho."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Llover é o > ue: llueve.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Estou com frio.\"",
+      "question": "Estou com frio.",
+      "options": [
+        "Tengo frío.",
+        "Estoy con frío.",
+        "Hace frío yo."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A pessoa tem frio: tengo frío.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Faz muito calor.\"",
+      "text": "Hace [[a]] calor.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "mucho"
+          ]
+        }
+      ],
+      "explanation": "Calor é masculino: mucho calor.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Em espanhol, el abrigo é…",
+      "question": "el abrigo",
+      "options": [
+        "o casaco",
+        "o refúgio",
+        "o guarda-chuva"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Refúgio é el refugio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete com a estação: \"No verão faz muito calor.\"",
+      "text": "En [[a]] hace mucho calor.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "verano"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia a mensagem da Júlia. Como está o tempo hoje em Madrid?",
+      "passage": "Hola, familia. En Madrid ahora es otoño. Hoy hace sol, pero hace mucho frío. Thiago no tiene abrigo y hoy compramos uno en el centro. ¿Qué tiempo hace en Salvador?",
+      "question": "Como está o tempo hoje em Madrid?",
+      "options": [
+        "Sol e muito frio",
+        "Chuva e frio",
+        "Sol e calor"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia de novo. O que eles compram hoje?",
+      "passage": "Hola, familia. En Madrid ahora es otoño. Hoy hace sol, pero hace mucho frío. Thiago no tiene abrigo y hoy compramos uno en el centro. ¿Qué tiempo hace en Salvador?",
+      "question": "O que eles compram hoje?",
+      "options": [
+        "Um casaco para o Thiago",
+        "Uma camiseta para a Júlia",
+        "Sapatos para o Thiago"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s3",
+      "mode": "choose_text",
+      "options": [
+        "En verano hace mucho calor en Madrid.",
+        "En invierno hace mucho frío en Madrid.",
+        "En verano hace mucho sol en Madrid."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s6",
+      "mode": "choose_translation",
+      "options": [
+        "Está fazendo sol, mas está frio.",
+        "Está fazendo sol e calor.",
+        "Está nublado, mas não está frio."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s9",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s2",
+      "mode": "dictation",
+      "accept": [
+        "Hoy hace frío y viento."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d1-9",
+        "d1-10",
+        "d1-11",
+        "d1-12",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

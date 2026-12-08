@@ -1,0 +1,874 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l6",
+  "topicId": "basico-t6",
+  "title": "No mapa: 東西南北, 〜は〜に あります e pedir direções",
+  "summary": "Os pontos cardeais, a diferença entre 〜は〜に あります e 〜に〜が あります, e como pedir e entender direções na rua. Kanji: 東, 西, 南, 北 e 道.",
+  "objectives": [
+    "Usar os pontos cardeais e as saídas de estação (東ぐち…)",
+    "Escolher entre 〜は〜に あります e 〜に〜が あります",
+    "Pedir e entender direções (まっすぐ, まがります, わたります)",
+    "Ler e escrever 東, 西, 南, 北 e 道"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "東",
+      "西",
+      "南",
+      "北",
+      "道"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-higashi",
+      "char": "東",
+      "script": "kanji",
+      "meaning": "leste",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "トウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ひがし"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{東|ひがし}",
+          "meaning": "leste",
+          "vocabId": "v-higashi"
+        },
+        {
+          "word": "{東|ひがし}ぐち",
+          "meaning": "saída leste",
+          "vocabId": "v-higashiguchi"
+        }
+      ],
+      "mnemonic": "O sol (日) nascendo atrás da árvore (木): o leste."
+    },
+    {
+      "id": "k-nishi",
+      "char": "西",
+      "script": "kanji",
+      "meaning": "oeste",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "セイ",
+            "サイ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "にし"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{西|にし}",
+          "meaning": "oeste",
+          "vocabId": "v-nishi"
+        }
+      ]
+    },
+    {
+      "id": "k-minami",
+      "char": "南",
+      "script": "kanji",
+      "meaning": "sul",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ナン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "みなみ"
+          ]
+        }
+      ],
+      "strokeCount": 9,
+      "examples": [
+        {
+          "word": "{南|みなみ}",
+          "meaning": "sul",
+          "vocabId": "v-minami"
+        }
+      ]
+    },
+    {
+      "id": "k-kita",
+      "char": "北",
+      "script": "kanji",
+      "meaning": "norte",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ホク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "きた"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{北|きた}",
+          "meaning": "norte",
+          "vocabId": "v-kita"
+        }
+      ],
+      "mnemonic": "Duas pessoas sentadas de costas uma para a outra: o lado frio, o norte."
+    },
+    {
+      "id": "k-michi",
+      "char": "道",
+      "script": "kanji",
+      "meaning": "caminho; rua",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ドウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "みち"
+          ]
+        }
+      ],
+      "strokeCount": 12,
+      "examples": [
+        {
+          "word": "{道|みち}",
+          "meaning": "caminho; rua",
+          "vocabId": "v-michi"
+        },
+        {
+          "word": "{水道|すいどう}",
+          "meaning": "água encanada"
+        }
+      ],
+      "mnemonic": "Uma cabeça (首) que caminha (辶): o caminho."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-higashi",
+      "term": "{東|ひがし}",
+      "meaning": "leste",
+      "pos": "substantivo",
+      "transliteration": "higashi",
+      "exampleSentenceIds": [
+        "s-higashi"
+      ]
+    },
+    {
+      "id": "v-nishi",
+      "term": "{西|にし}",
+      "meaning": "oeste",
+      "pos": "substantivo",
+      "transliteration": "nishi",
+      "exampleSentenceIds": [
+        "s-nishi"
+      ]
+    },
+    {
+      "id": "v-minami",
+      "term": "{南|みなみ}",
+      "meaning": "sul",
+      "pos": "substantivo",
+      "transliteration": "minami",
+      "exampleSentenceIds": [
+        "s-minami"
+      ]
+    },
+    {
+      "id": "v-kita",
+      "term": "{北|きた}",
+      "meaning": "norte",
+      "pos": "substantivo",
+      "transliteration": "kita",
+      "exampleSentenceIds": [
+        "s-kita"
+      ]
+    },
+    {
+      "id": "v-michi",
+      "term": "{道|みち}",
+      "meaning": "caminho; rua",
+      "pos": "substantivo",
+      "transliteration": "michi",
+      "exampleSentenceIds": [
+        "s-michi"
+      ]
+    },
+    {
+      "id": "v-higashiguchi",
+      "term": "{東|ひがし}ぐち",
+      "meaning": "saída leste (da estação)",
+      "pos": "substantivo",
+      "transliteration": "higashiguchi",
+      "exampleSentenceIds": [
+        "s-higashi"
+      ],
+      "note": "Também 西ぐち, 南ぐち, 北ぐち. Em kanji: 東口 (o 口 você aprende no Tópico 7)."
+    },
+    {
+      "id": "v-massugu",
+      "term": "まっすぐ",
+      "meaning": "reto; em linha reta",
+      "pos": "advérbio",
+      "transliteration": "massugu",
+      "exampleSentenceIds": [
+        "s-massugu"
+      ]
+    },
+    {
+      "id": "v-shingou",
+      "term": "しんごう",
+      "meaning": "semáforo",
+      "pos": "substantivo",
+      "transliteration": "shingō",
+      "exampleSentenceIds": [
+        "s-shingou"
+      ]
+    },
+    {
+      "id": "v-kousaten",
+      "term": "こうさてん",
+      "meaning": "cruzamento",
+      "pos": "substantivo",
+      "transliteration": "kōsaten",
+      "exampleSentenceIds": [
+        "s-magarimasu"
+      ]
+    },
+    {
+      "id": "v-magarimasu",
+      "term": "まがります",
+      "meaning": "virar (numa esquina)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "magarimasu",
+      "exampleSentenceIds": [
+        "s-magarimasu"
+      ],
+      "note": "O ponto onde se vira leva を: かどを 右へ まがります."
+    },
+    {
+      "id": "v-watarimasu",
+      "term": "わたります",
+      "meaning": "atravessar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "watarimasu",
+      "exampleSentenceIds": [
+        "s-watarimasu"
+      ],
+      "note": "O que se atravessa leva を: 道を わたります."
+    },
+    {
+      "id": "v-banme",
+      "term": "〜ばんめ",
+      "meaning": "…º (ordinal)",
+      "pos": "sufixo",
+      "transliteration": "-banme",
+      "exampleSentenceIds": [
+        "s-shingou"
+      ],
+      "note": "一ばんめ = primeiro, 二ばんめ = segundo."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-wa-ni-ga",
+      "title": "〜は〜に あります × 〜に〜が あります",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Quando usar",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "[coisa] は [lugar] に あります",
+              "a coisa já é o **assunto**: onde ela está?",
+              "ゆうびんきょくは ぎんこうの となりに あります。"
+            ],
+            [
+              "[lugar] に [coisa] が あります",
+              "apresentar algo **novo**: o que há ali?",
+              "ぎんこうの となりに ゆうびんきょくが あります。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Na pergunta \"onde fica…?\" o assunto já é conhecido, então se usa は: **トイレは どこに ありますか**. A resposta pode ser curta: あそこです."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dokoni"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-wa-ga",
+          "title": "Mesmo fato, dois focos",
+          "dimensions": [
+            {
+              "key": "foco",
+              "label": "Foco",
+              "values": [
+                {
+                  "key": "wa",
+                  "label": "A coisa é o assunto (は)"
+                },
+                {
+                  "key": "ga",
+                  "label": "Algo novo no lugar (が)"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "foco": "wa"
+              },
+              "sentenceId": "s-wa-ni"
+            },
+            {
+              "coords": {
+                "foco": "ga"
+              },
+              "sentenceId": "s-ni-ga"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-michi",
+      "title": "Pedindo e dando direções",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Frase",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "この {道|みち}を まっすぐ {行|い}きます。",
+              "siga reto por esta rua"
+            ],
+            [
+              "{二|に}ばんめの しんごうを {右|みぎ}へ まがります。",
+              "vire à direita no segundo semáforo"
+            ],
+            [
+              "こうさてんを {左|ひだり}へ まがります。",
+              "vire à esquerda no cruzamento"
+            ],
+            [
+              "{道|みち}を わたります。",
+              "atravesse a rua"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O caminho por onde se anda, a esquina onde se vira e a rua que se atravessa levam **を**."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Aqui as instruções vêm em frases separadas, uma por passo. No Tópico 7, com a forma て, você vai ligá-las numa frase só."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-massugu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shingou"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-houi",
+      "title": "Pontos cardeais e saídas de estação",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "・",
+              "{北|きた} (norte)",
+              "・"
+            ],
+            [
+              "{西|にし} (oeste)",
+              "＋",
+              "{東|ひがし} (leste)"
+            ],
+            [
+              "・",
+              "{南|みなみ} (sul)",
+              "・"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Estações grandes têm várias saídas, nomeadas pelos pontos cardeais: 東ぐち, 西ぐち, 南ぐち, 北ぐち. Combinar \"東ぐちで 会いましょう\" evita desencontros."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-higashi"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-minami"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-higashi",
+      "target": "{東|ひがし}ぐちは あちらです。",
+      "translation": "A saída leste é por ali.",
+      "transliteration": "Higashiguchi wa achira desu."
+    },
+    {
+      "id": "s-nishi",
+      "target": "ホテルは {駅|えき}の {西|にし}に あります。",
+      "translation": "O hotel fica a oeste da estação.",
+      "transliteration": "Hoteru wa eki no nishi ni arimasu."
+    },
+    {
+      "id": "s-minami",
+      "target": "ブラジルは {南|みなみ}アメリカの {国|くに}です。",
+      "translation": "O Brasil é um país da América do Sul.",
+      "transliteration": "Burajiru wa Minami Amerika no kuni desu."
+    },
+    {
+      "id": "s-kita",
+      "target": "ほっかいどうは {日本|にほん}の {北|きた}に あります。",
+      "translation": "Hokkaido fica no norte do Japão.",
+      "transliteration": "Hokkaidō wa Nihon no kita ni arimasu."
+    },
+    {
+      "id": "s-michi",
+      "target": "この {道|みち}は {車|くるま}が {多|おお}いです。",
+      "translation": "Esta rua tem muitos carros.",
+      "transliteration": "Kono michi wa kuruma ga ōi desu."
+    },
+    {
+      "id": "s-massugu",
+      "target": "この {道|みち}を まっすぐ {行|い}きます。",
+      "translation": "Siga reto por esta rua.",
+      "transliteration": "Kono michi o massugu ikimasu."
+    },
+    {
+      "id": "s-shingou",
+      "target": "{二|に}ばんめの しんごうを {右|みぎ}へ まがります。",
+      "translation": "Vire à direita no segundo semáforo.",
+      "transliteration": "Nibanme no shingō o migi e magarimasu."
+    },
+    {
+      "id": "s-magarimasu",
+      "target": "こうさてんを {左|ひだり}へ まがります。",
+      "translation": "Vire à esquerda no cruzamento.",
+      "transliteration": "Kōsaten o hidari e magarimasu."
+    },
+    {
+      "id": "s-watarimasu",
+      "target": "{道|みち}を わたります。",
+      "translation": "Atravesse a rua.",
+      "transliteration": "Michi o watarimasu."
+    },
+    {
+      "id": "s-wa-ni",
+      "target": "ゆうびんきょくは ぎんこうの となりに あります。",
+      "translation": "O correio fica ao lado do banco.",
+      "transliteration": "Yūbinkyoku wa ginkō no tonari ni arimasu."
+    },
+    {
+      "id": "s-ni-ga",
+      "target": "ぎんこうの となりに ゆうびんきょくが あります。",
+      "translation": "Ao lado do banco há um correio.",
+      "transliteration": "Ginkō no tonari ni yūbinkyoku ga arimasu."
+    },
+    {
+      "id": "s-dokoni",
+      "target": "トイレは どこに ありますか。",
+      "translation": "Onde fica o banheiro?",
+      "transliteration": "Toire wa doko ni arimasu ka."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-direcoes",
+      "title": "Onde fica o correio?",
+      "estimatedMinutes": 4,
+      "context": "O Pedro precisa mandar uma encomenda e pede informação a uma senhora na saída da estação.",
+      "speakers": [
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "obaasan",
+          "name": "Senhora",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "dr-1",
+          "speaker": "pedro",
+          "target": "すみません。ゆうびんきょくは どこに ありますか。",
+          "translation": "Com licença. Onde fica o correio?",
+          "transliteration": "Sumimasen. Yūbinkyoku wa doko ni arimasu ka."
+        },
+        {
+          "id": "dr-2",
+          "speaker": "obaasan",
+          "target": "ゆうびんきょくですか。この {道|みち}を まっすぐ {行|い}きます。",
+          "translation": "O correio? Siga reto por esta rua.",
+          "transliteration": "Yūbinkyoku desu ka. Kono michi o massugu ikimasu."
+        },
+        {
+          "id": "dr-3",
+          "speaker": "obaasan",
+          "target": "{二|に}ばんめの しんごうを {右|みぎ}へ まがります。",
+          "translation": "Vire à direita no segundo semáforo.",
+          "transliteration": "Nibanme no shingō o migi e magarimasu."
+        },
+        {
+          "id": "dr-4",
+          "speaker": "pedro",
+          "target": "{二|に}ばんめの しんごうを {右|みぎ}ですね。",
+          "translation": "No segundo semáforo, à direita, certo?",
+          "transliteration": "Nibanme no shingō o migi desu ne.",
+          "note": "Repetir as instruções com 〜ですね é o jeito educado de confirmar."
+        },
+        {
+          "id": "dr-5",
+          "speaker": "obaasan",
+          "target": "ええ。それから、{道|みち}を わたります。ゆうびんきょくは ぎんこうの となりに ありますよ。",
+          "translation": "Isso. Depois, atravesse a rua. O correio fica ao lado do banco.",
+          "transliteration": "Ē. Sorekara, michi o watarimasu. Yūbinkyoku wa ginkō no tonari ni arimasu yo."
+        },
+        {
+          "id": "dr-6",
+          "speaker": "pedro",
+          "target": "ここから ちかいですか。",
+          "translation": "É perto daqui?",
+          "transliteration": "Koko kara chikai desu ka.",
+          "note": "ちかい = perto (adjetivo; lição 8)."
+        },
+        {
+          "id": "dr-7",
+          "speaker": "obaasan",
+          "target": "ええ、あるいて {五分|ごふん}ぐらいです。",
+          "translation": "Sim, uns cinco minutos a pé.",
+          "transliteration": "Ē, aruite gofun gurai desu.",
+          "note": "ぐらい = mais ou menos (lição 7)."
+        },
+        {
+          "id": "dr-8",
+          "speaker": "pedro",
+          "target": "どうも ありがとうございました。",
+          "translation": "Muito obrigado.",
+          "transliteration": "Dōmo arigatō gozaimashita."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Você quer saber **onde fica** o banheiro. Qual pergunta usa?",
+      "type": "multiple_choice",
+      "question": "Onde fica o banheiro?",
+      "options": [
+        "トイレは どこに ありますか。",
+        "どこに トイレが ありますか。",
+        "トイレが どこに いますか。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete (algo novo no lugar): \"Ao lado do banco há um correio.\"",
+      "type": "fill_blank",
+      "text": "ぎんこうの となりに ゆうびんきょく[[1]] あります。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "が"
+          ]
+        }
+      ],
+      "wordBank": [
+        "が",
+        "は",
+        "を"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Atravesse a rua.\"",
+      "type": "fill_blank",
+      "text": "{道|みち}[[1]] わたります。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "を"
+          ]
+        }
+      ],
+      "wordBank": [
+        "を",
+        "に",
+        "で"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Vire à direita no cruzamento.\"",
+      "type": "fill_blank",
+      "text": "こうさてんを {右|みぎ}へ [[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "まがります"
+          ]
+        }
+      ],
+      "wordBank": [
+        "まがります",
+        "わたります",
+        "あります"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "O sol nasce no…",
+      "type": "multiple_choice",
+      "question": "{日|ひ}は どこから？",
+      "options": [
+        "{東|ひがし}",
+        "{西|にし}",
+        "{北|きた}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "北",
+      "options": [
+        "きた",
+        "みなみ",
+        "ほく"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "みち (caminho)",
+      "options": [
+        "道",
+        "東",
+        "南"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "まっすぐ",
+      "options": [
+        "reto",
+        "à direita",
+        "atrás"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a senhora e responda: onde ele deve virar?",
+      "type": "listening",
+      "sentenceId": "dr-3",
+      "mode": "choose_text",
+      "question": "どこを まがりますか。",
+      "options": [
+        "{二|に}ばんめの しんごう",
+        "{一|いち}ばんめの しんごう",
+        "こうさてん"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça e responda.",
+      "type": "listening",
+      "sentenceId": "dr-5",
+      "mode": "choose_text",
+      "question": "ゆうびんきょくは どこに ありますか。",
+      "options": [
+        "ぎんこうの となり",
+        "{駅|えき}の {前|まえ}",
+        "こうえんの {後|うし}ろ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kita",
+      "mode": "choose_text",
+      "options": [
+        "ほっかいどうは {日本|にほん}の {北|きた}に あります。",
+        "ほっかいどうは {日本|にほん}の {南|みなみ}に あります。",
+        "ほっかいどうは {日本|にほん}の {東|ひがし}に あります。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"O hotel fica a oeste da estação.\"",
+      "type": "ordering",
+      "tokens": [
+        "ホテルは",
+        "{駅|えき}の",
+        "{西|にし}に",
+        "あります"
+      ],
+      "distractors": [
+        "が"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{駅|えき}の {北|きた}ぐちを {出|で}ます。{道|みち}を まっすぐ {行|い}きます。{一|いち}ばんめの しんごうを {左|ひだり}へ まがります。びょういんは コンビニの となりに あります。",
+      "question": "びょういんは どこに ありますか。",
+      "options": [
+        "コンビニの となりです。",
+        "{駅|えき}の {北|きた}ぐちです。",
+        "しんごうの {前|まえ}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

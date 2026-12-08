@@ -1,0 +1,699 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t9-l6",
+  "topicId": "basico-t9",
+  "title": "Integração: bilhetes, avisos e conversa casual",
+  "summary": "Fechamento da Série Básico: leitura no estilo JLPT (bilhetes, avisos e e-mails), um aviso falado do professor e uma conversa casual entre amigos.",
+  "objectives": [
+    "Ler bilhetes, avisos e e-mails e achar a informação pedida",
+    "Entender um aviso oral com data, lugar e prazo",
+    "Conversar no estilo casual usando から, けど, もう/まだ e ほうが いい"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-oshirase",
+      "term": "おしらせ",
+      "meaning": "aviso; comunicado",
+      "pos": "substantivo",
+      "transliteration": "oshirase",
+      "exampleSentenceIds": [
+        "s-oshirase"
+      ]
+    },
+    {
+      "id": "v-rusu",
+      "term": "るす",
+      "meaning": "ausência (não estar em casa)",
+      "pos": "substantivo",
+      "transliteration": "rusu",
+      "exampleSentenceIds": [
+        "s-rusu"
+      ]
+    },
+    {
+      "id": "v-shimekiri",
+      "term": "しめきり",
+      "meaning": "prazo final",
+      "pos": "substantivo",
+      "transliteration": "shimekiri",
+      "exampleSentenceIds": [
+        "s-shimekiri"
+      ]
+    },
+    {
+      "id": "v-saigo",
+      "term": "さいご",
+      "meaning": "último; o fim",
+      "pos": "substantivo",
+      "transliteration": "saigo",
+      "exampleSentenceIds": [
+        "s-saigo"
+      ]
+    },
+    {
+      "id": "v-hajimete",
+      "term": "はじめて",
+      "meaning": "pela primeira vez",
+      "pos": "advérbio",
+      "transliteration": "hajimete",
+      "exampleSentenceIds": [
+        "s-hajimete"
+      ]
+    },
+    {
+      "id": "v-annai",
+      "term": "あんない",
+      "meaning": "orientação; guia",
+      "pos": "substantivo",
+      "transliteration": "annai",
+      "exampleSentenceIds": [
+        "s-annai"
+      ],
+      "note": "あんないします = mostrar o caminho, guiar."
+    },
+    {
+      "id": "v-kinshi",
+      "term": "きんし",
+      "meaning": "proibido",
+      "pos": "substantivo",
+      "transliteration": "kinshi",
+      "exampleSentenceIds": [
+        "s-kinshi"
+      ]
+    },
+    {
+      "id": "v-renraku",
+      "term": "れんらく",
+      "meaning": "contato; aviso",
+      "pos": "substantivo",
+      "transliteration": "renraku",
+      "exampleSentenceIds": [
+        "s-renraku"
+      ],
+      "note": "れんらくします = entrar em contato."
+    },
+    {
+      "id": "v-yotei",
+      "term": "よてい",
+      "meaning": "plano; programação",
+      "pos": "substantivo",
+      "transliteration": "yotei",
+      "exampleSentenceIds": [
+        "s-yotei"
+      ]
+    },
+    {
+      "id": "v-tsugou",
+      "term": "つごう",
+      "meaning": "conveniência; disponibilidade",
+      "pos": "substantivo",
+      "transliteration": "tsugō",
+      "exampleSentenceIds": [
+        "s-tsugou"
+      ],
+      "note": "つごうが いい/わるい = dá / não dá (para mim)."
+    },
+    {
+      "id": "v-basho",
+      "term": "ばしょ",
+      "meaning": "lugar; local",
+      "pos": "substantivo",
+      "transliteration": "basho",
+      "exampleSentenceIds": [
+        "s-basho"
+      ]
+    },
+    {
+      "id": "v-shitsumon",
+      "term": "しつもん",
+      "meaning": "pergunta",
+      "pos": "substantivo",
+      "transliteration": "shitsumon",
+      "exampleSentenceIds": [
+        "s-shitsumon"
+      ],
+      "note": "しつもんします = perguntar."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-yomu",
+      "title": "Como ler bilhetes, avisos e e-mails (estilo JLPT)",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No JLPT N5, os textos curtos são **bilhetes** (メモ), **avisos** (おしらせ) e **e-mails**. A pergunta quase sempre pede **um** dado: o que fazer, quando, onde ou o que levar."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Procure",
+            "Palavras-chave"
+          ],
+          "rows": [
+            [
+              "quem escreveu / para quem",
+              "〜へ (para…) no começo, o nome no fim"
+            ],
+            [
+              "quando",
+              "〜{日|にち}, 〜よう{日|び}, 〜{時|じ}, しめきり, 〜までに"
+            ],
+            [
+              "onde",
+              "ばしょ, 〜で, 〜に あつまって ください"
+            ],
+            [
+              "o que fazer / não fazer",
+              "〜て ください, 〜ないで ください, きんし, 〜ても いいです"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Leia **a pergunta primeiro** e depois procure no texto só a informação pedida."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shimekiri"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-basho"
+        }
+      ],
+      "practice": [
+        "e9",
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "id": "g-matome",
+      "title": "Resumo do Tópico 9",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Objetivo",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "dar razão",
+              "〜から",
+              "つごうが わるいですから、{行|い}きません。"
+            ],
+            [
+              "contrastar",
+              "〜けど / 〜が",
+              "{行|い}きたいけど、ひまが ない。"
+            ],
+            [
+              "falar casual",
+              "forma comum",
+              "もう {食|た}べた？ — ううん、まだ。"
+            ],
+            [
+              "já / ainda não",
+              "もう〜ました / まだ〜ていません",
+              "まだ {書|か}いていません。"
+            ],
+            [
+              "opinar e aconselhar",
+              "と おもいます / ほうが いい",
+              "はやく {書|か}いた ほうが いいと おもう。"
+            ],
+            [
+              "limitar",
+              "だけ / しか〜ない",
+              "あと {二日|ふつか}しか ない。"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-oshirase",
+      "target": "{先生|せんせい}から おしらせが あります。",
+      "translation": "Há um comunicado do professor.",
+      "transliteration": "Sensei kara oshirase ga arimasu."
+    },
+    {
+      "id": "s-rusu",
+      "target": "あしたは {一日|いちにち} るすです。",
+      "translation": "Amanhã fico fora de casa o dia todo.",
+      "transliteration": "Ashita wa ichinichi rusu desu."
+    },
+    {
+      "id": "s-shimekiri",
+      "target": "レポートの しめきりは {金|きん}よう{日|び}です。",
+      "translation": "O prazo do relatório é sexta-feira.",
+      "transliteration": "Repōto no shimekiri wa kin'yōbi desu."
+    },
+    {
+      "id": "s-saigo",
+      "target": "これが さいごの じゅぎょうです。",
+      "translation": "Esta é a última aula.",
+      "transliteration": "Kore ga saigo no jugyō desu."
+    },
+    {
+      "id": "s-hajimete",
+      "target": "はじめて ふじ{山|さん}を {見|み}ました。",
+      "translation": "Vi o monte Fuji pela primeira vez.",
+      "transliteration": "Hajimete Fujisan o mimashita."
+    },
+    {
+      "id": "s-annai",
+      "target": "{駅|えき}まで あんないします。",
+      "translation": "Eu te levo até a estação.",
+      "transliteration": "Eki made annai shimasu."
+    },
+    {
+      "id": "s-kinshi",
+      "target": "ここは ちゅうしゃきんしです。",
+      "translation": "Aqui é proibido estacionar.",
+      "transliteration": "Koko wa chūsha kinshi desu."
+    },
+    {
+      "id": "s-renraku",
+      "target": "{後|あと}で れんらくします。",
+      "translation": "Depois eu entro em contato.",
+      "transliteration": "Ato de renraku shimasu."
+    },
+    {
+      "id": "s-yotei",
+      "target": "しゅうまつの よていは ありますか。",
+      "translation": "Você tem planos para o fim de semana?",
+      "transliteration": "Shūmatsu no yotei wa arimasu ka."
+    },
+    {
+      "id": "s-tsugou",
+      "target": "{金|きん}よう{日|び}は つごうが わるいです。",
+      "translation": "Sexta-feira não dá para mim.",
+      "transliteration": "Kin'yōbi wa tsugō ga warui desu."
+    },
+    {
+      "id": "s-basho",
+      "target": "しけんの ばしょは どこですか。",
+      "translation": "Onde é o local da prova?",
+      "transliteration": "Shiken no basho wa doko desu ka."
+    },
+    {
+      "id": "s-shitsumon",
+      "target": "しつもんが ありますか。",
+      "translation": "Alguma pergunta?",
+      "transliteration": "Shitsumon ga arimasu ka."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-oshirase",
+      "title": "O aviso do professor",
+      "estimatedMinutes": 4,
+      "context": "No fim da aula, o Prof. Yamada dá um aviso sobre a prova final.",
+      "speakers": [
+        {
+          "id": "yamada",
+          "name": "Prof. Yamada",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "os-1",
+          "speaker": "yamada",
+          "target": "みなさん、おしらせが あります。",
+          "translation": "Pessoal, tenho um comunicado.",
+          "transliteration": "Minasan, oshirase ga arimasu."
+        },
+        {
+          "id": "os-2",
+          "speaker": "yamada",
+          "target": "{来週|らいしゅう}の {金|きん}よう{日|び}に さいごの しけんが あります。",
+          "translation": "Na sexta-feira da semana que vem, haverá a prova final.",
+          "transliteration": "Raishū no kin'yōbi ni saigo no shiken ga arimasu."
+        },
+        {
+          "id": "os-3",
+          "speaker": "yamada",
+          "target": "ばしょは この きょうしつじゃありません。{二|に}かいの {大|おお}きい きょうしつです。",
+          "translation": "O local não é esta sala. É a sala grande do segundo andar.",
+          "transliteration": "Basho wa kono kyōshitsu ja arimasen. Nikai no ōkii kyōshitsu desu."
+        },
+        {
+          "id": "os-4",
+          "speaker": "yamada",
+          "target": "{九時|くじ}から はじめますから、{八時|はちじ}{五十分|ごじゅっぷん}までに {来|き}て ください。",
+          "translation": "Começamos às nove, então venham até as oito e cinquenta.",
+          "transliteration": "Kuji kara hajimemasu kara, hachiji gojuppun made ni kite kudasai.",
+          "note": "〜までに = até (o prazo de)…"
+        },
+        {
+          "id": "os-5",
+          "speaker": "yamada",
+          "target": "それから、レポートの しめきりは {水|すい}よう{日|び}です。",
+          "translation": "Além disso, o prazo do relatório é quarta-feira.",
+          "transliteration": "Sorekara, repōto no shimekiri wa suiyōbi desu."
+        },
+        {
+          "id": "os-6",
+          "speaker": "yamada",
+          "target": "つごうが わるい {人|ひと}は、メールで れんらくして ください。",
+          "translation": "Quem não puder, entre em contato por e-mail.",
+          "transliteration": "Tsugō ga warui hito wa, mēru de renraku shite kudasai."
+        },
+        {
+          "id": "os-7",
+          "speaker": "yamada",
+          "target": "しつもんが ありますか。…では、がんばって ください。",
+          "translation": "Alguma pergunta? …Então, boa sorte.",
+          "transliteration": "Shitsumon ga arimasu ka. …Dewa, ganbatte kudasai.",
+          "note": "がんばって ください = esforce-se / boa sorte."
+        }
+      ]
+    },
+    {
+      "id": "sit-tomodachi",
+      "title": "Agora somos amigos",
+      "estimatedMinutes": 5,
+      "context": "Depois da aula, a Ana e o Pedro decidem conversar no estilo casual e combinam de estudar juntos.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tm-1",
+          "speaker": "pedro",
+          "target": "アナさん、これからは「です・ます」じゃなくて、ふつうに {話|はな}さない？",
+          "translation": "Ana, de agora em diante, que tal falarmos normal, sem です・ます?",
+          "transliteration": "Ana-san, korekara wa \"desu masu\" ja nakute, futsū ni hanasanai?",
+          "note": "ふつうに {話|はな}す = falar normalmente (no estilo comum)."
+        },
+        {
+          "id": "tm-2",
+          "speaker": "ana",
+          "target": "うん、いいよ！ ペドロ、レポート もう {書|か}いた？",
+          "translation": "Pode ser! Pedro, já escreveu o relatório?",
+          "transliteration": "Un, ii yo! Pedoro, repōto mō kaita?"
+        },
+        {
+          "id": "tm-3",
+          "speaker": "pedro",
+          "target": "ううん、まだ {書|か}いていない。アルバイトが いそがしかったから。",
+          "translation": "Não, ainda não. Porque o bico estava puxado.",
+          "transliteration": "Ūn, mada kaite inai. Arubaito ga isogashikatta kara.",
+          "note": "{書|か}いていない: forma comum de {書|か}いていません."
+        },
+        {
+          "id": "tm-4",
+          "speaker": "ana",
+          "target": "しめきりは {水|すい}よう{日|び}だよ。あと {三日|みっか}しか ないよ。",
+          "translation": "O prazo é quarta. Só faltam três dias.",
+          "transliteration": "Shimekiri wa suiyōbi da yo. Ato mikka shika nai yo.",
+          "note": "あと〜しか ない = só faltam…"
+        },
+        {
+          "id": "tm-5",
+          "speaker": "pedro",
+          "target": "うそ！ はやく {書|か}いた ほうが いいね。",
+          "translation": "Sério?! É melhor eu escrever logo.",
+          "transliteration": "Uso! Hayaku kaita hō ga ii ne."
+        },
+        {
+          "id": "tm-6",
+          "speaker": "ana",
+          "target": "あした、いっしょに としょかんで べんきょうしない？",
+          "translation": "Amanhã, vamos estudar juntos na biblioteca?",
+          "transliteration": "Ashita, issho ni toshokan de benkyō shinai?"
+        },
+        {
+          "id": "tm-7",
+          "speaker": "pedro",
+          "target": "あしたは アルバイトだけど、{午後|ごご}は ひまだよ。",
+          "translation": "Amanhã tenho o bico, mas à tarde estou livre.",
+          "transliteration": "Ashita wa arubaito da kedo, gogo wa hima da yo."
+        },
+        {
+          "id": "tm-8",
+          "speaker": "ana",
+          "target": "じゃあ、{二時|にじ}に としょかんの {前|まえ}で。またね！",
+          "translation": "Então, às duas, na frente da biblioteca. Até!",
+          "transliteration": "Jā, niji ni toshokan no mae de. Mata ne!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Qual frase está no estilo casual?",
+      "type": "multiple_choice",
+      "question": "Ainda não escrevi.",
+      "options": [
+        "まだ {書|か}いていない。",
+        "まだ {書|か}いていません。",
+        "まだ {書|か}きませんでした。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Só faltam três dias.\"",
+      "type": "fill_blank",
+      "text": "あと {三日|みっか}[[1]] ないよ。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "しか"
+          ]
+        }
+      ],
+      "wordBank": [
+        "しか",
+        "だけ",
+        "まで"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "しめきり",
+      "options": [
+        "prazo final",
+        "comunicado",
+        "local"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "つごうが わるいです",
+      "options": [
+        "não dá para mim (horário)",
+        "não estou bem de saúde",
+        "o tempo está ruim"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "listening",
+      "prompt": "Ouça o aviso do professor.",
+      "type": "listening",
+      "sentenceId": "os-2",
+      "mode": "choose_text",
+      "question": "しけんは いつですか。",
+      "options": [
+        "{来週|らいしゅう}の {金|きん}よう{日|び}",
+        "{来週|らいしゅう}の {水|すい}よう{日|び}",
+        "あしたの {金|きん}よう{日|び}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Ouça o aviso do professor.",
+      "type": "listening",
+      "sentenceId": "os-3",
+      "mode": "choose_text",
+      "question": "しけんの ばしょは どこですか。",
+      "options": [
+        "{二|に}かいの {大|おお}きい きょうしつ",
+        "この きょうしつ",
+        "としょかん"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Ouça o aviso do professor.",
+      "type": "listening",
+      "sentenceId": "os-4",
+      "mode": "choose_text",
+      "question": "{学生|がくせい}は {何時|なんじ}までに {来|き}ますか。",
+      "options": [
+        "{八時|はちじ}{五十分|ごじゅっぷん}",
+        "{九時|くじ}",
+        "{八時|はちじ}{半|はん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro e responda.",
+      "type": "listening",
+      "sentenceId": "tm-7",
+      "mode": "choose_text",
+      "question": "ペドロさんは あした いつ ひまですか。",
+      "options": [
+        "{午後|ごご}",
+        "あさ",
+        "よる"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "アナさんへ\n{今日|きょう}は {母|はは}と {買|か}いものに {行|い}きますから、ばんごはんは うちで {食|た}べません。{十時|じゅうじ}ごろ かえります。ゆいの しゅくだいを {見|み}て ください。\n{山田|やまだ}",
+      "question": "アナさんは {何|なに}を しますか。",
+      "options": [
+        "ゆいちゃんの しゅくだいを {見|み}ます。",
+        "{買|か}いものに {行|い}きます。",
+        "ばんごはんを つくります。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e10",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "【こうえんの おしらせ】\n・こうえんの {中|なか}で じてんしゃに のらないで ください。\n・いぬと いっしょに {入|はい}っても いいです。\n・{花|はな}を とるのは きんしです。",
+      "question": "こうえんで {何|なに}を しても いいですか。",
+      "options": [
+        "いぬと さんぽします。",
+        "じてんしゃに のります。",
+        "{花|はな}を とります。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "あて{先|さき}：{山田先生|やまだせんせい}\n{山田先生|やまだせんせい}\n{金|きん}よう{日|び}の しけんですが、{父|ちち}が {日本|にほん}へ {来|き}ますから、くうこうへ {行|い}きます。{月|げつ}よう{日|び}に しけんを うけても いいですか。\nペドロ・シウバ",
+      "question": "ペドロさんは いつ しけんを うけたいですか。",
+      "options": [
+        "{月|げつ}よう{日|び}",
+        "{金|きん}よう{日|び}",
+        "{水|すい}よう{日|び}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "tm-3",
+      "mode": "choose_text",
+      "options": [
+        "ううん、まだ {書|か}いていない。アルバイトが いそがしかったから。",
+        "うん、もう {書|か}いた。アルバイトが ひまだったから。",
+        "ううん、まだ {書|か}いていない。アルバイトが ないから。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Monte a frase casual: \"É melhor eu escrever logo.\"",
+      "type": "ordering",
+      "tokens": [
+        "はやく",
+        "{書|か}いた",
+        "ほうが いいね"
+      ],
+      "distractors": [
+        "{書|か}く ほうが"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

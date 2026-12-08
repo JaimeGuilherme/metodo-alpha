@@ -1,0 +1,890 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l4",
+  "topicId": "basico-t1",
+  "title": "Países e nacionalidades",
+  "summary": "Where are you from?, o to be completo (we, they), a negativa com not e as respostas curtas.",
+  "objectives": [
+    "Perguntar e dizer de onde você é",
+    "Usar we are e they are",
+    "Negar com not (isn't, aren't, I'm not)",
+    "Fazer perguntas com to be e dar respostas curtas"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-from",
+      "term": "from",
+      "meaning": "de (origem)",
+      "pos": "preposição",
+      "transliteration": "/frʌm/",
+      "exampleSentenceIds": [
+        "t1l4-s2"
+      ],
+      "note": "Origem: *I'm from Brazil.* Na fala rápida, fica fraco: /frəm/."
+    },
+    {
+      "id": "v-where-are-you-from",
+      "term": "Where are you from?",
+      "meaning": "De onde você é?",
+      "pos": "expressão",
+      "transliteration": "/ˌwer ɚ jə ˈfrʌm/",
+      "exampleSentenceIds": [
+        "t1l4-s1"
+      ],
+      "note": "O *from* fica no **fim** da pergunta. ✗ *From where are you?*"
+    },
+    {
+      "id": "v-brazil",
+      "term": "Brazil",
+      "meaning": "Brasil",
+      "pos": "substantivo (país)",
+      "transliteration": "/brəˈzɪl/",
+      "exampleSentenceIds": [
+        "t1l4-s2"
+      ],
+      "note": "Escreve-se com **z**. A sílaba forte é a última: \"brəZIL\"."
+    },
+    {
+      "id": "v-brazilian",
+      "term": "Brazilian",
+      "meaning": "brasileiro, brasileira",
+      "pos": "adjetivo (nacionalidade)",
+      "transliteration": "/brəˈzɪliən/",
+      "exampleSentenceIds": [
+        "t1l4-s3"
+      ],
+      "note": "Nacionalidades têm letra **maiúscula** em inglês, e não variam em gênero nem número."
+    },
+    {
+      "id": "v-united-states",
+      "term": "the United States",
+      "meaning": "os Estados Unidos",
+      "pos": "substantivo (país)",
+      "transliteration": "/ðə juːˌnaɪtɪd ˈsteɪts/",
+      "exampleSentenceIds": [
+        "t1l4-s4"
+      ],
+      "note": "Sempre com *the*. Também se diz *the US* /ðə ˌjuː ˈes/."
+    },
+    {
+      "id": "v-american",
+      "term": "American",
+      "meaning": "americano, americana (dos EUA)",
+      "pos": "adjetivo (nacionalidade)",
+      "transliteration": "/əˈmerɪkən/",
+      "exampleSentenceIds": [
+        "t1l4-s5"
+      ],
+      "note": "Em inglês, *American* é quem é dos Estados Unidos."
+    },
+    {
+      "id": "v-japan",
+      "term": "Japan",
+      "meaning": "Japão",
+      "pos": "substantivo (país)",
+      "transliteration": "/dʒəˈpæn/",
+      "exampleSentenceIds": [
+        "t1l4-s14"
+      ],
+      "note": "Sílaba forte no fim: \"djəPAN\"."
+    },
+    {
+      "id": "v-japanese",
+      "term": "Japanese",
+      "meaning": "japonês, japonesa; a língua japonesa",
+      "pos": "adjetivo (nacionalidade)",
+      "transliteration": "/ˌdʒæpəˈniːz/",
+      "exampleSentenceIds": [
+        "t1l4-s8"
+      ],
+      "note": "A sílaba forte muda de lugar: JaPAN → JapaNESE."
+    },
+    {
+      "id": "v-spain",
+      "term": "Spain",
+      "meaning": "Espanha",
+      "pos": "substantivo (país)",
+      "transliteration": "/speɪn/",
+      "exampleSentenceIds": [
+        "t1l4-s9"
+      ],
+      "note": "Começa direto no *s*: \"spein\". Não diga \"Ispein\"."
+    },
+    {
+      "id": "v-spanish",
+      "term": "Spanish",
+      "meaning": "espanhol, espanhola; a língua espanhola",
+      "pos": "adjetivo (nacionalidade)",
+      "transliteration": "/ˈspænɪʃ/",
+      "exampleSentenceIds": [
+        "t1l4-s7"
+      ],
+      "note": "Mesmo cuidado: \"SPAnish\", sem \"i\" no começo."
+    },
+    {
+      "id": "v-mexico",
+      "term": "Mexico",
+      "meaning": "México",
+      "pos": "substantivo (país)",
+      "transliteration": "/ˈmeksɪkoʊ/",
+      "exampleSentenceIds": [
+        "t1l4-s6"
+      ],
+      "note": "O *x* soa /ks/: \"MÉK-si-kou\"."
+    },
+    {
+      "id": "v-mexican",
+      "term": "Mexican",
+      "meaning": "mexicano, mexicana",
+      "pos": "adjetivo (nacionalidade)",
+      "transliteration": "/ˈmeksɪkən/",
+      "exampleSentenceIds": [
+        "t1l4-s6"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-to-be-completo",
+      "title": "To be completo: we e they",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Faltavam duas pessoas: **we** (nós) e **they** (eles, elas). As duas usam **are**, como *you*. E *you* serve para \"você\" e para \"vocês\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "Forma cheia",
+            "Contração"
+          ],
+          "rows": [
+            [
+              "eu",
+              "I am",
+              "I'm"
+            ],
+            [
+              "você / vocês",
+              "you are",
+              "you're"
+            ],
+            [
+              "ele / ela / coisa",
+              "he / she / it is",
+              "he's / she's / it's"
+            ],
+            [
+              "nós",
+              "we are",
+              "we're"
+            ],
+            [
+              "eles, elas",
+              "they are",
+              "they're"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s17"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *we're* /wɪr/ e *they're* /ðer/ têm uma sílaba só. O *th* de *they* é /ð/: língua entre os dentes, com a voz vibrando."
+        }
+      ],
+      "practice": [
+        "e10"
+      ]
+    },
+    {
+      "id": "g-negativa",
+      "title": "Negativa: not",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para negar, coloque **not** depois do verbo. Na fala, use as contrações:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma cheia",
+            "Contração"
+          ],
+          "rows": [
+            [
+              "I am not",
+              "I'm not"
+            ],
+            [
+              "you / we / they are not",
+              "you / we / they aren't"
+            ],
+            [
+              "he / she / it is not",
+              "he / she / it isn't"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I amn't* → ✓ *I'm not* (com *I*, só existe *I'm not*).\n- ✗ *I no am Spanish.* → ✓ *I'm not Spanish.* O \"não\" do português vira *not*, depois do verbo."
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-perguntas-to-be",
+      "title": "Perguntas e respostas curtas",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar, **inverta** o sujeito e o verbo: *You are Brazilian.* → **Are you** Brazilian?"
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta com to be",
+          "slots": [
+            {
+              "text": "Are / Is",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s14"
+        },
+        {
+          "type": "text",
+          "md": "Responda com **Yes** ou **No** + sujeito + verbo. Não repita a frase toda:\n\n- *Are you Brazilian?* → **Yes, I am.** / **No, I'm not.**\n- *Is he from Mexico?* → **Yes, he is.** / **No, he isn't.**\n- *Are they from Japan?* → **Yes, they are.** / **No, they aren't.**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Na resposta curta **afirmativa**, não se contrai: ✗ *Yes, I'm.* → ✓ *Yes, I am.*"
+        },
+        {
+          "type": "text",
+          "md": "Para perguntar a origem: **Where are you from?** → *I'm from Brazil.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l4-s2"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nacionalidades e línguas têm letra maiúscula: *Brazilian*, *Japanese*, *Spanish*. E várias nacionalidades são também o nome da língua: *Japanese* = japonês (a pessoa e a língua)."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e14"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l4-s1",
+      "target": "Where are you from?",
+      "translation": "De onde você é?",
+      "literal": "Onde você é de?"
+    },
+    {
+      "id": "t1l4-s2",
+      "target": "I'm from Brazil.",
+      "translation": "Eu sou do Brasil."
+    },
+    {
+      "id": "t1l4-s3",
+      "target": "Bia is Brazilian.",
+      "translation": "A Bia é brasileira."
+    },
+    {
+      "id": "t1l4-s4",
+      "target": "We're from the United States.",
+      "translation": "Nós somos dos Estados Unidos.",
+      "highlight": [
+        "We're"
+      ]
+    },
+    {
+      "id": "t1l4-s5",
+      "target": "Emma and Tom are American.",
+      "translation": "A Emma e o Tom são americanos."
+    },
+    {
+      "id": "t1l4-s6",
+      "target": "Sam is from Mexico. He's Mexican.",
+      "translation": "O Sam é do México. Ele é mexicano."
+    },
+    {
+      "id": "t1l4-s7",
+      "target": "I'm not Spanish.",
+      "translation": "Eu não sou espanhol.",
+      "highlight": [
+        "not"
+      ]
+    },
+    {
+      "id": "t1l4-s8",
+      "target": "She isn't Japanese.",
+      "translation": "Ela não é japonesa.",
+      "highlight": [
+        "isn't"
+      ]
+    },
+    {
+      "id": "t1l4-s9",
+      "target": "They aren't from Spain.",
+      "translation": "Eles não são da Espanha.",
+      "highlight": [
+        "aren't"
+      ]
+    },
+    {
+      "id": "t1l4-s10",
+      "target": "Are you Brazilian?",
+      "translation": "Você é brasileira?"
+    },
+    {
+      "id": "t1l4-s11",
+      "target": "Yes, I am.",
+      "translation": "Sim, sou."
+    },
+    {
+      "id": "t1l4-s12",
+      "target": "Is he from Mexico?",
+      "translation": "Ele é do México?"
+    },
+    {
+      "id": "t1l4-s13",
+      "target": "No, he isn't.",
+      "translation": "Não, não é."
+    },
+    {
+      "id": "t1l4-s14",
+      "target": "Are they from Japan?",
+      "translation": "Eles são do Japão?"
+    },
+    {
+      "id": "t1l4-s15",
+      "target": "No, they aren't. They're from Spain.",
+      "translation": "Não, não são. Eles são da Espanha."
+    },
+    {
+      "id": "t1l4-s16",
+      "target": "Bia and Rafa are from Brazil.",
+      "translation": "A Bia e o Rafa são do Brasil."
+    },
+    {
+      "id": "t1l4-s17",
+      "target": "They're American, and we're Brazilian.",
+      "translation": "Eles são americanos, e nós somos brasileiros.",
+      "highlight": [
+        "They're",
+        "we're"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l4-d1",
+      "title": "De onde você é?",
+      "context": "Manhã no café. O Sam já conhece a Bia pelo nome no copo e puxa conversa.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l4-d1-1",
+          "target": "Good morning, Bia! How are you?",
+          "translation": "Bom dia, Bia! Como vai?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l4-d1-2",
+          "target": "I'm fine, thank you. And you?",
+          "translation": "Estou bem, obrigada. E você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-3",
+          "target": "I'm OK. Bia, where are you from?",
+          "translation": "Estou bem. Bia, de onde você é?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l4-d1-4",
+          "target": "I'm from Brazil.",
+          "translation": "Sou do Brasil.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-5",
+          "target": "Brazil! Are you from Rio?",
+          "translation": "Brasil! Você é do Rio?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l4-d1-6",
+          "target": "No, I'm not. I'm from Belo Horizonte. And you? Are you American?",
+          "translation": "Não, não sou. Sou de Belo Horizonte. E você? Você é americano?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-7",
+          "target": "No, I'm not. I'm Mexican. I'm from Mexico.",
+          "translation": "Não, não sou. Sou mexicano. Sou do México.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l4-d1-8",
+          "target": "Oh, Mexico!",
+          "translation": "Ah, do México!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d1-9",
+          "target": "Yes! Emma and Tom are American. They're from Chicago.",
+          "translation": "Isso! A Emma e o Tom são americanos. Eles são de Chicago.",
+          "speaker": "sam"
+        }
+      ]
+    },
+    {
+      "id": "t1l4-d2",
+      "title": "E a Linda?",
+      "context": "No escritório, a Bia conversa com a Emma sobre os vizinhos.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l4-d2-1",
+          "target": "Emma, are you from Chicago?",
+          "translation": "Emma, você é de Chicago?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d2-2",
+          "target": "Yes, I am. Tom and I are from Chicago.",
+          "translation": "Sim, sou. O Tom e eu somos de Chicago.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l4-d2-3",
+          "target": "Is Linda from Chicago?",
+          "translation": "A Linda é de Chicago?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d2-4",
+          "target": "No, she isn't. She's from New York.",
+          "translation": "Não, não é. Ela é de Nova York.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l4-d2-5",
+          "target": "Is she American?",
+          "translation": "Ela é americana?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l4-d2-6",
+          "target": "Yes, she is.",
+          "translation": "Sim, é.",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Quem é do Japão é…",
+      "question": "Japan → ?",
+      "options": [
+        "Japanese",
+        "Japan",
+        "Japonese"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Japan* (país) → *Japanese* (nacionalidade e língua).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu sou do Brasil.\"",
+      "text": "I'm [[1]] Brazil.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "from"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com a negativa: \"Eles não são da Espanha.\"",
+      "text": "They [[1]] from Spain.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "aren't",
+            "are not"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com a negativa: \"Ela não é japonesa.\"",
+      "text": "She [[1]] Japanese.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "isn't",
+            "is not"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta: *Are you Brazilian?* Qual resposta está correta?",
+      "question": "Are you Brazilian?",
+      "options": [
+        "Yes, I am.",
+        "Yes, I'm.",
+        "Yes, I'm am."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Na resposta curta afirmativa, o verbo fica sem contração: *Yes, I am.*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Ele é do México?\"",
+      "sentenceId": "t1l4-s12",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Eles são do Japão?\"",
+      "sentenceId": "t1l4-s14",
+      "use": [
+        "practice"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t1l4-s15",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "No, they aren't. They're from Spain.",
+        "No, they are. They're from Spain.",
+        "No, they aren't. They're from Japan."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l4-s4",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Nós somos dos Estados Unidos.",
+        "Eles são dos Estados Unidos.",
+        "Nós não somos dos Estados Unidos."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Emma and Tom ___ American.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Duas pessoas = *they* → **are**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em qual palavra a sílaba forte é a **última**?",
+      "question": "Escolha a palavra.",
+      "options": [
+        "Japanese",
+        "Mexico",
+        "Spanish"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*JapaNESE* tem a força no fim; *MEXico* e *SPAnish*, no começo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I'm not Spanish.",
+        "I amn't Spanish.",
+        "I no am Spanish."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Com *I*, a negativa é sempre *I'm not*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a pergunta que você ouviu.",
+      "sentenceId": "t1l4-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Where are you from?"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como perguntar de onde a pessoa é?",
+      "question": "Escolha a pergunta certa.",
+      "options": [
+        "Where are you from?",
+        "From where are you?",
+        "Where you are from?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O *from* vai para o fim, e o verbo vem antes do sujeito: *Where **are you** from?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l4-s1",
+        "t1l4-s2",
+        "t1l4-s3",
+        "t1l4-s4",
+        "t1l4-s5",
+        "t1l4-s6",
+        "t1l4-s7",
+        "t1l4-s8",
+        "t1l4-s9",
+        "t1l4-s10",
+        "t1l4-s11",
+        "t1l4-s12",
+        "t1l4-s13",
+        "t1l4-s14",
+        "t1l4-s15",
+        "t1l4-s16",
+        "t1l4-s17",
+        "t1l4-d1-3",
+        "t1l4-d1-5",
+        "t1l4-d1-6",
+        "t1l4-d1-7",
+        "t1l4-d1-9",
+        "t1l4-d2-1",
+        "t1l4-d2-2",
+        "t1l4-d2-3",
+        "t1l4-d2-4",
+        "t1l4-d2-5",
+        "t1l4-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

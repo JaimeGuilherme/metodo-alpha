@@ -1,0 +1,804 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l4",
+  "topicId": "basico-t5",
+  "title": "Com que frequência?",
+  "summary": "Always, usually, often, sometimes e never na posição certa, How often…? e once, twice, three times.",
+  "objectives": [
+    "Usar os advérbios de frequência antes do verbo e depois de be",
+    "Perguntar com How often…?",
+    "Responder com once, twice e three times a week"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-always",
+      "term": "always",
+      "meaning": "sempre",
+      "pos": "advérbio de frequência",
+      "transliteration": "/ˈɑːlweɪz/",
+      "exampleSentenceIds": [
+        "t5l4-s1"
+      ],
+      "note": "100% das vezes."
+    },
+    {
+      "id": "v-usually",
+      "term": "usually",
+      "meaning": "geralmente, normalmente",
+      "pos": "advérbio de frequência",
+      "transliteration": "/ˈjuːʒuəli/",
+      "exampleSentenceIds": [
+        "t5l4-s2"
+      ],
+      "note": "Cerca de 80%. O *s* soa /ʒ/, como o \"j\" de \"já\": \"IÚU-jua-li\"."
+    },
+    {
+      "id": "v-often",
+      "term": "often",
+      "meaning": "com frequência, muitas vezes",
+      "pos": "advérbio de frequência",
+      "transliteration": "/ˈɑːfən/",
+      "exampleSentenceIds": [
+        "t5l4-s3"
+      ],
+      "note": "Cerca de 60%. O *t* costuma ser mudo: \"ÁA-fən\" (\"ÓF-tən\" também se ouve)."
+    },
+    {
+      "id": "v-sometimes",
+      "term": "sometimes",
+      "meaning": "às vezes",
+      "pos": "advérbio de frequência",
+      "transliteration": "/ˈsʌmtaɪmz/",
+      "exampleSentenceIds": [
+        "t5l4-s4"
+      ],
+      "note": "Cerca de 30%. Pode ir também no começo da frase: *Sometimes I study at the café.*"
+    },
+    {
+      "id": "v-never",
+      "term": "never",
+      "meaning": "nunca",
+      "pos": "advérbio de frequência",
+      "transliteration": "/ˈnevɚ/",
+      "exampleSentenceIds": [
+        "t5l4-s5"
+      ],
+      "note": "0%. Já é negativo: ✗ *She doesn't never watch TV.* → ✓ *She never watches TV.*"
+    },
+    {
+      "id": "v-how-often",
+      "term": "How often…?",
+      "meaning": "Com que frequência…?",
+      "pos": "expressão",
+      "transliteration": "/ˌhaʊ ˈɑːfən/",
+      "exampleSentenceIds": [
+        "t5l4-s7"
+      ]
+    },
+    {
+      "id": "v-once-a-week",
+      "term": "once a week",
+      "meaning": "uma vez por semana",
+      "pos": "expressão",
+      "transliteration": "/ˌwʌns ə ˈwiːk/",
+      "exampleSentenceIds": [
+        "t5l4-s7"
+      ],
+      "note": "*Once* = uma vez. Também *once a month* (por mês), *once a year* (por ano)."
+    },
+    {
+      "id": "v-twice-a-week",
+      "term": "twice a week",
+      "meaning": "duas vezes por semana",
+      "pos": "expressão",
+      "transliteration": "/ˌtwaɪs ə ˈwiːk/",
+      "exampleSentenceIds": [
+        "t5l4-s8"
+      ],
+      "note": "*Twice* = duas vezes. De três em diante: *three times a week*."
+    },
+    {
+      "id": "v-busy",
+      "term": "busy",
+      "meaning": "ocupado, ocupada",
+      "pos": "adjetivo",
+      "transliteration": "/ˈbɪzi/",
+      "exampleSentenceIds": [
+        "t5l4-s9"
+      ],
+      "note": "Soa \"BÍ-zi\", apesar do *u*."
+    },
+    {
+      "id": "v-happy",
+      "term": "happy",
+      "meaning": "feliz",
+      "pos": "adjetivo",
+      "transliteration": "/ˈhæpi/",
+      "exampleSentenceIds": [
+        "t5l4-s10"
+      ],
+      "note": "O mesmo *happy* de *Happy birthday!*"
+    },
+    {
+      "id": "v-sad",
+      "term": "sad",
+      "meaning": "triste",
+      "pos": "adjetivo",
+      "transliteration": "/sæd/",
+      "exampleSentenceIds": [
+        "t5l4-s11"
+      ],
+      "note": "/æ/ aberto: \"séd\". Não confunda com *said*."
+    },
+    {
+      "id": "v-on-time",
+      "term": "on time",
+      "meaning": "na hora, pontual",
+      "pos": "expressão",
+      "transliteration": "/ɑːn ˈtaɪm/",
+      "exampleSentenceIds": [
+        "t5l4-s6"
+      ],
+      "note": "O contrário é *late* (T4)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-frequencia",
+      "title": "Advérbios de frequência",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os advérbios de frequência dizem **quantas vezes** algo acontece: **always** (sempre) → **usually** (geralmente) → **often** (com frequência) → **sometimes** (às vezes) → **never** (nunca)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Posição",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "antes do verbo principal",
+              "Bia always gets up early."
+            ],
+            [
+              "depois de be (am, is, are)",
+              "Rafa is never on time."
+            ],
+            [
+              "com don't/doesn't: entre eles e o verbo",
+              "I don't often go out."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I go always to work by bus.* → ✓ *I **always go** to work by bus.*\n- ✗ *Always I'm busy.* → ✓ *I'm **always** busy.*\n- *Never* já é negativo: ✗ *I don't never…*"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-freq",
+          "title": "Do sempre ao nunca",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Frequência",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "always"
+                },
+                {
+                  "key": "k1",
+                  "label": "usually"
+                },
+                {
+                  "key": "k2",
+                  "label": "often"
+                },
+                {
+                  "key": "k3",
+                  "label": "sometimes"
+                },
+                {
+                  "key": "k4",
+                  "label": "never"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t5l4-s1"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t5l4-s2"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t5l4-s3"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t5l4-s4"
+            },
+            {
+              "coords": {
+                "d": "k4"
+              },
+              "sentenceId": "t5l4-s5"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-how-often",
+      "title": "How often…? e once / twice / three times",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar a frequência: **How often** + *do/does* + sujeito + verbo? A resposta pode usar um advérbio ou uma expressão: **once** (1 vez), **twice** (2 vezes), **three times** (3 vezes) + *a day / a week / a month / a year*. Também vale *every day*, do T4."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *often* com o *t* mudo é o mais comum no americano: \"ÁA-fən\". E *usually* tem o som /ʒ/ de \"já\" no meio."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Pontualidade importa nos EUA: chegar na hora (*on time*) a uma reunião ou consulta é o esperado. Em festas entre amigos, uns 10 a 15 minutos de atraso são aceitos."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l4-s1",
+      "target": "Bia always gets up early.",
+      "translation": "A Bia sempre se levanta cedo.",
+      "highlight": [
+        "always"
+      ]
+    },
+    {
+      "id": "t5l4-s2",
+      "target": "Emma usually goes to work by bike.",
+      "translation": "A Emma geralmente vai trabalhar de bicicleta.",
+      "highlight": [
+        "usually"
+      ]
+    },
+    {
+      "id": "t5l4-s3",
+      "target": "Tom often comes back home late.",
+      "translation": "O Tom volta para casa tarde com frequência.",
+      "highlight": [
+        "often"
+      ]
+    },
+    {
+      "id": "t5l4-s4",
+      "target": "Sam sometimes studies at the café.",
+      "translation": "O Sam às vezes estuda no café.",
+      "highlight": [
+        "sometimes"
+      ]
+    },
+    {
+      "id": "t5l4-s5",
+      "target": "Linda never watches TV.",
+      "translation": "A Linda nunca assiste TV.",
+      "highlight": [
+        "never"
+      ]
+    },
+    {
+      "id": "t5l4-s6",
+      "target": "Rafa is never on time!",
+      "translation": "O Rafa nunca chega na hora!",
+      "literal": "O Rafa nunca está na hora!",
+      "highlight": [
+        "is never"
+      ]
+    },
+    {
+      "id": "t5l4-s7",
+      "target": "How often do you go out? Once a week.",
+      "translation": "Com que frequência você sai? Uma vez por semana.",
+      "highlight": [
+        "How often",
+        "Once a week"
+      ]
+    },
+    {
+      "id": "t5l4-s8",
+      "target": "Emma goes to the park twice a week.",
+      "translation": "A Emma vai ao parque duas vezes por semana.",
+      "highlight": [
+        "twice a week"
+      ]
+    },
+    {
+      "id": "t5l4-s9",
+      "target": "I'm always busy on Monday.",
+      "translation": "Eu estou sempre ocupada na segunda.",
+      "highlight": [
+        "always"
+      ]
+    },
+    {
+      "id": "t5l4-s10",
+      "target": "Linda is usually happy.",
+      "translation": "A Linda geralmente está feliz."
+    },
+    {
+      "id": "t5l4-s11",
+      "target": "Rafa is sometimes sad on Sunday.",
+      "translation": "O Rafa às vezes fica triste no domingo."
+    },
+    {
+      "id": "t5l4-s12",
+      "target": "How often does Sam go back to Mexico? Once a year.",
+      "translation": "Com que frequência o Sam volta para o México? Uma vez por ano."
+    },
+    {
+      "id": "t5l4-s13",
+      "target": "We study English three times a week.",
+      "translation": "Nós estudamos inglês três vezes por semana.",
+      "note": "De três vezes em diante: número + *times*: *three times*, *four times*."
+    },
+    {
+      "id": "t5l4-s14",
+      "target": "Tom is often busy, and he's always on time.",
+      "translation": "O Tom está ocupado com frequência, e sempre chega na hora."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l4-d1",
+      "title": "Com que frequência?",
+      "context": "No café, o Sam e a Bia comparam os hábitos da semana.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l4-d1-1",
+          "target": "Bia, how often do you go out?",
+          "translation": "Bia, com que frequência você sai?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l4-d1-2",
+          "target": "Once a week. We usually go out on Friday.",
+          "translation": "Uma vez por semana. A gente geralmente sai na sexta.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l4-d1-3",
+          "target": "And how often does Rafa go out?",
+          "translation": "E com que frequência o Rafa sai?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l4-d1-4",
+          "target": "Rafa? He's always busy with his new job. And he's never on time!",
+          "translation": "O Rafa? Ele está sempre ocupado com o emprego novo. E nunca chega na hora!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l4-d1-5",
+          "target": "I'm sometimes late, too.",
+          "translation": "Eu também às vezes me atraso.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l4-d1-6",
+          "target": "You? No! You always open the café at seven.",
+          "translation": "Você? Não! Você sempre abre o café às sete.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l4-d1-7",
+          "target": "Yes! I'm always here at seven.",
+          "translation": "Isso! Eu sempre estou aqui às sete.",
+          "speaker": "sam"
+        }
+      ]
+    },
+    {
+      "id": "t5l4-d2",
+      "title": "A Linda está feliz",
+      "context": "Na escada do prédio, a Bia encontra a Linda sorrindo.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l4-d2-1",
+          "target": "Linda, you're always happy!",
+          "translation": "Linda, você está sempre feliz!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l4-d2-2",
+          "target": "I'm usually happy. I'm sometimes sad, too.",
+          "translation": "Eu geralmente estou feliz. Às vezes fico triste também.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l4-d2-3",
+          "target": "How often does your son come here?",
+          "translation": "Com que frequência o seu filho vem aqui?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l4-d2-4",
+          "target": "Twice a month. He comes on Sunday with his children.",
+          "translation": "Duas vezes por mês. Ele vem no domingo com os filhos.",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Onde vai o *always*?",
+      "question": "Bia ___ early.",
+      "options": [
+        "always gets up",
+        "gets always up",
+        "gets up always"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Advérbio de frequência **antes** do verbo principal.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Rafa is never on time.",
+        "Rafa never is on time.",
+        "Rafa is on time never."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Com *be*, o advérbio vem **depois**: *is never*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com *usually*: \"A Emma geralmente vai trabalhar de bicicleta.\"",
+      "text": "Emma [[1]] goes to work by bike.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "usually"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Linda never watches TV.",
+        "Linda doesn't never watch TV.",
+        "Linda never watch TV."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Never* já é negativo, e com *Linda* o verbo ganha -es: *watches*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual advérbio indica a maior frequência?",
+      "question": "Escolha o advérbio.",
+      "options": [
+        "always",
+        "often",
+        "sometimes"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"duas vezes por semana\"?",
+      "question": "duas vezes por semana",
+      "options": [
+        "twice a week",
+        "two once a week",
+        "two week"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta e a resposta: \"Com que frequência você sai? Uma vez por semana.\"",
+      "sentenceId": "t5l4-s7",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l4-s3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Tom often comes back home late.",
+        "Tom never comes back home late.",
+        "Tom often comes back home early."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l4-s4",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O Sam às vezes estuda no café.",
+        "O Sam sempre estuda no café.",
+        "O Sam nunca estuda no café."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *busy*?",
+      "question": "I'm always busy on Monday.",
+      "options": [
+        "ocupado",
+        "cansado",
+        "feliz"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l4-s5",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Linda never watches TV."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O contrário de *late* é…",
+      "question": "late ↔ ?",
+      "options": [
+        "on time",
+        "busy",
+        "often"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu estou sempre ocupada na segunda.\"",
+      "sentenceId": "t5l4-s9",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l4-s1",
+        "t5l4-s2",
+        "t5l4-s3",
+        "t5l4-s4",
+        "t5l4-s5",
+        "t5l4-s6",
+        "t5l4-s7",
+        "t5l4-s8",
+        "t5l4-s9",
+        "t5l4-s10",
+        "t5l4-s11",
+        "t5l4-s12",
+        "t5l4-s13",
+        "t5l4-s14",
+        "t5l4-d1-1",
+        "t5l4-d1-2",
+        "t5l4-d1-3",
+        "t5l4-d1-4",
+        "t5l4-d1-5",
+        "t5l4-d1-6",
+        "t5l4-d1-7",
+        "t5l4-d2-1",
+        "t5l4-d2-2",
+        "t5l4-d2-3",
+        "t5l4-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

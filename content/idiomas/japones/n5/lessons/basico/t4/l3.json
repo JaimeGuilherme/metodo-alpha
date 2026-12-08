@@ -1,0 +1,842 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l3",
+  "topicId": "basico-t4",
+  "title": "Milhares, preços e compras: 千, 万, 円 e 〜をください",
+  "summary": "Os números grandes (千 e 万), os preços em 円, como perguntar \"quanto custa?\" e como pedir algo numa loja.",
+  "objectives": [
+    "Dizer números até 99.999 com 千 e 万",
+    "Perguntar preços com いくらですか",
+    "Pedir algo com 〜を ください",
+    "Ler e escrever 千, 万, 円 e 店"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "千",
+      "万",
+      "円",
+      "店"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-sen",
+      "char": "千",
+      "script": "kanji",
+      "meaning": "mil",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "セン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ち"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{千|せん}",
+          "meaning": "mil",
+          "vocabId": "v-sen"
+        },
+        {
+          "word": "{三千|さんぜん}",
+          "meaning": "três mil"
+        }
+      ],
+      "mnemonic": "Um 十 (dez) com um traço inclinado no alto."
+    },
+    {
+      "id": "k-man",
+      "char": "万",
+      "script": "kanji",
+      "meaning": "dez mil",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "マン",
+            "バン"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{一万|いちまん}",
+          "meaning": "dez mil",
+          "vocabId": "v-man"
+        }
+      ]
+    },
+    {
+      "id": "k-en",
+      "char": "円",
+      "script": "kanji",
+      "meaning": "iene; círculo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "エン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "まる.い"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "〜{円|えん}",
+          "meaning": "… ienes",
+          "vocabId": "v-en"
+        },
+        {
+          "word": "{百円|ひゃくえん}",
+          "meaning": "cem ienes"
+        }
+      ],
+      "mnemonic": "Uma moldura com uma moeda dentro."
+    },
+    {
+      "id": "k-mise",
+      "char": "店",
+      "script": "kanji",
+      "meaning": "loja",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "テン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "みせ"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{店|みせ}",
+          "meaning": "loja",
+          "vocabId": "v-mise"
+        }
+      ],
+      "mnemonic": "Um telhado aberto (广) sobre um balcão: a loja."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-sen",
+      "term": "{千|せん}",
+      "meaning": "mil (1.000)",
+      "pos": "número",
+      "transliteration": "sen",
+      "exampleSentenceIds": [
+        "s-sen"
+      ],
+      "note": "1.000 é só 千 (sem いち)."
+    },
+    {
+      "id": "v-man",
+      "term": "{一万|いちまん}",
+      "meaning": "dez mil (10.000)",
+      "pos": "número",
+      "transliteration": "ichiman",
+      "exampleSentenceIds": [
+        "s-man"
+      ],
+      "note": "Atenção: 10.000 é 一万 (com いち)."
+    },
+    {
+      "id": "v-en",
+      "term": "〜{円|えん}",
+      "meaning": "… ienes (moeda japonesa)",
+      "pos": "sufixo",
+      "transliteration": "-en",
+      "exampleSentenceIds": [
+        "s-en"
+      ]
+    },
+    {
+      "id": "v-mise",
+      "term": "{店|みせ}",
+      "meaning": "loja",
+      "pos": "substantivo",
+      "transliteration": "mise",
+      "exampleSentenceIds": [
+        "s-mise"
+      ]
+    },
+    {
+      "id": "v-ikura",
+      "term": "いくら",
+      "meaning": "quanto (custa)?",
+      "pos": "interrogativo",
+      "transliteration": "ikura",
+      "exampleSentenceIds": [
+        "s-ikura"
+      ]
+    },
+    {
+      "id": "v-kudasai",
+      "term": "〜を ください",
+      "meaning": "…, por favor (me dê)",
+      "pos": "expressão",
+      "transliteration": "~o kudasai",
+      "exampleSentenceIds": [
+        "s-kudasai"
+      ]
+    },
+    {
+      "id": "v-konbini",
+      "term": "コンビニ",
+      "meaning": "loja de conveniência",
+      "pos": "substantivo",
+      "transliteration": "konbini",
+      "exampleSentenceIds": [
+        "s-konbini"
+      ]
+    },
+    {
+      "id": "v-reji",
+      "term": "レジ",
+      "meaning": "caixa (de pagamento)",
+      "pos": "substantivo",
+      "transliteration": "reji",
+      "exampleSentenceIds": [
+        "s-reji"
+      ]
+    },
+    {
+      "id": "v-saifu",
+      "term": "さいふ",
+      "meaning": "carteira",
+      "pos": "substantivo",
+      "transliteration": "saifu",
+      "exampleSentenceIds": [
+        "s-saifu"
+      ]
+    },
+    {
+      "id": "v-onigiri",
+      "term": "おにぎり",
+      "meaning": "bolinho de arroz (onigiri)",
+      "pos": "substantivo",
+      "transliteration": "onigiri",
+      "exampleSentenceIds": [
+        "s-ikura"
+      ]
+    },
+    {
+      "id": "v-suupaa",
+      "term": "スーパー",
+      "meaning": "supermercado",
+      "pos": "substantivo",
+      "transliteration": "sūpā",
+      "exampleSentenceIds": [
+        "s-suupaa"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-sen-man",
+      "title": "千 e 万: os números grandes",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Kanji",
+            "Leitura"
+          ],
+          "rows": [
+            [
+              "1.000",
+              "{千|せん}",
+              "せん"
+            ],
+            [
+              "3.000",
+              "{三千|さんぜん}",
+              "さん**ぜん**"
+            ],
+            [
+              "8.000",
+              "{八千|はっせん}",
+              "はっ**せん**"
+            ],
+            [
+              "10.000",
+              "{一万|いちまん}",
+              "いちまん"
+            ],
+            [
+              "25.000",
+              "{二万五千|にまんごせん}",
+              "にまんごせん"
+            ],
+            [
+              "100.000",
+              "{十万|じゅうまん}",
+              "じゅうまん"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O japonês conta em blocos de **4 zeros**: 万 = 10.000. Por isso 100.000 é 十万 (\"dez dez-mil\"), e não \"cem mil\"."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "1.000 é só 千, mas 10.000 é **一万** (com いち)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sanzen"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-man"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-sen",
+          "title": "Os milhares que mudam de som",
+          "dimensions": [
+            {
+              "key": "milhar",
+              "label": "Milhar",
+              "values": [
+                {
+                  "key": "1000",
+                  "label": "1.000"
+                },
+                {
+                  "key": "3000",
+                  "label": "3.000"
+                },
+                {
+                  "key": "8000",
+                  "label": "8.000"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "milhar": "1000"
+              },
+              "sentenceId": "s-sen"
+            },
+            {
+              "coords": {
+                "milhar": "3000"
+              },
+              "sentenceId": "s-sanzen"
+            },
+            {
+              "coords": {
+                "milhar": "8000"
+              },
+              "sentenceId": "s-hassen"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-ikura",
+      "title": "いくらですか: quanto custa?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "この おにぎり",
+              "role": "coisa",
+              "fixed": false
+            },
+            {
+              "text": "は",
+              "fixed": true
+            },
+            {
+              "text": "いくらですか",
+              "role": "quanto custa?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "A resposta é **preço + 円です**."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "No Japão, a etiqueta pode mostrar o preço com imposto (ぜいこみ) ou sem imposto (ぜいぬき). Confira antes de ir ao caixa."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ikura"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-onigiri"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-kudasai",
+      "title": "〜を ください: pedir algo",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**[coisa] を ください** = \"me dê…, por favor\". Serve em lojas, restaurantes e ao pedir algo a alguém."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Apontando: これを ください (este, perto de mim) / それを ください (esse, perto de você)."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "ください serve para **pedir**; どうぞ, para **oferecer**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kudasai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kudasai2"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e11"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-sen",
+      "target": "{千|せん}{円|えん}です。",
+      "translation": "São mil ienes.",
+      "transliteration": "Sen en desu."
+    },
+    {
+      "id": "s-sanzen",
+      "target": "{三千|さんぜん}{円|えん}です。",
+      "translation": "São três mil ienes.",
+      "transliteration": "Sanzen en desu."
+    },
+    {
+      "id": "s-hassen",
+      "target": "{八千|はっせん}{円|えん}です。",
+      "translation": "São oito mil ienes.",
+      "transliteration": "Hassen en desu."
+    },
+    {
+      "id": "s-man",
+      "target": "この かばんは {一万|いちまん}{円|えん}です。",
+      "translation": "Esta bolsa custa dez mil ienes.",
+      "transliteration": "Kono kaban wa ichiman en desu."
+    },
+    {
+      "id": "s-en",
+      "target": "この ペンは {百|ひゃく}{円|えん}です。",
+      "translation": "Esta caneta custa cem ienes.",
+      "transliteration": "Kono pen wa hyaku en desu."
+    },
+    {
+      "id": "s-mise",
+      "target": "あの {店|みせ}は コンビニです。",
+      "translation": "Aquela loja é uma loja de conveniência.",
+      "transliteration": "Ano mise wa konbini desu."
+    },
+    {
+      "id": "s-ikura",
+      "target": "この おにぎりは いくらですか。",
+      "translation": "Quanto custa este onigiri?",
+      "transliteration": "Kono onigiri wa ikura desu ka."
+    },
+    {
+      "id": "s-onigiri",
+      "target": "{百五十|ひゃくごじゅう}{円|えん}です。",
+      "translation": "Custa cento e cinquenta ienes.",
+      "transliteration": "Hyakugojū en desu."
+    },
+    {
+      "id": "s-kudasai",
+      "target": "これを ください。",
+      "translation": "Quero este, por favor.",
+      "transliteration": "Kore o kudasai."
+    },
+    {
+      "id": "s-kudasai2",
+      "target": "コーヒーを ください。",
+      "translation": "Um café, por favor.",
+      "transliteration": "Kōhī o kudasai."
+    },
+    {
+      "id": "s-konbini",
+      "target": "コンビニは あそこです。",
+      "translation": "A loja de conveniência é ali.",
+      "transliteration": "Konbini wa asoko desu."
+    },
+    {
+      "id": "s-reji",
+      "target": "すみません、レジは どこですか。",
+      "translation": "Com licença, onde é o caixa?",
+      "transliteration": "Sumimasen, reji wa doko desu ka."
+    },
+    {
+      "id": "s-saifu",
+      "target": "これは わたしの さいふです。",
+      "translation": "Esta é a minha carteira.",
+      "transliteration": "Kore wa watashi no saifu desu."
+    },
+    {
+      "id": "s-suupaa",
+      "target": "スーパーの パンは {三百|さんびゃく}{円|えん}です。",
+      "translation": "O pão do supermercado custa trezentos ienes.",
+      "transliteration": "Sūpā no pan wa sanbyaku en desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-konbini",
+      "title": "Na loja de conveniência",
+      "estimatedMinutes": 4,
+      "context": "O Pedro para numa loja de conveniência antes do trabalho.",
+      "speakers": [
+        {
+          "id": "tenin",
+          "name": "Atendente",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "kb-1",
+          "speaker": "tenin",
+          "target": "いらっしゃいませ。",
+          "translation": "Bem-vindo.",
+          "transliteration": "Irasshaimase."
+        },
+        {
+          "id": "kb-2",
+          "speaker": "pedro",
+          "target": "すみません、この おにぎりは いくらですか。",
+          "translation": "Com licença, quanto custa este onigiri?",
+          "transliteration": "Sumimasen, kono onigiri wa ikura desu ka."
+        },
+        {
+          "id": "kb-3",
+          "speaker": "tenin",
+          "target": "{百五十|ひゃくごじゅう}{円|えん}です。",
+          "translation": "Cento e cinquenta ienes.",
+          "transliteration": "Hyakugojū en desu."
+        },
+        {
+          "id": "kb-4",
+          "speaker": "pedro",
+          "target": "じゃあ、これを ください。それから、コーヒーも ください。",
+          "translation": "Então quero este. E um café também, por favor.",
+          "transliteration": "Jā, kore o kudasai. Sorekara, kōhī mo kudasai.",
+          "note": "それから = \"e também\", \"depois\". コーヒーも ください = \"um café também\"."
+        },
+        {
+          "id": "kb-5",
+          "speaker": "tenin",
+          "target": "はい。{三百八十|さんびゃくはちじゅう}{円|えん}です。",
+          "translation": "Certo. São trezentos e oitenta ienes.",
+          "transliteration": "Hai. Sanbyakuhachijū en desu."
+        },
+        {
+          "id": "kb-6",
+          "speaker": "pedro",
+          "target": "{千|せん}{円|えん}で おねがいします。",
+          "translation": "Vou pagar com mil ienes.",
+          "transliteration": "Sen en de onegai shimasu.",
+          "note": "〜で おねがいします = \"(pago) com…\"."
+        },
+        {
+          "id": "kb-7",
+          "speaker": "tenin",
+          "target": "{六百二十|ろっぴゃくにじゅう}{円|えん}の おつりです。ありがとうございました。",
+          "translation": "Aqui está o troco de seiscentos e vinte ienes. Obrigada.",
+          "transliteration": "Roppyakunijū en no otsuri desu. Arigatō gozaimashita.",
+          "note": "おつり = troco. ありがとうございました: agradecimento no passado, comum no fim da compra."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "3.000 = さん**ぜん**.",
+      "type": "multiple_choice",
+      "question": "三千",
+      "options": [
+        "さんぜん",
+        "さんせん",
+        "みせん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Como se diz 20.000 ienes?",
+      "explanation": "20.000 = 2 × 万 = 二万.",
+      "type": "multiple_choice",
+      "question": "20.000円",
+      "options": [
+        "{二万|にまん}{円|えん}",
+        "{二千|にせん}{円|えん}",
+        "{二十千|にじゅうせん}{円|えん}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Um café, por favor.\"",
+      "type": "fill_blank",
+      "text": "コーヒー[[1]] ください。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "を"
+          ]
+        }
+      ],
+      "wordBank": [
+        "を",
+        "は",
+        "の"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Quanto custa este onigiri?\"",
+      "type": "fill_blank",
+      "text": "この おにぎりは [[1]]ですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "いくら"
+          ]
+        }
+      ],
+      "wordBank": [
+        "いくら",
+        "{何|なん}ばん",
+        "どこ"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "みせ (loja)",
+      "options": [
+        "店",
+        "円",
+        "千"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "さいふ",
+      "options": [
+        "carteira",
+        "caixa",
+        "troco"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Ouça a atendente e responda.",
+      "type": "listening",
+      "sentenceId": "kb-3",
+      "mode": "choose_text",
+      "question": "おにぎりは いくらですか。",
+      "options": [
+        "{百五十|ひゃくごじゅう}{円|えん}",
+        "{三百八十|さんびゃくはちじゅう}{円|えん}",
+        "{千|せん}{円|えん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a atendente e responda.",
+      "type": "listening",
+      "sentenceId": "kb-7",
+      "mode": "choose_text",
+      "question": "おつりは いくらですか。",
+      "options": [
+        "{六百二十|ろっぴゃくにじゅう}{円|えん}",
+        "{三百八十|さんびゃくはちじゅう}{円|えん}",
+        "{六百十二|ろっぴゃくじゅうに}{円|えん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-man",
+      "mode": "choose_translation",
+      "options": [
+        "Esta bolsa custa dez mil ienes.",
+        "Esta bolsa custa mil ienes.",
+        "Esta bolsa custa cem mil ienes."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-kudasai",
+      "mode": "dictation",
+      "accept": [
+        "これを ください。"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Quero este, por favor.\" (apontando para algo perto de você)",
+      "type": "ordering",
+      "tokens": [
+        "これ",
+        "を",
+        "ください"
+      ],
+      "distractors": [
+        "どうぞ"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "パン：{二百|にひゃく}{円|えん}\nコーヒー：{百五十|ひゃくごじゅう}{円|えん}\nおにぎり：{百二十|ひゃくにじゅう}{円|えん}",
+      "question": "コーヒーは いくらですか。",
+      "options": [
+        "{百五十|ひゃくごじゅう}{円|えん}です。",
+        "{二百|にひゃく}{円|えん}です。",
+        "{百二十|ひゃくにじゅう}{円|えん}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "10.000 = **一万** (いちまん).",
+      "type": "multiple_choice",
+      "question": "一万円",
+      "options": [
+        "いちまんえん",
+        "まんえん",
+        "いっせんえん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

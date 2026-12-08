@@ -1,0 +1,763 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l3",
+  "topicId": "basico-t5",
+  "title": "Onde e quando: で (local da ação), に (horário) e ごろ",
+  "summary": "Onde a ação acontece (で), quando ela acontece (に e as palavras sem に) e o \"por volta de\" (ごろ). Kanji: 校 e 休.",
+  "objectives": [
+    "Dizer onde você faz algo com で",
+    "Dizer o horário e o dia com に (e saber quando não usar)",
+    "Falar de horários aproximados com ごろ",
+    "Ler e escrever 校 e 休"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "校",
+      "休"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-kou",
+      "char": "校",
+      "script": "kanji",
+      "meaning": "escola",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "コウ"
+          ]
+        }
+      ],
+      "strokeCount": 10,
+      "examples": [
+        {
+          "word": "{学校|がっこう}",
+          "meaning": "escola",
+          "vocabId": "v-gakkou"
+        }
+      ],
+      "mnemonic": "Uma árvore (木) onde as pessoas se cruzam (交): a escola."
+    },
+    {
+      "id": "k-yasumu",
+      "char": "休",
+      "script": "kanji",
+      "meaning": "descansar",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "キュウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "やす.む",
+            "やす.み"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{休|やす}みます",
+          "meaning": "descansar; faltar",
+          "vocabId": "v-yasumimasu"
+        },
+        {
+          "word": "{休|やす}み",
+          "meaning": "folga; feriado"
+        }
+      ],
+      "mnemonic": "Uma pessoa (亻) encostada numa árvore (木): descansando."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-gakkou",
+      "term": "{学校|がっこう}",
+      "meaning": "escola",
+      "pos": "substantivo",
+      "transliteration": "gakkō",
+      "exampleSentenceIds": [
+        "s-gakkou"
+      ]
+    },
+    {
+      "id": "v-yasumimasu",
+      "term": "{休|やす}みます",
+      "meaning": "descansar; faltar (à aula, ao trabalho)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "yasumimasu",
+      "exampleSentenceIds": [
+        "s-yasumu",
+        "s-yasumu2"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 休む. Faltar: 会社を 休みます."
+    },
+    {
+      "id": "v-hatarakimasu",
+      "term": "はたらきます",
+      "meaning": "trabalhar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "hatarakimasu",
+      "exampleSentenceIds": [
+        "s-hataraku"
+      ],
+      "note": "Forma de dicionário (Tópico 7): はたらく. Em kanji: 働きます (fora do N5)."
+    },
+    {
+      "id": "v-benkyoushimasu",
+      "term": "べんきょうします",
+      "meaning": "estudar",
+      "pos": "verbo (irregular)",
+      "transliteration": "benkyō shimasu",
+      "exampleSentenceIds": [
+        "s-benkyou"
+      ]
+    },
+    {
+      "id": "v-toshokan",
+      "term": "としょかん",
+      "meaning": "biblioteca",
+      "pos": "substantivo",
+      "transliteration": "toshokan",
+      "exampleSentenceIds": [
+        "s-benkyou"
+      ]
+    },
+    {
+      "id": "v-kouen",
+      "term": "こうえん",
+      "meaning": "parque",
+      "pos": "substantivo",
+      "transliteration": "kōen",
+      "exampleSentenceIds": [
+        "s-kouen"
+      ]
+    },
+    {
+      "id": "v-maiasa",
+      "term": "まいあさ",
+      "meaning": "toda manhã",
+      "pos": "substantivo",
+      "transliteration": "maiasa",
+      "exampleSentenceIds": [
+        "s-maiasa"
+      ],
+      "note": "Em kanji: 毎朝 (o 朝 fica fora do N5)."
+    },
+    {
+      "id": "v-maiban",
+      "term": "まいばん",
+      "meaning": "toda noite",
+      "pos": "substantivo",
+      "transliteration": "maiban",
+      "exampleSentenceIds": [
+        "s-maiban"
+      ]
+    },
+    {
+      "id": "v-goro",
+      "term": "〜ごろ",
+      "meaning": "por volta de (horário)",
+      "pos": "sufixo",
+      "transliteration": "-goro",
+      "exampleSentenceIds": [
+        "s-goro"
+      ]
+    },
+    {
+      "id": "v-undoushimasu",
+      "term": "うんどうします",
+      "meaning": "fazer exercício físico",
+      "pos": "verbo (irregular)",
+      "transliteration": "undō shimasu",
+      "exampleSentenceIds": [
+        "s-undou"
+      ]
+    },
+    {
+      "id": "v-abimasu",
+      "term": "あびます",
+      "meaning": "tomar (banho de chuveiro)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "abimasu",
+      "exampleSentenceIds": [
+        "s-abiru"
+      ],
+      "note": "シャワーを あびます. Forma de dicionário (Tópico 7): あびる."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-de-lugar",
+      "title": "で: onde a ação acontece",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**[lugar] で + ação** = \"(fazer algo) em…\": としょかんで べんきょうします (estudo na biblioteca). Para perguntar: **どこで**."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Não confunda com へ/に: **へ/に** é para onde você **vai**; **で** é onde você **faz** algo. 学校へ 行きます × 学校で べんきょうします."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-benkyou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dokode"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kaishade"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-ni-tempo",
+      "title": "に: o horário (e quando não usar)",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Horários, datas e dias da semana levam **に**: 七時に, 九月七日に, 月よう日に. Palavras de tempo **relativas** (hoje, amanhã, todo dia…) **não** levam に."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Com に",
+            "Sem に"
+          ],
+          "rows": [
+            [
+              "{七時|しちじ}に, {十二月|じゅうにがつ}に",
+              "{今日|きょう}, あした, きのう"
+            ],
+            [
+              "{月|げつ}よう{日|び}に (opcional)",
+              "{毎日|まいにち}, まいあさ, まいばん"
+            ],
+            [
+              "らいしゅうの {土|ど}よう{日|び}に",
+              "{今週|こんしゅう}, らいねん, {今|いま}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para perguntar o horário: **何時に**…か."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nanjini"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-ni",
+          "title": "Com に ou sem に?",
+          "dimensions": [
+            {
+              "key": "tempo",
+              "label": "Expressão de tempo",
+              "values": [
+                {
+                  "key": "ji",
+                  "label": "Horário"
+                },
+                {
+                  "key": "youbi",
+                  "label": "Dia da semana"
+                },
+                {
+                  "key": "kyou",
+                  "label": "Hoje"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "tempo": "ji"
+              },
+              "sentenceId": "s-t-ji"
+            },
+            {
+              "coords": {
+                "tempo": "youbi"
+              },
+              "sentenceId": "s-t-youbi"
+            },
+            {
+              "coords": {
+                "tempo": "kyou"
+              },
+              "sentenceId": "s-t-kyou"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e2",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-goro",
+      "title": "〜ごろ: por volta de",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Horário + ごろ** = \"por volta de\". Com ごろ, o に costuma cair: 十一時ごろ ねます."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-goro"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-gakkou",
+      "target": "{毎日|まいにち} {学校|がっこう}へ {行|い}きます。",
+      "translation": "Vou à escola todo dia.",
+      "transliteration": "Mainichi gakkō e ikimasu."
+    },
+    {
+      "id": "s-yasumu",
+      "target": "{今日|きょう}は {会社|かいしゃ}を {休|やす}みます。",
+      "translation": "Hoje vou faltar ao trabalho.",
+      "transliteration": "Kyō wa kaisha o yasumimasu."
+    },
+    {
+      "id": "s-yasumu2",
+      "target": "{日|にち}よう{日|び}は うちで {休|やす}みます。",
+      "translation": "No domingo, descanso em casa.",
+      "transliteration": "Nichiyōbi wa uchi de yasumimasu."
+    },
+    {
+      "id": "s-hataraku",
+      "target": "{父|ちち}は ぎんこうで はたらきます。",
+      "translation": "Meu pai trabalha num banco.",
+      "transliteration": "Chichi wa ginkō de hatarakimasu."
+    },
+    {
+      "id": "s-benkyou",
+      "target": "としょかんで べんきょうします。",
+      "translation": "Estudo na biblioteca.",
+      "transliteration": "Toshokan de benkyō shimasu."
+    },
+    {
+      "id": "s-kouen",
+      "target": "{日|にち}よう{日|び}は こうえんで テニスを します。",
+      "translation": "No domingo, jogo tênis no parque.",
+      "transliteration": "Nichiyōbi wa kōen de tenisu o shimasu."
+    },
+    {
+      "id": "s-maiasa",
+      "target": "まいあさ {七時|しちじ}に おきます。",
+      "translation": "Toda manhã acordo às sete.",
+      "transliteration": "Maiasa shichiji ni okimasu."
+    },
+    {
+      "id": "s-maiban",
+      "target": "まいばん ニュースを {見|み}ます。",
+      "translation": "Toda noite assisto ao noticiário.",
+      "transliteration": "Maiban nyūsu o mimasu."
+    },
+    {
+      "id": "s-goro",
+      "target": "{十一時|じゅういちじ}ごろ ねます。",
+      "translation": "Durmo por volta das onze.",
+      "transliteration": "Jūichiji goro nemasu."
+    },
+    {
+      "id": "s-undou",
+      "target": "{土|ど}よう{日|び}に うんどうします。",
+      "translation": "Faço exercício no sábado.",
+      "transliteration": "Doyōbi ni undō shimasu."
+    },
+    {
+      "id": "s-abiru",
+      "target": "まいばん シャワーを あびます。",
+      "translation": "Tomo banho toda noite.",
+      "transliteration": "Maiban shawā o abimasu."
+    },
+    {
+      "id": "s-nanjini",
+      "target": "{何時|なんじ}に おきますか。",
+      "translation": "A que horas você acorda?",
+      "transliteration": "Nanji ni okimasu ka."
+    },
+    {
+      "id": "s-dokode",
+      "target": "どこで ひるごはんを {食|た}べますか。",
+      "translation": "Onde você almoça?",
+      "transliteration": "Doko de hirugohan o tabemasu ka."
+    },
+    {
+      "id": "s-kaishade",
+      "target": "{会社|かいしゃ}で {食|た}べます。",
+      "translation": "Como na empresa.",
+      "transliteration": "Kaisha de tabemasu."
+    },
+    {
+      "id": "s-t-ji",
+      "target": "{七時|しちじ}に {学校|がっこう}へ {行|い}きます。",
+      "translation": "Vou para a escola às sete.",
+      "transliteration": "Shichiji ni gakkō e ikimasu."
+    },
+    {
+      "id": "s-t-youbi",
+      "target": "{月|げつ}よう{日|び}に {学校|がっこう}へ {行|い}きます。",
+      "translation": "Vou para a escola na segunda.",
+      "transliteration": "Getsuyōbi ni gakkō e ikimasu."
+    },
+    {
+      "id": "s-t-kyou",
+      "target": "{今日|きょう} {学校|がっこう}へ {行|い}きます。",
+      "translation": "Vou para a escola hoje.",
+      "transliteration": "Kyō gakkō e ikimasu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-rotina",
+      "title": "A rotina do Sr. Suzuki",
+      "estimatedMinutes": 4,
+      "context": "No encontro de intercâmbio, a Ana e o Sr. Suzuki comparam suas rotinas.",
+      "speakers": [
+        {
+          "id": "suzuki",
+          "name": "Sr. Suzuki",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "rt-1",
+          "speaker": "suzuki",
+          "target": "アナさんは {毎日|まいにち} {何時|なんじ}に おきますか。",
+          "translation": "Ana, a que horas você acorda todo dia?",
+          "transliteration": "Ana-san wa mainichi nanji ni okimasu ka."
+        },
+        {
+          "id": "rt-2",
+          "speaker": "ana",
+          "target": "{六時|ろくじ}に おきます。それから、こうえんで うんどうします。",
+          "translation": "Acordo às seis. Depois, faço exercício no parque.",
+          "transliteration": "Rokuji ni okimasu. Sorekara, kōen de undō shimasu."
+        },
+        {
+          "id": "rt-3",
+          "speaker": "suzuki",
+          "target": "えらいですね。わたしは {八時|はちじ}ごろ おきます。",
+          "translation": "Que disciplina! Eu acordo por volta das oito.",
+          "transliteration": "Erai desu ne. Watashi wa hachiji goro okimasu.",
+          "note": "えらい = admirável, digno de elogio."
+        },
+        {
+          "id": "rt-4",
+          "speaker": "ana",
+          "target": "すずきさんは どこで はたらきますか。",
+          "translation": "Onde o senhor trabalha?",
+          "transliteration": "Suzuki-san wa doko de hatarakimasu ka."
+        },
+        {
+          "id": "rt-5",
+          "speaker": "suzuki",
+          "target": "さくらびょういんで はたらきます。{水|すい}よう{日|び}は {休|やす}みます。",
+          "translation": "Trabalho no Hospital Sakura. Na quarta, folgo.",
+          "transliteration": "Sakura byōin de hatarakimasu. Suiyōbi wa yasumimasu."
+        },
+        {
+          "id": "rt-6",
+          "speaker": "ana",
+          "target": "{水|すい}よう{日|び}は {何|なに}を しますか。",
+          "translation": "E o que o senhor faz na quarta?",
+          "transliteration": "Suiyōbi wa nani o shimasu ka."
+        },
+        {
+          "id": "rt-7",
+          "speaker": "suzuki",
+          "target": "うちで {休|やす}みます。ときどき としょかんで {本|ほん}を よみます。",
+          "translation": "Descanso em casa. Às vezes leio na biblioteca.",
+          "transliteration": "Uchi de yasumimasu. Tokidoki toshokan de hon o yomimasu.",
+          "note": "ときどき = às vezes (lição 6)."
+        },
+        {
+          "id": "rt-8",
+          "speaker": "ana",
+          "target": "いいですね。",
+          "translation": "Que bom.",
+          "transliteration": "Ii desu ne."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Estudo na biblioteca.\"",
+      "type": "fill_blank",
+      "text": "としょかん[[1]] べんきょうします。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "で"
+          ]
+        }
+      ],
+      "wordBank": [
+        "で",
+        "へ",
+        "に"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Acordo às sete.\"",
+      "type": "fill_blank",
+      "text": "{七時|しちじ}[[1]] おきます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "に"
+          ]
+        }
+      ],
+      "wordBank": [
+        "に",
+        "で",
+        "を"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Durmo por volta das onze.\"",
+      "type": "fill_blank",
+      "text": "{十一時|じゅういちじ}[[1]] ねます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ごろ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ごろ",
+        "まで",
+        "から"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "explanation": "Lugar da ação = **で**.",
+      "type": "multiple_choice",
+      "question": "Almoço na empresa.",
+      "options": [
+        "{会社|かいしゃ}で ひるごはんを {食|た}べます。",
+        "{会社|かいしゃ}へ ひるごはんを {食|た}べます。",
+        "{会社|かいしゃ}に ひるごはんを {食|た}べます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "explanation": "あした é tempo relativo: **sem に**.",
+      "type": "multiple_choice",
+      "question": "Vou ao parque amanhã.",
+      "options": [
+        "あした こうえんへ {行|い}きます。",
+        "あしたに こうえんへ {行|い}きます。",
+        "あしたで こうえんへ {行|い}きます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "学校",
+      "options": [
+        "がっこう",
+        "がくこう",
+        "がっこ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "休みます",
+      "options": [
+        "やすみます",
+        "きゅうみます",
+        "やすます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "としょかん",
+      "options": [
+        "biblioteca",
+        "parque",
+        "escola"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça o Sr. Suzuki e responda.",
+      "type": "listening",
+      "sentenceId": "rt-5",
+      "mode": "choose_text",
+      "question": "すずきさんは {何|なん}よう{日|び}に {休|やす}みますか。",
+      "options": [
+        "{水|すい}よう{日|び}",
+        "{日|にち}よう{日|び}",
+        "{木|もく}よう{日|び}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "rt-2",
+      "mode": "choose_text",
+      "question": "アナさんは どこで うんどうしますか。",
+      "options": [
+        "こうえん",
+        "としょかん",
+        "{学校|がっこう}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-yasumu",
+      "mode": "choose_translation",
+      "options": [
+        "Hoje vou faltar ao trabalho.",
+        "Hoje descanso no trabalho.",
+        "Hoje é folga da empresa."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"No domingo, jogo tênis no parque.\"",
+      "type": "ordering",
+      "tokens": [
+        "{日|にち}よう{日|び}は",
+        "こうえん",
+        "で",
+        "テニス",
+        "を",
+        "します"
+      ],
+      "distractors": [
+        "へ"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{父|ちち}は ぎんこうで はたらきます。まいあさ {七時|しちじ}に うちを でます。よる {八時|はちじ}ごろ かえります。",
+      "question": "お{父|とう}さんは {何時|なんじ}ごろ かえりますか。",
+      "options": [
+        "{八時|はちじ}ごろです。",
+        "{七時|しちじ}です。",
+        "{八時|はちじ}{半|はん}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

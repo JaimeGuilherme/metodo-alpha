@@ -1,0 +1,726 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l4",
+  "topicId": "basico-t4",
+  "title": "Dias da semana",
+  "summary": "Os dias da semana com on, every day, o fim de semana e os phrasal verbs go out e come back.",
+  "objectives": [
+    "Dizer os dias da semana (com maiúscula e on)",
+    "Falar de hábitos com every",
+    "Usar go out e come back"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-monday",
+      "term": "Monday",
+      "meaning": "segunda-feira",
+      "pos": "substantivo",
+      "transliteration": "/ˈmʌndeɪ/",
+      "exampleSentenceIds": [
+        "t4l4-s3"
+      ],
+      "note": "Dias da semana sempre com **maiúscula** em inglês."
+    },
+    {
+      "id": "v-tuesday",
+      "term": "Tuesday",
+      "meaning": "terça-feira",
+      "pos": "substantivo",
+      "transliteration": "/ˈtuːzdeɪ/",
+      "exampleSentenceIds": [
+        "t4l4-s5"
+      ],
+      "note": "O *s* soa /z/: \"TÚUZ-dei\"."
+    },
+    {
+      "id": "v-wednesday",
+      "term": "Wednesday",
+      "meaning": "quarta-feira",
+      "pos": "substantivo",
+      "transliteration": "/ˈwenzdeɪ/",
+      "exampleSentenceIds": [
+        "t4l4-s6"
+      ],
+      "note": "O primeiro *d* e o segundo *e* são mudos: \"UÉNZ-dei\". A escrita assusta; a fala é simples."
+    },
+    {
+      "id": "v-thursday",
+      "term": "Thursday",
+      "meaning": "quinta-feira",
+      "pos": "substantivo",
+      "transliteration": "/ˈθɝːzdeɪ/",
+      "exampleSentenceIds": [
+        "t4l4-s5"
+      ],
+      "note": "/θ/ no começo: \"THÊRZ-dei\". Não confunda com *Tuesday*."
+    },
+    {
+      "id": "v-friday",
+      "term": "Friday",
+      "meaning": "sexta-feira",
+      "pos": "substantivo",
+      "transliteration": "/ˈfraɪdeɪ/",
+      "exampleSentenceIds": [
+        "t4l4-s1"
+      ]
+    },
+    {
+      "id": "v-saturday",
+      "term": "Saturday",
+      "meaning": "sábado",
+      "pos": "substantivo",
+      "transliteration": "/ˈsætɚdeɪ/",
+      "exampleSentenceIds": [
+        "t4l4-s4"
+      ],
+      "note": "O *t* do meio vira um \"r\" rápido: \"SÉ-rər-dei\"."
+    },
+    {
+      "id": "v-sunday",
+      "term": "Sunday",
+      "meaning": "domingo",
+      "pos": "substantivo",
+      "transliteration": "/ˈsʌndeɪ/",
+      "exampleSentenceIds": [
+        "t4l4-s4"
+      ],
+      "note": "Nos calendários americanos, a semana costuma começar no **domingo**."
+    },
+    {
+      "id": "v-weekend",
+      "term": "weekend",
+      "meaning": "fim de semana",
+      "pos": "substantivo",
+      "transliteration": "/ˈwiːkend/",
+      "exampleSentenceIds": [
+        "t4l4-s7"
+      ],
+      "note": "Nos EUA, *on the weekend*; no Reino Unido, *at the weekend*."
+    },
+    {
+      "id": "v-week",
+      "term": "week",
+      "meaning": "semana",
+      "pos": "substantivo",
+      "transliteration": "/wiːk/",
+      "exampleSentenceIds": [
+        "t4l4-s10"
+      ]
+    },
+    {
+      "id": "v-every",
+      "term": "every",
+      "meaning": "todo, toda, cada",
+      "pos": "determinante",
+      "transliteration": "/ˈevri/",
+      "exampleSentenceIds": [
+        "t4l4-s8"
+      ],
+      "note": "Com singular e **sem preposição**: *every day*, *every Friday*. ✗ *on every Friday*."
+    },
+    {
+      "id": "v-go-out",
+      "term": "go out",
+      "meaning": "sair (para se divertir)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡoʊ ˈaʊt/",
+      "exampleSentenceIds": [
+        "t4l4-s1"
+      ],
+      "note": "*Go* = ir; *out* = para fora. Sair de casa para se divertir: barzinho, cinema, jantar.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-come-back",
+      "term": "come back",
+      "meaning": "voltar (para onde está quem fala)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌkʌm ˈbæk/",
+      "exampleSentenceIds": [
+        "t4l4-s2"
+      ],
+      "note": "*Come* = vir; *back* = de volta. *Come back home*, sem *to* antes de *home*.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-dias-on",
+      "title": "Os dias da semana: on Monday",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os dias da semana levam **on** e sempre **maiúscula**: *on Monday*, *on Friday night*. Para um intervalo: *from Monday to Friday*."
+        },
+        {
+          "type": "pattern",
+          "label": "Dia",
+          "slots": [
+            {
+              "text": "on",
+              "fixed": true
+            },
+            {
+              "text": "dia",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *in Monday* → ✓ ***on** Monday*.\n- ✗ *monday* → ✓ *Monday* (maiúscula).\n- Fim de semana nos EUA: *on the weekend*."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *Tuesday* /ˈtuːzdeɪ/ e *Thursday* /ˈθɝːzdeɪ/ são o par mais confundido; *Wednesday* soa só \"UÉNZ-dei\"."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-every",
+      "title": "Every day: hábitos sem preposição",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Every** + singular indica repetição: *every day* (todo dia), *every Sunday* (todo domingo). Com *every*, **não** se usa *on*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *on every Sunday* → ✓ *every Sunday*. ✗ *every days* → ✓ *every day*."
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    },
+    {
+      "id": "g-go-out-come-back",
+      "title": "Go out e come back",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dois phrasal verbs da semana: **go out** (sair para se divertir) e **come back** (voltar). Com *home*, sem *to*: *come back home*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l4-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, *going out on Friday night* é quase um ritual: o fim da semana de trabalho começa na sexta à noite."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l4-s1",
+      "target": "We go out on Friday night.",
+      "translation": "Nós saímos na sexta à noite.",
+      "highlight": [
+        "go out",
+        "on Friday"
+      ]
+    },
+    {
+      "id": "t4l4-s2",
+      "target": "I come back home at six.",
+      "translation": "Eu volto para casa às seis.",
+      "highlight": [
+        "come back"
+      ]
+    },
+    {
+      "id": "t4l4-s3",
+      "target": "I work from Monday to Friday.",
+      "translation": "Eu trabalho de segunda a sexta.",
+      "highlight": [
+        "Monday",
+        "Friday"
+      ]
+    },
+    {
+      "id": "t4l4-s4",
+      "target": "I don't work on Saturday and Sunday.",
+      "translation": "Eu não trabalho no sábado e no domingo."
+    },
+    {
+      "id": "t4l4-s5",
+      "target": "We study English on Tuesday and Thursday.",
+      "translation": "Nós estudamos inglês na terça e na quinta."
+    },
+    {
+      "id": "t4l4-s6",
+      "target": "Do you go out on Wednesday?",
+      "translation": "Você sai na quarta?"
+    },
+    {
+      "id": "t4l4-s7",
+      "target": "I read a lot on the weekend.",
+      "translation": "Eu leio muito no fim de semana.",
+      "highlight": [
+        "on the weekend"
+      ]
+    },
+    {
+      "id": "t4l4-s8",
+      "target": "We have breakfast at home every day.",
+      "translation": "Nós tomamos café da manhã em casa todo dia.",
+      "highlight": [
+        "every day"
+      ]
+    },
+    {
+      "id": "t4l4-s9",
+      "target": "They go to the park every Sunday.",
+      "translation": "Eles vão ao parque todo domingo.",
+      "highlight": [
+        "every Sunday"
+      ]
+    },
+    {
+      "id": "t4l4-s10",
+      "target": "There are seven days in a week.",
+      "translation": "Há sete dias numa semana."
+    },
+    {
+      "id": "t4l4-s11",
+      "target": "We don't go out on Monday.",
+      "translation": "Nós não saímos na segunda."
+    },
+    {
+      "id": "t4l4-s12",
+      "target": "I come back from work late on Thursday.",
+      "translation": "Eu volto do trabalho tarde na quinta."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l4-d1",
+      "title": "Vamos sair na sexta?",
+      "context": "Quarta-feira no escritório. A Emma combina um programa com a Bia.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l4-d1-1",
+          "target": "Bia, do you go out on Friday night?",
+          "translation": "Bia, você sai na sexta à noite?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l4-d1-2",
+          "target": "Yes, I do. And you?",
+          "translation": "Saio, sim. E você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l4-d1-3",
+          "target": "We go out every Friday. Tom and Sam go out, too.",
+          "translation": "Nós saímos toda sexta. O Tom e o Sam também saem.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l4-d1-4",
+          "target": "Every Friday? Nice!",
+          "translation": "Toda sexta? Que legal!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l4-d1-5",
+          "target": "And on the weekend? Do you work on Saturday?",
+          "translation": "E no fim de semana? Você trabalha no sábado?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l4-d1-6",
+          "target": "No, I don't. I don't work on Saturday and Sunday.",
+          "translation": "Não. Eu não trabalho no sábado e no domingo.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l4-d1-7",
+          "target": "OK! The park is nice on Sunday.",
+          "translation": "Beleza! O parque é legal no domingo.",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t4l4-d2",
+      "title": "A que horas você volta?",
+      "context": "À noite, a Linda encontra a Bia no corredor do prédio.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l4-d2-1",
+          "target": "Bia, what time do you come back home?",
+          "translation": "Bia, a que horas você volta para casa?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l4-d2-2",
+          "target": "I come back home at six, from Monday to Friday.",
+          "translation": "Eu volto para casa às seis, de segunda a sexta.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l4-d2-3",
+          "target": "And on Thursday?",
+          "translation": "E na quinta?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l4-d2-4",
+          "target": "On Thursday, I come back late. I study English.",
+          "translation": "Na quinta, eu volto tarde. Estudo inglês.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I don't work ___ Sunday.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Dias da semana → **on**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é *Thursday*?",
+      "question": "Thursday",
+      "options": [
+        "quinta-feira",
+        "terça-feira",
+        "sábado"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu trabalho de segunda a sexta.\"",
+      "text": "I work from [[1]] to Friday.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Monday"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se escreve \"quarta-feira\"?",
+      "question": "quarta-feira",
+      "options": [
+        "Wednesday",
+        "Wensday",
+        "wednesday"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Wednesday*, com maiúscula e com o *d* que não se pronuncia.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "They go to the park every Sunday.",
+        "They go to the park on every Sunday.",
+        "They go to the park every Sundays."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Nós saímos na sexta à noite.\"",
+      "text": "We go [[1]] on Friday night.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "out"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *come back*?",
+      "question": "I come back home at six.",
+      "options": [
+        "voltar",
+        "sair",
+        "acordar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu leio muito no fim de semana.\"",
+      "sentenceId": "t4l4-s7",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l4-s5",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "We study English on Tuesday and Thursday.",
+        "We study English on Tuesday and Friday.",
+        "We study English on Monday and Thursday."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l4-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Nós não saímos na segunda.",
+        "Nós saímos toda segunda.",
+        "Nós não voltamos na segunda."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l4-s1",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "We go out on Friday night."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Quantos dias tem uma semana?",
+      "question": "There are ___ days in a week.",
+      "options": [
+        "seven",
+        "five",
+        "eight"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu volto para casa às seis.\"",
+      "sentenceId": "t4l4-s2",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l4-s1",
+        "t4l4-s2",
+        "t4l4-s3",
+        "t4l4-s4",
+        "t4l4-s5",
+        "t4l4-s6",
+        "t4l4-s7",
+        "t4l4-s8",
+        "t4l4-s9",
+        "t4l4-s10",
+        "t4l4-s11",
+        "t4l4-s12",
+        "t4l4-d1-1",
+        "t4l4-d1-2",
+        "t4l4-d1-3",
+        "t4l4-d1-4",
+        "t4l4-d1-5",
+        "t4l4-d1-6",
+        "t4l4-d1-7",
+        "t4l4-d2-1",
+        "t4l4-d2-2",
+        "t4l4-d2-3",
+        "t4l4-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

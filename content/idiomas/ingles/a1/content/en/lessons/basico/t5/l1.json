@@ -1,0 +1,800 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l1",
+  "topicId": "basico-t5",
+  "title": "Ele trabalha, ela estuda",
+  "summary": "A 3ª pessoa do present simple: -s, -es, -ies e os irregulares has, does e goes, com os três sons do -s.",
+  "objectives": [
+    "Usar o present simple com he, she e it",
+    "Aplicar as regras do -s, -es e -ies",
+    "Usar has, does e goes",
+    "Pronunciar o -s final nos três sons"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-teach",
+      "term": "teach",
+      "meaning": "ensinar",
+      "pos": "verbo",
+      "transliteration": "/tiːtʃ/",
+      "exampleSentenceIds": [
+        "t5l1-s1"
+      ],
+      "note": "3ª pessoa: *teaches* (+ **-es**, porque termina em *ch*)."
+    },
+    {
+      "id": "v-learn",
+      "term": "learn",
+      "meaning": "aprender",
+      "pos": "verbo",
+      "transliteration": "/lɝːn/",
+      "exampleSentenceIds": [
+        "t5l1-s10"
+      ],
+      "note": "*Learn* = aprender; *teach* = ensinar. Quem ensina não *learns*."
+    },
+    {
+      "id": "v-write",
+      "term": "write",
+      "meaning": "escrever",
+      "pos": "verbo",
+      "transliteration": "/raɪt/",
+      "exampleSentenceIds": [
+        "t5l1-s14"
+      ],
+      "note": "O *w* é mudo: \"ráit\". *Write down* (T2) é \"anotar\"."
+    },
+    {
+      "id": "v-ask",
+      "term": "ask",
+      "meaning": "perguntar, pedir",
+      "pos": "verbo",
+      "transliteration": "/æsk/",
+      "exampleSentenceIds": [
+        "t5l1-s13"
+      ],
+      "note": "/æ/ aberto: \"ésk\". Pronúncia difícil na 3ª pessoa: *asks* /æsks/."
+    },
+    {
+      "id": "v-answer",
+      "term": "answer",
+      "meaning": "responder; resposta",
+      "pos": "verbo / substantivo",
+      "transliteration": "/ˈænsɚ/",
+      "exampleSentenceIds": [
+        "t5l1-s13"
+      ],
+      "note": "O *w* é mudo: \"ÉN-sər\"."
+    },
+    {
+      "id": "v-open",
+      "term": "open",
+      "meaning": "abrir; aberto",
+      "pos": "verbo / adjetivo",
+      "transliteration": "/ˈoʊpən/",
+      "exampleSentenceIds": [
+        "t5l1-s11"
+      ],
+      "note": "Também é o adjetivo das placas: *OPEN* (aberto)."
+    },
+    {
+      "id": "v-close",
+      "term": "close",
+      "meaning": "fechar",
+      "pos": "verbo",
+      "transliteration": "/kloʊz/",
+      "exampleSentenceIds": [
+        "t5l1-s12"
+      ],
+      "note": "O verbo termina em /z/: \"klouz\". A placa *CLOSED* = fechado."
+    },
+    {
+      "id": "v-use",
+      "term": "use",
+      "meaning": "usar",
+      "pos": "verbo",
+      "transliteration": "/juːz/",
+      "exampleSentenceIds": [
+        "t5l1-s3"
+      ],
+      "note": "O verbo termina em /z/: \"iuuz\". *Uses* soa \"IUU-ziz\"."
+    },
+    {
+      "id": "v-wash",
+      "term": "wash",
+      "meaning": "lavar",
+      "pos": "verbo",
+      "transliteration": "/wɑːʃ/",
+      "exampleSentenceIds": [
+        "t5l1-s8"
+      ],
+      "note": "3ª pessoa: *washes* (+ **-es**, porque termina em *sh*)."
+    },
+    {
+      "id": "v-clean",
+      "term": "clean",
+      "meaning": "limpar; limpo",
+      "pos": "verbo / adjetivo",
+      "transliteration": "/kliːn/",
+      "exampleSentenceIds": [
+        "t5l1-s14"
+      ]
+    },
+    {
+      "id": "v-computer",
+      "term": "computer",
+      "meaning": "computador",
+      "pos": "substantivo",
+      "transliteration": "/kəmˈpjuːtɚ/",
+      "exampleSentenceIds": [
+        "t5l1-s3"
+      ],
+      "note": "Sílaba forte no meio: \"kəm-PIÚU-rər\"."
+    },
+    {
+      "id": "v-school",
+      "term": "school",
+      "meaning": "escola",
+      "pos": "substantivo",
+      "transliteration": "/skuːl/",
+      "exampleSentenceIds": [
+        "t5l1-s10"
+      ],
+      "note": "Começa direto no *s*: \"skuul\", não \"iskuul\". *At school* = na escola."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-terceira-pessoa",
+      "title": "He, she, it: o verbo ganha -s",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No present simple, **só** a 3ª pessoa do singular (*he*, *she*, *it*, ou um nome: *Emma*, *Tom*, *the café*) muda: o verbo ganha **-s**. As outras pessoas continuam como no Tópico 4."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Regra",
+            "Base",
+            "He / she / it"
+          ],
+          "rows": [
+            [
+              "+ s (a maioria)",
+              "work, live, use, open",
+              "works, lives, uses, opens"
+            ],
+            [
+              "+ es depois de s, x, ch, sh, o",
+              "teach, wash, watch, go, do",
+              "teaches, washes, watches, goes, does"
+            ],
+            [
+              "consoante + y → ies",
+              "study",
+              "studies"
+            ],
+            [
+              "irregular",
+              "have",
+              "has"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O -s é a única marca da 3ª pessoa, e brasileiro costuma esquecer:\n\n- ✗ *She work in an office.* → ✓ *She **works** in an office.*\n- ✗ *He have a new job.* → ✓ *He **has** a new job.*\n- ✗ *Sam study at night.* → ✓ *Sam **studies** at night.*"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-3p",
+          "title": "As três terminações e o irregular",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "+ s"
+                },
+                {
+                  "key": "k1",
+                  "label": "+ es"
+                },
+                {
+                  "key": "k2",
+                  "label": "+ ies"
+                },
+                {
+                  "key": "k3",
+                  "label": "has"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t5l1-s2"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t5l1-s1"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t5l1-s4"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t5l1-s7"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-som-do-s",
+      "title": "Os três sons do -s",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O -s da 3ª pessoa tem os **mesmos três sons** do plural (T2-l3):\n\n- /s/ depois de som surdo (p, t, k, f): *works*, *asks*, *writes*;\n- /z/ depois de som vibrado e de vogal: *lives*, *learns*, *opens*, *goes*;\n- /ɪz/ depois de s, z, ch, sh: *teaches*, *washes*, *uses*, *closes*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s14"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *does* soa /dʌz/ (\"dâz\"), não \"dous\"; *says* soa /sez/ (\"séz\"). E não engula o -s: ele é a diferença entre *I work* e *she works*."
+        }
+      ],
+      "practice": [
+        "e10"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l1-s1",
+      "target": "Linda teaches English at a school.",
+      "translation": "A Linda ensina inglês numa escola.",
+      "highlight": [
+        "teaches"
+      ]
+    },
+    {
+      "id": "t5l1-s2",
+      "target": "Emma works in an office.",
+      "translation": "A Emma trabalha num escritório.",
+      "highlight": [
+        "works"
+      ]
+    },
+    {
+      "id": "t5l1-s3",
+      "target": "She uses a computer every day.",
+      "translation": "Ela usa o computador todo dia.",
+      "highlight": [
+        "uses"
+      ]
+    },
+    {
+      "id": "t5l1-s4",
+      "target": "Sam studies at night.",
+      "translation": "O Sam estuda à noite.",
+      "highlight": [
+        "studies"
+      ]
+    },
+    {
+      "id": "t5l1-s5",
+      "target": "Tom goes to work by car.",
+      "translation": "O Tom vai para o trabalho de carro.",
+      "highlight": [
+        "goes"
+      ]
+    },
+    {
+      "id": "t5l1-s6",
+      "target": "Bia lives on Clark Street.",
+      "translation": "A Bia mora na Clark Street.",
+      "highlight": [
+        "lives"
+      ]
+    },
+    {
+      "id": "t5l1-s7",
+      "target": "Rafa has a new job.",
+      "translation": "O Rafa tem um emprego novo.",
+      "highlight": [
+        "has"
+      ]
+    },
+    {
+      "id": "t5l1-s8",
+      "target": "Sam washes the cups at the café.",
+      "translation": "O Sam lava as xícaras no café.",
+      "highlight": [
+        "washes"
+      ]
+    },
+    {
+      "id": "t5l1-s9",
+      "target": "Tom watches TV on the weekend.",
+      "translation": "O Tom assiste TV no fim de semana.",
+      "highlight": [
+        "watches"
+      ]
+    },
+    {
+      "id": "t5l1-s10",
+      "target": "Davi learns English at school.",
+      "translation": "O Davi aprende inglês na escola.",
+      "highlight": [
+        "learns"
+      ]
+    },
+    {
+      "id": "t5l1-s11",
+      "target": "Tom opens the office at eight.",
+      "translation": "O Tom abre o escritório às oito.",
+      "highlight": [
+        "opens"
+      ]
+    },
+    {
+      "id": "t5l1-s12",
+      "target": "The café closes at nine.",
+      "translation": "O café fecha às nove.",
+      "highlight": [
+        "closes"
+      ]
+    },
+    {
+      "id": "t5l1-s13",
+      "target": "Linda asks, and the students answer.",
+      "translation": "A Linda pergunta, e os alunos respondem.",
+      "highlight": [
+        "asks",
+        "answer"
+      ]
+    },
+    {
+      "id": "t5l1-s14",
+      "target": "Rafa writes emails, and he cleans the apartment on Sunday.",
+      "translation": "O Rafa escreve e-mails e limpa o apartamento no domingo.",
+      "highlight": [
+        "writes",
+        "cleans"
+      ]
+    },
+    {
+      "id": "t5l1-s15",
+      "target": "I work in an office, and Emma works in an office, too.",
+      "translation": "Eu trabalho num escritório, e a Emma também.",
+      "highlight": [
+        "work",
+        "works"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l1-d1",
+      "title": "As pessoas da minha vida",
+      "context": "Texto narrado: a Bia escreve para a mãe, Helena, sobre as pessoas que conheceu em Chicago.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l1-d1-1",
+          "target": "Emma is an engineer. She works in my office, and she uses a computer every day.",
+          "translation": "A Emma é engenheira. Ela trabalha no meu escritório e usa o computador todo dia.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-2",
+          "target": "Tom is my manager. He opens the office at eight.",
+          "translation": "O Tom é o meu gerente. Ele abre o escritório às oito.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-3",
+          "target": "Linda teaches English at a school. She lives on my street.",
+          "translation": "A Linda ensina inglês numa escola. Ela mora na minha rua.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-4",
+          "target": "Sam is a barista. He washes the cups, and he studies at night.",
+          "translation": "O Sam é barista. Ele lava as xícaras e estuda à noite.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-5",
+          "target": "And Rafa has a new job. He goes to work by train.",
+          "translation": "E o Rafa tem um emprego novo. Ele vai para o trabalho de trem.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t5l1-d2",
+      "title": "O que a Linda faz?",
+      "context": "À noite, no apartamento, o Rafa quer saber mais sobre os vizinhos.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l1-d2-1",
+          "target": "Bia, Linda is a teacher?",
+          "translation": "Bia, a Linda é professora?",
+          "note": "Afirmação com entonação de pergunta. A pergunta completa com *does* vem na próxima lição.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d2-2",
+          "target": "Yes. She teaches English at a school.",
+          "translation": "É. Ela ensina inglês numa escola.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d2-3",
+          "target": "And Sam works at the café.",
+          "translation": "E o Sam trabalha no café.",
+          "note": "O Rafa quase disse *Sam work at the café*. Com *he/she*, o verbo ganha **-s**: *works*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d2-4",
+          "target": "Yes, and he studies at night, too.",
+          "translation": "Isso, e ele também estuda à noite.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Emma ___ in an office.",
+      "options": [
+        "works",
+        "work",
+        "working"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Emma* = *she* → verbo + **s**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo *teach*: \"A Linda ensina inglês.\"",
+      "text": "Linda [[1]] English.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "teaches"
+          ]
+        }
+      ],
+      "explanation": "Termina em *ch* → **-es**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo *study*: \"O Sam estuda à noite.\"",
+      "text": "Sam [[1]] at night.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "studies"
+          ]
+        }
+      ],
+      "explanation": "Consoante + *y* → **-ies**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Rafa ___ a new job.",
+      "options": [
+        "has",
+        "have",
+        "haves"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Have* é irregular: *he/she **has***.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Tom goes to work by car.",
+        "Tom go to work by car.",
+        "Tom gos to work by car."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Ela usa o computador todo dia.\"",
+      "sentenceId": "t5l1-s3",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l1-s8",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Sam washes the cups at the café.",
+        "Sam wash the cups at the café.",
+        "Sam watches the cups at the café."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l1-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O Tom abre o escritório às oito.",
+        "O Tom fecha o escritório às oito.",
+        "O Tom chega ao escritório às oito."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o contrário de *teach*?",
+      "question": "teach ↔ ?",
+      "options": [
+        "learn",
+        "answer",
+        "write"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em qual verbo o -s soa /ɪz/ (\"iz\")?",
+      "question": "Escolha o verbo.",
+      "options": [
+        "teaches",
+        "works",
+        "lives"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Depois de *ch*, o -es vira uma sílaba a mais: \"TÍI-tchiz\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l1-s12",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "The café closes at nine.",
+        "The cafe closes at nine.",
+        "The café closes at 9."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *answer*?",
+      "question": "the students answer",
+      "options": [
+        "responder",
+        "perguntar",
+        "aprender"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"A Bia mora na Clark Street.\"",
+      "sentenceId": "t5l1-s6",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l1-s1",
+        "t5l1-s2",
+        "t5l1-s3",
+        "t5l1-s4",
+        "t5l1-s5",
+        "t5l1-s6",
+        "t5l1-s7",
+        "t5l1-s8",
+        "t5l1-s9",
+        "t5l1-s10",
+        "t5l1-s11",
+        "t5l1-s12",
+        "t5l1-s13",
+        "t5l1-s14",
+        "t5l1-s15",
+        "t5l1-d1-1",
+        "t5l1-d1-2",
+        "t5l1-d1-3",
+        "t5l1-d1-4",
+        "t5l1-d1-5",
+        "t5l1-d2-1",
+        "t5l1-d2-2",
+        "t5l1-d2-3",
+        "t5l1-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

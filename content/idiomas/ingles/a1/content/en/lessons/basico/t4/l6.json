@@ -1,0 +1,776 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l6",
+  "topicId": "basico-t4",
+  "title": "Datas e aniversários",
+  "summary": "Os ordinais de fourth a thirty-first, as datas com on (May fifth), o formato americano mês/dia, os anos e When is your birthday?",
+  "objectives": [
+    "Formar os ordinais até 31",
+    "Dizer datas com on + mês + ordinal",
+    "Ler datas no formato americano (mês/dia) e anos",
+    "Perguntar e dizer o aniversário"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-birthday",
+      "term": "birthday",
+      "meaning": "aniversário (de nascimento)",
+      "pos": "substantivo",
+      "transliteration": "/ˈbɝːθdeɪ/",
+      "exampleSentenceIds": [
+        "t4l6-s2"
+      ],
+      "note": "Com /θ/ no meio: \"BÊRTH-dei\". *Happy birthday!* = Feliz aniversário!"
+    },
+    {
+      "id": "v-when-is-your-birthday",
+      "term": "When is your birthday?",
+      "meaning": "Quando é o seu aniversário?",
+      "pos": "expressão",
+      "transliteration": "/ˌwen ɪz jʊr ˈbɝːθdeɪ/",
+      "exampleSentenceIds": [
+        "t4l6-s1"
+      ]
+    },
+    {
+      "id": "v-date",
+      "term": "date",
+      "meaning": "data",
+      "pos": "substantivo",
+      "transliteration": "/deɪt/",
+      "exampleSentenceIds": [
+        "t4l6-s4"
+      ],
+      "note": "*What's the date today?* = Que dia é hoje?"
+    },
+    {
+      "id": "v-day",
+      "term": "day",
+      "meaning": "dia",
+      "pos": "substantivo",
+      "transliteration": "/deɪ/",
+      "exampleSentenceIds": [
+        "t4l6-s13"
+      ],
+      "note": "*Every day* = todo dia (T4-l4)."
+    },
+    {
+      "id": "v-month",
+      "term": "month",
+      "meaning": "mês",
+      "pos": "substantivo",
+      "transliteration": "/mʌnθ/",
+      "exampleSentenceIds": [
+        "t4l6-s7"
+      ],
+      "note": "Termina em /θ/: \"mânth\". Plural *months* é difícil; treine devagar."
+    },
+    {
+      "id": "v-year",
+      "term": "year",
+      "meaning": "ano",
+      "pos": "substantivo",
+      "transliteration": "/jɪr/",
+      "exampleSentenceIds": [
+        "t4l6-s10"
+      ],
+      "note": "Começa com som de \"i\": \"iír\". Não confunda com *ear* (orelha)."
+    },
+    {
+      "id": "v-tomorrow",
+      "term": "tomorrow",
+      "meaning": "amanhã",
+      "pos": "advérbio",
+      "transliteration": "/təˈmɑːroʊ/",
+      "exampleSentenceIds": [
+        "t4l6-s5"
+      ],
+      "note": "*Today* (hoje) é do T1; *tomorrow* é amanhã."
+    },
+    {
+      "id": "v-fifth",
+      "term": "fifth",
+      "meaning": "quinto (5º)",
+      "pos": "numeral ordinal",
+      "transliteration": "/fɪfθ/",
+      "exampleSentenceIds": [
+        "t4l6-s2"
+      ],
+      "note": "Irregular: *five* → *fifth* (o *v* vira *f*)."
+    },
+    {
+      "id": "v-eighth",
+      "term": "eighth",
+      "meaning": "oitavo (8º)",
+      "pos": "numeral ordinal",
+      "transliteration": "/eɪtθ/",
+      "exampleSentenceIds": [
+        "t4l6-s11"
+      ],
+      "note": "Só um *t*: *eight* + *h*."
+    },
+    {
+      "id": "v-ninth",
+      "term": "ninth",
+      "meaning": "nono (9º)",
+      "pos": "numeral ordinal",
+      "transliteration": "/naɪnθ/",
+      "exampleSentenceIds": [
+        "t4l6-s4"
+      ],
+      "note": "Sem o *e*: *nine* → *ninth*."
+    },
+    {
+      "id": "v-twelfth",
+      "term": "twelfth",
+      "meaning": "décimo segundo (12º)",
+      "pos": "numeral ordinal",
+      "transliteration": "/twelfθ/",
+      "exampleSentenceIds": [
+        "t4l6-s3"
+      ],
+      "note": "*twelve* → *twelfth* (o *ve* vira *f*)."
+    },
+    {
+      "id": "v-twentieth",
+      "term": "twentieth",
+      "meaning": "vigésimo (20º)",
+      "pos": "numeral ordinal",
+      "transliteration": "/ˈtwentiəθ/",
+      "exampleSentenceIds": [
+        "t4l6-s5"
+      ],
+      "note": "Dezenas: *y* → *ieth*: *twenty* → *twentieth*, *thirty* → *thirtieth*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-ordinais",
+      "title": "Os ordinais: fourth, fifth… thirty-first",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Você já conhece *first*, *second* e *third* (T3). A partir do 4, a regra é **número + th**: *fourth*, *sixth*, *seventh*, *tenth*, *eleventh*, *thirteenth*. Poucos mudam a grafia."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Ordinal",
+            "Abreviado"
+          ],
+          "rows": [
+            [
+              "4",
+              "fourth",
+              "4th"
+            ],
+            [
+              "5",
+              "fifth",
+              "5th"
+            ],
+            [
+              "8",
+              "eighth",
+              "8th"
+            ],
+            [
+              "9",
+              "ninth",
+              "9th"
+            ],
+            [
+              "12",
+              "twelfth",
+              "12th"
+            ],
+            [
+              "20",
+              "twentieth",
+              "20th"
+            ],
+            [
+              "21",
+              "twenty-first",
+              "21st"
+            ],
+            [
+              "22",
+              "twenty-second",
+              "22nd"
+            ],
+            [
+              "23",
+              "twenty-third",
+              "23rd"
+            ],
+            [
+              "30",
+              "thirtieth",
+              "30th"
+            ],
+            [
+              "31",
+              "thirty-first",
+              "31st"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Nos compostos, só o **último** número vira ordinal: *twenty-**first***, *thirty-**first***."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** o *th* final é /θ/ (língua entre os dentes): *fifth* \"fifth\", *month* \"mânth\". Não troque por \"f\" nem por \"t\"."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-datas",
+      "title": "Datas: on May fifth",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Com a data completa, a preposição é **on**: *on May fifth*. Só o mês continua com **in**: *in May*.\n\nNos EUA, a data se diz e se escreve **mês primeiro**: *May 5th* (falado: *May fifth*), *5/5*."
+        },
+        {
+          "type": "pattern",
+          "label": "Data",
+          "slots": [
+            {
+              "text": "on",
+              "fixed": true
+            },
+            {
+              "text": "mês",
+              "fixed": false
+            },
+            {
+              "text": "ordinal",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l6-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l6-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l6-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l6-s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *in May 5th* → ✓ ***on** May 5th*.\n- Nos EUA, **03/04 = 4 de março** (mês/dia). Cuidado ao ler datas em documentos e passagens."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Anos são lidos em dois blocos: *2026* = *twenty twenty-six*; *1998* = *nineteen ninety-eight*."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-aniversario",
+      "title": "When is your birthday?",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar o aniversário: **When is your birthday?** → *It's on May fifth.* / *It's in May.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l6-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l6-s9"
+        }
+      ],
+      "practice": [
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l6-s1",
+      "target": "When is your birthday?",
+      "translation": "Quando é o seu aniversário?"
+    },
+    {
+      "id": "t4l6-s2",
+      "target": "My birthday is on May fifth.",
+      "translation": "O meu aniversário é no dia 5 de maio.",
+      "highlight": [
+        "on May fifth"
+      ]
+    },
+    {
+      "id": "t4l6-s3",
+      "target": "Rafa's birthday is on December twelfth.",
+      "translation": "O aniversário do Rafa é no dia 12 de dezembro."
+    },
+    {
+      "id": "t4l6-s4",
+      "target": "What's the date today? It's March ninth.",
+      "translation": "Que dia é hoje? É 9 de março.",
+      "literal": "Qual é a data hoje? É março nono."
+    },
+    {
+      "id": "t4l6-s5",
+      "target": "Tomorrow is the twentieth.",
+      "translation": "Amanhã é dia 20."
+    },
+    {
+      "id": "t4l6-s6",
+      "target": "Christmas is on December twenty-fifth.",
+      "translation": "O Natal é no dia 25 de dezembro."
+    },
+    {
+      "id": "t4l6-s7",
+      "target": "There are twelve months in a year.",
+      "translation": "Há doze meses num ano."
+    },
+    {
+      "id": "t4l6-s8",
+      "target": "My birthday is in May, on the fifth.",
+      "translation": "O meu aniversário é em maio, no dia 5."
+    },
+    {
+      "id": "t4l6-s9",
+      "target": "Happy birthday, Bia!",
+      "translation": "Feliz aniversário, Bia!",
+      "note": "*Happy* = feliz. É a frase-padrão (e o começo da música *Happy birthday to you*)."
+    },
+    {
+      "id": "t4l6-s10",
+      "target": "The year is 2026.",
+      "translation": "O ano é 2026.",
+      "note": "Anos se leem em dois blocos de dois: *2026* = *twenty twenty-six*.",
+      "audio": {
+        "ttsText": "The year is twenty twenty-six."
+      }
+    },
+    {
+      "id": "t4l6-s11",
+      "target": "Sam's birthday is on the eighth.",
+      "translation": "O aniversário do Sam é no dia 8."
+    },
+    {
+      "id": "t4l6-s12",
+      "target": "Thanksgiving is on the fourth Thursday in November.",
+      "translation": "O Dia de Ação de Graças é na quarta quinta-feira de novembro."
+    },
+    {
+      "id": "t4l6-s13",
+      "target": "Today is a big day!",
+      "translation": "Hoje é um grande dia!"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l6-d1",
+      "title": "Quando é o seu aniversário?",
+      "context": "A Emma está montando o calendário de aniversários da equipe.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l6-d1-1",
+          "target": "Bia, when is your birthday?",
+          "translation": "Bia, quando é o seu aniversário?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l6-d1-2",
+          "target": "It's on May fifth. And your birthday?",
+          "translation": "É no dia 5 de maio. E o seu aniversário?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l6-d1-3",
+          "target": "My birthday is on October twenty-first.",
+          "translation": "O meu aniversário é no dia 21 de outubro.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l6-d1-4",
+          "target": "October twenty-first. And Tom's birthday?",
+          "translation": "21 de outubro. E o aniversário do Tom?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l6-d1-5",
+          "target": "It's on April ninth.",
+          "translation": "É no dia 9 de abril.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l6-d1-6",
+          "target": "And Sam's birthday is on the eighth of June.",
+          "translation": "E o aniversário do Sam é no dia 8 de junho.",
+          "note": "*The eighth of June* (dia, *of*, mês) também é comum, sobretudo na fala.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t4l6-d2",
+      "title": "Que dia é hoje?",
+      "context": "O Rafa liga do Brasil, todo animado.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l6-d2-1",
+          "target": "Bia, what's the date today?",
+          "translation": "Bia, que dia é hoje?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l6-d2-2",
+          "target": "It's November twentieth. Tomorrow is the twenty-first.",
+          "translation": "É 20 de novembro. Amanhã é dia 21.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l6-d2-3",
+          "target": "And my birthday is on December twelfth!",
+          "translation": "E o meu aniversário é no dia 12 de dezembro!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l6-d2-4",
+          "target": "December twelfth! Happy birthday… in December, Rafa!",
+          "translation": "Doze de dezembro! Feliz aniversário… em dezembro, Rafa!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se escreve o ordinal de 5?",
+      "question": "5 → ?",
+      "options": [
+        "fifth",
+        "fiveth",
+        "fivth"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o ordinal de 12?",
+      "question": "12 → ?",
+      "options": [
+        "twelfth",
+        "twelveth",
+        "twelvth"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"21º\" por extenso.",
+      "text": "twenty-[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "first"
+          ]
+        }
+      ],
+      "explanation": "Só o último número vira ordinal: *twenty-first*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "My birthday is ___ May fifth.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Data completa → **on**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Num documento americano está escrito **03/04**. Que data é?",
+      "question": "03/04",
+      "options": [
+        "4 de março",
+        "3 de abril",
+        "3 de março"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Nos EUA, o mês vem primeiro: 03/04 = *March 4th*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como se lê *Christmas is on December 25th*?",
+      "question": "December 25th",
+      "options": [
+        "December twenty-fifth",
+        "December twenty-five",
+        "December the twenty"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Quando é o seu aniversário?\"",
+      "sentenceId": "t4l6-s1",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l6-s3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Rafa's birthday is on December twelfth.",
+        "Rafa's birthday is on December twentieth.",
+        "Rafa's birthday is on November twelfth."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l6-s5",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Amanhã é dia 20.",
+        "Hoje é dia 20.",
+        "Amanhã é dia 12."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se lê o ano 2026?",
+      "question": "2026",
+      "options": [
+        "twenty twenty-six",
+        "two thousand twenty-six hundred",
+        "twenty-six twenty"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l6-s2",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "My birthday is on May fifth.",
+        "My birthday is on May 5th.",
+        "My birthday is on May 5."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Quantos meses tem um ano?",
+      "question": "There are ___ months in a year.",
+      "options": [
+        "twelve",
+        "ten",
+        "twenty"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Amanhã é dia 20.\"",
+      "sentenceId": "t4l6-s5",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l6-s1",
+        "t4l6-s2",
+        "t4l6-s3",
+        "t4l6-s4",
+        "t4l6-s5",
+        "t4l6-s6",
+        "t4l6-s7",
+        "t4l6-s8",
+        "t4l6-s9",
+        "t4l6-s10",
+        "t4l6-s11",
+        "t4l6-s12",
+        "t4l6-s13",
+        "t4l6-d1-1",
+        "t4l6-d1-2",
+        "t4l6-d1-3",
+        "t4l6-d1-4",
+        "t4l6-d1-5",
+        "t4l6-d1-6",
+        "t4l6-d2-1",
+        "t4l6-d2-2",
+        "t4l6-d2-3",
+        "t4l6-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

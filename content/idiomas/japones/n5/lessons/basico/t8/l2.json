@@ -1,0 +1,721 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t8-l2",
+  "topicId": "basico-t8",
+  "title": "Desejos: 〜たいです e 〜が ほしいです",
+  "summary": "Dizer o que você quer **fazer** (radical + たい) e o que você quer **ter** (〜が ほしい), no presente e no passado.",
+  "objectives": [
+    "Dizer o que quer fazer com radical + たいです",
+    "Conjugar たい como adjetivo い (たくない, たかった)",
+    "Dizer o que quer ter com 〜が ほしいです",
+    "Saber quando não usar たい / ほしい"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-hoshii",
+      "term": "ほしい",
+      "meaning": "querer (ter algo)",
+      "pos": "adjetivo い",
+      "transliteration": "hoshii",
+      "exampleSentenceIds": [
+        "s-hoshii"
+      ],
+      "note": "O que se quer leva が: カメラが ほしいです."
+    },
+    {
+      "id": "v-tai",
+      "term": "〜たいです",
+      "meaning": "querer (fazer algo)",
+      "pos": "sufixo",
+      "transliteration": "-tai desu",
+      "exampleSentenceIds": [
+        "s-tai"
+      ],
+      "note": "Radical + たい: 行きます → 行きたいです."
+    },
+    {
+      "id": "v-yume",
+      "term": "ゆめ",
+      "meaning": "sonho",
+      "pos": "substantivo",
+      "transliteration": "yume",
+      "exampleSentenceIds": [
+        "s-yume"
+      ]
+    },
+    {
+      "id": "v-ryuugaku",
+      "term": "りゅうがく",
+      "meaning": "estudo no exterior (intercâmbio)",
+      "pos": "substantivo",
+      "transliteration": "ryūgaku",
+      "exampleSentenceIds": [
+        "s-yume"
+      ],
+      "note": "りゅうがくします = fazer intercâmbio."
+    },
+    {
+      "id": "v-omiyage",
+      "term": "おみやげ",
+      "meaning": "lembrancinha (de viagem)",
+      "pos": "substantivo",
+      "transliteration": "omiyage",
+      "exampleSentenceIds": [
+        "s-omiyage"
+      ]
+    },
+    {
+      "id": "v-noborimasu",
+      "term": "のぼります",
+      "meaning": "subir (montanha, escada)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "noborimasu",
+      "exampleSentenceIds": [
+        "s-noboru"
+      ],
+      "note": "Forma de dicionário: のぼる. O lugar leva に: 山に のぼります."
+    },
+    {
+      "id": "v-petto",
+      "term": "ペット",
+      "meaning": "animal de estimação",
+      "pos": "substantivo",
+      "transliteration": "petto",
+      "exampleSentenceIds": [
+        "s-petto"
+      ]
+    },
+    {
+      "id": "v-sumaho",
+      "term": "スマホ",
+      "meaning": "smartphone",
+      "pos": "substantivo",
+      "transliteration": "sumaho",
+      "exampleSentenceIds": [
+        "s-sumaho"
+      ]
+    },
+    {
+      "id": "v-kimono",
+      "term": "きもの",
+      "meaning": "quimono",
+      "pos": "substantivo",
+      "transliteration": "kimono",
+      "exampleSentenceIds": [
+        "s-kimono"
+      ],
+      "note": "Vestir: きものを きます (o verbo きます, de 着る, não é o 来ます)."
+    },
+    {
+      "id": "v-onsen",
+      "term": "おんせん",
+      "meaning": "fonte termal; termas",
+      "pos": "substantivo",
+      "transliteration": "onsen",
+      "exampleSentenceIds": [
+        "s-onsen"
+      ]
+    },
+    {
+      "id": "v-sekai",
+      "term": "せかい",
+      "meaning": "mundo",
+      "pos": "substantivo",
+      "transliteration": "sekai",
+      "exampleSentenceIds": [
+        "s-sekai"
+      ]
+    },
+    {
+      "id": "v-iroiro",
+      "term": "いろいろ",
+      "meaning": "vários; diversos",
+      "pos": "adjetivo な",
+      "transliteration": "iroiro",
+      "exampleSentenceIds": [
+        "s-sekai"
+      ],
+      "note": "いろいろな 国 = vários países."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tai",
+      "title": "Radical + たいです: querer fazer",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Radical do verbo (forma -ます sem ます) + たいです** = \"quero fazer…\". O たい se conjuga como um **adjetivo い**:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma",
+            "Exemplo",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "afirmativa",
+              "{行|い}き**たい**です",
+              "quero ir"
+            ],
+            [
+              "negativa",
+              "{行|い}き**たくない**です",
+              "não quero ir"
+            ],
+            [
+              "passado",
+              "{行|い}き**たかった**です",
+              "queria ir"
+            ],
+            [
+              "passado negativo",
+              "{行|い}き**たくなかった**です",
+              "não queria ir"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O objeto pode levar を ou が: すしを 食べたい / すしが 食べたい. As duas formas estão certas."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-takatta"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-tai",
+          "title": "たい em quatro formas",
+          "dimensions": [
+            {
+              "key": "forma",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Quero"
+                },
+                {
+                  "key": "neg",
+                  "label": "Não quero"
+                },
+                {
+                  "key": "pass",
+                  "label": "Queria"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "forma": "aff"
+              },
+              "sentenceId": "s-tai"
+            },
+            {
+              "coords": {
+                "forma": "neg"
+              },
+              "sentenceId": "s-taku-nai"
+            },
+            {
+              "coords": {
+                "forma": "pass"
+              },
+              "sentenceId": "s-takatta"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-hoshii",
+      "title": "〜が ほしいです: querer ter",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para **coisas**: **[coisa] が ほしいです** = \"quero (ter)…\". ほしい também é adjetivo い: ほしくない, ほしかった."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quero…",
+            "Estrutura"
+          ],
+          "rows": [
+            [
+              "uma câmera (coisa)",
+              "カメラが ほしいです。"
+            ],
+            [
+              "comprar uma câmera (ação)",
+              "カメラを {買|か}いたいです。"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hoshii"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hoshikunai"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-tai-tanin",
+      "title": "Cuidado com たい e ほしい",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "たい e ほしい falam do **seu** desejo. Para dizer o que outra pessoa quer, o japonês usa outras formas (N4). Por enquanto, fale de você e pergunte aos outros: 何を したいですか."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Não use 〜たいですか para **convidar** alguém mais velho ou superior: soa direto demais. Para convites, use 〜ませんか (Tópico 5)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nani-tai"
+        }
+      ],
+      "practice": [
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-tai",
+      "target": "{日本|にほん}の おんせんに {行|い}きたいです。",
+      "translation": "Quero ir a uma fonte termal no Japão.",
+      "transliteration": "Nihon no onsen ni ikitai desu."
+    },
+    {
+      "id": "s-taku-nai",
+      "target": "{今日|きょう}は {何|なに}も {食|た}べたくないです。",
+      "translation": "Hoje não quero comer nada.",
+      "transliteration": "Kyō wa nani mo tabetakunai desu.",
+      "note": "何も + negativa = nada (Tópico 9)."
+    },
+    {
+      "id": "s-takatta",
+      "target": "{子|こ}どもの とき、{先生|せんせい}に なりたかったです。",
+      "translation": "Quando era criança, eu queria ser professor.",
+      "transliteration": "Kodomo no toki, sensei ni naritakatta desu."
+    },
+    {
+      "id": "s-hoshii",
+      "target": "{新|あたら}しい カメラが ほしいです。",
+      "translation": "Quero uma câmera nova.",
+      "transliteration": "Atarashii kamera ga hoshii desu."
+    },
+    {
+      "id": "s-hoshikunai",
+      "target": "{車|くるま}は ほしくないです。",
+      "translation": "Não quero carro.",
+      "transliteration": "Kuruma wa hoshikunai desu."
+    },
+    {
+      "id": "s-yume",
+      "target": "わたしの ゆめは {日本|にほん}で りゅうがくする ことです。",
+      "translation": "Meu sonho é fazer intercâmbio no Japão.",
+      "transliteration": "Watashi no yume wa Nihon de ryūgaku suru koto desu.",
+      "note": "〜する ことです = \"é fazer…\" (forma de dicionário + こと)."
+    },
+    {
+      "id": "s-omiyage",
+      "target": "かぞくに おみやげを {買|か}いたいです。",
+      "translation": "Quero comprar lembrancinhas para a família.",
+      "transliteration": "Kazoku ni omiyage o kaitai desu."
+    },
+    {
+      "id": "s-noboru",
+      "target": "いつか ふじ{山|さん}に のぼりたいです。",
+      "translation": "Um dia quero subir o monte Fuji.",
+      "transliteration": "Itsuka Fujisan ni noboritai desu."
+    },
+    {
+      "id": "s-petto",
+      "target": "ペットが ほしいです。ねこが いいです。",
+      "translation": "Quero um bicho de estimação. Um gato seria bom.",
+      "transliteration": "Petto ga hoshii desu. Neko ga ii desu."
+    },
+    {
+      "id": "s-sumaho",
+      "target": "{新|あたら}しい スマホが ほしいです。",
+      "translation": "Quero um smartphone novo.",
+      "transliteration": "Atarashii sumaho ga hoshii desu."
+    },
+    {
+      "id": "s-kimono",
+      "target": "きょうとで きものを きたいです。",
+      "translation": "Quero vestir um quimono em Kyoto.",
+      "transliteration": "Kyōto de kimono o kitai desu."
+    },
+    {
+      "id": "s-onsen",
+      "target": "おんせんは きもちが いいです。",
+      "translation": "As termas são uma delícia.",
+      "transliteration": "Onsen wa kimochi ga ii desu."
+    },
+    {
+      "id": "s-sekai",
+      "target": "せかいの いろいろな {国|くに}へ {行|い}きたいです。",
+      "translation": "Quero ir a vários países do mundo.",
+      "transliteration": "Sekai no iroiro na kuni e ikitai desu."
+    },
+    {
+      "id": "s-nani-tai",
+      "target": "{休|やす}みに {何|なに}を したいですか。",
+      "translation": "O que você quer fazer nas férias?",
+      "transliteration": "Yasumi ni nani o shitai desu ka."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-ferias",
+      "title": "O que você quer fazer nas férias?",
+      "estimatedMinutes": 4,
+      "context": "Antes das férias de inverno, a Ana e o Yamakawa conversam sobre os planos.",
+      "speakers": [
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "fr-1",
+          "speaker": "yamakawa",
+          "target": "アナさん、ふゆやすみに {何|なに}を したいですか。",
+          "translation": "Ana, o que você quer fazer nas férias de inverno?",
+          "transliteration": "Ana-san, fuyuyasumi ni nani o shitai desu ka."
+        },
+        {
+          "id": "fr-2",
+          "speaker": "ana",
+          "target": "おんせんに {行|い}きたいです。ゆきも {見|み}たいです。",
+          "translation": "Quero ir a uma fonte termal. E quero ver neve.",
+          "transliteration": "Onsen ni ikitai desu. Yuki mo mitai desu."
+        },
+        {
+          "id": "fr-3",
+          "speaker": "yamakawa",
+          "target": "いいですね。ブラジルには ゆきが あまり ありませんね。",
+          "translation": "Que legal. No Brasil quase não tem neve, né?",
+          "transliteration": "Ii desu ne. Burajiru ni wa yuki ga amari arimasen ne."
+        },
+        {
+          "id": "fr-4",
+          "speaker": "ana",
+          "target": "ええ。だから、ゆきの おんせんに {入|はい}りたいです！",
+          "translation": "É. Por isso quero entrar numa fonte termal com neve!",
+          "transliteration": "Ē. Dakara, yuki no onsen ni hairitai desu!",
+          "note": "だから = por isso."
+        },
+        {
+          "id": "fr-5",
+          "speaker": "yamakawa",
+          "target": "おみやげは {何|なに}が ほしいですか。",
+          "translation": "E que lembrancinha você quer?",
+          "transliteration": "Omiyage wa nani ga hoshii desu ka."
+        },
+        {
+          "id": "fr-6",
+          "speaker": "ana",
+          "target": "ほっかいどうの チョコレートが ほしいです。",
+          "translation": "Quero chocolate de Hokkaido.",
+          "transliteration": "Hokkaidō no chokorēto ga hoshii desu."
+        },
+        {
+          "id": "fr-7",
+          "speaker": "yamakawa",
+          "target": "わたしは どこへも {行|い}きたくないです。うちで ゆっくり したいです。",
+          "translation": "Eu não quero ir a lugar nenhum. Quero ficar descansando em casa.",
+          "transliteration": "Watashi wa doko e mo ikitakunai desu. Uchi de yukkuri shitai desu.",
+          "note": "どこへも + negativa = a lugar nenhum (Tópico 9)."
+        },
+        {
+          "id": "fr-8",
+          "speaker": "ana",
+          "target": "それも いいですね。",
+          "translation": "Isso também é bom.",
+          "transliteration": "Sore mo ii desu ne."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Escreva \"quero ir\".",
+      "type": "fill_blank",
+      "text": "{行|い}きます → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{行|い}きたいです",
+            "いきたいです",
+            "行きたいです"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{行|い}きたいです",
+        "{行|い}くたいです",
+        "{行|い}ってたいです"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Hoje não quero comer nada.\"",
+      "type": "fill_blank",
+      "text": "{今日|きょう}は {何|なに}も {食|た}べ[[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "たくない"
+          ]
+        }
+      ],
+      "wordBank": [
+        "たくない",
+        "たいない",
+        "たくありません"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Quando era criança, queria ser professor.\"",
+      "type": "fill_blank",
+      "text": "{子|こ}どもの とき、{先生|せんせい}に なり[[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "たかった"
+          ]
+        }
+      ],
+      "wordBank": [
+        "たかった",
+        "たいでした",
+        "たくない"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Quero uma câmera nova.\"",
+      "type": "fill_blank",
+      "text": "{新|あたら}しい カメラ[[1]] ほしいです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "が"
+          ]
+        }
+      ],
+      "wordBank": [
+        "が",
+        "に",
+        "で"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Você quer **ter** um gato. Qual frase usa?",
+      "type": "multiple_choice",
+      "question": "Quero um gato.",
+      "options": [
+        "ねこが ほしいです。",
+        "ねこが したいです。",
+        "ねこを たいです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "grammar",
+      "prompt": "Para convidar seu chefe para almoçar, qual frase é mais adequada?",
+      "type": "multiple_choice",
+      "question": "Vamos almoçar juntos?",
+      "options": [
+        "いっしょに ひるごはんを {食|た}べませんか。",
+        "いっしょに ひるごはんを {食|た}べたいですか。",
+        "ひるごはんが ほしいですか。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "おみやげ",
+      "options": [
+        "lembrancinha de viagem",
+        "presente de aniversário",
+        "sonho"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "のぼります",
+      "options": [
+        "subir (montanha)",
+        "descer",
+        "nadar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "fr-2",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}を {見|み}たいですか。",
+      "options": [
+        "ゆき",
+        "ふじ{山|さん}",
+        "はなび"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "fr-6",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}が ほしいですか。",
+      "options": [
+        "チョコレート",
+        "カメラ",
+        "きもの"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-noboru",
+      "mode": "choose_text",
+      "options": [
+        "いつか ふじ{山|さん}に のぼりたいです。",
+        "いつか ふじ{山|さん}に のぼりました。",
+        "いつか ふじ{山|さん}を {見|み}たいです。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Quero comprar lembrancinhas para a família.\"",
+      "type": "ordering",
+      "tokens": [
+        "かぞくに",
+        "おみやげを",
+        "{買|か}いたいです"
+      ],
+      "distractors": [
+        "{買|か}いほしいです"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "わたしの ゆめは せかいの いろいろな {国|くに}へ {行|い}く ことです。{来年|らいねん}は イタリアへ {行|い}きたいです。イタリアで おいしい りょうりを {食|た}べたいです。",
+      "question": "{来年|らいねん} どこへ {行|い}きたいですか。",
+      "options": [
+        "イタリアです。",
+        "せかいです。",
+        "{日本|にほん}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,747 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l6",
+  "topicId": "basico-t4",
+  "title": "Datas: os meses, os dias do mês e o ano (年)",
+  "summary": "Os 12 meses, os dias do mês (com as leituras especiais ついたち, ふつか…), o ano com 年 e o aniversário.",
+  "objectives": [
+    "Dizer os meses, incluindo しがつ, しちがつ e くがつ",
+    "Dizer os dias do mês, com as leituras especiais",
+    "Dizer o ano com 年 e perguntar 何月何日",
+    "Ler e escrever 年"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "年"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-toshi",
+      "char": "年",
+      "script": "kanji",
+      "meaning": "ano",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ネン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "とし"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "〜{年|ねん}",
+          "meaning": "ano …"
+        },
+        {
+          "word": "{二千二十六年|にせんにじゅうろくねん}",
+          "meaning": "(o ano de) 2026"
+        }
+      ],
+      "mnemonic": "Uma pessoa carregando a colheita do ano nas costas."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-tsuitachi",
+      "term": "{一日|ついたち}",
+      "meaning": "dia 1 (do mês)",
+      "pos": "substantivo",
+      "transliteration": "tsuitachi",
+      "exampleSentenceIds": [
+        "s-tsuitachi"
+      ],
+      "note": "Como duração (\"um dia\"), 一日 se lê いちにち."
+    },
+    {
+      "id": "v-futsuka",
+      "term": "{二日|ふつか}",
+      "meaning": "dia 2; dois dias",
+      "pos": "substantivo",
+      "transliteration": "futsuka",
+      "exampleSentenceIds": [
+        "s-futsuka"
+      ]
+    },
+    {
+      "id": "v-mikka",
+      "term": "{三日|みっか}",
+      "meaning": "dia 3; três dias",
+      "pos": "substantivo",
+      "transliteration": "mikka",
+      "exampleSentenceIds": [
+        "s-mikka"
+      ]
+    },
+    {
+      "id": "v-yokka",
+      "term": "{四日|よっか}",
+      "meaning": "dia 4; quatro dias",
+      "pos": "substantivo",
+      "transliteration": "yokka",
+      "exampleSentenceIds": [
+        "s-yokka"
+      ]
+    },
+    {
+      "id": "v-itsuka",
+      "term": "{五日|いつか}",
+      "meaning": "dia 5; cinco dias",
+      "pos": "substantivo",
+      "transliteration": "itsuka",
+      "exampleSentenceIds": [
+        "s-itsuka"
+      ]
+    },
+    {
+      "id": "v-muika",
+      "term": "{六日|むいか}",
+      "meaning": "dia 6; seis dias",
+      "pos": "substantivo",
+      "transliteration": "muika",
+      "exampleSentenceIds": [
+        "s-muika"
+      ]
+    },
+    {
+      "id": "v-nanoka",
+      "term": "{七日|なのか}",
+      "meaning": "dia 7; sete dias",
+      "pos": "substantivo",
+      "transliteration": "nanoka",
+      "exampleSentenceIds": [
+        "s-nanoka"
+      ]
+    },
+    {
+      "id": "v-youka",
+      "term": "{八日|ようか}",
+      "meaning": "dia 8; oito dias",
+      "pos": "substantivo",
+      "transliteration": "yōka",
+      "exampleSentenceIds": [
+        "s-youka"
+      ]
+    },
+    {
+      "id": "v-kokonoka",
+      "term": "{九日|ここのか}",
+      "meaning": "dia 9; nove dias",
+      "pos": "substantivo",
+      "transliteration": "kokonoka",
+      "exampleSentenceIds": [
+        "s-kokonoka"
+      ]
+    },
+    {
+      "id": "v-tooka",
+      "term": "{十日|とおか}",
+      "meaning": "dia 10; dez dias",
+      "pos": "substantivo",
+      "transliteration": "tōka",
+      "exampleSentenceIds": [
+        "s-youka"
+      ]
+    },
+    {
+      "id": "v-hatsuka",
+      "term": "{二十日|はつか}",
+      "meaning": "dia 20; vinte dias",
+      "pos": "substantivo",
+      "transliteration": "hatsuka",
+      "exampleSentenceIds": [
+        "s-hatsuka"
+      ]
+    },
+    {
+      "id": "v-tanjoubi",
+      "term": "たんじょうび",
+      "meaning": "aniversário",
+      "pos": "substantivo",
+      "transliteration": "tanjōbi",
+      "exampleSentenceIds": [
+        "s-tanjoubi"
+      ],
+      "note": "Feliz aniversário: おたんじょうび おめでとう（ございます）."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-gatsu",
+      "title": "Os meses: 〜月",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Mês = número + **月 (がつ)**. Simples: 一月 = mês 1 = janeiro."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mês",
+            "Japonês",
+            "Mês",
+            "Japonês"
+          ],
+          "rows": [
+            [
+              "jan",
+              "いちがつ",
+              "jul",
+              "**しち**がつ"
+            ],
+            [
+              "fev",
+              "にがつ",
+              "ago",
+              "はちがつ"
+            ],
+            [
+              "mar",
+              "さんがつ",
+              "set",
+              "**く**がつ"
+            ],
+            [
+              "abr",
+              "**し**がつ",
+              "out",
+              "じゅうがつ"
+            ],
+            [
+              "mai",
+              "ごがつ",
+              "nov",
+              "じゅういちがつ"
+            ],
+            [
+              "jun",
+              "ろくがつ",
+              "dez",
+              "じゅうにがつ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Três meses com leitura fixa: 四月 = **しがつ**, 七月 = **しちがつ**, 九月 = **くがつ**."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-nichi",
+      "title": "Os dias do mês",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Do dia 2 ao dia 10 (e no 20), o japonês usa leituras antigas, quase todas terminadas em **か**. Os demais são número + にち."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dia",
+            "Leitura",
+            "Dia",
+            "Leitura"
+          ],
+          "rows": [
+            [
+              "1",
+              "**ついたち**",
+              "9",
+              "ここのか"
+            ],
+            [
+              "2",
+              "ふつか",
+              "10",
+              "とおか"
+            ],
+            [
+              "3",
+              "みっか",
+              "11",
+              "じゅういちにち"
+            ],
+            [
+              "4",
+              "よっか",
+              "14",
+              "じゅう**よっか**"
+            ],
+            [
+              "5",
+              "いつか",
+              "20",
+              "**はつか**"
+            ],
+            [
+              "6",
+              "むいか",
+              "24",
+              "にじゅう**よっか**"
+            ],
+            [
+              "7",
+              "なのか",
+              "30",
+              "さんじゅうにち"
+            ],
+            [
+              "8",
+              "ようか",
+              "?",
+              "{何日|なんにち}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Os mesmos ふつか, みっか… também servem para duração: 三日 = \"três dias\". Só o 1 muda: ついたち (dia 1) × いちにち (um dia)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-youka"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tanjoubi"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-nen",
+      "title": "〜年 e as perguntas de data",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Ano = número + **年 (ねん)**. A ordem é **ano → mês → dia**, o contrário do português: 二千二十六年九月七日 = 7/9/2026."
+        },
+        {
+          "type": "text",
+          "md": "Perguntas: **何年** (que ano), **何月** (que mês), **何日** (que dia)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "O Japão também usa a contagem por eras (令和, reiwa). Em formulários, você verá as duas."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nen"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nannichi"
+        }
+      ],
+      "practice": [
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-tsuitachi",
+      "target": "{一月|いちがつ}{一日|ついたち}は おしょうがつです。",
+      "translation": "Dia 1º de janeiro é o Ano-Novo.",
+      "transliteration": "Ichigatsu tsuitachi wa oshōgatsu desu."
+    },
+    {
+      "id": "s-futsuka",
+      "target": "{二日|ふつか}は {土|ど}よう{日|び}です。",
+      "translation": "O dia 2 é um sábado.",
+      "transliteration": "Futsuka wa doyōbi desu."
+    },
+    {
+      "id": "s-mikka",
+      "target": "{三月|さんがつ}{三日|みっか}は ひなまつりです。",
+      "translation": "Dia 3 de março é o Hinamatsuri (Festa das Meninas).",
+      "transliteration": "Sangatsu mikka wa hinamatsuri desu."
+    },
+    {
+      "id": "s-yokka",
+      "target": "{四日|よっか}は やすみです。",
+      "translation": "O dia 4 é folga.",
+      "transliteration": "Yokka wa yasumi desu."
+    },
+    {
+      "id": "s-itsuka",
+      "target": "{五月|ごがつ}{五日|いつか}は こどもの {日|ひ}です。",
+      "translation": "Dia 5 de maio é o Dia das Crianças.",
+      "transliteration": "Gogatsu itsuka wa kodomo no hi desu."
+    },
+    {
+      "id": "s-muika",
+      "target": "{六日|むいか}は {金|きん}よう{日|び}です。",
+      "translation": "O dia 6 é uma sexta-feira.",
+      "transliteration": "Muika wa kin'yōbi desu."
+    },
+    {
+      "id": "s-nanoka",
+      "target": "{七月|しちがつ}{七日|なのか}は たなばたです。",
+      "translation": "Dia 7 de julho é o Tanabata.",
+      "transliteration": "Shichigatsu nanoka wa tanabata desu."
+    },
+    {
+      "id": "s-youka",
+      "target": "{八日|ようか}から {十日|とおか}まで りょこうです。",
+      "translation": "Do dia 8 ao dia 10, estou de viagem.",
+      "transliteration": "Yōka kara tōka made ryokō desu."
+    },
+    {
+      "id": "s-kokonoka",
+      "target": "{九日|ここのか}は テストです。",
+      "translation": "No dia 9 tem prova.",
+      "transliteration": "Kokonoka wa tesuto desu."
+    },
+    {
+      "id": "s-hatsuka",
+      "target": "{二十日|はつか}は {火|か}よう{日|び}です。",
+      "translation": "O dia 20 é uma terça-feira.",
+      "transliteration": "Hatsuka wa kayōbi desu."
+    },
+    {
+      "id": "s-tanjoubi",
+      "target": "わたしの たんじょうびは {九月|くがつ}{十四日|じゅうよっか}です。",
+      "translation": "O meu aniversário é 14 de setembro.",
+      "transliteration": "Watashi no tanjōbi wa kugatsu jūyokka desu."
+    },
+    {
+      "id": "s-nannichi",
+      "target": "たんじょうびは {何月|なんがつ}{何日|なんにち}ですか。",
+      "translation": "Em que dia é o seu aniversário?",
+      "transliteration": "Tanjōbi wa nangatsu nannichi desu ka."
+    },
+    {
+      "id": "s-nen",
+      "target": "{二千二十六年|にせんにじゅうろくねん}{十二月|じゅうにがつ}です。",
+      "translation": "Estamos em dezembro de 2026.",
+      "transliteration": "Nisen nijūroku-nen jūnigatsu desu."
+    },
+    {
+      "id": "s-dokuritsu",
+      "target": "ブラジルの どくりつきねんびは {九月|くがつ}{七日|なのか}です。",
+      "translation": "O Dia da Independência do Brasil é 7 de setembro.",
+      "transliteration": "Burajiru no dokuritsu kinenbi wa kugatsu nanoka desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-aniversario",
+      "title": "Quando é o seu aniversário?",
+      "estimatedMinutes": 4,
+      "context": "Na festa da escola, a Sra. Sato pergunta o aniversário da Ana.",
+      "speakers": [
+        {
+          "id": "satou",
+          "name": "Sra. Sato",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tj-1",
+          "speaker": "satou",
+          "target": "アナさんの たんじょうびは {何月|なんがつ}{何日|なんにち}ですか。",
+          "translation": "Ana, em que dia é o seu aniversário?",
+          "transliteration": "Ana-san no tanjōbi wa nangatsu nannichi desu ka."
+        },
+        {
+          "id": "tj-2",
+          "speaker": "ana",
+          "target": "{九月|くがつ}{七日|なのか}です。",
+          "translation": "É 7 de setembro.",
+          "transliteration": "Kugatsu nanoka desu."
+        },
+        {
+          "id": "tj-3",
+          "speaker": "satou",
+          "target": "{九月|くがつ}{七日|なのか}？ ブラジルの どくりつきねんびですね。",
+          "translation": "7 de setembro? É o Dia da Independência do Brasil, né?",
+          "transliteration": "Kugatsu nanoka? Burajiru no dokuritsu kinenbi desu ne.",
+          "note": "どくりつきねんび = dia da independência."
+        },
+        {
+          "id": "tj-4",
+          "speaker": "ana",
+          "target": "そうです！ ブラジルは やすみの {日|ひ}です。",
+          "translation": "Isso! No Brasil é feriado.",
+          "transliteration": "Sō desu! Burajiru wa yasumi no hi desu."
+        },
+        {
+          "id": "tj-5",
+          "speaker": "ana",
+          "target": "さとうさんの たんじょうびは？",
+          "translation": "E o seu aniversário, Sra. Sato?",
+          "transliteration": "Satō-san no tanjōbi wa?"
+        },
+        {
+          "id": "tj-6",
+          "speaker": "satou",
+          "target": "{三月|さんがつ}{三日|みっか}です。ひなまつりの {日|ひ}です。",
+          "translation": "É 3 de março. O dia do Hinamatsuri.",
+          "transliteration": "Sangatsu mikka desu. Hinamatsuri no hi desu.",
+          "note": "ひなまつり: festa das meninas, com bonecas tradicionais em exposição."
+        },
+        {
+          "id": "tj-7",
+          "speaker": "ana",
+          "target": "わあ、いいですね！",
+          "translation": "Uau, que legal!",
+          "transliteration": "Wā, ii desu ne!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "Abril = **しがつ**.",
+      "type": "multiple_choice",
+      "question": "四月",
+      "options": [
+        "しがつ",
+        "よんがつ",
+        "よがつ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "Setembro = **くがつ**.",
+      "type": "multiple_choice",
+      "question": "九月",
+      "options": [
+        "くがつ",
+        "きゅうがつ",
+        "ここのがつ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta data (dia do mês)?",
+      "explanation": "Dia 1 do mês = **ついたち**.",
+      "type": "multiple_choice",
+      "question": "一日",
+      "options": [
+        "ついたち",
+        "いちにち",
+        "ひとひ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "Dia 20 = **はつか**.",
+      "type": "multiple_choice",
+      "question": "二十日",
+      "options": [
+        "はつか",
+        "にじゅうにち",
+        "ふつか"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "八日",
+      "options": [
+        "ようか",
+        "はちにち",
+        "やっか"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "たんじょうび",
+      "options": [
+        "aniversário",
+        "feriado",
+        "Ano-Novo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "ねん (ano)",
+      "options": [
+        "年",
+        "日",
+        "月"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "tj-2",
+      "mode": "choose_text",
+      "question": "アナさんの たんじょうびは {何月|なんがつ}{何日|なんにち}ですか。",
+      "options": [
+        "{九月|くがつ}{七日|なのか}",
+        "{七月|しちがつ}{九日|ここのか}",
+        "{三月|さんがつ}{三日|みっか}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-mikka",
+      "mode": "choose_text",
+      "options": [
+        "{三月|さんがつ}{三日|みっか}は ひなまつりです。",
+        "{三月|さんがつ}{四日|よっか}は ひなまつりです。",
+        "{四月|しがつ}{三日|みっか}は ひなまつりです。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-youka",
+      "mode": "choose_translation",
+      "options": [
+        "Do dia 8 ao dia 10, estou de viagem.",
+        "Do dia 4 ao dia 10, estou de viagem.",
+        "Por oito dias, estou de viagem."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-itsuka",
+      "mode": "dictation",
+      "accept": [
+        "ごがつ いつかは こどもの ひです。",
+        "五月五日はこどもの日です。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "grammar",
+      "prompt": "Como se escreve \"7 de setembro de 2026\" em japonês?",
+      "explanation": "Ordem japonesa: **ano → mês → dia**.",
+      "type": "multiple_choice",
+      "question": "7/9/2026",
+      "options": [
+        "{二千二十六年|にせんにじゅうろくねん}{九月|くがつ}{七日|なのか}",
+        "{七日|なのか}{九月|くがつ}{二千二十六年|にせんにじゅうろくねん}",
+        "{九月|くがつ}{七日|なのか}{二千二十六年|にせんにじゅうろくねん}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"O meu aniversário é 14 de setembro.\"",
+      "type": "ordering",
+      "tokens": [
+        "わたしの",
+        "たんじょうびは",
+        "{九月|くがつ}",
+        "{十四日|じゅうよっか}",
+        "です"
+      ],
+      "distractors": [
+        "{四日|よっか}"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

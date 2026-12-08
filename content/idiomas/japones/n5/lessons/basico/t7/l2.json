@@ -1,0 +1,641 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l2",
+  "topicId": "basico-t7",
+  "title": "Construindo a forma て",
+  "summary": "As regras da forma て por grupo (って, んで, いて, いで, して), a exceção 行って e uma maneira de decorar tudo.",
+  "objectives": [
+    "Fazer a forma て dos grupos 2 e 3",
+    "Fazer a forma て do grupo 1 pela última sílaba",
+    "Lembrar a exceção 行きます → 行って"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-keshimasu",
+      "term": "けします",
+      "meaning": "apagar; desligar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "keshimasu",
+      "exampleSentenceIds": [
+        "s-keshimasu"
+      ],
+      "note": "Forma de dicionário: けす. て: けして."
+    },
+    {
+      "id": "v-tsukemasu",
+      "term": "つけます",
+      "meaning": "acender; ligar",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "tsukemasu",
+      "exampleSentenceIds": [
+        "s-tsukemasu"
+      ],
+      "note": "Forma de dicionário: つける. て: つけて."
+    },
+    {
+      "id": "v-kaeshimasu",
+      "term": "かえします",
+      "meaning": "devolver",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "kaeshimasu",
+      "exampleSentenceIds": [
+        "s-kaeshimasu"
+      ],
+      "note": "Forma de dicionário: かえす. て: かえして."
+    },
+    {
+      "id": "v-nugimasu",
+      "term": "ぬぎます",
+      "meaning": "tirar (roupa, sapatos)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "nugimasu",
+      "exampleSentenceIds": [
+        "s-nugimasu"
+      ],
+      "note": "Forma de dicionário: ぬぐ. て: ぬいで."
+    },
+    {
+      "id": "v-hakimasu",
+      "term": "はきます",
+      "meaning": "calçar; vestir (da cintura para baixo)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "hakimasu",
+      "exampleSentenceIds": [
+        "s-hakimasu"
+      ],
+      "note": "Forma de dicionário: はく. て: はいて."
+    },
+    {
+      "id": "v-oshimasu",
+      "term": "おします",
+      "meaning": "apertar; empurrar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "oshimasu",
+      "exampleSentenceIds": [
+        "s-oshimasu"
+      ],
+      "note": "Forma de dicionário: おす. て: おして."
+    },
+    {
+      "id": "v-naraimasu",
+      "term": "ならいます",
+      "meaning": "aprender (com alguém)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "naraimasu",
+      "exampleSentenceIds": [
+        "s-naraimasu"
+      ],
+      "note": "Forma de dicionário: ならう. て: ならって."
+    },
+    {
+      "id": "v-utaimasu",
+      "term": "うたいます",
+      "meaning": "cantar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "utaimasu",
+      "exampleSentenceIds": [
+        "s-utaimasu"
+      ],
+      "note": "Forma de dicionário: うたう. て: うたって."
+    },
+    {
+      "id": "v-araimasu",
+      "term": "あらいます",
+      "meaning": "lavar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "araimasu",
+      "exampleSentenceIds": [
+        "s-araimasu"
+      ],
+      "note": "Forma de dicionário: あらう. て: あらって."
+    },
+    {
+      "id": "v-oboemasu",
+      "term": "おぼえます",
+      "meaning": "memorizar; decorar",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "oboemasu",
+      "exampleSentenceIds": [
+        "s-oboemasu"
+      ],
+      "note": "Forma de dicionário: おぼえる. て: おぼえて."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-te-g23",
+      "title": "Forma て dos grupos 2 e 3",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A **forma て** é a peça mais versátil do japonês: com ela você pede, liga ações, diz o que está acontecendo… Nos grupos 2 e 3 é fácil:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Grupo",
+            "Regra",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "2",
+              "ます → **て**",
+              "{食|た}べます → {食|た}べて · {見|み}ます → {見|み}て · おぼえます → おぼえて"
+            ],
+            [
+              "3",
+              "irregulares",
+              "します → **して** · {来|き}ます → **{来|き}て**"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-te-g1",
+      "title": "Forma て do grupo 1: pela última sílaba",
+      "estimatedMinutes": 10,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No grupo 1, a forma て depende da **sílaba antes de ます**:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Antes de ます",
+            "Forma て",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "い・ち・り",
+              "**って**",
+              "{買|か}います → {買|か}って · まちます → まって · かえります → かえって"
+            ],
+            [
+              "み・び・に",
+              "**んで**",
+              "{飲|の}みます → {飲|の}んで · よびます → よんで · しにます → しんで"
+            ],
+            [
+              "き",
+              "**いて**",
+              "{書|か}きます → {書|か}いて · はきます → はいて"
+            ],
+            [
+              "ぎ",
+              "**いで**",
+              "いそぎます → いそいで · ぬぎます → ぬいで"
+            ],
+            [
+              "し",
+              "**して**",
+              "{話|はな}します → {話|はな}して · けします → けして"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Exceção única: **{行|い}きます → {行|い}って** (e não いいて)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Truque para decorar: cante as terminações no ritmo de \"Parabéns pra você\": い・ち・り → って, み・び・に → んで, き → いて, ぎ → いで, し → して. A \"música da forma て\" é clássica nas escolas de japonês."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-te-intro"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-keshimasu",
+      "target": "{電気|でんき}を けします。",
+      "translation": "Apago a luz.",
+      "transliteration": "Denki o keshimasu."
+    },
+    {
+      "id": "s-tsukemasu",
+      "target": "テレビを つけます。",
+      "translation": "Ligo a TV.",
+      "transliteration": "Terebi o tsukemasu."
+    },
+    {
+      "id": "s-kaeshimasu",
+      "target": "としょかんに {本|ほん}を かえします。",
+      "translation": "Devolvo o livro à biblioteca.",
+      "transliteration": "Toshokan ni hon o kaeshimasu."
+    },
+    {
+      "id": "s-nugimasu",
+      "target": "げんかんで くつを ぬぎます。",
+      "translation": "Tiro os sapatos na entrada.",
+      "transliteration": "Genkan de kutsu o nugimasu."
+    },
+    {
+      "id": "s-hakimasu",
+      "target": "ジーンズを はきます。",
+      "translation": "Visto a calça jeans.",
+      "transliteration": "Jīnzu o hakimasu."
+    },
+    {
+      "id": "s-oshimasu",
+      "target": "この ボタンを おします。",
+      "translation": "Aperto este botão.",
+      "transliteration": "Kono botan o oshimasu."
+    },
+    {
+      "id": "s-naraimasu",
+      "target": "{先生|せんせい}に ピアノを ならいます。",
+      "translation": "Aprendo piano com a professora.",
+      "transliteration": "Sensei ni piano o naraimasu."
+    },
+    {
+      "id": "s-utaimasu",
+      "target": "カラオケで うたを うたいます。",
+      "translation": "Canto no karaokê.",
+      "transliteration": "Karaoke de uta o utaimasu."
+    },
+    {
+      "id": "s-araimasu",
+      "target": "{手|て}を あらいます。",
+      "translation": "Lavo as mãos.",
+      "transliteration": "Te o araimasu."
+    },
+    {
+      "id": "s-oboemasu",
+      "target": "かんじを おぼえます。",
+      "translation": "Decoro os kanji.",
+      "transliteration": "Kanji o oboemasu."
+    },
+    {
+      "id": "s-te-intro",
+      "target": "「{書|か}きます」の て けいは「{書|か}いて」です。",
+      "translation": "A forma て de \"kakimasu\" é \"kaite\".",
+      "transliteration": "\"Kakimasu\" no te-kei wa \"kaite\" desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-te",
+      "title": "A aula da forma て",
+      "estimatedMinutes": 4,
+      "context": "Na aula, o Prof. Yamada treina a forma て com os alunos.",
+      "speakers": [
+        {
+          "id": "yamada",
+          "name": "Prof. Yamada",
+          "voice": "male"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tf-1",
+          "speaker": "yamada",
+          "target": "{今日|きょう}は て けいを べんきょうします。",
+          "translation": "Hoje vamos estudar a forma て.",
+          "transliteration": "Kyō wa te-kei o benkyō shimasu.",
+          "note": "て けい (て形) = forma て."
+        },
+        {
+          "id": "tf-2",
+          "speaker": "yamada",
+          "target": "ペドロさん、「{書|か}きます」は？",
+          "translation": "Pedro, e \"kakimasu\"?",
+          "transliteration": "Pedoro-san, \"kakimasu\" wa?"
+        },
+        {
+          "id": "tf-3",
+          "speaker": "pedro",
+          "target": "「{書|か}いて」です。",
+          "translation": "É \"kaite\".",
+          "transliteration": "\"Kaite\" desu."
+        },
+        {
+          "id": "tf-4",
+          "speaker": "yamada",
+          "target": "いいですね。じゃあ、「{行|い}きます」は？",
+          "translation": "Muito bem. E \"ikimasu\"?",
+          "transliteration": "Ii desu ne. Jā, \"ikimasu\" wa?"
+        },
+        {
+          "id": "tf-5",
+          "speaker": "pedro",
+          "target": "「{行|い}って」ですか。",
+          "translation": "É \"itte\"?",
+          "transliteration": "\"Itte\" desu ka."
+        },
+        {
+          "id": "tf-6",
+          "speaker": "yamada",
+          "target": "そうです。「{行|い}きます」は とくべつです。",
+          "translation": "Isso. \"Ikimasu\" é especial.",
+          "transliteration": "Sō desu. \"Ikimasu\" wa tokubetsu desu."
+        },
+        {
+          "id": "tf-7",
+          "speaker": "ana",
+          "target": "「{飲|の}みます」は「{飲|の}んで」ですね。",
+          "translation": "E \"nomimasu\" é \"nonde\", né?",
+          "transliteration": "\"Nomimasu\" wa \"nonde\" desu ne."
+        },
+        {
+          "id": "tf-8",
+          "speaker": "yamada",
+          "target": "そうです。みなさん、よく できました。",
+          "translation": "Isso. Muito bem, pessoal.",
+          "transliteration": "Sō desu. Minasan, yoku dekimashita.",
+          "note": "よく できました = \"muito bem!\" (elogio de professor)."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Escreva a forma て de {食|た}べます.",
+      "type": "fill_blank",
+      "text": "{食|た}べます → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{食|た}べて",
+            "たべて",
+            "食べて"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{食|た}べて",
+        "{食|た}べって",
+        "{食|た}んで"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Escreva a forma て de します.",
+      "type": "fill_blank",
+      "text": "します → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "して"
+          ]
+        }
+      ],
+      "wordBank": [
+        "して",
+        "しって",
+        "すて"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Escreva a forma て de {買|か}います.",
+      "explanation": "い → **って**.",
+      "type": "fill_blank",
+      "text": "{買|か}います → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{買|か}って",
+            "かって",
+            "買って"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{買|か}って",
+        "{買|か}いて",
+        "{買|か}んで"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Escreva a forma て de {飲|の}みます.",
+      "explanation": "み → **んで**.",
+      "type": "fill_blank",
+      "text": "{飲|の}みます → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{飲|の}んで",
+            "のんで",
+            "飲んで"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{飲|の}んで",
+        "{飲|の}って",
+        "{飲|の}いて"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Escreva a forma て de {書|か}きます.",
+      "explanation": "き → **いて**.",
+      "type": "fill_blank",
+      "text": "{書|か}きます → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{書|か}いて",
+            "かいて",
+            "書いて"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{書|か}いて",
+        "{書|か}って",
+        "{書|か}んで"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "grammar",
+      "prompt": "Escreva a forma て de いそぎます.",
+      "explanation": "ぎ → **いで**.",
+      "type": "fill_blank",
+      "text": "いそぎます → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "いそいで"
+          ]
+        }
+      ],
+      "wordBank": [
+        "いそいで",
+        "いそいて",
+        "いそって"
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "grammar",
+      "prompt": "Escreva a forma て de {話|はな}します.",
+      "type": "fill_blank",
+      "text": "{話|はな}します → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{話|はな}して",
+            "はなして",
+            "話して"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{話|はな}して",
+        "{話|はな}いて",
+        "{話|はな}って"
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "grammar",
+      "prompt": "Qual é a forma て de {行|い}きます?",
+      "explanation": "Exceção: **行って**.",
+      "type": "multiple_choice",
+      "question": "{行|い}きます",
+      "options": [
+        "{行|い}って",
+        "{行|い}いて",
+        "{行|い}んで"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ぬぎます",
+      "options": [
+        "tirar (roupa, sapatos)",
+        "calçar",
+        "lavar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana: qual forma て ela disse?",
+      "type": "listening",
+      "sentenceId": "tf-7",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}を {言|い}いましたか。",
+      "options": [
+        "{飲|の}んで",
+        "{飲|の}って",
+        "{飲|の}いて"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-nugimasu",
+      "mode": "choose_text",
+      "options": [
+        "げんかんで くつを ぬぎます。",
+        "げんかんで くつを はきます。",
+        "げんかんで くつを あらいます。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Lavo as mãos.\"",
+      "type": "ordering",
+      "tokens": [
+        "{手|て}",
+        "を",
+        "あらいます"
+      ],
+      "distractors": [
+        "{手|て}が"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-keshimasu",
+      "mode": "dictation",
+      "accept": [
+        "でんきを けします。",
+        "電気をけします。"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

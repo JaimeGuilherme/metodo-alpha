@@ -1,0 +1,876 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t1-l1",
+  "topicId": "basico-t1",
+  "title": "¡Hola! Eu sou…",
+  "summary": "Cumprimente conforme a hora do dia, apresente-se com soy e me llamo e despeça-se.",
+  "objectives": [
+    "Cumprimentar conforme a hora do dia",
+    "Apresentar-se com soy e me llamo",
+    "Perguntar ¿Qué tal? e responder com tú ou usted",
+    "Despedir-se"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-hola",
+      "term": "hola",
+      "meaning": "oi; olá",
+      "pos": "interj.",
+      "transliteration": "/ˈola/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "O **h** é sempre mudo em espanhol: diga /ˈola/."
+    },
+    {
+      "id": "v-buenos-dias",
+      "term": "buenos días",
+      "meaning": "bom dia",
+      "pos": "expressão",
+      "transliteration": "/ˈbwenos ˈdias/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Sempre no plural. Na Espanha, vale da manhã até a hora do almoço (por volta das 14h)."
+    },
+    {
+      "id": "v-buenas-tardes",
+      "term": "buenas tardes",
+      "meaning": "boa tarde",
+      "pos": "expressão",
+      "transliteration": "/ˈbwenas ˈtaɾdes/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Do almoço até escurecer (na Espanha, até umas 20h ou 21h)."
+    },
+    {
+      "id": "v-buenas-noches",
+      "term": "buenas noches",
+      "meaning": "boa noite",
+      "pos": "expressão",
+      "transliteration": "/ˈbwenas ˈnotʃes/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Serve para chegar e para ir embora à noite."
+    },
+    {
+      "id": "v-adios",
+      "term": "adiós",
+      "meaning": "tchau; até mais",
+      "pos": "interj.",
+      "transliteration": "/aˈdjos/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "É o \"tchau\" do dia a dia, sem o peso de \"adeus\"."
+    },
+    {
+      "id": "v-hasta-luego",
+      "term": "hasta luego",
+      "meaning": "até logo; até mais",
+      "pos": "expressão",
+      "transliteration": "/ˈasta ˈlweɡo/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "Falso amigo: **luego** = depois ≠ **logo** do português (\"imediatamente\"). Hasta luego é a despedida mais comum, mesmo sem previsão de se ver de novo.",
+      "tags": [
+        "falso-amigo"
+      ]
+    },
+    {
+      "id": "v-gracias",
+      "term": "gracias",
+      "meaning": "obrigado; obrigada",
+      "pos": "interj.",
+      "transliteration": "/ˈɡɾaθjas/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Igual para homem e mulher. Na Espanha, o **c** antes de **i** soa /θ/, como o th de *think*; na América, soa /s/."
+    },
+    {
+      "id": "v-de-nada",
+      "term": "de nada",
+      "meaning": "de nada",
+      "pos": "expressão",
+      "transliteration": "/de ˈnada/",
+      "exampleSentenceIds": [
+        "s11"
+      ]
+    },
+    {
+      "id": "v-si",
+      "term": "sí",
+      "meaning": "sim",
+      "pos": "adv.",
+      "transliteration": "/ˈsi/",
+      "exampleSentenceIds": [
+        "s12"
+      ],
+      "note": "Com acento: **sí** = sim. Sem acento, **si** = se (condição)."
+    },
+    {
+      "id": "v-no",
+      "term": "no",
+      "meaning": "não",
+      "pos": "adv.",
+      "transliteration": "/ˈno/",
+      "exampleSentenceIds": [
+        "s13"
+      ],
+      "note": "Uma palavra só, sem til: no."
+    },
+    {
+      "id": "v-bien",
+      "term": "bien",
+      "meaning": "bem",
+      "pos": "adv.",
+      "transliteration": "/ˈbjen/",
+      "exampleSentenceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "v-que-tal",
+      "term": "¿Qué tal?",
+      "meaning": "Tudo bem?; Como vai?",
+      "pos": "expressão",
+      "transliteration": "/ˈke ˈtal/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Cumprimento muito comum. Resposta típica: Bien, gracias. ¿Y tú?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Cumprimentar e despedir-se",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os cumprimentos mudam com a hora do dia. Na Espanha, a \"manhã\" vai até o almoço, que costuma ser por volta das 14h, e a \"tarde\" vai até escurecer."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quando",
+            "Cumprimento"
+          ],
+          "rows": [
+            [
+              "De manhã, até o almoço (por volta das 14h)",
+              "buenos días"
+            ],
+            [
+              "Do almoço até escurecer",
+              "buenas tardes"
+            ],
+            [
+              "À noite, ao chegar ou ao sair",
+              "buenas noches"
+            ],
+            [
+              "A qualquer hora, informal",
+              "hola"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "text",
+          "md": "Para se despedir: **adiós** ou **hasta luego**. Os dois servem para qualquer situação."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: o espanhol tem só **5 vogais**, sempre claras e fechadas. O **e** e o **o** do final não mudam: **noches** termina em /es/ (não em \"is\") e **buenos**, em /os/ (não em \"us\"). E o **h** é mudo: **hola** soa /ˈola/."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Na Espanha, entre amigos e conhecidos, o cumprimento costuma vir com **dos besos**: dois beijos no rosto, primeiro do lado direito. Entre dois homens, é mais comum o aperto de mão."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Soy… e me llamo…",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer quem você é, use **soy** + nome (\"sou\") ou **me llamo** + nome (\"me chamo\"). Para falar com a outra pessoa (você), use **eres** e **te llamas**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "ser",
+            "llamarse"
+          ],
+          "rows": [
+            [
+              "yo (eu)",
+              "soy",
+              "me llamo"
+            ],
+            [
+              "tú (você)",
+              "eres",
+              "te llamas"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Apresentar-se",
+          "slots": [
+            {
+              "text": "Soy",
+              "fixed": true
+            },
+            {
+              "text": "nome",
+              "role": "seu nome",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Apresentar-se",
+          "slots": [
+            {
+              "text": "Me llamo",
+              "fixed": true
+            },
+            {
+              "text": "nome",
+              "role": "seu nome",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        },
+        {
+          "type": "text",
+          "md": "O pronome **yo** quase sempre fica de fora, porque **soy** já mostra que é \"eu\". Ele aparece só para dar ênfase ou contraste: Yo soy Lucía. (\"Eu é que sou a Lucía.\")"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Yo es Júlia. → ✓ Soy Júlia.\n\n✗ Me llamo es Júlia. → ✓ Me llamo Júlia.\n\nCom **yo**, o verbo ser é sempre **soy**; e **me llamo** já é o verbo: não leva **es**."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Tú × usted e a resposta ao ¿Qué tal?",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em espanhol há duas formas de dizer \"você\":\n\n- **tú**: informal, com amigos, colegas e pessoas da sua idade. Na Espanha, o tú é muito usado.\n- **usted**: de respeito, com pessoas mais velhas ou desconhecidas em situação formal. Equivale a \"o senhor\" e \"a senhora\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Situação",
+            "Pergunta",
+            "Resposta"
+          ],
+          "rows": [
+            [
+              "Informal",
+              "¿Qué tal?",
+              "Bien, gracias. ¿Y tú?"
+            ],
+            [
+              "Com usted",
+              "¿Qué tal?",
+              "Muy bien, gracias. ¿Y usted?"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ ¿Y tu? → ✓ ¿Y tú?\n\nCom acento, **tú** = você. Sem acento, **tu** = teu, tua."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "América: em vários países, o **usted** é mais frequente do que na Espanha. Na Colômbia, terra do Mateo, muita gente usa usted até com amigos e família."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¡Hola! ¿Qué tal?",
+      "translation": "Oi! Tudo bem?"
+    },
+    {
+      "id": "s2",
+      "target": "Buenos días, Lucía.",
+      "translation": "Bom dia, Lucía."
+    },
+    {
+      "id": "s3",
+      "target": "Buenas tardes, Javier.",
+      "translation": "Boa tarde, Javier."
+    },
+    {
+      "id": "s4",
+      "target": "Buenas noches, Mateo.",
+      "translation": "Boa noite, Mateo."
+    },
+    {
+      "id": "s5",
+      "target": "Hola, soy Júlia.",
+      "translation": "Oi, sou a Júlia."
+    },
+    {
+      "id": "s6",
+      "target": "Me llamo Lucía.",
+      "translation": "Eu me chamo Lucía.",
+      "literal": "Me chamo Lucía."
+    },
+    {
+      "id": "s7",
+      "target": "Bien, gracias. ¿Y tú?",
+      "translation": "Bem, obrigada. E você?"
+    },
+    {
+      "id": "s8",
+      "target": "Muy bien, gracias. ¿Y usted?",
+      "translation": "Muito bem, obrigada. E a senhora?",
+      "register": "polite"
+    },
+    {
+      "id": "s9",
+      "target": "¡Adiós! ¡Hasta luego!",
+      "translation": "Tchau! Até mais!"
+    },
+    {
+      "id": "s10",
+      "target": "Hasta luego, Mateo.",
+      "translation": "Até mais, Mateo."
+    },
+    {
+      "id": "s11",
+      "target": "De nada, Júlia.",
+      "translation": "De nada, Júlia."
+    },
+    {
+      "id": "s12",
+      "target": "Sí, soy Lucía.",
+      "translation": "Sim, sou a Lucía."
+    },
+    {
+      "id": "s13",
+      "target": "No, soy Júlia.",
+      "translation": "Não, sou a Júlia."
+    },
+    {
+      "id": "s14",
+      "target": "Hola, ¿eres Lucía?",
+      "translation": "Oi, você é a Lucía?"
+    },
+    {
+      "id": "s15",
+      "target": "Yo soy Lucía. ¿Y tú?",
+      "translation": "Eu sou a Lucía. E você?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Na porta do apartamento",
+      "context": "Júlia acaba de chegar a Madrid. À tarde, ela toca a campainha do apartamento que vai dividir com Lucía.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "¡Hola!",
+          "translation": "Oi!",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Hola, buenas tardes. Soy Júlia.",
+          "translation": "Oi, boa tarde. Sou a Júlia.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¡Hola, Júlia! Me llamo Lucía. ¿Qué tal?",
+          "translation": "Oi, Júlia! Eu me chamo Lucía. Tudo bem?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-4",
+          "target": "Bien, gracias. ¿Y tú?",
+          "translation": "Bem, obrigada. E você?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Muy bien.",
+          "translation": "Muito bem.",
+          "speaker": "lucia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Na escada do prédio",
+      "context": "De manhã, Júlia encontra uma senhora na escada. Como não a conhece e ela é mais velha, Júlia usa usted.",
+      "speakers": [
+        {
+          "id": "carmen",
+          "name": "Carmen",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Buenos días.",
+          "translation": "Bom dia.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-2",
+          "target": "Buenos días. ¿Qué tal?",
+          "translation": "Bom dia. Tudo bem?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "Muy bien, gracias. ¿Y usted?",
+          "translation": "Muito bem, obrigada. E você?",
+          "note": "A senhora também trata a Júlia por usted, porque ainda não se conhecem.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-4",
+          "target": "Bien, gracias. ¡Hasta luego!",
+          "translation": "Bem, obrigada. Até mais!",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¡Adiós!",
+          "translation": "Tchau!",
+          "speaker": "carmen"
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "title": "No bar da esquina",
+      "context": "À noite, Júlia entra no bar da esquina. Quem atende é Mateo, que lhe serve um chá.",
+      "speakers": [
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d3-1",
+          "target": "¡Buenas noches!",
+          "translation": "Boa noite!",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d3-2",
+          "target": "Buenas noches. Soy Júlia.",
+          "translation": "Boa noite. Sou a Júlia.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d3-3",
+          "target": "Hola, Júlia. Yo soy Mateo.",
+          "translation": "Oi, Júlia. Eu sou o Mateo.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d3-4",
+          "target": "Gracias, Mateo.",
+          "translation": "Obrigada, Mateo.",
+          "note": "Para agradecer o chá. Gracias é igual para homem e mulher.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d3-5",
+          "target": "De nada. ¡Hasta luego!",
+          "translation": "De nada. Até mais!",
+          "speaker": "mateo"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Em Madrid, são 10h da manhã. Como você cumprimenta?",
+      "question": "10:00",
+      "options": [
+        "Buenos días.",
+        "Buenas tardes.",
+        "Buenas noches."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Buenos días vale da manhã até a hora do almoço.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "São 16h em Madrid. Qual cumprimento é o certo?",
+      "question": "16:00",
+      "options": [
+        "Buenas tardes.",
+        "Buenos días.",
+        "Buenas noches."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Depois do almoço e até escurecer: buenas tardes.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "São 22h e você vai embora do bar. O que você diz?",
+      "question": "22:00",
+      "options": [
+        "¡Buenas noches!",
+        "¡Buenos días!",
+        "¡Buenas tardes!"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Buenas noches serve para chegar e para ir embora à noite.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa para se apresentar.",
+      "question": "Eu sou a Júlia.",
+      "options": [
+        "Soy Júlia.",
+        "Yo es Júlia.",
+        "Me llamo es Júlia."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "✗ Yo es → ✓ soy. ✗ Me llamo es → ✓ me llamo (sem es).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu me chamo Lucía.\"",
+      "text": "Me [[a]] Lucía.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "llamo"
+          ]
+        }
+      ],
+      "explanation": "Me llamo = eu me chamo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo ser: \"Oi, sou o Mateo.\"",
+      "text": "Hola, [[a]] Mateo.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "soy"
+          ]
+        }
+      ],
+      "explanation": "Com yo (eu), o verbo ser é soy.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Lucía pergunta isto. Qual resposta combina?",
+      "question": "¿Qué tal?",
+      "options": [
+        "Bien, gracias. ¿Y tú?",
+        "Me llamo Lucía.",
+        "De nada."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "¿Qué tal? pede uma resposta como Bien, gracias, e é educado devolver a pergunta: ¿Y tú?",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você fala com uma senhora que não conhece. Qual pergunta é a mais respeitosa?",
+      "question": "Muy bien, gracias…",
+      "options": [
+        "¿Y usted?",
+        "¿Y tú?"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Com pessoas mais velhas ou desconhecidas, use usted.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s10",
+      "mode": "choose_text",
+      "options": [
+        "Hasta luego, Mateo.",
+        "Buenas noches, Mateo.",
+        "Buenos días, Mateo."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s7",
+      "mode": "choose_translation",
+      "options": [
+        "Bem, obrigada. E você?",
+        "Muito bem. E a senhora?",
+        "De nada. Até mais."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s8",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: em espanhol, luego significa…",
+      "question": "luego",
+      "options": [
+        "depois",
+        "imediatamente",
+        "cedo"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Luego = depois. Por isso hasta luego é \"até mais\", sem pressa nenhuma.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s6",
+      "mode": "dictation",
+      "accept": [
+        "Me llamo Lucía."
+      ],
+      "explanation": "Lucía tem acento no í.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "d1-2",
+        "d1-3",
+        "d2-2",
+        "d2-4",
+        "d3-2",
+        "d3-3",
+        "d3-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

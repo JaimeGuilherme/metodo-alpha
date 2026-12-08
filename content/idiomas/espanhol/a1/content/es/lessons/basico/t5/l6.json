@@ -1,0 +1,726 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t5-l6",
+  "topicId": "basico-t5",
+  "title": "Integração: o sábado do Thiago",
+  "summary": "Revisão dos irregulares do presente num sábado em Lavapiés: o Thiago conhece doña Carmen.",
+  "objectives": [
+    "Revisar todos os grupos de irregulares do presente",
+    "Usar os irregulares com usted",
+    "Falar do bairro, dos vizinhos e do barulho",
+    "Escrever uma mensagem curta com planos do dia"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 60,
+  "vocabulary": [
+    {
+      "id": "v-mensaje",
+      "term": "el mensaje",
+      "meaning": "a mensagem",
+      "pos": "subst. m.",
+      "transliteration": "/el menˈsaxe/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Masculino, como todas as palavras em -aje (T4-l3): el mensaje, el viaje, el equipaje."
+    },
+    {
+      "id": "v-vecino",
+      "term": "el vecino, la vecina",
+      "meaning": "o vizinho, a vizinha",
+      "pos": "subst.",
+      "transliteration": "/el beˈθino, la beˈθina/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "O c antes de i soa /θ/ na Espanha: ve-ci-no."
+    },
+    {
+      "id": "v-tranquilo",
+      "term": "tranquilo, tranquila",
+      "meaning": "tranquilo, tranquila; calmo",
+      "pos": "adj.",
+      "transliteration": "/tɾanˈkilo, tɾanˈkila/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Sem trema e com qu = /k/: tran-qui-lo."
+    },
+    {
+      "id": "v-portal",
+      "term": "el portal",
+      "meaning": "a entrada do prédio; o hall",
+      "pos": "subst. m.",
+      "transliteration": "/el poɾˈtal/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Na Espanha, el portal é a porta da rua do prédio e o hall de entrada."
+    },
+    {
+      "id": "v-ruido",
+      "term": "el ruido",
+      "meaning": "o barulho",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈrwido/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "O r inicial é forte, e ui é uma sílaba só: /ˈrwido/."
+    },
+    {
+      "id": "v-nuevo",
+      "term": "nuevo, nueva",
+      "meaning": "novo, nova",
+      "pos": "adj.",
+      "transliteration": "/ˈnwebo, ˈnweba/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Com ue: **nue**-vo. Soy nuevo en el barrio = sou novo no bairro."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Revisão: os grupos de irregulares",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Todos os irregulares do T5 cabem em poucos grupos. A dica é a **bota**: nos grupos que mudam o radical, a troca aparece em yo, tú, él e ellos (o desenho da bota na tabela) e some em nosotros e vosotros."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Grupo",
+            "yo",
+            "nosotros"
+          ],
+          "rows": [
+            [
+              "e > ie (querer)",
+              "quiero",
+              "queremos"
+            ],
+            [
+              "o > ue (poder)",
+              "puedo",
+              "podemos"
+            ],
+            [
+              "u > ue (jugar)",
+              "juego",
+              "jugamos"
+            ],
+            [
+              "e > i (pedir)",
+              "pido",
+              "pedimos"
+            ],
+            [
+              "yo em -go (hacer, salir, poner, traer)",
+              "hago, salgo, pongo, traigo",
+              "hacemos, salimos"
+            ],
+            [
+              "-go + troca (venir, decir)",
+              "vengo, digo",
+              "venimos, decimos"
+            ],
+            [
+              "outros yo (conocer, saber, ver, dar)",
+              "conozco, sé, veo, doy",
+              "conocemos, sabemos"
+            ],
+            [
+              "ir",
+              "voy",
+              "vamos"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ No durmo bien. → ✓ No duermo bien.\n\n✗ Sou novo en el barrio. → ✓ Soy nuevo en el barrio.\n\n✗ Conozco doña Carmen. → ✓ Conozco a doña Carmen.\n\n✗ Vuelvo en casa a las nueve. → ✓ Vuelvo a casa a las nueve."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: os ditongos do T5 sempre ficam numa sílaba só, e é ali que cai a força: **nue**-vo, **rui**-do, **quie**-ro. Quando a palavra foge da regra da tônica, aparece o acento gráfico: **sé**, **adónde**, **pedís**."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Usted com os irregulares",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Doña Carmen trata quem não conhece por **usted**. O verbo vai na forma de **él, ella**, com a mesma irregularidade: **¿Usted sale por la noche?** **¿Usted conoce a Pablo?** **¿Es usted el amigo de Júlia?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Com usted, o pronome aparece mais do que com tú, por respeito e para evitar confusão com él: **¿Usted viene mañana?**"
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e5",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Tengo un mensaje de Lucía.",
+      "translation": "Tenho uma mensagem da Lucía."
+    },
+    {
+      "id": "s2",
+      "target": "Doña Carmen es mi vecina.",
+      "translation": "A dona Carmen é minha vizinha."
+    },
+    {
+      "id": "s3",
+      "target": "Mis vecinos son muy tranquilos.",
+      "translation": "Meus vizinhos são muito tranquilos."
+    },
+    {
+      "id": "s5",
+      "target": "Hay mucho ruido en la calle.",
+      "translation": "Tem muito barulho na rua."
+    },
+    {
+      "id": "s6",
+      "target": "Lavapiés no es un barrio tranquilo.",
+      "translation": "Lavapiés não é um bairro tranquilo."
+    },
+    {
+      "id": "s7",
+      "target": "Soy nuevo en el barrio.",
+      "translation": "Sou novo no bairro."
+    },
+    {
+      "id": "s8",
+      "target": "¿Usted conoce a mi vecino?",
+      "translation": "O senhor conhece o meu vizinho?"
+    },
+    {
+      "id": "s9",
+      "target": "El portal está a la derecha del bar.",
+      "translation": "A entrada do prédio fica à direita do bar."
+    },
+    {
+      "id": "s10",
+      "target": "Escribo un mensaje a Júlia.",
+      "translation": "Escrevo uma mensagem para a Júlia."
+    },
+    {
+      "id": "s11",
+      "target": "Tengo un móvil nuevo.",
+      "translation": "Tenho um celular novo."
+    },
+    {
+      "id": "s12",
+      "target": "La tienda nueva cierra a las diez.",
+      "translation": "A loja nova fecha às dez."
+    },
+    {
+      "id": "s13",
+      "target": "¿Usted sale por la noche?",
+      "translation": "A senhora sai à noite?"
+    },
+    {
+      "id": "s14",
+      "target": "Doña Carmen se acuesta a las diez.",
+      "translation": "A dona Carmen vai para a cama às dez."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "No portal, com doña Carmen",
+      "context": "Sábado, 17 de outubro, dez da manhã. O Thiago sai do prédio e encontra uma senhora no portal. É doña Carmen, a vizinha e dona do apartamento da Júlia. Ela não conhece o Thiago e usa usted.",
+      "speakers": [
+        {
+          "id": "carmen",
+          "name": "Carmen",
+          "voice": "female"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Buenos días. ¿Es usted el amigo de Júlia?",
+          "translation": "Bom dia. O senhor é o amigo da Júlia?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-2",
+          "target": "Sí, me llamo Thiago. ¿Usted es doña Carmen?",
+          "translation": "Sou, me chamo Thiago. A senhora é a dona Carmen?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-3",
+          "target": "Sí, soy yo. Encantada. ¿Qué tal en Madrid?",
+          "translation": "Sim, sou eu. Muito prazer. Como vai em Madrid?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-4",
+          "target": "Muy bien, gracias. Por la noche no duermo bien.",
+          "translation": "Muito bem, obrigado. À noite não durmo bem.",
+          "note": "O Thiago quase disse ✗ No durmo bien. Dormir muda para duermo.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-5",
+          "target": "¿No duerme bien? ¿Por el ruido?",
+          "translation": "Não dorme bem? Por causa do barulho?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-6",
+          "target": "Sí. Hay mucho ruido en la calle.",
+          "translation": "Sim. Tem muito barulho na rua.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-7",
+          "target": "Es Lavapiés. No es un barrio tranquilo.",
+          "translation": "É Lavapiés. Não é um bairro tranquilo.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-8",
+          "target": "¿Y usted sale por la noche?",
+          "translation": "E a senhora sai à noite?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-9",
+          "target": "No, nunca salgo por la noche. Me acuesto a las diez.",
+          "translation": "Não, nunca saio à noite. Vou para a cama às dez.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-10",
+          "target": "¿Y sus nietos vienen a su casa?",
+          "translation": "E os seus netos vêm à sua casa?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-11",
+          "target": "Sí, vienen los sábados por la tarde. ¿Usted conoce a Pablo?",
+          "translation": "Vêm, aos sábados à tarde. O senhor conhece o Pablo?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-12",
+          "target": "No, no conozco a Pablo. Soy nuevo en el barrio.",
+          "translation": "Não, não conheço o Pablo. Sou novo no bairro.",
+          "note": "O Thiago quase disse ✗ Sou novo. Em espanhol: soy nuevo.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-13",
+          "target": "¡Bienvenido al barrio, Thiago!",
+          "translation": "Bem-vindo ao bairro, Thiago!",
+          "speaker": "carmen"
+        }
+      ],
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "d2",
+      "title": "Texto: a mensagem do Thiago",
+      "context": "Logo depois, o Thiago escreve uma mensagem para a Júlia, que saiu cedo e passa o dia fora.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Hola, Júlia. Ahora conozco a doña Carmen, tu vecina.",
+          "translation": "Oi, Júlia. Agora conheço a dona Carmen, sua vizinha.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-2",
+          "target": "Hablamos en el portal.",
+          "translation": "Conversamos no portal.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-3",
+          "target": "Ahora voy al centro con Lucía.",
+          "translation": "Agora vou ao centro com a Lucía.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-4",
+          "target": "Vuelvo a casa a las nueve.",
+          "translation": "Volto para casa às nove.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-5",
+          "target": "¡Y traigo la cena!",
+          "translation": "E eu trago o jantar!",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-6",
+          "target": "Por la noche vamos juntos a la fiesta de la plaza.",
+          "translation": "À noite vamos juntos à festa da praça.",
+          "speaker": "thiago"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo dormir (yo).",
+      "text": "No [[a]] bien por el ruido.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "duermo"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo salir (yo).",
+      "text": "Nunca [[a]] por la noche.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "salgo"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo venir (ellos).",
+      "text": "Los sábados mis nietos [[a]] a mi casa.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "vienen"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Sou novo no bairro.\"",
+      "question": "Sou novo no bairro.",
+      "options": [
+        "Soy nuevo en el barrio.",
+        "Sou nuevo en el barrio.",
+        "Soy novo en el barrio."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Doña Carmen pergunta ao Thiago, com usted, se ele conhece o Pablo. Qual forma completa?",
+      "question": "¿Usted ___ a Pablo?",
+      "options": [
+        "conoce",
+        "conoces",
+        "conozco"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Usted usa a forma de él: conoce.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Conheço a vizinha da Júlia.\"",
+      "question": "Conheço a vizinha da Júlia.",
+      "options": [
+        "Conozco a la vecina de Júlia.",
+        "Conozco la vecina de Júlia.",
+        "Sé a la vecina de Júlia."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Pessoa: conocer + a pessoal.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Na frase \"Hay mucho ruido en la calle\", el ruido é…",
+      "question": "Hay mucho ruido en la calle.",
+      "options": [
+        "o barulho",
+        "o trânsito",
+        "a festa"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Lavapiés não é um bairro calmo.\"",
+      "text": "Lavapiés no es un barrio [[a]].",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "tranquilo"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "d1-9",
+      "mode": "choose_text",
+      "options": [
+        "No, nunca salgo por la noche. Me acuesto a las diez.",
+        "No, nunca salgo por la noche. Me acuesto a las doce.",
+        "No, nunca salgo por la tarde. Me acuesto a las diez."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s1",
+      "mode": "choose_translation",
+      "options": [
+        "Tenho uma mensagem da Lucía.",
+        "Tenho uma mesa da Lucía.",
+        "Escrevo uma mensagem para a Lucía."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "d2-3",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s7",
+      "mode": "dictation",
+      "accept": [
+        "Soy nuevo en el barrio."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o que doña Carmen diz. A que horas ela vai para a cama?",
+      "passage": "Nunca salgo por la noche. Me acuesto a las diez. Mis nietos vienen los sábados por la tarde.",
+      "question": "A que horas ela vai para a cama?",
+      "options": [
+        "Às dez",
+        "À meia-noite",
+        "Às nove"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia de novo. Quem visita doña Carmen aos sábados?",
+      "passage": "Nunca salgo por la noche. Me acuesto a las diez. Mis nietos vienen los sábados por la tarde.",
+      "question": "Quem visita doña Carmen aos sábados?",
+      "options": [
+        "Os netos dela",
+        "O Thiago",
+        "A Júlia e a Lucía"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d1-9",
+        "d1-10",
+        "d1-11",
+        "d1-12",
+        "d1-13",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

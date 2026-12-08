@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t9-l1",
+  "topicId": "basico-t9",
+  "title": "Ir a + infinitivo",
+  "summary": "Planos e intenções com ir a + infinitivo, as expressões de futuro (esta tarde, la semana que viene) e as viagens.",
+  "objectives": [
+    "Falar de planos com ir a + infinitivo",
+    "Usar esta tarde, esta noche, la semana que viene",
+    "Falar de férias, passeios e reservas",
+    "Não esquecer o a de ir a (voy a hacer)"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-esta-tarde",
+      "term": "esta tarde",
+      "meaning": "hoje à tarde",
+      "pos": "expressão",
+      "transliteration": "/ˈesta ˈtaɾde/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Esta tarde, esta noche, esta semana: sem preposição."
+    },
+    {
+      "id": "v-esta-noche",
+      "term": "esta noche",
+      "meaning": "hoje à noite",
+      "pos": "expressão",
+      "transliteration": "/ˈesta ˈnotʃe/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-semana-que-viene",
+      "term": "la semana que viene",
+      "meaning": "a semana que vem",
+      "pos": "expressão",
+      "transliteration": "/la seˈmana ke ˈbjene/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Também se diz la próxima semana."
+    },
+    {
+      "id": "v-ano-que-viene",
+      "term": "el año que viene",
+      "meaning": "o ano que vem",
+      "pos": "expressão",
+      "transliteration": "/el ˈaɲo ke ˈbjene/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "v-proximo",
+      "term": "próximo, próxima",
+      "meaning": "próximo, próxima",
+      "pos": "adj.",
+      "transliteration": "/ˈpɾoksimo, ˈpɾoksima/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Antes do substantivo: el próximo sábado, la próxima semana."
+    },
+    {
+      "id": "v-vacaciones",
+      "term": "las vacaciones",
+      "meaning": "as férias",
+      "pos": "subst. f.",
+      "transliteration": "/las bakaˈθjones/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Sempre no plural: las vacaciones. Estar de vacaciones = estar de férias."
+    },
+    {
+      "id": "v-visitar",
+      "term": "visitar",
+      "meaning": "visitar",
+      "pos": "verbo",
+      "transliteration": "/bisiˈtaɾ/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Pessoa com a: visitar a mis padres. Lugar sem a: visitar Toledo."
+    },
+    {
+      "id": "v-reservar",
+      "term": "reservar",
+      "meaning": "reservar",
+      "pos": "verbo",
+      "transliteration": "/reseɾˈbaɾ/",
+      "exampleSentenceIds": [
+        "s8"
+      ]
+    },
+    {
+      "id": "v-excursion",
+      "term": "la excursión",
+      "meaning": "o passeio, a excursão",
+      "pos": "subst. f.",
+      "transliteration": "/la ekskuɾˈsjon/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Hacer una excursión: fazer um passeio de um dia."
+    },
+    {
+      "id": "v-hotel",
+      "term": "el hotel",
+      "meaning": "o hotel",
+      "pos": "subst. m.",
+      "transliteration": "/el oˈtel/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "H mudo: o-TEL."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Ir a + infinitivo",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para planos e intenções, use **ir** no presente + **a** + infinitivo: **voy a estudiar**, **vamos a cenar en el bar**, **¿qué vas a hacer?** O **a** é obrigatório, mesmo quando, em português, ele some (vou fazer). Vale para todos os verbos, inclusive ser e estar: **voy a estar en casa**, **va a ser un buen plan**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "ir + a",
+            "Infinitivo"
+          ],
+          "rows": [
+            [
+              "yo",
+              "voy a",
+              "estudiar"
+            ],
+            [
+              "tú",
+              "vas a",
+              "hacer"
+            ],
+            [
+              "él, ella, usted",
+              "va a",
+              "visitar"
+            ],
+            [
+              "nosotros, nosotras",
+              "vamos a",
+              "cenar"
+            ],
+            [
+              "vosotros, vosotras",
+              "vais a",
+              "reservar"
+            ],
+            [
+              "ellos, ellas, ustedes",
+              "van a",
+              "viajar"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Plano",
+          "slots": [
+            {
+              "text": "voy a",
+              "fixed": true
+            },
+            {
+              "text": "hacer",
+              "role": "infinitivo",
+              "fixed": false
+            },
+            {
+              "text": "una excursión",
+              "role": "complemento",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Voy hacer una excursión. → ✓ Voy a hacer una excursión.\n\n✗ ¿Qué vas hacer? → ✓ ¿Qué vas a hacer?\n\n✗ Vou estudiar. → ✓ Voy a estudiar."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia, o foco do Tópico: o **x** soa /ks/: **próximo** (PRÓK-si-mo), **excursión** (eks-kur-SIÓN), **taxi**. A exceção é **México**, com /x/ (o j espanhol)."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Quando: esta tarde, la semana que viene",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As expressões de futuro vão sem preposição: **esta tarde**, **esta noche**, **mañana**, **el próximo sábado**, **la semana que viene**, **el año que viene**. **Próximo** concorda e vem antes do substantivo: el próximo lunes, la próxima semana."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ En esta tarde voy al centro. → ✓ Esta tarde voy al centro.\n\n✗ La semana que vem. → ✓ La semana que viene."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Vacaciones, excursiones e reservas",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Las vacaciones** é sempre plural. **Hacer una excursión** é um passeio de um dia (a Toledo, à serra). Para reservar: **reservar un hotel**, **reservar una mesa**. E **visitar** leva a antes de pessoa: visitar a mis padres, mas visitar Toledo."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Toledo fica a meia hora de trem de Madrid e é a excursão clássica de um dia. Na Espanha, muita gente tira **las vacaciones** em agosto, e as cidades grandes ficam mais vazias."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e6",
+        "e7",
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Voy a estudiar inglés esta noche.",
+      "translation": "Vou estudar inglês hoje à noite."
+    },
+    {
+      "id": "s2",
+      "target": "¿Qué vas a hacer esta tarde?",
+      "translation": "O que você vai fazer hoje à tarde?"
+    },
+    {
+      "id": "s3",
+      "target": "Esta noche vamos a cenar en el bar.",
+      "translation": "Hoje à noite vamos jantar no bar."
+    },
+    {
+      "id": "s4",
+      "target": "La semana que viene voy a Toledo.",
+      "translation": "Na semana que vem vou a Toledo."
+    },
+    {
+      "id": "s5",
+      "target": "El año que viene voy a visitar a mi familia.",
+      "translation": "No ano que vem vou visitar a minha família."
+    },
+    {
+      "id": "s6",
+      "target": "El próximo sábado hay una fiesta.",
+      "translation": "No próximo sábado tem uma festa."
+    },
+    {
+      "id": "s7",
+      "target": "En diciembre estoy de vacaciones.",
+      "translation": "Em dezembro estou de férias."
+    },
+    {
+      "id": "s8",
+      "target": "Tenemos que reservar el hotel.",
+      "translation": "Temos que reservar o hotel."
+    },
+    {
+      "id": "s9",
+      "target": "Lucía va a hacer una excursión a Toledo.",
+      "translation": "A Lucía vai fazer um passeio a Toledo."
+    },
+    {
+      "id": "s10",
+      "target": "No vamos a trabajar el sábado.",
+      "translation": "Não vamos trabalhar no sábado."
+    },
+    {
+      "id": "s11",
+      "target": "¿Vais a venir a la fiesta?",
+      "translation": "Vocês vão vir à festa?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Planos da semana",
+      "context": "Segunda, 9 de novembro, à noite, em casa. A Júlia, a Lucía e o Thiago falam dos planos.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Lucía, ¿qué vas a hacer el fin de semana que viene?",
+          "translation": "Lucía, o que você vai fazer no fim de semana que vem?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Voy a hacer una excursión a Toledo con mi hermano.",
+          "translation": "Vou fazer um passeio a Toledo com o meu irmão.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Vais a reservar un hotel?",
+          "translation": "Vocês vão reservar um hotel?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí, vamos el sábado y volvemos el domingo.",
+          "translation": "Vamos, a gente vai no sábado e volta no domingo.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Y tú, Thiago, ¿qué vas a hacer esta semana?",
+          "translation": "E você, Thiago, o que vai fazer esta semana?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-6",
+          "target": "Mañana voy a ir al gimnasio de la calle del Olivo.",
+          "translation": "Amanhã vou à academia da calle del Olivo.",
+          "note": "O Thiago quase disse ✗ voy ir al gimnasio. O a é obrigatório: voy a ir.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-7",
+          "target": "¡Qué bien! ¿Y en diciembre? ¿Vais a ir a Brasil?",
+          "translation": "Que bom! E em dezembro? Vocês vão ao Brasil?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-8",
+          "target": "Yo no. Voy a estar de vacaciones una semana, pero en Madrid.",
+          "translation": "Eu não. Vou estar de férias uma semana, mas em Madrid.",
+          "speaker": "julia"
+        }
+      ],
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d2",
+      "title": "Os planos do Javier",
+      "context": "Terça, 10 de novembro, no escritório. O Javier conta seus planos para a Júlia.",
+      "speakers": [
+        {
+          "id": "javier",
+          "name": "Javier",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Javier, ¿vas a estar en la oficina esta tarde?",
+          "translation": "Javier, você vai estar no escritório hoje à tarde?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "No, esta tarde voy a visitar a mi madre en Toledo.",
+          "translation": "Não, hoje à tarde vou visitar a minha mãe em Toledo.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-3",
+          "target": "Y el año que viene vamos a viajar a Brasil con los chicos.",
+          "translation": "E no ano que vem vamos viajar para o Brasil com as crianças.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-4",
+          "target": "¡Qué guay! ¿Vais a visitar Salvador?",
+          "translation": "Que legal! Vocês vão visitar Salvador?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "Sí. Pero tengo que reservar el hotel.",
+          "translation": "Vamos. Mas tenho que reservar o hotel.",
+          "speaker": "javier"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa?",
+      "question": "Voy ___ estudiar esta noche.",
+      "options": [
+        "a",
+        "de",
+        "en"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Ir + a + infinitivo: voy a estudiar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Vou fazer um passeio.\"",
+      "question": "Vou fazer um passeio.",
+      "options": [
+        "Voy a hacer una excursión.",
+        "Voy hacer una excursión.",
+        "Vou a hacer una excursión."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com ir (tú).",
+      "text": "¿Qué [[a]] a hacer esta tarde?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "vas"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"a semana que vem\"?",
+      "question": "a semana que vem",
+      "options": [
+        "la semana que viene",
+        "la semana que vem",
+        "en la semana que viene"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa?",
+      "question": "El ___ sábado hay una fiesta.",
+      "options": [
+        "próximo",
+        "próxima",
+        "próximos"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Em dezembro estou de férias.\"",
+      "text": "En diciembre estoy de [[a]].",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "vacaciones"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com a preposição (visitar uma pessoa).",
+      "text": "Voy a visitar [[a]] mi familia.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "a"
+          ]
+        }
+      ],
+      "explanation": "Pessoa com a pessoal: visitar a mi familia.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s4",
+      "mode": "choose_text",
+      "options": [
+        "La semana que viene voy a Toledo.",
+        "La semana que viene voy a Madrid.",
+        "El año que viene voy a Toledo."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s3",
+      "mode": "choose_translation",
+      "options": [
+        "Hoje à noite vamos jantar no bar.",
+        "Hoje à tarde vamos jantar no bar.",
+        "Amanhã vamos jantar no bar."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s5",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s2",
+      "mode": "dictation",
+      "accept": [
+        "¿Qué vas a hacer esta tarde?"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Não vamos trabalhar no sábado.\"",
+      "question": "Não vamos trabalhar no sábado.",
+      "options": [
+        "No vamos a trabajar el sábado.",
+        "No vamos trabajar el sábado.",
+        "No vamos a trabajar en el sábado."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Em espanhol, hacer una excursión é…",
+      "question": "hacer una excursión",
+      "options": [
+        "fazer um passeio de um dia",
+        "fazer uma prova",
+        "fazer uma reserva"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

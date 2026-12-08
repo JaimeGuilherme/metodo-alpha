@@ -1,0 +1,649 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l6",
+  "topicId": "basico-t1",
+  "title": "Hiragana: わ, を, ん, o っ pequeno e as vogais longas",
+  "summary": "Os últimos sinais básicos e as duas regras de tempo que mudam o sentido das palavras: っ e as vogais longas.",
+  "objectives": [
+    "Ler e escrever わ, を e ん",
+    "Ler o っ pequeno como consoante dupla (きって)",
+    "Reconhecer e pronunciar vogais longas (ほんとう, くうこう)"
+  ],
+  "estimatedMinutes": 22,
+  "xp": 40,
+  "characters": [
+    {
+      "id": "c-wa",
+      "char": "わ",
+      "script": "hiragana",
+      "romaji": "wa",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "わたし",
+          "meaning": "eu",
+          "vocabId": "v-watashi"
+        },
+        {
+          "word": "にわ",
+          "meaning": "jardim",
+          "vocabId": "v-niwa"
+        }
+      ],
+      "mnemonic": "Parece ね e れ, mas termina numa **curva para dentro**."
+    },
+    {
+      "id": "c-wo",
+      "char": "を",
+      "script": "hiragana",
+      "romaji": "o (wo)",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "ねこを",
+          "meaning": "o gato (como objeto)"
+        }
+      ],
+      "mnemonic": "Só aparece como **partícula** de objeto. Soa \"o\", igual a お."
+    },
+    {
+      "id": "c-n",
+      "char": "ん",
+      "script": "hiragana",
+      "romaji": "n",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "みんな",
+          "meaning": "todos",
+          "vocabId": "v-minna"
+        },
+        {
+          "word": "ほんとう",
+          "meaning": "verdade",
+          "vocabId": "v-hontou"
+        }
+      ],
+      "mnemonic": "Parece um **n** minúsculo escrito à mão."
+    },
+    {
+      "id": "c-xtsu",
+      "char": "っ",
+      "script": "hiragana",
+      "romaji": "(pausa: dobra a consoante)",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "きって",
+          "meaning": "selo",
+          "vocabId": "v-kitte"
+        },
+        {
+          "word": "きっさてん",
+          "meaning": "cafeteria",
+          "vocabId": "v-kissaten"
+        }
+      ],
+      "mnemonic": "É つ escrito **pequeno**, na parte de baixo da linha."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-watashi",
+      "term": "わたし",
+      "meaning": "eu",
+      "pos": "pronome",
+      "transliteration": "watashi",
+      "exampleSentenceIds": [
+        "s-watashi"
+      ],
+      "note": "Serve para homens e mulheres em situações educadas."
+    },
+    {
+      "id": "v-niwa",
+      "term": "にわ",
+      "meaning": "jardim; quintal",
+      "pos": "substantivo",
+      "transliteration": "niwa",
+      "exampleSentenceIds": [
+        "s-niwa"
+      ]
+    },
+    {
+      "id": "v-minna",
+      "term": "みんな",
+      "meaning": "todos; todo mundo",
+      "pos": "substantivo",
+      "transliteration": "minna",
+      "exampleSentenceIds": [
+        "s-minna"
+      ]
+    },
+    {
+      "id": "v-kitte",
+      "term": "きって",
+      "meaning": "selo (postal)",
+      "pos": "substantivo",
+      "transliteration": "kitte",
+      "exampleSentenceIds": [
+        "s-kitte"
+      ]
+    },
+    {
+      "id": "v-kissaten",
+      "term": "きっさてん",
+      "meaning": "cafeteria (tradicional)",
+      "pos": "substantivo",
+      "transliteration": "kissaten",
+      "exampleSentenceIds": [
+        "s-kissaten"
+      ]
+    },
+    {
+      "id": "v-hontou",
+      "term": "ほんとう",
+      "meaning": "verdade",
+      "pos": "substantivo",
+      "transliteration": "hontō",
+      "exampleSentenceIds": [
+        "s-hontou"
+      ],
+      "note": "ほんとう？ = \"Sério? É verdade?\""
+    },
+    {
+      "id": "v-fuutou",
+      "term": "ふうとう",
+      "meaning": "envelope",
+      "pos": "substantivo",
+      "transliteration": "fūtō",
+      "exampleSentenceIds": [
+        "s-fuutou"
+      ]
+    },
+    {
+      "id": "v-kuukou",
+      "term": "くうこう",
+      "meaning": "aeroporto",
+      "pos": "substantivo",
+      "transliteration": "kūkō",
+      "exampleSentenceIds": [
+        "s-kuukou"
+      ]
+    },
+    {
+      "id": "v-rouka",
+      "term": "ろうか",
+      "meaning": "corredor",
+      "pos": "substantivo",
+      "transliteration": "rōka",
+      "exampleSentenceIds": [
+        "s-rouka"
+      ]
+    },
+    {
+      "id": "v-sekken",
+      "term": "せっけん",
+      "meaning": "sabonete",
+      "pos": "substantivo",
+      "transliteration": "sekken",
+      "exampleSentenceIds": [
+        "s-sekken"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-wa-wo-n",
+      "title": "わ, を e ん",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "o",
+            "(só consoante)"
+          ],
+          "rows": [
+            [
+              "W / N",
+              "わ",
+              "を",
+              "ん"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**を** se lê \"o\" e aparece **só como partícula** (marca o objeto da frase), nunca dentro de uma palavra. **ん** é o único sinal que é só consoante, mas vale **1 tempo inteiro**."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O som de ん muda conforme a letra seguinte: vira **m** antes de b, p e m (さんぽ = sampo) e **ng** antes de k e g (ぎんこう soa \"ging-kō\"). Escreve-se sempre igual."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Três sinais parecidos, três finais diferentes: **ね** termina em laço, **れ** termina com o traço para fora e **わ** termina numa curva para dentro."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-sokuon",
+      "title": "っ pequeno: consoante dupla",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O **っ pequeno** não tem som próprio: é uma **pausa de 1 tempo** que dobra a consoante seguinte. Na prática, você \"prende\" o som por um instante antes de soltar."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Palavra",
+            "Romaji",
+            "Tempos"
+          ],
+          "rows": [
+            [
+              "きて",
+              "kite",
+              "2"
+            ],
+            [
+              "きって",
+              "kitte",
+              "3"
+            ],
+            [
+              "きっさてん",
+              "kissaten",
+              "5"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Compare: きて (venha) × きって (selo). Esquecer a pausa muda a palavra."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kite"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kitte"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e9",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-choon",
+      "title": "Vogais longas",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Vogal longa = **o mesmo som esticado por 2 tempos**. No hiragana, escreve-se com uma vogal extra:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Fileira",
+            "Escreve-se com",
+            "Exemplo",
+            "Som"
+          ],
+          "rows": [
+            [
+              "a",
+              "+ あ",
+              "おかあさん",
+              "okāsan"
+            ],
+            [
+              "i",
+              "+ い",
+              "おにいさん",
+              "onīsan"
+            ],
+            [
+              "u",
+              "+ う",
+              "くうこう",
+              "kūkō"
+            ],
+            [
+              "e",
+              "+ い (quase sempre)",
+              "とけい",
+              "tokē"
+            ],
+            [
+              "o",
+              "+ う (quase sempre)",
+              "ほんとう",
+              "hontō"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**えい** soa como \"ê\" longo e **おう** como \"ô\" longo: とけい = to-kê-ê, ほんとう = hon-tô-ô. Não pronuncie o い e o う separados."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hontou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kuukou"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-watashi",
+      "target": "わたし",
+      "translation": "eu",
+      "transliteration": "watashi"
+    },
+    {
+      "id": "s-niwa",
+      "target": "にわ",
+      "translation": "jardim; quintal",
+      "transliteration": "niwa"
+    },
+    {
+      "id": "s-minna",
+      "target": "みんな",
+      "translation": "todos; todo mundo",
+      "transliteration": "minna"
+    },
+    {
+      "id": "s-kitte",
+      "target": "きって",
+      "translation": "selo (postal)",
+      "transliteration": "kitte"
+    },
+    {
+      "id": "s-kissaten",
+      "target": "きっさてん",
+      "translation": "cafeteria (tradicional)",
+      "transliteration": "kissaten"
+    },
+    {
+      "id": "s-hontou",
+      "target": "ほんとう",
+      "translation": "verdade",
+      "transliteration": "hontō"
+    },
+    {
+      "id": "s-fuutou",
+      "target": "ふうとう",
+      "translation": "envelope",
+      "transliteration": "fūtō"
+    },
+    {
+      "id": "s-kuukou",
+      "target": "くうこう",
+      "translation": "aeroporto",
+      "transliteration": "kūkō"
+    },
+    {
+      "id": "s-rouka",
+      "target": "ろうか",
+      "translation": "corredor",
+      "transliteration": "rōka"
+    },
+    {
+      "id": "s-sekken",
+      "target": "せっけん",
+      "translation": "sabonete",
+      "transliteration": "sekken"
+    },
+    {
+      "id": "s-kite",
+      "target": "きて",
+      "translation": "venha!",
+      "transliteration": "kite",
+      "note": "Forma de verbo que você aprende no Tópico 7. Aqui, só compare com きって."
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "を se lê **o** e só aparece como partícula.",
+      "type": "multiple_choice",
+      "question": "を",
+      "options": [
+        "o",
+        "wa",
+        "n"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"wa\"?",
+      "explanation": "わ termina numa curva para dentro.",
+      "type": "multiple_choice",
+      "question": "wa",
+      "options": [
+        "わ",
+        "ね",
+        "れ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "ん",
+      "options": [
+        "n",
+        "ro",
+        "ru"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "explanation": "A pausa do っ dobra o t: **kit-te**.",
+      "type": "listening",
+      "sentenceId": "s-kitte",
+      "mode": "choose_text",
+      "options": [
+        "きて",
+        "きって",
+        "きっと"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "explanation": "Duas vogais longas: **kū-kō**.",
+      "type": "listening",
+      "sentenceId": "s-kuukou",
+      "mode": "choose_text",
+      "options": [
+        "くこう",
+        "くうこ",
+        "くうこう"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kissaten",
+      "mode": "choose_translation",
+      "options": [
+        "aeroporto",
+        "cafeteria",
+        "corredor"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-niwa",
+      "mode": "dictation",
+      "accept": [
+        "にわ"
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "explanation": "Lembre do っ pequeno: **sek-ken**.",
+      "type": "listening",
+      "sentenceId": "s-sekken",
+      "mode": "dictation",
+      "accept": [
+        "せっけん"
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "phonetic",
+      "prompt": "Quantos tempos (moras) tem esta palavra?",
+      "explanation": "き + っ + て = **3 tempos**. O っ conta como um tempo de pausa.",
+      "type": "multiple_choice",
+      "question": "きって",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": [
+        1
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e10",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "わたし",
+      "options": [
+        "eu",
+        "você",
+        "todos"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"hontō\" (verdade).",
+      "type": "ordering",
+      "tokens": [
+        "ほ",
+        "ん",
+        "と",
+        "う"
+      ],
+      "distractors": [
+        "お"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete \"kitte\" (selo) com o sinal certo.",
+      "explanation": "O **っ pequeno** dobra o t: kit-te. Com つ grande, seria \"ki-tsu-te\".",
+      "type": "fill_blank",
+      "text": "き[[1]]て",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "っ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "っ",
+        "つ",
+        "ん"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "Duas vogais longas: ふう (fū) e とう (tō).",
+      "type": "multiple_choice",
+      "question": "ふうとう",
+      "options": [
+        "fūtō",
+        "futō",
+        "fūto"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

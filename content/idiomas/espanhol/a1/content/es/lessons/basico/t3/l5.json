@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t3-l5",
+  "topicId": "basico-t3",
+  "title": "Integração: um bairro novo",
+  "summary": "O bairro da Júlia: o endereço espanhol, a videochamada com o Thiago e um texto sobre Lavapiés.",
+  "objectives": [
+    "Ler e dizer um endereço espanhol",
+    "Descrever o bairro com hay, está, cerca e lejos",
+    "Entender um diálogo longo e um texto de descrição"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 60,
+  "vocabulary": [
+    {
+      "id": "v-direccion",
+      "term": "la dirección",
+      "meaning": "o endereço; a direção",
+      "pos": "subst. f.",
+      "transliteration": "/la diɾekˈθjon/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Endereço é **dirección** (com cc: /kθ/). Plural sem acento: direcciones."
+    },
+    {
+      "id": "v-esquina",
+      "term": "la esquina",
+      "meaning": "a esquina",
+      "pos": "subst. f.",
+      "transliteration": "/la esˈkina/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-codigo-postal",
+      "term": "el código postal",
+      "meaning": "o CEP",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈkodiɡo posˈtal/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Na Espanha, 5 dígitos; os de Madrid começam com 28. Diz-se dígito por dígito ou em pares."
+    },
+    {
+      "id": "v-mapa",
+      "term": "el mapa",
+      "meaning": "o mapa",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈmapa/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Masculino, apesar do -a: el mapa, como em português."
+    },
+    {
+      "id": "v-tren",
+      "term": "el tren",
+      "meaning": "o trem",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈtɾen/",
+      "exampleSentenceIds": [
+        "s6"
+      ]
+    },
+    {
+      "id": "v-a-pie",
+      "term": "a pie",
+      "meaning": "a pé",
+      "pos": "expressão",
+      "transliteration": "/a ˈpje/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Com **ie**: a pie, não \"a pé\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "O endereço espanhol",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Um endereço na Espanha tem esta ordem: **calle** + nome, **número**, **andar** (com º) e **letra** da porta. Depois vêm o **código postal** e a cidade."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Na carta",
+            "Em voz alta"
+          ],
+          "rows": [
+            [
+              "C/ del Olivo, 12, 3.º B",
+              "calle del Olivo, doce, tercero B"
+            ],
+            [
+              "28012 Madrid",
+              "dos, ocho, cero, uno, dos, Madrid"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "text",
+          "md": "**C/** é a abreviatura de **calle**; **3.º B** quer dizer terceiro andar, porta B. Para perguntar: **¿Cuál es tu dirección?**"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Num prédio espanhol, o térreo é **la planta baja** e o 1º andar é **el primer piso**. As portas de cada andar têm letras (A, B, C) ou números, e o interfone mostra essa combinação: 3.º B."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Descrever o bairro",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para descrever o bairro, junte o que você já sabe: **hay** para o que existe, **está** para os lugares conhecidos, **cerca/lejos** para a distância e **a dos calles** (a duas quadras) para medir."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ La estación es a dos calles. → ✓ La estación está a dos calles.\n\n✗ ¿Tiene un supermercado cerca? → ✓ ¿Hay un supermercado cerca?"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: em **dirección**, o primeiro **c** soa /k/ e o segundo /θ/: di-rec-CIÓN. Em **esquina**, o **qu** soa /k/, sem o u."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Mi dirección es calle del Olivo, 12, 3.º B.",
+      "translation": "Meu endereço é rua do Olivo, 12, 3º B.",
+      "audio": {
+        "ttsText": "Mi dirección es calle del Olivo, doce, tercero be."
+      }
+    },
+    {
+      "id": "s2",
+      "target": "El código postal es 28012.",
+      "translation": "O CEP é 28012.",
+      "audio": {
+        "ttsText": "El código postal es dos, ocho, cero, uno, dos."
+      }
+    },
+    {
+      "id": "s3",
+      "target": "Hay un supermercado en la esquina.",
+      "translation": "Tem um supermercado na esquina."
+    },
+    {
+      "id": "s4",
+      "target": "¿Al parque? ¡A pie! Está muy cerca.",
+      "translation": "Para o parque? A pé! Fica muito perto."
+    },
+    {
+      "id": "s5",
+      "target": "¿Tienes un mapa del barrio?",
+      "translation": "Você tem um mapa do bairro?"
+    },
+    {
+      "id": "s6",
+      "target": "La estación de tren está lejos.",
+      "translation": "A estação de trem fica longe."
+    },
+    {
+      "id": "s7",
+      "target": "La estación de metro está a dos calles.",
+      "translation": "A estação de metrô fica a duas quadras."
+    },
+    {
+      "id": "s8",
+      "target": "¿En metro o a pie?",
+      "translation": "De metrô ou a pé?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Videochamada com o Thiago",
+      "context": "Thiago, amigo da Júlia, ainda está no Brasil, mas vai se mudar para Madrid. Ele liga por vídeo para saber como é o bairro novo dela.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "¡Hola, Júlia! ¿Qué tal Lavapiés?",
+          "translation": "Oi, Júlia! E aí, como é Lavapiés?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-2",
+          "target": "¡Muy bien! Es un barrio grande y hay muchas tiendas.",
+          "translation": "Muito bom! É um bairro grande e tem muitas lojas.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Hay un supermercado cerca?",
+          "translation": "Tem um supermercado perto?",
+          "note": "O Thiago quase disse ✗ ¿Tiene un supermercado cerca? Para perguntar se existe: hay.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí, hay uno en la esquina de mi calle.",
+          "translation": "Tem, tem um na esquina da minha rua.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "¿Y el metro? ¿Está lejos?",
+          "translation": "E o metrô? Fica longe?",
+          "note": "O Thiago quase disse ✗ ¿Es lejos? Localização é com estar.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-6",
+          "target": "No, la estación está a dos calles.",
+          "translation": "Não, a estação fica a duas quadras.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-7",
+          "target": "¿Y cuál es tu dirección?",
+          "translation": "E qual é o seu endereço?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-8",
+          "target": "Calle del Olivo, 12, 3.º B.",
+          "translation": "Rua do Olivo, 12, 3º B.",
+          "audio": {
+            "ttsText": "Calle del Olivo, doce, tercero be."
+          },
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-9",
+          "target": "¿Tercero B? ¿Y el código postal?",
+          "translation": "Terceiro B? E o CEP?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-10",
+          "target": "Es el 28012.",
+          "translation": "É 28012.",
+          "audio": {
+            "ttsText": "Es el dos, ocho, cero, uno, dos."
+          },
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-11",
+          "target": "¿Y hay un museo en tu barrio?",
+          "translation": "E tem um museu no seu bairro?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-12",
+          "target": "Sí, hay un museo muy grande cerca de la estación.",
+          "translation": "Tem, tem um museu muito grande perto da estação.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-13",
+          "target": "¡Muy bien! ¡Hasta luego, Júlia!",
+          "translation": "Muito bom! Até mais, Júlia!",
+          "speaker": "thiago"
+        }
+      ],
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "d2",
+      "title": "Texto: o bairro da Júlia",
+      "context": "Júlia escreve um texto curto para o grupo de conversa do bairro.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Mi dirección es calle del Olivo, 12, 3.º B, en Lavapiés.",
+          "translation": "Meu endereço é rua do Olivo, 12, 3º B, em Lavapiés.",
+          "audio": {
+            "ttsText": "Mi dirección es calle del Olivo, doce, tercero be, en Lavapiés."
+          },
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Mi piso es pequeño y tiene una terraza.",
+          "translation": "Meu apartamento é pequeno e tem uma varanda.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "En la esquina hay un supermercado y una farmacia.",
+          "translation": "Na esquina tem um supermercado e uma farmácia.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-4",
+          "target": "La estación de metro está a dos calles.",
+          "translation": "A estação de metrô fica a duas quadras.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "Tengo que coger el metro y bajar en la tercera parada.",
+          "translation": "Tenho que pegar o metrô e descer na terceira parada.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-6",
+          "target": "El parque está cerca y el hospital de Lucía está lejos.",
+          "translation": "O parque fica perto e o hospital da Lucía fica longe.",
+          "speaker": "julia"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "No endereço \"C/ del Olivo, 12, 3.º B\", o que quer dizer 3.º B?",
+      "question": "3.º B",
+      "options": [
+        "Terceiro andar, porta B",
+        "Bloco 3, casa B",
+        "Rua 3, número B"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz CEP em espanhol?",
+      "question": "CEP",
+      "options": [
+        "el código postal",
+        "la dirección",
+        "la calle"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: a estação (conhecida) fica a duas quadras.",
+      "text": "La estación de metro [[a]] a dos calles.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "está"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: na esquina existe um supermercado.",
+      "text": "En la esquina [[a]] un supermercado.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "hay"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a pergunta certa: \"Tem um supermercado perto?\"",
+      "question": "Tem um supermercado perto?",
+      "options": [
+        "¿Hay un supermercado cerca?",
+        "¿Tiene un supermercado cerca?",
+        "¿Es un supermercado cerca?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o texto da Júlia e responda.",
+      "passage": "Mi dirección es calle del Olivo, 12, 3.º B, en Lavapiés. Mi piso es pequeño y tiene una terraza. En la esquina hay un supermercado y una farmacia. La estación de metro está a dos calles. Tengo que coger el metro y bajar en la tercera parada. El parque está cerca y el hospital de Lucía está lejos.",
+      "question": "O que tem na esquina?",
+      "options": [
+        "Um supermercado e uma farmácia",
+        "A estação de metrô",
+        "Um parque e um museu"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o texto da Júlia e responda.",
+      "passage": "Mi dirección es calle del Olivo, 12, 3.º B, en Lavapiés. Mi piso es pequeño y tiene una terraza. En la esquina hay un supermercado y una farmacia. La estación de metro está a dos calles. Tengo que coger el metro y bajar en la tercera parada. El parque está cerca y el hospital de Lucía está lejos.",
+      "question": "Em qual parada a Júlia desce do metrô?",
+      "options": [
+        "Na terceira",
+        "Na segunda",
+        "Na primeira"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o texto da Júlia e responda.",
+      "passage": "Mi dirección es calle del Olivo, 12, 3.º B, en Lavapiés. Mi piso es pequeño y tiene una terraza. En la esquina hay un supermercado y una farmacia. La estación de metro está a dos calles. Tengo que coger el metro y bajar en la tercera parada. El parque está cerca y el hospital de Lucía está lejos.",
+      "question": "O que fica longe?",
+      "options": [
+        "O hospital da Lucía",
+        "O parque",
+        "A estação de metrô"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "d1-6",
+      "mode": "choose_text",
+      "options": [
+        "No, la estación está a dos calles.",
+        "No, la estación está a tres calles.",
+        "No, la estación está lejos."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva o código postal, só com algarismos.",
+      "sentenceId": "s2",
+      "mode": "dictation",
+      "accept": [
+        "28012"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s7",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o gênero de mapa?",
+      "question": "___ mapa",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Masculino, apesar do -a: el mapa.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d1-9",
+        "d1-10",
+        "d1-11",
+        "d1-12",
+        "d1-13",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,951 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l3",
+  "topicId": "basico-t3",
+  "title": "Isto e aquilo: これ・それ・あれ, この・その・あの e as perguntas 何/だれ",
+  "summary": "Como o japonês divide o espaço (こ, そ, あ, ど) e como perguntar \"o quê?\" e \"quem?\". Kanji: 何, 名 e 前.",
+  "objectives": [
+    "Apontar coisas com これ/それ/あれ/どれ",
+    "Usar この/その/あの/どの + substantivo",
+    "Perguntar com 何 (o quê) e だれ (quem)",
+    "Ler e escrever 何, 名 e 前"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "何",
+      "名",
+      "前"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-nani",
+      "char": "何",
+      "script": "kanji",
+      "meaning": "o quê",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "カ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "なに",
+            "なん"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{何|なに}",
+          "meaning": "o quê",
+          "vocabId": "v-nani"
+        },
+        {
+          "word": "{何|なん}ですか",
+          "meaning": "o que é?"
+        },
+        {
+          "word": "{何人|なにじん}",
+          "meaning": "de que nacionalidade"
+        }
+      ],
+      "mnemonic": "Uma pessoa (亻) carregando algo misterioso: o quê?"
+    },
+    {
+      "id": "k-na",
+      "char": "名",
+      "script": "kanji",
+      "meaning": "nome",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "メイ",
+            "ミョウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "な"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{名前|なまえ}",
+          "meaning": "nome",
+          "vocabId": "v-namae"
+        }
+      ],
+      "mnemonic": "A noite (夕) e uma boca (口): no escuro, é preciso dizer o nome."
+    },
+    {
+      "id": "k-mae",
+      "char": "前",
+      "script": "kanji",
+      "meaning": "frente; antes",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ゼン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "まえ"
+          ]
+        }
+      ],
+      "strokeCount": 9,
+      "examples": [
+        {
+          "word": "{前|まえ}",
+          "meaning": "frente; antes",
+          "vocabId": "v-mae"
+        },
+        {
+          "word": "{名前|なまえ}",
+          "meaning": "nome",
+          "vocabId": "v-namae"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-kore",
+      "term": "これ",
+      "meaning": "isto (perto de mim)",
+      "pos": "pronome",
+      "transliteration": "kore",
+      "exampleSentenceIds": [
+        "s-kore"
+      ]
+    },
+    {
+      "id": "v-sore",
+      "term": "それ",
+      "meaning": "isso (perto de você)",
+      "pos": "pronome",
+      "transliteration": "sore",
+      "exampleSentenceIds": [
+        "s-sore"
+      ]
+    },
+    {
+      "id": "v-are",
+      "term": "あれ",
+      "meaning": "aquilo (longe dos dois)",
+      "pos": "pronome",
+      "transliteration": "are",
+      "exampleSentenceIds": [
+        "s-are"
+      ]
+    },
+    {
+      "id": "v-dore",
+      "term": "どれ",
+      "meaning": "qual (entre vários)",
+      "pos": "pronome interrogativo",
+      "transliteration": "dore",
+      "exampleSentenceIds": [
+        "s-dore"
+      ]
+    },
+    {
+      "id": "v-kono",
+      "term": "この",
+      "meaning": "este, esta + substantivo",
+      "pos": "pré-substantivo",
+      "transliteration": "kono",
+      "exampleSentenceIds": [
+        "s-kono"
+      ]
+    },
+    {
+      "id": "v-sono",
+      "term": "その",
+      "meaning": "esse, essa + substantivo",
+      "pos": "pré-substantivo",
+      "transliteration": "sono",
+      "exampleSentenceIds": [
+        "s-sono"
+      ]
+    },
+    {
+      "id": "v-ano",
+      "term": "あの",
+      "meaning": "aquele, aquela + substantivo",
+      "pos": "pré-substantivo",
+      "transliteration": "ano",
+      "exampleSentenceIds": [
+        "s-ano"
+      ],
+      "note": "Sozinho, あのう também é o \"hum…\" de hesitação."
+    },
+    {
+      "id": "v-dono",
+      "term": "どの",
+      "meaning": "qual + substantivo",
+      "pos": "pré-substantivo",
+      "transliteration": "dono",
+      "exampleSentenceIds": [
+        "s-dono"
+      ]
+    },
+    {
+      "id": "v-nani",
+      "term": "{何|なに}",
+      "meaning": "o quê",
+      "pos": "interrogativo",
+      "transliteration": "nani",
+      "exampleSentenceIds": [
+        "s-nan",
+        "s-nanno"
+      ],
+      "note": "Antes de です, の e de contadores, lê-se **なん**: 何ですか (なんですか)."
+    },
+    {
+      "id": "v-dare",
+      "term": "だれ",
+      "meaning": "quem",
+      "pos": "interrogativo",
+      "transliteration": "dare",
+      "exampleSentenceIds": [
+        "s-dare",
+        "s-dareno"
+      ],
+      "note": "Mais educado: どなた."
+    },
+    {
+      "id": "v-namae",
+      "term": "{名前|なまえ}",
+      "meaning": "nome",
+      "pos": "substantivo",
+      "transliteration": "namae",
+      "exampleSentenceIds": [
+        "s-namae"
+      ],
+      "note": "Educado: お名前 (おなまえ). お名前は？ = Qual é o seu nome?"
+    },
+    {
+      "id": "v-mae",
+      "term": "{前|まえ}",
+      "meaning": "frente; antes",
+      "pos": "substantivo",
+      "transliteration": "mae",
+      "exampleSentenceIds": [
+        "s-mae"
+      ],
+      "note": "Lugar: えきの前 (em frente à estação). Tempo: 前 (antes)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-kosoado-pron",
+      "title": "これ・それ・あれ・どれ",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O japonês divide o espaço em três: perto de **quem fala** (こ), perto de **quem ouve** (そ) e **longe dos dois** (あ). **ど** faz a pergunta."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Perto de mim",
+            "Perto de você",
+            "Longe dos dois",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "Coisa",
+              "これ",
+              "それ",
+              "あれ",
+              "どれ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "これ/それ/あれ/どれ ficam **sozinhos**: eles substituem o substantivo."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nan"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-kore",
+          "title": "これ・それ・あれ・どれ",
+          "dimensions": [
+            {
+              "key": "dist",
+              "label": "Distância",
+              "values": [
+                {
+                  "key": "ko",
+                  "label": "Perto de mim"
+                },
+                {
+                  "key": "so",
+                  "label": "Perto de você"
+                },
+                {
+                  "key": "a",
+                  "label": "Longe dos dois"
+                },
+                {
+                  "key": "do",
+                  "label": "Pergunta"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "dist": "ko"
+              },
+              "sentenceId": "s-kore"
+            },
+            {
+              "coords": {
+                "dist": "so"
+              },
+              "sentenceId": "s-sore"
+            },
+            {
+              "coords": {
+                "dist": "a"
+              },
+              "sentenceId": "s-are"
+            },
+            {
+              "coords": {
+                "dist": "do"
+              },
+              "sentenceId": "s-dore"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-kosoado-adj",
+      "title": "この・その・あの・どの + substantivo",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para apontar **junto com o substantivo**, use この/その/あの/どの."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Perto de mim",
+            "Perto de você",
+            "Longe",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "Sozinho",
+              "これ",
+              "それ",
+              "あれ",
+              "どれ"
+            ],
+            [
+              "+ substantivo",
+              "この {本|ほん}",
+              "その {本|ほん}",
+              "あの {本|ほん}",
+              "どの {本|ほん}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Com substantivo, é sempre この/その/あの: nunca これ ほん."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Com の, o substantivo pode sumir: わたしの ボールペン → **わたしの** (a minha). この ボールペンは わたしのです."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kono"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-kono",
+          "title": "この・その・あの・どの",
+          "dimensions": [
+            {
+              "key": "dist",
+              "label": "Distância",
+              "values": [
+                {
+                  "key": "ko",
+                  "label": "Perto de mim"
+                },
+                {
+                  "key": "so",
+                  "label": "Perto de você"
+                },
+                {
+                  "key": "a",
+                  "label": "Longe dos dois"
+                },
+                {
+                  "key": "do",
+                  "label": "Pergunta"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "dist": "ko"
+              },
+              "sentenceId": "s-kono"
+            },
+            {
+              "coords": {
+                "dist": "so"
+              },
+              "sentenceId": "s-sono"
+            },
+            {
+              "coords": {
+                "dist": "a"
+              },
+              "sentenceId": "s-ano"
+            },
+            {
+              "coords": {
+                "dist": "do"
+              },
+              "sentenceId": "s-dono"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-perguntas",
+      "title": "Perguntas com 何 (o quê) e だれ (quem)",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A palavra interrogativa fica **no lugar da resposta**, e a frase termina com か."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pergunta",
+            "Resposta"
+          ],
+          "rows": [
+            [
+              "これは {何|なん}ですか。",
+              "これは {本|ほん}です。"
+            ],
+            [
+              "あの {人|ひと}は だれですか。",
+              "{山田|やまだ}{先生|せんせい}です。"
+            ],
+            [
+              "それは だれの かさですか。",
+              "わたしのです。"
+            ],
+            [
+              "これは {何|なん}の {本|ほん}ですか。",
+              "カメラの {本|ほん}です。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "何 se lê **なん** antes de です e の, e **なに** na maioria dos outros casos."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para perguntar o nome: お名前は なんですか (educado) ou só お名前は？"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dare"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dareno"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-namae"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-kore",
+      "target": "これは {本|ほん}です。",
+      "translation": "Isto é um livro.",
+      "transliteration": "Kore wa hon desu."
+    },
+    {
+      "id": "s-sore",
+      "target": "それは わたしの かさです。",
+      "translation": "Isso é o meu guarda-chuva.",
+      "transliteration": "Sore wa watashi no kasa desu."
+    },
+    {
+      "id": "s-are",
+      "target": "あれは ふじ{山|さん}です。",
+      "translation": "Aquilo é o monte Fuji.",
+      "transliteration": "Are wa Fujisan desu."
+    },
+    {
+      "id": "s-dore",
+      "target": "{山田|やまだ}{先生|せんせい}の かばんは どれですか。",
+      "translation": "Qual é a bolsa do Prof. Yamada?",
+      "transliteration": "Yamada-sensei no kaban wa dore desu ka."
+    },
+    {
+      "id": "s-kono",
+      "target": "この ボールペンは わたしのです。",
+      "translation": "Esta caneta é minha.",
+      "transliteration": "Kono bōrupen wa watashi no desu."
+    },
+    {
+      "id": "s-sono",
+      "target": "その ノートは だれのですか。",
+      "translation": "De quem é esse caderno?",
+      "transliteration": "Sono nōto wa dare no desu ka."
+    },
+    {
+      "id": "s-ano",
+      "target": "あの {人|ひと}は {先生|せんせい}です。",
+      "translation": "Aquela pessoa é professor(a).",
+      "transliteration": "Ano hito wa sensei desu."
+    },
+    {
+      "id": "s-dono",
+      "target": "どの {本|ほん}ですか。",
+      "translation": "Qual livro?",
+      "transliteration": "Dono hon desu ka."
+    },
+    {
+      "id": "s-nan",
+      "target": "これは {何|なん}ですか。",
+      "translation": "O que é isto?",
+      "transliteration": "Kore wa nan desu ka."
+    },
+    {
+      "id": "s-nanno",
+      "target": "これは {何|なん}の {本|ほん}ですか。",
+      "translation": "Isto é um livro sobre o quê?",
+      "transliteration": "Kore wa nan no hon desu ka."
+    },
+    {
+      "id": "s-kamera-hon",
+      "target": "カメラの {本|ほん}です。",
+      "translation": "É um livro sobre câmeras.",
+      "transliteration": "Kamera no hon desu."
+    },
+    {
+      "id": "s-dare",
+      "target": "あの {人|ひと}は だれですか。",
+      "translation": "Quem é aquela pessoa?",
+      "transliteration": "Ano hito wa dare desu ka."
+    },
+    {
+      "id": "s-dareno",
+      "target": "それは だれの かさですか。",
+      "translation": "De quem é esse guarda-chuva?",
+      "transliteration": "Sore wa dare no kasa desu ka."
+    },
+    {
+      "id": "s-watashino",
+      "target": "わたしのです。",
+      "translation": "É meu.",
+      "transliteration": "Watashi no desu."
+    },
+    {
+      "id": "s-namae",
+      "target": "お{名前|なまえ}は {何|なん}ですか。",
+      "translation": "Qual é o seu nome?",
+      "transliteration": "Onamae wa nan desu ka."
+    },
+    {
+      "id": "s-mae",
+      "target": "ぎんこうは えきの {前|まえ}です。",
+      "translation": "O banco fica em frente à estação.",
+      "transliteration": "Ginkō wa eki no mae desu.",
+      "note": "Prévia do Tópico 6 (posições)."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-esquecidos",
+      "title": "De quem é?",
+      "estimatedMinutes": 4,
+      "context": "No fim da aula, o Prof. Yamada encontra objetos esquecidos na sala e pergunta à Ana de quem são.",
+      "speakers": [
+        {
+          "id": "yamada",
+          "name": "Prof. Yamada",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ob-1",
+          "speaker": "yamada",
+          "target": "アナさん、これは だれの かさですか。",
+          "translation": "Ana, de quem é este guarda-chuva?",
+          "transliteration": "Ana-san, kore wa dare no kasa desu ka.",
+          "note": "O professor segura o guarda-chuva: para ele, é これ; para a Ana, que está olhando, é その/それ."
+        },
+        {
+          "id": "ob-2",
+          "speaker": "ana",
+          "target": "その かさですか。わたしのじゃありません。",
+          "translation": "Esse guarda-chuva? Não é meu.",
+          "transliteration": "Sono kasa desu ka. Watashi no ja arimasen."
+        },
+        {
+          "id": "ob-3",
+          "speaker": "yamada",
+          "target": "じゃあ、この かばんは だれのですか。",
+          "translation": "Então, de quem é esta bolsa?",
+          "transliteration": "Jā, kono kaban wa dare no desu ka."
+        },
+        {
+          "id": "ob-4",
+          "speaker": "ana",
+          "target": "あ、それは ペドロさんの かばんです。",
+          "translation": "Ah, essa é a bolsa do Pedro.",
+          "transliteration": "A, sore wa Pedoro-san no kaban desu."
+        },
+        {
+          "id": "ob-5",
+          "speaker": "yamada",
+          "target": "あの {本|ほん}も ペドロさんのですか。",
+          "translation": "Aquele livro também é do Pedro?",
+          "transliteration": "Ano hon mo Pedoro-san no desu ka.",
+          "note": "O livro está longe dos dois: あの / あれ."
+        },
+        {
+          "id": "ob-6",
+          "speaker": "ana",
+          "target": "いいえ、あれは {本|ほん}じゃありません。{山川|やまかわ}さんの じしょです。",
+          "translation": "Não, aquilo não é um livro. É o dicionário do Yamakawa.",
+          "transliteration": "Iie, are wa hon ja arimasen. Yamakawa-san no jisho desu."
+        },
+        {
+          "id": "ob-7",
+          "speaker": "yamada",
+          "target": "そうですか。これは {何|なん}ですか。",
+          "translation": "Entendo. E isto, o que é?",
+          "transliteration": "Sō desu ka. Kore wa nan desu ka."
+        },
+        {
+          "id": "ob-8",
+          "speaker": "ana",
+          "target": "それは わたしの かぎです。ありがとうございます！",
+          "translation": "Isso é a minha chave. Muito obrigada!",
+          "transliteration": "Sore wa watashi no kagi desu. Arigatō gozaimasu!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "O objeto está na sua mão. Complete: \"Isto é um livro.\"",
+      "type": "fill_blank",
+      "text": "[[1]]は {本|ほん}です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "これ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "これ",
+        "それ",
+        "あれ"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "O relógio está na sua mão. Complete: \"Este relógio é meu.\"",
+      "explanation": "Antes de substantivo, use **この** (e não これ).",
+      "type": "fill_blank",
+      "text": "[[1]] とけいは わたしのです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "この"
+          ]
+        }
+      ],
+      "wordBank": [
+        "この",
+        "これ",
+        "どの"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "type": "multiple_choice",
+      "question": "Aquele guarda-chuva é seu?",
+      "options": [
+        "あの かさは あなたのですか。",
+        "あれ かさは あなたのですか。",
+        "あの かさは あなたですか。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"O que é isto?\"",
+      "type": "fill_blank",
+      "text": "これは [[1]]ですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{何|なん}",
+            "なん"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{何|なん}",
+        "だれ",
+        "どれ"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "A resposta foi \"É o Prof. Yamada.\" Qual foi a pergunta?",
+      "type": "multiple_choice",
+      "question": "{山田|やまだ}{先生|せんせい}です。",
+      "options": [
+        "あの {人|ひと}は だれですか。",
+        "あれは {何|なん}ですか。",
+        "{山田|やまだ}{先生|せんせい}は どれですか。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "名前",
+      "options": [
+        "なまえ",
+        "めいぜん",
+        "なぜん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "phonetic",
+      "prompt": "Como se lê 何 nesta frase?",
+      "explanation": "Antes de です, 何 se lê **なん**.",
+      "type": "multiple_choice",
+      "question": "何ですか。",
+      "options": [
+        "なん",
+        "なに",
+        "か"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "まえ (frente)",
+      "options": [
+        "前",
+        "何",
+        "名"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-sono",
+      "mode": "choose_translation",
+      "options": [
+        "De quem é esse caderno?",
+        "Esse caderno é meu.",
+        "Qual é o seu caderno?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-dare",
+      "mode": "choose_text",
+      "options": [
+        "あの {人|ひと}は {先生|せんせい}です。",
+        "あの {人|ひと}は だれですか。",
+        "あれは {何|なん}ですか。"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-watashino",
+      "mode": "dictation",
+      "accept": [
+        "わたしのです。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Isto é um livro sobre o quê?\"",
+      "type": "ordering",
+      "tokens": [
+        "これは",
+        "{何|なん}の",
+        "{本|ほん}",
+        "ですか"
+      ],
+      "distractors": [
+        "だれの"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "これは {山田|やまだ}{先生|せんせい}の {本|ほん}です。それは ペドロさんの かばんです。",
+      "question": "ペドロさんの ものは どれですか。",
+      "options": [
+        "かばん",
+        "{本|ほん}",
+        "かさ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e14",
+      "skill": "listening",
+      "prompt": "O que a Ana disse?",
+      "type": "listening",
+      "sentenceId": "ob-6",
+      "mode": "choose_translation",
+      "options": [
+        "Aquilo não é um livro; é o dicionário do Yamakawa.",
+        "Aquele livro é do Yamakawa.",
+        "Aquilo é o livro e o dicionário do Yamakawa."
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

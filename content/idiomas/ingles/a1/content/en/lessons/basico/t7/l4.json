@@ -1,0 +1,779 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l4",
+  "topicId": "basico-t7",
+  "title": "Por quê?",
+  "summary": "And, but e or para ligar ideias, Why…? e Because…, I think… para dar opinião e adjetivos como fun, funny, boring e interesting.",
+  "objectives": [
+    "Ligar ideias com and, but e or",
+    "Perguntar com Why…? e responder com Because + frase completa",
+    "Dar opinião com I think… e adjetivos"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-good",
+      "term": "good",
+      "meaning": "bom, boa",
+      "pos": "adjetivo",
+      "transliteration": "/ɡʊd/",
+      "exampleSentenceIds": [
+        "t7l4-s14"
+      ],
+      "note": "O *oo* é curto: \"gud\". O contrário é *bad*."
+    },
+    {
+      "id": "v-bad",
+      "term": "bad",
+      "meaning": "ruim, mau",
+      "pos": "adjetivo",
+      "transliteration": "/bæd/",
+      "exampleSentenceIds": [
+        "t7l4-s9"
+      ],
+      "note": "Vogal aberta /æ/: \"bééd\". Não confunda com *bed* (cama)."
+    },
+    {
+      "id": "v-great",
+      "term": "great",
+      "meaning": "ótimo; grande (importante)",
+      "pos": "adjetivo",
+      "transliteration": "/ɡreɪt/",
+      "exampleSentenceIds": [
+        "t7l4-s7"
+      ],
+      "note": "Soa \"grêit\", não \"griit\"."
+    },
+    {
+      "id": "v-fun",
+      "term": "fun",
+      "meaning": "divertido; diversão",
+      "pos": "adjetivo / substantivo",
+      "transliteration": "/fʌn/",
+      "exampleSentenceIds": [
+        "t7l4-s1"
+      ],
+      "note": "*Fun* = divertido (a atividade). *Funny* = engraçado (a piada, a pessoa)."
+    },
+    {
+      "id": "v-funny",
+      "term": "funny",
+      "meaning": "engraçado",
+      "pos": "adjetivo",
+      "transliteration": "/ˈfʌni/",
+      "exampleSentenceIds": [
+        "t7l4-s6"
+      ],
+      "note": "*Tom is funny* = o Tom faz rir. *Tom is fun* = é divertido estar com o Tom."
+    },
+    {
+      "id": "v-boring",
+      "term": "boring",
+      "meaning": "chato, entediante",
+      "pos": "adjetivo",
+      "transliteration": "/ˈbɔːrɪŋ/",
+      "exampleSentenceIds": [
+        "t7l4-s1"
+      ],
+      "note": "*The game is boring* = o jogo é chato. Para a pessoa entediada, o inglês usa outra palavra (*bored*), que fica para o A2."
+    },
+    {
+      "id": "v-easy",
+      "term": "easy",
+      "meaning": "fácil",
+      "pos": "adjetivo",
+      "transliteration": "/ˈiːzi/",
+      "exampleSentenceIds": [
+        "t7l4-s10"
+      ],
+      "note": "O *s* soa /z/: \"Í-zi\"."
+    },
+    {
+      "id": "v-difficult",
+      "term": "difficult",
+      "meaning": "difícil",
+      "pos": "adjetivo",
+      "transliteration": "/ˈdɪfɪkəlt/",
+      "exampleSentenceIds": [
+        "t7l4-s5"
+      ],
+      "note": "Sílaba forte no começo: \"DÍ-fi-kəlt\"."
+    },
+    {
+      "id": "v-interesting",
+      "term": "interesting",
+      "meaning": "interessante",
+      "pos": "adjetivo",
+      "transliteration": "/ˈɪntrəstɪŋ/",
+      "exampleSentenceIds": [
+        "t7l4-s8"
+      ],
+      "note": "Três sílabas no americano: \"ÍN-trəs-tin\"."
+    },
+    {
+      "id": "v-beautiful",
+      "term": "beautiful",
+      "meaning": "bonito, lindo",
+      "pos": "adjetivo",
+      "transliteration": "/ˈbjuːɾɪfəl/",
+      "exampleSentenceIds": [
+        "t7l4-s3"
+      ],
+      "note": "Para lugares e pessoas. \"BIÚ-di-fəl\"."
+    },
+    {
+      "id": "v-think",
+      "term": "think",
+      "meaning": "achar, pensar",
+      "pos": "verbo",
+      "transliteration": "/θɪŋk/",
+      "exampleSentenceIds": [
+        "t7l4-s5"
+      ],
+      "note": "*I think…* = eu acho que… (sem *that* obrigatório). Começa com /θ/: língua entre os dentes."
+    },
+    {
+      "id": "v-different",
+      "term": "different",
+      "meaning": "diferente",
+      "pos": "adjetivo",
+      "transliteration": "/ˈdɪfrənt/",
+      "exampleSentenceIds": [
+        "t7l4-s13"
+      ],
+      "note": "Duas sílabas na fala: \"DÍF-rənt\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-and-but-or",
+      "title": "And, but e or",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os conectivos juntam duas ideias numa frase só:\n\n- **and** (e): soma. *Sam is a student, **and** he works at the café.*\n- **but** (mas): contraste. *Soccer is fun, **but** tennis is boring.*\n- **or** (ou): escolha, muito comum em perguntas. *Tea **or** coffee?*\n\nAntes de *but*, costuma vir vírgula. Quando o sujeito se repete depois de *and* ou *but*, ele pode continuar: *Rafa likes Chicago, but **he** hates Mondays.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s2"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-why-because",
+      "title": "Why…? Because…",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O português escreve \"por que\" na pergunta e \"porque\" na resposta. O inglês usa duas palavras diferentes: **Why…?** pergunta, **Because…** responde.\n\nDepois de *because* vem uma **frase completa**, com sujeito e verbo: *Because **it's** beautiful.* *Because **I work** a lot.*"
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Why",
+              "fixed": true
+            },
+            {
+              "text": "do you / are you / is it…",
+              "fixed": false
+            },
+            {
+              "text": "<…>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Resposta",
+          "slots": [
+            {
+              "text": "Because",
+              "fixed": true
+            },
+            {
+              "text": "<sujeito + verbo…>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Because is Sunday.* → ✓ *Because **it's** Sunday.* (o sujeito não some)\n- ✗ *Because yes.* (\"porque sim\") → em inglês, dê o motivo ou diga *I don't know.*\n- ✗ *Why you are sad?* → ✓ *Why **are you** sad?*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *because* soa \"bi-CÂZ\" /bɪˈkʌz/; na fala rápida, vira \"cuz\". *Why* começa com som de \"u\": \"uái\"."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-opiniao",
+      "title": "Dar opinião: I think…; fun × funny",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dar opinião, comece com **I think** + frase: *I think English is difficult.* Para dizer que não acha, use *I don't think…*\n\nAtenção a dois adjetivos parecidos: **fun** = divertido (uma atividade, um lugar); **funny** = engraçado (faz rir)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l4-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *The party is funny.* (= a festa é cômica) → ✓ *The party is **fun**.*\n- ✗ *I am boring.* (= eu sou chato!) quando você quer dizer \"estou entediado\". Por enquanto, diga *This is boring.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, opiniões negativas costumam vir suavizadas: em vez de *It's bad*, é comum ouvir *It's not great* ou *I don't really like it*. *Great!* e *Interesting!* aparecem o tempo todo, às vezes só por educação."
+        }
+      ],
+      "practice": [
+        "e7",
+        "e8",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t7l4-s1",
+      "target": "Soccer is fun, but tennis is boring.",
+      "translation": "Futebol é divertido, mas tênis é chato.",
+      "highlight": [
+        "but"
+      ]
+    },
+    {
+      "id": "t7l4-s2",
+      "target": "Would you like tea or coffee?",
+      "translation": "Você quer chá ou café?",
+      "highlight": [
+        "or"
+      ]
+    },
+    {
+      "id": "t7l4-s3",
+      "target": "Why do you like Chicago? Because it's beautiful.",
+      "translation": "Por que você gosta de Chicago? Porque é bonita.",
+      "highlight": [
+        "Why",
+        "Because"
+      ]
+    },
+    {
+      "id": "t7l4-s4",
+      "target": "Why are you tired? Because I work a lot.",
+      "translation": "Por que você está cansado? Porque eu trabalho muito."
+    },
+    {
+      "id": "t7l4-s5",
+      "target": "I think English is difficult, but it's interesting.",
+      "translation": "Eu acho o inglês difícil, mas é interessante.",
+      "highlight": [
+        "I think"
+      ]
+    },
+    {
+      "id": "t7l4-s6",
+      "target": "Tom is really funny.",
+      "translation": "O Tom é muito engraçado."
+    },
+    {
+      "id": "t7l4-s7",
+      "target": "The game is great!",
+      "translation": "O jogo é ótimo!"
+    },
+    {
+      "id": "t7l4-s8",
+      "target": "Bia's job is interesting.",
+      "translation": "O trabalho da Bia é interessante."
+    },
+    {
+      "id": "t7l4-s9",
+      "target": "This movie is bad.",
+      "translation": "Este filme é ruim."
+    },
+    {
+      "id": "t7l4-s10",
+      "target": "Is Japanese easy? No, it's difficult.",
+      "translation": "Japonês é fácil? Não, é difícil."
+    },
+    {
+      "id": "t7l4-s11",
+      "target": "Rafa likes Chicago, but he hates Mondays.",
+      "translation": "O Rafa gosta de Chicago, mas odeia segunda-feira."
+    },
+    {
+      "id": "t7l4-s12",
+      "target": "Sam is a student, and he works at the café.",
+      "translation": "O Sam é estudante e trabalha no café."
+    },
+    {
+      "id": "t7l4-s13",
+      "target": "Life in Chicago is different.",
+      "translation": "A vida em Chicago é diferente."
+    },
+    {
+      "id": "t7l4-s14",
+      "target": "This book is really good.",
+      "translation": "Este livro é muito bom."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t7l4-d1",
+      "title": "Domingo triste",
+      "context": "Domingo à tarde. A Bia encontra o Rafa quieto no sofá.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l4-d1-1",
+          "target": "Rafa, why are you sad?",
+          "translation": "Rafa, por que você está triste?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d1-2",
+          "target": "Because it's Sunday! Sundays are boring.",
+          "translation": "Porque é domingo! Domingo é chato.",
+          "note": "O Rafa quase disse *Because is Sunday*. Depois de *because* vem uma frase completa, com sujeito: *because **it's** Sunday*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l4-d1-3",
+          "target": "I think you're tired. You work a lot.",
+          "translation": "Eu acho que você está cansado. Você trabalha muito.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d1-4",
+          "target": "Yes, but I like my job. It's interesting.",
+          "translation": "É, mas eu gosto do meu trabalho. É interessante.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l4-d1-5",
+          "target": "And English? Is it difficult for you?",
+          "translation": "E o inglês? É difícil para você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d1-6",
+          "target": "Yes, it's difficult, but it's fun!",
+          "translation": "É, é difícil, mas é divertido!",
+          "speaker": "rafa"
+        }
+      ]
+    },
+    {
+      "id": "t7l4-d2",
+      "title": "Beisebol é chato?",
+      "context": "Segunda de manhã, no escritório. O Tom fala do jogo de beisebol do fim de semana.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l4-d2-1",
+          "target": "Bia, do you like baseball?",
+          "translation": "Bia, você gosta de beisebol?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t7l4-d2-2",
+          "target": "I don't know. Is it fun?",
+          "translation": "Não sei. É divertido?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l4-d2-3",
+          "target": "It's great! But the games are really long.",
+          "translation": "É ótimo! Mas os jogos são bem longos.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t7l4-d2-4",
+          "target": "I think baseball is boring.",
+          "translation": "Eu acho beisebol chato.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l4-d2-5",
+          "target": "Why?",
+          "translation": "Por quê?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t7l4-d2-6",
+          "target": "Because the games are really long!",
+          "translation": "Porque os jogos são bem longos!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l4-d2-7",
+          "target": "Ha! Emma, you're funny.",
+          "translation": "Rá! Emma, você é engraçada.",
+          "speaker": "tom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com o conectivo certo.",
+      "question": "Soccer is fun, ___ tennis is boring.",
+      "options": [
+        "but",
+        "and",
+        "or"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Contraste → *but*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "Would you like tea ___ coffee?",
+      "options": [
+        "or",
+        "but",
+        "because"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O Sam é estudante e trabalha no café.\"",
+      "text": "Sam is a student, [[1]] he works at the café.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "and"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"Por que você está cansado?\"",
+      "text": "[[1]] are you tired?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Why"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual resposta está correta?",
+      "question": "Why are you sad?",
+      "options": [
+        "Because it's Sunday.",
+        "Because is Sunday.",
+        "Why it's Sunday."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pergunta está correta?",
+      "question": "Escolha a pergunta certa.",
+      "options": [
+        "Why do you like Chicago?",
+        "Why you like Chicago?",
+        "Because do you like Chicago?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "A festa foi divertida. Qual palavra usar?",
+      "question": "The party is ___.",
+      "options": [
+        "fun",
+        "funny",
+        "boring"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Fun* = divertido; *funny* = engraçado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o contrário de *easy*?",
+      "question": "easy ≠ ___",
+      "options": [
+        "difficult",
+        "different",
+        "interesting"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Eu acho o inglês difícil.\"",
+      "text": "I [[1]] English is difficult.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "think"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t7l4-s11",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Rafa likes Chicago, but he hates Mondays.",
+        "Rafa likes Chicago, and he loves Mondays.",
+        "Rafa hates Chicago, but he likes Mondays."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t7l4-s4",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Por que você está cansado? Porque eu trabalho muito.",
+        "Você está cansado? Sim, eu trabalho muito.",
+        "Por que você trabalha muito? Porque estou cansado."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t7l4-s6",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Tom is really funny."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"A vida em Chicago é diferente.\"",
+      "sentenceId": "t7l4-s13",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t7l4-s1",
+        "t7l4-s2",
+        "t7l4-s3",
+        "t7l4-s4",
+        "t7l4-s5",
+        "t7l4-s6",
+        "t7l4-s7",
+        "t7l4-s8",
+        "t7l4-s9",
+        "t7l4-s10",
+        "t7l4-s11",
+        "t7l4-s12",
+        "t7l4-s13",
+        "t7l4-s14",
+        "t7l4-d1-1",
+        "t7l4-d1-2",
+        "t7l4-d1-3",
+        "t7l4-d1-4",
+        "t7l4-d1-5",
+        "t7l4-d1-6",
+        "t7l4-d2-1",
+        "t7l4-d2-2",
+        "t7l4-d2-3",
+        "t7l4-d2-4",
+        "t7l4-d2-6",
+        "t7l4-d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t5-l4",
+  "topicId": "basico-t5",
+  "title": "Hago, salgo, conozco",
+  "summary": "Os verbos com yo irregular, saber × conocer e a a pessoal antes de pessoas.",
+  "objectives": [
+    "Conjugar hacer, salir, poner, traer, conocer, saber, ver e dar",
+    "Escolher entre saber e conocer",
+    "Usar a a pessoal antes de pessoas",
+    "Falar das tarefas da casa"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-hacer",
+      "term": "hacer (yo hago)",
+      "meaning": "fazer",
+      "pos": "verbo",
+      "transliteration": "/aˈθeɾ/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Presente: hago, haces, hace, hacemos, hacéis, hacen. Só a 1ª pessoa é irregular."
+    },
+    {
+      "id": "v-salir",
+      "term": "salir (yo salgo)",
+      "meaning": "sair",
+      "pos": "verbo",
+      "transliteration": "/saˈliɾ/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Presente: salgo, sales, sale, salimos, salís, salen. Sair de um lugar: salir de casa."
+    },
+    {
+      "id": "v-poner",
+      "term": "poner (yo pongo)",
+      "meaning": "pôr; colocar; ligar (rádio, música)",
+      "pos": "verbo",
+      "transliteration": "/poˈneɾ/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Presente: pongo, pones, pone, ponemos, ponéis, ponen. Pongo la radio = ligo o rádio."
+    },
+    {
+      "id": "v-traer",
+      "term": "traer (yo traigo)",
+      "meaning": "trazer",
+      "pos": "verbo",
+      "transliteration": "/tɾaˈeɾ/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Presente: traigo, traes, trae, traemos, traeis, traen."
+    },
+    {
+      "id": "v-conocer",
+      "term": "conocer (yo conozco)",
+      "meaning": "conhecer",
+      "pos": "verbo",
+      "transliteration": "/konoˈθeɾ/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Presente: conozco, conoces, conoce, conocemos, conocéis, conocen. Pessoas e lugares: Conozco a Carmen. Conozco Madrid."
+    },
+    {
+      "id": "v-saber",
+      "term": "saber (yo sé)",
+      "meaning": "saber",
+      "pos": "verbo",
+      "transliteration": "/saˈbeɾ/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Presente: sé, sabes, sabe, sabemos, sabéis, saben. Sé, com acento, é do verbo saber; se, sem acento, é o pronome."
+    },
+    {
+      "id": "v-ver",
+      "term": "ver (yo veo)",
+      "meaning": "ver; assistir (TV)",
+      "pos": "verbo",
+      "transliteration": "/ˈbeɾ/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Presente: veo, ves, ve, vemos, veis, ven. Ver la televisión = assistir televisão."
+    },
+    {
+      "id": "v-dar",
+      "term": "dar (yo doy)",
+      "meaning": "dar",
+      "pos": "verbo",
+      "transliteration": "/ˈdaɾ/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "Presente: doy, das, da, damos, dais, dan. Dar las gracias = agradecer."
+    },
+    {
+      "id": "v-ciudad",
+      "term": "la ciudad",
+      "meaning": "a cidade",
+      "pos": "subst. f.",
+      "transliteration": "/la θjuˈdad/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Termina em -dad, como quase todas as palavras do português em -dade: la ciudad, la universidad."
+    },
+    {
+      "id": "v-musica",
+      "term": "la música",
+      "meaning": "a música",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈmusika/",
+      "exampleSentenceIds": [
+        "s12"
+      ]
+    },
+    {
+      "id": "v-radio",
+      "term": "la radio",
+      "meaning": "o rádio",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈradjo/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Feminino na Espanha: la radio. Em boa parte da América, o aparelho é el radio."
+    },
+    {
+      "id": "v-poner-la-mesa",
+      "term": "poner la mesa",
+      "meaning": "pôr a mesa",
+      "pos": "expressão",
+      "transliteration": "/poˈneɾ la ˈmesa/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "O verbo conjuga normalmente: pongo la mesa, pones la mesa…"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "O yo irregular",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Estes verbos só são irregulares na **1ª pessoa (yo)**. Do tú em diante, conjugam como regulares: hago, **haces, hace, hacemos, hacéis, hacen**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Infinitivo",
+            "yo",
+            "tú"
+          ],
+          "rows": [
+            [
+              "hacer",
+              "hago",
+              "haces"
+            ],
+            [
+              "salir",
+              "salgo",
+              "sales"
+            ],
+            [
+              "poner",
+              "pongo",
+              "pones"
+            ],
+            [
+              "traer",
+              "traigo",
+              "traes"
+            ],
+            [
+              "conocer",
+              "conozco",
+              "conoces"
+            ],
+            [
+              "saber",
+              "sé",
+              "sabes"
+            ],
+            [
+              "ver",
+              "veo",
+              "ves"
+            ],
+            [
+              "dar",
+              "doy",
+              "das"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Haco los deberes. → ✓ Hago los deberes.\n\n✗ Salo de casa a las ocho. → ✓ Salgo de casa a las ocho.\n\n✗ Sabo hablar inglés. → ✓ Sé hablar inglés.\n\n✗ Faço / ✗ Ponho / ✗ Sei: é português."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: em **hago**, o h é mudo e o g é suave: /ˈaɡo/. Em **conozco**, o z e o c soam /θ/ e /k/: /koˈnoθko/. Em **sé** e **doy**, a palavra tem uma sílaba só."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e8"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Saber × conocer",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os dois são conhecer/saber em português, mas dividem o trabalho:\n\n- **saber**: informação e habilidade. **No sé dónde está el museo.** **Sé hablar inglés** (saber + infinitivo = saber fazer).\n- **conocer**: pessoas, lugares, coisas que você já viu ou experimentou. **No conozco la ciudad.** **¿Conoces a doña Carmen?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s16"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ ¿Sabes a doña Carmen? → ✓ ¿Conoces a doña Carmen?\n\n✗ ¿Sabes Madrid? → ✓ ¿Conoces Madrid?\n\n✗ Conozco hablar inglés. → ✓ Sé hablar inglés."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e4",
+        "e5",
+        "e9"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "A a pessoal",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Quando quem recebe a ação é uma **pessoa**, o espanhol coloca **a** antes dela: **Veo a Lucía.** **Conozco a doña Carmen.** **Llamo a mi madre.** Com lugares e coisas, não: **Conozco Madrid.** **Veo la televisión.** E a + el vira **al**: Conozco al padre de Javier."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s17"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Conozco doña Carmen. → ✓ Conozco a doña Carmen.\n\n✗ Veo Lucía en la cocina. → ✓ Veo a Lucía en la cocina.\n\n✗ Conozco a Madrid. → ✓ Conozco Madrid."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Com **tener**, não há a pessoal: **Tengo dos hermanos.**"
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e6",
+        "e7",
+        "e11"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Hago los deberes por la noche.",
+      "translation": "Faço a lição de casa à noite."
+    },
+    {
+      "id": "s2",
+      "target": "Salgo de casa a las ocho.",
+      "translation": "Saio de casa às oito."
+    },
+    {
+      "id": "s3",
+      "target": "Pongo la mesa a las nueve.",
+      "translation": "Ponho a mesa às nove."
+    },
+    {
+      "id": "s4",
+      "target": "Mañana traigo las fotos.",
+      "translation": "Amanhã trago as fotos."
+    },
+    {
+      "id": "s5",
+      "target": "No conozco la ciudad.",
+      "translation": "Não conheço a cidade."
+    },
+    {
+      "id": "s6",
+      "target": "¿Conoces a doña Carmen?",
+      "translation": "Você conhece a dona Carmen?"
+    },
+    {
+      "id": "s7",
+      "target": "No sé dónde está el museo.",
+      "translation": "Não sei onde fica o museu."
+    },
+    {
+      "id": "s8",
+      "target": "Sé hablar inglés.",
+      "translation": "Sei falar inglês."
+    },
+    {
+      "id": "s9",
+      "target": "Veo la televisión por la noche.",
+      "translation": "Assisto televisão à noite."
+    },
+    {
+      "id": "s10",
+      "target": "Doy las gracias a Mateo.",
+      "translation": "Agradeço ao Mateo."
+    },
+    {
+      "id": "s11",
+      "target": "Pongo la radio por la mañana.",
+      "translation": "Ligo o rádio de manhã."
+    },
+    {
+      "id": "s12",
+      "target": "Mateo estudia música.",
+      "translation": "O Mateo estuda música."
+    },
+    {
+      "id": "s13",
+      "target": "Veo a Lucía en la cocina.",
+      "translation": "Vejo a Lucía na cozinha."
+    },
+    {
+      "id": "s14",
+      "target": "Conozco Madrid y Toledo.",
+      "translation": "Conheço Madrid e Toledo."
+    },
+    {
+      "id": "s15",
+      "target": "¿Qué haces el sábado?",
+      "translation": "O que você faz no sábado?"
+    },
+    {
+      "id": "s16",
+      "target": "¿Sabes dónde vive doña Carmen?",
+      "translation": "Você sabe onde a dona Carmen mora?"
+    },
+    {
+      "id": "s17",
+      "target": "Llamo a mi madre los domingos.",
+      "translation": "Ligo para a minha mãe aos domingos."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Você conhece a doña Carmen?",
+      "context": "Quinta à noite, no bar. O Mateo quer saber se o Thiago já conhece o bairro e as pessoas.",
+      "speakers": [
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Thiago, ¿conoces el barrio?",
+          "translation": "Thiago, você conhece o bairro?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-2",
+          "target": "No. No conozco la ciudad.",
+          "translation": "Não. Não conheço a cidade.",
+          "note": "O Thiago quase disse ✗ No conoço. A 1ª pessoa de conocer é conozco.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Y conoces a doña Carmen?",
+          "translation": "E você conhece a dona Carmen?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-4",
+          "target": "¿Doña Carmen? No sé quién es.",
+          "translation": "Dona Carmen? Não sei quem é.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-5",
+          "target": "Es una amiga de Júlia. Vive en su calle.",
+          "translation": "É uma amiga da Júlia. Mora na rua dela.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-6",
+          "target": "¿Y tú conoces a su familia?",
+          "translation": "E você conhece a família dela?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-7",
+          "target": "Sí, conozco a su nieto Pablo.",
+          "translation": "Sim, conheço o neto dela, o Pablo.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-8",
+          "target": "Los sábados por la tarde, Pablo y Marta ven a su abuela.",
+          "translation": "Aos sábados à tarde, o Pablo e a Marta veem a avó.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-9",
+          "target": "¿Y qué haces tú el sábado?",
+          "translation": "E o que você faz no sábado?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-10",
+          "target": "Trabajo en el bar, como siempre.",
+          "translation": "Trabalho no bar, como sempre.",
+          "speaker": "mateo"
+        }
+      ],
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d2",
+      "title": "Sexta à noite em casa",
+      "context": "Sexta, nove da noite. A Júlia prepara o jantar e o Thiago ajuda.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Thiago, ¿pones la mesa, por favor?",
+          "translation": "Thiago, você põe a mesa, por favor?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Sí, ahora pongo la mesa.",
+          "translation": "Claro, agora ponho a mesa.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-3",
+          "target": "Gracias. Yo hago la cena.",
+          "translation": "Obrigada. Eu faço o jantar.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-4",
+          "target": "¿Pongo música?",
+          "translation": "Ponho música?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-5",
+          "target": "Prefiero la radio. ¿Sabes dónde está?",
+          "translation": "Prefiro o rádio. Você sabe onde está?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-6",
+          "target": "Sí, sé dónde está: en el salón.",
+          "translation": "Sei onde está: na sala.",
+          "note": "O Thiago quase disse ✗ Sí, sei. A 1ª pessoa de saber é sé, com acento.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-7",
+          "target": "¿Y mañana qué haces?",
+          "translation": "E amanhã, o que você faz?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-8",
+          "target": "Salgo. Quiero conocer la ciudad.",
+          "translation": "Vou sair. Quero conhecer a cidade.",
+          "speaker": "thiago"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo hacer (yo).",
+      "text": "[[a]] los deberes por la noche.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Hago"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo salir (yo).",
+      "text": "[[a]] de casa a las ocho.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Salgo"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é a 1ª pessoa de conocer?",
+      "question": "conocer",
+      "options": [
+        "conozco",
+        "conoco",
+        "conoço"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Você conhece a dona Carmen?\"",
+      "question": "Você conhece a dona Carmen?",
+      "options": [
+        "¿Conoces a doña Carmen?",
+        "¿Sabes a doña Carmen?",
+        "¿Conoces doña Carmen?"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Pessoa é com conocer, e com a pessoal.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com saber ou conocer (yo): \"Não sei onde fica o museu.\"",
+      "text": "No [[a]] dónde está el museo.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "sé"
+          ]
+        }
+      ],
+      "explanation": "Informação é com saber: sé, com acento.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Vejo a Lucía na cozinha.\"",
+      "question": "Vejo a Lucía na cozinha.",
+      "options": [
+        "Veo a Lucía en la cocina.",
+        "Veo Lucía en la cocina.",
+        "Veo a la Lucía en la cocina."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Pessoa leva a pessoal: veo a Lucía.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Conheço Madrid e Toledo.\"",
+      "question": "Conheço Madrid e Toledo.",
+      "options": [
+        "Conozco Madrid y Toledo.",
+        "Conozco a Madrid y Toledo.",
+        "Sé Madrid y Toledo."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Lugar é com conocer e sem a pessoal.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo poner (tú).",
+      "text": "Thiago, ¿[[a]] la mesa, por favor?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "pones"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s16",
+      "mode": "choose_text",
+      "options": [
+        "¿Sabes dónde vive doña Carmen?",
+        "¿Sabes dónde vive Marta?",
+        "¿Sabes dónde está doña Carmen?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s14",
+      "mode": "choose_translation",
+      "options": [
+        "Conheço Madrid e Toledo.",
+        "Sei onde ficam Madrid e Toledo.",
+        "Moro em Madrid e em Toledo."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s13",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a pergunta.",
+      "sentenceId": "s15",
+      "mode": "dictation",
+      "accept": [
+        "¿Qué haces el sábado?"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "\"Doy las gracias a Mateo\" quer dizer…",
+      "question": "Doy las gracias a Mateo.",
+      "options": [
+        "Agradeço ao Mateo.",
+        "Dou presentes ao Mateo.",
+        "Dou parabéns ao Mateo."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e14",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete com o que o Mateo estuda (a arte dos sons).",
+      "text": "Mateo estudia [[a]].",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "música"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d1-9",
+        "d1-10",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-5",
+        "d2-6",
+        "d2-7",
+        "d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

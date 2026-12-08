@@ -1,0 +1,878 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l3",
+  "topicId": "basico-t6",
+  "title": "O passado dos adjetivos: 〜かったです / 〜でした e どうでしたか",
+  "summary": "Como foi? O passado dos adjetivos い (〜かった) e な (〜でした), as cores e o clima. Kanji: 多, 少, 白 e 長.",
+  "objectives": [
+    "Usar o passado dos adjetivos い: 〜かったです / 〜くなかったです",
+    "Usar o passado dos adjetivos な: 〜でした / 〜じゃありませんでした",
+    "Perguntar \"como foi?\" com どうでしたか",
+    "Ler e escrever 多, 少, 白 e 長"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "多",
+      "少",
+      "白",
+      "長"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-oo",
+      "char": "多",
+      "script": "kanji",
+      "meaning": "muitos",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "タ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "おお.い"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{多|おお}い",
+          "meaning": "muitos",
+          "vocabId": "v-ooi"
+        }
+      ],
+      "mnemonic": "Duas noites (夕夕) empilhadas: muitas."
+    },
+    {
+      "id": "k-suku",
+      "char": "少",
+      "script": "kanji",
+      "meaning": "pouco",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ショウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "すく.ない",
+            "すこ.し"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{少|すく}ない",
+          "meaning": "poucos",
+          "vocabId": "v-sukunai"
+        },
+        {
+          "word": "{少|すこ}し",
+          "meaning": "um pouco"
+        }
+      ],
+      "mnemonic": "É 小 (pequeno) com um tracinho a mais saindo: ainda menos."
+    },
+    {
+      "id": "k-shiro",
+      "char": "白",
+      "script": "kanji",
+      "meaning": "branco",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ハク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "しろ",
+            "しろ.い"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{白|しろ}い",
+          "meaning": "branco",
+          "vocabId": "v-shiroi"
+        }
+      ],
+      "mnemonic": "Um raio de luz saindo do sol: branco."
+    },
+    {
+      "id": "k-naga",
+      "char": "長",
+      "script": "kanji",
+      "meaning": "longo; chefe",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "チョウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "なが.い"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{長|なが}い",
+          "meaning": "longo",
+          "vocabId": "v-nagai"
+        },
+        {
+          "word": "{社長|しゃちょう}",
+          "meaning": "presidente (de empresa)"
+        }
+      ],
+      "mnemonic": "O cabelo comprido de um ancião: longo; o mais velho, o chefe."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ooi",
+      "term": "{多|おお}い",
+      "meaning": "muitos; numeroso",
+      "pos": "adjetivo い",
+      "transliteration": "ōi",
+      "exampleSentenceIds": [
+        "s-ooi"
+      ],
+      "note": "Não vai antes de substantivo: diga たくさんの 人 (muita gente)."
+    },
+    {
+      "id": "v-sukunai",
+      "term": "{少|すく}ない",
+      "meaning": "poucos",
+      "pos": "adjetivo い",
+      "transliteration": "sukunai",
+      "exampleSentenceIds": [
+        "s-sukunai"
+      ]
+    },
+    {
+      "id": "v-shiroi",
+      "term": "{白|しろ}い",
+      "meaning": "branco",
+      "pos": "adjetivo い",
+      "transliteration": "shiroi",
+      "exampleSentenceIds": [
+        "s-shiroi"
+      ]
+    },
+    {
+      "id": "v-kuroi",
+      "term": "くろい",
+      "meaning": "preto",
+      "pos": "adjetivo い",
+      "transliteration": "kuroi",
+      "exampleSentenceIds": [
+        "s-kuroi"
+      ]
+    },
+    {
+      "id": "v-akai",
+      "term": "あかい",
+      "meaning": "vermelho",
+      "pos": "adjetivo い",
+      "transliteration": "akai",
+      "exampleSentenceIds": [
+        "s-akai"
+      ]
+    },
+    {
+      "id": "v-aoi",
+      "term": "あおい",
+      "meaning": "azul",
+      "pos": "adjetivo い",
+      "transliteration": "aoi",
+      "exampleSentenceIds": [
+        "s-aoi"
+      ],
+      "note": "O substantivo é あお (Tópico 1)."
+    },
+    {
+      "id": "v-nagai",
+      "term": "{長|なが}い",
+      "meaning": "longo; comprido",
+      "pos": "adjetivo い",
+      "transliteration": "nagai",
+      "exampleSentenceIds": [
+        "s-nagai"
+      ]
+    },
+    {
+      "id": "v-mijikai",
+      "term": "みじかい",
+      "meaning": "curto",
+      "pos": "adjetivo い",
+      "transliteration": "mijikai",
+      "exampleSentenceIds": [
+        "s-mijikai"
+      ]
+    },
+    {
+      "id": "v-atsui",
+      "term": "あつい",
+      "meaning": "quente (clima)",
+      "pos": "adjetivo い",
+      "transliteration": "atsui",
+      "exampleSentenceIds": [
+        "s-atsui"
+      ]
+    },
+    {
+      "id": "v-samui",
+      "term": "さむい",
+      "meaning": "frio (clima)",
+      "pos": "adjetivo い",
+      "transliteration": "samui",
+      "exampleSentenceIds": [
+        "s-samui"
+      ]
+    },
+    {
+      "id": "v-atatakai",
+      "term": "あたたかい",
+      "meaning": "morno; agradável (clima)",
+      "pos": "adjetivo い",
+      "transliteration": "atatakai",
+      "exampleSentenceIds": [
+        "s-atatakai"
+      ]
+    },
+    {
+      "id": "v-suzushii",
+      "term": "すずしい",
+      "meaning": "fresco (clima)",
+      "pos": "adjetivo い",
+      "transliteration": "suzushii",
+      "exampleSentenceIds": [
+        "s-suzushii"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-i-kako",
+      "title": "Passado dos adjetivos い: 〜かった / 〜くなかった",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Troque o **い final** por **かった** (passado) ou **くなかった** (passado negativo), e acrescente です."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Afirmativa",
+            "Negativa"
+          ],
+          "rows": [
+            [
+              "Presente",
+              "むずかしいです",
+              "むずかし**くない**です"
+            ],
+            [
+              "Passado",
+              "むずかし**かった**です",
+              "むずかし**くなかった**です"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "いい no passado: **よかった**です / **よくなかった**です. E nunca diga むずかしいでした!"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ii-kako"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-atsui"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-ikako",
+          "title": "むずかしい em quatro formas",
+          "dimensions": [
+            {
+              "key": "tempo",
+              "label": "Tempo",
+              "values": [
+                {
+                  "key": "pres",
+                  "label": "Presente"
+                },
+                {
+                  "key": "pass",
+                  "label": "Passado"
+                }
+              ]
+            },
+            {
+              "key": "forma",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Afirmativa"
+                },
+                {
+                  "key": "neg",
+                  "label": "Negativa"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "tempo": "pres",
+                "forma": "aff"
+              },
+              "sentenceId": "s-k1"
+            },
+            {
+              "coords": {
+                "tempo": "pres",
+                "forma": "neg"
+              },
+              "sentenceId": "s-k2"
+            },
+            {
+              "coords": {
+                "tempo": "pass",
+                "forma": "aff"
+              },
+              "sentenceId": "s-k3"
+            },
+            {
+              "coords": {
+                "tempo": "pass",
+                "forma": "neg"
+              },
+              "sentenceId": "s-k4"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-na-kako",
+      "title": "Passado dos adjetivos な: でした / じゃありませんでした",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os adjetivos な fazem o passado **igual aos substantivos** (Tópico 4): しずか**でした** / しずかじゃありません**でした**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-na-kako"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-na-kako2"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    },
+    {
+      "id": "g-doudeshita",
+      "title": "どうでしたか: como foi?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**[coisa] は どうでしたか** pergunta a impressão sobre algo do passado (viagem, prova, festa). Responda com um adjetivo no passado."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Cores: しろい, くろい, あかい, あおい são adjetivos い; antes de substantivo, entram direto: あかい 花."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-doudeshita"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-samui"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ooi",
+      "target": "とうきょうは {人|ひと}が {多|おお}いです。",
+      "translation": "Tóquio tem muita gente.",
+      "transliteration": "Tōkyō wa hito ga ōi desu."
+    },
+    {
+      "id": "s-sukunai",
+      "target": "この まちは {店|みせ}が {少|すく}ないです。",
+      "translation": "Esta cidade tem poucas lojas.",
+      "transliteration": "Kono machi wa mise ga sukunai desu."
+    },
+    {
+      "id": "s-shiroi",
+      "target": "{白|しろ}い シャツを {買|か}いました。",
+      "translation": "Comprei uma camisa branca.",
+      "transliteration": "Shiroi shatsu o kaimashita."
+    },
+    {
+      "id": "s-kuroi",
+      "target": "わたしの {車|くるま}は くろいです。",
+      "translation": "O meu carro é preto.",
+      "transliteration": "Watashi no kuruma wa kuroi desu."
+    },
+    {
+      "id": "s-akai",
+      "target": "あかい {花|はな}が きれいです。",
+      "translation": "As flores vermelhas são bonitas.",
+      "transliteration": "Akai hana ga kirei desu."
+    },
+    {
+      "id": "s-aoi",
+      "target": "{今日|きょう}は {空|そら}が あおいです。",
+      "translation": "Hoje o céu está azul.",
+      "transliteration": "Kyō wa sora ga aoi desu."
+    },
+    {
+      "id": "s-nagai",
+      "target": "この {川|かわ}は {長|なが}いです。",
+      "translation": "Este rio é longo.",
+      "transliteration": "Kono kawa wa nagai desu."
+    },
+    {
+      "id": "s-mijikai",
+      "target": "{日本語|にほんご}の テストは みじかかったです。",
+      "translation": "A prova de japonês foi curta.",
+      "transliteration": "Nihongo no tesuto wa mijikakatta desu."
+    },
+    {
+      "id": "s-atsui",
+      "target": "きのうは あつかったです。",
+      "translation": "Ontem estava quente.",
+      "transliteration": "Kinō wa atsukatta desu."
+    },
+    {
+      "id": "s-samui",
+      "target": "ほっかいどうは とても さむかったです。",
+      "translation": "Hokkaido estava muito frio.",
+      "transliteration": "Hokkaidō wa totemo samukatta desu."
+    },
+    {
+      "id": "s-atatakai",
+      "target": "{今日|きょう}は あたたかいですね。",
+      "translation": "Hoje está agradável, né?",
+      "transliteration": "Kyō wa atatakai desu ne."
+    },
+    {
+      "id": "s-suzushii",
+      "target": "あきは すずしいです。",
+      "translation": "O outono é fresco.",
+      "transliteration": "Aki wa suzushii desu."
+    },
+    {
+      "id": "s-ii-kako",
+      "target": "りょこうは とても よかったです。",
+      "translation": "A viagem foi ótima.",
+      "transliteration": "Ryokō wa totemo yokatta desu."
+    },
+    {
+      "id": "s-doudeshita",
+      "target": "りょこうは どうでしたか。",
+      "translation": "Como foi a viagem?",
+      "transliteration": "Ryokō wa dō deshita ka."
+    },
+    {
+      "id": "s-k1",
+      "target": "テストは むずかしいです。",
+      "translation": "A prova é difícil.",
+      "transliteration": "Tesuto wa muzukashii desu."
+    },
+    {
+      "id": "s-k2",
+      "target": "テストは むずかしくないです。",
+      "translation": "A prova não é difícil.",
+      "transliteration": "Tesuto wa muzukashikunai desu."
+    },
+    {
+      "id": "s-k3",
+      "target": "テストは むずかしかったです。",
+      "translation": "A prova foi difícil.",
+      "transliteration": "Tesuto wa muzukashikatta desu."
+    },
+    {
+      "id": "s-k4",
+      "target": "テストは むずかしくなかったです。",
+      "translation": "A prova não foi difícil.",
+      "transliteration": "Tesuto wa muzukashikunakatta desu."
+    },
+    {
+      "id": "s-na-kako",
+      "target": "きのうの パーティーは にぎやかでした。",
+      "translation": "A festa de ontem foi animada.",
+      "transliteration": "Kinō no pātī wa nigiyaka deshita."
+    },
+    {
+      "id": "s-na-kako2",
+      "target": "ホテルは あまり きれいじゃありませんでした。",
+      "translation": "O hotel não era muito limpo.",
+      "transliteration": "Hoteru wa amari kirei ja arimasen deshita."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-viagem",
+      "title": "Como foi a viagem?",
+      "estimatedMinutes": 4,
+      "context": "O Yamakawa voltou de uma viagem a Hokkaido, e a Ana quer saber como foi.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "hk-1",
+          "speaker": "ana",
+          "target": "{山川|やまかわ}さん、ほっかいどうは どうでしたか。",
+          "translation": "Yamakawa, como foi Hokkaido?",
+          "transliteration": "Yamakawa-san, Hokkaidō wa dō deshita ka."
+        },
+        {
+          "id": "hk-2",
+          "speaker": "yamakawa",
+          "target": "とても よかったです。でも、さむかったです。",
+          "translation": "Foi ótimo. Mas estava frio.",
+          "transliteration": "Totemo yokatta desu. Demo, samukatta desu.",
+          "note": "でも = mas (no começo da frase)."
+        },
+        {
+          "id": "hk-3",
+          "speaker": "ana",
+          "target": "ゆきは {多|おお}かったですか。",
+          "translation": "Tinha muita neve?",
+          "transliteration": "Yuki wa ōkatta desu ka."
+        },
+        {
+          "id": "hk-4",
+          "speaker": "yamakawa",
+          "target": "ええ、まちも {山|やま}も {白|しろ}かったです。",
+          "translation": "Sim, a cidade e as montanhas estavam brancas.",
+          "transliteration": "Ē, machi mo yama mo shirokatta desu."
+        },
+        {
+          "id": "hk-5",
+          "speaker": "ana",
+          "target": "{食|た}べものは おいしかったですか。",
+          "translation": "A comida estava gostosa?",
+          "transliteration": "Tabemono wa oishikatta desu ka."
+        },
+        {
+          "id": "hk-6",
+          "speaker": "yamakawa",
+          "target": "はい。{魚|さかな}が とても おいしかったです。ラーメンも {安|やす}かったです。",
+          "translation": "Sim. O peixe estava muito gostoso. E o lámen era barato.",
+          "transliteration": "Hai. Sakana ga totemo oishikatta desu. Rāmen mo yasukatta desu.",
+          "note": "魚が とても おいしかった: が marca o que foi gostoso (lição 4)."
+        },
+        {
+          "id": "hk-7",
+          "speaker": "ana",
+          "target": "ホテルは きれいでしたか。",
+          "translation": "O hotel era limpo?",
+          "transliteration": "Hoteru wa kirei deshita ka."
+        },
+        {
+          "id": "hk-8",
+          "speaker": "yamakawa",
+          "target": "あまり きれいじゃありませんでした。でも、しずかでした。",
+          "translation": "Não muito. Mas era silencioso.",
+          "transliteration": "Amari kirei ja arimasen deshita. Demo, shizuka deshita."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete no passado: \"Ontem estava quente.\"",
+      "type": "fill_blank",
+      "text": "きのうは あつ[[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "かった"
+          ]
+        }
+      ],
+      "wordBank": [
+        "かった",
+        "いでした",
+        "くない"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é o passado de いいです?",
+      "explanation": "いい → **よかった**.",
+      "type": "multiple_choice",
+      "question": "いいです → passado",
+      "options": [
+        "よかったです",
+        "いかったです",
+        "いいでした"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete no passado: \"A festa foi animada.\"",
+      "type": "fill_blank",
+      "text": "パーティーは にぎやか[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "でした"
+          ]
+        }
+      ],
+      "wordBank": [
+        "でした",
+        "かったです",
+        "です"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"Como foi a viagem?\"",
+      "type": "fill_blank",
+      "text": "りょこうは [[1]]でしたか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "どう"
+          ]
+        }
+      ],
+      "wordBank": [
+        "どう",
+        "{何|なん}",
+        "どこ"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "多い",
+      "options": [
+        "おおい",
+        "たい",
+        "おい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "長い",
+      "options": [
+        "ながい",
+        "ちょうい",
+        "おさい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "しろい (branco)",
+      "options": [
+        "白",
+        "少",
+        "多"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "すずしい",
+      "options": [
+        "fresco (clima)",
+        "quente",
+        "frio"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça o Yamakawa e responda: como foi a viagem?",
+      "type": "listening",
+      "sentenceId": "hk-2",
+      "mode": "choose_text",
+      "question": "ほっかいどうは どうでしたか。",
+      "options": [
+        "よかった",
+        "あつかった",
+        "つまらなかった"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça o Yamakawa e responda.",
+      "type": "listening",
+      "sentenceId": "hk-6",
+      "mode": "choose_text",
+      "question": "{何|なに}が とても おいしかったですか。",
+      "options": [
+        "{魚|さかな}",
+        "ラーメン",
+        "パン"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-k4",
+      "mode": "choose_text",
+      "options": [
+        "テストは むずかしかったです。",
+        "テストは むずかしくなかったです。",
+        "テストは むずかしくないです。"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Comprei uma camisa branca.\"",
+      "type": "ordering",
+      "tokens": [
+        "{白|しろ}い",
+        "シャツ",
+        "を",
+        "{買|か}いました"
+      ],
+      "distractors": [
+        "{白|しろ}"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "きのうは さむかったです。{空|そら}は くもりでした。でも、{今日|きょう}は あたたかいです。{空|そら}が あおいです。",
+      "question": "{今日|きょう}の {天気|てんき}は どうですか。",
+      "options": [
+        "あたたかいです。はれです。",
+        "さむいです。くもりです。",
+        "あついです。{雨|あめ}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

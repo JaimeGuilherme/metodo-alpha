@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t5-l3",
+  "topicId": "basico-t5",
+  "title": "Pedir e repetir: e > i",
+  "summary": "Os verbos que trocam e por i, as frases para quando você não entende e seguir nas direções.",
+  "objectives": [
+    "Conjugar os verbos e > i no presente",
+    "Pedir para repetir e para falar mais devagar",
+    "Diferenciar pedir e preguntar",
+    "Dar e entender direções com seguir"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-pedir",
+      "term": "pedir (e>i)",
+      "meaning": "pedir (algo)",
+      "pos": "verbo",
+      "transliteration": "/peˈdiɾ/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Presente: pido, pides, pide, pedimos, pedís, piden. Pedir é pedir uma coisa; fazer uma pergunta é preguntar."
+    },
+    {
+      "id": "v-repetir",
+      "term": "repetir (e>i)",
+      "meaning": "repetir",
+      "pos": "verbo",
+      "transliteration": "/repeˈtiɾ/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Presente: repito, repites, repite, repetimos, repetís, repiten. O infinitivo continua com e: ¿Puedes repetir?"
+    },
+    {
+      "id": "v-servir",
+      "term": "servir (e>i)",
+      "meaning": "servir",
+      "pos": "verbo",
+      "transliteration": "/seɾˈbiɾ/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Presente: sirvo, sirves, sirve, servimos, servís, sirven."
+    },
+    {
+      "id": "v-seguir",
+      "term": "seguir (e>i; yo sigo)",
+      "meaning": "seguir; continuar",
+      "pos": "verbo",
+      "transliteration": "/seˈɡiɾ/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Presente: sigo, sigues, sigue, seguimos, seguís, siguen. Na 1ª pessoa o u some: sigo (✗ siguo)."
+    },
+    {
+      "id": "v-vestirse",
+      "term": "vestirse (e>i)",
+      "meaning": "vestir-se",
+      "pos": "verbo",
+      "transliteration": "/besˈtiɾse/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "Presente: me visto, te vistes, se viste, nos vestimos, os vestís, se visten."
+    },
+    {
+      "id": "v-preguntar",
+      "term": "preguntar",
+      "meaning": "perguntar",
+      "pos": "verbo",
+      "transliteration": "/pɾeɡunˈtaɾ/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Regular: pregunto, preguntas, pregunta… Sem o r do português: pre-gun-tar."
+    },
+    {
+      "id": "v-pregunta",
+      "term": "la pregunta",
+      "meaning": "a pergunta",
+      "pos": "subst. f.",
+      "transliteration": "/la pɾeˈɡunta/",
+      "exampleSentenceIds": [
+        "s10"
+      ]
+    },
+    {
+      "id": "v-respuesta",
+      "term": "la respuesta",
+      "meaning": "a resposta",
+      "pos": "subst. f.",
+      "transliteration": "/la resˈpwesta/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Com ue: res-**pues**-ta."
+    },
+    {
+      "id": "v-responder",
+      "term": "responder",
+      "meaning": "responder",
+      "pos": "verbo",
+      "transliteration": "/responˈdeɾ/",
+      "exampleSentenceIds": [
+        "s12"
+      ],
+      "note": "Regular: respondo, respondes…"
+    },
+    {
+      "id": "v-otra-vez",
+      "term": "otra vez",
+      "meaning": "outra vez; de novo",
+      "pos": "expressão",
+      "transliteration": "/ˈotɾa ˈbeθ/",
+      "exampleSentenceIds": [
+        "s13"
+      ],
+      "note": "Vez com z: /beθ/ na Espanha."
+    },
+    {
+      "id": "v-despacio",
+      "term": "despacio",
+      "meaning": "devagar",
+      "pos": "adv.",
+      "transliteration": "/desˈpaθjo/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "¿Puedes hablar más despacio? = Você pode falar mais devagar?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Os verbos e > i",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Um terceiro grupo, só de verbos em **-ir**, troca o **e** do radical por **i**, nas mesmas quatro pessoas: yo, tú, él e ellos."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "pedir",
+            "seguir"
+          ],
+          "rows": [
+            [
+              "yo",
+              "pido",
+              "sigo"
+            ],
+            [
+              "tú",
+              "pides",
+              "sigues"
+            ],
+            [
+              "él, ella, usted",
+              "pide",
+              "sigue"
+            ],
+            [
+              "nosotros, nosotras",
+              "pedimos",
+              "seguimos"
+            ],
+            [
+              "vosotros, vosotras",
+              "pedís",
+              "seguís"
+            ],
+            [
+              "ellos, ellas, ustedes",
+              "piden",
+              "siguen"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Seguem o modelo **repetir** (repito), **servir** (sirvo) e **vestirse** (me visto). **Seguir** tem um detalhe de escrita: na 1ª pessoa é **sigo**, sem o u, porque o som /ɡ/ já está garantido antes do o."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Pedo la cena. → ✓ Pido la cena.\n\n✗ Nosotros pidimos la cena. → ✓ Nosotros pedimos la cena.\n\n✗ Seguo recto. → ✓ Sigo recto."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: aqui não há ditongo, só a troca de vogal: **pi**-do, re-**pi**-to. Atenção à tônica: **pi**-den, mas pe-**dís**, com acento gráfico."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e3",
+        "e4",
+        "e13"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Quando você não entende",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As frases que salvam qualquer conversa:\n\n- **No entiendo.**\n- **¿Puedes repetir, por favor?** (com usted: **¿Puede repetir?**)\n- **¿Puedes hablar más despacio?**\n- **Otra vez, por favor.**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "text",
+          "md": "E não confunda: **pedir** é pedir uma coisa (Pido la cena), **preguntar** é fazer uma pergunta (Pregunto la dirección). A pergunta é **la pregunta**; a resposta é **la respuesta**, e responder é **responder**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Pregunto la cena. → ✓ Pido la cena.\n\n✗ ¿Puedes repitir? → ✓ ¿Puedes repetir?"
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Seguir nas direções",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para continuar um caminho, use **seguir**: **Sigues la calle y giras a la derecha.** **Sigo recto hasta la plaza.** Junte com o que você viu no T3: girar, cruzar, a la derecha, a la izquierda."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        }
+      ],
+      "estimatedMinutes": 3,
+      "practice": [
+        "e2",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Los viernes pedimos la cena.",
+      "translation": "Às sextas pedimos o jantar."
+    },
+    {
+      "id": "s2",
+      "target": "¿Puedes repetir, por favor?",
+      "translation": "Você pode repetir, por favor?"
+    },
+    {
+      "id": "s3",
+      "target": "¿Puedes hablar más despacio?",
+      "translation": "Você pode falar mais devagar?"
+    },
+    {
+      "id": "s4",
+      "target": "Repito la pregunta.",
+      "translation": "Repito a pergunta."
+    },
+    {
+      "id": "s5",
+      "target": "Mateo sirve la cena en el bar.",
+      "translation": "O Mateo serve o jantar no bar."
+    },
+    {
+      "id": "s6",
+      "target": "Sigues la calle y giras a la derecha.",
+      "translation": "Você segue a rua e vira à direita."
+    },
+    {
+      "id": "s7",
+      "target": "Sigo recto hasta la plaza.",
+      "translation": "Sigo reto até a praça."
+    },
+    {
+      "id": "s8",
+      "target": "Me visto en cinco minutos.",
+      "translation": "Eu me visto em cinco minutos."
+    },
+    {
+      "id": "s9",
+      "target": "Pregunto la dirección en la farmacia.",
+      "translation": "Pergunto o endereço na farmácia."
+    },
+    {
+      "id": "s10",
+      "target": "No entiendo la pregunta.",
+      "translation": "Não entendo a pergunta."
+    },
+    {
+      "id": "s11",
+      "target": "¿Cuál es la respuesta?",
+      "translation": "Qual é a resposta?"
+    },
+    {
+      "id": "s12",
+      "target": "Lucía responde en inglés.",
+      "translation": "A Lucía responde em inglês."
+    },
+    {
+      "id": "s13",
+      "target": "Otra vez, por favor.",
+      "translation": "Outra vez, por favor."
+    },
+    {
+      "id": "s14",
+      "target": "Seguimos recto y cruzamos la plaza.",
+      "translation": "Seguimos reto e atravessamos a praça."
+    },
+    {
+      "id": "s15",
+      "target": "¿Qué pides en el bar?",
+      "translation": "O que você pede no bar?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Mais devagar, por favor",
+      "context": "Quarta à tarde. O Thiago quer ir ao museu e pergunta o caminho ao Mateo, na porta do bar.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        },
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Mateo, ¿dónde está el museo?",
+          "translation": "Mateo, onde fica o museu?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-2",
+          "target": "Sigues la calle, giras a la derecha y cruzas la plaza.",
+          "translation": "Você segue a rua, vira à direita e atravessa a praça.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-3",
+          "target": "Perdona, no entiendo. ¿Puedes repetir, por favor?",
+          "translation": "Desculpa, não entendo. Você pode repetir, por favor?",
+          "note": "O Thiago quase disse ✗ ¿Puedes repitir? O infinitivo é repetir; só repito, repites, repite e repiten mudam.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí. Sigues la calle y giras a la derecha.",
+          "translation": "Claro. Você segue a rua e vira à direita.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-5",
+          "target": "¿Puedes hablar más despacio?",
+          "translation": "Você pode falar mais devagar?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-6",
+          "target": "Sigues recto. Después, a la derecha.",
+          "translation": "Você segue reto. Depois, à direita.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-7",
+          "target": "Después cruzas la plaza. El museo está a la izquierda.",
+          "translation": "Depois você atravessa a praça. O museu fica à esquerda.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-8",
+          "target": "¡Muchas gracias, Mateo!",
+          "translation": "Muito obrigado, Mateo!",
+          "speaker": "thiago"
+        }
+      ],
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d2",
+      "title": "Perguntas para a Lucía",
+      "context": "Quarta, sete da manhã. A Lucía chega do plantão da noite no hospital, e o Thiago, que acordou cedo, quer saber como é o trabalho dela.",
+      "speakers": [
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Lucía, tengo una pregunta.",
+          "translation": "Lucía, tenho uma pergunta.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-2",
+          "target": "Sí. ¿Cuál es la pregunta?",
+          "translation": "Pode falar. Qual é a pergunta?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-3",
+          "target": "En el hospital, ¿sirves la cena?",
+          "translation": "No hospital, você serve o jantar?",
+          "note": "O Thiago quase disse ✗ ¿Serves la cena? Servir muda para sirves.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-4",
+          "target": "No, no sirvo la cena. Soy enfermera.",
+          "translation": "Não, eu não sirvo o jantar. Sou enfermeira.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¿Y qué pedís vosotros por la noche?",
+          "translation": "E o que vocês pedem à noite?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-6",
+          "target": "A veces pedimos la cena en el bar de Mateo.",
+          "translation": "Às vezes pedimos o jantar no bar do Mateo.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-7",
+          "target": "Otra pregunta: ¿te vistes en el hospital?",
+          "translation": "Outra pergunta: você se troca no hospital?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d2-8",
+          "target": "Sí, me visto en el hospital. ¡Y ahora, a la cama!",
+          "translation": "Sim, me troco no hospital. E agora, cama!",
+          "speaker": "lucia"
+        }
+      ],
+      "estimatedMinutes": 3
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo pedir (nosotros).",
+      "text": "Los viernes [[a]] la cena.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "pedimos"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo seguir (tú).",
+      "text": "[[a]] la calle y giras a la derecha.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Sigues"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o verbo vestirse (yo).",
+      "text": "Me [[a]] en cinco minutos.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "visto"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Em qual forma o e NÃO vira i?",
+      "question": "pedir",
+      "options": [
+        "pedimos",
+        "pides",
+        "piden"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Nosotros e vosotros ficam com o e do infinitivo: pedimos, pedís.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Peço o jantar às nove.\"",
+      "question": "Peço o jantar às nove.",
+      "options": [
+        "Pido la cena a las nueve.",
+        "Pedo la cena a las nueve.",
+        "Pregunto la cena a las nueve."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Pedir muda para pido. Preguntar é só para perguntas.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Você não entendeu o que o Mateo disse. O que você fala?",
+      "question": "No entiendo.",
+      "options": [
+        "¿Puedes repetir, por favor?",
+        "¿Puedes pedir, por favor?",
+        "¿Puedes servir, por favor?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Você pode falar mais devagar?\"",
+      "text": "¿Puedes hablar más [[a]]?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "despacio"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual palavra forma par com la pregunta?",
+      "question": "la pregunta",
+      "options": [
+        "la respuesta",
+        "la cuenta",
+        "la repetición"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s6",
+      "mode": "choose_text",
+      "options": [
+        "Sigues la calle y giras a la derecha.",
+        "Sigues la calle y giras a la izquierda.",
+        "Sigo la calle y giro a la derecha."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s3",
+      "mode": "choose_translation",
+      "options": [
+        "Você pode falar mais devagar?",
+        "Você pode falar mais alto?",
+        "Você pode repetir mais uma vez?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s9",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a pergunta.",
+      "sentenceId": "s2",
+      "mode": "dictation",
+      "accept": [
+        "¿Puedes repetir, por favor?"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa? \"Mateo ___ la cena en el bar.\"",
+      "question": "Mateo ___ la cena en el bar.",
+      "options": [
+        "sirve",
+        "serve",
+        "servie"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Servir é e > i: sirve.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6",
+        "d2-7",
+        "d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,673 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l4",
+  "topicId": "basico-t7",
+  "title": "〜ています: ações em andamento e estados",
+  "summary": "O que alguém está fazendo agora (テレビを 見ています) e os estados que duram (住んでいます, 知っています, けっこんしています).",
+  "objectives": [
+    "Dizer o que está acontecendo agora com 〜ています",
+    "Falar de estados e situações (住んでいます, 知っています, けっこんしています)",
+    "Usar a negativa irregular 知りません"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-sumimasu",
+      "term": "すみます",
+      "meaning": "morar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "sumimasu",
+      "exampleSentenceIds": [
+        "s-sumu"
+      ],
+      "note": "Forma de dicionário: すむ. Quase sempre como すんでいます (moro). O lugar leva に."
+    },
+    {
+      "id": "v-shirimasu",
+      "term": "しります",
+      "meaning": "conhecer; ficar sabendo",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "shirimasu",
+      "exampleSentenceIds": [
+        "s-shitteimasu"
+      ],
+      "note": "Forma de dicionário: しる. \"Sei\" = しっています; \"não sei\" = しりません."
+    },
+    {
+      "id": "v-kekkonshimasu",
+      "term": "けっこんします",
+      "meaning": "casar-se",
+      "pos": "verbo (grupo 3)",
+      "transliteration": "kekkon shimasu",
+      "exampleSentenceIds": [
+        "s-kekkon"
+      ]
+    },
+    {
+      "id": "v-furimasu",
+      "term": "ふります",
+      "meaning": "cair (chuva, neve)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "furimasu",
+      "exampleSentenceIds": [
+        "s-furu"
+      ],
+      "note": "Forma de dicionário: ふる. あめが ふります = chover."
+    },
+    {
+      "id": "v-arukimasu",
+      "term": "あるきます",
+      "meaning": "andar; caminhar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "arukimasu",
+      "exampleSentenceIds": [
+        "s-aruku"
+      ],
+      "note": "Forma de dicionário: あるく. て: あるいて."
+    },
+    {
+      "id": "v-hashirimasu",
+      "term": "はしります",
+      "meaning": "correr",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "hashirimasu",
+      "exampleSentenceIds": [
+        "s-hashiru"
+      ],
+      "note": "Forma de dicionário: はしる. Grupo 1, apesar do り: はしって."
+    },
+    {
+      "id": "v-kakemasu",
+      "term": "かけます",
+      "meaning": "telefonar; pôr (óculos)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "kakemasu",
+      "exampleSentenceIds": [
+        "s-kakeru"
+      ],
+      "note": "Forma de dicionário: かける. でんわを かけます / めがねを かけます."
+    },
+    {
+      "id": "v-shachou",
+      "term": "{社長|しゃちょう}",
+      "meaning": "presidente (de empresa)",
+      "pos": "substantivo",
+      "transliteration": "shachō",
+      "exampleSentenceIds": [
+        "s-shachou"
+      ]
+    },
+    {
+      "id": "v-otto",
+      "term": "おっと",
+      "meaning": "(meu) marido",
+      "pos": "substantivo",
+      "transliteration": "otto",
+      "exampleSentenceIds": [
+        "s-otto"
+      ],
+      "note": "De outra pessoa: ごしゅじん."
+    },
+    {
+      "id": "v-tsuma",
+      "term": "つま",
+      "meaning": "(minha) esposa",
+      "pos": "substantivo",
+      "transliteration": "tsuma",
+      "exampleSentenceIds": [
+        "s-otto"
+      ],
+      "note": "De outra pessoa: おくさん."
+    },
+    {
+      "id": "v-moshimoshi",
+      "term": "もしもし",
+      "meaning": "alô (ao telefone)",
+      "pos": "expressão",
+      "transliteration": "moshimoshi",
+      "exampleSentenceIds": [
+        "s-moshimoshi"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-teiru-ima",
+      "title": "〜ています (1): a ação em andamento",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Forma て + います** = ação **acontecendo agora** (como o gerúndio \"estou fazendo\"): テレビを 見ています = estou assistindo TV."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pergunta clássica: **何を していますか** (o que você está fazendo?)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ima"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nani"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-furu"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-teiru-joutai",
+      "title": "〜ています (2): estados e hábitos",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Com alguns verbos, 〜ています descreve um **estado que continua**, não uma ação em andamento:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Frase",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "{大|おお}さかに すんでいます",
+              "moro em Osaka"
+            ],
+            [
+              "けっこんしています",
+              "sou casado(a)"
+            ],
+            [
+              "しっています",
+              "sei; conheço"
+            ],
+            [
+              "めがねを かけています",
+              "uso óculos"
+            ],
+            [
+              "ぎんこうで はたらいています",
+              "trabalho num banco"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "けっこんします sozinho é \"vou me casar\". \"Sou casado\" é **けっこんしています**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sumu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kekkon"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hataraku"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-shiru",
+      "title": "しっています × しりません",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Forma"
+          ],
+          "rows": [
+            [
+              "Sei / conheço",
+              "しっています"
+            ],
+            [
+              "Não sei / não conheço",
+              "**しりません** (e não しっていません)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "A negativa é irregular: **しりません**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shitteimasu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shirimasen"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ima",
+      "target": "{今|いま}、テレビを {見|み}ています。",
+      "translation": "Agora estou assistindo TV.",
+      "transliteration": "Ima, terebi o mite imasu."
+    },
+    {
+      "id": "s-nani",
+      "target": "{何|なに}を していますか。",
+      "translation": "O que você está fazendo?",
+      "transliteration": "Nani o shite imasu ka."
+    },
+    {
+      "id": "s-furu",
+      "target": "{外|そと}は {雨|あめ}が ふっています。",
+      "translation": "Lá fora está chovendo.",
+      "transliteration": "Soto wa ame ga futte imasu."
+    },
+    {
+      "id": "s-aruku",
+      "target": "こうえんを あるいています。",
+      "translation": "Estou caminhando pelo parque.",
+      "transliteration": "Kōen o aruite imasu."
+    },
+    {
+      "id": "s-hashiru",
+      "target": "{子|こ}どもが はしっています。",
+      "translation": "As crianças estão correndo.",
+      "transliteration": "Kodomo ga hashitte imasu."
+    },
+    {
+      "id": "s-kakeru",
+      "target": "{山田|やまだ}{先生|せんせい}は めがねを かけています。",
+      "translation": "O Prof. Yamada usa óculos.",
+      "transliteration": "Yamada-sensei wa megane o kakete imasu."
+    },
+    {
+      "id": "s-sumu",
+      "target": "わたしは {大|おお}さかに すんでいます。",
+      "translation": "Eu moro em Osaka.",
+      "transliteration": "Watashi wa Ōsaka ni sunde imasu."
+    },
+    {
+      "id": "s-kekkon",
+      "target": "{山田|やまだ}{先生|せんせい}は けっこんしています。",
+      "translation": "O Prof. Yamada é casado.",
+      "transliteration": "Yamada-sensei wa kekkon shite imasu."
+    },
+    {
+      "id": "s-shitteimasu",
+      "target": "{山川|やまかわ}さんの {電話|でんわ}ばんごうを しっていますか。",
+      "translation": "Você sabe o telefone do Yamakawa?",
+      "transliteration": "Yamakawa-san no denwa bangō o shitte imasu ka."
+    },
+    {
+      "id": "s-shirimasen",
+      "target": "すみません、しりません。",
+      "translation": "Desculpe, não sei.",
+      "transliteration": "Sumimasen, shirimasen."
+    },
+    {
+      "id": "s-hataraku",
+      "target": "{父|ちち}は ぎんこうで はたらいています。",
+      "translation": "Meu pai trabalha num banco.",
+      "transliteration": "Chichi wa ginkō de hataraite imasu."
+    },
+    {
+      "id": "s-shachou",
+      "target": "あの {人|ひと}は この {会社|かいしゃ}の {社長|しゃちょう}です。",
+      "translation": "Aquela pessoa é o presidente desta empresa.",
+      "transliteration": "Ano hito wa kono kaisha no shachō desu."
+    },
+    {
+      "id": "s-otto",
+      "target": "おっとは エンジニアで、つまは {先生|せんせい}です。",
+      "translation": "O marido é engenheiro, e a esposa é professora.",
+      "transliteration": "Otto wa enjinia de, tsuma wa sensei desu.",
+      "note": "で liga dois substantivos (lição 7)."
+    },
+    {
+      "id": "s-moshimoshi",
+      "target": "もしもし、{山田|やまだ}です。",
+      "translation": "Alô, aqui é o Yamada.",
+      "transliteration": "Moshimoshi, Yamada desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-telefone",
+      "title": "Ao telefone",
+      "estimatedMinutes": 4,
+      "context": "Numa noite de chuva, o Pedro liga para a Ana da estação.",
+      "speakers": [
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tl-1",
+          "speaker": "pedro",
+          "target": "もしもし、アナさん？ {今|いま}、{何|なに}を していますか。",
+          "translation": "Alô, Ana? O que você está fazendo agora?",
+          "transliteration": "Moshimoshi, Ana-san? Ima, nani o shite imasu ka."
+        },
+        {
+          "id": "tl-2",
+          "speaker": "ana",
+          "target": "{今|いま}、ばんごはんを {食|た}べています。",
+          "translation": "Estou jantando.",
+          "transliteration": "Ima, bangohan o tabete imasu."
+        },
+        {
+          "id": "tl-3",
+          "speaker": "pedro",
+          "target": "あ、すみません。{外|そと}は {雨|あめ}が ふっていますね。",
+          "translation": "Ah, desculpe. Está chovendo lá fora, né?",
+          "transliteration": "A, sumimasen. Soto wa ame ga futte imasu ne."
+        },
+        {
+          "id": "tl-4",
+          "speaker": "ana",
+          "target": "ええ。ペドロさんは {今|いま} どこですか。",
+          "translation": "Sim. Onde você está agora?",
+          "transliteration": "Ē. Pedoro-san wa ima doko desu ka."
+        },
+        {
+          "id": "tl-5",
+          "speaker": "pedro",
+          "target": "{駅|えき}に います。かさを もっていません…。",
+          "translation": "Estou na estação. Não estou com guarda-chuva…",
+          "transliteration": "Eki ni imasu. Kasa o motte imasen…",
+          "note": "もっていません = não estou com (estado). もちます + ています."
+        },
+        {
+          "id": "tl-6",
+          "speaker": "ana",
+          "target": "{駅|えき}の {前|まえ}の コンビニに かさが ありますよ。",
+          "translation": "Tem guarda-chuva na loja de conveniência em frente à estação.",
+          "transliteration": "Eki no mae no konbini ni kasa ga arimasu yo."
+        },
+        {
+          "id": "tl-7",
+          "speaker": "pedro",
+          "target": "そうですね。あ、{山川|やまかわ}さんの {電話|でんわ}ばんごうを しっていますか。",
+          "translation": "É mesmo. Ah, você sabe o telefone do Yamakawa?",
+          "transliteration": "Sō desu ne. A, Yamakawa-san no denwa bangō o shitte imasu ka."
+        },
+        {
+          "id": "tl-8",
+          "speaker": "ana",
+          "target": "すみません、しりません。",
+          "translation": "Desculpe, não sei.",
+          "transliteration": "Sumimasen, shirimasen."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Estou assistindo TV agora.\"",
+      "type": "fill_blank",
+      "text": "{今|いま}、テレビを [[1]]います。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{見|み}て",
+            "みて",
+            "見て"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{見|み}て",
+        "{見|み}ます",
+        "{見|み}る"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Está chovendo.\"",
+      "explanation": "ふります (grupo 1, り) → ふ**って**.",
+      "type": "fill_blank",
+      "text": "{雨|あめ}が [[1]]います。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ふって"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ふって",
+        "ふりて",
+        "ふんで"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Como se diz \"Sou casado\"?",
+      "explanation": "Estado que continua: **しています**.",
+      "type": "multiple_choice",
+      "question": "Sou casado.",
+      "options": [
+        "けっこんしています。",
+        "けっこんします。",
+        "けっこんしました。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Moro em Osaka.\"",
+      "type": "fill_blank",
+      "text": "{大|おお}さかに [[1]]います。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "すんで"
+          ]
+        }
+      ],
+      "wordBank": [
+        "すんで",
+        "すって",
+        "すみて"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta se você sabe o telefone do Pedro. Você não sabe. O que diz?",
+      "explanation": "A negativa de しっています é **しりません**.",
+      "type": "multiple_choice",
+      "question": "ペドロさんの ばんごうを しっていますか。",
+      "options": [
+        "いいえ、しりません。",
+        "いいえ、しっていません。",
+        "いいえ、しりませんでした。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "{社長|しゃちょう}",
+      "options": [
+        "presidente de empresa",
+        "professor",
+        "funcionário"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "社長",
+      "options": [
+        "しゃちょう",
+        "しゃなが",
+        "やしろちょう"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "はしります",
+      "options": [
+        "correr",
+        "andar",
+        "cair (chuva)"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "tl-2",
+      "mode": "choose_text",
+      "question": "アナさんは {今|いま} {何|なに}を していますか。",
+      "options": [
+        "ばんごはんを {食|た}べて",
+        "テレビを {見|み}て",
+        "べんきょうして"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro e responda.",
+      "type": "listening",
+      "sentenceId": "tl-5",
+      "mode": "choose_text",
+      "question": "ペドロさんは {今|いま} どこに いますか。",
+      "options": [
+        "{駅|えき}",
+        "コンビニ",
+        "うち"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kakeru",
+      "mode": "choose_text",
+      "options": [
+        "{山田|やまだ}{先生|せんせい}は めがねを かけています。",
+        "{山田|やまだ}{先生|せんせい}は めがねを かいています。",
+        "{山田|やまだ}{先生|せんせい}は めがねを {買|か}っています。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"O que você está fazendo?\"",
+      "type": "ordering",
+      "tokens": [
+        "{何|なに}を",
+        "して",
+        "いますか"
+      ],
+      "distractors": [
+        "します"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{山田|やまだ}{先生|せんせい}は {大|おお}さかに すんでいます。けっこんしています。おくさんと ゆいちゃんと いっしょに すんでいます。",
+      "question": "{山田|やまだ}{先生|せんせい}は だれと すんでいますか。",
+      "options": [
+        "おくさんと ゆいちゃんです。",
+        "{一人|ひとり}です。",
+        "アナさんだけです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

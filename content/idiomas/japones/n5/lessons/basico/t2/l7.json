@@ -1,0 +1,618 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l7",
+  "topicId": "basico-t2",
+  "title": "Katakana: sons sonoros D e B (ダ〜ボ)",
+  "summary": "Dakuten nas fileiras タ e ハ, e como o \"v\" estrangeiro costuma virar B.",
+  "objectives": [
+    "Ler e escrever ダデド e バビブベボ (e reconhecer ヂ, ヅ)",
+    "Entender por que *television* vira テレビ",
+    "Ler palavras como バス, ドア e ベッド"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "k-da",
+      "char": "ダ",
+      "script": "katakana",
+      "romaji": "da",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "カレンダー",
+          "meaning": "calendário",
+          "vocabId": "v-karendaa"
+        }
+      ]
+    },
+    {
+      "id": "k-dji",
+      "char": "ヂ",
+      "script": "katakana",
+      "romaji": "ji",
+      "strokeCount": 5,
+      "examples": [],
+      "mnemonic": "Quase não existe em katakana: use ジ."
+    },
+    {
+      "id": "k-dzu",
+      "char": "ヅ",
+      "script": "katakana",
+      "romaji": "zu",
+      "strokeCount": 5,
+      "examples": [],
+      "mnemonic": "Quase não existe em katakana: use ズ."
+    },
+    {
+      "id": "k-de",
+      "char": "デ",
+      "script": "katakana",
+      "romaji": "de",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "デザイン",
+          "meaning": "design"
+        }
+      ]
+    },
+    {
+      "id": "k-do",
+      "char": "ド",
+      "script": "katakana",
+      "romaji": "do",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ドア",
+          "meaning": "porta",
+          "vocabId": "v-doa"
+        },
+        {
+          "word": "ドラマ",
+          "meaning": "novela; série",
+          "vocabId": "v-dorama"
+        }
+      ]
+    },
+    {
+      "id": "k-ba",
+      "char": "バ",
+      "script": "katakana",
+      "romaji": "ba",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "バス",
+          "meaning": "ônibus",
+          "vocabId": "v-basu"
+        },
+        {
+          "word": "バター",
+          "meaning": "manteiga",
+          "vocabId": "v-bataa"
+        }
+      ]
+    },
+    {
+      "id": "k-bi",
+      "char": "ビ",
+      "script": "katakana",
+      "romaji": "bi",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "テレビ",
+          "meaning": "televisão",
+          "vocabId": "v-terebi"
+        },
+        {
+          "word": "ビル",
+          "meaning": "prédio",
+          "vocabId": "v-biru"
+        }
+      ]
+    },
+    {
+      "id": "k-bu",
+      "char": "ブ",
+      "script": "katakana",
+      "romaji": "bu",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "ブラジル",
+          "meaning": "Brasil"
+        }
+      ]
+    },
+    {
+      "id": "k-be",
+      "char": "ベ",
+      "script": "katakana",
+      "romaji": "be",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "ベッド",
+          "meaning": "cama",
+          "vocabId": "v-beddo"
+        }
+      ],
+      "mnemonic": "Igual ao hiragana べ."
+    },
+    {
+      "id": "k-bo",
+      "char": "ボ",
+      "script": "katakana",
+      "romaji": "bo",
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "ボタン",
+          "meaning": "botão",
+          "vocabId": "v-botan"
+        },
+        {
+          "word": "ズボン",
+          "meaning": "calça",
+          "vocabId": "v-zubon"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-terebi",
+      "term": "テレビ",
+      "meaning": "televisão",
+      "pos": "substantivo",
+      "transliteration": "terebi",
+      "exampleSentenceIds": [
+        "s-terebi"
+      ],
+      "note": "Abreviação de テレビジョン (*television*)."
+    },
+    {
+      "id": "v-basu",
+      "term": "バス",
+      "meaning": "ônibus",
+      "pos": "substantivo",
+      "transliteration": "basu",
+      "exampleSentenceIds": [
+        "s-basu"
+      ],
+      "note": "Atenção: \"banho/banheira\" também é バス (do inglês *bath*), mas o contexto deixa claro."
+    },
+    {
+      "id": "v-beddo",
+      "term": "ベッド",
+      "meaning": "cama",
+      "pos": "substantivo",
+      "transliteration": "beddo",
+      "exampleSentenceIds": [
+        "s-beddo"
+      ]
+    },
+    {
+      "id": "v-doa",
+      "term": "ドア",
+      "meaning": "porta",
+      "pos": "substantivo",
+      "transliteration": "doa",
+      "exampleSentenceIds": [
+        "s-doa"
+      ]
+    },
+    {
+      "id": "v-bataa",
+      "term": "バター",
+      "meaning": "manteiga",
+      "pos": "substantivo",
+      "transliteration": "batā",
+      "exampleSentenceIds": [
+        "s-bataa"
+      ]
+    },
+    {
+      "id": "v-biru",
+      "term": "ビル",
+      "meaning": "prédio (comercial)",
+      "pos": "substantivo",
+      "transliteration": "biru",
+      "exampleSentenceIds": [
+        "s-biru"
+      ],
+      "note": "Falso amigo: ビル vem de *building*. Cerveja é ビール (com ー)."
+    },
+    {
+      "id": "v-botan",
+      "term": "ボタン",
+      "meaning": "botão",
+      "pos": "substantivo",
+      "transliteration": "botan",
+      "exampleSentenceIds": [
+        "s-botan"
+      ],
+      "note": "Veio do **português** \"botão\", no século XVI."
+    },
+    {
+      "id": "v-zubon",
+      "term": "ズボン",
+      "meaning": "calça",
+      "pos": "substantivo",
+      "transliteration": "zubon",
+      "exampleSentenceIds": [
+        "s-zubon"
+      ]
+    },
+    {
+      "id": "v-karendaa",
+      "term": "カレンダー",
+      "meaning": "calendário",
+      "pos": "substantivo",
+      "transliteration": "karendā",
+      "exampleSentenceIds": [
+        "s-karendaa"
+      ]
+    },
+    {
+      "id": "v-dorama",
+      "term": "ドラマ",
+      "meaning": "novela; série de TV",
+      "pos": "substantivo",
+      "transliteration": "dorama",
+      "exampleSentenceIds": [
+        "s-dorama"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-dakuten-katakana-db",
+      "title": "Dakuten no katakana: D e B",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "T → D",
+              "ダ",
+              "ヂ",
+              "ヅ",
+              "デ",
+              "ド"
+            ],
+            [
+              "H → B",
+              "バ",
+              "ビ",
+              "ブ",
+              "ベ",
+              "ボ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**ヂ e ヅ** praticamente não aparecem no katakana. Para os sons \"ji\" e \"zu\", use **ジ e ズ**."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O japonês tradicional não tem o som **v**: ele costuma virar **バ行**. *Television* → テレビ, *violin* → バイオリン. (Existe uma grafia com ヴ, que você vê na lição 9.)"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Vogal longa muda a palavra: **ビル** (prédio) × **ビール** (cerveja)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-biru"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-biiru"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e11"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-terebi",
+      "target": "テレビ",
+      "translation": "televisão",
+      "transliteration": "terebi"
+    },
+    {
+      "id": "s-basu",
+      "target": "バス",
+      "translation": "ônibus",
+      "transliteration": "basu"
+    },
+    {
+      "id": "s-beddo",
+      "target": "ベッド",
+      "translation": "cama",
+      "transliteration": "beddo"
+    },
+    {
+      "id": "s-doa",
+      "target": "ドア",
+      "translation": "porta",
+      "transliteration": "doa"
+    },
+    {
+      "id": "s-bataa",
+      "target": "バター",
+      "translation": "manteiga",
+      "transliteration": "batā"
+    },
+    {
+      "id": "s-biru",
+      "target": "ビル",
+      "translation": "prédio (comercial)",
+      "transliteration": "biru"
+    },
+    {
+      "id": "s-botan",
+      "target": "ボタン",
+      "translation": "botão",
+      "transliteration": "botan"
+    },
+    {
+      "id": "s-zubon",
+      "target": "ズボン",
+      "translation": "calça",
+      "transliteration": "zubon"
+    },
+    {
+      "id": "s-karendaa",
+      "target": "カレンダー",
+      "translation": "calendário",
+      "transliteration": "karendā"
+    },
+    {
+      "id": "s-dorama",
+      "target": "ドラマ",
+      "translation": "novela; série de TV",
+      "transliteration": "dorama"
+    },
+    {
+      "id": "s-biiru",
+      "target": "ビール",
+      "translation": "cerveja",
+      "transliteration": "bīru"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "type": "multiple_choice",
+      "question": "ド",
+      "options": [
+        "do",
+        "to",
+        "ho"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "type": "multiple_choice",
+      "question": "ブ",
+      "options": [
+        "bu",
+        "fu",
+        "pu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"be\"?",
+      "type": "multiple_choice",
+      "question": "be",
+      "options": [
+        "ベ",
+        "ヘ",
+        "ビ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"da\"?",
+      "type": "multiple_choice",
+      "question": "da",
+      "options": [
+        "ダ",
+        "タ",
+        "ザ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "type": "multiple_choice",
+      "question": "ボ",
+      "options": [
+        "ぼ",
+        "ほ",
+        "ぽ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-terebi",
+      "mode": "choose_text",
+      "options": [
+        "デレビ",
+        "テレビ",
+        "ドラマ"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-basu",
+      "mode": "choose_text",
+      "options": [
+        "ベス",
+        "ボス",
+        "バス"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-doa",
+      "mode": "choose_translation",
+      "options": [
+        "porta",
+        "cama",
+        "prédio"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-bataa",
+      "mode": "dictation",
+      "accept": [
+        "バター"
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-zubon",
+      "mode": "dictation",
+      "accept": [
+        "ズボン"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "explanation": "Falso amigo: ビル = **prédio** (*building*). Cerveja é ビール; a conta é おかいけい.",
+      "type": "multiple_choice",
+      "question": "ビル",
+      "options": [
+        "prédio",
+        "conta (a pagar)",
+        "cerveja"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"karendā\" (calendário).",
+      "type": "ordering",
+      "tokens": [
+        "カ",
+        "レ",
+        "ン",
+        "ダ",
+        "ー"
+      ],
+      "distractors": [
+        "タ",
+        "ソ"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Complete \"beddo\" (cama).",
+      "type": "fill_blank",
+      "text": "ベ[[1]]ド",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ッ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ッ",
+        "ツ",
+        "ン"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t9-l1",
+  "topicId": "basico-t9",
+  "title": "Razões e contraste: 〜から, どうして e 〜が/〜けど",
+  "summary": "Explicar o porquê com 〜から, perguntar com どうして/なぜ e fazer contraste (\"mas\") com 〜が e 〜けど.",
+  "objectives": [
+    "Dar a razão com [razão]から、[resultado]",
+    "Perguntar e responder どうして〜か → 〜からです",
+    "Ligar duas ideias opostas com 〜が (formal) e 〜けど (mais falado)"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-doushite",
+      "term": "どうして",
+      "meaning": "por quê?",
+      "pos": "interrogativo",
+      "transliteration": "dōshite",
+      "exampleSentenceIds": [
+        "s-doushite"
+      ]
+    },
+    {
+      "id": "v-naze",
+      "term": "なぜ",
+      "meaning": "por quê? (mais formal/escrito)",
+      "pos": "interrogativo",
+      "transliteration": "naze",
+      "exampleSentenceIds": [
+        "s-naze"
+      ]
+    },
+    {
+      "id": "v-dakara",
+      "term": "だから",
+      "meaning": "por isso; então",
+      "pos": "conjunção",
+      "transliteration": "dakara",
+      "exampleSentenceIds": [
+        "s-dakara"
+      ],
+      "note": "Mais educado: ですから."
+    },
+    {
+      "id": "v-kedo",
+      "term": "けど",
+      "meaning": "mas; porém (falado)",
+      "pos": "partícula",
+      "transliteration": "kedo",
+      "exampleSentenceIds": [
+        "s-kedo"
+      ],
+      "note": "Liga duas frases: 〜けど、〜. Mais formal: が."
+    },
+    {
+      "id": "v-tsukaremasu",
+      "term": "つかれます",
+      "meaning": "cansar-se",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "tsukaremasu",
+      "exampleSentenceIds": [
+        "s-tsukare"
+      ],
+      "note": "Forma de dicionário: つかれる. つかれました = estou cansado."
+    },
+    {
+      "id": "v-nemui",
+      "term": "ねむい",
+      "meaning": "com sono",
+      "pos": "adjetivo い",
+      "transliteration": "nemui",
+      "exampleSentenceIds": [
+        "s-nemui"
+      ]
+    },
+    {
+      "id": "v-zannen",
+      "term": "ざんねん",
+      "meaning": "que pena; lamentável",
+      "pos": "adjetivo な",
+      "transliteration": "zannen",
+      "exampleSentenceIds": [
+        "s-zannen"
+      ]
+    },
+    {
+      "id": "v-nebou",
+      "term": "ねぼう",
+      "meaning": "dormir demais; perder a hora",
+      "pos": "substantivo",
+      "transliteration": "nebō",
+      "exampleSentenceIds": [
+        "s-nebou"
+      ],
+      "note": "ねぼうします = perder a hora."
+    },
+    {
+      "id": "v-komimasu",
+      "term": "こみます",
+      "meaning": "ficar lotado",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "komimasu",
+      "exampleSentenceIds": [
+        "s-komu"
+      ],
+      "note": "Forma de dicionário: こむ. Estado: こんでいます (está lotado)."
+    },
+    {
+      "id": "v-jiko",
+      "term": "じこ",
+      "meaning": "acidente",
+      "pos": "substantivo",
+      "transliteration": "jiko",
+      "exampleSentenceIds": [
+        "s-jiko"
+      ]
+    },
+    {
+      "id": "v-taihen",
+      "term": "たいへん",
+      "meaning": "puxado; difícil; que barra!",
+      "pos": "adjetivo な",
+      "transliteration": "taihen",
+      "exampleSentenceIds": [
+        "s-taihen"
+      ]
+    },
+    {
+      "id": "v-gomennasai",
+      "term": "ごめんなさい",
+      "meaning": "desculpe (entre próximos)",
+      "pos": "expressão",
+      "transliteration": "gomen nasai",
+      "exampleSentenceIds": [
+        "s-gomen"
+      ],
+      "note": "Com professores e desconhecidos, prefira すみません ou もうしわけありません."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-kara",
+      "title": "[razão]から、[resultado]: porque…",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "さむいです",
+              "role": "razão",
+              "fixed": false
+            },
+            {
+              "text": "から、",
+              "role": "porque",
+              "fixed": true
+            },
+            {
+              "text": "まどを しめてください",
+              "role": "resultado",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Em japonês, a **razão vem primeiro** e o から fica **depois** dela. No estilo educado, use です/ます antes de から: さむい**です**から, あり**ます**から."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "A ordem é a inversa do português: \"Feche a janela **porque** está frio\" vira **さむいですから**、まどを しめてください."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kara"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tsukare"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-jiko"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-doushite",
+      "title": "どうして / なぜ〜か → 〜からです",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Pergunta",
+            "Resposta"
+          ],
+          "rows": [
+            [
+              "どうして {日本語|にほんご}を べんきょうしていますか。",
+              "{日本|にほん}の アニメが すきですから。"
+            ],
+            [
+              "なぜ おくれましたか。",
+              "ねぼうしましたから。 / じこが ありましたから。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**どうして** é o \"por quê\" do dia a dia; **なぜ** é mais formal e comum na escrita. A resposta termina em **〜から** (ou 〜からです)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**だから** (\"por isso\") começa uma frase nova com o resultado: 雨が ふっています。**だから**、タクシーで 行きます."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-doushite"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-karadesu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dakara"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-ga-kedo",
+      "title": "〜が / 〜けど: mas…",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para juntar duas ideias **opostas** numa frase só: **[frase 1] が、[frase 2]** (mais formal) ou **[frase 1] けど、[frase 2]** (mais falado)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Este が vem **depois do です/ます** e é diferente da partícula de sujeito: むずかしいです**が**、おもしろいです."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Muitas vezes o japonês **corta** a segunda parte para ser gentil: ちょっと つごうが わるいんですけど… (\"é que hoje não dá…\")."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ga"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kedo"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-kara-kedo",
+          "title": "Razão × contraste",
+          "dimensions": [
+            {
+              "key": "ligação",
+              "label": "Ligação",
+              "values": [
+                {
+                  "key": "kara",
+                  "label": "から (porque)"
+                },
+                {
+                  "key": "ga",
+                  "label": "が (mas, formal)"
+                },
+                {
+                  "key": "kedo",
+                  "label": "けど (mas, falado)"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "ligação": "kara"
+              },
+              "sentenceId": "s-komu"
+            },
+            {
+              "coords": {
+                "ligação": "ga"
+              },
+              "sentenceId": "s-ga"
+            },
+            {
+              "coords": {
+                "ligação": "kedo"
+              },
+              "sentenceId": "s-kedo"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-kara",
+      "target": "さむいですから、まどを しめてください。",
+      "translation": "Como está frio, feche a janela, por favor.",
+      "transliteration": "Samui desu kara, mado o shimete kudasai."
+    },
+    {
+      "id": "s-doushite",
+      "target": "どうして {日本語|にほんご}を べんきょうしていますか。",
+      "translation": "Por que você estuda japonês?",
+      "transliteration": "Dōshite nihongo o benkyō shite imasu ka."
+    },
+    {
+      "id": "s-karadesu",
+      "target": "{日本|にほん}の アニメが すきですから。",
+      "translation": "Porque eu gosto de anime japonês.",
+      "transliteration": "Nihon no anime ga suki desu kara."
+    },
+    {
+      "id": "s-naze",
+      "target": "なぜ おくれましたか。",
+      "translation": "Por que você se atrasou?",
+      "transliteration": "Naze okuremashita ka."
+    },
+    {
+      "id": "s-dakara",
+      "target": "{雨|あめ}が ふっています。だから、タクシーで {行|い}きます。",
+      "translation": "Está chovendo. Por isso, vou de táxi.",
+      "transliteration": "Ame ga futte imasu. Dakara, takushī de ikimasu."
+    },
+    {
+      "id": "s-ga",
+      "target": "{日本語|にほんご}は むずかしいですが、おもしろいです。",
+      "translation": "O japonês é difícil, mas é interessante.",
+      "transliteration": "Nihongo wa muzukashii desu ga, omoshiroi desu."
+    },
+    {
+      "id": "s-kedo",
+      "target": "この {店|みせ}は {安|やす}いですけど、あまり おいしくないです。",
+      "translation": "Esta loja é barata, mas não é muito gostosa.",
+      "transliteration": "Kono mise wa yasui desu kedo, amari oishikunai desu."
+    },
+    {
+      "id": "s-tsukare",
+      "target": "{今日|きょう}は たくさん あるきましたから、つかれました。",
+      "translation": "Hoje andei muito, por isso estou cansado.",
+      "transliteration": "Kyō wa takusan arukimashita kara, tsukaremashita."
+    },
+    {
+      "id": "s-nemui",
+      "target": "ゆうべ おそくまで おきていましたから、ねむいです。",
+      "translation": "Fiquei acordado até tarde ontem à noite, por isso estou com sono.",
+      "transliteration": "Yūbe osoku made okite imashita kara, nemui desu."
+    },
+    {
+      "id": "s-zannen",
+      "target": "あしたは しごとが ありますから、パーティーに {行|い}きません。ざんねんです。",
+      "translation": "Amanhã tenho trabalho, então não vou à festa. Que pena.",
+      "transliteration": "Ashita wa shigoto ga arimasu kara, pātī ni ikimasen. Zannen desu."
+    },
+    {
+      "id": "s-nebou",
+      "target": "けさ ねぼうしました。",
+      "translation": "Hoje de manhã perdi a hora.",
+      "transliteration": "Kesa nebō shimashita."
+    },
+    {
+      "id": "s-komu",
+      "target": "あさの {電車|でんしゃ}は こんでいますから、たいへんです。",
+      "translation": "O trem de manhã fica lotado, por isso é puxado.",
+      "transliteration": "Asa no densha wa konde imasu kara, taihen desu."
+    },
+    {
+      "id": "s-jiko",
+      "target": "じこが ありましたから、{電車|でんしゃ}が おくれました。",
+      "translation": "Houve um acidente, por isso o trem atrasou.",
+      "transliteration": "Jiko ga arimashita kara, densha ga okuremashita."
+    },
+    {
+      "id": "s-taihen",
+      "target": "しごとが {多|おお}くて、たいへんです。",
+      "translation": "Tenho muito trabalho, é puxado.",
+      "transliteration": "Shigoto ga ōkute, taihen desu."
+    },
+    {
+      "id": "s-gomen",
+      "target": "おそく なって、ごめんなさい。",
+      "translation": "Desculpe pelo atraso.",
+      "transliteration": "Osoku natte, gomen nasai."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-chikoku",
+      "title": "Por que você se atrasou?",
+      "estimatedMinutes": 4,
+      "context": "O Pedro chega atrasado à aula. O Prof. Yamada pergunta o motivo, e a Ana conversa com ele no intervalo.",
+      "speakers": [
+        {
+          "id": "yamada",
+          "name": "Prof. Yamada",
+          "voice": "male"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ck-1",
+          "speaker": "yamada",
+          "target": "ペドロさん、どうして おくれましたか。",
+          "translation": "Pedro, por que você se atrasou?",
+          "transliteration": "Pedoro-san, dōshite okuremashita ka."
+        },
+        {
+          "id": "ck-2",
+          "speaker": "pedro",
+          "target": "すみません。ねぼうしましたから…。",
+          "translation": "Desculpe. É que perdi a hora…",
+          "transliteration": "Sumimasen. Nebō shimashita kara…",
+          "note": "Terminar em 〜から… sem completar a frase é um jeito educado de se justificar."
+        },
+        {
+          "id": "ck-3",
+          "speaker": "yamada",
+          "target": "どうして ねぼうしましたか。",
+          "translation": "E por que perdeu a hora?",
+          "transliteration": "Dōshite nebō shimashita ka."
+        },
+        {
+          "id": "ck-4",
+          "speaker": "pedro",
+          "target": "ゆうべ おそくまで しゅくだいを していましたから。",
+          "translation": "Porque fiquei fazendo a lição até tarde ontem.",
+          "transliteration": "Yūbe osoku made shukudai o shite imashita kara."
+        },
+        {
+          "id": "ck-5",
+          "speaker": "yamada",
+          "target": "しゅくだいは いいですけど、ちこくは だめですよ。",
+          "translation": "A lição é ótima, mas atraso não pode.",
+          "transliteration": "Shukudai wa ii desu kedo, chikoku wa dame desu yo."
+        },
+        {
+          "id": "ck-6",
+          "speaker": "ana",
+          "target": "ペドロさん、きのう {電話|でんわ}しましたけど…。",
+          "translation": "Pedro, eu te liguei ontem, mas…",
+          "transliteration": "Pedoro-san, kinō denwa shimashita kedo…",
+          "note": "けど… no fim: a Ana deixa a frase no ar (\"…e você não atendeu\")."
+        },
+        {
+          "id": "ck-7",
+          "speaker": "pedro",
+          "target": "あ、ごめんなさい！ しゅくだいで いそがしかったですから。",
+          "translation": "Ah, desculpa! É que eu estava ocupado com a lição.",
+          "transliteration": "A, gomen nasai! Shukudai de isogashikatta desu kara.",
+          "note": "Ao professor, o Pedro diz すみません; à colega, ごめんなさい."
+        },
+        {
+          "id": "ck-8",
+          "speaker": "ana",
+          "target": "だいじょうぶですよ。でも、つかれていますね。",
+          "translation": "Tudo bem. Mas você está com cara de cansado.",
+          "transliteration": "Daijōbu desu yo. Demo, tsukarete imasu ne."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Como está frio, feche a janela.\"",
+      "type": "fill_blank",
+      "text": "さむいです[[1]]、まどを しめてください。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "から"
+          ]
+        }
+      ],
+      "wordBank": [
+        "から",
+        "けど",
+        "が"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual frase diz \"Estou cansado porque andei muito\"?",
+      "explanation": "A razão (あるきました) vem **antes** de から.",
+      "type": "multiple_choice",
+      "question": "Estou cansado porque andei muito.",
+      "options": [
+        "たくさん あるきましたから、つかれました。",
+        "つかれましたから、たくさん あるきました。",
+        "たくさん あるきましたけど、つかれました。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"Por que você estuda japonês?\"",
+      "type": "fill_blank",
+      "text": "[[1]] {日本語|にほんご}を べんきょうしていますか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "どうして"
+          ]
+        }
+      ],
+      "wordBank": [
+        "どうして",
+        "どう",
+        "どこ"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"O japonês é difícil, mas é interessante.\"",
+      "type": "fill_blank",
+      "text": "{日本語|にほんご}は むずかしいです[[1]]、おもしろいです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "が"
+          ]
+        }
+      ],
+      "wordBank": [
+        "が",
+        "から",
+        "を"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Qual palavra liga duas ideias opostas no estilo mais falado?",
+      "type": "multiple_choice",
+      "question": "A loja é barata, ___ não é gostosa.",
+      "options": [
+        "けど",
+        "から",
+        "だから"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ねぼうしました",
+      "options": [
+        "perdi a hora",
+        "fiquei com sono",
+        "me atrasei no trem"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ざんねんです",
+      "options": [
+        "que pena",
+        "que bom",
+        "que cansaço"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro e responda.",
+      "type": "listening",
+      "sentenceId": "ck-2",
+      "mode": "choose_text",
+      "question": "ペドロさんは どうして おくれましたか。",
+      "options": [
+        "ねぼうしましたから",
+        "{電車|でんしゃ}が おくれましたから",
+        "びょうきでしたから"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro e responda.",
+      "type": "listening",
+      "sentenceId": "ck-4",
+      "mode": "choose_text",
+      "question": "ペドロさんは ゆうべ {何|なに}を していましたか。",
+      "options": [
+        "しゅくだい",
+        "アルバイト",
+        "テレビ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-jiko",
+      "mode": "choose_text",
+      "options": [
+        "じこが ありましたから、{電車|でんしゃ}が おくれました。",
+        "じこが ありましたけど、{電車|でんしゃ}は おくれませんでした。",
+        "じこが ありましたから、タクシーで {行|い}きました。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-nebou",
+      "mode": "dictation",
+      "accept": [
+        "けさ ねぼうしました。",
+        "けさねぼうしました"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Porque eu gosto de anime japonês.\"",
+      "type": "ordering",
+      "tokens": [
+        "{日本|にほん}の アニメが",
+        "すきです",
+        "から。"
+      ],
+      "distractors": [
+        "けど。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{山川|やまかわ}さんへ\n{今日|きょう}の アルバイトを {休|やす}みます。ねつが ありますから。ごめんなさい。あしたは {行|い}きます。\nペドロ",
+      "question": "ペドロさんは どうして アルバイトを {休|やす}みますか。",
+      "options": [
+        "ねつが ありますから。",
+        "あした {行|い}きますから。",
+        "しごとが {多|おお}いですから。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

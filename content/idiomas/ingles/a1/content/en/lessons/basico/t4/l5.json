@@ -1,0 +1,705 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l5",
+  "topicId": "basico-t4",
+  "title": "Meses",
+  "summary": "Os 12 meses com in, When is…? e as datas que importam nos EUA e no Brasil.",
+  "objectives": [
+    "Dizer os 12 meses (com maiúscula e in)",
+    "Perguntar e responder com When is…?",
+    "Reconhecer as datas comemorativas americanas"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-january",
+      "term": "January",
+      "meaning": "janeiro",
+      "pos": "substantivo",
+      "transliteration": "/ˈdʒænjueri/",
+      "exampleSentenceIds": [
+        "t4l5-s6"
+      ],
+      "note": "Meses sempre com **maiúscula** em inglês."
+    },
+    {
+      "id": "v-february",
+      "term": "February",
+      "meaning": "fevereiro",
+      "pos": "substantivo",
+      "transliteration": "/ˈfebrueri/",
+      "exampleSentenceIds": [
+        "t4l5-s3"
+      ],
+      "note": "Muita gente pula o primeiro *r*: \"FÉB-iu-é-ri\". Os dois jeitos estão certos."
+    },
+    {
+      "id": "v-march",
+      "term": "March",
+      "meaning": "março",
+      "pos": "substantivo",
+      "transliteration": "/mɑːrtʃ/",
+      "exampleSentenceIds": [
+        "t4l5-s10"
+      ]
+    },
+    {
+      "id": "v-april",
+      "term": "April",
+      "meaning": "abril",
+      "pos": "substantivo",
+      "transliteration": "/ˈeɪprəl/",
+      "exampleSentenceIds": [
+        "t4l5-s11"
+      ],
+      "note": "Começa com \"ei\": \"ÊI-prəl\"."
+    },
+    {
+      "id": "v-may",
+      "term": "May",
+      "meaning": "maio",
+      "pos": "substantivo",
+      "transliteration": "/meɪ/",
+      "exampleSentenceIds": [
+        "t4l5-s11"
+      ]
+    },
+    {
+      "id": "v-june",
+      "term": "June",
+      "meaning": "junho",
+      "pos": "substantivo",
+      "transliteration": "/dʒuːn/",
+      "exampleSentenceIds": [
+        "t4l5-s8"
+      ],
+      "note": "\"djuun\"."
+    },
+    {
+      "id": "v-july",
+      "term": "July",
+      "meaning": "julho",
+      "pos": "substantivo",
+      "transliteration": "/dʒʊˈlaɪ/",
+      "exampleSentenceIds": [
+        "t4l5-s9"
+      ],
+      "note": "Sílaba forte na **última**: \"dju-LÁI\". Não confunda com *June*."
+    },
+    {
+      "id": "v-august",
+      "term": "August",
+      "meaning": "agosto",
+      "pos": "substantivo",
+      "transliteration": "/ˈɑːɡəst/",
+      "exampleSentenceIds": [
+        "t4l5-s7"
+      ]
+    },
+    {
+      "id": "v-september",
+      "term": "September",
+      "meaning": "setembro",
+      "pos": "substantivo",
+      "transliteration": "/sepˈtembɚ/",
+      "exampleSentenceIds": [
+        "t4l5-s12"
+      ],
+      "note": "Com *p*: *Sep-tem-ber*."
+    },
+    {
+      "id": "v-october",
+      "term": "October",
+      "meaning": "outubro",
+      "pos": "substantivo",
+      "transliteration": "/ɑːkˈtoʊbɚ/",
+      "exampleSentenceIds": [
+        "t4l5-s4"
+      ]
+    },
+    {
+      "id": "v-november",
+      "term": "November",
+      "meaning": "novembro",
+      "pos": "substantivo",
+      "transliteration": "/noʊˈvembɚ/",
+      "exampleSentenceIds": [
+        "t4l5-s2"
+      ]
+    },
+    {
+      "id": "v-december",
+      "term": "December",
+      "meaning": "dezembro",
+      "pos": "substantivo",
+      "transliteration": "/dɪˈsembɚ/",
+      "exampleSentenceIds": [
+        "t4l5-s1"
+      ],
+      "note": "Com *c*, que soa /s/: \"di-SÉM-bər\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-in-mes",
+      "title": "Os meses: in January",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os meses levam **in** e sempre **maiúscula**: *in January*, *in December*. Para um período: *from February to June*."
+        },
+        {
+          "type": "pattern",
+          "label": "Mês",
+          "slots": [
+            {
+              "text": "in",
+              "fixed": true
+            },
+            {
+              "text": "mês",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l5-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l5-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l5-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l5-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *on May* → ✓ ***in** May* (o *on* é só com a data completa, na próxima lição: *on May 5th*).\n- ✗ *january* → ✓ *January*."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *June* /dʒuːn/ e *July* /dʒʊˈlaɪ/ se confundem. Em *July*, a força está no \"LÁI\"."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-when",
+      "title": "Quando é? When is…?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar quando algo acontece, use **When**: *When is Halloween?* → *It's in October.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l5-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l5-s10"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Data",
+            "Mês",
+            "O que é"
+          ],
+          "rows": [
+            [
+              "Halloween",
+              "October",
+              "Dia das Bruxas (31/10)"
+            ],
+            [
+              "Thanksgiving",
+              "November",
+              "Dia de Ação de Graças (4ª quinta de novembro)"
+            ],
+            [
+              "Christmas",
+              "December",
+              "Natal (25/12)"
+            ],
+            [
+              "Carnival",
+              "February / March",
+              "Carnaval (no Brasil)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "O **Thanksgiving** é o feriado familiar mais importante dos EUA: jantar com peru, na 4ª quinta-feira de novembro. O **Halloween** (31/10) tem fantasias e o famoso *trick or treat*."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l5-s1",
+      "target": "Christmas is in December.",
+      "translation": "O Natal é em dezembro.",
+      "highlight": [
+        "in December"
+      ]
+    },
+    {
+      "id": "t4l5-s2",
+      "target": "Thanksgiving is in November.",
+      "translation": "O Dia de Ação de Graças é em novembro."
+    },
+    {
+      "id": "t4l5-s3",
+      "target": "Carnival is in February this year.",
+      "translation": "O Carnaval é em fevereiro este ano."
+    },
+    {
+      "id": "t4l5-s4",
+      "target": "When is Halloween? It's in October.",
+      "translation": "Quando é o Halloween? É em outubro.",
+      "highlight": [
+        "When"
+      ]
+    },
+    {
+      "id": "t4l5-s5",
+      "target": "I go to Brazil every December.",
+      "translation": "Eu vou ao Brasil todo dezembro."
+    },
+    {
+      "id": "t4l5-s6",
+      "target": "We start work in January.",
+      "translation": "Nós começamos a trabalhar em janeiro."
+    },
+    {
+      "id": "t4l5-s7",
+      "target": "The museum is closed in August.",
+      "translation": "O museu fica fechado em agosto."
+    },
+    {
+      "id": "t4l5-s8",
+      "target": "We study English from February to June.",
+      "translation": "Nós estudamos inglês de fevereiro a junho."
+    },
+    {
+      "id": "t4l5-s9",
+      "target": "We go out a lot in July.",
+      "translation": "Nós saímos muito em julho."
+    },
+    {
+      "id": "t4l5-s10",
+      "target": "Do you go to Brazil in March? No, I don't.",
+      "translation": "Você vai ao Brasil em março? Não, não vou."
+    },
+    {
+      "id": "t4l5-s11",
+      "target": "I don't work in April and May.",
+      "translation": "Eu não trabalho em abril e maio."
+    },
+    {
+      "id": "t4l5-s12",
+      "target": "The museum is open in September.",
+      "translation": "O museu fica aberto em setembro."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l5-d1",
+      "title": "Feriados dos dois países",
+      "context": "No café, a Bia e o Sam conversam sobre as datas importantes do Brasil e dos EUA.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l5-d1-1",
+          "target": "Bia, do you go to Brazil in December?",
+          "translation": "Bia, você vai ao Brasil em dezembro?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l5-d1-2",
+          "target": "Yes, I do. Christmas is in December, and my family is in Belo Horizonte.",
+          "translation": "Vou, sim. O Natal é em dezembro, e a minha família está em Belo Horizonte.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l5-d1-3",
+          "target": "And Carnival? Is it in February?",
+          "translation": "E o Carnaval? É em fevereiro?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l5-d1-4",
+          "target": "Yes. Carnival is in February this year.",
+          "translation": "É. O Carnaval é em fevereiro este ano.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l5-d1-5",
+          "target": "Here in the United States, Thanksgiving is in November.",
+          "translation": "Aqui nos Estados Unidos, o Dia de Ação de Graças é em novembro.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l5-d1-6",
+          "target": "And when is Halloween?",
+          "translation": "E quando é o Halloween?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l5-d1-7",
+          "target": "It's in October.",
+          "translation": "É em outubro.",
+          "speaker": "sam"
+        }
+      ]
+    },
+    {
+      "id": "t4l5-d2",
+      "title": "O museu fecha em agosto",
+      "context": "A Linda avisa a Bia sobre o museu do bairro.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l5-d2-1",
+          "target": "Bia, the museum is closed in August.",
+          "translation": "Bia, o museu fica fechado em agosto.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l5-d2-2",
+          "target": "In August? And in September?",
+          "translation": "Em agosto? E em setembro?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l5-d2-3",
+          "target": "The museum is open in September.",
+          "translation": "Em setembro, o museu fica aberto.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l5-d2-4",
+          "target": "OK. Thank you, Linda.",
+          "translation": "Certo. Obrigada, Linda.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Christmas is ___ December.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Meses → **in**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual mês é *July*?",
+      "question": "July",
+      "options": [
+        "julho",
+        "junho",
+        "janeiro"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Nós começamos a trabalhar em janeiro.\"",
+      "text": "We start work in [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "January"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual mês vem depois de *September*?",
+      "question": "September → ?",
+      "options": [
+        "October",
+        "November",
+        "August"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como perguntar \"Quando é o Halloween?\"",
+      "question": "Escolha a pergunta.",
+      "options": [
+        "When is Halloween?",
+        "What is Halloween?",
+        "Where is Halloween?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Em que mês é o Thanksgiving nos EUA?",
+      "question": "Thanksgiving is in…",
+      "options": [
+        "November",
+        "October",
+        "December"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Nós estudamos inglês de fevereiro a junho.\"",
+      "sentenceId": "t4l5-s8",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l5-s7",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "The museum is closed in August.",
+        "The museum is open in August.",
+        "The museum is closed in April."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l5-s5",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Eu vou ao Brasil todo dezembro.",
+        "Eu moro no Brasil em dezembro.",
+        "Eu não vou ao Brasil em dezembro."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I don't work in April.",
+        "I don't work on April.",
+        "I don't work in april."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*In* + mês, e o mês com maiúscula.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l5-s2",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Thanksgiving is in November."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em *July*, qual sílaba é a forte?",
+      "question": "July",
+      "options": [
+        "a última (-LY)",
+        "a primeira (JU-)"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O Natal é em dezembro.\"",
+      "sentenceId": "t4l5-s1",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l5-s1",
+        "t4l5-s2",
+        "t4l5-s3",
+        "t4l5-s4",
+        "t4l5-s5",
+        "t4l5-s6",
+        "t4l5-s7",
+        "t4l5-s8",
+        "t4l5-s9",
+        "t4l5-s10",
+        "t4l5-s11",
+        "t4l5-s12",
+        "t4l5-d1-1",
+        "t4l5-d1-2",
+        "t4l5-d1-3",
+        "t4l5-d1-4",
+        "t4l5-d1-5",
+        "t4l5-d1-6",
+        "t4l5-d1-7",
+        "t4l5-d2-1",
+        "t4l5-d2-2",
+        "t4l5-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

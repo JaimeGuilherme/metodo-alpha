@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t3-l1",
+  "topicId": "basico-t3",
+  "title": "Meu apartamento",
+  "summary": "Descreva a casa com hay e está, use muy e mucho e não confunda piso com o português.",
+  "objectives": [
+    "Usar hay para dizer o que existe",
+    "Usar está/están para coisas conhecidas",
+    "Diferenciar muy e mucho",
+    "Nomear os cômodos da casa"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-piso",
+      "term": "el piso",
+      "meaning": "o apartamento; o andar",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈpiso/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Falso amigo: **piso** = apartamento (e também andar: el tercer piso) ≠ **piso** do português, que em espanhol é el suelo.",
+      "tags": [
+        "falso-amigo"
+      ]
+    },
+    {
+      "id": "v-casa",
+      "term": "la casa",
+      "meaning": "a casa",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈkasa/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "O **s** entre vogais é surdo: /ˈkasa/, com o s de \"sapo\"."
+    },
+    {
+      "id": "v-habitacion",
+      "term": "la habitación",
+      "meaning": "o quarto; o cômodo",
+      "pos": "subst. f.",
+      "transliteration": "/la abitaˈθjon/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Plural sem acento: las habitaciones. Também se diz el dormitorio."
+    },
+    {
+      "id": "v-salon",
+      "term": "el salón",
+      "meaning": "a sala (de estar)",
+      "pos": "subst. m.",
+      "transliteration": "/el saˈlon/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "v-cocina",
+      "term": "la cocina",
+      "meaning": "a cozinha",
+      "pos": "subst. f.",
+      "transliteration": "/la koˈθina/",
+      "exampleSentenceIds": [
+        "d1-3"
+      ]
+    },
+    {
+      "id": "v-bano",
+      "term": "el baño",
+      "meaning": "o banheiro",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈbaɲo/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Em lugares públicos também se lê **los aseos** ou **los servicios**."
+    },
+    {
+      "id": "v-cama",
+      "term": "la cama",
+      "meaning": "a cama",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈkama/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Vogal sem nasalizar: /ˈkama/, não \"câma\"."
+    },
+    {
+      "id": "v-sofa",
+      "term": "el sofá",
+      "meaning": "o sofá",
+      "pos": "subst. m.",
+      "transliteration": "/el soˈfa/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-ventana",
+      "term": "la ventana",
+      "meaning": "a janela",
+      "pos": "subst. f.",
+      "transliteration": "/la benˈtana/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "O **v** soa /b/. A vidraça da loja é el escaparate."
+    },
+    {
+      "id": "v-terraza",
+      "term": "la terraza",
+      "meaning": "a varanda; o terraço",
+      "pos": "subst. f.",
+      "transliteration": "/la teˈraθa/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "O **rr** é vibrante múltipla, com a ponta da língua."
+    },
+    {
+      "id": "v-grande",
+      "term": "grande",
+      "meaning": "grande",
+      "pos": "adj.",
+      "transliteration": "/ˈɡɾande/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Igual para os dois gêneros."
+    },
+    {
+      "id": "v-pequeno",
+      "term": "pequeño, pequeña",
+      "meaning": "pequeno, pequena",
+      "pos": "adj.",
+      "transliteration": "/peˈkeɲo, peˈkeɲa/",
+      "exampleSentenceIds": [
+        "s8"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Hay × está/están",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Hay** (\"há\", \"tem\") diz que uma coisa **existe** num lugar. **Está/están** dizem **onde está** uma coisa que já é conhecida."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hay + …",
+            "Está/están + …"
+          ],
+          "rows": [
+            [
+              "un, una, unos, unas",
+              "el, la, los, las"
+            ],
+            [
+              "números (dos, tres…)",
+              "mi, tu, su…"
+            ],
+            [
+              "mucho, mucha, muchos, muchas",
+              "nomes próprios"
+            ],
+            [
+              "substantivo no plural sem artigo",
+              "este, ese, aquel…"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "text",
+          "md": "**Hay** não muda: hay una cama, hay dos camas. E também serve para perguntar: **¿Hay un baño?**"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Tiene una cama en mi habitación. → ✓ Hay una cama en mi habitación.\n\n✗ Hay la cocina al lado del salón. → ✓ La cocina está al lado del salón.\n\nO \"tem\" do português (existir) é **hay**. **Tener** fica para quem possui: **Mi piso tiene dos habitaciones.**"
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Muy × mucho",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Muy** vem antes de adjetivo ou advérbio e não muda: **muy grande**, **muy bien**. **Mucho** vem antes de substantivo e concorda com ele: **mucho**, **mucha**, **muchos**, **muchas**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muy + adjetivo",
+            "Mucho + substantivo"
+          ],
+          "rows": [
+            [
+              "muy grande",
+              "muchos libros"
+            ],
+            [
+              "muy pequeña",
+              "muchas ventanas"
+            ],
+            [
+              "muy bien",
+              "muchas habitaciones"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ El salón es mucho grande. → ✓ El salón es muy grande.\n\n✗ Hay muy ventanas. → ✓ Hay muchas ventanas."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: o **rr** de **terraza** e o **r** do começo da palavra são vibrantes, com a ponta da língua batendo várias vezes, e não o \"r\" de garganta do português. Entre vogais, um **r** só é fraco: ca**r**a, pe**r**o."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Em casa: en e o vocabulário da casa",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer onde, use **en**: **en la cocina**, **en el salón**, **en mi piso**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em Madrid, muita gente jovem vive num **piso compartido**: cada um tem a sua habitación e todos dividem a cozinha, a sala e o banheiro. É o caso da Júlia e da Lucía."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e7",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Este es mi piso.",
+      "translation": "Este é o meu apartamento."
+    },
+    {
+      "id": "s2",
+      "target": "Hay dos habitaciones y un baño.",
+      "translation": "Há dois quartos e um banheiro."
+    },
+    {
+      "id": "s3",
+      "target": "Hay una cama en mi habitación.",
+      "translation": "Tem uma cama no meu quarto."
+    },
+    {
+      "id": "s4",
+      "target": "El sofá está en el salón.",
+      "translation": "O sofá está na sala."
+    },
+    {
+      "id": "s5",
+      "target": "El salón es muy grande.",
+      "translation": "A sala é muito grande."
+    },
+    {
+      "id": "s6",
+      "target": "Mi cama está en mi habitación.",
+      "translation": "A minha cama está no meu quarto."
+    },
+    {
+      "id": "s7",
+      "target": "Hay muchas ventanas.",
+      "translation": "Há muitas janelas."
+    },
+    {
+      "id": "s8",
+      "target": "La terraza es pequeña.",
+      "translation": "A varanda é pequena."
+    },
+    {
+      "id": "s9",
+      "target": "¿Hay un baño en tu habitación?",
+      "translation": "Tem um banheiro no seu quarto?"
+    },
+    {
+      "id": "s10",
+      "target": "Mi piso tiene dos habitaciones.",
+      "translation": "Meu apartamento tem dois quartos."
+    },
+    {
+      "id": "s11",
+      "target": "La casa de Carmen es muy grande.",
+      "translation": "A casa da Carmen é muito grande."
+    },
+    {
+      "id": "s12",
+      "target": "No hay terraza en mi piso.",
+      "translation": "Não tem varanda no meu apartamento."
+    },
+    {
+      "id": "s13",
+      "target": "En el salón hay muchos libros.",
+      "translation": "Na sala há muitos livros."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Conhecendo o apartamento",
+      "context": "No primeiro dia, Lucía mostra o apartamento à Júlia.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Este es el piso. Es pequeño.",
+          "translation": "Este é o apartamento. É pequeno.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-2",
+          "target": "¡Y tiene muchas ventanas!",
+          "translation": "E tem muitas janelas!",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "Hay dos habitaciones, un salón, una cocina y un baño.",
+          "translation": "Há dois quartos, uma sala, uma cozinha e um banheiro.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-4",
+          "target": "¿Y la terraza?",
+          "translation": "E a varanda?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Está en el salón. Es pequeña.",
+          "translation": "Fica na sala. É pequena.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-6",
+          "target": "¿Y mi habitación?",
+          "translation": "E o meu quarto?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-7",
+          "target": "Esta es tu habitación. Hay una cama, una mesa y una silla.",
+          "translation": "Este é o seu quarto. Tem uma cama, uma mesa e uma cadeira.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-8",
+          "target": "¡Y hay dos ventanas!",
+          "translation": "E tem duas janelas!",
+          "speaker": "julia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Doña Carmen pergunta pelo apartamento",
+      "context": "Na escada, doña Carmen quer saber se a Júlia está gostando do apartamento.",
+      "speakers": [
+        {
+          "id": "carmen",
+          "name": "Carmen",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Júlia, ¿qué tal el piso?",
+          "translation": "Júlia, como está o apartamento?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-2",
+          "target": "Muy bien, doña Carmen. El salón es muy grande.",
+          "translation": "Muito bem, dona Carmen. A sala é muito grande.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "Sí, y tiene muchas ventanas.",
+          "translation": "Sim, e tem muitas janelas.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-4",
+          "target": "Sí. Y en mi habitación hay una cama muy grande.",
+          "translation": "Sim. E no meu quarto tem uma cama muito grande.",
+          "note": "A Júlia quase disse ✗ tiene una cama en mi habitación. Para existir num lugar, o espanhol usa hay.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¿Y la terraza? ¿Es grande?",
+          "translation": "E a varanda? É grande?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-6",
+          "target": "No, la terraza es muy pequeña.",
+          "translation": "Não, a varanda é muito pequena.",
+          "speaker": "julia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Tem uma cama no meu quarto.\"",
+      "question": "Tem uma cama no meu quarto.",
+      "options": [
+        "Hay una cama en mi habitación.",
+        "Tiene una cama en mi habitación.",
+        "Está una cama en mi habitación."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Para dizer que algo existe num lugar: hay.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"O sofá fica na sala.\"",
+      "question": "O sofá fica na sala.",
+      "options": [
+        "El sofá está en el salón.",
+        "Hay el sofá en el salón.",
+        "El sofá hay en el salón."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Com el/la (coisa conhecida): está. Hay vai com un/una, números e plural sem artigo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: existe um sofá na sala.",
+      "text": "En el salón [[a]] un sofá.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "hay"
+          ]
+        }
+      ],
+      "explanation": "Un sofá: coisa nova, com artigo indefinido. Hay.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: o sofá (que já conhecemos) fica na sala.",
+      "text": "El sofá [[a]] en el salón.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "está"
+          ]
+        }
+      ],
+      "explanation": "El sofá: coisa conhecida. Está.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O apartamento é muito pequeno.\"",
+      "text": "El piso es [[a]] pequeño.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "muy"
+          ]
+        }
+      ],
+      "explanation": "Antes de adjetivo: muy.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Há muitas janelas.\"",
+      "text": "Hay [[a]] ventanas.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "muchas"
+          ]
+        }
+      ],
+      "explanation": "Antes de substantivo feminino plural: muchas.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: em espanhol, piso é…",
+      "question": "piso",
+      "options": [
+        "o apartamento",
+        "o chão",
+        "a sala"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Piso = apartamento (ou andar). O chão é el suelo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é la habitación?",
+      "question": "la habitación",
+      "options": [
+        "o quarto",
+        "a habitação toda",
+        "a sala"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "d1-3",
+      "mode": "choose_text",
+      "options": [
+        "Hay dos habitaciones, un salón, una cocina y un baño.",
+        "Hay tres habitaciones, un salón, una cocina y un baño.",
+        "Hay dos habitaciones, una terraza, una cocina y un baño."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s10",
+      "mode": "choose_translation",
+      "options": [
+        "Meu apartamento tem dois quartos.",
+        "No meu apartamento há dois banheiros.",
+        "Meu quarto tem duas camas."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s13",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s7",
+      "mode": "dictation",
+      "accept": [
+        "Hay muchas ventanas."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

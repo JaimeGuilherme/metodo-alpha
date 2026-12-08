@@ -1,0 +1,820 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l4",
+  "topicId": "basico-t5",
+  "title": "O passado: 〜ました / 〜ませんでした",
+  "summary": "Os verbos no passado (afirmativo e negativo), as palavras de tempo do passado e a pergunta 何を しましたか. Kanji: 読, 書 e 聞.",
+  "objectives": [
+    "Conjugar qualquer verbo no passado: 〜ました / 〜ませんでした",
+    "Usar きのう, ゆうべ, 先週 e きょねん",
+    "Perguntar e contar o que alguém fez",
+    "Ler e escrever 読, 書 e 聞"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "読",
+      "書",
+      "聞"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-yomu",
+      "char": "読",
+      "script": "kanji",
+      "meaning": "ler",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ドク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "よ.む"
+          ]
+        }
+      ],
+      "strokeCount": 14,
+      "examples": [
+        {
+          "word": "{読|よ}みます",
+          "meaning": "ler",
+          "vocabId": "v-yomimasu"
+        }
+      ],
+      "mnemonic": "Palavras (言) + vender (売): ler em voz alta, como um vendedor anunciando."
+    },
+    {
+      "id": "k-kaku",
+      "char": "書",
+      "script": "kanji",
+      "meaning": "escrever",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ショ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "か.く"
+          ]
+        }
+      ],
+      "strokeCount": 10,
+      "examples": [
+        {
+          "word": "{書|か}きます",
+          "meaning": "escrever",
+          "vocabId": "v-kakimasu"
+        }
+      ],
+      "mnemonic": "Uma mão segurando um pincel (聿) sobre o papel."
+    },
+    {
+      "id": "k-kiku",
+      "char": "聞",
+      "script": "kanji",
+      "meaning": "ouvir; perguntar",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ブン",
+            "モン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "き.く"
+          ]
+        }
+      ],
+      "strokeCount": 14,
+      "examples": [
+        {
+          "word": "{聞|き}きます",
+          "meaning": "ouvir; perguntar",
+          "vocabId": "v-kikimasu"
+        }
+      ],
+      "mnemonic": "Uma orelha (耳) encostada na porta (門): ouvindo."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-yomimasu",
+      "term": "{読|よ}みます",
+      "meaning": "ler",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "yomimasu",
+      "exampleSentenceIds": [
+        "s-yomu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 読む."
+    },
+    {
+      "id": "v-kakimasu",
+      "term": "{書|か}きます",
+      "meaning": "escrever",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "kakimasu",
+      "exampleSentenceIds": [
+        "s-nikki"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 書く."
+    },
+    {
+      "id": "v-kikimasu",
+      "term": "{聞|き}きます",
+      "meaning": "ouvir; perguntar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "kikimasu",
+      "exampleSentenceIds": [
+        "s-kiku"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 聞く. Também \"perguntar\": 先生に 聞きます."
+    },
+    {
+      "id": "v-tegami",
+      "term": "てがみ",
+      "meaning": "carta",
+      "pos": "substantivo",
+      "transliteration": "tegami",
+      "exampleSentenceIds": [
+        "s-tegami"
+      ]
+    },
+    {
+      "id": "v-shinbun",
+      "term": "しんぶん",
+      "meaning": "jornal",
+      "pos": "substantivo",
+      "transliteration": "shinbun",
+      "exampleSentenceIds": [
+        "s-yomu"
+      ],
+      "note": "Em kanji: 新聞 (o 新 você aprende no Tópico 6)."
+    },
+    {
+      "id": "v-ongaku",
+      "term": "おんがく",
+      "meaning": "música",
+      "pos": "substantivo",
+      "transliteration": "ongaku",
+      "exampleSentenceIds": [
+        "s-kiku"
+      ]
+    },
+    {
+      "id": "v-repooto",
+      "term": "レポート",
+      "meaning": "relatório; trabalho escrito",
+      "pos": "substantivo",
+      "transliteration": "repōto",
+      "exampleSentenceIds": [
+        "s-yuube2"
+      ]
+    },
+    {
+      "id": "v-nikki",
+      "term": "にっき",
+      "meaning": "diário",
+      "pos": "substantivo",
+      "transliteration": "nikki",
+      "exampleSentenceIds": [
+        "s-nikki"
+      ]
+    },
+    {
+      "id": "v-yuube",
+      "term": "ゆうべ",
+      "meaning": "ontem à noite",
+      "pos": "substantivo",
+      "transliteration": "yūbe",
+      "exampleSentenceIds": [
+        "s-yuube"
+      ]
+    },
+    {
+      "id": "v-kyonen",
+      "term": "きょねん",
+      "meaning": "ano passado",
+      "pos": "substantivo",
+      "transliteration": "kyonen",
+      "exampleSentenceIds": [
+        "s-kyonen"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-mashita",
+      "title": "Passado: 〜ました / 〜ませんでした",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para o passado, troque **ます → ました** e **ません → ませんでした**. A regra vale para todos os verbos, inclusive os irregulares."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Afirmativa",
+            "Negativa"
+          ],
+          "rows": [
+            [
+              "Presente / futuro",
+              "{読|よ}みます",
+              "{読|よ}みません"
+            ],
+            [
+              "Passado",
+              "{読|よ}み**ました**",
+              "{読|よ}み**ませんでした**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo",
+            "Passado afirmativo",
+            "Passado negativo"
+          ],
+          "rows": [
+            [
+              "{行|い}きます",
+              "{行|い}きました",
+              "{行|い}きませんでした"
+            ],
+            [
+              "{来|き}ます",
+              "{来|き}ました",
+              "{来|き}ませんでした"
+            ],
+            [
+              "します",
+              "しました",
+              "しませんでした"
+            ],
+            [
+              "{聞|き}きます",
+              "{聞|き}きました",
+              "{聞|き}きませんでした"
+            ]
+          ]
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-tempo",
+          "title": "読みます em quatro formas",
+          "dimensions": [
+            {
+              "key": "tempo",
+              "label": "Tempo",
+              "values": [
+                {
+                  "key": "pres",
+                  "label": "Presente"
+                },
+                {
+                  "key": "pass",
+                  "label": "Passado"
+                }
+              ]
+            },
+            {
+              "key": "forma",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Afirmativa"
+                },
+                {
+                  "key": "neg",
+                  "label": "Negativa"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "tempo": "pres",
+                "forma": "aff"
+              },
+              "sentenceId": "s-v1"
+            },
+            {
+              "coords": {
+                "tempo": "pres",
+                "forma": "neg"
+              },
+              "sentenceId": "s-v2"
+            },
+            {
+              "coords": {
+                "tempo": "pass",
+                "forma": "aff"
+              },
+              "sentenceId": "s-v3"
+            },
+            {
+              "coords": {
+                "tempo": "pass",
+                "forma": "neg"
+              },
+              "sentenceId": "s-v4"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-kako-kotoba",
+      "title": "Palavras de tempo do passado",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Palavra",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "きのう",
+              "ontem"
+            ],
+            [
+              "ゆうべ",
+              "ontem à noite"
+            ],
+            [
+              "{先週|せんしゅう}",
+              "semana passada"
+            ],
+            [
+              "{先月|せんげつ}",
+              "mês passado"
+            ],
+            [
+              "きょねん",
+              "ano passado"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Como 今日 e 毎日, elas **não levam に**: きのう 見ました."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mashita"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kyonen"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    },
+    {
+      "id": "g-nani-shimashita",
+      "title": "何を しましたか: o que você fez?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**何を しましたか** pergunta o que alguém fez. Responda com o verbo da ação: レポートを 書きました."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Na segunda-feira, é comum perguntar: 週末は 何を しましたか (o que você fez no fim de semana?)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yuube"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yuube2"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-yomu",
+      "target": "{毎日|まいにち} しんぶんを {読|よ}みます。",
+      "translation": "Leio o jornal todo dia.",
+      "transliteration": "Mainichi shinbun o yomimasu."
+    },
+    {
+      "id": "s-nikki",
+      "target": "まいばん にっきを {書|か}きます。",
+      "translation": "Escrevo no diário toda noite.",
+      "transliteration": "Maiban nikki o kakimasu."
+    },
+    {
+      "id": "s-kiku",
+      "target": "{電車|でんしゃ}で おんがくを {聞|き}きます。",
+      "translation": "Ouço música no trem.",
+      "transliteration": "Densha de ongaku o kikimasu."
+    },
+    {
+      "id": "s-tegami",
+      "target": "{母|はは}は てがみを {書|か}きました。",
+      "translation": "Minha mãe escreveu uma carta.",
+      "transliteration": "Haha wa tegami o kakimashita."
+    },
+    {
+      "id": "s-mashita",
+      "target": "きのう えいがを {見|み}ました。",
+      "translation": "Ontem assisti a um filme.",
+      "transliteration": "Kinō eiga o mimashita."
+    },
+    {
+      "id": "s-masendeshita",
+      "target": "きのうは しんぶんを {読|よ}みませんでした。",
+      "translation": "Ontem não li o jornal.",
+      "transliteration": "Kinō wa shinbun o yomimasen deshita."
+    },
+    {
+      "id": "s-yuube",
+      "target": "ゆうべ {何|なに}を しましたか。",
+      "translation": "O que você fez ontem à noite?",
+      "transliteration": "Yūbe nani o shimashita ka."
+    },
+    {
+      "id": "s-yuube2",
+      "target": "レポートを {書|か}きました。",
+      "translation": "Escrevi um relatório.",
+      "transliteration": "Repōto o kakimashita."
+    },
+    {
+      "id": "s-kyonen",
+      "target": "きょねん {日本|にほん}へ {来|き}ました。",
+      "translation": "Vim ao Japão no ano passado.",
+      "transliteration": "Kyonen Nihon e kimashita."
+    },
+    {
+      "id": "s-v1",
+      "target": "{本|ほん}を {読|よ}みます。",
+      "translation": "Leio um livro.",
+      "transliteration": "Hon o yomimasu."
+    },
+    {
+      "id": "s-v2",
+      "target": "{本|ほん}を {読|よ}みません。",
+      "translation": "Não leio livros.",
+      "transliteration": "Hon o yomimasen."
+    },
+    {
+      "id": "s-v3",
+      "target": "{本|ほん}を {読|よ}みました。",
+      "translation": "Li um livro.",
+      "transliteration": "Hon o yomimashita."
+    },
+    {
+      "id": "s-v4",
+      "target": "{本|ほん}を {読|よ}みませんでした。",
+      "translation": "Não li o livro.",
+      "transliteration": "Hon o yomimasen deshita."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-fimdesemana",
+      "title": "O que você fez no fim de semana?",
+      "estimatedMinutes": 4,
+      "context": "Segunda-feira, antes da aula, a Ana e o Pedro contam o que fizeram no fim de semana.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "fs-1",
+          "speaker": "ana",
+          "target": "ペドロさん、{土|ど}よう{日|び}は {何|なに}を しましたか。",
+          "translation": "Pedro, o que você fez no sábado?",
+          "transliteration": "Pedoro-san, doyōbi wa nani o shimashita ka."
+        },
+        {
+          "id": "fs-2",
+          "speaker": "pedro",
+          "target": "デパートへ {行|い}きました。それから、えいがを {見|み}ました。",
+          "translation": "Fui à loja de departamentos. Depois, vi um filme.",
+          "transliteration": "Depāto e ikimashita. Sorekara, eiga o mimashita."
+        },
+        {
+          "id": "fs-3",
+          "speaker": "ana",
+          "target": "{何|なん}の えいがですか。",
+          "translation": "Que filme?",
+          "transliteration": "Nan no eiga desu ka."
+        },
+        {
+          "id": "fs-4",
+          "speaker": "pedro",
+          "target": "{日本|にほん}の アニメです。アナさんは？",
+          "translation": "Um anime japonês. E você, Ana?",
+          "transliteration": "Nihon no anime desu. Ana-san wa?"
+        },
+        {
+          "id": "fs-5",
+          "speaker": "ana",
+          "target": "わたしは うちで {本|ほん}を {読|よ}みました。おんがくも {聞|き}きました。",
+          "translation": "Eu li um livro em casa. Também ouvi música.",
+          "transliteration": "Watashi wa uchi de hon o yomimashita. Ongaku mo kikimashita.",
+          "note": "おんがくも = música **também** (も no lugar de を)."
+        },
+        {
+          "id": "fs-6",
+          "speaker": "pedro",
+          "target": "{日|にち}よう{日|び}も うちでしたか。",
+          "translation": "No domingo também ficou em casa?",
+          "transliteration": "Nichiyōbi mo uchi deshita ka."
+        },
+        {
+          "id": "fs-7",
+          "speaker": "ana",
+          "target": "いいえ、{日|にち}よう{日|び}は {友|とも}だちと テニスを しました。",
+          "translation": "Não, no domingo joguei tênis com uma amiga.",
+          "transliteration": "Iie, nichiyōbi wa tomodachi to tenisu o shimashita."
+        },
+        {
+          "id": "fs-8",
+          "speaker": "pedro",
+          "target": "いいですね。わたしは {日|にち}よう{日|び}に レポートを {書|か}きました。",
+          "translation": "Que bom. Eu escrevi um relatório no domingo.",
+          "transliteration": "Ii desu ne. Watashi wa nichiyōbi ni repōto o kakimashita."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete no passado: \"Ontem assisti a um filme.\"",
+      "type": "fill_blank",
+      "text": "きのう えいがを {見|み}[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ました"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ました",
+        "ます",
+        "ませんでした"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é o passado negativo de {行|い}きます?",
+      "type": "multiple_choice",
+      "question": "{行|い}きます",
+      "options": [
+        "{行|い}きませんでした",
+        "{行|い}きましたじゃありません",
+        "{行|い}きません"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "type": "multiple_choice",
+      "question": "Ontem à noite li o jornal.",
+      "options": [
+        "ゆうべ しんぶんを {読|よ}みました。",
+        "ゆうべに しんぶんを {読|よ}みました。",
+        "ゆうべ しんぶんを {読|よ}みます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"O que você fez ontem?\"",
+      "type": "fill_blank",
+      "text": "きのう {何|なに}を [[1]]か。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "しました"
+          ]
+        }
+      ],
+      "wordBank": [
+        "しました",
+        "します",
+        "でした"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "読みます",
+      "options": [
+        "よみます",
+        "どくみます",
+        "かきます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "聞きます",
+      "options": [
+        "ききます",
+        "ぶんきます",
+        "もんきます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "かきます (escrever)",
+      "options": [
+        "書",
+        "読",
+        "聞"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ゆうべ",
+      "options": [
+        "ontem à noite",
+        "ano passado",
+        "toda noite"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro e responda.",
+      "type": "listening",
+      "sentenceId": "fs-2",
+      "mode": "choose_text",
+      "question": "ペドロさんは {土|ど}よう{日|び}に {何|なに}を {見|み}ましたか。",
+      "options": [
+        "えいが",
+        "テレビ",
+        "まんが"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "fs-7",
+      "mode": "choose_text",
+      "question": "アナさんは {日|にち}よう{日|び}に {何|なに}を しましたか。",
+      "options": [
+        "テニス",
+        "レポート",
+        "かいもの"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-masendeshita",
+      "mode": "choose_text",
+      "options": [
+        "きのうは しんぶんを {読|よ}みました。",
+        "きのうは しんぶんを {読|よ}みませんでした。",
+        "{今日|きょう}は しんぶんを {読|よ}みません。"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Vim ao Japão no ano passado.\"",
+      "type": "ordering",
+      "tokens": [
+        "きょねん",
+        "{日本|にほん}",
+        "へ",
+        "{来|き}ました"
+      ],
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "きのうは {日|にち}よう{日|び}でした。あさ しんぶんを {読|よ}みました。ひるごはんの あと、てがみを {書|か}きました。よる、おんがくを {聞|き}きました。",
+      "question": "よる {何|なに}を しましたか。",
+      "options": [
+        "おんがくを {聞|き}きました。",
+        "てがみを {書|か}きました。",
+        "しんぶんを {読|よ}みました。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

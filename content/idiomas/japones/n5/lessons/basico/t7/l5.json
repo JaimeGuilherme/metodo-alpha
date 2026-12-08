@@ -1,0 +1,679 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l5",
+  "topicId": "basico-t7",
+  "title": "Permissão e proibição: 〜てもいいです / 〜てはいけません",
+  "summary": "Pedir e dar permissão (しゃしんを とっても いいですか) e dizer o que é proibido (たばこを すっては いけません), com as respostas educadas.",
+  "objectives": [
+    "Pedir permissão com 〜ても いいですか",
+    "Dar permissão com 〜ても いいです",
+    "Proibir com 〜ては いけません",
+    "Responder com ええ、どうぞ / すみません、ちょっと…"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-suimasu",
+      "term": "すいます",
+      "meaning": "fumar; inspirar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "suimasu",
+      "exampleSentenceIds": [
+        "s-suu"
+      ],
+      "note": "Forma de dicionário: すう. たばこを すいます."
+    },
+    {
+      "id": "v-tabako",
+      "term": "たばこ",
+      "meaning": "cigarro",
+      "pos": "substantivo",
+      "transliteration": "tabako",
+      "exampleSentenceIds": [
+        "s-suu"
+      ],
+      "note": "Palavra antiga, vinda do português \"tabaco\"."
+    },
+    {
+      "id": "v-tomemasu",
+      "term": "とめます",
+      "meaning": "estacionar; parar (algo)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "tomemasu",
+      "exampleSentenceIds": [
+        "s-tomeru"
+      ],
+      "note": "Forma de dicionário: とめる."
+    },
+    {
+      "id": "v-iremasu",
+      "term": "{入|い}れます",
+      "meaning": "colocar dentro; pôr",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "iremasu",
+      "exampleSentenceIds": [
+        "s-ireru"
+      ],
+      "note": "Forma de dicionário: 入れる. Não confunda com 入ります (entrar)."
+    },
+    {
+      "id": "v-sawarimasu",
+      "term": "さわります",
+      "meaning": "tocar (com a mão)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "sawarimasu",
+      "exampleSentenceIds": [
+        "s-sawaru"
+      ],
+      "note": "Forma de dicionário: さわる. O que se toca leva に."
+    },
+    {
+      "id": "v-chuushajou",
+      "term": "ちゅうしゃじょう",
+      "meaning": "estacionamento",
+      "pos": "substantivo",
+      "transliteration": "chūshajō",
+      "exampleSentenceIds": [
+        "s-tomeru"
+      ]
+    },
+    {
+      "id": "v-kyoushitsu",
+      "term": "きょうしつ",
+      "meaning": "sala de aula",
+      "pos": "substantivo",
+      "transliteration": "kyōshitsu",
+      "exampleSentenceIds": [
+        "s-kyoushitsu"
+      ]
+    },
+    {
+      "id": "v-pen",
+      "term": "ペン",
+      "meaning": "caneta",
+      "pos": "substantivo",
+      "transliteration": "pen",
+      "exampleSentenceIds": [
+        "s-pen"
+      ]
+    },
+    {
+      "id": "v-dame",
+      "term": "だめ",
+      "meaning": "não pode; não dá",
+      "pos": "adjetivo な",
+      "transliteration": "dame",
+      "exampleSentenceIds": [
+        "s-dame"
+      ],
+      "note": "Direto. Com desconhecidos, prefira すみません、ちょっと…"
+    },
+    {
+      "id": "v-shiken",
+      "term": "しけん",
+      "meaning": "exame; prova",
+      "pos": "substantivo",
+      "transliteration": "shiken",
+      "exampleSentenceIds": [
+        "s-pen"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-temoii",
+      "title": "〜ても いいです(か): permissão",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Pedir permissão",
+          "slots": [
+            {
+              "text": "しゃしんを",
+              "fixed": false
+            },
+            {
+              "text": "とって",
+              "role": "forma て",
+              "fixed": false
+            },
+            {
+              "text": "も いいですか",
+              "role": "posso…?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**Forma て + も いいです** = \"pode…\". Com **か**, vira pedido de permissão: とっても いいですか = posso tirar (fotos)?"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Resposta",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "ええ、どうぞ。/ ええ、いいですよ。",
+              "sim, à vontade"
+            ],
+            [
+              "すみません、ちょっと…。",
+              "desculpe, é que… (não)"
+            ],
+            [
+              "すみません、〜ては いけません。",
+              "não é permitido (regra)"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-totte"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dozo"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-suwatte"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-temoii",
+          "title": "Posso…?",
+          "dimensions": [
+            {
+              "key": "verbo",
+              "label": "Verbo",
+              "values": [
+                {
+                  "key": "toru",
+                  "label": "tirar foto"
+                },
+                {
+                  "key": "tomeru",
+                  "label": "estacionar"
+                },
+                {
+                  "key": "taberu",
+                  "label": "comer"
+                },
+                {
+                  "key": "suwaru",
+                  "label": "sentar"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "verbo": "toru"
+              },
+              "sentenceId": "s-totte"
+            },
+            {
+              "coords": {
+                "verbo": "tomeru"
+              },
+              "sentenceId": "s-tomeru"
+            },
+            {
+              "coords": {
+                "verbo": "taberu"
+              },
+              "sentenceId": "s-kyoushitsu"
+            },
+            {
+              "coords": {
+                "verbo": "suwaru"
+              },
+              "sentenceId": "s-suwatte"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-tewaikenai",
+      "title": "〜ては いけません: proibição",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Forma て + は いけません** = \"não é permitido…\", \"não pode…\". Soa como **regra** (de um lugar, de uma escola). O は se lê **wa**."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Para recusar um pedido pessoal, いけません soa forte demais. Prefira **すみません、ちょっと…** e deixe いけません para regras."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em templos, museus e trens, é comum ver avisos de proibição: 写真を とらないでください, たばこを すわないでください (forma ない, Tópico 8)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ikemasen"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-suu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sawaru"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-totte",
+      "target": "ここで しゃしんを とっても いいですか。",
+      "translation": "Posso tirar fotos aqui?",
+      "transliteration": "Koko de shashin o tottemo ii desu ka."
+    },
+    {
+      "id": "s-dozo",
+      "target": "ええ、どうぞ。",
+      "translation": "Sim, à vontade.",
+      "transliteration": "Ē, dōzo."
+    },
+    {
+      "id": "s-ikemasen",
+      "target": "すみません、しゃしんを とっては いけません。",
+      "translation": "Desculpe, não é permitido tirar fotos.",
+      "transliteration": "Sumimasen, shashin o totte wa ikemasen."
+    },
+    {
+      "id": "s-suu",
+      "target": "ここで たばこを すっては いけません。",
+      "translation": "Não é permitido fumar aqui.",
+      "transliteration": "Koko de tabako o sutte wa ikemasen."
+    },
+    {
+      "id": "s-tomeru",
+      "target": "ちゅうしゃじょうに {車|くるま}を とめても いいですか。",
+      "translation": "Posso estacionar o carro no estacionamento?",
+      "transliteration": "Chūshajō ni kuruma o tometemo ii desu ka."
+    },
+    {
+      "id": "s-ireru",
+      "target": "コーヒーに さとうを {入|い}れても いいですか。",
+      "translation": "Posso pôr açúcar no café?",
+      "transliteration": "Kōhī ni satō o iretemo ii desu ka."
+    },
+    {
+      "id": "s-sawaru",
+      "target": "この えに さわっては いけません。",
+      "translation": "Não é permitido tocar nesta pintura.",
+      "transliteration": "Kono e ni sawatte wa ikemasen."
+    },
+    {
+      "id": "s-kyoushitsu",
+      "target": "きょうしつで {食|た}べても いいですか。",
+      "translation": "Posso comer na sala de aula?",
+      "transliteration": "Kyōshitsu de tabetemo ii desu ka."
+    },
+    {
+      "id": "s-pen",
+      "target": "しけんで ペンを つかっても いいですか。",
+      "translation": "Posso usar caneta na prova?",
+      "transliteration": "Shiken de pen o tsukattemo ii desu ka."
+    },
+    {
+      "id": "s-enpitsu",
+      "target": "いいえ、えんぴつで {書|か}いてください。",
+      "translation": "Não, escreva a lápis, por favor.",
+      "transliteration": "Iie, enpitsu de kaite kudasai."
+    },
+    {
+      "id": "s-dame",
+      "target": "ここは だめです。",
+      "translation": "Aqui não pode.",
+      "transliteration": "Koko wa dame desu."
+    },
+    {
+      "id": "s-chotto",
+      "target": "すみません、ちょっと…。",
+      "translation": "Desculpe, é que…",
+      "transliteration": "Sumimasen, chotto…"
+    },
+    {
+      "id": "s-suwatte",
+      "target": "ここに すわっても いいですか。",
+      "translation": "Posso me sentar aqui?",
+      "transliteration": "Koko ni suwattemo ii desu ka."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-museu",
+      "title": "As regras do museu",
+      "estimatedMinutes": 4,
+      "context": "O Pedro e a Ana visitam um museu de arte e conversam com a funcionária.",
+      "speakers": [
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "kakariin",
+          "name": "Funcionária",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ms-1",
+          "speaker": "pedro",
+          "target": "すみません、ここで しゃしんを とっても いいですか。",
+          "translation": "Com licença, posso tirar fotos aqui?",
+          "transliteration": "Sumimasen, koko de shashin o tottemo ii desu ka."
+        },
+        {
+          "id": "ms-2",
+          "speaker": "kakariin",
+          "target": "すみません、この へやでは しゃしんを とっては いけません。",
+          "translation": "Desculpe, nesta sala não é permitido tirar fotos.",
+          "transliteration": "Sumimasen, kono heya de wa shashin o totte wa ikemasen.",
+          "note": "では = で + は (\"nesta sala, em contraste\")."
+        },
+        {
+          "id": "ms-3",
+          "speaker": "kakariin",
+          "target": "でも、{外|そと}の にわでは とっても いいですよ。",
+          "translation": "Mas no jardim lá fora pode, viu?",
+          "transliteration": "Demo, soto no niwa de wa tottemo ii desu yo."
+        },
+        {
+          "id": "ms-4",
+          "speaker": "pedro",
+          "target": "{分|わ}かりました。",
+          "translation": "Entendi.",
+          "transliteration": "Wakarimashita."
+        },
+        {
+          "id": "ms-5",
+          "speaker": "ana",
+          "target": "すみません、この いすに すわっても いいですか。",
+          "translation": "Com licença, posso me sentar nesta cadeira?",
+          "transliteration": "Sumimasen, kono isu ni suwattemo ii desu ka."
+        },
+        {
+          "id": "ms-6",
+          "speaker": "kakariin",
+          "target": "ええ、どうぞ。",
+          "translation": "Sim, à vontade.",
+          "transliteration": "Ē, dōzo."
+        },
+        {
+          "id": "ms-7",
+          "speaker": "pedro",
+          "target": "あ、えに さわっても いいですか。",
+          "translation": "Ah, posso tocar nas pinturas?",
+          "transliteration": "A, e ni sawattemo ii desu ka."
+        },
+        {
+          "id": "ms-8",
+          "speaker": "kakariin",
+          "target": "いいえ、さわっては いけません。{見|み}てください。",
+          "translation": "Não, não é permitido tocar. Só olhe, por favor.",
+          "transliteration": "Iie, sawatte wa ikemasen. Mite kudasai."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Posso tirar fotos aqui?\"",
+      "type": "fill_blank",
+      "text": "ここで しゃしんを とって[[1]] いいですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "も"
+          ]
+        }
+      ],
+      "wordBank": [
+        "も",
+        "は",
+        "を"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Posso me sentar aqui?\"",
+      "type": "fill_blank",
+      "text": "ここに [[1]]も いいですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "すわって"
+          ]
+        }
+      ],
+      "wordBank": [
+        "すわって",
+        "すわりて",
+        "すわんで"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não é permitido fumar aqui.\"",
+      "type": "fill_blank",
+      "text": "ここで たばこを すって[[1]] いけません。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "は"
+          ]
+        }
+      ],
+      "wordBank": [
+        "は",
+        "も",
+        "を"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Um colega pede emprestado seu dicionário, mas você precisa dele agora. Qual resposta é a mais adequada?",
+      "explanation": "いけません e だめ soam duros num pedido pessoal.",
+      "type": "multiple_choice",
+      "question": "じしょを かりても いいですか。",
+      "options": [
+        "すみません、ちょっと…。",
+        "いいえ、かりては いけません。",
+        "だめです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "{入|い}れます",
+      "options": [
+        "colocar dentro",
+        "entrar",
+        "estacionar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ちゅうしゃじょう",
+      "options": [
+        "estacionamento",
+        "sala de aula",
+        "museu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "入れます",
+      "options": [
+        "いれます",
+        "はいれます",
+        "にゅうれます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a funcionária e responda.",
+      "type": "listening",
+      "sentenceId": "ms-3",
+      "mode": "choose_text",
+      "question": "どこで しゃしんを とっても いいですか。",
+      "options": [
+        "{外|そと}の にわ",
+        "この へや",
+        "きょうしつ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a funcionária: pode tocar nas pinturas?",
+      "type": "listening",
+      "sentenceId": "ms-8",
+      "mode": "choose_text",
+      "question": "えに さわっても いいですか。",
+      "options": [
+        "さわっては いけません",
+        "さわっても いいです",
+        "どうぞ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-suu",
+      "mode": "choose_text",
+      "options": [
+        "ここで たばこを すっては いけません。",
+        "ここで たばこを すっても いいです。",
+        "ここで たばこを すってください。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Posso estacionar o carro?\"",
+      "type": "ordering",
+      "tokens": [
+        "{車|くるま}を",
+        "とめても",
+        "いいですか"
+      ],
+      "distractors": [
+        "とめては"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-dozo",
+      "mode": "dictation",
+      "accept": [
+        "ええ、どうぞ。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "【としょかんの ルール】\n・{本|ほん}を {読|よ}んでも いいです。\n・しずかに してください。\n・{食|た}べては いけません。\n・おみずを {飲|の}んでも いいです。",
+      "question": "としょかんで {何|なに}を しては いけませんか。",
+      "options": [
+        "{食|た}べては いけません。",
+        "{本|ほん}を {読|よ}んでは いけません。",
+        "おみずを {飲|の}んでは いけません。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

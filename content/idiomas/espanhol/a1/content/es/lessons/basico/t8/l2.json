@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t8-l2",
+  "topicId": "basico-t8",
+  "title": "¿Cómo estás?",
+  "summary": "Ser × estar com estados físicos e emocionais, e as expressões tener hambre, sed, sueño e prisa.",
+  "objectives": [
+    "Distinguir ser (como é) de estar (como está)",
+    "Dizer como você está com estar + adjetivo",
+    "Usar tener hambre, sed, sueño e prisa",
+    "Não cair em embarazada"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-cansado",
+      "term": "cansado, cansada",
+      "meaning": "cansado, cansada",
+      "pos": "adj.",
+      "transliteration": "/kanˈsado, kanˈsada/",
+      "exampleSentenceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "v-contento",
+      "term": "contento, contenta",
+      "meaning": "contente, feliz",
+      "pos": "adj.",
+      "transliteration": "/konˈtento, konˈtenta/",
+      "exampleSentenceIds": [
+        "s15"
+      ],
+      "note": "Estado do momento: estoy contento. Com o -o no fim: contento, contenta."
+    },
+    {
+      "id": "v-triste",
+      "term": "triste",
+      "meaning": "triste",
+      "pos": "adj.",
+      "transliteration": "/ˈtɾiste/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Uma forma só; plural tristes."
+    },
+    {
+      "id": "v-nervioso",
+      "term": "nervioso, nerviosa",
+      "meaning": "nervoso, nervosa",
+      "pos": "adj.",
+      "transliteration": "/neɾˈbjoso, neɾˈbjosa/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Com i: nervioso."
+    },
+    {
+      "id": "v-ocupado",
+      "term": "ocupado, ocupada",
+      "meaning": "ocupado, ocupada",
+      "pos": "adj.",
+      "transliteration": "/okuˈpado, okuˈpada/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-enfadado",
+      "term": "enfadado, enfadada",
+      "meaning": "bravo, brava; irritado",
+      "pos": "adj.",
+      "transliteration": "/enfaˈdado, enfaˈdada/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Na América, se diz enojado."
+    },
+    {
+      "id": "v-enfermo",
+      "term": "enfermo, enferma",
+      "meaning": "doente",
+      "pos": "adj.",
+      "transliteration": "/enˈfeɾmo, enˈfeɾma/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "Doente é enfermo; quem cuida é el enfermero, la enfermera."
+    },
+    {
+      "id": "v-preocupado",
+      "term": "preocupado, preocupada",
+      "meaning": "preocupado, preocupada",
+      "pos": "adj.",
+      "transliteration": "/pɾeokuˈpado, pɾeokuˈpada/",
+      "exampleSentenceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "v-tener-hambre",
+      "term": "tener hambre",
+      "meaning": "ter fome",
+      "pos": "expressão",
+      "transliteration": "/teˈneɾ ˈambɾe/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "≠ português: fome se tem, não se está (✗ estoy con hambre). Hambre é feminino com el: mucha hambre.",
+      "tags": [
+        "expresion"
+      ]
+    },
+    {
+      "id": "v-tener-sed",
+      "term": "tener sed",
+      "meaning": "ter sede",
+      "pos": "expressão",
+      "transliteration": "/teˈneɾ ˈsed/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "≠ português: ✗ estoy con sed → ✓ tengo sed (mucha sed).",
+      "tags": [
+        "expresion"
+      ]
+    },
+    {
+      "id": "v-tener-sueno",
+      "term": "tener sueño",
+      "meaning": "ter sono",
+      "pos": "expressão",
+      "transliteration": "/teˈneɾ ˈsweɲo/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "≠ português: ✗ estoy con sueño → ✓ tengo sueño (mucho sueño). El sueño também é o sonho.",
+      "tags": [
+        "expresion"
+      ]
+    },
+    {
+      "id": "v-tener-prisa",
+      "term": "tener prisa",
+      "meaning": "estar com pressa",
+      "pos": "expressão",
+      "transliteration": "/teˈneɾ ˈpɾisa/",
+      "exampleSentenceIds": [
+        "s12"
+      ],
+      "note": "≠ português: ✗ estoy con prisa → ✓ tengo prisa (mucha prisa).",
+      "tags": [
+        "expresion"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Ser × estar",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os dois verbos são \"ser/estar\" em português, mas a divisão é clara: **ser** diz como a pessoa ou a coisa é (aparência, jeito, profissão, origem); **estar** diz como ela está agora (estado, humor, saúde) e onde está. Por isso a mesma pessoa pode ser simpática e estar cansada."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "ser (como é)",
+            "estar (como está)"
+          ],
+          "rows": [
+            [
+              "pergunta",
+              "¿Cómo es Lucía?",
+              "¿Cómo está Lucía?"
+            ],
+            [
+              "resposta",
+              "Es simpática y morena.",
+              "Está cansada."
+            ],
+            [
+              "também",
+              "profissão e origem: es enfermera, es de Madrid",
+              "lugar: está en casa"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Soy cansada. → ✓ Estoy cansada.\n\n✗ Estoy enfermera. → ✓ Soy enfermera.\n\n✗ Soy bien. → ✓ Estoy bien."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Heterotônicos: em **policía** (po-li-CÍ-a) a força cai no í; em português é po-LÍ-cia. O acento escrito espanhol sempre mostra a sílaba forte: confie nele."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Estados: estoy cansado, estoy contenta",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Com **estar**, o adjetivo também concorda: **Javier está ocupado**, **Lucía está cansada**, **los chicos están contentos**. Para perguntar: **¿Cómo estás?** **¿Estás bien?** **¿Por qué estás triste?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Estoy chateado. → ✓ Estoy enfadado (bravo, irritado) ou Estoy triste (chateado, magoado).\n\n✗ Estoy embarazada (querendo dizer envergonhada). → embarazada é grávida! Envergonhada é avergonzada."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Tener hambre, sed, sueño e prisa",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Fome, sede, sono e pressa se **têm** em espanhol: **tengo hambre**, **¿tienes sed?**, **tengo sueño**, **tengo prisa**. Para intensificar, **mucho/mucha**, que concorda com o substantivo: **mucha hambre**, **mucha sed**, **mucha prisa**, mas **mucho sueño**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Português",
+            "Espanhol"
+          ],
+          "rows": [
+            [
+              "estou com fome",
+              "tengo hambre"
+            ],
+            [
+              "estou com sede",
+              "tengo sed"
+            ],
+            [
+              "estou com sono",
+              "tengo sueño"
+            ],
+            [
+              "estou com pressa",
+              "tengo prisa"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Estoy con hambre. → ✓ Tengo hambre.\n\n✗ Tengo mucho hambre. → ✓ Tengo mucha hambre.\n\n✗ Tengo mucha sueño. → ✓ Tengo mucho sueño."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e6",
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Lucía es simpática, pero hoy está cansada.",
+      "translation": "A Lucía é simpática, mas hoje está cansada."
+    },
+    {
+      "id": "s2",
+      "target": "¿Cómo estás?",
+      "translation": "Como você está?"
+    },
+    {
+      "id": "s4",
+      "target": "Javier está muy ocupado.",
+      "translation": "O Javier está muito ocupado."
+    },
+    {
+      "id": "s5",
+      "target": "¿Por qué estás triste?",
+      "translation": "Por que você está triste?"
+    },
+    {
+      "id": "s6",
+      "target": "Estoy nervioso porque tengo un examen.",
+      "translation": "Estou nervoso porque tenho uma prova."
+    },
+    {
+      "id": "s7",
+      "target": "No estoy enfadado, estoy preocupado.",
+      "translation": "Não estou bravo, estou preocupado."
+    },
+    {
+      "id": "s8",
+      "target": "Thiago está enfermo.",
+      "translation": "O Thiago está doente."
+    },
+    {
+      "id": "s9",
+      "target": "¿Tienes hambre, Thiago?",
+      "translation": "Você está com fome, Thiago?"
+    },
+    {
+      "id": "s10",
+      "target": "No, pero tengo mucha sed.",
+      "translation": "Não, mas estou com muita sede."
+    },
+    {
+      "id": "s11",
+      "target": "Tengo mucho sueño.",
+      "translation": "Estou com muito sono."
+    },
+    {
+      "id": "s12",
+      "target": "Lo siento, tengo prisa.",
+      "translation": "Desculpa, estou com pressa."
+    },
+    {
+      "id": "s13",
+      "target": "Estoy bien, gracias.",
+      "translation": "Estou bem, obrigado."
+    },
+    {
+      "id": "s14",
+      "target": "Soy enfermera y estoy en el hospital.",
+      "translation": "Sou enfermeira e estou no hospital."
+    },
+    {
+      "id": "s15",
+      "target": "Mateo siempre está contento.",
+      "translation": "O Mateo está sempre contente."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Depois do plantão",
+      "context": "Terça, 3 de novembro, às 7h30. A Lucía volta do plantão da noite e encontra a Júlia na cozinha.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Buenos días, Lucía. ¿Cómo estás?",
+          "translation": "Bom dia, Lucía. Como você está?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Estoy muy cansada. Tengo mucho sueño.",
+          "translation": "Estou muito cansada. Estou com muito sono.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Tienes hambre? Hay pan y café.",
+          "translation": "Está com fome? Tem pão e café.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-4",
+          "target": "No, gracias. Pero tengo sed.",
+          "translation": "Não, obrigada. Mas estou com sede.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Hay agua en la nevera.",
+          "translation": "Tem água na geladeira.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-6",
+          "target": "¿Y tú? Estás un poco nerviosa, ¿no?",
+          "translation": "E você? Está um pouco nervosa, né?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-7",
+          "target": "Sí, estoy preocupada. Hoy tengo mucho trabajo.",
+          "translation": "Estou, estou preocupada. Hoje tenho muito trabalho.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-8",
+          "target": "Tranquila, eres una arquitecta muy buena.",
+          "translation": "Calma, você é uma arquiteta muito boa.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-9",
+          "target": "¡Son las ocho y media! Tengo prisa.",
+          "translation": "São oito e meia! Estou com pressa.",
+          "note": "A Júlia quase disse ✗ Estoy con prisa. Pressa, fome, sede e sono se têm: tengo prisa.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-10",
+          "target": "¡Hasta luego! Yo me acuesto.",
+          "translation": "Até mais! Eu vou me deitar.",
+          "speaker": "lucia"
+        }
+      ],
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d2",
+      "title": "Um dia difícil",
+      "context": "Terça, 3 de novembro, às 13h30, no escritório. A Júlia acha o Javier diferente.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "javier",
+          "name": "Javier",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Javier, ¿estás enfadado?",
+          "translation": "Javier, você está bravo?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "No, no estoy enfadado. Estoy muy ocupado.",
+          "translation": "Não, não estou bravo. Estou muito ocupado.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-3",
+          "target": "Y estoy un poco nervioso, porque hoy es un día difícil.",
+          "translation": "E estou um pouco nervoso, porque hoje é um dia difícil.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-4",
+          "target": "¿Comemos juntos a las dos?",
+          "translation": "A gente almoça junto às duas?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "Lo siento, hoy no puedo. Tengo prisa.",
+          "translation": "Desculpa, hoje não posso. Estou com pressa.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-6",
+          "target": "¡Qué pena! Yo tengo mucha hambre.",
+          "translation": "Que pena! Eu estou com muita fome.",
+          "speaker": "julia"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual verbo completa?",
+      "question": "Lucía ___ cansada.",
+      "options": [
+        "está",
+        "es",
+        "tiene"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Estado do momento: estar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual verbo completa?",
+      "question": "Lucía ___ enfermera.",
+      "options": [
+        "es",
+        "está",
+        "tiene"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Profissão: ser.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Estou bem, obrigado.\"",
+      "question": "Estou bem, obrigado.",
+      "options": [
+        "Estoy bien, gracias.",
+        "Soy bien, gracias.",
+        "Tengo bien, gracias."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com estar (yo).",
+      "text": "No [[a]] enfadado, estoy preocupado.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "estoy"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa?",
+      "question": "Javier está muy ___.",
+      "options": [
+        "ocupado",
+        "ocupada",
+        "ocupados"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Escolha a frase certa: \"Estou com fome.\"",
+      "question": "Estou com fome.",
+      "options": [
+        "Tengo hambre.",
+        "Estoy con hambre.",
+        "Soy hambre."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Fome se tem: tengo hambre.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Estou com muito sono.\"",
+      "text": "Tengo [[a]] sueño.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "mucho"
+          ]
+        }
+      ],
+      "explanation": "Sueño é masculino: mucho sueño.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual forma completa?",
+      "question": "Tengo ___ sed.",
+      "options": [
+        "mucha",
+        "mucho",
+        "muy"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Sed é feminino: mucha sed.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s1",
+      "mode": "choose_text",
+      "options": [
+        "Lucía es simpática, pero hoy está cansada.",
+        "Lucía es simpática, pero hoy está triste.",
+        "Lucía está cansada, pero es simpática."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s12",
+      "mode": "choose_translation",
+      "options": [
+        "Desculpa, estou com pressa.",
+        "Desculpa, estou com sono.",
+        "Desculpa, estou com fome."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s6",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s10",
+      "mode": "dictation",
+      "accept": [
+        "No, pero tengo mucha sed."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Em espanhol, embarazada é…",
+      "question": "embarazada",
+      "options": [
+        "grávida",
+        "envergonhada",
+        "cansada"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Falso amigo perigoso: envergonhada é avergonzada.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d1-9",
+        "d1-10",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

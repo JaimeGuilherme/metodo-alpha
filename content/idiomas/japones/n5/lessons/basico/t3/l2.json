@@ -1,0 +1,1007 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l2",
+  "topicId": "basico-t3",
+  "title": "Estudantes e professores: の, も e os sufixos さん/くん/ちゃん",
+  "summary": "A partícula の (\"de\"), a partícula も (\"também\") e como chamar as pessoas. Kanji: 学, 生, 先, 山, 川 e 田.",
+  "objectives": [
+    "Ligar substantivos com の (わたしの先生, ブラジルのコーヒー)",
+    "Dizer \"também\" e \"também não\" com も",
+    "Usar さん, くん, ちゃん e 先生 corretamente",
+    "Ler e escrever 学, 生, 先, 山, 川 e 田"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "学",
+      "生",
+      "先",
+      "山",
+      "川",
+      "田"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-gaku",
+      "char": "学",
+      "script": "kanji",
+      "meaning": "estudo; aprender",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ガク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "まな.ぶ"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{学生|がくせい}",
+          "meaning": "estudante",
+          "vocabId": "v-gakusei"
+        }
+      ],
+      "mnemonic": "Uma criança (子) sob um telhado, com ideias saindo pelo alto: estudando."
+    },
+    {
+      "id": "k-sei",
+      "char": "生",
+      "script": "kanji",
+      "meaning": "vida; nascer",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "セイ",
+            "ショウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "い.きる",
+            "う.まれる",
+            "なま"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{学生|がくせい}",
+          "meaning": "estudante",
+          "vocabId": "v-gakusei"
+        },
+        {
+          "word": "{先生|せんせい}",
+          "meaning": "professor(a)",
+          "vocabId": "v-sensei"
+        }
+      ],
+      "mnemonic": "Um broto saindo da terra: vida."
+    },
+    {
+      "id": "k-saki",
+      "char": "先",
+      "script": "kanji",
+      "meaning": "antes; à frente",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "セン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "さき"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{先生|せんせい}",
+          "meaning": "professor(a)",
+          "vocabId": "v-sensei"
+        },
+        {
+          "word": "{先|さき}",
+          "meaning": "à frente; antes"
+        }
+      ],
+      "mnemonic": "Pés que vão à frente: quem \"nasceu antes\" (先生) ensina."
+    },
+    {
+      "id": "k-yama",
+      "char": "山",
+      "script": "kanji",
+      "meaning": "montanha",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "サン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "やま"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{山|やま}",
+          "meaning": "montanha",
+          "vocabId": "v-yama"
+        },
+        {
+          "word": "ふじ{山|さん}",
+          "meaning": "monte Fuji"
+        },
+        {
+          "word": "{山田|やまだ}さん",
+          "meaning": "Yamada (sobrenome)"
+        }
+      ],
+      "mnemonic": "Três picos: o do meio é o mais alto."
+    },
+    {
+      "id": "k-kawa",
+      "char": "川",
+      "script": "kanji",
+      "meaning": "rio",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "セン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "かわ"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{川|かわ}",
+          "meaning": "rio",
+          "vocabId": "v-kawa"
+        },
+        {
+          "word": "{山川|やまかわ}さん",
+          "meaning": "Yamakawa (sobrenome)"
+        }
+      ],
+      "mnemonic": "Três linhas de água correndo."
+    },
+    {
+      "id": "k-ta",
+      "char": "田",
+      "script": "kanji",
+      "meaning": "arrozal",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "デン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "た"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{山田|やまだ}さん",
+          "meaning": "Yamada (sobrenome)"
+        }
+      ],
+      "mnemonic": "Um arrozal visto de cima, dividido em quatro canteiros."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-gakusei",
+      "term": "{学生|がくせい}",
+      "meaning": "estudante",
+      "pos": "substantivo",
+      "transliteration": "gakusei",
+      "exampleSentenceIds": [
+        "s-gakusei"
+      ],
+      "note": "No Japão, 学生 é quem estuda em tempo integral (escola, faculdade)."
+    },
+    {
+      "id": "v-sensei",
+      "term": "{先生|せんせい}",
+      "meaning": "professor(a); doutor(a)",
+      "pos": "substantivo",
+      "transliteration": "sensei",
+      "exampleSentenceIds": [
+        "s-sensei",
+        "s-no-sensei"
+      ],
+      "note": "Também é título depois do nome: 山田先生 (Prof. Yamada). Nunca se usa para si mesmo."
+    },
+    {
+      "id": "v-yama",
+      "term": "{山|やま}",
+      "meaning": "montanha",
+      "pos": "substantivo",
+      "transliteration": "yama",
+      "exampleSentenceIds": [
+        "s-yama"
+      ]
+    },
+    {
+      "id": "v-kawa",
+      "term": "{川|かわ}",
+      "meaning": "rio",
+      "pos": "substantivo",
+      "transliteration": "kawa",
+      "exampleSentenceIds": [
+        "s-kawa"
+      ],
+      "note": "Depois de nome, costuma virar がわ: すみだがわ (rio Sumida)."
+    },
+    {
+      "id": "v-san",
+      "term": "〜さん",
+      "meaning": "(sufixo) Sr., Sra.",
+      "pos": "sufixo",
+      "transliteration": "-san",
+      "exampleSentenceIds": [
+        "s-san"
+      ]
+    },
+    {
+      "id": "v-kun",
+      "term": "〜くん",
+      "meaning": "(sufixo) para meninos e rapazes",
+      "pos": "sufixo",
+      "transliteration": "-kun",
+      "exampleSentenceIds": [
+        "s-kun"
+      ]
+    },
+    {
+      "id": "v-chan",
+      "term": "〜ちゃん",
+      "meaning": "(sufixo) carinhoso: crianças, amigas próximas",
+      "pos": "sufixo",
+      "transliteration": "-chan",
+      "exampleSentenceIds": [
+        "s-chan"
+      ]
+    },
+    {
+      "id": "v-senpai",
+      "term": "せんぱい",
+      "meaning": "veterano(a); colega mais antigo(a)",
+      "pos": "substantivo",
+      "transliteration": "senpai",
+      "exampleSentenceIds": [
+        "s-senpai"
+      ]
+    },
+    {
+      "id": "v-kouhai",
+      "term": "こうはい",
+      "meaning": "calouro(a); colega mais novo(a)",
+      "pos": "substantivo",
+      "transliteration": "kōhai",
+      "exampleSentenceIds": [
+        "s-kouhai"
+      ]
+    },
+    {
+      "id": "v-kurasu",
+      "term": "クラス",
+      "meaning": "turma; classe",
+      "pos": "substantivo",
+      "transliteration": "kurasu",
+      "exampleSentenceIds": [
+        "s-kurasu"
+      ]
+    },
+    {
+      "id": "v-kurasumeeto",
+      "term": "クラスメート",
+      "meaning": "colega de turma",
+      "pos": "substantivo",
+      "transliteration": "kurasumēto",
+      "exampleSentenceIds": [
+        "s-kurasumeeto"
+      ]
+    },
+    {
+      "id": "v-minasan",
+      "term": "みなさん",
+      "meaning": "vocês todos; pessoal (educado)",
+      "pos": "substantivo",
+      "transliteration": "minasan",
+      "exampleSentenceIds": [
+        "s-minasan"
+      ],
+      "note": "Versão educada de みんな."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-no",
+      "title": "の: \"de\" (posse e pertencimento)",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**A の B** = \"B de A\". A ordem é a **contrária** do português: primeiro o dono ou o grupo, depois a coisa."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Japonês",
+            "Português"
+          ],
+          "rows": [
+            [
+              "わたしの ノート",
+              "o caderno **de** mim (o meu caderno)"
+            ],
+            [
+              "さくらスクールの {学生|がくせい}",
+              "aluno **da** Escola Sakura"
+            ],
+            [
+              "ブラジルの コーヒー",
+              "café **do** Brasil"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Dá para encadear: わたしの クラスの せんせい = o professor da minha turma."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-no-sensei"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kurasu"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-no",
+          "title": "の: posse, pertencimento e origem",
+          "dimensions": [
+            {
+              "key": "rel",
+              "label": "Relação",
+              "values": [
+                {
+                  "key": "posse",
+                  "label": "Posse"
+                },
+                {
+                  "key": "grupo",
+                  "label": "Pertencimento"
+                },
+                {
+                  "key": "origem",
+                  "label": "Origem"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "rel": "posse"
+              },
+              "sentenceId": "s-no-mine"
+            },
+            {
+              "coords": {
+                "rel": "grupo"
+              },
+              "sentenceId": "s-kun"
+            },
+            {
+              "coords": {
+                "rel": "origem"
+              },
+              "sentenceId": "s-no-coffee"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-mo",
+      "title": "も: \"também\"",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Troque は por **も** para dizer \"também\". Funciona na afirmativa e na negativa (\"também não\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Partícula",
+            "Frase",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "は",
+              "わたしは {学生|がくせい}です。",
+              "Eu sou estudante."
+            ],
+            [
+              "も",
+              "マリアさんも {学生|がくせい}です。",
+              "A Maria também é estudante."
+            ],
+            [
+              "も (negativa)",
+              "わたしも {日本人|にほんじん}じゃありません。",
+              "Eu também não sou japonês."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "も **substitui** は: nunca diga はも."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "〜も〜も = \"tanto… quanto…\": アナさんも ペドロさんも ブラジルじんです."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mo1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mo2"
+        }
+      ],
+      "practice": [
+        "e2"
+      ]
+    },
+    {
+      "id": "g-sufixos",
+      "title": "さん, くん, ちゃん e 先生",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Sufixo",
+            "Para quem",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "〜さん",
+              "quase todos (Sr., Sra.)",
+              "{山川|やまかわ}さん"
+            ],
+            [
+              "〜くん",
+              "meninos, rapazes",
+              "けんくん"
+            ],
+            [
+              "〜ちゃん",
+              "crianças, amigas próximas",
+              "ゆいちゃん"
+            ],
+            [
+              "〜{先生|せんせい}",
+              "professores e médicos",
+              "{山田|やまだ}{先生|せんせい}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Nunca use sufixo no **próprio** nome: わたしは アナです (e não アナさんです)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Entre adultos, o padrão é sobrenome + さん. Chamar alguém pelo primeiro nome, sem sufixo, indica muita intimidade."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "No sobrenome 山田, o 田 se lê **だ**: quando palavras se juntam, a segunda pode sonorizar (rendaku)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-chan"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-senpai"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-gakusei",
+      "target": "わたしは {学生|がくせい}です。",
+      "translation": "Eu sou estudante.",
+      "transliteration": "Watashi wa gakusei desu."
+    },
+    {
+      "id": "s-sensei",
+      "target": "{山田|やまだ}さんは {先生|せんせい}です。",
+      "translation": "O Sr. Yamada é professor.",
+      "transliteration": "Yamada-san wa sensei desu."
+    },
+    {
+      "id": "s-no-sensei",
+      "target": "{山田|やまだ}{先生|せんせい}は わたしの {先生|せんせい}です。",
+      "translation": "O Prof. Yamada é o meu professor.",
+      "transliteration": "Yamada-sensei wa watashi no sensei desu."
+    },
+    {
+      "id": "s-no-mine",
+      "target": "わたしの ノートです。",
+      "translation": "É o meu caderno.",
+      "transliteration": "Watashi no nōto desu."
+    },
+    {
+      "id": "s-kun",
+      "target": "けんくんは さくらスクールの {学生|がくせい}です。",
+      "translation": "O Ken é aluno da Escola Sakura.",
+      "transliteration": "Ken-kun wa Sakura Sukūru no gakusei desu."
+    },
+    {
+      "id": "s-no-coffee",
+      "target": "ブラジルの コーヒーです。",
+      "translation": "É café do Brasil.",
+      "transliteration": "Burajiru no kōhī desu."
+    },
+    {
+      "id": "s-mo1",
+      "target": "マリアさんも {学生|がくせい}です。",
+      "translation": "A Maria também é estudante.",
+      "transliteration": "Maria-san mo gakusei desu."
+    },
+    {
+      "id": "s-mo2",
+      "target": "わたしも {日本人|にほんじん}じゃありません。",
+      "translation": "Eu também não sou japonês(a).",
+      "transliteration": "Watashi mo nihonjin ja arimasen."
+    },
+    {
+      "id": "s-yama",
+      "target": "ふじ{山|さん}は {日本|にほん}の {山|やま}です。",
+      "translation": "O monte Fuji é uma montanha do Japão.",
+      "transliteration": "Fujisan wa Nihon no yama desu."
+    },
+    {
+      "id": "s-kawa",
+      "target": "すみだ{川|がわ}は とうきょうの {川|かわ}です。",
+      "translation": "O Sumida é um rio de Tóquio.",
+      "transliteration": "Sumidagawa wa Tōkyō no kawa desu."
+    },
+    {
+      "id": "s-san",
+      "target": "{山川|やまかわ}さんは {日本人|にほんじん}です。",
+      "translation": "O Yamakawa é japonês.",
+      "transliteration": "Yamakawa-san wa nihonjin desu."
+    },
+    {
+      "id": "s-chan",
+      "target": "ゆいちゃんは {山田|やまだ}{先生|せんせい}の こどもです。",
+      "translation": "A Yui é filha do Prof. Yamada.",
+      "transliteration": "Yui-chan wa Yamada-sensei no kodomo desu."
+    },
+    {
+      "id": "s-senpai",
+      "target": "{山川|やまかわ}さんは わたしの せんぱいです。",
+      "translation": "O Yamakawa é meu veterano.",
+      "transliteration": "Yamakawa-san wa watashi no senpai desu."
+    },
+    {
+      "id": "s-kouhai",
+      "target": "けんくんは {山川|やまかわ}さんの こうはいです。",
+      "translation": "O Ken é calouro do Yamakawa.",
+      "transliteration": "Ken-kun wa Yamakawa-san no kōhai desu."
+    },
+    {
+      "id": "s-kurasu",
+      "target": "わたしの クラスの {先生|せんせい}は {山田|やまだ}{先生|せんせい}です。",
+      "translation": "O professor da minha turma é o Prof. Yamada.",
+      "transliteration": "Watashi no kurasu no sensei wa Yamada-sensei desu."
+    },
+    {
+      "id": "s-kurasumeeto",
+      "target": "ペドロさんは わたしの クラスメートです。",
+      "translation": "O Pedro é meu colega de turma.",
+      "transliteration": "Pedoro-san wa watashi no kurasumēto desu."
+    },
+    {
+      "id": "s-minasan",
+      "target": "みなさん、おはようございます。",
+      "translation": "Bom dia, pessoal.",
+      "transliteration": "Minasan, ohayō gozaimasu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-aula",
+      "title": "Primeira aula da turma",
+      "estimatedMinutes": 4,
+      "context": "Primeira aula de conversação, à noite, num centro cultural. O Prof. Yamada conhece os alunos.",
+      "speakers": [
+        {
+          "id": "yamada",
+          "name": "Prof. Yamada",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "au-1",
+          "speaker": "yamada",
+          "target": "みなさん、こんばんは。わたしは {山田|やまだ}です。",
+          "translation": "Boa noite, pessoal. Eu sou o Yamada.",
+          "transliteration": "Minasan, konbanwa. Watashi wa Yamada desu."
+        },
+        {
+          "id": "au-2",
+          "speaker": "yamada",
+          "target": "みなさんの {先生|せんせい}です。",
+          "translation": "Sou o professor de vocês.",
+          "transliteration": "Minasan no sensei desu.",
+          "note": "Aqui 先生 é substantivo (\"o professor de vocês\"), não título. Como título, ninguém usa para si mesmo."
+        },
+        {
+          "id": "au-3",
+          "speaker": "ana",
+          "target": "{先生|せんせい}、こんばんは。アナです。ブラジル{人|じん}です。",
+          "translation": "Boa noite, professor. Sou a Ana. Sou brasileira.",
+          "transliteration": "Sensei, konbanwa. Ana desu. Burajirujin desu."
+        },
+        {
+          "id": "au-4",
+          "speaker": "pedro",
+          "target": "ペドロです。わたしも ブラジル{人|じん}です。",
+          "translation": "Sou o Pedro. Também sou brasileiro.",
+          "transliteration": "Pedoro desu. Watashi mo burajirujin desu."
+        },
+        {
+          "id": "au-5",
+          "speaker": "yamada",
+          "target": "アナさんも ペドロさんも {学生|がくせい}ですか。",
+          "translation": "A Ana e o Pedro são estudantes?",
+          "transliteration": "Ana-san mo Pedoro-san mo gakusei desu ka.",
+          "note": "〜も〜も = \"tanto… quanto…\"."
+        },
+        {
+          "id": "au-6",
+          "speaker": "pedro",
+          "target": "いいえ、{学生|がくせい}じゃありません。かいしゃいんです。",
+          "translation": "Não, não sou estudante. Sou funcionário de empresa.",
+          "transliteration": "Iie, gakusei ja arimasen. Kaishain desu."
+        },
+        {
+          "id": "au-7",
+          "speaker": "ana",
+          "target": "わたしも {学生|がくせい}じゃありません。エンジニアです。",
+          "translation": "Eu também não sou estudante. Sou engenheira.",
+          "transliteration": "Watashi mo gakusei ja arimasen. Enjinia desu."
+        },
+        {
+          "id": "au-8",
+          "speaker": "yamakawa",
+          "target": "{山川|やまかわ}です。クラスの せんぱいです。",
+          "translation": "Sou o Yamakawa. Sou o veterano da turma.",
+          "transliteration": "Yamakawa desu. Kurasu no senpai desu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"o caderno da Maria\".",
+      "type": "fill_blank",
+      "text": "マリアさん[[1]] ノートです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "の"
+          ]
+        }
+      ],
+      "wordBank": [
+        "の",
+        "は",
+        "も"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu também sou estudante.\"",
+      "type": "fill_blank",
+      "text": "わたし[[1]] {学生|がくせい}です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "も"
+          ]
+        }
+      ],
+      "wordBank": [
+        "も",
+        "の",
+        "は"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Seu nome é Ana. Como você se apresenta?",
+      "explanation": "Nunca use さん no próprio nome.",
+      "type": "multiple_choice",
+      "question": "Você se chama Ana.",
+      "options": [
+        "わたしは アナです。",
+        "わたしは アナさんです。",
+        "アナさんは わたしです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "先生",
+      "options": [
+        "せんせい",
+        "さきせい",
+        "せんしょう"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "学生",
+      "options": [
+        "がくせい",
+        "がっせい",
+        "まなせい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê este sobrenome?",
+      "explanation": "Rendaku: 山 + 田 → やま**だ**.",
+      "type": "multiple_choice",
+      "question": "山田",
+      "options": [
+        "やまだ",
+        "やまた",
+        "さんでん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "かわ (rio)",
+      "options": [
+        "川",
+        "山",
+        "田"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "せんぱい",
+      "options": [
+        "veterano(a)",
+        "calouro(a)",
+        "colega de turma"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-mo2",
+      "mode": "choose_translation",
+      "options": [
+        "Eu também não sou japonês(a).",
+        "Eu também sou japonês(a).",
+        "Eu não sou brasileiro(a)."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kun",
+      "mode": "choose_text",
+      "options": [
+        "けんくんは さくらスクールの {学生|がくせい}です。",
+        "けんくんは さくらスクールの {先生|せんせい}です。",
+        "けんくんも さくらスクールの {学生|がくせい}です。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "explanation": "Em kanji: わたしは 学生です。",
+      "type": "listening",
+      "sentenceId": "s-gakusei",
+      "mode": "dictation",
+      "accept": [
+        "わたしは がくせいです。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"O Prof. Yamada é o meu professor.\"",
+      "type": "ordering",
+      "tokens": [
+        "{山田|やまだ}{先生|せんせい}",
+        "は",
+        "わたし",
+        "の",
+        "{先生|せんせい}",
+        "です"
+      ],
+      "distractors": [
+        "も"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "explanation": "O Yamakawa é veterano (せんぱい) da Ana; logo, a Ana é a こうはい dele.",
+      "type": "multiple_choice",
+      "passage": "{山川|やまかわ}さんは {日本人|にほんじん}です。{学生|がくせい}です。アナさんの せんぱいです。",
+      "question": "Quem é a こうはい (caloura) do Yamakawa?",
+      "options": [
+        "アナさん",
+        "{山田|やまだ}{先生|せんせい}",
+        "ペドロさん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e14",
+      "skill": "listening",
+      "prompt": "O que o Pedro disse?",
+      "type": "listening",
+      "sentenceId": "au-6",
+      "mode": "choose_translation",
+      "options": [
+        "Não sou estudante. Sou funcionário de empresa.",
+        "Sou estudante e funcionário de empresa.",
+        "Não sou funcionário de empresa. Sou estudante."
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,705 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l5",
+  "topicId": "basico-t2",
+  "title": "Katakana: ラ〜ン e o ッ pequeno",
+  "summary": "As fileiras ラ e ワ, o ン e o ッ: com eles, já dá para ler ホテル, レストラン e サッカー.",
+  "objectives": [
+    "Ler e escrever ラリルレロ, ワ, ヲ e ン",
+    "Diferenciar ソ × ン (e revisar シ × ツ)",
+    "Usar ッ para consoante dupla em palavras estrangeiras"
+  ],
+  "estimatedMinutes": 22,
+  "xp": 40,
+  "characters": [
+    {
+      "id": "k-ra",
+      "char": "ラ",
+      "script": "katakana",
+      "romaji": "ra",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "カメラ",
+          "meaning": "câmera",
+          "vocabId": "v-kamera"
+        },
+        {
+          "word": "ラーメン",
+          "meaning": "lámen",
+          "vocabId": "v-raamen"
+        }
+      ]
+    },
+    {
+      "id": "k-ri",
+      "char": "リ",
+      "script": "katakana",
+      "romaji": "ri",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "アメリカ",
+          "meaning": "Estados Unidos"
+        }
+      ],
+      "mnemonic": "Igual ao hiragana り, mais reto."
+    },
+    {
+      "id": "k-ru",
+      "char": "ル",
+      "script": "katakana",
+      "romaji": "ru",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ホテル",
+          "meaning": "hotel",
+          "vocabId": "v-hoteru"
+        },
+        {
+          "word": "メール",
+          "meaning": "e-mail",
+          "vocabId": "v-meeru"
+        }
+      ],
+      "mnemonic": "Duas pernas: a da direita faz um gancho para cima."
+    },
+    {
+      "id": "k-re",
+      "char": "レ",
+      "script": "katakana",
+      "romaji": "re",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "トイレ",
+          "meaning": "banheiro",
+          "vocabId": "v-toire"
+        },
+        {
+          "word": "カレー",
+          "meaning": "curry",
+          "vocabId": "v-karee"
+        }
+      ],
+      "mnemonic": "Um só traço, como a perna direita de ル: um **L** inclinado."
+    },
+    {
+      "id": "k-ro",
+      "char": "ロ",
+      "script": "katakana",
+      "romaji": "ro",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "ロシア",
+          "meaning": "Rússia"
+        }
+      ],
+      "mnemonic": "Um quadrado fechado: igual ao kanji 口 (boca)."
+    },
+    {
+      "id": "k-wa",
+      "char": "ワ",
+      "script": "katakana",
+      "romaji": "wa",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ワイン",
+          "meaning": "vinho",
+          "vocabId": "v-wain"
+        }
+      ],
+      "mnemonic": "Parece ウ sem o tracinho do alto."
+    },
+    {
+      "id": "k-wo",
+      "char": "ヲ",
+      "script": "katakana",
+      "romaji": "o (wo)",
+      "strokeCount": 3,
+      "examples": [],
+      "mnemonic": "Raríssimo: só aparece como partícula em textos escritos todo em katakana."
+    },
+    {
+      "id": "k-n",
+      "char": "ン",
+      "script": "katakana",
+      "romaji": "n",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ワイン",
+          "meaning": "vinho",
+          "vocabId": "v-wain"
+        },
+        {
+          "word": "ハンカチ",
+          "meaning": "lenço",
+          "vocabId": "v-hankachi"
+        }
+      ],
+      "mnemonic": "O tracinho é quase **horizontal** e o traço longo **sobe** da esquerda para a direita."
+    },
+    {
+      "id": "k-xtsu",
+      "char": "ッ",
+      "script": "katakana",
+      "romaji": "(pausa: dobra a consoante)",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "サッカー",
+          "meaning": "futebol",
+          "vocabId": "v-sakkaa"
+        },
+        {
+          "word": "マッチ",
+          "meaning": "fósforo",
+          "vocabId": "v-matchi"
+        }
+      ],
+      "mnemonic": "É ツ escrito **pequeno**."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-hoteru",
+      "term": "ホテル",
+      "meaning": "hotel",
+      "pos": "substantivo",
+      "transliteration": "hoteru",
+      "exampleSentenceIds": [
+        "s-hoteru"
+      ]
+    },
+    {
+      "id": "v-toire",
+      "term": "トイレ",
+      "meaning": "banheiro",
+      "pos": "substantivo",
+      "transliteration": "toire",
+      "exampleSentenceIds": [
+        "s-toire"
+      ],
+      "note": "O jeito mais comum de perguntar: トイレは どこですか (Onde fica o banheiro?)."
+    },
+    {
+      "id": "v-resutoran",
+      "term": "レストラン",
+      "meaning": "restaurante",
+      "pos": "substantivo",
+      "transliteration": "resutoran",
+      "exampleSentenceIds": [
+        "s-resutoran"
+      ]
+    },
+    {
+      "id": "v-kamera",
+      "term": "カメラ",
+      "meaning": "câmera (fotográfica)",
+      "pos": "substantivo",
+      "transliteration": "kamera",
+      "exampleSentenceIds": [
+        "s-kamera"
+      ]
+    },
+    {
+      "id": "v-raamen",
+      "term": "ラーメン",
+      "meaning": "lámen (macarrão em caldo)",
+      "pos": "substantivo",
+      "transliteration": "rāmen",
+      "exampleSentenceIds": [
+        "s-raamen"
+      ]
+    },
+    {
+      "id": "v-wain",
+      "term": "ワイン",
+      "meaning": "vinho",
+      "pos": "substantivo",
+      "transliteration": "wain",
+      "exampleSentenceIds": [
+        "s-wain"
+      ]
+    },
+    {
+      "id": "v-sakkaa",
+      "term": "サッカー",
+      "meaning": "futebol",
+      "pos": "substantivo",
+      "transliteration": "sakkā",
+      "exampleSentenceIds": [
+        "s-sakkaa"
+      ],
+      "note": "Do inglês americano *soccer*."
+    },
+    {
+      "id": "v-meeru",
+      "term": "メール",
+      "meaning": "e-mail; mensagem",
+      "pos": "substantivo",
+      "transliteration": "mēru",
+      "exampleSentenceIds": [
+        "s-meeru"
+      ]
+    },
+    {
+      "id": "v-hankachi",
+      "term": "ハンカチ",
+      "meaning": "lenço (de bolso)",
+      "pos": "substantivo",
+      "transliteration": "hankachi",
+      "exampleSentenceIds": [
+        "s-hankachi"
+      ]
+    },
+    {
+      "id": "v-karee",
+      "term": "カレー",
+      "meaning": "curry (prato com arroz)",
+      "pos": "substantivo",
+      "transliteration": "karē",
+      "exampleSentenceIds": [
+        "s-karee"
+      ]
+    },
+    {
+      "id": "v-matchi",
+      "term": "マッチ",
+      "meaning": "fósforo",
+      "pos": "substantivo",
+      "transliteration": "matchi",
+      "exampleSentenceIds": [
+        "s-matchi"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras-rw",
+      "title": "Fileiras R e W, e o ン",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "R",
+              "ラ",
+              "リ",
+              "ル",
+              "レ",
+              "ロ"
+            ],
+            [
+              "W",
+              "ワ",
+              "—",
+              "—",
+              "—",
+              "ヲ"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**ン** vale 1 tempo e soa como o ん do hiragana. **ヲ** quase nunca aparece: na prática, a partícula を se escreve sempre em hiragana."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O \"r\" e o \"l\" estrangeiros viram a fileira **ラ**: *restaurant* → レストラン, *hotel* → ホテル."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-resutoran"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-so-n",
+      "title": "ソ × ン (e シ × ツ)",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Agora você conhece os quatro sinais \"de pontinhos\". A regra é a mesma: veja **para onde vai o traço longo**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sinal",
+            "Tracinho(s)",
+            "Traço longo"
+          ],
+          "rows": [
+            [
+              "ソ (so)",
+              "quase vertical",
+              "desce da direita para a esquerda"
+            ],
+            [
+              "ン (n)",
+              "quase horizontal",
+              "sobe da esquerda para a direita"
+            ],
+            [
+              "ツ (tsu)",
+              "dois, em cima",
+              "desce de cima para baixo"
+            ],
+            [
+              "シ (shi)",
+              "dois, à esquerda",
+              "sobe de baixo para cima"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Truque: os que **sobem** (シ, ン) são escritos \"de baixo para cima\", como quem levanta a mão."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-sokuon-katakana",
+      "title": "ッ em palavras estrangeiras",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O **ッ pequeno** funciona como no hiragana: uma pausa de 1 tempo que dobra a consoante seguinte. Ele aparece onde a palavra original tem um som \"travado\": *soccer* → サッカー, *match* → マッチ."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sakkaa"
+        }
+      ],
+      "practice": [
+        "e14"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-hoteru",
+      "target": "ホテル",
+      "translation": "hotel",
+      "transliteration": "hoteru"
+    },
+    {
+      "id": "s-toire",
+      "target": "トイレ",
+      "translation": "banheiro",
+      "transliteration": "toire"
+    },
+    {
+      "id": "s-resutoran",
+      "target": "レストラン",
+      "translation": "restaurante",
+      "transliteration": "resutoran"
+    },
+    {
+      "id": "s-kamera",
+      "target": "カメラ",
+      "translation": "câmera (fotográfica)",
+      "transliteration": "kamera"
+    },
+    {
+      "id": "s-raamen",
+      "target": "ラーメン",
+      "translation": "lámen (macarrão em caldo)",
+      "transliteration": "rāmen"
+    },
+    {
+      "id": "s-wain",
+      "target": "ワイン",
+      "translation": "vinho",
+      "transliteration": "wain"
+    },
+    {
+      "id": "s-sakkaa",
+      "target": "サッカー",
+      "translation": "futebol",
+      "transliteration": "sakkā"
+    },
+    {
+      "id": "s-meeru",
+      "target": "メール",
+      "translation": "e-mail; mensagem",
+      "transliteration": "mēru"
+    },
+    {
+      "id": "s-hankachi",
+      "target": "ハンカチ",
+      "translation": "lenço (de bolso)",
+      "transliteration": "hankachi"
+    },
+    {
+      "id": "s-karee",
+      "target": "カレー",
+      "translation": "curry (prato com arroz)",
+      "transliteration": "karē"
+    },
+    {
+      "id": "s-matchi",
+      "target": "マッチ",
+      "translation": "fósforo",
+      "transliteration": "matchi"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "explanation": "Tracinho quase horizontal e traço que **sobe**: ン.",
+      "type": "multiple_choice",
+      "question": "ン",
+      "options": [
+        "n",
+        "so",
+        "shi"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "explanation": "Tracinho quase vertical e traço que **desce**: ソ.",
+      "type": "multiple_choice",
+      "question": "ソ",
+      "options": [
+        "so",
+        "n",
+        "tsu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "type": "multiple_choice",
+      "question": "ル",
+      "options": [
+        "ru",
+        "re",
+        "ro"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"re\"?",
+      "type": "multiple_choice",
+      "question": "re",
+      "options": [
+        "レ",
+        "ル",
+        "ロ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"wa\"?",
+      "explanation": "ワ é como ウ sem o tracinho do alto.",
+      "type": "multiple_choice",
+      "question": "wa",
+      "options": [
+        "ワ",
+        "ウ",
+        "フ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "type": "multiple_choice",
+      "question": "ロ",
+      "options": [
+        "ろ",
+        "る",
+        "こ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-hoteru",
+      "mode": "choose_text",
+      "options": [
+        "ホール",
+        "ホテル",
+        "トイレ"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "explanation": "Pausa do ッ e vogal longa: **sak-kā**.",
+      "type": "listening",
+      "sentenceId": "s-sakkaa",
+      "mode": "choose_text",
+      "options": [
+        "サカー",
+        "ソッカー",
+        "サッカー"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-resutoran",
+      "mode": "choose_translation",
+      "options": [
+        "restaurante",
+        "banheiro",
+        "hotel"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-wain",
+      "mode": "dictation",
+      "accept": [
+        "ワイン"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "explanation": "Não esqueça o ー: **rā**-men.",
+      "type": "listening",
+      "sentenceId": "s-raamen",
+      "mode": "dictation",
+      "accept": [
+        "ラーメン"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ハンカチ",
+      "options": [
+        "lenço (de bolso)",
+        "camisa",
+        "cortina"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"kamera\" (câmera).",
+      "type": "ordering",
+      "tokens": [
+        "カ",
+        "メ",
+        "ラ"
+      ],
+      "distractors": [
+        "ヲ",
+        "ル"
+      ]
+    },
+    {
+      "id": "e14",
+      "skill": "writing",
+      "prompt": "Complete \"matchi\" (fósforo).",
+      "explanation": "O **ッ pequeno** dobra a consoante: mat-chi.",
+      "type": "fill_blank",
+      "text": "マ[[1]]チ",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ッ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ッ",
+        "ツ",
+        "シ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

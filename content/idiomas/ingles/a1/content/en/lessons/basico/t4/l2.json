@@ -1,0 +1,826 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l2",
+  "topicId": "basico-t4",
+  "title": "Minha manhã",
+  "summary": "O present simple para a rotina (I, you, we, they), os phrasal verbs wake up e get up e as expressões take a shower, have breakfast e go home.",
+  "objectives": [
+    "Descrever a sua rotina com o present simple",
+    "Diferenciar wake up (acordar) e get up (levantar)",
+    "Usar have breakfast, take a shower, go to work e go home"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-wake-up",
+      "term": "wake up",
+      "meaning": "acordar",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌweɪk ˈʌp/",
+      "exampleSentenceIds": [
+        "t4l2-s1"
+      ],
+      "note": "*Wake* = acordar; *up* = para cima, desperto. É abrir os olhos (ainda na cama).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-get-up",
+      "term": "get up",
+      "meaning": "levantar-se (da cama)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡet ˈʌp/",
+      "exampleSentenceIds": [
+        "t4l2-s2"
+      ],
+      "note": "Sair da cama. Primeiro você *wakes up* (acorda), depois *gets up* (levanta). Ficar de pé numa reunião é *stand up* (T2).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v-take-a-shower",
+      "term": "take a shower",
+      "meaning": "tomar banho (de chuveiro)",
+      "pos": "expressão",
+      "transliteration": "/ˌteɪk ə ˈʃaʊɚ/",
+      "exampleSentenceIds": [
+        "t4l2-s3"
+      ],
+      "note": "Com *take*, não *make*: ✗ *make a shower*."
+    },
+    {
+      "id": "v-have-breakfast",
+      "term": "have breakfast",
+      "meaning": "tomar café da manhã",
+      "pos": "expressão",
+      "transliteration": "/ˌhæv ˈbrekfəst/",
+      "exampleSentenceIds": [
+        "t4l2-s4"
+      ],
+      "note": "Com *have*, não *take*: ✗ *take breakfast*. *Breakfast* soa \"BRÉK-fəst\"."
+    },
+    {
+      "id": "v-go-to-work",
+      "term": "go to work",
+      "meaning": "ir para o trabalho",
+      "pos": "expressão",
+      "transliteration": "/ˌɡoʊ tə ˈwɝːk/",
+      "exampleSentenceIds": [
+        "t4l2-s5"
+      ],
+      "note": "Sem artigo: ✗ *go to the work*."
+    },
+    {
+      "id": "v-work",
+      "term": "work",
+      "meaning": "trabalhar; trabalho",
+      "pos": "verbo / substantivo",
+      "transliteration": "/wɝːk/",
+      "exampleSentenceIds": [
+        "t4l2-s6"
+      ],
+      "note": "Com *r*: \"wêrk\". Não confunda com *walk* /wɑːk/ (andar, T3)."
+    },
+    {
+      "id": "v-live",
+      "term": "live",
+      "meaning": "morar, viver",
+      "pos": "verbo",
+      "transliteration": "/lɪv/",
+      "exampleSentenceIds": [
+        "t4l2-s7"
+      ],
+      "note": "/ɪ/ curto: \"lív\". *Leave* /liːv/, com \"i\" longo, é \"sair, partir\"."
+    },
+    {
+      "id": "v-start",
+      "term": "start",
+      "meaning": "começar",
+      "pos": "verbo",
+      "transliteration": "/stɑːrt/",
+      "exampleSentenceIds": [
+        "t4l2-s8"
+      ],
+      "note": "Começa direto no *s*: \"stárt\"."
+    },
+    {
+      "id": "v-finish",
+      "term": "finish",
+      "meaning": "terminar",
+      "pos": "verbo",
+      "transliteration": "/ˈfɪnɪʃ/",
+      "exampleSentenceIds": [
+        "t4l2-s9"
+      ]
+    },
+    {
+      "id": "v-home",
+      "term": "home",
+      "meaning": "casa (o lar)",
+      "pos": "substantivo / advérbio",
+      "transliteration": "/hoʊm/",
+      "exampleSentenceIds": [
+        "t4l2-s10"
+      ],
+      "note": "*Go home* e *come home*, **sem** *to*: ✗ *go to home*. *House* é o prédio; *home* é o lar."
+    },
+    {
+      "id": "v-early",
+      "term": "early",
+      "meaning": "cedo",
+      "pos": "advérbio",
+      "transliteration": "/ˈɝːli/",
+      "exampleSentenceIds": [
+        "t4l2-s11"
+      ]
+    },
+    {
+      "id": "v-late",
+      "term": "late",
+      "meaning": "tarde; atrasado",
+      "pos": "advérbio / adjetivo",
+      "transliteration": "/leɪt/",
+      "exampleSentenceIds": [
+        "t4l2-s12"
+      ],
+      "note": "\"Tarde\" no sentido de horário. A parte do dia (\"à tarde\") é *in the afternoon*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-present-simple",
+      "title": "Present simple: a rotina (I, you, we, they)",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O **present simple** fala de **hábitos e rotina**: o que você faz todo dia. Com **I, you, we** e **they**, o verbo fica na forma básica, sem mudança nenhuma."
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "I / You / We / They",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            },
+            {
+              "text": "<resto>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s9"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sujeito",
+            "work",
+            "live"
+          ],
+          "rows": [
+            [
+              "I",
+              "I work",
+              "I live"
+            ],
+            [
+              "you",
+              "you work",
+              "you live"
+            ],
+            [
+              "we",
+              "we work",
+              "we live"
+            ],
+            [
+              "they",
+              "they work",
+              "they live"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Com *he*, *she* e *it*, o verbo muda (*works*): isso é o Tópico 5."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O \"tomar\" do português muda em inglês: ✗ *take breakfast* → ✓ ***have** breakfast*; ✗ *make a shower* → ✓ ***take** a shower*."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-ps",
+          "title": "Mesma forma do verbo para I, you, we, they",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Sujeito",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "I"
+                },
+                {
+                  "key": "k1",
+                  "label": "You"
+                },
+                {
+                  "key": "k2",
+                  "label": "We"
+                },
+                {
+                  "key": "k3",
+                  "label": "They"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t4l2-s10"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t4l2-s6"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t4l2-s7"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t4l2-s8"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-wake-get-up",
+      "title": "Wake up × get up",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dois phrasal verbs da manhã, em ordem: **wake up** (acordar, abrir os olhos) e **get up** (levantar, sair da cama)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s13"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-go-home",
+      "title": "Go to work × go home",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para lugares, *go* pede **to**: *go **to** work*, *go **to** the bank*. Mas **home** é exceção: *go home*, sem *to*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l2-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I go to home.* → ✓ *I go home.*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *work* /wɝːk/ tem o *r* americano; *walk* /wɑːk/ tem a boca aberta e o *l* mudo. Treine o par: *I walk to work.*"
+        }
+      ],
+      "practice": [
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l2-s1",
+      "target": "I wake up at seven.",
+      "translation": "Eu acordo às sete.",
+      "highlight": [
+        "wake up"
+      ]
+    },
+    {
+      "id": "t4l2-s2",
+      "target": "I get up at seven thirty.",
+      "translation": "Eu me levanto às sete e meia.",
+      "highlight": [
+        "get up"
+      ]
+    },
+    {
+      "id": "t4l2-s3",
+      "target": "I take a shower in the morning.",
+      "translation": "Eu tomo banho de manhã.",
+      "highlight": [
+        "take a shower"
+      ]
+    },
+    {
+      "id": "t4l2-s4",
+      "target": "We have breakfast at eight.",
+      "translation": "Nós tomamos café da manhã às oito.",
+      "highlight": [
+        "have breakfast"
+      ]
+    },
+    {
+      "id": "t4l2-s5",
+      "target": "I go to work by bus.",
+      "translation": "Eu vou para o trabalho de ônibus.",
+      "highlight": [
+        "go to work"
+      ]
+    },
+    {
+      "id": "t4l2-s6",
+      "target": "You work in an office.",
+      "translation": "Você trabalha num escritório."
+    },
+    {
+      "id": "t4l2-s7",
+      "target": "We live in Chicago.",
+      "translation": "Nós moramos em Chicago."
+    },
+    {
+      "id": "t4l2-s8",
+      "target": "They start work at nine.",
+      "translation": "Eles começam a trabalhar às nove."
+    },
+    {
+      "id": "t4l2-s9",
+      "target": "We finish work at five.",
+      "translation": "Nós terminamos o trabalho às cinco."
+    },
+    {
+      "id": "t4l2-s10",
+      "target": "I go home at six.",
+      "translation": "Eu vou para casa às seis.",
+      "highlight": [
+        "go home"
+      ]
+    },
+    {
+      "id": "t4l2-s11",
+      "target": "You get up early.",
+      "translation": "Você se levanta cedo."
+    },
+    {
+      "id": "t4l2-s12",
+      "target": "They go home late.",
+      "translation": "Eles vão para casa tarde."
+    },
+    {
+      "id": "t4l2-s13",
+      "target": "I wake up early, and I get up late.",
+      "translation": "Eu acordo cedo e me levanto tarde."
+    },
+    {
+      "id": "t4l2-s14",
+      "target": "We live in an apartment, and they live in a house.",
+      "translation": "Nós moramos num apartamento, e eles moram numa casa."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l2-d1",
+      "title": "A manhã da Bia",
+      "context": "Texto narrado: a Bia conta como é a manhã dela num dia de trabalho.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l2-d1-1",
+          "target": "I wake up at six thirty.",
+          "translation": "Eu acordo às seis e meia.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d1-2",
+          "target": "I get up at quarter to seven.",
+          "translation": "Eu me levanto quinze para as sete.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d1-3",
+          "target": "I take a shower, and I have breakfast at seven fifteen.",
+          "translation": "Eu tomo banho e tomo café da manhã às sete e quinze.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d1-4",
+          "target": "I go to work by bus.",
+          "translation": "Eu vou para o trabalho de ônibus.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d1-5",
+          "target": "I start work at nine, and I finish work at five thirty.",
+          "translation": "Eu começo a trabalhar às nove e termino às cinco e meia.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d1-6",
+          "target": "I go home at six.",
+          "translation": "Eu vou para casa às seis.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t4l2-d2",
+      "title": "Cedo ou tarde?",
+      "context": "No café, a Bia e a Emma comparam as manhãs delas.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l2-d2-1",
+          "target": "Bia, you get up early!",
+          "translation": "Bia, você se levanta cedo!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l2-d2-2",
+          "target": "Yes. I wake up at six thirty. And you?",
+          "translation": "É. Eu acordo às seis e meia. E você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d2-3",
+          "target": "I wake up at seven, and I get up at seven thirty.",
+          "translation": "Eu acordo às sete e me levanto às sete e meia.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l2-d2-4",
+          "target": "Seven thirty! And you start work at nine?",
+          "translation": "Sete e meia! E você começa a trabalhar às nove?",
+          "note": "Uma afirmação com entonação de pergunta. A pergunta completa, com *do*, vem na próxima lição.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l2-d2-5",
+          "target": "Yes. I live near the office.",
+          "translation": "Isso. Eu moro perto do escritório.",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que vem primeiro de manhã?",
+      "question": "Escolha a ordem.",
+      "options": [
+        "wake up → get up",
+        "get up → wake up",
+        "go home → wake up"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Primeiro você acorda (*wake up*), depois se levanta (*get up*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Eu me levanto às sete e meia.\"",
+      "text": "I get [[1]] at seven thirty.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "up"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como dizer \"Eu tomo café da manhã às oito\"?",
+      "question": "Escolha a frase.",
+      "options": [
+        "I have breakfast at eight.",
+        "I take breakfast at eight.",
+        "I make breakfast at eight."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "\"Tomar café da manhã\" é *have breakfast*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Nós moramos em Chicago.\"",
+      "text": "We [[1]] in Chicago.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "live"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "They ___ work at nine.",
+      "options": [
+        "start",
+        "starts",
+        "are start"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Com *they*, o verbo fica na forma básica.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I go home at six.",
+        "I go to home at six.",
+        "I go at home six."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Home* não leva *to*: *go home*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu tomo banho de manhã.\"",
+      "sentenceId": "t4l2-s3",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l2-s9",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "We finish work at five.",
+        "We start work at five.",
+        "We finish work at nine."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l2-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Você se levanta cedo.",
+        "Você acorda tarde.",
+        "Você vai para casa cedo."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Qual palavra significa \"trabalhar\"?",
+      "question": "Escolha a palavra.",
+      "options": [
+        "work /wɝːk/",
+        "walk /wɑːk/",
+        "wake /weɪk/"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l2-s1",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "I wake up at seven.",
+        "I wake up at 7."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *late*?",
+      "question": "They go home late.",
+      "options": [
+        "tarde (horário)",
+        "cedo",
+        "à tarde"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu vou para o trabalho de ônibus.\"",
+      "sentenceId": "t4l2-s5",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l2-s1",
+        "t4l2-s2",
+        "t4l2-s3",
+        "t4l2-s4",
+        "t4l2-s5",
+        "t4l2-s6",
+        "t4l2-s7",
+        "t4l2-s8",
+        "t4l2-s9",
+        "t4l2-s10",
+        "t4l2-s11",
+        "t4l2-s12",
+        "t4l2-s13",
+        "t4l2-s14",
+        "t4l2-d1-1",
+        "t4l2-d1-2",
+        "t4l2-d1-3",
+        "t4l2-d1-5",
+        "t4l2-d2-1",
+        "t4l2-d2-2",
+        "t4l2-d2-3",
+        "t4l2-d2-4",
+        "t4l2-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

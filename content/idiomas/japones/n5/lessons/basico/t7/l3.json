@@ -1,0 +1,894 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l3",
+  "topicId": "basico-t7",
+  "title": "Pedidos: 〜てください (e o corpo: 目, 口, 耳, 足)",
+  "summary": "Pedir que alguém faça algo com 〜てください, a diferença para 〜を ください e as partes do corpo no médico. Kanji: 足, 目, 口 e 耳 — os últimos do N5.",
+  "objectives": [
+    "Pedir ações com 〜てください",
+    "Diferenciar 〜を ください (coisa) e 〜てください (ação)",
+    "Dizer onde dói (〜が いたいです)",
+    "Ler e escrever 足, 目, 口 e 耳"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "足",
+      "目",
+      "口",
+      "耳"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-ashi",
+      "char": "足",
+      "script": "kanji",
+      "meaning": "pé; perna; bastar",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ソク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "あし",
+            "た.りる"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{足|あし}",
+          "meaning": "pé; perna",
+          "vocabId": "v-ashi"
+        }
+      ],
+      "mnemonic": "Um joelho (口) sobre a perna que pisa o chão."
+    },
+    {
+      "id": "k-me",
+      "char": "目",
+      "script": "kanji",
+      "meaning": "olho",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "モク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "め"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{目|め}",
+          "meaning": "olho",
+          "vocabId": "v-me"
+        }
+      ],
+      "mnemonic": "Um olho em pé, com a pupila (os dois traços do meio)."
+    },
+    {
+      "id": "k-kuchi",
+      "char": "口",
+      "script": "kanji",
+      "meaning": "boca; entrada",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "コウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "くち"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{口|くち}",
+          "meaning": "boca",
+          "vocabId": "v-kuchi"
+        },
+        {
+          "word": "{出口|でぐち}",
+          "meaning": "saída"
+        },
+        {
+          "word": "{入口|いりぐち}",
+          "meaning": "entrada"
+        },
+        {
+          "word": "{東口|ひがしぐち}",
+          "meaning": "saída leste"
+        }
+      ],
+      "mnemonic": "Uma boca aberta (um quadrado)."
+    },
+    {
+      "id": "k-mimi",
+      "char": "耳",
+      "script": "kanji",
+      "meaning": "orelha; ouvido",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ジ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "みみ"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{耳|みみ}",
+          "meaning": "orelha; ouvido",
+          "vocabId": "v-mimi"
+        }
+      ],
+      "mnemonic": "Uma orelha vista de lado."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ashi",
+      "term": "{足|あし}",
+      "meaning": "pé; perna",
+      "pos": "substantivo",
+      "transliteration": "ashi",
+      "exampleSentenceIds": [
+        "s-ashi"
+      ]
+    },
+    {
+      "id": "v-me",
+      "term": "{目|め}",
+      "meaning": "olho",
+      "pos": "substantivo",
+      "transliteration": "me",
+      "exampleSentenceIds": [
+        "s-me"
+      ]
+    },
+    {
+      "id": "v-kuchi",
+      "term": "{口|くち}",
+      "meaning": "boca",
+      "pos": "substantivo",
+      "transliteration": "kuchi",
+      "exampleSentenceIds": [
+        "s-kuchi"
+      ]
+    },
+    {
+      "id": "v-mimi",
+      "term": "{耳|みみ}",
+      "meaning": "orelha; ouvido",
+      "pos": "substantivo",
+      "transliteration": "mimi",
+      "exampleSentenceIds": [
+        "s-mimi"
+      ]
+    },
+    {
+      "id": "v-atama",
+      "term": "あたま",
+      "meaning": "cabeça",
+      "pos": "substantivo",
+      "transliteration": "atama",
+      "exampleSentenceIds": [
+        "s-atama"
+      ]
+    },
+    {
+      "id": "v-onaka",
+      "term": "おなか",
+      "meaning": "barriga; estômago",
+      "pos": "substantivo",
+      "transliteration": "onaka",
+      "exampleSentenceIds": [
+        "s-onaka"
+      ]
+    },
+    {
+      "id": "v-itai",
+      "term": "いたい",
+      "meaning": "dolorido; \"dói\"",
+      "pos": "adjetivo い",
+      "transliteration": "itai",
+      "exampleSentenceIds": [
+        "s-atama"
+      ],
+      "note": "〜が いたいです = \"… está doendo\"."
+    },
+    {
+      "id": "v-netsu",
+      "term": "ねつ",
+      "meaning": "febre",
+      "pos": "substantivo",
+      "transliteration": "netsu",
+      "exampleSentenceIds": [
+        "s-netsu"
+      ]
+    },
+    {
+      "id": "v-misemasu",
+      "term": "{見|み}せます",
+      "meaning": "mostrar",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "misemasu",
+      "exampleSentenceIds": [
+        "s-misemasu"
+      ],
+      "note": "Forma de dicionário: 見せる. て: 見せて."
+    },
+    {
+      "id": "v-wakarimasu",
+      "term": "{分|わ}かります",
+      "meaning": "entender",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "wakarimasu",
+      "exampleSentenceIds": [
+        "s-wakarimashita"
+      ],
+      "note": "Forma de dicionário: 分かる. O que se entende leva が: 日本語が 分かります."
+    },
+    {
+      "id": "v-shizukani",
+      "term": "しずかに",
+      "meaning": "em silêncio; calmamente",
+      "pos": "advérbio",
+      "transliteration": "shizuka ni",
+      "exampleSentenceIds": [
+        "s-shizukani"
+      ]
+    },
+    {
+      "id": "v-motto",
+      "term": "もっと",
+      "meaning": "mais",
+      "pos": "advérbio",
+      "transliteration": "motto",
+      "exampleSentenceIds": [
+        "s-motto"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tekudasai",
+      "title": "〜てください: pedir uma ação",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "まど",
+              "fixed": false
+            },
+            {
+              "text": "を",
+              "fixed": true
+            },
+            {
+              "text": "あけて",
+              "role": "forma て",
+              "fixed": false
+            },
+            {
+              "text": "ください",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**Forma て + ください** = \"faça…, por favor\". É o pedido educado do dia a dia: com professores, atendentes, colegas."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para suavizar, comece com **すみませんが、**: すみませんが、名前を 書いてください."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-motto"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-matte"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sumimasenga"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-tekudasai",
+          "title": "Pedidos com てください",
+          "dimensions": [
+            {
+              "key": "verbo",
+              "label": "Verbo",
+              "values": [
+                {
+                  "key": "akeru",
+                  "label": "abrir (G2)"
+                },
+                {
+                  "key": "hanasu",
+                  "label": "falar (G1)"
+                },
+                {
+                  "key": "matsu",
+                  "label": "esperar (G1)"
+                },
+                {
+                  "key": "suru",
+                  "label": "fazer (G3)"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "verbo": "akeru"
+              },
+              "sentenceId": "s-te-kudasai"
+            },
+            {
+              "coords": {
+                "verbo": "hanasu"
+              },
+              "sentenceId": "s-motto"
+            },
+            {
+              "coords": {
+                "verbo": "matsu"
+              },
+              "sentenceId": "s-matte"
+            },
+            {
+              "coords": {
+                "verbo": "suru"
+              },
+              "sentenceId": "s-shizukani"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-wo-te",
+      "title": "〜を ください × 〜てください",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Pedido",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "uma **coisa**",
+              "substantivo + を ください",
+              "おみずを ください。"
+            ],
+            [
+              "uma **ação**",
+              "forma て + ください",
+              "まどを あけてください。"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-wo-kudasai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-te-kudasai"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-itai",
+      "title": "No médico: 〜が いたいです",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer onde dói: **[parte do corpo] が いたいです**. Febre: **ねつが あります**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parte",
+            "Frase"
+          ],
+          "rows": [
+            [
+              "あたま",
+              "あたまが いたいです。"
+            ],
+            [
+              "おなか",
+              "おなかが いたいです。"
+            ],
+            [
+              "{目|め}",
+              "{目|め}が いたいです。"
+            ],
+            [
+              "{足|あし}",
+              "{足|あし}が いたいです。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Na consulta, o médico usa muito てください: 口を あけてください, 目を 見せてください. Responda com はい ou 分かりました."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-atama"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-netsu"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ashi",
+      "target": "{足|あし}が いたいです。",
+      "translation": "Meu pé está doendo.",
+      "transliteration": "Ashi ga itai desu."
+    },
+    {
+      "id": "s-me",
+      "target": "{目|め}を {見|み}せてください。",
+      "translation": "Deixe-me ver seus olhos, por favor.",
+      "transliteration": "Me o misete kudasai."
+    },
+    {
+      "id": "s-kuchi",
+      "target": "{口|くち}を あけてください。",
+      "translation": "Abra a boca, por favor.",
+      "transliteration": "Kuchi o akete kudasai."
+    },
+    {
+      "id": "s-mimi",
+      "target": "{耳|みみ}が いたいです。",
+      "translation": "Meu ouvido está doendo.",
+      "transliteration": "Mimi ga itai desu."
+    },
+    {
+      "id": "s-atama",
+      "target": "あたまが いたいです。",
+      "translation": "Estou com dor de cabeça.",
+      "transliteration": "Atama ga itai desu."
+    },
+    {
+      "id": "s-onaka",
+      "target": "おなかが いたいです。",
+      "translation": "Estou com dor de barriga.",
+      "transliteration": "Onaka ga itai desu."
+    },
+    {
+      "id": "s-netsu",
+      "target": "ねつが あります。",
+      "translation": "Estou com febre.",
+      "transliteration": "Netsu ga arimasu."
+    },
+    {
+      "id": "s-misemasu",
+      "target": "しゃしんを {見|み}せてください。",
+      "translation": "Mostre a foto, por favor.",
+      "transliteration": "Shashin o misete kudasai."
+    },
+    {
+      "id": "s-wakarimashita",
+      "target": "はい、{分|わ}かりました。",
+      "translation": "Certo, entendi.",
+      "transliteration": "Hai, wakarimashita."
+    },
+    {
+      "id": "s-shizukani",
+      "target": "しずかに してください。",
+      "translation": "Façam silêncio, por favor.",
+      "transliteration": "Shizuka ni shite kudasai."
+    },
+    {
+      "id": "s-motto",
+      "target": "もっと ゆっくり {話|はな}してください。",
+      "translation": "Fale mais devagar, por favor.",
+      "transliteration": "Motto yukkuri hanashite kudasai."
+    },
+    {
+      "id": "s-wo-kudasai",
+      "target": "おみずを ください。",
+      "translation": "Me dê água, por favor.",
+      "transliteration": "Omizu o kudasai."
+    },
+    {
+      "id": "s-te-kudasai",
+      "target": "まどを あけてください。",
+      "translation": "Abra a janela, por favor.",
+      "transliteration": "Mado o akete kudasai."
+    },
+    {
+      "id": "s-sumimasenga",
+      "target": "すみませんが、{名前|なまえ}を {書|か}いてください。",
+      "translation": "Com licença, escreva seu nome, por favor.",
+      "transliteration": "Sumimasen ga, namae o kaite kudasai."
+    },
+    {
+      "id": "s-matte",
+      "target": "ちょっと まってください。",
+      "translation": "Espere um pouco, por favor.",
+      "transliteration": "Chotto matte kudasai."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-medico",
+      "title": "No consultório do Sr. Suzuki",
+      "estimatedMinutes": 5,
+      "context": "A Ana está gripada e vai ao Hospital Sakura, onde o Sr. Suzuki trabalha.",
+      "speakers": [
+        {
+          "id": "suzuki",
+          "name": "Dr. Suzuki",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "md-1",
+          "speaker": "suzuki",
+          "target": "アナさん、どうしましたか。",
+          "translation": "Ana, o que houve?",
+          "transliteration": "Ana-san, dō shimashita ka.",
+          "note": "どうしましたか = o que houve? (pergunta típica do médico)"
+        },
+        {
+          "id": "md-2",
+          "speaker": "ana",
+          "target": "あたまが いたいです。ねつも あります。",
+          "translation": "Estou com dor de cabeça. E com febre.",
+          "transliteration": "Atama ga itai desu. Netsu mo arimasu."
+        },
+        {
+          "id": "md-3",
+          "speaker": "suzuki",
+          "target": "そうですか。{口|くち}を あけてください。",
+          "translation": "Entendo. Abra a boca, por favor.",
+          "transliteration": "Sō desu ka. Kuchi o akete kudasai."
+        },
+        {
+          "id": "md-4",
+          "speaker": "suzuki",
+          "target": "はい、いいです。{目|め}も {見|み}せてください。",
+          "translation": "Pronto. Deixe-me ver os olhos também.",
+          "transliteration": "Hai, ii desu. Me mo misete kudasai."
+        },
+        {
+          "id": "md-5",
+          "speaker": "suzuki",
+          "target": "かぜですね。この くすりを {三日|みっか} {飲|の}んでください。",
+          "translation": "É gripe. Tome este remédio por três dias.",
+          "transliteration": "Kaze desu ne. Kono kusuri o mikka nonde kudasai."
+        },
+        {
+          "id": "md-6",
+          "speaker": "suzuki",
+          "target": "{今日|きょう}は うちで ゆっくり {休|やす}んでください。",
+          "translation": "Hoje, descanse bem em casa.",
+          "transliteration": "Kyō wa uchi de yukkuri yasunde kudasai."
+        },
+        {
+          "id": "md-7",
+          "speaker": "ana",
+          "target": "はい、{分|わ}かりました。ありがとうございました。",
+          "translation": "Certo, entendi. Muito obrigada.",
+          "transliteration": "Hai, wakarimashita. Arigatō gozaimashita."
+        },
+        {
+          "id": "md-8",
+          "speaker": "suzuki",
+          "target": "おだいじに。",
+          "translation": "Melhoras.",
+          "transliteration": "Odaiji ni.",
+          "note": "おだいじに = \"cuide-se\", \"melhoras\"."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Abra a janela, por favor.\"",
+      "type": "fill_blank",
+      "text": "まどを [[1]]ください。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "あけて"
+          ]
+        }
+      ],
+      "wordBank": [
+        "あけて",
+        "あけます",
+        "あける"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Espere um pouco, por favor.\"",
+      "type": "fill_blank",
+      "text": "ちょっと [[1]]ください。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "まって"
+          ]
+        }
+      ],
+      "wordBank": [
+        "まって",
+        "まちて",
+        "まんで"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Fale mais devagar, por favor.\"",
+      "type": "fill_blank",
+      "text": "もっと ゆっくり [[1]]ください。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{話|はな}して",
+            "はなして",
+            "話して"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{話|はな}して",
+        "{話|はな}いて",
+        "{話|はな}って"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Você quer **água**. Qual frase usa?",
+      "explanation": "Coisa → **を ください**.",
+      "type": "multiple_choice",
+      "question": "Água, por favor.",
+      "options": [
+        "おみずを ください。",
+        "おみずを してください。",
+        "おみずて ください。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete: \"Estou com dor de barriga.\"",
+      "type": "fill_blank",
+      "text": "おなか[[1]] いたいです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "が"
+          ]
+        }
+      ],
+      "wordBank": [
+        "が",
+        "を",
+        "に"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "目",
+      "options": [
+        "め",
+        "もく",
+        "みみ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "出 + 口 (rendaku: くち → **ぐち**).",
+      "type": "multiple_choice",
+      "question": "出口",
+      "options": [
+        "でぐち",
+        "しゅつこう",
+        "でくち"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "みみ (orelha)",
+      "options": [
+        "耳",
+        "目",
+        "足"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ねつ",
+      "options": [
+        "febre",
+        "gripe",
+        "dor"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "md-2",
+      "mode": "choose_text",
+      "question": "アナさんは どこが いたいですか。",
+      "options": [
+        "あたま",
+        "おなか",
+        "{足|あし}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Ouça o médico e responda.",
+      "type": "listening",
+      "sentenceId": "md-5",
+      "mode": "choose_text",
+      "question": "くすりを {何日|なんにち} {飲|の}みますか。",
+      "options": [
+        "{三日|みっか}",
+        "{一日|いちにち}",
+        "{五日|いつか}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Escreva seu nome, por favor.\"",
+      "type": "ordering",
+      "tokens": [
+        "{名前|なまえ}",
+        "を",
+        "{書|か}いて",
+        "ください"
+      ],
+      "distractors": [
+        "{書|か}きて"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-wakarimashita",
+      "mode": "dictation",
+      "accept": [
+        "はい、わかりました。",
+        "はい、分かりました。"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,694 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l10",
+  "topicId": "basico-t4",
+  "title": "Integração: no restaurante e na loja de conveniência",
+  "summary": "Números, preços, quantidades e pedidos juntos num restaurante e numa loja de conveniência, com ぜんぶで e 〜に します.",
+  "objectives": [
+    "Pedir num restaurante e escolher com 〜に します",
+    "Entender o total com ぜんぶで",
+    "Pagar e responder às perguntas do caixa (cartão, dinheiro, sacola)"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 45,
+  "vocabulary": [
+    {
+      "id": "v-zenbude",
+      "term": "ぜんぶで",
+      "meaning": "no total; tudo junto",
+      "pos": "expressão",
+      "transliteration": "zenbu de",
+      "exampleSentenceIds": [
+        "s-zenbude"
+      ]
+    },
+    {
+      "id": "v-nishimasu",
+      "term": "〜に します",
+      "meaning": "vou de…; escolho…",
+      "pos": "expressão",
+      "transliteration": "~ni shimasu",
+      "exampleSentenceIds": [
+        "s-nishimasu"
+      ],
+      "note": "Para escolher num cardápio ou entre opções."
+    },
+    {
+      "id": "v-omizu",
+      "term": "お{水|みず}",
+      "meaning": "água (educado)",
+      "pos": "substantivo",
+      "transliteration": "omizu",
+      "exampleSentenceIds": [
+        "s-omizu"
+      ],
+      "note": "Em restaurantes, a água costuma ser servida de graça."
+    },
+    {
+      "id": "v-okane",
+      "term": "お{金|かね}",
+      "meaning": "dinheiro",
+      "pos": "substantivo",
+      "transliteration": "okane",
+      "exampleSentenceIds": [
+        "s-okane"
+      ]
+    },
+    {
+      "id": "v-okaikei",
+      "term": "おかいけい",
+      "meaning": "conta (a pagar)",
+      "pos": "substantivo",
+      "transliteration": "okaikei",
+      "exampleSentenceIds": [
+        "s-okaikei"
+      ]
+    },
+    {
+      "id": "v-teishoku",
+      "term": "ていしょく",
+      "meaning": "prato feito (refeição completa)",
+      "pos": "substantivo",
+      "transliteration": "teishoku",
+      "exampleSentenceIds": [
+        "s-teishoku"
+      ],
+      "note": "Arroz, sopa de missô, acompanhamentos e o prato principal."
+    },
+    {
+      "id": "v-onegaishimasu",
+      "term": "〜を おねがいします",
+      "meaning": "…, por favor (pedido educado)",
+      "pos": "expressão",
+      "transliteration": "~o onegai shimasu",
+      "exampleSentenceIds": [
+        "s-onegai"
+      ]
+    },
+    {
+      "id": "v-kaado",
+      "term": "カード",
+      "meaning": "cartão (de crédito)",
+      "pos": "substantivo",
+      "transliteration": "kādo",
+      "exampleSentenceIds": [
+        "s-kaado"
+      ]
+    },
+    {
+      "id": "v-genkin",
+      "term": "げんきん",
+      "meaning": "dinheiro vivo",
+      "pos": "substantivo",
+      "transliteration": "genkin",
+      "exampleSentenceIds": [
+        "s-genkin"
+      ]
+    },
+    {
+      "id": "v-fukuro",
+      "term": "ふくろ",
+      "meaning": "sacola",
+      "pos": "substantivo",
+      "transliteration": "fukuro",
+      "exampleSentenceIds": [
+        "s-fukuro"
+      ],
+      "note": "No Japão, as sacolas das lojas são cobradas."
+    },
+    {
+      "id": "v-reshiito",
+      "term": "レシート",
+      "meaning": "nota fiscal; recibo",
+      "pos": "substantivo",
+      "transliteration": "reshīto",
+      "exampleSentenceIds": [
+        "s-reshiito"
+      ]
+    },
+    {
+      "id": "v-irasshaimase",
+      "term": "いらっしゃいませ",
+      "meaning": "bem-vindo(a) (dito pelos atendentes)",
+      "pos": "expressão",
+      "transliteration": "irasshaimase",
+      "exampleSentenceIds": [
+        "s-irasshaimase"
+      ],
+      "note": "O cliente não precisa responder."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-nishimasu",
+      "title": "〜に します: escolher",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**[opção] に します** = \"vou de…\", \"fico com…\". É o jeito natural de escolher num cardápio."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para perguntar a escolha do outro: アナさんは？ ou アナさんは 何に しますか."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nishimasu"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-pedidos",
+      "title": "Pedir, pagar e o total: おねがいします, ぜんぶで e 〜で",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Situação",
+            "Frase"
+          ],
+          "rows": [
+            [
+              "Pedir (educado)",
+              "コーヒーを {二|ふた}つ おねがいします。"
+            ],
+            [
+              "Pedir a conta",
+              "おかいけいを おねがいします。"
+            ],
+            [
+              "Total",
+              "ぜんぶで {二千百|にせんひゃく}{円|えん}です。"
+            ],
+            [
+              "Forma de pagamento",
+              "カードで / げんきんで おねがいします。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "〜を おねがいします é um pouco mais educado que 〜を ください; os dois funcionam em qualquer loja."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "No Japão não se dá gorjeta. E, em muitos restaurantes, você paga no caixa da saída, não na mesa."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-okaikei"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kaado"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-zenbude",
+      "target": "ぜんぶで {二千百|にせんひゃく}{円|えん}です。",
+      "translation": "No total, são dois mil e cem ienes.",
+      "transliteration": "Zenbu de nisenhyaku en desu."
+    },
+    {
+      "id": "s-nishimasu",
+      "target": "わたしは ラーメンに します。",
+      "translation": "Eu vou de lámen.",
+      "transliteration": "Watashi wa rāmen ni shimasu."
+    },
+    {
+      "id": "s-omizu",
+      "target": "すみません、お{水|みず}を ください。",
+      "translation": "Com licença, uma água, por favor.",
+      "transliteration": "Sumimasen, omizu o kudasai."
+    },
+    {
+      "id": "s-okane",
+      "target": "お{金|かね}は ここです。",
+      "translation": "O dinheiro está aqui.",
+      "transliteration": "Okane wa koko desu."
+    },
+    {
+      "id": "s-okaikei",
+      "target": "すみません、おかいけいを おねがいします。",
+      "translation": "Com licença, a conta, por favor.",
+      "transliteration": "Sumimasen, okaikei o onegai shimasu."
+    },
+    {
+      "id": "s-teishoku",
+      "target": "さかなの ていしょくは {八百五十|はっぴゃくごじゅう}{円|えん}です。",
+      "translation": "O prato feito de peixe custa oitocentos e cinquenta ienes.",
+      "transliteration": "Sakana no teishoku wa happyakugojū en desu."
+    },
+    {
+      "id": "s-onegai",
+      "target": "コーヒーを {二|ふた}つ おねがいします。",
+      "translation": "Dois cafés, por favor.",
+      "transliteration": "Kōhī o futatsu onegai shimasu."
+    },
+    {
+      "id": "s-kaado",
+      "target": "カードで おねがいします。",
+      "translation": "No cartão, por favor.",
+      "transliteration": "Kādo de onegai shimasu."
+    },
+    {
+      "id": "s-genkin",
+      "target": "げんきんで おねがいします。",
+      "translation": "Em dinheiro, por favor.",
+      "transliteration": "Genkin de onegai shimasu."
+    },
+    {
+      "id": "s-fukuro",
+      "target": "ふくろは いかがですか。",
+      "translation": "Vai querer sacola?",
+      "transliteration": "Fukuro wa ikaga desu ka."
+    },
+    {
+      "id": "s-reshiito",
+      "target": "レシートです。",
+      "translation": "Aqui está a nota.",
+      "transliteration": "Reshīto desu."
+    },
+    {
+      "id": "s-irasshaimase",
+      "target": "いらっしゃいませ。{何名|なんめい}さまですか。",
+      "translation": "Bem-vindos. Quantas pessoas?",
+      "transliteration": "Irasshaimase. Nanmei-sama desu ka.",
+      "note": "何名さま: forma muito educada de 何人 (usada por atendentes)."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-restaurante",
+      "title": "No restaurante",
+      "estimatedMinutes": 5,
+      "context": "Depois da aula, a Ana e o Pedro jantam num restaurante perto da estação.",
+      "speakers": [
+        {
+          "id": "tenin",
+          "name": "Atendente",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "rs-1",
+          "speaker": "tenin",
+          "target": "いらっしゃいませ。{何名|なんめい}さまですか。",
+          "translation": "Bem-vindos. Quantas pessoas?",
+          "transliteration": "Irasshaimase. Nanmei-sama desu ka.",
+          "note": "何名さま = 何人, na forma muito educada dos atendentes."
+        },
+        {
+          "id": "rs-2",
+          "speaker": "ana",
+          "target": "{二人|ふたり}です。",
+          "translation": "Duas.",
+          "transliteration": "Futari desu."
+        },
+        {
+          "id": "rs-3",
+          "speaker": "tenin",
+          "target": "こちらへ どうぞ。メニューと お{水|みず}です。",
+          "translation": "Por aqui, por favor. Aqui estão o cardápio e a água.",
+          "transliteration": "Kochira e dōzo. Menyū to omizu desu."
+        },
+        {
+          "id": "rs-4",
+          "speaker": "pedro",
+          "target": "わたしは ラーメンに します。アナさんは？",
+          "translation": "Eu vou de lámen. E você, Ana?",
+          "transliteration": "Watashi wa rāmen ni shimasu. Ana-san wa?"
+        },
+        {
+          "id": "rs-5",
+          "speaker": "ana",
+          "target": "わたしは さかなの ていしょくに します。",
+          "translation": "Eu vou de prato feito de peixe.",
+          "transliteration": "Watashi wa sakana no teishoku ni shimasu."
+        },
+        {
+          "id": "rs-6",
+          "speaker": "pedro",
+          "target": "すみません、ラーメンと さかなの ていしょくを おねがいします。",
+          "translation": "Com licença, um lámen e um prato feito de peixe, por favor.",
+          "transliteration": "Sumimasen, rāmen to sakana no teishoku o onegai shimasu."
+        },
+        {
+          "id": "rs-7",
+          "speaker": "tenin",
+          "target": "ラーメンと さかなの ていしょくですね。しょうしょう おまちください。",
+          "translation": "Um lámen e um prato de peixe, certo? Um momento, por favor.",
+          "transliteration": "Rāmen to sakana no teishoku desu ne. Shōshō omachi kudasai.",
+          "note": "しょうしょう おまちください = um momento, por favor (muito educado)."
+        },
+        {
+          "id": "rs-8",
+          "speaker": "pedro",
+          "target": "すみません、おかいけいを おねがいします。",
+          "translation": "Com licença, a conta, por favor.",
+          "transliteration": "Sumimasen, okaikei o onegai shimasu."
+        },
+        {
+          "id": "rs-9",
+          "speaker": "tenin",
+          "target": "ぜんぶで {千八百|せんはっぴゃく}{円|えん}です。",
+          "translation": "No total, são mil e oitocentos ienes.",
+          "transliteration": "Zenbu de senhappyaku en desu."
+        },
+        {
+          "id": "rs-10",
+          "speaker": "ana",
+          "target": "カードで おねがいします。",
+          "translation": "No cartão, por favor.",
+          "transliteration": "Kādo de onegai shimasu."
+        },
+        {
+          "id": "rs-11",
+          "speaker": "tenin",
+          "target": "はい。ありがとうございました。",
+          "translation": "Certo. Muito obrigada.",
+          "transliteration": "Hai. Arigatō gozaimashita."
+        }
+      ]
+    },
+    {
+      "id": "sit-conbini2",
+      "title": "No caixa da loja de conveniência",
+      "estimatedMinutes": 3,
+      "context": "O Pedro compra o almoço numa loja de conveniência.",
+      "speakers": [
+        {
+          "id": "tenin",
+          "name": "Atendente",
+          "voice": "male"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "kn-1",
+          "speaker": "tenin",
+          "target": "いらっしゃいませ。",
+          "translation": "Bem-vindo.",
+          "transliteration": "Irasshaimase."
+        },
+        {
+          "id": "kn-2",
+          "speaker": "pedro",
+          "target": "これを おねがいします。",
+          "translation": "Isto, por favor.",
+          "transliteration": "Kore o onegai shimasu."
+        },
+        {
+          "id": "kn-3",
+          "speaker": "tenin",
+          "target": "おにぎり {二|ふた}つと おちゃですね。ぜんぶで {四百二十|よんひゃくにじゅう}{円|えん}です。ふくろは いかがですか。",
+          "translation": "Dois onigiris e um chá, certo? No total, quatrocentos e vinte ienes. Vai querer sacola?",
+          "transliteration": "Onigiri futatsu to ocha desu ne. Zenbu de yonhyakunijū en desu. Fukuro wa ikaga desu ka."
+        },
+        {
+          "id": "kn-4",
+          "speaker": "pedro",
+          "target": "いいえ、けっこうです。げんきんで おねがいします。",
+          "translation": "Não, obrigado. Vou pagar em dinheiro.",
+          "transliteration": "Iie, kekkō desu. Genkin de onegai shimasu.",
+          "note": "けっこうです = \"não, obrigado\" (recusa educada)."
+        },
+        {
+          "id": "kn-5",
+          "speaker": "tenin",
+          "target": "{五百|ごひゃく}{円|えん}ですね。{八十|はちじゅう}{円|えん}の おつりと レシートです。",
+          "translation": "Quinhentos ienes, certo? Aqui estão o troco de oitenta ienes e a nota.",
+          "transliteration": "Gohyaku en desu ne. Hachijū en no otsuri to reshīto desu."
+        },
+        {
+          "id": "kn-6",
+          "speaker": "pedro",
+          "target": "どうも。",
+          "translation": "Obrigado.",
+          "transliteration": "Dōmo."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu vou de curry.\"",
+      "type": "fill_blank",
+      "text": "わたしは カレー[[1]] します。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "に"
+          ]
+        }
+      ],
+      "wordBank": [
+        "に",
+        "を",
+        "で"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "No restaurante, como você escolhe o prato feito?",
+      "type": "multiple_choice",
+      "question": "Eu fico com o prato feito.",
+      "options": [
+        "ていしょくに します。",
+        "ていしょくを します。",
+        "ていしょくで します。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Como pedir a conta?",
+      "type": "multiple_choice",
+      "question": "A conta, por favor.",
+      "options": [
+        "おかいけいを おねがいします。",
+        "おかいけいに します。",
+        "おかいけいは どこですか。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"No cartão, por favor.\"",
+      "type": "fill_blank",
+      "text": "カード[[1]] おねがいします。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "で"
+          ]
+        }
+      ],
+      "wordBank": [
+        "で",
+        "に",
+        "を"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "O caixa pergunta: ふくろは いかがですか。 Você não quer sacola. O que responde?",
+      "type": "multiple_choice",
+      "question": "ふくろは いかがですか。",
+      "options": [
+        "いいえ、けっこうです。",
+        "はい、けっこうです。",
+        "いいえ、ふくろです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "げんきん",
+      "options": [
+        "dinheiro vivo",
+        "cartão",
+        "troco"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "お金",
+      "options": [
+        "おかね",
+        "おきん",
+        "おこん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a atendente e responda.",
+      "type": "listening",
+      "sentenceId": "rs-9",
+      "mode": "choose_text",
+      "question": "ぜんぶで いくらですか。",
+      "options": [
+        "{千八百|せんはっぴゃく}{円|えん}",
+        "{八百|はっぴゃく}{円|えん}",
+        "{千百八十|せんひゃくはちじゅう}{円|えん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "rs-5",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}に しますか。",
+      "options": [
+        "さかなの ていしょく",
+        "ラーメン",
+        "カレー"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça o atendente e responda.",
+      "type": "listening",
+      "sentenceId": "kn-5",
+      "mode": "choose_text",
+      "question": "おつりは いくらですか。",
+      "options": [
+        "{八十|はちじゅう}{円|えん}",
+        "{四百二十|よんひゃくにじゅう}{円|えん}",
+        "{五百|ごひゃく}{円|えん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-okaikei",
+      "mode": "dictation",
+      "accept": [
+        "すみません、おかいけいを おねがいします。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Dois cafés, por favor.\"",
+      "type": "ordering",
+      "tokens": [
+        "コーヒー",
+        "を",
+        "{二|ふた}つ",
+        "おねがいします"
+      ],
+      "distractors": [
+        "に"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "explanation": "700 + 800 = 1.500 ienes.",
+      "type": "multiple_choice",
+      "passage": "ラーメン：{七百|ななひゃく}{円|えん}\nカレー：{八百|はっぴゃく}{円|えん}\nさかなの ていしょく：{九百|きゅうひゃく}{円|えん}",
+      "question": "ラーメンと カレーは ぜんぶで いくらですか。",
+      "options": [
+        "{千五百|せんごひゃく}{円|えん}です。",
+        "{千六百|せんろっぴゃく}{円|えん}です。",
+        "{千七百|せんななひゃく}{円|えん}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

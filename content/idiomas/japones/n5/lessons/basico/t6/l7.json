@@ -1,0 +1,681 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l7",
+  "topicId": "basico-t6",
+  "title": "Contadores 2: animais, máquinas, copos, vezes, idade e andares",
+  "summary": "Os contadores 〜ひき, 〜だい, 〜はい, 〜かい e 〜さい, com as mudanças de som, o \"mais ou menos\" ぐらい e a quantidade em frases com あります/います.",
+  "objectives": [
+    "Contar animais (ひき), máquinas (だい), copos (はい), vezes e andares (かい) e idade (さい)",
+    "Dizer quantidades aproximadas com ぐらい",
+    "Usar a quantidade com あります / います"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-hiki",
+      "term": "〜ひき（ぴき・びき）",
+      "meaning": "(contador) animais pequenos",
+      "pos": "contador",
+      "transliteration": "-hiki",
+      "exampleSentenceIds": [
+        "s-hiki"
+      ],
+      "note": "いっぴき, にひき, さんびき, ろっぴき, はっぴき, じゅっぴき. Em kanji: 匹 (fora do N5)."
+    },
+    {
+      "id": "v-dai",
+      "term": "〜だい",
+      "meaning": "(contador) máquinas e veículos",
+      "pos": "contador",
+      "transliteration": "-dai",
+      "exampleSentenceIds": [
+        "s-dai"
+      ],
+      "note": "Carros, bicicletas, TVs, computadores. Em kanji: 台."
+    },
+    {
+      "id": "v-hai",
+      "term": "〜はい（ぱい・ばい）",
+      "meaning": "(contador) copos, xícaras, tigelas",
+      "pos": "contador",
+      "transliteration": "-hai",
+      "exampleSentenceIds": [
+        "s-hai"
+      ],
+      "note": "いっぱい, にはい, さんばい, ろっぱい. Em kanji: 杯."
+    },
+    {
+      "id": "v-kai-kaisuu",
+      "term": "〜かい（vezes）",
+      "meaning": "… vezes",
+      "pos": "contador",
+      "transliteration": "-kai",
+      "exampleSentenceIds": [
+        "s-kai"
+      ],
+      "note": "いっかい, にかい, さんかい. Em kanji: 回."
+    },
+    {
+      "id": "v-sai",
+      "term": "〜さい",
+      "meaning": "… anos (de idade)",
+      "pos": "contador",
+      "transliteration": "-sai",
+      "exampleSentenceIds": [
+        "s-sai"
+      ],
+      "note": "いっさい, はっさい, じゅっさい. 20 anos = はたち. Em kanji: 歳."
+    },
+    {
+      "id": "v-kai-kai",
+      "term": "〜かい（andar）",
+      "meaning": "… º andar",
+      "pos": "contador",
+      "transliteration": "-kai / -gai",
+      "exampleSentenceIds": [
+        "s-kaidan"
+      ],
+      "note": "1 = いっかい, 3 = さんがい, 6 = ろっかい. Em kanji: 階."
+    },
+    {
+      "id": "v-nansai",
+      "term": "{何|なん}さい",
+      "meaning": "quantos anos?",
+      "pos": "interrogativo",
+      "transliteration": "nansai",
+      "exampleSentenceIds": [
+        "s-nansai"
+      ],
+      "note": "Educado: おいくつですか."
+    },
+    {
+      "id": "v-hatachi",
+      "term": "はたち",
+      "meaning": "vinte anos (de idade)",
+      "pos": "substantivo",
+      "transliteration": "hatachi",
+      "exampleSentenceIds": [
+        "s-hatachi"
+      ],
+      "note": "No Japão, aos 20 anos se celebra a maioridade (成人の日)."
+    },
+    {
+      "id": "v-oikutsu",
+      "term": "おいくつ",
+      "meaning": "quantos anos? (educado)",
+      "pos": "interrogativo",
+      "transliteration": "oikutsu",
+      "exampleSentenceIds": [
+        "s-oikutsu"
+      ]
+    },
+    {
+      "id": "v-gurai",
+      "term": "〜ぐらい",
+      "meaning": "mais ou menos; cerca de",
+      "pos": "sufixo",
+      "transliteration": "-gurai",
+      "exampleSentenceIds": [
+        "s-gurai"
+      ],
+      "note": "Também くらい. Para horário exato, use ごろ: 三時ごろ."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-josuushi2",
+      "title": "Contadores: ひき, だい, はい, かい, さい",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "ひき (animais)",
+            "はい (copos)",
+            "かい (vezes)",
+            "さい (idade)"
+          ],
+          "rows": [
+            [
+              "1",
+              "いっ**ぴき**",
+              "いっ**ぱい**",
+              "いっかい",
+              "いっさい"
+            ],
+            [
+              "2",
+              "にひき",
+              "にはい",
+              "にかい",
+              "にさい"
+            ],
+            [
+              "3",
+              "さん**びき**",
+              "さん**ばい**",
+              "さんかい",
+              "さんさい"
+            ],
+            [
+              "6",
+              "ろっ**ぴき**",
+              "ろっ**ぱい**",
+              "ろっかい",
+              "ろくさい"
+            ],
+            [
+              "8",
+              "はっ**ぴき**",
+              "はっ**ぱい**",
+              "はっかい",
+              "はっさい"
+            ],
+            [
+              "10",
+              "じゅっ**ぴき**",
+              "じゅっ**ぱい**",
+              "じゅっかい",
+              "じゅっさい"
+            ],
+            [
+              "?",
+              "なんびき",
+              "なんばい",
+              "なんかい",
+              "なんさい"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "As mudanças seguem um padrão: 1, 6, 8 e 10 dobram a consoante (いっ, ろっ, はっ, じゅっ); o 3 sonoriza (さんびき, さんばい). O mesmo aconteceu com 〜本 (Tópico 4)."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Andares: 〜かい também, mas 3º andar = さん**がい**. E 20 anos = **はたち**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hiki"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sai"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-gurai",
+      "title": "〜ぐらい: mais ou menos",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Número + ぐらい** = \"uns…\", \"cerca de…\": 十分ぐらい (uns dez minutos), 二十人ぐらい (umas vinte pessoas)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para horário aproximado, prefira **ごろ** (三時ごろ); ぐらい é para quantidade e duração."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-gurai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-gurai2"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-kazu-aru",
+      "title": "Quantidade com あります / います",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "ねこ",
+              "fixed": false
+            },
+            {
+              "text": "が",
+              "fixed": true
+            },
+            {
+              "text": "{二|に}ひき",
+              "role": "quantidade",
+              "fixed": false
+            },
+            {
+              "text": "います",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Como com 〜を 三つ ください, a quantidade vem **depois da partícula** e **antes do verbo**: ねこが 二ひき います."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sanbiki"
+        }
+      ],
+      "practice": [
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-hiki",
+      "target": "うちに ねこが {二|に}ひき います。",
+      "translation": "Tenho dois gatos em casa.",
+      "transliteration": "Uchi ni neko ga nihiki imasu."
+    },
+    {
+      "id": "s-sanbiki",
+      "target": "こうえんに いぬが {三|さん}びき います。",
+      "translation": "Há três cachorros no parque.",
+      "transliteration": "Kōen ni inu ga sanbiki imasu."
+    },
+    {
+      "id": "s-dai",
+      "target": "{山田|やまだ}さんの うちには {車|くるま}が {二|に}だい あります。",
+      "translation": "Na casa dos Yamada há dois carros.",
+      "transliteration": "Yamada-san no uchi ni wa kuruma ga nidai arimasu."
+    },
+    {
+      "id": "s-hai",
+      "target": "コーヒーを {一|いっ}ぱい ください。",
+      "translation": "Uma xícara de café, por favor.",
+      "transliteration": "Kōhī o ippai kudasai."
+    },
+    {
+      "id": "s-sanbai",
+      "target": "{毎日|まいにち} おちゃを {三|さん}ばい {飲|の}みます。",
+      "translation": "Tomo três xícaras de chá por dia.",
+      "transliteration": "Mainichi ocha o sanbai nomimasu."
+    },
+    {
+      "id": "s-kai",
+      "target": "{一週間|いっしゅうかん}に {二|に}かい プールへ {行|い}きます。",
+      "translation": "Vou à piscina duas vezes por semana.",
+      "transliteration": "Isshūkan ni nikai pūru e ikimasu."
+    },
+    {
+      "id": "s-sai",
+      "target": "ゆいちゃんは {七|なな}さいです。",
+      "translation": "A Yui tem sete anos.",
+      "transliteration": "Yui-chan wa nanasai desu."
+    },
+    {
+      "id": "s-nansai",
+      "target": "{何|なん}さいですか。",
+      "translation": "Quantos anos você tem?",
+      "transliteration": "Nansai desu ka."
+    },
+    {
+      "id": "s-oikutsu",
+      "target": "おいくつですか。",
+      "translation": "Quantos anos o(a) senhor(a) tem?",
+      "transliteration": "Oikutsu desu ka."
+    },
+    {
+      "id": "s-hatachi",
+      "target": "おとうとは はたちです。",
+      "translation": "Meu irmão mais novo tem vinte anos.",
+      "transliteration": "Otōto wa hatachi desu."
+    },
+    {
+      "id": "s-kaidan",
+      "target": "トイレは {三|さん}がいに あります。",
+      "translation": "O banheiro fica no terceiro andar.",
+      "transliteration": "Toire wa sangai ni arimasu."
+    },
+    {
+      "id": "s-gurai",
+      "target": "{駅|えき}まで あるいて {十分|じゅっぷん}ぐらいです。",
+      "translation": "Até a estação são uns dez minutos a pé.",
+      "transliteration": "Eki made aruite juppun gurai desu."
+    },
+    {
+      "id": "s-gurai2",
+      "target": "クラスに {学生|がくせい}が {二十人|にじゅうにん}ぐらい います。",
+      "translation": "Há uns vinte alunos na turma.",
+      "transliteration": "Kurasu ni gakusei ga nijūnin gurai imasu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-pets",
+      "title": "Quantos gatos?",
+      "estimatedMinutes": 4,
+      "context": "A Yui mostra para a Ana as fotos do gato da avó.",
+      "speakers": [
+        {
+          "id": "yui",
+          "name": "Yui",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "pt-1",
+          "speaker": "yui",
+          "target": "アナさん、これは おばあちゃんの ねこです。",
+          "translation": "Ana, este é o gato da vovó.",
+          "transliteration": "Ana-san, kore wa obāchan no neko desu.",
+          "note": "おばあちゃん = vovó (carinhoso)."
+        },
+        {
+          "id": "pt-2",
+          "speaker": "ana",
+          "target": "かわいいですね！ ねこは {何|なん}びき いますか。",
+          "translation": "Que fofo! Quantos gatos ela tem?",
+          "transliteration": "Kawaii desu ne! Neko wa nanbiki imasu ka.",
+          "note": "かわいい = fofo, bonitinho."
+        },
+        {
+          "id": "pt-3",
+          "speaker": "yui",
+          "target": "{三|さん}びき います。いぬも {一|いっ}ぴき います。",
+          "translation": "Tem três. E um cachorro também.",
+          "transliteration": "Sanbiki imasu. Inu mo ippiki imasu."
+        },
+        {
+          "id": "pt-4",
+          "speaker": "ana",
+          "target": "おばあちゃんは おいくつですか。",
+          "translation": "Quantos anos tem a sua avó?",
+          "transliteration": "Obāchan wa oikutsu desu ka."
+        },
+        {
+          "id": "pt-5",
+          "speaker": "yui",
+          "target": "{七十五|ななじゅうご}さいです。でも、とても げんきです。",
+          "translation": "Setenta e cinco. Mas está muito bem.",
+          "transliteration": "Nanajūgo-sai desu. Demo, totemo genki desu."
+        },
+        {
+          "id": "pt-6",
+          "speaker": "yui",
+          "target": "{毎日|まいにち} {二|に}かい いぬと さんぽします。",
+          "translation": "Ela passeia com o cachorro duas vezes por dia.",
+          "transliteration": "Mainichi nikai inu to sanpo shimasu."
+        },
+        {
+          "id": "pt-7",
+          "speaker": "ana",
+          "target": "すごいですね。ゆいちゃんは {何|なん}さいですか。",
+          "translation": "Que incrível. E você, Yui, quantos anos tem?",
+          "transliteration": "Sugoi desu ne. Yui-chan wa nansai desu ka.",
+          "note": "すごい = incrível."
+        },
+        {
+          "id": "pt-8",
+          "speaker": "yui",
+          "target": "{七|なな}さいです！",
+          "translation": "Sete!",
+          "transliteration": "Nanasai desu!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê?",
+      "explanation": "3 + ひき = さん**びき**.",
+      "type": "multiple_choice",
+      "question": "三びき",
+      "options": [
+        "さんびき",
+        "さんひき",
+        "さんぴき"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Como se lê?",
+      "type": "multiple_choice",
+      "question": "一ぱい",
+      "options": [
+        "いっぱい",
+        "いちはい",
+        "ひとはい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual contador usar para carros?",
+      "explanation": "Máquinas e veículos: **だい**.",
+      "type": "multiple_choice",
+      "question": "{車|くるま}が {二|に}＿ あります。",
+      "options": [
+        "だい",
+        "ひき",
+        "はい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Uns dez minutos a pé.\"",
+      "type": "fill_blank",
+      "text": "あるいて {十分|じゅっぷん}[[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ぐらい"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ぐらい",
+        "ごろ",
+        "まで"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Como se diz \"20 anos de idade\"?",
+      "explanation": "20 anos = **はたち** (にじゅっさい também se ouve, mas はたち é o mais comum).",
+      "type": "multiple_choice",
+      "question": "20 anos",
+      "options": [
+        "はたち",
+        "にじゅうかい",
+        "にじゅっぴき"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "おいくつですか",
+      "options": [
+        "Quantos anos o(a) senhor(a) tem?",
+        "Quanto custa?",
+        "Quantos são?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "grammar",
+      "prompt": "Como se diz \"terceiro andar\"?",
+      "type": "multiple_choice",
+      "question": "3º andar",
+      "options": [
+        "さんがい",
+        "さんかい",
+        "みっかい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Yui e responda.",
+      "type": "listening",
+      "sentenceId": "pt-3",
+      "mode": "choose_text",
+      "question": "ねこは {何|なん}びき いますか。",
+      "options": [
+        "{三|さん}びき",
+        "{一|いっ}ぴき",
+        "{二|に}ひき"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Yui e responda.",
+      "type": "listening",
+      "sentenceId": "pt-5",
+      "mode": "choose_text",
+      "question": "おばあちゃんは {何|なん}さいですか。",
+      "options": [
+        "{七十五|ななじゅうご}さい",
+        "{七|なな}さい",
+        "{七十|ななじゅう}さい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kai",
+      "mode": "choose_text",
+      "options": [
+        "{一週間|いっしゅうかん}に {二|に}かい プールへ {行|い}きます。",
+        "{一週間|いっしゅうかん}に {三|さん}かい プールへ {行|い}きます。",
+        "{二週間|にしゅうかん}に {一|いっ}かい プールへ {行|い}きます。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-sai",
+      "mode": "dictation",
+      "accept": [
+        "ゆいちゃんは ななさいです。",
+        "ゆいちゃんは七さいです。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Tenho dois gatos em casa.\"",
+      "type": "ordering",
+      "tokens": [
+        "うちに",
+        "ねこが",
+        "{二|に}ひき",
+        "います"
+      ],
+      "distractors": [
+        "あります"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "explanation": "はたち = 20 anos.",
+      "type": "multiple_choice",
+      "passage": "わたしの かぞく：{父|ちち}（{五十二|ごじゅうに}さい）、{母|はは}（{四十八|よんじゅうはっ}さい）、あに（はたち）。いぬが {二|に}ひき います。",
+      "question": "あには {何|なん}さいですか。",
+      "options": [
+        "{二十|にじゅっ}さいです。",
+        "{五十二|ごじゅうに}さいです。",
+        "{二|に}さいです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

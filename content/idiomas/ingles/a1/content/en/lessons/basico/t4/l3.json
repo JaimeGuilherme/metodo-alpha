@@ -1,0 +1,755 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l3",
+  "topicId": "basico-t4",
+  "title": "Do you…? I don't…",
+  "summary": "A negativa com don't, as perguntas com Do you…? e as respostas curtas Yes, I do / No, I don't.",
+  "objectives": [
+    "Negar com don't",
+    "Perguntar com Do you…? e com What time / Where do you…?",
+    "Responder com Yes, I do / No, I don't"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-watch-tv",
+      "term": "watch TV",
+      "meaning": "assistir TV",
+      "pos": "expressão",
+      "transliteration": "/ˌwɑːtʃ ˌtiːˈviː/",
+      "exampleSentenceIds": [
+        "t4l3-s1"
+      ],
+      "note": "*Watch* = assistir, olhar com atenção (algo que se mexe). O substantivo *watch* (relógio) é do T2."
+    },
+    {
+      "id": "v-read",
+      "term": "read",
+      "meaning": "ler",
+      "pos": "verbo",
+      "transliteration": "/riːd/",
+      "exampleSentenceIds": [
+        "t4l3-s9"
+      ],
+      "note": "\"riid\", com \"i\" longo."
+    },
+    {
+      "id": "v-study",
+      "term": "study",
+      "meaning": "estudar",
+      "pos": "verbo",
+      "transliteration": "/ˈstʌdi/",
+      "exampleSentenceIds": [
+        "t4l3-s3"
+      ],
+      "note": "Começa direto no *s*: \"STÂ-di\", não \"istâdi\"."
+    },
+    {
+      "id": "v-eat",
+      "term": "eat",
+      "meaning": "comer",
+      "pos": "verbo",
+      "transliteration": "/iːt/",
+      "exampleSentenceIds": [
+        "t4l3-s14"
+      ],
+      "note": "\"iit\", longo. *Breakfast* também combina com *eat*: *eat breakfast*."
+    },
+    {
+      "id": "v-sleep",
+      "term": "sleep",
+      "meaning": "dormir",
+      "pos": "verbo",
+      "transliteration": "/sliːp/",
+      "exampleSentenceIds": [
+        "t4l3-s10"
+      ],
+      "note": "Dormir. \"Ir dormir\" é *go to bed*."
+    },
+    {
+      "id": "v-go-to-bed",
+      "term": "go to bed",
+      "meaning": "ir dormir, ir para a cama",
+      "pos": "expressão",
+      "transliteration": "/ˌɡoʊ tə ˈbed/",
+      "exampleSentenceIds": [
+        "t4l3-s7"
+      ],
+      "note": "Sem artigo: ✗ *go to the bed*."
+    },
+    {
+      "id": "v-music",
+      "term": "music",
+      "meaning": "música",
+      "pos": "substantivo",
+      "transliteration": "/ˈmjuːzɪk/",
+      "exampleSentenceIds": [
+        "t4l3-s12"
+      ],
+      "note": "\"MIÚ-zik\". *Listen to music* (o *to* do T2)."
+    },
+    {
+      "id": "v-english",
+      "term": "English",
+      "meaning": "inglês (a língua)",
+      "pos": "substantivo",
+      "transliteration": "/ˈɪŋɡlɪʃ/",
+      "exampleSentenceIds": [
+        "t4l3-s3"
+      ],
+      "note": "Línguas têm maiúscula: *English*, *Portuguese*."
+    },
+    {
+      "id": "v-portuguese",
+      "term": "Portuguese",
+      "meaning": "português (a língua)",
+      "pos": "substantivo",
+      "transliteration": "/ˌpɔːrtʃəˈɡiːz/",
+      "exampleSentenceIds": [
+        "t4l3-d2-3"
+      ],
+      "note": "Também é a nacionalidade portuguesa. Sílaba forte no fim: \"pór-tchə-GUIIZ\"."
+    },
+    {
+      "id": "v-speak",
+      "term": "speak",
+      "meaning": "falar (uma língua)",
+      "pos": "verbo",
+      "transliteration": "/spiːk/",
+      "exampleSentenceIds": [
+        "t4l3-s5"
+      ],
+      "note": "Para línguas: *speak English*. Começa direto no *s*: \"spiik\", não \"ispiik\"."
+    },
+    {
+      "id": "v-homework",
+      "term": "homework",
+      "meaning": "lição de casa, dever de casa",
+      "pos": "substantivo",
+      "transliteration": "/ˈhoʊmwɝːk/",
+      "exampleSentenceIds": [
+        "t4l3-s11"
+      ],
+      "note": "Incontável: *my homework*, ✗ *homeworks*. O verbo é *do*: *do my homework*."
+    },
+    {
+      "id": "v-a-lot",
+      "term": "a lot",
+      "meaning": "muito",
+      "pos": "expressão",
+      "transliteration": "/ə ˈlɑːt/",
+      "exampleSentenceIds": [
+        "t4l3-s9"
+      ],
+      "note": "No fim da frase: *I read a lot.*"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-dont",
+      "title": "Negativa: don't",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No present simple, a negativa usa **don't** (= *do not*) antes do verbo. O verbo continua na forma básica."
+        },
+        {
+          "type": "pattern",
+          "label": "Negativa",
+          "slots": [
+            {
+              "text": "I / You / We / They",
+              "fixed": true
+            },
+            {
+              "text": "don't",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            },
+            {
+              "text": "<resto>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O \"não\" do português não vai direto antes do verbo:\n\n- ✗ *I no study Spanish.* → ✓ *I **don't** study Spanish.*\n- ✗ *I not watch TV.* → ✓ *I **don't** watch TV.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-do-you",
+      "title": "Perguntas: Do you…? e respostas curtas",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar, coloque **Do** antes do sujeito. A resposta curta repete só o *do*: **Yes, I do.** / **No, I don't.**"
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Do",
+              "fixed": true
+            },
+            {
+              "text": "you / we / they",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s14"
+        },
+        {
+          "type": "text",
+          "md": "Com palavra de pergunta, ela vem antes do *do*: **What time** do you…? **Where** do you…?"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l3-s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *You study English?* → ✓ ***Do** you study English?* (sem o *do*, só funciona como confirmação, com entonação).\n- ✗ *Yes, I study.* → ✓ *Yes, I do.*\n- ✗ *Where you live?* → ✓ *Where **do** you live?*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** na fala rápida, *do you* encolhe para /dʊjə/ (\"dju\"): *Do you study?* = \"djə STÂ-di?\"."
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l3-s1",
+      "target": "I don't watch TV in the morning.",
+      "translation": "Eu não assisto TV de manhã.",
+      "highlight": [
+        "don't"
+      ]
+    },
+    {
+      "id": "t4l3-s2",
+      "target": "We don't eat breakfast at home.",
+      "translation": "Nós não tomamos café da manhã em casa.",
+      "highlight": [
+        "don't"
+      ]
+    },
+    {
+      "id": "t4l3-s3",
+      "target": "Do you study English?",
+      "translation": "Você estuda inglês?",
+      "highlight": [
+        "Do you"
+      ]
+    },
+    {
+      "id": "t4l3-s4",
+      "target": "Yes, I do.",
+      "translation": "Sim, estudo.",
+      "note": "Resposta curta: *Yes, I do.* / *No, I don't.* Não se repete o verbo."
+    },
+    {
+      "id": "t4l3-s5",
+      "target": "Do they speak Portuguese? No, they don't.",
+      "translation": "Eles falam português? Não, não falam."
+    },
+    {
+      "id": "t4l3-s6",
+      "target": "What time do you go to bed?",
+      "translation": "A que horas você vai dormir?",
+      "highlight": [
+        "What time do you"
+      ]
+    },
+    {
+      "id": "t4l3-s7",
+      "target": "I go to bed at eleven.",
+      "translation": "Eu vou dormir às onze."
+    },
+    {
+      "id": "t4l3-s8",
+      "target": "Where do you live?",
+      "translation": "Onde você mora?",
+      "highlight": [
+        "Where do you"
+      ]
+    },
+    {
+      "id": "t4l3-s9",
+      "target": "I read a lot.",
+      "translation": "Eu leio muito."
+    },
+    {
+      "id": "t4l3-s10",
+      "target": "I don't sleep a lot.",
+      "translation": "Eu não durmo muito."
+    },
+    {
+      "id": "t4l3-s11",
+      "target": "Do you do your homework at night?",
+      "translation": "Você faz a lição de casa à noite?",
+      "note": "Aqui há dois *do*: o primeiro só forma a pergunta; o segundo é o verbo \"fazer\"."
+    },
+    {
+      "id": "t4l3-s12",
+      "target": "They listen to music at home.",
+      "translation": "Eles escutam música em casa."
+    },
+    {
+      "id": "t4l3-s13",
+      "target": "I study English, and I don't study Spanish.",
+      "translation": "Eu estudo inglês e não estudo espanhol."
+    },
+    {
+      "id": "t4l3-s14",
+      "target": "Do you eat at home? No, I don't.",
+      "translation": "Você come em casa? Não, não como."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l3-d1",
+      "title": "Você estuda inglês?",
+      "context": "No café, o Sam conversa com a Bia sobre a rotina dela.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l3-d1-1",
+          "target": "Bia, do you study English?",
+          "translation": "Bia, você estuda inglês?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l3-d1-2",
+          "target": "Yes, I do. I study English at night.",
+          "translation": "Sim, estudo. Estudo inglês à noite.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l3-d1-3",
+          "target": "Do you watch TV in English?",
+          "translation": "Você assiste TV em inglês?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l3-d1-4",
+          "target": "No, I don't. I don't watch TV. I read a lot.",
+          "translation": "Não. Eu não assisto TV. Eu leio muito.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l3-d1-5",
+          "target": "What time do you go to bed?",
+          "translation": "A que horas você vai dormir?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l3-d1-6",
+          "target": "I go to bed at eleven. I don't sleep a lot!",
+          "translation": "Vou dormir às onze. Não durmo muito!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l3-d1-7",
+          "target": "I study at night, too. I do my homework at the café.",
+          "translation": "Eu também estudo à noite. Faço a lição de casa no café.",
+          "speaker": "sam"
+        }
+      ]
+    },
+    {
+      "id": "t4l3-d2",
+      "title": "Onde vocês moram?",
+      "context": "O Rafa liga do Brasil. Ele quer saber como vivem os amigos americanos da Bia.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l3-d2-1",
+          "target": "Bia, where do Emma and Tom live?",
+          "translation": "Bia, onde a Emma e o Tom moram?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l3-d2-2",
+          "target": "They live in Chicago, near the office.",
+          "translation": "Eles moram em Chicago, perto do escritório.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l3-d2-3",
+          "target": "Do they speak Portuguese?",
+          "translation": "Eles falam português?",
+          "note": "O Rafa quase disse *They speak Portuguese?*, sem o *do*. Em inglês, a pergunta precisa do *do*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t4l3-d2-4",
+          "target": "No, they don't. We speak English.",
+          "translation": "Não, não falam. Nós falamos inglês.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu não assisto TV de manhã.\"",
+      "text": "I [[1]] watch TV in the morning.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "don't",
+            "do not"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I don't study Spanish.",
+        "I no study Spanish.",
+        "I not study Spanish."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "___ you study English?",
+      "options": [
+        "Do",
+        "Are",
+        "Is"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Pergunta com verbo de ação → **Do**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta: *Do you read a lot?* Você lê. Responda.",
+      "question": "Do you read a lot?",
+      "options": [
+        "Yes, I do.",
+        "Yes, I read.",
+        "Yes, I am."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Onde você mora?\"",
+      "text": "Where [[1]] you live?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "do"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"A que horas você vai dormir?\"",
+      "sentenceId": "t4l3-s6",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *go to bed*?",
+      "question": "I go to bed at eleven.",
+      "options": [
+        "ir dormir",
+        "acordar",
+        "arrumar a cama"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l3-s12",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "They listen to music at home.",
+        "They don't listen to music at home.",
+        "They listen to music at work."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l3-s2",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Nós não tomamos café da manhã em casa.",
+        "Nós tomamos café da manhã em casa.",
+        "Nós não jantamos em casa."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"lição de casa\"?",
+      "question": "lição de casa",
+      "options": [
+        "homework",
+        "housework",
+        "home job"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a pergunta que você ouviu.",
+      "sentenceId": "t4l3-s3",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Do you study English?"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta: *Do they speak Portuguese?* Eles não falam. Responda.",
+      "question": "Do they speak Portuguese?",
+      "options": [
+        "No, they don't.",
+        "No, they aren't.",
+        "No, they not."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu leio muito.\"",
+      "sentenceId": "t4l3-s9",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l3-s1",
+        "t4l3-s2",
+        "t4l3-s3",
+        "t4l3-s4",
+        "t4l3-s5",
+        "t4l3-s6",
+        "t4l3-s7",
+        "t4l3-s8",
+        "t4l3-s9",
+        "t4l3-s10",
+        "t4l3-s11",
+        "t4l3-s12",
+        "t4l3-s13",
+        "t4l3-s14",
+        "t4l3-d1-1",
+        "t4l3-d1-2",
+        "t4l3-d1-3",
+        "t4l3-d1-4",
+        "t4l3-d1-6",
+        "t4l3-d1-7",
+        "t4l3-d2-1",
+        "t4l3-d2-2",
+        "t4l3-d2-3",
+        "t4l3-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

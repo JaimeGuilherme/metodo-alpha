@@ -1,0 +1,817 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t8-l1",
+  "topicId": "basico-t8",
+  "title": "Eu sei, eu consigo: can",
+  "summary": "Can e can't para habilidades, perguntas com Can you…?, well e a little, e como ouvir a diferença entre can e can't.",
+  "objectives": [
+    "Falar de habilidades com can e can't + verbo base",
+    "Perguntar com Can you…? e responder Yes, I can / No, I can't",
+    "Diferenciar can /kən/ e can't /kænt/ de ouvido"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-swim",
+      "term": "swim",
+      "meaning": "nadar",
+      "pos": "verbo",
+      "transliteration": "/swɪm/",
+      "exampleSentenceIds": [
+        "t8l1-s1"
+      ],
+      "note": "*Go swimming* (T7) = ir nadar; *I can swim* = eu sei nadar."
+    },
+    {
+      "id": "v-drive",
+      "term": "drive",
+      "meaning": "dirigir",
+      "pos": "verbo",
+      "transliteration": "/draɪv/",
+      "exampleSentenceIds": [
+        "t8l1-s2"
+      ],
+      "note": "*Driver* (T2) = motorista. Nos EUA, muita gente tira a carteira aos 16 anos."
+    },
+    {
+      "id": "v-cook",
+      "term": "cook",
+      "meaning": "cozinhar",
+      "pos": "verbo",
+      "transliteration": "/kʊk/",
+      "exampleSentenceIds": [
+        "t8l1-s3"
+      ],
+      "note": "\"kuk\", com *oo* curto. Cozinheiro também é *cook*."
+    },
+    {
+      "id": "v-ride",
+      "term": "ride",
+      "meaning": "andar de (bicicleta, cavalo)",
+      "pos": "verbo",
+      "transliteration": "/raɪd/",
+      "exampleSentenceIds": [
+        "t8l1-s5"
+      ],
+      "note": "*Ride a bike* = andar de bicicleta. Para carro, *drive*."
+    },
+    {
+      "id": "v-run",
+      "term": "run",
+      "meaning": "correr",
+      "pos": "verbo",
+      "transliteration": "/rʌn/",
+      "exampleSentenceIds": [
+        "t8l1-s6"
+      ],
+      "note": "\"rân\". Com -ing: *running* (T7)."
+    },
+    {
+      "id": "v-paint",
+      "term": "paint",
+      "meaning": "pintar",
+      "pos": "verbo",
+      "transliteration": "/peɪnt/",
+      "exampleSentenceIds": [
+        "t8l1-s11"
+      ],
+      "note": "*Paint* = pintar (com tinta); *draw* = desenhar (T7)."
+    },
+    {
+      "id": "v-ski",
+      "term": "ski",
+      "meaning": "esquiar",
+      "pos": "verbo",
+      "transliteration": "/skiː/",
+      "exampleSentenceIds": [
+        "t8l1-s8"
+      ],
+      "note": "Começa com /s/ seco: \"skí\", não \"esquí\"."
+    },
+    {
+      "id": "v-piano",
+      "term": "piano",
+      "meaning": "piano",
+      "pos": "substantivo",
+      "transliteration": "/piˈænoʊ/",
+      "exampleSentenceIds": [
+        "t8l1-s7"
+      ],
+      "note": "Instrumento com *the*: *play the piano*. Sílaba forte no meio: \"pi-É-nou\"."
+    },
+    {
+      "id": "v-well",
+      "term": "well",
+      "meaning": "bem (o modo de fazer)",
+      "pos": "advérbio",
+      "transliteration": "/wel/",
+      "exampleSentenceIds": [
+        "t8l1-s4"
+      ],
+      "note": "*She cooks well* = ela cozinha bem. O *l* final soa como \"u\": \"uéu\"."
+    },
+    {
+      "id": "v-a-little",
+      "term": "a little",
+      "meaning": "um pouco",
+      "pos": "expressão",
+      "transliteration": "/ə ˈlɪɾəl/",
+      "exampleSentenceIds": [
+        "t8l1-s9"
+      ],
+      "note": "Vai no fim: *I can speak English a little.*"
+    },
+    {
+      "id": "v-fast",
+      "term": "fast",
+      "meaning": "rápido; rapidamente",
+      "pos": "adjetivo / advérbio",
+      "transliteration": "/fæst/",
+      "exampleSentenceIds": [
+        "t8l1-s6"
+      ],
+      "note": "Serve para os dois: *a fast car*, *run fast*."
+    },
+    {
+      "id": "v-language",
+      "term": "language",
+      "meaning": "língua, idioma",
+      "pos": "substantivo",
+      "transliteration": "/ˈlæŋɡwɪdʒ/",
+      "exampleSentenceIds": [
+        "t8l1-s10"
+      ],
+      "note": "\"LÉN-guidj\". *Tongue* é a língua do corpo."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-can",
+      "title": "Can e can't + verbo base",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Can** expressa habilidade (\"saber\", \"conseguir\") e é igual para todas as pessoas: *I can*, *she can*, *they can*. A negativa é **can't** (= *cannot*). Depois de *can*, o verbo vem na **forma básica**: sem *to* e sem -s.\n\nPara saber fazer algo, o português usa \"saber\"; o inglês usa *can*: *Eu sei nadar* = *I can swim*."
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "can",
+              "fixed": true
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Negativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "can't",
+              "fixed": true
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I can to swim.* → ✓ *I can swim.*\n- ✗ *He can swims.* → ✓ *He can swim.* (sem -s)\n- ✗ *I know swim.* (\"sei nadar\") → ✓ *I can swim.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-can-perguntas",
+      "title": "Can you…? e well / a little",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na pergunta, *can* vai antes do sujeito. **Não** se usa *do/does*. A resposta curta repete o *can*: **Yes, I can.** / **No, I can't.**\n\nPara dizer **como** você faz, use **well** (bem), **really well** (muito bem) ou **a little** (um pouco), no fim da frase."
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Can",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Do you can swim?* → ✓ *Can you swim?*\n- ✗ *Yes, I can swim well very.* → ✓ *Yes, I can swim really well.*\n- *Good* é adjetivo (*a good cook*); *well* é o modo (*cooks well*): ✗ *She cooks good.*"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g-can-pronuncia",
+      "title": "Escuta: can × can't",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na frase afirmativa, **can** é fraco e quase some: /kən/, \"kən\". O verbo depois dele é que leva a força: *I kən SWIM*.\n\nNa negativa, **can't** é forte, com vogal aberta: /kænt/, \"KÉNT\". O *t* final às vezes some, então a pista é a **força** e a vogal: *I KÉN(T) swim*.\n\nNa resposta curta, *can* é forte: *Yes, I KÉN.*"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Frase",
+            "Como soa"
+          ],
+          "rows": [
+            [
+              "I can swim.",
+              "ai kən SWIM"
+            ],
+            [
+              "I can't swim.",
+              "ai KÉNT swim"
+            ],
+            [
+              "Yes, I can.",
+              "iés, ai KÉN"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Truque de escuta:** se o *can* soa curto e o verbo é que se destaca, é afirmativa. Se o *can* vem forte e aberto, é negativa."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, quase todo mundo dirige: a carteira (*driver's license*) sai aos 16 anos em muitos estados e funciona como documento de identidade. Em Chicago, dá para viver sem carro, com o *L*, os ônibus e as bicicletas."
+        }
+      ],
+      "practice": [
+        "e10",
+        "e11"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t8l1-s1",
+      "target": "I can swim.",
+      "translation": "Eu sei nadar.",
+      "literal": "Eu posso nadar.",
+      "highlight": [
+        "can"
+      ]
+    },
+    {
+      "id": "t8l1-s2",
+      "target": "Bia can't drive.",
+      "translation": "A Bia não sabe dirigir.",
+      "highlight": [
+        "can't"
+      ]
+    },
+    {
+      "id": "t8l1-s3",
+      "target": "Can you cook? Yes, I can.",
+      "translation": "Você sabe cozinhar? Sei, sim."
+    },
+    {
+      "id": "t8l1-s4",
+      "target": "Sam can cook really well.",
+      "translation": "O Sam cozinha muito bem.",
+      "highlight": [
+        "well"
+      ]
+    },
+    {
+      "id": "t8l1-s5",
+      "target": "Emma can ride a bike very well.",
+      "translation": "A Emma anda muito bem de bicicleta."
+    },
+    {
+      "id": "t8l1-s6",
+      "target": "Rafa can run fast.",
+      "translation": "O Rafa corre rápido.",
+      "literal": "O Rafa consegue correr rápido."
+    },
+    {
+      "id": "t8l1-s7",
+      "target": "Linda can play the piano.",
+      "translation": "A Linda sabe tocar piano."
+    },
+    {
+      "id": "t8l1-s8",
+      "target": "Can Tom ski? Yes, he can.",
+      "translation": "O Tom sabe esquiar? Sabe, sim."
+    },
+    {
+      "id": "t8l1-s9",
+      "target": "I can speak English a little.",
+      "translation": "Eu falo um pouco de inglês.",
+      "literal": "Eu consigo falar inglês um pouco.",
+      "highlight": [
+        "a little"
+      ]
+    },
+    {
+      "id": "t8l1-s10",
+      "target": "Sam speaks two languages.",
+      "translation": "O Sam fala duas línguas."
+    },
+    {
+      "id": "t8l1-s11",
+      "target": "I can't paint, but I can draw.",
+      "translation": "Eu não sei pintar, mas sei desenhar."
+    },
+    {
+      "id": "t8l1-s12",
+      "target": "Can you swim? No, I can't.",
+      "translation": "Você sabe nadar? Não, não sei."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t8l1-d1",
+      "title": "Quem sabe cozinhar?",
+      "context": "Sábado de manhã, no café. A Emma e o Rafa conversam com o Sam no balcão.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t8l1-d1-1",
+          "target": "Rafa, can you drive?",
+          "translation": "Rafa, você sabe dirigir?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d1-2",
+          "target": "Yes, I can. But I don't have a car in Chicago.",
+          "translation": "Sei, sim. Mas não tenho carro em Chicago.",
+          "note": "O Rafa quase disse *Yes, I know drive* (\"sei dirigir\"). Para habilidades, o inglês usa *can*: *I can drive.*",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l1-d1-3",
+          "target": "I can't drive! I go to work by bike.",
+          "translation": "Eu não sei dirigir! Vou trabalhar de bicicleta.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d1-4",
+          "target": "Can you cook, Emma?",
+          "translation": "Você sabe cozinhar, Emma?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l1-d1-5",
+          "target": "A little. But Sam can cook really well.",
+          "translation": "Um pouco. Mas o Sam cozinha muito bem.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d1-6",
+          "target": "Yes, I can. My family has a restaurant!",
+          "translation": "Sei, sim. A minha família tem um restaurante!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l1-d1-7",
+          "target": "Can you teach me?",
+          "translation": "Você me ensina?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l1-d1-8",
+          "target": "Yes, I can! Come to the restaurant on Sunday.",
+          "translation": "Ensino, sim! Vem ao restaurante no domingo.",
+          "speaker": "sam"
+        }
+      ]
+    },
+    {
+      "id": "t8l1-d2",
+      "title": "O piano da Linda",
+      "context": "Segunda à noite. A Bia escuta um piano no prédio e encontra a Linda no corredor.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t8l1-d2-1",
+          "target": "Linda, can you play the piano?",
+          "translation": "Linda, você sabe tocar piano?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l1-d2-2",
+          "target": "Yes, I can. I play every evening. Can you?",
+          "translation": "Sei, sim. Eu toco toda noite. E você?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t8l1-d2-3",
+          "target": "No, I can't. And I can't sing!",
+          "translation": "Não, não sei. E não sei cantar!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l1-d2-4",
+          "target": "Ha! Can you draw?",
+          "translation": "Rá! Você sabe desenhar?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t8l1-d2-5",
+          "target": "Yes, I can. I'm a designer!",
+          "translation": "Sei, sim. Sou designer!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I can ___.",
+      "options": [
+        "swim",
+        "to swim",
+        "swims"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Depois de *can*, verbo base.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Sam can ___ really well.",
+      "options": [
+        "cook",
+        "cooks",
+        "to cook"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Can* é igual para todas as pessoas; o verbo não ganha -s.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como se diz \"Eu sei dirigir\"?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I can drive.",
+        "I know drive.",
+        "I know to drive."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pergunta está correta?",
+      "question": "Escolha a pergunta certa.",
+      "options": [
+        "Can you swim?",
+        "Do you can swim?",
+        "You can swim?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta: *Can you ski?* Você não sabe. Responda.",
+      "question": "Can you ski?",
+      "options": [
+        "No, I can't.",
+        "No, I don't.",
+        "No, I can't ski not."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu falo um pouco de inglês.\"",
+      "text": "I can speak English a [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "little"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *ride* em *ride a bike*?",
+      "question": "Emma can ride a bike.",
+      "options": [
+        "andar de",
+        "dirigir",
+        "correr"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é a palavra para \"idioma\"?",
+      "question": "Sam speaks two ___.",
+      "options": [
+        "languages",
+        "tongues",
+        "words"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete com *well* ou *good*: \"O Sam cozinha muito bem.\"",
+      "text": "Sam can cook really [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "well"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu? Preste atenção no *can*.",
+      "sentenceId": "t8l1-s2",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Bia can't drive.",
+        "Bia can drive.",
+        "Bia can't dance."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu? Preste atenção no *can*.",
+      "sentenceId": "t8l1-s1",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "I can swim.",
+        "I can't swim.",
+        "I can ski."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t8l1-s7",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Linda can play the piano."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu não sei pintar, mas sei desenhar.\"",
+      "sentenceId": "t8l1-s11",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t8l1-s1",
+        "t8l1-s2",
+        "t8l1-s3",
+        "t8l1-s4",
+        "t8l1-s5",
+        "t8l1-s6",
+        "t8l1-s7",
+        "t8l1-s8",
+        "t8l1-s9",
+        "t8l1-s10",
+        "t8l1-s11",
+        "t8l1-s12",
+        "t8l1-d1-1",
+        "t8l1-d1-2",
+        "t8l1-d1-3",
+        "t8l1-d1-4",
+        "t8l1-d1-5",
+        "t8l1-d1-6",
+        "t8l1-d1-7",
+        "t8l1-d1-8",
+        "t8l1-d2-1",
+        "t8l1-d2-2",
+        "t8l1-d2-3",
+        "t8l1-d2-4",
+        "t8l1-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

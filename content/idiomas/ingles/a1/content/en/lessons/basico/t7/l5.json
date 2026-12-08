@@ -1,0 +1,627 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l5",
+  "topicId": "basico-t7",
+  "title": "Integração: um fim de semana com amigos",
+  "summary": "A mensagem da Bia e os planos do fim de semana com Let's…, Do you want to…? e tudo do Tópico 7: gostos, esportes, pronomes e opiniões.",
+  "objectives": [
+    "Fazer sugestões com Let's…",
+    "Convidar com Do you want to…? e responder com Good idea! / Why not?",
+    "Combinar planos usando os gostos, os esportes e as opiniões do Tópico 7"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-lets",
+      "term": "Let's…",
+      "meaning": "Vamos…",
+      "pos": "expressão",
+      "transliteration": "/lets/",
+      "exampleSentenceIds": [
+        "t7l5-s1"
+      ],
+      "note": "*Let's* = *let us*. Sempre com apóstrofo e com o verbo direto: *Let's go*. *Lets* sem apóstrofo é outra palavra."
+    },
+    {
+      "id": "v-want",
+      "term": "want",
+      "meaning": "querer",
+      "pos": "verbo",
+      "transliteration": "/wɑːnt/",
+      "exampleSentenceIds": [
+        "t7l5-s6"
+      ],
+      "note": "*Want* + coisa (*I want a bike*) ou *want to* + verbo (*I want to play*). Para pedir em loja ou restaurante, prefira *I'd like* (T6)."
+    },
+    {
+      "id": "v-idea",
+      "term": "idea",
+      "meaning": "ideia",
+      "pos": "substantivo",
+      "transliteration": "/aɪˈdiːə/",
+      "exampleSentenceIds": [
+        "t7l5-s3"
+      ],
+      "note": "Sílaba forte no meio: \"ai-DÍ-ə\". *Good idea!* = boa ideia!"
+    },
+    {
+      "id": "v-why-not",
+      "term": "Why not?",
+      "meaning": "Por que não?",
+      "pos": "expressão",
+      "transliteration": "/ˌwaɪ ˈnɑːt/",
+      "exampleSentenceIds": [
+        "t7l5-s4"
+      ],
+      "note": "Para aceitar um convite com animação."
+    },
+    {
+      "id": "v-party",
+      "term": "party",
+      "meaning": "festa",
+      "pos": "substantivo",
+      "transliteration": "/ˈpɑːrɾi/",
+      "exampleSentenceIds": [
+        "t7l5-s5"
+      ],
+      "note": "Plural: *parties*. Fazer uma festa: *have a party*."
+    },
+    {
+      "id": "v-zoo",
+      "term": "zoo",
+      "meaning": "zoológico",
+      "pos": "substantivo",
+      "transliteration": "/zuː/",
+      "exampleSentenceIds": [
+        "t7l5-s1"
+      ],
+      "note": "Com /z/: \"zú\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-lets",
+      "title": "Let's…: fazer convites e sugestões",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para sugerir algo para o grupo (\"vamos…\"), use **Let's** + verbo na forma básica. Não é preciso nenhum tempo futuro: o dia fica no fim da frase.\n\n- *Let's go to the zoo on Saturday.*\n- *Let's have lunch together.*\n\nPara responder: **Good idea!**, **Why not?**, **OK!** Para recusar com educação: *Sorry, I work on Saturday.*"
+        },
+        {
+          "type": "pattern",
+          "label": "Sugestão",
+          "slots": [
+            {
+              "text": "Let's",
+              "fixed": true
+            },
+            {
+              "text": "verbo base",
+              "fixed": false
+            },
+            {
+              "text": "<resto>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Let's to go.* → ✓ *Let's go.*\n- ✗ *Lets go.* (sem apóstrofo) → ✓ *Let's go.*\n- ✗ *We go to the zoo?* (para sugerir) → ✓ *Let's go to the zoo!*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *Let's* é uma sílaba só, com /ts/ no fim: \"léts\". *Let's go* soa quase \"lets-GÔU\", com o *go* mais forte."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-want-to",
+      "title": "Want e Do you want to…?",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Want** (querer) aceita coisa ou verbo. Com verbo, coloque **to**: *I want **to** play.* Para convidar alguém, pergunte **Do you want to…?**\n\n- *I want a new bike.*\n- *Do you want to play soccer?* → *Yes, I do.* / *Why not?*\n- *Rafa doesn't want to work on Sunday.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l5-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Do you want play?* → ✓ *Do you want **to** play?*\n- *Let's* não leva *to*; *want* leva: *Let's play* × *I want to play*."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "O Lincoln Park Zoo, em Chicago, é um dos poucos zoológicos grandes dos EUA com entrada gratuita, aberto o ano todo. Nos fins de semana, os parques da cidade ficam cheios de gente jogando futebol, beisebol e vôlei."
+        }
+      ],
+      "practice": [
+        "e2",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t7l5-s1",
+      "target": "Let's go to the zoo!",
+      "translation": "Vamos ao zoológico!",
+      "highlight": [
+        "Let's go"
+      ]
+    },
+    {
+      "id": "t7l5-s2",
+      "target": "Do you want to play soccer? Yes, I do.",
+      "translation": "Você quer jogar futebol? Quero, sim.",
+      "highlight": [
+        "want to play"
+      ]
+    },
+    {
+      "id": "t7l5-s3",
+      "target": "That's a good idea.",
+      "translation": "É uma boa ideia."
+    },
+    {
+      "id": "t7l5-s4",
+      "target": "Why not? Let's go!",
+      "translation": "Por que não? Vamos!"
+    },
+    {
+      "id": "t7l5-s5",
+      "target": "Let's have a party on Friday.",
+      "translation": "Vamos fazer uma festa na sexta.",
+      "literal": "Vamos ter uma festa na sexta."
+    },
+    {
+      "id": "t7l5-s6",
+      "target": "I want a new bike.",
+      "translation": "Eu quero uma bicicleta nova."
+    },
+    {
+      "id": "t7l5-s7",
+      "target": "Rafa doesn't want to work on Sunday.",
+      "translation": "O Rafa não quer trabalhar no domingo."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t7l5-d1",
+      "title": "A mensagem da Bia",
+      "context": "Texto narrado: na quinta à noite, a Bia manda uma mensagem para o grupo dos amigos.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l5-d1-1",
+          "target": "Hi, friends! Do you want to go to the zoo on Saturday?",
+          "translation": "Oi, gente! Vocês querem ir ao zoológico no sábado?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-2",
+          "target": "The Lincoln Park Zoo is free, and it's really beautiful.",
+          "translation": "O zoológico do Lincoln Park é de graça e é muito bonito.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-3",
+          "target": "Let's meet at the café at ten.",
+          "translation": "Vamos nos encontrar no café às dez.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-4",
+          "target": "Then, let's have lunch at Sam's family's restaurant.",
+          "translation": "Depois, vamos almoçar no restaurante da família do Sam.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d1-5",
+          "target": "Call me, OK? Bia.",
+          "translation": "Me liguem, tá? Bia.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t7l5-d2",
+      "title": "Os planos do fim de semana",
+      "context": "Sexta à noite, no café. Os amigos respondem à mensagem da Bia ao vivo.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l5-d2-1",
+          "target": "The zoo? I don't really like zoos. Let's play soccer in the park!",
+          "translation": "O zoológico? Eu não gosto muito de zoológico. Vamos jogar futebol no parque!",
+          "note": "O Rafa quase disse *Let's to play soccer*. Depois de *Let's*, o verbo vem direto, sem *to*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l5-d2-2",
+          "target": "Soccer? I think the zoo is a great idea.",
+          "translation": "Futebol? Eu acho o zoológico uma ótima ideia.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l5-d2-3",
+          "target": "I work on Saturday morning, but let's have lunch together!",
+          "translation": "Eu trabalho no sábado de manhã, mas vamos almoçar juntos!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l5-d2-4",
+          "target": "Rafa, do you want to play soccer on Sunday?",
+          "translation": "Rafa, você quer jogar futebol no domingo?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d2-5",
+          "target": "On Sunday? Why not? Sundays are boring!",
+          "translation": "No domingo? Por que não? Domingo é chato!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l5-d2-6",
+          "target": "OK! Let's go to the zoo on Saturday and play soccer on Sunday.",
+          "translation": "Beleza! Vamos ao zoológico no sábado e jogar futebol no domingo.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l5-d2-7",
+          "target": "Good idea! And let's have a party at my apartment on Sunday night.",
+          "translation": "Boa ideia! E vamos fazer uma festa no meu apartamento no domingo à noite.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l5-d2-8",
+          "target": "A party? I love parties!",
+          "translation": "Uma festa? Eu adoro festas!",
+          "speaker": "rafa"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a sugestão.",
+      "question": "Let's ___ to the zoo!",
+      "options": [
+        "go",
+        "to go",
+        "going"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Depois de *Let's*, o verbo vem direto.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o convite.",
+      "question": "Do you want ___ soccer?",
+      "options": [
+        "to play",
+        "play",
+        "playing"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Want* + *to* + verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Vamos fazer uma festa na sexta.\"",
+      "text": "[[1]] have a party on Friday.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Let's"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Um amigo diz: *Let's go to the zoo!* Você gostou da ideia. Responda.",
+      "question": "Let's go to the zoo!",
+      "options": [
+        "Good idea!",
+        "Yes, I am.",
+        "Yes, I let's."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia a mensagem da Bia e responda.",
+      "passage": "Hi, friends! Do you want to go to the zoo on Saturday? The Lincoln Park Zoo is free, and it's really beautiful. Let's meet at the café at ten. Then, let's have lunch at Sam's family's restaurant. Call me, OK? Bia.",
+      "question": "Where do they meet on Saturday?",
+      "options": [
+        "At the café.",
+        "At the zoo.",
+        "At the restaurant."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia a mensagem da Bia e responda.",
+      "passage": "Hi, friends! Do you want to go to the zoo on Saturday? The Lincoln Park Zoo is free, and it's really beautiful. Let's meet at the café at ten. Then, let's have lunch at Sam's family's restaurant. Call me, OK? Bia.",
+      "question": "Is the zoo expensive?",
+      "options": [
+        "No, it's free.",
+        "Yes, it's expensive.",
+        "Yes, it's ten dollars."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia a mensagem da Bia e responda.",
+      "passage": "Hi, friends! Do you want to go to the zoo on Saturday? The Lincoln Park Zoo is free, and it's really beautiful. Let's meet at the café at ten. Then, let's have lunch at Sam's family's restaurant. Call me, OK? Bia.",
+      "question": "What time do they meet?",
+      "options": [
+        "At ten.",
+        "At two.",
+        "At eight."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *Why not?*",
+      "question": "Why not? Let's go!",
+      "options": [
+        "Por que não?",
+        "Por quê?",
+        "Porque não."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O Rafa não quer trabalhar no domingo.\"",
+      "text": "Rafa doesn't [[1]] to work on Sunday.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "want"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t7l5-d2-6",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "OK! Let's go to the zoo on Saturday and play soccer on Sunday.",
+        "OK! Let's go to the zoo on Sunday and play soccer on Saturday.",
+        "OK! Let's go to the park on Saturday and play soccer on Sunday."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t7l5-s7",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O Rafa não quer trabalhar no domingo.",
+        "O Rafa não trabalha no domingo.",
+        "O Rafa quer trabalhar no domingo."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t7l5-s1",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Let's go to the zoo!"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Você quer jogar futebol? Quero, sim.\"",
+      "sentenceId": "t7l5-s2",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t7l5-s1",
+        "t7l5-s2",
+        "t7l5-s3",
+        "t7l5-s4",
+        "t7l5-s5",
+        "t7l5-s6",
+        "t7l5-s7",
+        "t7l5-d1-1",
+        "t7l5-d1-2",
+        "t7l5-d1-3",
+        "t7l5-d1-4",
+        "t7l5-d1-5",
+        "t7l5-d2-1",
+        "t7l5-d2-2",
+        "t7l5-d2-3",
+        "t7l5-d2-4",
+        "t7l5-d2-5",
+        "t7l5-d2-6",
+        "t7l5-d2-7",
+        "t7l5-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l3",
+  "topicId": "basico-t1",
+  "title": "Hiragana: fileiras T e N (た〜の)",
+  "summary": "As fileiras た e な, com as irregulares ち (chi) e つ (tsu).",
+  "objectives": [
+    "Ler e escrever たちつてと e なにぬねの",
+    "Pronunciar ち (chi) e つ (tsu) corretamente",
+    "Diferenciar sinais parecidos: さ × ち, た × な, こ × に"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "c-ta",
+      "char": "た",
+      "script": "hiragana",
+      "romaji": "ta",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "あなた",
+          "meaning": "você",
+          "vocabId": "v-anata"
+        }
+      ],
+      "mnemonic": "Um **t** cursivo seguido de こ: **ta**."
+    },
+    {
+      "id": "c-chi",
+      "char": "ち",
+      "script": "hiragana",
+      "romaji": "chi",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ちかてつ",
+          "meaning": "metrô",
+          "vocabId": "v-chikatetsu"
+        }
+      ],
+      "mnemonic": "É o **espelho** de さ: a curva de ち abre para a direita."
+    },
+    {
+      "id": "c-tsu",
+      "char": "つ",
+      "script": "hiragana",
+      "romaji": "tsu",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "なつ",
+          "meaning": "verão",
+          "vocabId": "v-natsu"
+        },
+        {
+          "word": "くつ",
+          "meaning": "sapato",
+          "vocabId": "v-kutsu"
+        }
+      ],
+      "mnemonic": "Uma onda: o som \"**ts**\" de \"tsunami\"."
+    },
+    {
+      "id": "c-te",
+      "char": "て",
+      "script": "hiragana",
+      "romaji": "te",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "て",
+          "meaning": "mão"
+        }
+      ]
+    },
+    {
+      "id": "c-to",
+      "char": "と",
+      "script": "hiragana",
+      "romaji": "to",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "とけい",
+          "meaning": "relógio",
+          "vocabId": "v-tokei"
+        }
+      ],
+      "mnemonic": "Um espinho num **to**co."
+    },
+    {
+      "id": "c-na",
+      "char": "な",
+      "script": "hiragana",
+      "romaji": "na",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "なつ",
+          "meaning": "verão",
+          "vocabId": "v-natsu"
+        },
+        {
+          "word": "あなた",
+          "meaning": "você",
+          "vocabId": "v-anata"
+        }
+      ],
+      "mnemonic": "Começa como た, mas termina com um **laço** embaixo à direita."
+    },
+    {
+      "id": "c-ni",
+      "char": "に",
+      "script": "hiragana",
+      "romaji": "ni",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "にく",
+          "meaning": "carne",
+          "vocabId": "v-niku"
+        }
+      ],
+      "mnemonic": "Parece こ com um traço vertical na frente."
+    },
+    {
+      "id": "c-nu",
+      "char": "ぬ",
+      "script": "hiragana",
+      "romaji": "nu",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "いぬ",
+          "meaning": "cachorro",
+          "vocabId": "v-inu"
+        }
+      ],
+      "mnemonic": "Um macarrão enrolado com **laço** no fim. (O parecido め, sem laço, vem na próxima lição.)"
+    },
+    {
+      "id": "c-ne",
+      "char": "ね",
+      "script": "hiragana",
+      "romaji": "ne",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ねこ",
+          "meaning": "gato",
+          "vocabId": "v-neko"
+        }
+      ],
+      "mnemonic": "Termina num **laço**, como o rabo enrolado de um gato (ねこ)."
+    },
+    {
+      "id": "c-no",
+      "char": "の",
+      "script": "hiragana",
+      "romaji": "no",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "きのこ",
+          "meaning": "cogumelo"
+        }
+      ],
+      "mnemonic": "Um redemoinho só, sem levantar a caneta: **no**."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-tsukue",
+      "term": "つくえ",
+      "meaning": "escrivaninha; mesa de estudo",
+      "pos": "substantivo",
+      "transliteration": "tsukue",
+      "exampleSentenceIds": [
+        "s-tsukue"
+      ]
+    },
+    {
+      "id": "v-inu",
+      "term": "いぬ",
+      "meaning": "cachorro",
+      "pos": "substantivo",
+      "transliteration": "inu",
+      "exampleSentenceIds": [
+        "s-inu"
+      ]
+    },
+    {
+      "id": "v-neko",
+      "term": "ねこ",
+      "meaning": "gato",
+      "pos": "substantivo",
+      "transliteration": "neko",
+      "exampleSentenceIds": [
+        "s-neko"
+      ]
+    },
+    {
+      "id": "v-natsu",
+      "term": "なつ",
+      "meaning": "verão",
+      "pos": "substantivo",
+      "transliteration": "natsu",
+      "exampleSentenceIds": [
+        "s-natsu"
+      ]
+    },
+    {
+      "id": "v-niku",
+      "term": "にく",
+      "meaning": "carne",
+      "pos": "substantivo",
+      "transliteration": "niku",
+      "exampleSentenceIds": [
+        "s-niku"
+      ]
+    },
+    {
+      "id": "v-tokei",
+      "term": "とけい",
+      "meaning": "relógio",
+      "pos": "substantivo",
+      "transliteration": "tokei",
+      "exampleSentenceIds": [
+        "s-tokei"
+      ],
+      "note": "Repare: けい soa \"kê\" longo (tokē). Você entende o porquê na lição 6."
+    },
+    {
+      "id": "v-anata",
+      "term": "あなた",
+      "meaning": "você",
+      "pos": "pronome",
+      "transliteration": "anata",
+      "exampleSentenceIds": [
+        "s-anata"
+      ],
+      "note": "Os japoneses evitam あなた com quem conhecem: prefira o **nome + さん**. Com superiores, nunca use あなた."
+    },
+    {
+      "id": "v-kutsu",
+      "term": "くつ",
+      "meaning": "sapato",
+      "pos": "substantivo",
+      "transliteration": "kutsu",
+      "exampleSentenceIds": [
+        "s-kutsu"
+      ]
+    },
+    {
+      "id": "v-chikatetsu",
+      "term": "ちかてつ",
+      "meaning": "metrô",
+      "pos": "substantivo",
+      "transliteration": "chikatetsu",
+      "exampleSentenceIds": [
+        "s-chikatetsu"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras-tn",
+      "title": "Fileiras T e N",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "T",
+              "た",
+              "ち",
+              "つ",
+              "て",
+              "と"
+            ],
+            [
+              "N",
+              "な",
+              "に",
+              "ぬ",
+              "ね",
+              "の"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Duas irregulares na fileira T: **ち = chi** (como \"tchi\") e **つ = tsu** (como em \"tsunami\"). Não existem \"ti\" nem \"tu\" no hiragana básico."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**の** é um dos sinais mais frequentes do japonês: como partícula, significa \"de\" (posse). Você vai usá-la no Tópico 3."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-chikatetsu"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-confusoes-tn",
+      "title": "Sinais parecidos",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Até aqui, três pares costumam confundir. Olhe **onde termina** cada sinal:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sinal",
+            "Parecido com",
+            "Como diferenciar"
+          ],
+          "rows": [
+            [
+              "ち (chi)",
+              "さ (sa)",
+              "São espelhados: a curva de ち abre para a direita; a de さ, para a esquerda"
+            ],
+            [
+              "な (na)",
+              "た (ta)",
+              "な termina com um laço embaixo; た termina com こ"
+            ],
+            [
+              "に (ni)",
+              "こ (ko)",
+              "に tem um traço vertical à esquerda"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-tsukue",
+      "target": "つくえ",
+      "translation": "escrivaninha; mesa de estudo",
+      "transliteration": "tsukue"
+    },
+    {
+      "id": "s-inu",
+      "target": "いぬ",
+      "translation": "cachorro",
+      "transliteration": "inu"
+    },
+    {
+      "id": "s-neko",
+      "target": "ねこ",
+      "translation": "gato",
+      "transliteration": "neko"
+    },
+    {
+      "id": "s-natsu",
+      "target": "なつ",
+      "translation": "verão",
+      "transliteration": "natsu"
+    },
+    {
+      "id": "s-niku",
+      "target": "にく",
+      "translation": "carne",
+      "transliteration": "niku"
+    },
+    {
+      "id": "s-tokei",
+      "target": "とけい",
+      "translation": "relógio",
+      "transliteration": "tokei"
+    },
+    {
+      "id": "s-anata",
+      "target": "あなた",
+      "translation": "você",
+      "transliteration": "anata"
+    },
+    {
+      "id": "s-kutsu",
+      "target": "くつ",
+      "translation": "sapato",
+      "transliteration": "kutsu"
+    },
+    {
+      "id": "s-chikatetsu",
+      "target": "ちかてつ",
+      "translation": "metrô",
+      "transliteration": "chikatetsu"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "ち é **chi**: uma das irregulares da fileira T.",
+      "type": "multiple_choice",
+      "question": "ち",
+      "options": [
+        "chi",
+        "ti",
+        "shi"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "つ é **tsu**, como em \"tsunami\".",
+      "type": "multiple_choice",
+      "question": "つ",
+      "options": [
+        "tsu",
+        "tu",
+        "su"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"ne\"?",
+      "explanation": "ね e ぬ terminam em laço; ね tem um traço vertical reto à esquerda.",
+      "type": "multiple_choice",
+      "question": "ne",
+      "options": [
+        "ね",
+        "ぬ",
+        "の"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"na\"?",
+      "type": "multiple_choice",
+      "question": "na",
+      "options": [
+        "な",
+        "た",
+        "に"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "に",
+      "options": [
+        "ni",
+        "ko",
+        "ta"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-neko",
+      "mode": "choose_text",
+      "options": [
+        "いぬ",
+        "ねこ",
+        "にく"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kutsu",
+      "mode": "choose_translation",
+      "options": [
+        "verão",
+        "carne",
+        "sapato"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-natsu",
+      "mode": "dictation",
+      "accept": [
+        "なつ"
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-chikatetsu",
+      "mode": "choose_text",
+      "options": [
+        "ちかてつ",
+        "ちかつて",
+        "しかてつ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "とけい",
+      "options": [
+        "relógio",
+        "escrivaninha",
+        "gato"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"tsukue\" (escrivaninha).",
+      "type": "ordering",
+      "tokens": [
+        "つ",
+        "く",
+        "え"
+      ],
+      "distractors": [
+        "す",
+        "き"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete \"inu\" (cachorro).",
+      "type": "fill_blank",
+      "text": "い[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ぬ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ぬ",
+        "ね",
+        "の"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "あなた",
+      "options": [
+        "você",
+        "gato",
+        "verão"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

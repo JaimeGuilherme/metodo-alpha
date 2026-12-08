@@ -1,0 +1,632 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l4",
+  "topicId": "basico-t1",
+  "title": "Hiragana: fileiras H e M (は〜も)",
+  "summary": "As fileiras は e ま, com a irregular ふ (fu) e o par ぬ × め.",
+  "objectives": [
+    "Ler e escrever はひふへほ e まみむめも",
+    "Pronunciar ふ (fu) corretamente",
+    "Diferenciar ぬ × め e は × ほ"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "c-ha",
+      "char": "は",
+      "script": "hiragana",
+      "romaji": "ha",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "はな",
+          "meaning": "flor",
+          "vocabId": "v-hana"
+        },
+        {
+          "word": "はし",
+          "meaning": "pauzinhos; ponte",
+          "vocabId": "v-hashi"
+        }
+      ]
+    },
+    {
+      "id": "c-hi",
+      "char": "ひ",
+      "script": "hiragana",
+      "romaji": "hi",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "ひま",
+          "meaning": "tempo livre",
+          "vocabId": "v-hima"
+        }
+      ],
+      "mnemonic": "Um sorriso largo: \"**hi** hi hi\"."
+    },
+    {
+      "id": "c-fu",
+      "char": "ふ",
+      "script": "hiragana",
+      "romaji": "fu",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ふね",
+          "meaning": "barco",
+          "vocabId": "v-fune"
+        },
+        {
+          "word": "ふく",
+          "meaning": "roupa",
+          "vocabId": "v-fuku"
+        }
+      ],
+      "mnemonic": "Parece o monte **Fu**ji visto de longe, com nuvens dos lados."
+    },
+    {
+      "id": "c-he",
+      "char": "へ",
+      "script": "hiragana",
+      "romaji": "he",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "へそ",
+          "meaning": "umbigo"
+        }
+      ],
+      "mnemonic": "Um telhado ou uma montanha: **he**."
+    },
+    {
+      "id": "c-ho",
+      "char": "ほ",
+      "script": "hiragana",
+      "romaji": "ho",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ほし",
+          "meaning": "estrela",
+          "vocabId": "v-hoshi"
+        }
+      ],
+      "mnemonic": "É は com um **traço a mais no alto**."
+    },
+    {
+      "id": "c-ma",
+      "char": "ま",
+      "script": "hiragana",
+      "romaji": "ma",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "まち",
+          "meaning": "cidade",
+          "vocabId": "v-machi"
+        }
+      ]
+    },
+    {
+      "id": "c-mi",
+      "char": "み",
+      "script": "hiragana",
+      "romaji": "mi",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "うみ",
+          "meaning": "mar",
+          "vocabId": "v-umi"
+        }
+      ],
+      "mnemonic": "Parece um **21** escrito à mão."
+    },
+    {
+      "id": "c-mu",
+      "char": "む",
+      "script": "hiragana",
+      "romaji": "mu",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "むし",
+          "meaning": "inseto"
+        }
+      ],
+      "mnemonic": "Uma vaca de perfil dizendo \"**mu**\"."
+    },
+    {
+      "id": "c-me",
+      "char": "め",
+      "script": "hiragana",
+      "romaji": "me",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "あめ",
+          "meaning": "chuva; bala"
+        }
+      ],
+      "mnemonic": "É ぬ **sem o laço** no fim."
+    },
+    {
+      "id": "c-mo",
+      "char": "も",
+      "script": "hiragana",
+      "romaji": "mo",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "もの",
+          "meaning": "coisa",
+          "vocabId": "v-mono"
+        }
+      ],
+      "mnemonic": "Um anzol com duas iscas, aberto embaixo."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-hana",
+      "term": "はな",
+      "meaning": "flor",
+      "pos": "substantivo",
+      "transliteration": "hana",
+      "exampleSentenceIds": [
+        "s-hana"
+      ],
+      "note": "Com outra entonação (e outro kanji), はな também é \"nariz\"."
+    },
+    {
+      "id": "v-fune",
+      "term": "ふね",
+      "meaning": "barco; navio",
+      "pos": "substantivo",
+      "transliteration": "fune",
+      "exampleSentenceIds": [
+        "s-fune"
+      ]
+    },
+    {
+      "id": "v-machi",
+      "term": "まち",
+      "meaning": "cidade; centro (bairro comercial)",
+      "pos": "substantivo",
+      "transliteration": "machi",
+      "exampleSentenceIds": [
+        "s-machi"
+      ]
+    },
+    {
+      "id": "v-fuku",
+      "term": "ふく",
+      "meaning": "roupa",
+      "pos": "substantivo",
+      "transliteration": "fuku",
+      "exampleSentenceIds": [
+        "s-fuku"
+      ]
+    },
+    {
+      "id": "v-mono",
+      "term": "もの",
+      "meaning": "coisa; objeto",
+      "pos": "substantivo",
+      "transliteration": "mono",
+      "exampleSentenceIds": [
+        "s-mono"
+      ]
+    },
+    {
+      "id": "v-hashi",
+      "term": "はし",
+      "meaning": "pauzinhos (hashi); ponte",
+      "pos": "substantivo",
+      "transliteration": "hashi",
+      "exampleSentenceIds": [
+        "s-hashi"
+      ],
+      "note": "Mesma escrita em hiragana, entonação diferente. Em kanji: 箸 (pauzinhos) e 橋 (ponte)."
+    },
+    {
+      "id": "v-hoshi",
+      "term": "ほし",
+      "meaning": "estrela",
+      "pos": "substantivo",
+      "transliteration": "hoshi",
+      "exampleSentenceIds": [
+        "s-hoshi"
+      ]
+    },
+    {
+      "id": "v-umi",
+      "term": "うみ",
+      "meaning": "mar",
+      "pos": "substantivo",
+      "transliteration": "umi",
+      "exampleSentenceIds": [
+        "s-umi"
+      ]
+    },
+    {
+      "id": "v-hima",
+      "term": "ひま",
+      "meaning": "tempo livre; desocupado",
+      "pos": "adjetivo な",
+      "transliteration": "hima",
+      "exampleSentenceIds": [
+        "s-hima"
+      ],
+      "note": "ひまです = \"estou livre\"."
+    },
+    {
+      "id": "v-kami",
+      "term": "かみ",
+      "meaning": "papel",
+      "pos": "substantivo",
+      "transliteration": "kami",
+      "exampleSentenceIds": [
+        "s-kami"
+      ],
+      "note": "Com outro kanji, かみ também é \"cabelo\" e \"deus\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras-hm",
+      "title": "Fileiras H e M",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "H",
+              "は",
+              "ひ",
+              "ふ",
+              "へ",
+              "ほ"
+            ],
+            [
+              "M",
+              "ま",
+              "み",
+              "む",
+              "め",
+              "も"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**ふ = fu**: um sopro suave entre \"f\" e \"h\", com os lábios quase fechados, sem encostar os dentes no lábio."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "は e へ têm uma segunda leitura quando são **partículas** (は = wa, へ = e). Você aprende isso na lição 10."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-fune"
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-confusoes-hm",
+      "title": "Sinais parecidos",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Sinal",
+            "Parecido com",
+            "Como diferenciar"
+          ],
+          "rows": [
+            [
+              "め (me)",
+              "ぬ (nu)",
+              "ぬ termina num laço; め não"
+            ],
+            [
+              "ほ (ho)",
+              "は (ha)",
+              "ほ tem um traço horizontal a mais no alto"
+            ],
+            [
+              "ま (ma)",
+              "も (mo)",
+              "ま tem um laço embaixo; も termina num gancho aberto"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-hana",
+      "target": "はな",
+      "translation": "flor",
+      "transliteration": "hana"
+    },
+    {
+      "id": "s-fune",
+      "target": "ふね",
+      "translation": "barco; navio",
+      "transliteration": "fune"
+    },
+    {
+      "id": "s-machi",
+      "target": "まち",
+      "translation": "cidade; centro (bairro comercial)",
+      "transliteration": "machi"
+    },
+    {
+      "id": "s-fuku",
+      "target": "ふく",
+      "translation": "roupa",
+      "transliteration": "fuku"
+    },
+    {
+      "id": "s-mono",
+      "target": "もの",
+      "translation": "coisa; objeto",
+      "transliteration": "mono"
+    },
+    {
+      "id": "s-hashi",
+      "target": "はし",
+      "translation": "pauzinhos (hashi); ponte",
+      "transliteration": "hashi"
+    },
+    {
+      "id": "s-hoshi",
+      "target": "ほし",
+      "translation": "estrela",
+      "transliteration": "hoshi"
+    },
+    {
+      "id": "s-umi",
+      "target": "うみ",
+      "translation": "mar",
+      "transliteration": "umi"
+    },
+    {
+      "id": "s-hima",
+      "target": "ひま",
+      "translation": "tempo livre; desocupado",
+      "transliteration": "hima"
+    },
+    {
+      "id": "s-kami",
+      "target": "かみ",
+      "translation": "papel",
+      "transliteration": "kami"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "ふ é **fu**: a única irregular da fileira H.",
+      "type": "multiple_choice",
+      "question": "ふ",
+      "options": [
+        "fu",
+        "hu",
+        "ho"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "め não tem laço no fim; ぬ (nu) tem.",
+      "type": "multiple_choice",
+      "question": "め",
+      "options": [
+        "me",
+        "nu",
+        "ne"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "ほ tem um traço a mais no alto que は.",
+      "type": "multiple_choice",
+      "question": "ほ",
+      "options": [
+        "ho",
+        "ha",
+        "ma"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"mu\"?",
+      "type": "multiple_choice",
+      "question": "mu",
+      "options": [
+        "む",
+        "も",
+        "め"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"hi\"?",
+      "type": "multiple_choice",
+      "question": "hi",
+      "options": [
+        "ひ",
+        "ふ",
+        "へ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-hashi",
+      "mode": "choose_text",
+      "options": [
+        "はな",
+        "はし",
+        "ほし"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-umi",
+      "mode": "choose_translation",
+      "options": [
+        "cidade",
+        "barco",
+        "mar"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-fune",
+      "mode": "dictation",
+      "accept": [
+        "ふね"
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-mono",
+      "mode": "choose_text",
+      "options": [
+        "もの",
+        "もと",
+        "ふく"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ひま",
+      "options": [
+        "tempo livre",
+        "papel",
+        "estrela"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"machi\" (cidade).",
+      "type": "ordering",
+      "tokens": [
+        "ま",
+        "ち"
+      ],
+      "distractors": [
+        "も",
+        "さ"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete \"hoshi\" (estrela).",
+      "type": "fill_blank",
+      "text": "[[1]]し",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ほ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ほ",
+        "は",
+        "ま"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

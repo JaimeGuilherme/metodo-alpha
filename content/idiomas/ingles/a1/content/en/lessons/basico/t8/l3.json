@@ -1,0 +1,707 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t8-l3",
+  "topicId": "basico-t8",
+  "title": "Formulários e mensagens curtas",
+  "summary": "O formulário americano (sobrenome primeiro, data mês/dia/ano, endereço e CEP), maiúsculas e pontuação, e e-mails curtos com Dear… e Best,.",
+  "objectives": [
+    "Preencher um formulário no padrão americano",
+    "Usar maiúsculas e pontuação como em inglês",
+    "Ler e escrever mensagens curtas com Dear… / Hi… e Best, / Thanks,"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-form",
+      "term": "form",
+      "meaning": "formulário",
+      "pos": "substantivo",
+      "transliteration": "/fɔːrm/",
+      "exampleSentenceIds": [
+        "t8l3-s5"
+      ],
+      "note": "Preencher um formulário: *fill out a form* (só para reconhecer)."
+    },
+    {
+      "id": "v-date-of-birth",
+      "term": "date of birth",
+      "meaning": "data de nascimento",
+      "pos": "expressão",
+      "transliteration": "/ˌdeɪt əv ˈbɝːθ/",
+      "exampleSentenceIds": [
+        "t8l3-s2"
+      ],
+      "note": "Nos formulários, às vezes abreviado: *DOB*."
+    },
+    {
+      "id": "v-nationality",
+      "term": "nationality",
+      "meaning": "nacionalidade",
+      "pos": "substantivo",
+      "transliteration": "/ˌnæʃəˈnæləɾi/",
+      "exampleSentenceIds": [
+        "t8l3-s3"
+      ],
+      "note": "A resposta é o adjetivo (*Brazilian*), com maiúscula."
+    },
+    {
+      "id": "v-signature",
+      "term": "signature",
+      "meaning": "assinatura",
+      "pos": "substantivo",
+      "transliteration": "/ˈsɪɡnətʃɚ/",
+      "exampleSentenceIds": [
+        "t8l3-s6"
+      ],
+      "note": "\"SÍG-nə-tchər\": aqui o *g* soa."
+    },
+    {
+      "id": "v-sign",
+      "term": "sign",
+      "meaning": "assinar; placa",
+      "pos": "verbo / substantivo",
+      "transliteration": "/saɪn/",
+      "exampleSentenceIds": [
+        "t8l3-s4"
+      ],
+      "note": "O *g* é mudo: \"sáin\". Também é placa: *a street sign*."
+    },
+    {
+      "id": "v-country",
+      "term": "country",
+      "meaning": "país",
+      "pos": "substantivo",
+      "transliteration": "/ˈkʌntri/",
+      "exampleSentenceIds": [
+        "t8l3-s10"
+      ],
+      "note": "\"KÂN-tri\". *The country* também é o campo (fora da cidade)."
+    },
+    {
+      "id": "v-city",
+      "term": "city",
+      "meaning": "cidade",
+      "pos": "substantivo",
+      "transliteration": "/ˈsɪɾi/",
+      "exampleSentenceIds": [
+        "t8l3-s7"
+      ],
+      "note": "Plural: *cities*. O *t* vira *r* rápido: \"SÍ-di\"."
+    },
+    {
+      "id": "v-state",
+      "term": "state",
+      "meaning": "estado",
+      "pos": "substantivo",
+      "transliteration": "/steɪt/",
+      "exampleSentenceIds": [
+        "t8l3-s8"
+      ],
+      "note": "Nos endereços, a sigla de duas letras: Illinois = *IL*."
+    },
+    {
+      "id": "v-zip-code",
+      "term": "zip code",
+      "meaning": "CEP",
+      "pos": "substantivo",
+      "transliteration": "/ˈzɪp koʊd/",
+      "exampleSentenceIds": [
+        "t8l3-s9"
+      ],
+      "note": "Cinco dígitos, lidos um a um: *60610* = \"six oh six one oh\"."
+    },
+    {
+      "id": "v-message",
+      "term": "message",
+      "meaning": "mensagem, recado",
+      "pos": "substantivo",
+      "transliteration": "/ˈmesɪdʒ/",
+      "exampleSentenceIds": [
+        "t8l3-s11"
+      ],
+      "note": "\"MÉ-sidj\", duas sílabas."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-formulario",
+      "title": "O formulário americano",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os formulários dos EUA seguem uma ordem que surpreende o brasileiro: o **sobrenome vem antes** do primeiro nome, a data é **mês/dia/ano** (T4) e o endereço vai do número da casa até o CEP. Use o nome de documento: a Bia escreve *Beatriz*, e o Rafa escreve *Rafael*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Campo",
+            "O que escrever",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Last name",
+              "sobrenome",
+              "Costa"
+            ],
+            [
+              "First name",
+              "primeiro nome",
+              "Rafael"
+            ],
+            [
+              "Date of birth",
+              "mês/dia/ano",
+              "12/12/1998"
+            ],
+            [
+              "Nationality",
+              "nacionalidade (com maiúscula)",
+              "Brazilian"
+            ],
+            [
+              "Address",
+              "número, rua, apartamento",
+              "12 Clark Street, Apt. 3"
+            ],
+            [
+              "City, State, Zip code",
+              "cidade, sigla do estado, CEP",
+              "Chicago, IL 60610"
+            ],
+            [
+              "Signature",
+              "assinatura",
+              "R. Costa"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Last name: Rafael Costa* → ✓ *Last name: Costa / First name: Rafael*\n- ✗ *Date of birth: 05/12/1998* para 5 de dezembro → ✓ *12/05/1998* (o mês vem primeiro)"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-maiusculas",
+      "title": "Maiúsculas e pontuação",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em inglês, levam **maiúscula** mais palavras do que em português: o pronome **I**, nomes, cidades, estados, países, **nacionalidades e línguas** (*Brazilian*, *Portuguese*), **dias e meses** (*Monday*, *May*). Toda frase começa com maiúscula e termina com ponto, interrogação ou exclamação."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s8"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *sign* tem o *g* mudo (\"sáin\"), mas *signature* pronuncia o *g* (\"SÍG-nə-tchər\"). E *nationality* tem a força no *NA* do meio: \"na-chə-NÉ-li-di\"."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e9"
+      ]
+    },
+    {
+      "id": "g-mensagens",
+      "title": "Mensagens curtas: Dear… / Best,",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "E-mails e recados curtos têm três partes:\n\n1. **Saudação** com vírgula: *Dear Ms. Park,* (formal) ou *Hi, Bia,* (informal)\n2. **A mensagem**, em poucas frases, com o pedido claro (*Can you help me, please?*)\n3. **Fecho** com vírgula e o nome na linha de baixo: *Best,* (o mais comum no trabalho) ou *Thanks,*\n\n*Dear* vem com título e sobrenome (*Dear Ms. Park*) quando a mensagem é formal, e com o primeiro nome entre colegas (*Dear Emma*)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l3-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *Dear Linda Park, how are you? I hope…* (rodeios longos) → nos EUA, as mensagens vão direto ao ponto\n- ✗ *Kisses,* no trabalho → ✓ *Best,* ou *Thanks,*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, o CEP (*zip code*) tem 5 dígitos, e o estado vai abreviado em 2 letras (*IL* para Illinois, *NY* para Nova York). E-mails de trabalho são curtos e diretos: *Best,* é o fecho neutro do dia a dia."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t8l3-s1",
+      "target": "Write your last name first, please.",
+      "translation": "Escreva o seu sobrenome primeiro, por favor."
+    },
+    {
+      "id": "t8l3-s2",
+      "target": "My date of birth is May 5, 2000.",
+      "translation": "A minha data de nascimento é 5 de maio de 2000.",
+      "audio": {
+        "ttsText": "My date of birth is May fifth, two thousand."
+      }
+    },
+    {
+      "id": "t8l3-s3",
+      "target": "What's your nationality? I'm Brazilian.",
+      "translation": "Qual é a sua nacionalidade? Sou brasileira."
+    },
+    {
+      "id": "t8l3-s4",
+      "target": "Sign here, please.",
+      "translation": "Assine aqui, por favor."
+    },
+    {
+      "id": "t8l3-s5",
+      "target": "Can you sign the form, please?",
+      "translation": "Você pode assinar o formulário, por favor?"
+    },
+    {
+      "id": "t8l3-s6",
+      "target": "Write your signature here.",
+      "translation": "Faça a sua assinatura aqui.",
+      "literal": "Escreva a sua assinatura aqui."
+    },
+    {
+      "id": "t8l3-s7",
+      "target": "What city are you from? I'm from Belo Horizonte.",
+      "translation": "De que cidade você é? Sou de Belo Horizonte."
+    },
+    {
+      "id": "t8l3-s8",
+      "target": "Chicago is in the state of Illinois.",
+      "translation": "Chicago fica no estado de Illinois."
+    },
+    {
+      "id": "t8l3-s9",
+      "target": "What's your zip code? It's 60610.",
+      "translation": "Qual é o seu CEP? É 60610.",
+      "audio": {
+        "ttsText": "What's your zip code? It's six oh six one oh."
+      }
+    },
+    {
+      "id": "t8l3-s10",
+      "target": "What country are you from? I'm from Brazil.",
+      "translation": "De que país você é? Sou do Brasil."
+    },
+    {
+      "id": "t8l3-s11",
+      "target": "I have a message for you.",
+      "translation": "Tenho um recado para você."
+    },
+    {
+      "id": "t8l3-s12",
+      "target": "Bia's first name is Beatriz.",
+      "translation": "O primeiro nome da Bia é Beatriz."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t8l3-d1",
+      "title": "A carteirinha da biblioteca",
+      "context": "Sábado à tarde, na biblioteca do bairro. O Rafa preenche o formulário para tirar a carteirinha, com a ajuda da Bia.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t8l3-d1-1",
+          "target": "Rafa, it's easy. Write your last name first.",
+          "translation": "Rafa, é fácil. Escreva o sobrenome primeiro.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l3-d1-2",
+          "target": "My last name? Costa. And then my first name, Rafael.",
+          "translation": "O meu sobrenome? Costa. E depois o meu primeiro nome, Rafael.",
+          "note": "O Rafa quase escreveu *Rafael Costa* na linha de *Last name*. Nos formulários americanos, o sobrenome costuma vir antes do primeiro nome.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l3-d1-3",
+          "target": "Good. What's your date of birth?",
+          "translation": "Isso. Qual é a sua data de nascimento?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l3-d1-4",
+          "target": "December 12, 1998.",
+          "translation": "12 de dezembro de 1998.",
+          "audio": {
+            "ttsText": "December twelfth, nineteen ninety-eight."
+          },
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l3-d1-5",
+          "target": "In the United States, the month comes first.",
+          "translation": "Nos Estados Unidos, o mês vem primeiro.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l3-d1-6",
+          "target": "OK. And my address?",
+          "translation": "Beleza. E o meu endereço?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l3-d1-7",
+          "target": "12 Clark Street, Apartment 3, Chicago. The zip code is 60610.",
+          "translation": "Clark Street, 12, apartamento 3, Chicago. O CEP é 60610.",
+          "audio": {
+            "ttsText": "Twelve Clark Street, apartment three, Chicago. The zip code is six oh six one oh."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l3-d1-8",
+          "target": "And here? My signature?",
+          "translation": "E aqui? A minha assinatura?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l3-d1-9",
+          "target": "Yes. Sign here, please.",
+          "translation": "Isso. Assine aqui, por favor.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Num formulário americano, o que vai em *Last name*?",
+      "question": "Last name: ___",
+      "options": [
+        "o sobrenome",
+        "o primeiro nome",
+        "o apelido"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como se escreve 3 de outubro de 1997 num formulário americano?",
+      "question": "Date of birth: ___",
+      "options": [
+        "10/03/1997",
+        "03/10/1997",
+        "1997/03/10"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O mês vem primeiro.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Qual é a sua nacionalidade? Sou brasileira.\"",
+      "text": "What's your [[1]]? I'm Brazilian.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "nationality"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está com as maiúsculas certas?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I'm from Brazil, and I speak Portuguese.",
+        "i'm from brazil, and i speak portuguese.",
+        "I'm from Brazil, and I speak portuguese."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Em inglês, *I*, países e línguas levam maiúscula.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o e-mail da Bia e responda.",
+      "passage": "Dear Ms. Park,\n\nThe light in my kitchen doesn't work. Can you help me, please? I'm at home every evening.\n\nBest,\nBia Martins\nApartment 3",
+      "question": "What's the problem in Bia's apartment?",
+      "options": [
+        "The kitchen light doesn't work.",
+        "The TV doesn't work.",
+        "The door doesn't open."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o e-mail da Bia e responda.",
+      "passage": "Dear Ms. Park,\n\nThe light in my kitchen doesn't work. Can you help me, please? I'm at home every evening.\n\nBest,\nBia Martins\nApartment 3",
+      "question": "Who is Ms. Park?",
+      "options": [
+        "Linda.",
+        "Emma.",
+        "Bia."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia a resposta e responda.",
+      "passage": "Hi, Bia,\n\nNo problem! I can come on Tuesday at six.\n\nThanks,\nLinda",
+      "question": "When can Linda come?",
+      "options": [
+        "On Tuesday at six.",
+        "On Monday at six.",
+        "On Tuesday at seven."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é o fecho mais comum de um e-mail de trabalho curto?",
+      "question": "___\nBia Martins",
+      "options": [
+        "Best,",
+        "Kisses,",
+        "Dear,"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *sign* em *Sign here, please*?",
+      "question": "Sign here, please.",
+      "options": [
+        "assinar",
+        "escrever o nome",
+        "marcar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t8l3-s9",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "What's your zip code? It's 60610.",
+        "What's your zip code? It's 60601.",
+        "What's your phone number? It's 60610."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t8l3-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Chicago fica no estado de Illinois.",
+        "Chicago é a capital de Illinois.",
+        "Chicago fica perto de Illinois."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t8l3-s4",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Sign here, please."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Escreva o seu sobrenome primeiro, por favor.\"",
+      "sentenceId": "t8l3-s1",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t8l3-s1",
+        "t8l3-s2",
+        "t8l3-s3",
+        "t8l3-s4",
+        "t8l3-s5",
+        "t8l3-s6",
+        "t8l3-s7",
+        "t8l3-s8",
+        "t8l3-s9",
+        "t8l3-s10",
+        "t8l3-s11",
+        "t8l3-s12",
+        "t8l3-d1-1",
+        "t8l3-d1-2",
+        "t8l3-d1-3",
+        "t8l3-d1-4",
+        "t8l3-d1-5",
+        "t8l3-d1-6",
+        "t8l3-d1-7",
+        "t8l3-d1-8",
+        "t8l3-d1-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

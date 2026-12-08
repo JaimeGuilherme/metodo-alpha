@@ -1,0 +1,976 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l5",
+  "topicId": "basico-t4",
+  "title": "Dias da semana, hoje/amanhã/ontem e o passado でした",
+  "summary": "Os sete dias da semana (月 a 土, e 日), 今日・あした・きのう e o passado de です: でした / じゃありませんでした.",
+  "objectives": [
+    "Dizer e perguntar o dia da semana",
+    "Usar 今日, あした e きのう",
+    "Falar do passado com でした / じゃありませんでした",
+    "Ler e escrever 月, 火, 水, 木, 金 e 土"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "月",
+      "火",
+      "水",
+      "木",
+      "金",
+      "土"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-tsuki",
+      "char": "月",
+      "script": "kanji",
+      "meaning": "lua; mês",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ゲツ",
+            "ガツ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "つき"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{月|げつ}よう{日|び}",
+          "meaning": "segunda-feira",
+          "vocabId": "v-getsuyoubi"
+        },
+        {
+          "word": "{月|つき}",
+          "meaning": "lua"
+        }
+      ],
+      "mnemonic": "Uma lua crescente."
+    },
+    {
+      "id": "k-hi",
+      "char": "火",
+      "script": "kanji",
+      "meaning": "fogo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "カ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ひ"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{火|か}よう{日|び}",
+          "meaning": "terça-feira",
+          "vocabId": "v-kayoubi"
+        },
+        {
+          "word": "{火|ひ}",
+          "meaning": "fogo"
+        }
+      ],
+      "mnemonic": "Uma fogueira soltando faíscas."
+    },
+    {
+      "id": "k-mizu",
+      "char": "水",
+      "script": "kanji",
+      "meaning": "água",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "スイ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "みず"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{水|すい}よう{日|び}",
+          "meaning": "quarta-feira",
+          "vocabId": "v-suiyoubi"
+        },
+        {
+          "word": "{水|みず}",
+          "meaning": "água"
+        }
+      ],
+      "mnemonic": "Um rio com respingos dos dois lados."
+    },
+    {
+      "id": "k-ki",
+      "char": "木",
+      "script": "kanji",
+      "meaning": "árvore; madeira",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "モク",
+            "ボク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "き"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{木|もく}よう{日|び}",
+          "meaning": "quinta-feira",
+          "vocabId": "v-mokuyoubi"
+        },
+        {
+          "word": "{木|き}",
+          "meaning": "árvore"
+        }
+      ],
+      "mnemonic": "Uma árvore com galhos e raízes."
+    },
+    {
+      "id": "k-kane",
+      "char": "金",
+      "script": "kanji",
+      "meaning": "ouro; metal; dinheiro",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "キン",
+            "コン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "かね"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{金|きん}よう{日|び}",
+          "meaning": "sexta-feira",
+          "vocabId": "v-kinyoubi"
+        },
+        {
+          "word": "お{金|かね}",
+          "meaning": "dinheiro"
+        }
+      ],
+      "mnemonic": "Um telhado sobre pepitas de ouro na terra."
+    },
+    {
+      "id": "k-tsuchi",
+      "char": "土",
+      "script": "kanji",
+      "meaning": "terra; solo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ド",
+            "ト"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "つち"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{土|ど}よう{日|び}",
+          "meaning": "sábado",
+          "vocabId": "v-doyoubi"
+        },
+        {
+          "word": "{土|つち}",
+          "meaning": "terra"
+        }
+      ],
+      "mnemonic": "Um broto saindo da terra."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-getsuyoubi",
+      "term": "{月|げつ}よう{日|び}",
+      "meaning": "segunda-feira",
+      "pos": "substantivo",
+      "transliteration": "getsuyōbi",
+      "exampleSentenceIds": [
+        "s-getsu"
+      ]
+    },
+    {
+      "id": "v-kayoubi",
+      "term": "{火|か}よう{日|び}",
+      "meaning": "terça-feira",
+      "pos": "substantivo",
+      "transliteration": "kayōbi",
+      "exampleSentenceIds": [
+        "s-ka"
+      ]
+    },
+    {
+      "id": "v-suiyoubi",
+      "term": "{水|すい}よう{日|び}",
+      "meaning": "quarta-feira",
+      "pos": "substantivo",
+      "transliteration": "suiyōbi",
+      "exampleSentenceIds": [
+        "s-sui"
+      ]
+    },
+    {
+      "id": "v-mokuyoubi",
+      "term": "{木|もく}よう{日|び}",
+      "meaning": "quinta-feira",
+      "pos": "substantivo",
+      "transliteration": "mokuyōbi",
+      "exampleSentenceIds": [
+        "s-moku"
+      ]
+    },
+    {
+      "id": "v-kinyoubi",
+      "term": "{金|きん}よう{日|び}",
+      "meaning": "sexta-feira",
+      "pos": "substantivo",
+      "transliteration": "kin'yōbi",
+      "exampleSentenceIds": [
+        "s-kin"
+      ]
+    },
+    {
+      "id": "v-doyoubi",
+      "term": "{土|ど}よう{日|び}",
+      "meaning": "sábado",
+      "pos": "substantivo",
+      "transliteration": "doyōbi",
+      "exampleSentenceIds": [
+        "s-do"
+      ]
+    },
+    {
+      "id": "v-nichiyoubi",
+      "term": "{日|にち}よう{日|び}",
+      "meaning": "domingo",
+      "pos": "substantivo",
+      "transliteration": "nichiyōbi",
+      "exampleSentenceIds": [
+        "s-do"
+      ]
+    },
+    {
+      "id": "v-nanyoubi",
+      "term": "{何|なん}よう{日|び}",
+      "meaning": "que dia da semana?",
+      "pos": "interrogativo",
+      "transliteration": "nan'yōbi",
+      "exampleSentenceIds": [
+        "s-nanyoubi"
+      ]
+    },
+    {
+      "id": "v-kyou",
+      "term": "{今日|きょう}",
+      "meaning": "hoje",
+      "pos": "substantivo",
+      "transliteration": "kyō",
+      "exampleSentenceIds": [
+        "s-kyou"
+      ],
+      "note": "Leitura especial: 今日 = **きょう**."
+    },
+    {
+      "id": "v-ashita",
+      "term": "あした",
+      "meaning": "amanhã",
+      "pos": "substantivo",
+      "transliteration": "ashita",
+      "exampleSentenceIds": [
+        "s-ashita"
+      ],
+      "note": "Em kanji: 明日 (fora do N5)."
+    },
+    {
+      "id": "v-kinou",
+      "term": "きのう",
+      "meaning": "ontem",
+      "pos": "substantivo",
+      "transliteration": "kinō",
+      "exampleSentenceIds": [
+        "s-kinou"
+      ],
+      "note": "Em kanji: 昨日 (fora do N5)."
+    },
+    {
+      "id": "v-yasumi",
+      "term": "やすみ",
+      "meaning": "folga; feriado; férias",
+      "pos": "substantivo",
+      "transliteration": "yasumi",
+      "exampleSentenceIds": [
+        "s-sui"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-youbi",
+      "title": "Os dias da semana (〜よう日)",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Dia",
+            "Japonês",
+            "Kanji = …"
+          ],
+          "rows": [
+            [
+              "segunda",
+              "{月|げつ}よう{日|び}",
+              "lua"
+            ],
+            [
+              "terça",
+              "{火|か}よう{日|び}",
+              "fogo (Marte)"
+            ],
+            [
+              "quarta",
+              "{水|すい}よう{日|び}",
+              "água (Mercúrio)"
+            ],
+            [
+              "quinta",
+              "{木|もく}よう{日|び}",
+              "árvore (Júpiter)"
+            ],
+            [
+              "sexta",
+              "{金|きん}よう{日|び}",
+              "metal (Vênus)"
+            ],
+            [
+              "sábado",
+              "{土|ど}よう{日|び}",
+              "terra (Saturno)"
+            ],
+            [
+              "domingo",
+              "{日|にち}よう{日|び}",
+              "sol"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Os nomes vêm dos astros, como em espanhol (lunes = Lua, martes = Marte…). Associar cada dia ao seu elemento ajuda a decorar."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "よう日 se escreve 曜日, mas o 曜 fica fora do N5. Por isso aqui ele aparece em kana: 月よう日, como em muitos livros escolares."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-getsu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-do"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-kyou",
+      "title": "今日, あした e きのう",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Ontem",
+            "Hoje",
+            "Amanhã"
+          ],
+          "rows": [
+            [
+              "きのう",
+              "{今日|きょう}",
+              "あした"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "今日 tem leitura especial: **きょう**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nanyoubi"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kyou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ashita"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    },
+    {
+      "id": "g-deshita",
+      "title": "Passado de です: でした / じゃありませんでした",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Afirmativa",
+            "Negativa"
+          ],
+          "rows": [
+            [
+              "Presente",
+              "やすみです",
+              "やすみじゃありません"
+            ],
+            [
+              "Passado",
+              "やすみ**でした**",
+              "やすみじゃありません**でした**"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Para o passado, troque です por **でした**. Na negativa, acrescente **でした** depois de じゃありません."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kinou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-deshitaka"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-deshita",
+          "title": "Presente × passado, afirmativa × negativa",
+          "dimensions": [
+            {
+              "key": "tempo",
+              "label": "Tempo",
+              "values": [
+                {
+                  "key": "pres",
+                  "label": "Presente"
+                },
+                {
+                  "key": "pass",
+                  "label": "Passado"
+                }
+              ]
+            },
+            {
+              "key": "forma",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Afirmativa"
+                },
+                {
+                  "key": "neg",
+                  "label": "Negativa"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "tempo": "pres",
+                "forma": "aff"
+              },
+              "sentenceId": "s-v1"
+            },
+            {
+              "coords": {
+                "tempo": "pres",
+                "forma": "neg"
+              },
+              "sentenceId": "s-v2"
+            },
+            {
+              "coords": {
+                "tempo": "pass",
+                "forma": "aff"
+              },
+              "sentenceId": "s-v3"
+            },
+            {
+              "coords": {
+                "tempo": "pass",
+                "forma": "neg"
+              },
+              "sentenceId": "s-v4"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-getsu",
+      "target": "{月|げつ}よう{日|び}から {金|きん}よう{日|び}まで しごとです。",
+      "translation": "De segunda a sexta, eu trabalho.",
+      "transliteration": "Getsuyōbi kara kin'yōbi made shigoto desu."
+    },
+    {
+      "id": "s-ka",
+      "target": "{火|か}よう{日|び}は {日本語|にほんご}の クラスです。",
+      "translation": "Na terça tem aula de japonês.",
+      "transliteration": "Kayōbi wa nihongo no kurasu desu."
+    },
+    {
+      "id": "s-sui",
+      "target": "{水|すい}よう{日|び}は やすみです。",
+      "translation": "Quarta é dia de folga.",
+      "transliteration": "Suiyōbi wa yasumi desu."
+    },
+    {
+      "id": "s-moku",
+      "target": "{木|もく}よう{日|び}の {午後|ごご}は テニスです。",
+      "translation": "Quinta à tarde tem tênis.",
+      "transliteration": "Mokuyōbi no gogo wa tenisu desu."
+    },
+    {
+      "id": "s-kin",
+      "target": "{金|きん}よう{日|び}の よるは パーティーです。",
+      "translation": "Sexta à noite tem festa.",
+      "transliteration": "Kin'yōbi no yoru wa pātī desu."
+    },
+    {
+      "id": "s-do",
+      "target": "{土|ど}よう{日|び}と {日|にち}よう{日|び}は やすみです。",
+      "translation": "Sábado e domingo são de folga.",
+      "transliteration": "Doyōbi to nichiyōbi wa yasumi desu."
+    },
+    {
+      "id": "s-nanyoubi",
+      "target": "{今日|きょう}は {何|なん}よう{日|び}ですか。",
+      "translation": "Que dia da semana é hoje?",
+      "transliteration": "Kyō wa nan'yōbi desu ka."
+    },
+    {
+      "id": "s-kyou",
+      "target": "{今日|きょう}は {水|すい}よう{日|び}です。",
+      "translation": "Hoje é quarta-feira.",
+      "transliteration": "Kyō wa suiyōbi desu."
+    },
+    {
+      "id": "s-ashita",
+      "target": "あしたは {木|もく}よう{日|び}です。",
+      "translation": "Amanhã é quinta-feira.",
+      "transliteration": "Ashita wa mokuyōbi desu."
+    },
+    {
+      "id": "s-kinou",
+      "target": "きのうは {火|か}よう{日|び}でした。",
+      "translation": "Ontem foi terça-feira.",
+      "transliteration": "Kinō wa kayōbi deshita."
+    },
+    {
+      "id": "s-v1",
+      "target": "{今日|きょう}は やすみです。",
+      "translation": "Hoje é folga.",
+      "transliteration": "Kyō wa yasumi desu."
+    },
+    {
+      "id": "s-v2",
+      "target": "{今日|きょう}は やすみじゃありません。",
+      "translation": "Hoje não é folga.",
+      "transliteration": "Kyō wa yasumi ja arimasen."
+    },
+    {
+      "id": "s-v3",
+      "target": "きのうは やすみでした。",
+      "translation": "Ontem foi folga.",
+      "transliteration": "Kinō wa yasumi deshita."
+    },
+    {
+      "id": "s-v4",
+      "target": "きのうは やすみじゃありませんでした。",
+      "translation": "Ontem não foi folga.",
+      "transliteration": "Kinō wa yasumi ja arimasen deshita."
+    },
+    {
+      "id": "s-deshitaka",
+      "target": "きのうは やすみでしたか。",
+      "translation": "Ontem foi folga?",
+      "transliteration": "Kinō wa yasumi deshita ka."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-semana",
+      "title": "Que dia é a aula?",
+      "estimatedMinutes": 4,
+      "context": "O Pedro se confunde com os dias da aula de japonês e pergunta à Ana.",
+      "speakers": [
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "sm-1",
+          "speaker": "pedro",
+          "target": "アナさん、{今日|きょう}は {何|なん}よう{日|び}ですか。",
+          "translation": "Ana, que dia é hoje?",
+          "transliteration": "Ana-san, kyō wa nan'yōbi desu ka."
+        },
+        {
+          "id": "sm-2",
+          "speaker": "ana",
+          "target": "{水|すい}よう{日|び}です。",
+          "translation": "É quarta.",
+          "transliteration": "Suiyōbi desu."
+        },
+        {
+          "id": "sm-3",
+          "speaker": "pedro",
+          "target": "{日本語|にほんご}の クラスは {水|すい}よう{日|び}ですね。",
+          "translation": "A aula de japonês é na quarta, né?",
+          "transliteration": "Nihongo no kurasu wa suiyōbi desu ne."
+        },
+        {
+          "id": "sm-4",
+          "speaker": "ana",
+          "target": "いいえ、{火|か}よう{日|び}と {木|もく}よう{日|び}です。きのうも クラスでしたよ。",
+          "translation": "Não, é terça e quinta. Ontem também teve aula, viu?",
+          "transliteration": "Iie, kayōbi to mokuyōbi desu. Kinō mo kurasu deshita yo."
+        },
+        {
+          "id": "sm-5",
+          "speaker": "pedro",
+          "target": "え、きのうでしたか。",
+          "translation": "Ué, foi ontem?",
+          "transliteration": "E, kinō deshita ka."
+        },
+        {
+          "id": "sm-6",
+          "speaker": "ana",
+          "target": "はい。でも、だいじょうぶですよ。あしたも クラスです。",
+          "translation": "Sim. Mas tudo bem, viu? Amanhã também tem aula.",
+          "transliteration": "Hai. Demo, daijōbu desu yo. Ashita mo kurasu desu.",
+          "note": "でも = mas. だいじょうぶ = tudo bem."
+        },
+        {
+          "id": "sm-7",
+          "speaker": "pedro",
+          "target": "よかった。あしたは {何時|なんじ}からですか。",
+          "translation": "Que bom. Amanhã começa a que horas?",
+          "transliteration": "Yokatta. Ashita wa nanji kara desu ka.",
+          "note": "よかった = que bom (expressão)."
+        },
+        {
+          "id": "sm-8",
+          "speaker": "ana",
+          "target": "{午後|ごご}{七時|しちじ}からです。",
+          "translation": "Às sete da noite.",
+          "transliteration": "Gogo shichiji kara desu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "金よう日",
+      "options": [
+        "きんようび",
+        "かねようび",
+        "こんようび"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é o dia depois de 水よう日?",
+      "explanation": "Quarta → **quinta** (木よう日).",
+      "type": "multiple_choice",
+      "question": "{水|すい}よう{日|び}の つぎは？",
+      "options": [
+        "{木|もく}よう{日|び}",
+        "{火|か}よう{日|び}",
+        "{金|きん}よう{日|び}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "Leitura especial: **きょう**.",
+      "type": "multiple_choice",
+      "question": "今日",
+      "options": [
+        "きょう",
+        "いまにち",
+        "こんにち"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete no passado: \"Ontem foi domingo.\"",
+      "type": "fill_blank",
+      "text": "きのうは {日|にち}よう{日|び}[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "でした"
+          ]
+        }
+      ],
+      "wordBank": [
+        "でした",
+        "です",
+        "じゃありません"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Qual é o passado negativo de やすみです?",
+      "type": "multiple_choice",
+      "question": "やすみです → passado negativo",
+      "options": [
+        "やすみじゃありませんでした",
+        "やすみでしたじゃありません",
+        "やすみじゃありません"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "みず (água)",
+      "options": [
+        "水",
+        "火",
+        "木"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "やすみ",
+      "options": [
+        "folga; feriado",
+        "trabalho",
+        "aula"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "sm-4",
+      "mode": "choose_text",
+      "question": "{日本語|にほんご}の クラスは {何|なん}よう{日|び}ですか。",
+      "options": [
+        "{火|か}よう{日|び}と {木|もく}よう{日|び}",
+        "{水|すい}よう{日|び}",
+        "{月|げつ}よう{日|び}と {水|すい}よう{日|び}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-v4",
+      "mode": "choose_text",
+      "options": [
+        "きのうは やすみでした。",
+        "きのうは やすみじゃありませんでした。",
+        "{今日|きょう}は やすみじゃありません。"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-getsu",
+      "mode": "choose_translation",
+      "options": [
+        "De segunda a sexta, eu trabalho.",
+        "Na segunda e na sexta, eu trabalho.",
+        "De sexta a segunda, é folga."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-kyou",
+      "mode": "dictation",
+      "accept": [
+        "きょうは すいようびです。",
+        "今日は水よう日です。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Ontem foi terça-feira.\"",
+      "type": "ordering",
+      "tokens": [
+        "きのう",
+        "は",
+        "{火|か}よう{日|び}",
+        "でした"
+      ],
+      "distractors": [
+        "です"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{月|げつ}：しごと\n{火|か}：{日本語|にほんご}の クラス\n{水|すい}：やすみ\n{木|もく}：{日本語|にほんご}の クラス\n{金|きん}：しごと",
+      "question": "やすみは {何|なん}よう{日|び}ですか。",
+      "options": [
+        "{水|すい}よう{日|び}です。",
+        "{火|か}よう{日|び}です。",
+        "{金|きん}よう{日|び}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

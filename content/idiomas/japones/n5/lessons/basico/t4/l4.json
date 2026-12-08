@@ -1,0 +1,923 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l4",
+  "topicId": "basico-t4",
+  "title": "Que horas são? 〜時〜分, 午前・午後 e 〜から〜まで",
+  "summary": "Dizer as horas (com as leituras irregulares), manhã e tarde, \"agora\" e horários de funcionamento.",
+  "objectives": [
+    "Dizer e perguntar as horas",
+    "Usar 午前, 午後 e 半",
+    "Dizer horários com 〜から〜まで",
+    "Ler e escrever 時, 分, 半, 今, 午 e 後"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "時",
+      "分",
+      "半",
+      "今",
+      "午",
+      "後"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-ji",
+      "char": "時",
+      "script": "kanji",
+      "meaning": "hora; tempo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ジ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "とき"
+          ]
+        }
+      ],
+      "strokeCount": 10,
+      "examples": [
+        {
+          "word": "〜{時|じ}",
+          "meaning": "… horas",
+          "vocabId": "v-ji"
+        },
+        {
+          "word": "{何時|なんじ}",
+          "meaning": "que horas",
+          "vocabId": "v-nanji"
+        }
+      ],
+      "mnemonic": "O sol (日) e o templo (寺): o sino do templo marcava as horas."
+    },
+    {
+      "id": "k-fun",
+      "char": "分",
+      "script": "kanji",
+      "meaning": "minuto; dividir; entender",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ブン",
+            "フン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "わ.ける",
+            "わ.かる"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "〜{分|ふん}",
+          "meaning": "… minutos",
+          "vocabId": "v-fun"
+        }
+      ],
+      "mnemonic": "Uma faca (刀) dividindo algo em dois (八): partes, minutos."
+    },
+    {
+      "id": "k-han",
+      "char": "半",
+      "script": "kanji",
+      "meaning": "metade",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ハン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "なか.ば"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{半|はん}",
+          "meaning": "meia (hora); metade",
+          "vocabId": "v-han"
+        }
+      ],
+      "mnemonic": "Algo cortado ao meio por uma linha vertical."
+    },
+    {
+      "id": "k-ima",
+      "char": "今",
+      "script": "kanji",
+      "meaning": "agora",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "コン",
+            "キン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "いま"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{今|いま}",
+          "meaning": "agora",
+          "vocabId": "v-ima"
+        }
+      ],
+      "mnemonic": "Um telhado sobre um instante: o agora."
+    },
+    {
+      "id": "k-uma",
+      "char": "午",
+      "script": "kanji",
+      "meaning": "meio-dia",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ゴ"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{午前|ごぜん}",
+          "meaning": "manhã (a.m.)",
+          "vocabId": "v-gozen"
+        },
+        {
+          "word": "{午後|ごご}",
+          "meaning": "tarde (p.m.)",
+          "vocabId": "v-gogo"
+        }
+      ],
+      "mnemonic": "Um pilão de pé: o sol no alto, ao meio-dia."
+    },
+    {
+      "id": "k-ato",
+      "char": "後",
+      "script": "kanji",
+      "meaning": "depois; atrás",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ゴ",
+            "コウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "うし.ろ",
+            "あと",
+            "のち"
+          ]
+        }
+      ],
+      "strokeCount": 9,
+      "examples": [
+        {
+          "word": "{午後|ごご}",
+          "meaning": "tarde (p.m.)",
+          "vocabId": "v-gogo"
+        }
+      ],
+      "mnemonic": "Passos lentos (彳) que ficam para trás."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ima",
+      "term": "{今|いま}",
+      "meaning": "agora",
+      "pos": "substantivo",
+      "transliteration": "ima",
+      "exampleSentenceIds": [
+        "s-ima"
+      ]
+    },
+    {
+      "id": "v-ji",
+      "term": "〜{時|じ}",
+      "meaning": "… horas",
+      "pos": "sufixo",
+      "transliteration": "-ji",
+      "exampleSentenceIds": [
+        "s-ji"
+      ]
+    },
+    {
+      "id": "v-fun",
+      "term": "〜{分|ふん}",
+      "meaning": "… minutos",
+      "pos": "sufixo",
+      "transliteration": "-fun / -pun",
+      "exampleSentenceIds": [
+        "s-fun",
+        "s-pun"
+      ],
+      "note": "Muda de som: いっぷん, さんぷん, ろっぷん, じゅっぷん."
+    },
+    {
+      "id": "v-han",
+      "term": "{半|はん}",
+      "meaning": "meia (hora); metade",
+      "pos": "substantivo",
+      "transliteration": "han",
+      "exampleSentenceIds": [
+        "s-han"
+      ]
+    },
+    {
+      "id": "v-gozen",
+      "term": "{午前|ごぜん}",
+      "meaning": "manhã; a.m.",
+      "pos": "substantivo",
+      "transliteration": "gozen",
+      "exampleSentenceIds": [
+        "s-gozen"
+      ]
+    },
+    {
+      "id": "v-gogo",
+      "term": "{午後|ごご}",
+      "meaning": "tarde; p.m.",
+      "pos": "substantivo",
+      "transliteration": "gogo",
+      "exampleSentenceIds": [
+        "s-gogo"
+      ]
+    },
+    {
+      "id": "v-nanji",
+      "term": "{何時|なんじ}",
+      "meaning": "que horas?",
+      "pos": "interrogativo",
+      "transliteration": "nanji",
+      "exampleSentenceIds": [
+        "s-ima"
+      ]
+    },
+    {
+      "id": "v-nanpun",
+      "term": "{何分|なんぷん}",
+      "meaning": "quantos minutos?",
+      "pos": "interrogativo",
+      "transliteration": "nanpun",
+      "exampleSentenceIds": [
+        "s-nanpun"
+      ]
+    },
+    {
+      "id": "v-kara",
+      "term": "〜から",
+      "meaning": "a partir de…; de…",
+      "pos": "partícula",
+      "transliteration": "kara",
+      "exampleSentenceIds": [
+        "s-kara"
+      ]
+    },
+    {
+      "id": "v-made",
+      "term": "〜まで",
+      "meaning": "até…",
+      "pos": "partícula",
+      "transliteration": "made",
+      "exampleSentenceIds": [
+        "s-made"
+      ]
+    },
+    {
+      "id": "v-choudo",
+      "term": "ちょうど",
+      "meaning": "exatamente; em ponto",
+      "pos": "advérbio",
+      "transliteration": "chōdo",
+      "exampleSentenceIds": [
+        "s-choudo"
+      ]
+    },
+    {
+      "id": "v-hiru",
+      "term": "ひる",
+      "meaning": "meio-dia; o dia (período)",
+      "pos": "substantivo",
+      "transliteration": "hiru",
+      "exampleSentenceIds": [
+        "s-hiru"
+      ],
+      "note": "ひるやすみ = intervalo de almoço; ひるごはん = almoço."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-jifun",
+      "title": "〜時〜分: as horas",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Hora = número + **時 (じ)**. Minuto = número + **分 (ふん/ぷん)**. 半 (はん) = meia hora."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Hora (〜時)",
+            "Minuto (〜分)"
+          ],
+          "rows": [
+            [
+              "1",
+              "いちじ",
+              "いっ**ぷん**"
+            ],
+            [
+              "2",
+              "にじ",
+              "にふん"
+            ],
+            [
+              "3",
+              "さんじ",
+              "さん**ぷん**"
+            ],
+            [
+              "4",
+              "**よじ**",
+              "よん**ぷん**"
+            ],
+            [
+              "5",
+              "ごじ",
+              "ごふん"
+            ],
+            [
+              "6",
+              "ろくじ",
+              "ろっ**ぷん**"
+            ],
+            [
+              "7",
+              "**しちじ**",
+              "ななふん"
+            ],
+            [
+              "8",
+              "はちじ",
+              "はっ**ぷん**"
+            ],
+            [
+              "9",
+              "**くじ**",
+              "きゅうふん"
+            ],
+            [
+              "10",
+              "じゅうじ",
+              "じゅっ**ぷん**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Três horas irregulares: 4時 = **よじ** (não よんじ), 7時 = **しちじ**, 9時 = **くじ**."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-ji",
+          "title": "As horas irregulares",
+          "dimensions": [
+            {
+              "key": "hora",
+              "label": "Hora",
+              "values": [
+                {
+                  "key": "4",
+                  "label": "4h"
+                },
+                {
+                  "key": "7",
+                  "label": "7h"
+                },
+                {
+                  "key": "9",
+                  "label": "9h"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "hora": "4"
+              },
+              "sentenceId": "s-yoji"
+            },
+            {
+              "coords": {
+                "hora": "7"
+              },
+              "sentenceId": "s-shichiji"
+            },
+            {
+              "coords": {
+                "hora": "9"
+              },
+              "sentenceId": "s-kuji"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-gozen",
+      "title": "午前・午後 e 今",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**午前** (antes do meio-dia) e **午後** (depois do meio-dia) vêm **antes** da hora: 午後二時 = 14h. **今** = agora."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Horários de trem, lojas e TV costumam usar o relógio de 24 horas: 十四時 (14h)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-gozen"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-gogo"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-choudo"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-kara-made",
+      "title": "〜から〜まで: de… até…",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**A から B まで** = \"de A até B\". Vale para horário e também para lugar (Tópico 5)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Também funcionam sozinhos: 九時から (a partir das 9), 三時まで (até as 3)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kara"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-made"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hiru"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ima",
+      "target": "{今|いま} {何時|なんじ}ですか。",
+      "translation": "Que horas são agora?",
+      "transliteration": "Ima nanji desu ka."
+    },
+    {
+      "id": "s-ji",
+      "target": "{三時|さんじ}です。",
+      "translation": "São três horas.",
+      "transliteration": "Sanji desu."
+    },
+    {
+      "id": "s-yoji",
+      "target": "{四時|よじ}です。",
+      "translation": "São quatro horas.",
+      "transliteration": "Yoji desu."
+    },
+    {
+      "id": "s-shichiji",
+      "target": "{七時|しちじ}です。",
+      "translation": "São sete horas.",
+      "transliteration": "Shichiji desu."
+    },
+    {
+      "id": "s-kuji",
+      "target": "{九時|くじ}です。",
+      "translation": "São nove horas.",
+      "transliteration": "Kuji desu."
+    },
+    {
+      "id": "s-fun",
+      "target": "{十時|じゅうじ}{五分|ごふん}です。",
+      "translation": "São dez e cinco.",
+      "transliteration": "Jūji gofun desu."
+    },
+    {
+      "id": "s-pun",
+      "target": "{四時|よじ}{十分|じゅっぷん}です。",
+      "translation": "São quatro e dez.",
+      "transliteration": "Yoji juppun desu."
+    },
+    {
+      "id": "s-han",
+      "target": "{七時|しちじ}{半|はん}です。",
+      "translation": "São sete e meia.",
+      "transliteration": "Shichiji han desu."
+    },
+    {
+      "id": "s-gozen",
+      "target": "{午前|ごぜん}{九時|くじ}です。",
+      "translation": "São nove da manhã.",
+      "transliteration": "Gozen kuji desu."
+    },
+    {
+      "id": "s-gogo",
+      "target": "{午後|ごご}{二時|にじ}です。",
+      "translation": "São duas da tarde.",
+      "transliteration": "Gogo niji desu."
+    },
+    {
+      "id": "s-nanpun",
+      "target": "{今|いま} {何時|なんじ}{何分|なんぷん}ですか。",
+      "translation": "Que horas são agora, exatamente?",
+      "transliteration": "Ima nanji nanpun desu ka."
+    },
+    {
+      "id": "s-kara",
+      "target": "ぎんこうは {九時|くじ}から {三時|さんじ}までです。",
+      "translation": "O banco abre das nove às três.",
+      "transliteration": "Ginkō wa kuji kara sanji made desu."
+    },
+    {
+      "id": "s-made",
+      "target": "レストランは {午後|ごご}{十一時|じゅういちじ}までです。",
+      "translation": "O restaurante funciona até as onze da noite.",
+      "transliteration": "Resutoran wa gogo jūichiji made desu."
+    },
+    {
+      "id": "s-choudo",
+      "target": "{今|いま} ちょうど {八時|はちじ}です。",
+      "translation": "Agora são oito em ponto.",
+      "transliteration": "Ima chōdo hachiji desu."
+    },
+    {
+      "id": "s-hiru",
+      "target": "ひるやすみは {十二時|じゅうにじ}から {一時|いちじ}までです。",
+      "translation": "O intervalo de almoço é do meio-dia à uma.",
+      "transliteration": "Hiruyasumi wa jūniji kara ichiji made desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-horas",
+      "title": "Ainda dá tempo?",
+      "estimatedMinutes": 4,
+      "context": "No intervalo da aula, a Ana precisa ir ao banco e pergunta as horas ao Yamakawa.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tm-1",
+          "speaker": "ana",
+          "target": "{山川|やまかわ}さん、すみません。{今|いま} {何時|なんじ}ですか。",
+          "translation": "Yamakawa, com licença. Que horas são?",
+          "transliteration": "Yamakawa-san, sumimasen. Ima nanji desu ka."
+        },
+        {
+          "id": "tm-2",
+          "speaker": "yamakawa",
+          "target": "{今|いま}ですか。{二時|にじ}{四十五分|よんじゅうごふん}です。",
+          "translation": "Agora? São duas e quarenta e cinco.",
+          "transliteration": "Ima desu ka. Niji yonjūgofun desu."
+        },
+        {
+          "id": "tm-3",
+          "speaker": "ana",
+          "target": "ぎんこうは {何時|なんじ}までですか。",
+          "translation": "O banco funciona até que horas?",
+          "transliteration": "Ginkō wa nanji made desu ka."
+        },
+        {
+          "id": "tm-4",
+          "speaker": "yamakawa",
+          "target": "{三時|さんじ}までですよ。",
+          "translation": "Até as três, viu?",
+          "transliteration": "Sanji made desu yo.",
+          "note": "Bancos japoneses costumam fechar cedo, por volta das 15h."
+        },
+        {
+          "id": "tm-5",
+          "speaker": "ana",
+          "target": "え、{三時|さんじ}まで？ じゃあ、ゆうびんきょくは？",
+          "translation": "Ué, só até as três? E o correio?",
+          "transliteration": "E, sanji made? Jā, yūbinkyoku wa?",
+          "note": "ゆうびんきょく = agência de correios."
+        },
+        {
+          "id": "tm-6",
+          "speaker": "yamakawa",
+          "target": "ゆうびんきょくは {午後|ごご}{五時|ごじ}までです。",
+          "translation": "O correio funciona até as cinco da tarde.",
+          "transliteration": "Yūbinkyoku wa gogo goji made desu."
+        },
+        {
+          "id": "tm-7",
+          "speaker": "ana",
+          "target": "ありがとうございます。じゃあ、また あとで！",
+          "translation": "Obrigada! Até daqui a pouco!",
+          "transliteration": "Arigatō gozaimasu. Jā, mata ato de!",
+          "note": "また あとで = até daqui a pouco."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "4時 = **よじ**.",
+      "type": "multiple_choice",
+      "question": "四時",
+      "options": [
+        "よじ",
+        "よんじ",
+        "しじ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "9時 = **くじ**.",
+      "type": "multiple_choice",
+      "question": "九時",
+      "options": [
+        "くじ",
+        "きゅうじ",
+        "ここのじ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "十分",
+      "options": [
+        "じゅっぷん",
+        "じゅうふん",
+        "とおふん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Como se diz 14h?",
+      "explanation": "午後 vem **antes** da hora.",
+      "type": "multiple_choice",
+      "question": "14:00",
+      "options": [
+        "{午後|ごご}{二時|にじ}",
+        "{午前|ごぜん}{二時|にじ}",
+        "{二時|にじ}{午後|ごご}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete: \"Das nove às três.\"",
+      "type": "fill_blank",
+      "text": "{九時|くじ}[[1]] {三時|さんじ}まで",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "から"
+          ]
+        }
+      ],
+      "wordBank": [
+        "から",
+        "まで",
+        "の"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "いま (agora)",
+      "options": [
+        "今",
+        "分",
+        "半"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ちょうど",
+      "options": [
+        "exatamente; em ponto",
+        "meia hora",
+        "agora"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça o Yamakawa e responda.",
+      "type": "listening",
+      "sentenceId": "tm-2",
+      "mode": "choose_text",
+      "question": "{今|いま} {何時|なんじ}ですか。",
+      "options": [
+        "{二時|にじ}{四十五分|よんじゅうごふん}",
+        "{三時|さんじ}",
+        "{二時|にじ}{十五分|じゅうごふん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça e responda.",
+      "type": "listening",
+      "sentenceId": "tm-6",
+      "mode": "choose_text",
+      "question": "ゆうびんきょくは {何時|なんじ}までですか。",
+      "options": [
+        "{午後|ごご}{五時|ごじ}",
+        "{午後|ごご}{三時|さんじ}",
+        "{午前|ごぜん}{五時|ごじ}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-han",
+      "mode": "choose_text",
+      "options": [
+        "{七時|しちじ}{半|はん}です。",
+        "{七時|しちじ}です。",
+        "{一時|いちじ}{半|はん}です。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-ji",
+      "mode": "dictation",
+      "accept": [
+        "さんじです。",
+        "三時です。",
+        "3時です。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"O banco abre das 9 às 3.\"",
+      "type": "ordering",
+      "tokens": [
+        "ぎんこうは",
+        "{九時|くじ}",
+        "から",
+        "{三時|さんじ}",
+        "まで",
+        "です"
+      ],
+      "distractors": [
+        "の"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "ぎんこう：{午前|ごぜん}{九時|くじ}〜{午後|ごご}{三時|さんじ}\nゆうびんきょく：{午前|ごぜん}{九時|くじ}〜{午後|ごご}{五時|ごじ}\nコンビニ：24じかん",
+      "question": "ゆうびんきょくは {何時|なんじ}までですか。",
+      "options": [
+        "{午後|ごご}{五時|ごじ}までです。",
+        "{午後|ごご}{三時|さんじ}までです。",
+        "{午前|ごぜん}{九時|くじ}までです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

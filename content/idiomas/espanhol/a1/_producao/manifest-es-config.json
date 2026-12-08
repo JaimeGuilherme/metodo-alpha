@@ -1,0 +1,27 @@
+{
+  "id": "es-pt",
+  "version": "0.1.0",
+  "title": "Espanhol",
+  "targetLanguage": "es-ES",
+  "instructionLanguage": "pt-BR",
+  "proficiency": { "name": "CEFR", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+  "script": {
+    "tokenization": "whitespace",
+    "fontFamilies": ["Inter"],
+    "answer": { "caseSensitive": false, "ignorePunctuation": true }
+  },
+  "assessment": {
+    "furigana": "hidden",
+    "skillMix": { "vocabulary": 3, "grammar": 3, "listening": 2, "reading": 2 },
+    "vocabularyQuestions": ["meaning", "reverse", "listening"]
+  },
+  "anki": {
+    "rootDeck": "Espanhol",
+    "decks": [
+      { "key": "frases", "name": "Frases", "description": "Frases das lições e falas dos diálogos com 3 palavras ou mais, sem repetição no Nível." },
+      { "key": "vocabulario", "name": "Vocabulario", "description": "Palavras e expressões, com artigo, IPA, nota de uso e frase de exemplo." }
+    ],
+    "routing": { "sentence": "frases", "word": "vocabulario" }
+  },
+  "pedagogy": { "maxNewPerLesson": { "vocabulary": 12, "grammarPoints": 3 }, "maxNewItemsPerDay": 20 }
+}

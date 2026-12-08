@@ -1,0 +1,531 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l1",
+  "topicId": "basico-t1",
+  "title": "Hiragana: as 5 vogais (あいうえお)",
+  "summary": "O ponto de partida: os três sistemas de escrita e as 5 vogais, base de toda a tabela.",
+  "objectives": [
+    "Entender para que servem hiragana, katakana e kanji",
+    "Ler e escrever あ い う え お",
+    "Diferenciar vogal curta de vogal longa (いえ × いいえ)"
+  ],
+  "estimatedMinutes": 15,
+  "xp": 30,
+  "characters": [
+    {
+      "id": "c-a",
+      "char": "あ",
+      "script": "hiragana",
+      "romaji": "a",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "あい",
+          "meaning": "amor",
+          "vocabId": "v-ai"
+        },
+        {
+          "word": "あお",
+          "meaning": "azul",
+          "vocabId": "v-ao"
+        }
+      ],
+      "mnemonic": "Parece um **a** cursivo atravessado por uma cruz."
+    },
+    {
+      "id": "c-i",
+      "char": "い",
+      "script": "hiragana",
+      "romaji": "i",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "いえ",
+          "meaning": "casa",
+          "vocabId": "v-ie"
+        },
+        {
+          "word": "いいえ",
+          "meaning": "não",
+          "vocabId": "v-iie"
+        }
+      ],
+      "mnemonic": "Dois tracinhos em pé, lado a lado: **i, i**."
+    },
+    {
+      "id": "c-u",
+      "char": "う",
+      "script": "hiragana",
+      "romaji": "u",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "うえ",
+          "meaning": "em cima",
+          "vocabId": "v-ue"
+        }
+      ],
+      "mnemonic": "Um tracinho no alto e uma curva: parece uma orelha virada para ouvir \"**u**\"."
+    },
+    {
+      "id": "c-e",
+      "char": "え",
+      "script": "hiragana",
+      "romaji": "e",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "え",
+          "meaning": "desenho",
+          "vocabId": "v-e"
+        },
+        {
+          "word": "いえ",
+          "meaning": "casa",
+          "vocabId": "v-ie"
+        }
+      ],
+      "mnemonic": "Termina numa \"perninha\" que vai para a direita, como quem dança: \"**ê**!\""
+    },
+    {
+      "id": "c-o",
+      "char": "お",
+      "script": "hiragana",
+      "romaji": "o",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "おい",
+          "meaning": "sobrinho",
+          "vocabId": "v-oi"
+        },
+        {
+          "word": "あお",
+          "meaning": "azul",
+          "vocabId": "v-ao"
+        }
+      ],
+      "mnemonic": "Parece あ, mas tem um **tracinho extra no alto, à direita**. Esse tracinho é o que diferencia お de あ."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ai",
+      "term": "あい",
+      "meaning": "amor",
+      "pos": "substantivo",
+      "transliteration": "ai",
+      "exampleSentenceIds": [
+        "s-ai"
+      ]
+    },
+    {
+      "id": "v-ao",
+      "term": "あお",
+      "meaning": "azul (a cor)",
+      "pos": "substantivo",
+      "transliteration": "ao",
+      "exampleSentenceIds": [
+        "s-ao"
+      ],
+      "note": "Como adjetivo, \"azul\" é あおい (você verá adiante)."
+    },
+    {
+      "id": "v-ie",
+      "term": "いえ",
+      "meaning": "casa",
+      "pos": "substantivo",
+      "transliteration": "ie",
+      "exampleSentenceIds": [
+        "s-ie"
+      ]
+    },
+    {
+      "id": "v-iie",
+      "term": "いいえ",
+      "meaning": "não",
+      "pos": "expressão",
+      "transliteration": "iie",
+      "exampleSentenceIds": [
+        "s-iie"
+      ],
+      "note": "Negação educada. Repare no い longo: **i-i-e** (3 tempos)."
+    },
+    {
+      "id": "v-ue",
+      "term": "うえ",
+      "meaning": "em cima; parte de cima",
+      "pos": "substantivo",
+      "transliteration": "ue",
+      "exampleSentenceIds": [
+        "s-ue"
+      ],
+      "note": "Mais adiante você vai ver esta palavra escrita com o kanji 上."
+    },
+    {
+      "id": "v-e",
+      "term": "え",
+      "meaning": "desenho; pintura; quadro",
+      "pos": "substantivo",
+      "transliteration": "e",
+      "exampleSentenceIds": [
+        "s-e"
+      ]
+    },
+    {
+      "id": "v-oi",
+      "term": "おい",
+      "meaning": "sobrinho",
+      "pos": "substantivo",
+      "transliteration": "oi",
+      "exampleSentenceIds": [
+        "s-oi"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-escrita",
+      "title": "Três sistemas de escrita",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O japonês mistura **três sistemas de escrita** na mesma frase. Cada um tem uma função:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sistema",
+            "Exemplo",
+            "Uso principal"
+          ],
+          "rows": [
+            [
+              "Hiragana",
+              "あいうえお",
+              "partículas, terminações de verbos e palavras japonesas"
+            ],
+            [
+              "Katakana",
+              "アイウエオ",
+              "palavras estrangeiras, nomes e onomatopeias"
+            ],
+            [
+              "Kanji",
+              "日本",
+              "raízes de substantivos, verbos e adjetivos (têm significado)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Hiragana e katakana (juntos, **kana**) representam **os mesmos sons**. Começamos pelo hiragana porque ele aparece em todas as frases."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Cada kana é uma **sílaba (mora)**, não uma letra. O japonês tem poucas combinações de som: aprendendo os kana, você já consegue ler qualquer palavra em voz alta."
+        }
+      ]
+    },
+    {
+      "id": "g-vogais",
+      "title": "As 5 vogais",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As vogais japonesas são curtas, limpas e sempre iguais: **a, i, u, e, o**, como em português, mas sem nasalizar."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "あ",
+              "い",
+              "う",
+              "え",
+              "お"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**え** é sempre \"ê\" fechado e **お** é sempre \"ô\" fechado. Não existe \"é\" nem \"ó\" abertos. O **う** sai com os lábios relaxados, quase sem arredondar."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Vogal repetida = som **longo**, que conta 2 tempos. いえ (casa, 2 tempos) e いいえ (não, 3 tempos) são palavras diferentes."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ie"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-iie"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ai",
+      "target": "あい",
+      "translation": "amor",
+      "transliteration": "ai"
+    },
+    {
+      "id": "s-ao",
+      "target": "あお",
+      "translation": "azul (a cor)",
+      "transliteration": "ao"
+    },
+    {
+      "id": "s-ie",
+      "target": "いえ",
+      "translation": "casa",
+      "transliteration": "ie"
+    },
+    {
+      "id": "s-iie",
+      "target": "いいえ",
+      "translation": "não",
+      "transliteration": "iie"
+    },
+    {
+      "id": "s-ue",
+      "target": "うえ",
+      "translation": "em cima; parte de cima",
+      "transliteration": "ue"
+    },
+    {
+      "id": "s-e",
+      "target": "え",
+      "translation": "desenho; pintura; quadro",
+      "transliteration": "e"
+    },
+    {
+      "id": "s-oi",
+      "target": "おい",
+      "translation": "sobrinho",
+      "transliteration": "oi"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "あ",
+      "options": [
+        "a",
+        "o",
+        "e"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "お tem um **tracinho extra no alto, à direita**. あ não tem.",
+      "type": "multiple_choice",
+      "question": "お",
+      "options": [
+        "o",
+        "a",
+        "u"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"u\"?",
+      "type": "multiple_choice",
+      "question": "u",
+      "options": [
+        "う",
+        "え",
+        "い"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"e\"?",
+      "type": "multiple_choice",
+      "question": "e",
+      "options": [
+        "え",
+        "う",
+        "お"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "い",
+      "options": [
+        "i",
+        "u",
+        "e"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-ie",
+      "mode": "choose_text",
+      "options": [
+        "いいえ",
+        "いえ",
+        "うえ"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "explanation": "いいえ tem três tempos: **i-i-e**. いえ (casa) tem dois.",
+      "type": "listening",
+      "sentenceId": "s-iie",
+      "mode": "choose_text",
+      "options": [
+        "いえ",
+        "あい",
+        "いいえ"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-ao",
+      "mode": "choose_translation",
+      "options": [
+        "azul",
+        "amor",
+        "casa"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-ue",
+      "mode": "dictation",
+      "accept": [
+        "うえ"
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "いえ",
+      "options": [
+        "casa",
+        "não",
+        "em cima"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"iie\" (não).",
+      "type": "ordering",
+      "tokens": [
+        "い",
+        "い",
+        "え"
+      ],
+      "distractors": [
+        "あ"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete \"ai\" (amor).",
+      "type": "fill_blank",
+      "text": "あ[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "い"
+          ]
+        }
+      ],
+      "wordBank": [
+        "い",
+        "え",
+        "お"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

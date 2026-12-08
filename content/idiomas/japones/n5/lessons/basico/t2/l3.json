@@ -1,0 +1,535 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l3",
+  "topicId": "basico-t2",
+  "title": "Katakana: ナ〜ホ (fileiras N e H)",
+  "summary": "As fileiras ナ e ハ, com sinais que quase não mudam do hiragana (ヘ) e alguns traços muito simples (ノ, フ).",
+  "objectives": [
+    "Ler e escrever ナニヌネノ e ハヒフヘホ",
+    "Diferenciar ヌ × ス e ネ × ホ",
+    "Ler palavras como ナイフ, ネクタイ e テニス"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "k-na",
+      "char": "ナ",
+      "script": "katakana",
+      "romaji": "na",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ナイフ",
+          "meaning": "faca",
+          "vocabId": "v-naifu"
+        }
+      ],
+      "mnemonic": "Uma cruz com a perna puxada para a esquerda."
+    },
+    {
+      "id": "k-ni",
+      "char": "ニ",
+      "script": "katakana",
+      "romaji": "ni",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "テニス",
+          "meaning": "tênis",
+          "vocabId": "v-tenisu"
+        }
+      ],
+      "mnemonic": "Dois traços: é o kanji 二 (dois) — **ni**."
+    },
+    {
+      "id": "k-nu",
+      "char": "ヌ",
+      "script": "katakana",
+      "romaji": "nu",
+      "strokeCount": 2,
+      "examples": [],
+      "mnemonic": "Parece ス com um tracinho **cortando** o traço de baixo."
+    },
+    {
+      "id": "k-ne",
+      "char": "ネ",
+      "script": "katakana",
+      "romaji": "ne",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "ネクタイ",
+          "meaning": "gravata",
+          "vocabId": "v-nekutai"
+        }
+      ]
+    },
+    {
+      "id": "k-no",
+      "char": "ノ",
+      "script": "katakana",
+      "romaji": "no",
+      "strokeCount": 1,
+      "examples": [],
+      "mnemonic": "Um único traço inclinado, como uma barra (**/**) curvada."
+    },
+    {
+      "id": "k-ha",
+      "char": "ハ",
+      "script": "katakana",
+      "romaji": "ha",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ハイチ",
+          "meaning": "Haiti",
+          "vocabId": "v-haichi"
+        }
+      ],
+      "mnemonic": "Dois traços se afastando: alguém rindo \"**ha** ha\"."
+    },
+    {
+      "id": "k-hi",
+      "char": "ヒ",
+      "script": "katakana",
+      "romaji": "hi",
+      "strokeCount": 2,
+      "examples": []
+    },
+    {
+      "id": "k-fu",
+      "char": "フ",
+      "script": "katakana",
+      "romaji": "fu",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "ナイフ",
+          "meaning": "faca",
+          "vocabId": "v-naifu"
+        },
+        {
+          "word": "ソフト",
+          "meaning": "macio; software",
+          "vocabId": "v-sofuto"
+        }
+      ],
+      "mnemonic": "Um único traço, como um anzol: parecido com ウ, mas sem o tracinho e sem a perninha."
+    },
+    {
+      "id": "k-he",
+      "char": "ヘ",
+      "script": "katakana",
+      "romaji": "he",
+      "strokeCount": 1,
+      "examples": [],
+      "mnemonic": "**Igual** ao hiragana へ."
+    },
+    {
+      "id": "k-ho",
+      "char": "ホ",
+      "script": "katakana",
+      "romaji": "ho",
+      "strokeCount": 4,
+      "examples": [],
+      "mnemonic": "Uma cruz com dois pontinhos embaixo: lembra o kanji 木 (árvore)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-nekutai",
+      "term": "ネクタイ",
+      "meaning": "gravata",
+      "pos": "substantivo",
+      "transliteration": "nekutai",
+      "exampleSentenceIds": [
+        "s-nekutai"
+      ],
+      "note": "Do inglês *necktie*."
+    },
+    {
+      "id": "v-naifu",
+      "term": "ナイフ",
+      "meaning": "faca",
+      "pos": "substantivo",
+      "transliteration": "naifu",
+      "exampleSentenceIds": [
+        "s-naifu"
+      ]
+    },
+    {
+      "id": "v-tenisu",
+      "term": "テニス",
+      "meaning": "tênis (o esporte)",
+      "pos": "substantivo",
+      "transliteration": "tenisu",
+      "exampleSentenceIds": [
+        "s-tenisu"
+      ],
+      "note": "O calçado é outra palavra: スニーカー."
+    },
+    {
+      "id": "v-sofuto",
+      "term": "ソフト",
+      "meaning": "macio; leve | software",
+      "pos": "substantivo",
+      "transliteration": "sofuto",
+      "exampleSentenceIds": [
+        "s-sofuto"
+      ]
+    },
+    {
+      "id": "v-haichi",
+      "term": "ハイチ",
+      "meaning": "Haiti",
+      "pos": "substantivo (país)",
+      "transliteration": "haichi",
+      "exampleSentenceIds": [
+        "s-haichi"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras-nh",
+      "title": "Fileiras N e H",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "N",
+              "ナ",
+              "ニ",
+              "ヌ",
+              "ネ",
+              "ノ"
+            ],
+            [
+              "H",
+              "ハ",
+              "ヒ",
+              "フ",
+              "ヘ",
+              "ホ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**フ = fu**, como no hiragana. Em palavras estrangeiras, o \"f\" vira フ: *knife* → ナイフ, *soft* → ソフト."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**ヘ e へ** são praticamente o mesmo traço. **ニ** é igual ao kanji 二 (\"dois\")."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-naifu"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-confusoes-nh",
+      "title": "Sinais parecidos",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Sinal",
+            "Parecido com",
+            "Como diferenciar"
+          ],
+          "rows": [
+            [
+              "ヌ (nu)",
+              "ス (su)",
+              "ヌ tem um tracinho cortando o traço de baixo"
+            ],
+            [
+              "ネ (ne)",
+              "ホ (ho)",
+              "ネ tem um tracinho no alto e só um ponto à direita; ホ tem dois pontinhos simétricos"
+            ],
+            [
+              "ノ (no)",
+              "ソ (so)",
+              "ノ é um traço só; ソ tem um tracinho a mais"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-nekutai",
+      "target": "ネクタイ",
+      "translation": "gravata",
+      "transliteration": "nekutai"
+    },
+    {
+      "id": "s-naifu",
+      "target": "ナイフ",
+      "translation": "faca",
+      "transliteration": "naifu"
+    },
+    {
+      "id": "s-tenisu",
+      "target": "テニス",
+      "translation": "tênis (o esporte)",
+      "transliteration": "tenisu"
+    },
+    {
+      "id": "s-sofuto",
+      "target": "ソフト",
+      "translation": "macio; leve | software",
+      "transliteration": "sofuto"
+    },
+    {
+      "id": "s-haichi",
+      "target": "ハイチ",
+      "translation": "Haiti",
+      "transliteration": "haichi"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "explanation": "ヌ tem o tracinho cortando embaixo; ス (su) não.",
+      "type": "multiple_choice",
+      "question": "ヌ",
+      "options": [
+        "nu",
+        "su",
+        "me"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "type": "multiple_choice",
+      "question": "ネ",
+      "options": [
+        "ne",
+        "ho",
+        "ni"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "type": "multiple_choice",
+      "question": "ノ",
+      "options": [
+        "no",
+        "so",
+        "n"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"fu\"?",
+      "type": "multiple_choice",
+      "question": "fu",
+      "options": [
+        "フ",
+        "ウ",
+        "ス"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"ho\"?",
+      "type": "multiple_choice",
+      "question": "ho",
+      "options": [
+        "ホ",
+        "ネ",
+        "ハ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "explanation": "ヘ e へ são quase idênticos.",
+      "type": "multiple_choice",
+      "question": "ヘ",
+      "options": [
+        "へ",
+        "ふ",
+        "く"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "type": "multiple_choice",
+      "question": "ニ",
+      "options": [
+        "に",
+        "こ",
+        "け"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-naifu",
+      "mode": "choose_text",
+      "options": [
+        "ナイフ",
+        "ネクタイ",
+        "ソフト"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-tenisu",
+      "mode": "choose_translation",
+      "options": [
+        "faca",
+        "gravata",
+        "tênis (esporte)"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-haichi",
+      "mode": "dictation",
+      "accept": [
+        "ハイチ"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ソフト",
+      "options": [
+        "macio; software",
+        "faca",
+        "gravata"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"nekutai\" (gravata).",
+      "type": "ordering",
+      "tokens": [
+        "ネ",
+        "ク",
+        "タ",
+        "イ"
+      ],
+      "distractors": [
+        "ホ",
+        "ケ"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Complete \"tenisu\" (tênis).",
+      "type": "fill_blank",
+      "text": "テ[[1]]ス",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ニ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ニ",
+        "ヌ",
+        "ネ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

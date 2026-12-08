@@ -1,0 +1,808 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l1",
+  "topicId": "basico-t3",
+  "title": "Minha casa",
+  "summary": "Os cômodos da casa, there is/there are (o \"tem\" de existência) e some/any.",
+  "objectives": [
+    "Descrever uma casa ou um apartamento",
+    "Usar there is e there are em todas as formas",
+    "Usar some na afirmativa e any na negativa e na pergunta"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-apartment",
+      "term": "apartment",
+      "meaning": "apartamento",
+      "pos": "substantivo",
+      "transliteration": "/əˈpɑːrtmənt/",
+      "exampleSentenceIds": [
+        "t3l1-s7"
+      ],
+      "note": "No inglês britânico: *flat*. Começa com vogal → *an apartment*."
+    },
+    {
+      "id": "v-house",
+      "term": "house",
+      "meaning": "casa",
+      "pos": "substantivo",
+      "transliteration": "/haʊs/",
+      "exampleSentenceIds": [
+        "t3l1-s8"
+      ],
+      "note": "*H* aspirado: \"háus\", não \"ráus\"."
+    },
+    {
+      "id": "v-room",
+      "term": "room",
+      "meaning": "quarto, cômodo, sala",
+      "pos": "substantivo",
+      "transliteration": "/ruːm/",
+      "exampleSentenceIds": [
+        "t3l1-s13"
+      ],
+      "note": "Qualquer cômodo. Para \"quarto de dormir\", o mais preciso é *bedroom*."
+    },
+    {
+      "id": "v-bedroom",
+      "term": "bedroom",
+      "meaning": "quarto (de dormir)",
+      "pos": "substantivo",
+      "transliteration": "/ˈbedruːm/",
+      "exampleSentenceIds": [
+        "t3l1-s2"
+      ]
+    },
+    {
+      "id": "v-bathroom",
+      "term": "bathroom",
+      "meaning": "banheiro",
+      "pos": "substantivo",
+      "transliteration": "/ˈbæθruːm/",
+      "exampleSentenceIds": [
+        "t3l1-s5"
+      ],
+      "note": "Nos EUA, *bathroom* também é o banheiro de um restaurante ou escritório: *Where's the bathroom?*"
+    },
+    {
+      "id": "v-kitchen",
+      "term": "kitchen",
+      "meaning": "cozinha",
+      "pos": "substantivo",
+      "transliteration": "/ˈkɪtʃən/",
+      "exampleSentenceIds": [
+        "t3l1-s3"
+      ]
+    },
+    {
+      "id": "v-living-room",
+      "term": "living room",
+      "meaning": "sala de estar",
+      "pos": "substantivo",
+      "transliteration": "/ˈlɪvɪŋ ˌruːm/",
+      "exampleSentenceIds": [
+        "t3l1-s1"
+      ]
+    },
+    {
+      "id": "v-bed",
+      "term": "bed",
+      "meaning": "cama",
+      "pos": "substantivo",
+      "transliteration": "/bed/",
+      "exampleSentenceIds": [
+        "t3l1-s11"
+      ],
+      "note": "Termina seco em /d/: \"béd\", não \"bédi\"."
+    },
+    {
+      "id": "v-table",
+      "term": "table",
+      "meaning": "mesa",
+      "pos": "substantivo",
+      "transliteration": "/ˈteɪbəl/",
+      "exampleSentenceIds": [
+        "t3l1-s9"
+      ],
+      "note": "Mesa de jantar ou de centro. Mesa de trabalho é *desk*."
+    },
+    {
+      "id": "v-sofa",
+      "term": "sofa",
+      "meaning": "sofá",
+      "pos": "substantivo",
+      "transliteration": "/ˈsoʊfə/",
+      "exampleSentenceIds": [
+        "t3l1-s1"
+      ],
+      "note": "Sílaba forte na primeira: \"SÔU-fə\". Também se diz *couch*."
+    },
+    {
+      "id": "v-big",
+      "term": "big",
+      "meaning": "grande",
+      "pos": "adjetivo",
+      "transliteration": "/bɪɡ/",
+      "exampleSentenceIds": [
+        "t3l1-s8"
+      ],
+      "note": "Termina em /ɡ/: \"big\", não \"bigui\"."
+    },
+    {
+      "id": "v-small",
+      "term": "small",
+      "meaning": "pequeno, pequena",
+      "pos": "adjetivo",
+      "transliteration": "/smɔːl/",
+      "exampleSentenceIds": [
+        "t3l1-s7"
+      ],
+      "note": "Começa direto no *s*: \"smól\", não \"ismól\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-there-is",
+      "title": "There is e there are: o \"tem\" de existência",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em português, dizemos \"**tem** um sofá na sala\". Em inglês, para dizer que algo **existe** num lugar, usa-se **there is** (singular) e **there are** (plural)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Afirmativa",
+              "There's a sofa.",
+              "There are two bedrooms."
+            ],
+            [
+              "Negativa",
+              "There isn't a table.",
+              "There aren't any chairs."
+            ],
+            [
+              "Pergunta",
+              "Is there a bathroom?",
+              "Are there any chairs?"
+            ],
+            [
+              "Resposta curta",
+              "Yes, there is. / No, there isn't.",
+              "Yes, there are. / No, there aren't."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l1-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O \"tem\" de existência **não** é *have*:\n\n- ✗ *Have a bed in my room.* → ✓ *There's a bed in my room.*\n- ✗ *There are a sofa.* → ✓ *There's a sofa.* (singular → *is*)\n\nA contração *there's* é normal; no plural, escreva *there are*."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *there* /ðer/ começa com o /ð/ de *this*. *There's* soa \"dhérz\", uma sílaba só."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-there",
+          "title": "A mesma estrutura, quatro formas",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "There's"
+                },
+                {
+                  "key": "k1",
+                  "label": "There are"
+                },
+                {
+                  "key": "k2",
+                  "label": "There isn't"
+                },
+                {
+                  "key": "k3",
+                  "label": "There aren't any"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t3l1-s1"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t3l1-s2"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t3l1-s3"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t3l1-s4"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-some-any",
+      "title": "Some e any",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Com plural, use **some** (alguns, algumas) na afirmativa e **any** (nenhum / algum) na negativa e na pergunta:\n\n- *There are **some** books.*\n- *There aren't **any** chairs.*\n- *Are there **any** chairs?*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l1-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l1-s6"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Anúncios de apartamento nos EUA contam os quartos: *studio* (sem quarto separado), *one-bedroom*, *two-bedroom*. E *bathroom* é o banheiro em qualquer lugar."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t3l1-s1",
+      "target": "There's a sofa in the living room.",
+      "translation": "Tem um sofá na sala.",
+      "literal": "Há um sofá na sala.",
+      "highlight": [
+        "There's"
+      ]
+    },
+    {
+      "id": "t3l1-s2",
+      "target": "There are two bedrooms.",
+      "translation": "Tem dois quartos.",
+      "highlight": [
+        "There are"
+      ]
+    },
+    {
+      "id": "t3l1-s3",
+      "target": "There isn't a table in the kitchen.",
+      "translation": "Não tem mesa na cozinha.",
+      "highlight": [
+        "There isn't"
+      ]
+    },
+    {
+      "id": "t3l1-s4",
+      "target": "There aren't any chairs.",
+      "translation": "Não tem nenhuma cadeira.",
+      "highlight": [
+        "There aren't any"
+      ]
+    },
+    {
+      "id": "t3l1-s5",
+      "target": "Is there a bathroom? Yes, there is.",
+      "translation": "Tem banheiro? Sim, tem."
+    },
+    {
+      "id": "t3l1-s6",
+      "target": "Are there any chairs in the kitchen? No, there aren't.",
+      "translation": "Tem cadeiras na cozinha? Não, não tem."
+    },
+    {
+      "id": "t3l1-s7",
+      "target": "My apartment is small.",
+      "translation": "O meu apartamento é pequeno."
+    },
+    {
+      "id": "t3l1-s8",
+      "target": "Emma's house is big.",
+      "translation": "A casa da Emma é grande."
+    },
+    {
+      "id": "t3l1-s9",
+      "target": "There are some books on the table.",
+      "translation": "Tem alguns livros na mesa.",
+      "highlight": [
+        "some"
+      ]
+    },
+    {
+      "id": "t3l1-s10",
+      "target": "The kitchen is small, and the living room is big.",
+      "translation": "A cozinha é pequena, e a sala é grande."
+    },
+    {
+      "id": "t3l1-s11",
+      "target": "This is my bedroom. There's a bed and a desk.",
+      "translation": "Este é o meu quarto. Tem uma cama e uma escrivaninha."
+    },
+    {
+      "id": "t3l1-s12",
+      "target": "It's an apartment, not a house.",
+      "translation": "É um apartamento, não uma casa."
+    },
+    {
+      "id": "t3l1-s13",
+      "target": "Bia's room is small.",
+      "translation": "O quarto da Bia é pequeno."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t3l1-d1",
+      "title": "O apartamento da Bia",
+      "context": "Sábado de manhã. A Emma visita o apartamento novo da Bia pela primeira vez.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l1-d1-1",
+          "target": "Bia, is this your apartment?",
+          "translation": "Bia, este é o seu apartamento?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l1-d1-2",
+          "target": "Yes, it is. Come in, please!",
+          "translation": "Sim, é. Entre, por favor!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l1-d1-3",
+          "target": "Oh, nice! Is there a bedroom?",
+          "translation": "Ah, que legal! Tem quarto?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l1-d1-4",
+          "target": "Yes, there is. There's one bedroom and one bathroom.",
+          "translation": "Sim, tem. Tem um quarto e um banheiro.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l1-d1-5",
+          "target": "And is there a kitchen?",
+          "translation": "E tem cozinha?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l1-d1-6",
+          "target": "Yes. The kitchen is small, and the living room is big.",
+          "translation": "Tem. A cozinha é pequena, e a sala é grande.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l1-d1-7",
+          "target": "There's a sofa in the living room. Is it new?",
+          "translation": "Tem um sofá na sala. É novo?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l1-d1-8",
+          "target": "Yes, it is. And there are some books on the table.",
+          "translation": "Sim, é. E tem alguns livros na mesa.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l1-d1-9",
+          "target": "Are there any chairs in the kitchen?",
+          "translation": "Tem cadeiras na cozinha?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l1-d1-10",
+          "target": "No, there aren't. Sit down on the sofa, please!",
+          "translation": "Não, não tem. Sente-se no sofá, por favor!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t3l1-d2",
+      "title": "Tem sofá?",
+      "context": "O Rafa, amigo da Bia, liga do Brasil. Ele vem morar em Chicago e quer saber como é o apartamento dela.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l1-d2-1",
+          "target": "Hi, Bia! Is your apartment big?",
+          "translation": "Oi, Bia! O seu apartamento é grande?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l1-d2-2",
+          "target": "No, it isn't. It's small.",
+          "translation": "Não, não é. É pequeno.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l1-d2-3",
+          "target": "Is there a bed in your room?",
+          "translation": "Tem cama no seu quarto?",
+          "note": "O Rafa quase disse *Have a bed in your room?*. O \"tem\" de existência do português vira **there is**.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l1-d2-4",
+          "target": "Yes, there is. And there's a sofa in the living room.",
+          "translation": "Sim, tem. E tem um sofá na sala.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l1-d2-5",
+          "target": "A sofa! Is it big?",
+          "translation": "Um sofá! É grande?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l1-d2-6",
+          "target": "Yes, it is!",
+          "translation": "É, sim!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual cômodo é \"cozinha\"?",
+      "question": "cozinha",
+      "options": [
+        "kitchen",
+        "bathroom",
+        "bedroom"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "There ___ a sofa in the living room.",
+      "options": [
+        "is",
+        "are",
+        "have"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Um sofá (singular) → *there **is***.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "There ___ two bedrooms.",
+      "options": [
+        "are",
+        "is",
+        "have"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como dizer \"Tem uma cama no meu quarto\"?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "There's a bed in my room.",
+        "Have a bed in my room.",
+        "There are a bed in my room."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O \"tem\" de existência é *there is*, e com um item só fica no singular.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não tem nenhuma cadeira.\"",
+      "text": "There aren't [[1]] chairs.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "any"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Tem alguns livros na mesa.\"",
+      "text": "There are [[1]] books on the table.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "some"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Tem banheiro? Sim, tem.\"",
+      "sentenceId": "t3l1-s5",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t3l1-s10",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "The kitchen is small, and the living room is big.",
+        "The kitchen is big, and the living room is small.",
+        "The bedroom is small, and the living room is big."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t3l1-s3",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Não tem mesa na cozinha.",
+        "Tem uma mesa na cozinha.",
+        "Não tem cadeira na cozinha."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o contrário de *big*?",
+      "question": "big ↔ ?",
+      "options": [
+        "small",
+        "new",
+        "old"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t3l1-s2",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "There are two bedrooms.",
+        "There are 2 bedrooms."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta: *Are there any chairs in the kitchen?* Não tem. Responda.",
+      "question": "Are there any chairs?",
+      "options": [
+        "No, there aren't.",
+        "No, there isn't.",
+        "No, they aren't."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Plural → *No, there **aren't**.*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"É um apartamento, não uma casa.\"",
+      "sentenceId": "t3l1-s12",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t3l1-s1",
+        "t3l1-s2",
+        "t3l1-s3",
+        "t3l1-s4",
+        "t3l1-s5",
+        "t3l1-s6",
+        "t3l1-s7",
+        "t3l1-s8",
+        "t3l1-s9",
+        "t3l1-s10",
+        "t3l1-s11",
+        "t3l1-s12",
+        "t3l1-s13",
+        "t3l1-d1-1",
+        "t3l1-d1-2",
+        "t3l1-d1-3",
+        "t3l1-d1-4",
+        "t3l1-d1-5",
+        "t3l1-d1-6",
+        "t3l1-d1-7",
+        "t3l1-d1-8",
+        "t3l1-d1-9",
+        "t3l1-d1-10",
+        "t3l1-d2-1",
+        "t3l1-d2-2",
+        "t3l1-d2-3",
+        "t3l1-d2-4",
+        "t3l1-d2-5",
+        "t3l1-d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

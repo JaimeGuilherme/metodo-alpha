@@ -1,0 +1,762 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l5",
+  "topicId": "basico-t1",
+  "title": "Integração: boas-vindas à equipe",
+  "summary": "A reunião de boas-vindas da Bia e a apresentação dela: tudo do Tópico 1 numa conversa só.",
+  "objectives": [
+    "Fazer perguntas com what, where, who e how",
+    "Dar e responder boas-vindas",
+    "Usar too (também) no fim da frase",
+    "Entender uma apresentação pessoal completa"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-welcome",
+      "term": "welcome",
+      "meaning": "bem-vindo, bem-vinda; boas-vindas",
+      "pos": "interjeição",
+      "transliteration": "/ˈwelkəm/",
+      "exampleSentenceIds": [
+        "t1l5-s1"
+      ],
+      "note": "*Welcome to* + lugar: *Welcome to Chicago!* Não varia em gênero nem número."
+    },
+    {
+      "id": "v-new",
+      "term": "new",
+      "meaning": "novo, nova",
+      "pos": "adjetivo",
+      "transliteration": "/nuː/",
+      "exampleSentenceIds": [
+        "t1l5-s2"
+      ],
+      "note": "No inglês americano soa \"nuu\"."
+    },
+    {
+      "id": "v-here",
+      "term": "here",
+      "meaning": "aqui",
+      "pos": "advérbio",
+      "transliteration": "/hɪr/",
+      "exampleSentenceIds": [
+        "t1l5-s2"
+      ],
+      "note": "O *h* é aspirado, um sopro leve: \"hír\"."
+    },
+    {
+      "id": "v-team",
+      "term": "team",
+      "meaning": "equipe, time",
+      "pos": "substantivo",
+      "transliteration": "/tiːm/",
+      "exampleSentenceIds": [
+        "t1l5-s1"
+      ],
+      "note": "/iː/ longo: \"tiim\"."
+    },
+    {
+      "id": "v-office",
+      "term": "office",
+      "meaning": "escritório",
+      "pos": "substantivo",
+      "transliteration": "/ˈɑːfɪs/",
+      "exampleSentenceIds": [
+        "t1l5-s5"
+      ],
+      "note": "A sílaba forte é a primeira: \"ÁA-fis\"."
+    },
+    {
+      "id": "v-today",
+      "term": "today",
+      "meaning": "hoje",
+      "pos": "advérbio",
+      "transliteration": "/təˈdeɪ/",
+      "exampleSentenceIds": [
+        "t1l5-s6"
+      ],
+      "note": "A sílaba forte é a segunda: \"tə-DEI\"."
+    },
+    {
+      "id": "v-too",
+      "term": "too",
+      "meaning": "também (no fim da frase)",
+      "pos": "advérbio",
+      "transliteration": "/tuː/",
+      "exampleSentenceIds": [
+        "t1l5-s7"
+      ],
+      "note": "Vai no **fim** da frase, depois de vírgula ou não: *Nice to meet you, too.* Mesmo som de *two*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-wh-words",
+      "title": "Palavras de pergunta: what, where, who, how",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As perguntas abertas começam com uma **palavra de pergunta** e seguem a mesma ordem das perguntas com *to be*: palavra + verbo + sujeito."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Palavra",
+            "Sentido",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "What",
+              "o que, qual",
+              "What's your name?"
+            ],
+            [
+              "Where",
+              "onde",
+              "Where are you from?"
+            ],
+            [
+              "Who",
+              "quem",
+              "Who is she?"
+            ],
+            [
+              "How",
+              "como",
+              "How are you?"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta aberta",
+          "slots": [
+            {
+              "text": "What / Where / Who / How",
+              "fixed": false
+            },
+            {
+              "text": "is / are",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "<resto>?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "A pergunta precisa do verbo antes do sujeito: ✗ *Where you are from?* → ✓ *Where are you from?*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *who* soa /huː/ (\"huu\"), com o *h* aspirado; o *w* é mudo. Já em *what* e *where*, o *h* é que é mudo: /wʌt/, /wer/."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-welcome-too",
+      "title": "Receber alguém: welcome e too",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Welcome to** + lugar ou grupo recebe alguém: *Welcome to the team!* / *Welcome to Chicago!*\n\n**Too** = também, e vai no **fim** da frase: *Nice to meet you, too.* / *Tom is here, too.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l5-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Too nice to meet you.* → ✓ *Nice to meet you, too.* No início da frase, *too* muda de sentido (\"demais\")."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em empresas americanas, todo mundo se chama pelo **primeiro nome**, inclusive o gerente: a Bia diz *Tom*, e não *Mr. Wilson*. O sobrenome com *Mr.* fica para situações bem formais."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l5-s1",
+      "target": "Welcome to the team!",
+      "translation": "Bem-vinda à equipe!"
+    },
+    {
+      "id": "t1l5-s2",
+      "target": "You're new here.",
+      "translation": "Você é nova aqui."
+    },
+    {
+      "id": "t1l5-s3",
+      "target": "Who is she? She's Linda Park.",
+      "translation": "Quem é ela? Ela é a Linda Park.",
+      "highlight": [
+        "Who"
+      ]
+    },
+    {
+      "id": "t1l5-s4",
+      "target": "Who is he? He's Tom.",
+      "translation": "Quem é ele? Ele é o Tom.",
+      "highlight": [
+        "Who"
+      ]
+    },
+    {
+      "id": "t1l5-s5",
+      "target": "The office is here.",
+      "translation": "O escritório é aqui."
+    },
+    {
+      "id": "t1l5-s6",
+      "target": "How are you today?",
+      "translation": "Como você está hoje?"
+    },
+    {
+      "id": "t1l5-s7",
+      "target": "Nice to meet you, too.",
+      "translation": "Prazer em conhecer você também.",
+      "highlight": [
+        "too"
+      ]
+    },
+    {
+      "id": "t1l5-s8",
+      "target": "Tom is here, too.",
+      "translation": "O Tom está aqui também.",
+      "highlight": [
+        "too"
+      ]
+    },
+    {
+      "id": "t1l5-s9",
+      "target": "What's your last name?",
+      "translation": "Qual é o seu sobrenome?",
+      "highlight": [
+        "What's"
+      ]
+    },
+    {
+      "id": "t1l5-s10",
+      "target": "Where are they from?",
+      "translation": "De onde eles são?",
+      "highlight": [
+        "Where"
+      ]
+    },
+    {
+      "id": "t1l5-s11",
+      "target": "Welcome to Chicago, Bia!",
+      "translation": "Bem-vinda a Chicago, Bia!"
+    },
+    {
+      "id": "t1l5-s12",
+      "target": "I'm new, and Emma is new, too.",
+      "translation": "Eu sou nova, e a Emma também é nova."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l5-d1",
+      "title": "Boas-vindas à equipe",
+      "context": "No fim do primeiro dia, o Tom reúne a equipe para dar as boas-vindas oficiais à Bia.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l5-d1-1",
+          "target": "Good morning, team!",
+          "translation": "Bom dia, equipe!",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l5-d1-2",
+          "target": "Bia Martins is here today. She's new.",
+          "translation": "A Bia Martins está aqui hoje. Ela é nova.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l5-d1-3",
+          "target": "Hi, Bia! Welcome to the team!",
+          "translation": "Oi, Bia! Bem-vinda à equipe!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l5-d1-4",
+          "target": "Thank you! Hello, I'm Bia. Nice to meet you.",
+          "translation": "Obrigada! Olá, eu sou a Bia. Prazer em conhecer vocês.",
+          "note": "*You* também é \"vocês\": aqui, a Bia fala com a equipe toda.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d1-5",
+          "target": "Bia, where are you from?",
+          "translation": "Bia, de onde você é?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l5-d1-6",
+          "target": "I'm from Brazil. I'm Brazilian.",
+          "translation": "Sou do Brasil. Sou brasileira.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d1-7",
+          "target": "Welcome to Chicago, too!",
+          "translation": "Bem-vinda a Chicago também!",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l5-d1-8",
+          "target": "Thank you, Tom.",
+          "translation": "Obrigada, Tom.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d1-9",
+          "target": "Bia, how are you today?",
+          "translation": "Bia, como você está hoje?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l5-d1-10",
+          "target": "I'm fine, thank you. And you?",
+          "translation": "Estou bem, obrigada. E você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d1-11",
+          "target": "I'm fine, too.",
+          "translation": "Estou bem também.",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t1l5-d2",
+      "title": "A Bia se apresenta",
+      "context": "Texto narrado: a apresentação que a Bia preparou para a equipe.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l5-d2-1",
+          "target": "Hello! My name is Bia Martins.",
+          "translation": "Olá! Meu nome é Bia Martins.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d2-2",
+          "target": "I'm Brazilian. I'm from Belo Horizonte, Brazil.",
+          "translation": "Sou brasileira. Sou de Belo Horizonte, no Brasil.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d2-3",
+          "target": "I'm new here.",
+          "translation": "Sou nova aqui.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d2-4",
+          "target": "My email is bia.martins@example.com.",
+          "translation": "Meu e-mail é bia.martins@example.com.",
+          "audio": {
+            "ttsText": "My email is bia dot martins at example dot com."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d2-5",
+          "target": "My phone number is 312-555-0147.",
+          "translation": "Meu telefone é 312-555-0147.",
+          "audio": {
+            "ttsText": "My phone number is three one two, five five five, oh one four seven."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d2-6",
+          "target": "Emma and Tom are American. They're from Chicago.",
+          "translation": "A Emma e o Tom são americanos. Eles são de Chicago.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d2-7",
+          "target": "Sam isn't American. He's from Mexico.",
+          "translation": "O Sam não é americano. Ele é do México.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l5-d2-8",
+          "target": "Nice to meet you!",
+          "translation": "Prazer em conhecer vocês!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *who*?",
+      "question": "Who is she?",
+      "options": [
+        "quem",
+        "onde",
+        "como"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com a palavra de pergunta.",
+      "question": "___ are you from?",
+      "options": [
+        "Where",
+        "Who",
+        "What"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com a palavra de pergunta.",
+      "question": "___ is he? He's Tom.",
+      "options": [
+        "Who",
+        "Where",
+        "How"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com a palavra de pergunta.",
+      "question": "___ are you today? I'm fine.",
+      "options": [
+        "How",
+        "Who",
+        "Where"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Prazer em conhecer você também.\"",
+      "text": "Nice to meet you, [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "too"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Bem-vinda à equipe!\"",
+      "text": "[[1]] to the team!",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "Welcome"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Você é nova aqui.\"",
+      "sentenceId": "t1l5-s2",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t1l5-d1-7",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Welcome to Chicago, too!",
+        "Welcome to the team, too!",
+        "Welcome to Chicago, Tom!"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a pergunta que você ouviu?",
+      "sentenceId": "t1l5-s6",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Como você está hoje?",
+        "Quem é você hoje?",
+        "De onde você é?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o texto e responda.",
+      "passage": "Hello! My name is Bia Martins. I'm Brazilian. I'm from Belo Horizonte, Brazil. My phone number is 312-555-0147.",
+      "question": "Where is Bia from?",
+      "options": [
+        "Belo Horizonte, Brazil.",
+        "Chicago.",
+        "Mexico."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o texto e responda.",
+      "passage": "Emma and Tom are American. They're from Chicago. Sam isn't American. He's from Mexico.",
+      "question": "Is Sam American?",
+      "options": [
+        "No, he isn't.",
+        "Yes, he is.",
+        "No, they aren't."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Sam isn't American. He's from Mexico.* Sobre uma pessoa (*he*): *No, he isn't.*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "No escritório, como a Bia chama o gerente Tom Wilson no dia a dia?",
+      "question": "Tom Wilson",
+      "options": [
+        "Tom",
+        "Mr. Tom",
+        "Sir Wilson"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Nos EUA, no trabalho, usa-se o primeiro nome. *Mr.* vai com o **sobrenome** (*Mr. Wilson*) e só em situações formais.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t1l5-s1",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Welcome to the team!"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l5-s1",
+        "t1l5-s2",
+        "t1l5-s3",
+        "t1l5-s4",
+        "t1l5-s5",
+        "t1l5-s6",
+        "t1l5-s7",
+        "t1l5-s8",
+        "t1l5-s9",
+        "t1l5-s10",
+        "t1l5-s11",
+        "t1l5-s12",
+        "t1l5-d1-1",
+        "t1l5-d1-2",
+        "t1l5-d1-3",
+        "t1l5-d1-4",
+        "t1l5-d1-5",
+        "t1l5-d1-6",
+        "t1l5-d1-7",
+        "t1l5-d1-8",
+        "t1l5-d1-9",
+        "t1l5-d1-11",
+        "t1l5-d2-1",
+        "t1l5-d2-2",
+        "t1l5-d2-3",
+        "t1l5-d2-6",
+        "t1l5-d2-7",
+        "t1l5-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

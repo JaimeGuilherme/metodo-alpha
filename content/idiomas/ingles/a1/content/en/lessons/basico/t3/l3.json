@@ -1,0 +1,750 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l3",
+  "topicId": "basico-t3",
+  "title": "Na cidade",
+  "summary": "Os lugares da cidade, Is there a… near here?, a diferença entre a e the e os falsos cognatos das placas.",
+  "objectives": [
+    "Perguntar se há um lugar por perto",
+    "Dizer onde fica um lugar (on + rua, next to, between, near)",
+    "Usar a para algo novo e the para algo já conhecido",
+    "Entender placas como PUSH, PULL e EXIT"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-bank",
+      "term": "bank",
+      "meaning": "banco (instituição)",
+      "pos": "substantivo",
+      "transliteration": "/bæŋk/",
+      "exampleSentenceIds": [
+        "t3l3-s1"
+      ],
+      "note": "Banco de sentar é *bench*."
+    },
+    {
+      "id": "v-supermarket",
+      "term": "supermarket",
+      "meaning": "supermercado",
+      "pos": "substantivo",
+      "transliteration": "/ˈsuːpɚˌmɑːrkɪt/",
+      "exampleSentenceIds": [
+        "t3l3-s3"
+      ],
+      "note": "Sílaba forte na primeira: \"SUU-pər-már-kit\"."
+    },
+    {
+      "id": "v-pharmacy",
+      "term": "pharmacy",
+      "meaning": "farmácia",
+      "pos": "substantivo",
+      "transliteration": "/ˈfɑːrməsi/",
+      "exampleSentenceIds": [
+        "t3l3-s4"
+      ],
+      "note": "Nos EUA, também se diz *drugstore* (que vende remédios e outras coisas)."
+    },
+    {
+      "id": "v-library",
+      "term": "library",
+      "meaning": "biblioteca",
+      "pos": "substantivo",
+      "transliteration": "/ˈlaɪbreri/",
+      "exampleSentenceIds": [
+        "t3l3-s5"
+      ],
+      "note": "**Falso cognato:** *library* é **biblioteca**. Livraria é *bookstore*."
+    },
+    {
+      "id": "v-bookstore",
+      "term": "bookstore",
+      "meaning": "livraria",
+      "pos": "substantivo",
+      "transliteration": "/ˈbʊkstɔːr/",
+      "exampleSentenceIds": [
+        "t3l3-s6"
+      ],
+      "note": "*Book* (livro) + *store* (loja)."
+    },
+    {
+      "id": "v-park",
+      "term": "park",
+      "meaning": "parque",
+      "pos": "substantivo",
+      "transliteration": "/pɑːrk/",
+      "exampleSentenceIds": [
+        "t3l3-s12"
+      ]
+    },
+    {
+      "id": "v-restaurant",
+      "term": "restaurant",
+      "meaning": "restaurante",
+      "pos": "substantivo",
+      "transliteration": "/ˈrestərɑːnt/",
+      "exampleSentenceIds": [
+        "t3l3-s7"
+      ],
+      "note": "Sílaba forte na primeira: \"RÉS-tə-ránt\". O *au* quase some."
+    },
+    {
+      "id": "v-hospital",
+      "term": "hospital",
+      "meaning": "hospital",
+      "pos": "substantivo",
+      "transliteration": "/ˈhɑːspɪtəl/",
+      "exampleSentenceIds": [
+        "t3l3-s9"
+      ],
+      "note": "*H* aspirado e força na primeira: \"HÁS-pi-təl\"."
+    },
+    {
+      "id": "v-station",
+      "term": "station",
+      "meaning": "estação",
+      "pos": "substantivo",
+      "transliteration": "/ˈsteɪʃən/",
+      "exampleSentenceIds": [
+        "t3l3-s10"
+      ],
+      "note": "Começa direto no *s*: \"STÊI-shən\", não \"istêishən\"."
+    },
+    {
+      "id": "v-street",
+      "term": "street",
+      "meaning": "rua",
+      "pos": "substantivo",
+      "transliteration": "/striːt/",
+      "exampleSentenceIds": [
+        "t3l3-s11"
+      ],
+      "note": "Com nome de rua, use **on**: *on Clark Street*. Nos nomes, vem depois e com maiúscula."
+    },
+    {
+      "id": "v-cafe",
+      "term": "café",
+      "meaning": "café (o lugar), cafeteria",
+      "pos": "substantivo",
+      "transliteration": "/kæˈfeɪ/",
+      "exampleSentenceIds": [
+        "t3l3-s4"
+      ],
+      "note": "O lugar. A bebida é *coffee* (Tópico 6)."
+    },
+    {
+      "id": "v-museum",
+      "term": "museum",
+      "meaning": "museu",
+      "pos": "substantivo",
+      "transliteration": "/mjuːˈziːəm/",
+      "exampleSentenceIds": [
+        "t3l3-s5"
+      ],
+      "note": "Sílaba forte no meio: \"miu-ZÍI-əm\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-near-here",
+      "title": "Is there a… near here?",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para saber se algo existe perto de você, junte o *there is* da lição 1 com **near here** (aqui perto)."
+        },
+        {
+          "type": "pattern",
+          "label": "Pergunta",
+          "slots": [
+            {
+              "text": "Is there a",
+              "fixed": true
+            },
+            {
+              "text": "lugar",
+              "fixed": false
+            },
+            {
+              "text": "near here?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Resposta",
+          "slots": [
+            {
+              "text": "Yes, there is. It's",
+              "fixed": true
+            },
+            {
+              "text": "on / next to / near",
+              "fixed": true
+            },
+            {
+              "text": "<lugar>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s10"
+        },
+        {
+          "type": "text",
+          "md": "Rua com nome leva **on**: *on Clark Street*, *on Main Street*."
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-a-the",
+      "title": "A e the: primeira vez × já conhecido",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**A/an** apresenta algo pela primeira vez (um entre muitos). **The** fala de algo que os dois já sabem qual é: porque já foi citado ou porque só existe um ali."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s12"
+        },
+        {
+          "type": "text",
+          "md": "- *There's **a** park near here. **The** park is big.* (citado antes)\n- *The hospital is near **the** station.* (a estação do bairro: só tem uma)"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s9"
+        }
+      ],
+      "practice": [
+        "e6"
+      ]
+    },
+    {
+      "id": "g-placas",
+      "title": "Placas e falsos cognatos da cidade",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**Falsos cognatos que confundem na rua:**\n\n- *library* = **biblioteca** (livraria é *bookstore*);\n- **PUSH** na porta = **empurre** (puxe é **PULL**);\n- **EXIT** = **saída** (não tem nada a ver com \"êxito\")."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l3-s6"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Placas que você vai ver todo dia: **OPEN** (aberto), **CLOSED** (fechado), **PUSH** (empurre), **PULL** (puxe), **EXIT** (saída) e **RESTROOMS** (banheiros)."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t3l3-s1",
+      "target": "Is there a bank near here?",
+      "translation": "Tem um banco aqui perto?",
+      "highlight": [
+        "near here"
+      ]
+    },
+    {
+      "id": "t3l3-s2",
+      "target": "Yes, there is. It's on Clark Street.",
+      "translation": "Sim, tem. Fica na Clark Street.",
+      "highlight": [
+        "on"
+      ]
+    },
+    {
+      "id": "t3l3-s3",
+      "target": "There's a supermarket next to the park.",
+      "translation": "Tem um supermercado ao lado do parque."
+    },
+    {
+      "id": "t3l3-s4",
+      "target": "The pharmacy is between the bank and the café.",
+      "translation": "A farmácia fica entre o banco e o café."
+    },
+    {
+      "id": "t3l3-s5",
+      "target": "The library is in front of the museum.",
+      "translation": "A biblioteca fica na frente do museu."
+    },
+    {
+      "id": "t3l3-s6",
+      "target": "It's a bookstore, not a library.",
+      "translation": "É uma livraria, não uma biblioteca."
+    },
+    {
+      "id": "t3l3-s7",
+      "target": "Are there any restaurants near here?",
+      "translation": "Tem restaurantes aqui perto?"
+    },
+    {
+      "id": "t3l3-s8",
+      "target": "Yes, there are. There's a Mexican restaurant on Main Street.",
+      "translation": "Sim, tem. Tem um restaurante mexicano na Main Street."
+    },
+    {
+      "id": "t3l3-s9",
+      "target": "The hospital is near the station.",
+      "translation": "O hospital fica perto da estação."
+    },
+    {
+      "id": "t3l3-s10",
+      "target": "There isn't a station near here.",
+      "translation": "Não tem estação aqui perto."
+    },
+    {
+      "id": "t3l3-s11",
+      "target": "There's a café and a bookstore on this street.",
+      "translation": "Tem um café e uma livraria nesta rua."
+    },
+    {
+      "id": "t3l3-s12",
+      "target": "There's a park near here. The park is big.",
+      "translation": "Tem um parque aqui perto. O parque é grande.",
+      "highlight": [
+        "a park",
+        "The park"
+      ]
+    },
+    {
+      "id": "t3l3-s13",
+      "target": "The museum is new, and the library is old.",
+      "translation": "O museu é novo, e a biblioteca é antiga."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t3l3-d1",
+      "title": "O bairro da Bia",
+      "context": "No café, a Bia pergunta ao Sam o que tem no bairro.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l3-d1-1",
+          "target": "Sam, is there a supermarket near here?",
+          "translation": "Sam, tem um supermercado aqui perto?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l3-d1-2",
+          "target": "Yes, there is. It's on Clark Street, next to the bank.",
+          "translation": "Tem, sim. Fica na Clark Street, ao lado do banco.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t3l3-d1-3",
+          "target": "And is there a pharmacy?",
+          "translation": "E tem farmácia?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l3-d1-4",
+          "target": "Yes. The pharmacy is between the supermarket and the bookstore.",
+          "translation": "Tem. A farmácia fica entre o supermercado e a livraria.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t3l3-d1-5",
+          "target": "A bookstore! Is there a library, too?",
+          "translation": "Uma livraria! Tem biblioteca também?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l3-d1-6",
+          "target": "No, there isn't. The library is near the station.",
+          "translation": "Não, não tem. A biblioteca fica perto da estação.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t3l3-d1-7",
+          "target": "Are there any Mexican restaurants?",
+          "translation": "Tem restaurantes mexicanos?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l3-d1-8",
+          "target": "Yes, there are! There's a Mexican restaurant on Main Street. It's my family's restaurant!",
+          "translation": "Tem, sim! Tem um restaurante mexicano na Main Street. É o restaurante da minha família!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t3l3-d1-9",
+          "target": "Oh, nice!",
+          "translation": "Ah, que legal!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t3l3-d2",
+      "title": "Um café perto de casa",
+      "context": "No escritório, o Tom puxa conversa com a Bia.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l3-d2-1",
+          "target": "Bia, is there a café near your apartment?",
+          "translation": "Bia, tem um café perto do seu apartamento?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t3l3-d2-2",
+          "target": "Yes, there is. It's Sam's café.",
+          "translation": "Tem, sim. É o café do Sam.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l3-d2-3",
+          "target": "And is there a park?",
+          "translation": "E tem parque?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t3l3-d2-4",
+          "target": "Yes. There's a park near my apartment, too. The park is big.",
+          "translation": "Tem. Tem um parque perto do meu apartamento também. O parque é grande.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o lugar onde se compram remédios?",
+      "question": "Escolha o lugar.",
+      "options": [
+        "pharmacy",
+        "library",
+        "bank"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "Is there a bank ___ here?",
+      "options": [
+        "near",
+        "next",
+        "between"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Fica na Clark Street.\"",
+      "text": "It's [[1]] Clark Street.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "on"
+          ]
+        }
+      ],
+      "explanation": "Rua com nome → **on**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *library*?",
+      "question": "library",
+      "options": [
+        "biblioteca",
+        "livraria",
+        "loja"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso cognato: *library* = biblioteca; livraria = *bookstore*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Na porta do museu está escrito **PUSH**. O que você faz?",
+      "question": "PUSH",
+      "options": [
+        "Empurro a porta.",
+        "Puxo a porta.",
+        "Saio pela porta."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Push* = empurre. *Pull* = puxe.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com o artigo certo.",
+      "question": "There's a park near here. ___ park is big.",
+      "options": [
+        "The",
+        "A",
+        "An"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O parque já foi citado → **the**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Tem um banco aqui perto?\"",
+      "sentenceId": "t3l3-s1",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t3l3-s4",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "The pharmacy is between the bank and the café.",
+        "The pharmacy is next to the bank and the café.",
+        "The library is between the bank and the café."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t3l3-s9",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O hospital fica perto da estação.",
+        "O hospital fica na frente da estação.",
+        "A estação fica perto do museu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Em *restaurant*, qual sílaba é a forte?",
+      "question": "restaurant",
+      "options": [
+        "a primeira (RES-)",
+        "a do meio (-tau-)",
+        "a última (-rant)"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t3l3-s10",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "There isn't a station near here.",
+        "There is not a station near here."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual palavra é \"livraria\"?",
+      "question": "livraria",
+      "options": [
+        "bookstore",
+        "library",
+        "book"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Tem um café e uma livraria nesta rua.\"",
+      "sentenceId": "t3l3-s11",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t3l3-s1",
+        "t3l3-s2",
+        "t3l3-s3",
+        "t3l3-s4",
+        "t3l3-s5",
+        "t3l3-s6",
+        "t3l3-s7",
+        "t3l3-s8",
+        "t3l3-s9",
+        "t3l3-s10",
+        "t3l3-s11",
+        "t3l3-s12",
+        "t3l3-s13",
+        "t3l3-d1-1",
+        "t3l3-d1-2",
+        "t3l3-d1-3",
+        "t3l3-d1-4",
+        "t3l3-d1-5",
+        "t3l3-d1-6",
+        "t3l3-d1-7",
+        "t3l3-d1-8",
+        "t3l3-d2-1",
+        "t3l3-d2-2",
+        "t3l3-d2-3",
+        "t3l3-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l2",
+  "topicId": "basico-t1",
+  "title": "Hiragana: fileiras K e S (か〜そ)",
+  "summary": "Consoante + vogal: as fileiras か e さ, com a exceção し (shi).",
+  "objectives": [
+    "Ler e escrever かきくけこ e さしすせそ",
+    "Entender a organização da tabela em fileiras",
+    "Ler palavras do dia a dia como すし, えき e かさ"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    { "id": "c-ka", "char": "か", "script": "hiragana", "romaji": "ka", "strokeCount": 3, "examples": [{ "word": "かお", "meaning": "rosto", "vocabId": "v-kao" }, { "word": "かさ", "meaning": "guarda-chuva", "vocabId": "v-kasa" }] },
+    { "id": "c-ki", "char": "き", "script": "hiragana", "romaji": "ki", "strokeCount": 4, "examples": [{ "word": "あき", "meaning": "outono", "vocabId": "v-aki" }, { "word": "えき", "meaning": "estação", "vocabId": "v-eki" }] },
+    { "id": "c-ku", "char": "く", "script": "hiragana", "romaji": "ku", "strokeCount": 1, "examples": [{ "word": "きく", "meaning": "ouvir" }] },
+    { "id": "c-ke", "char": "け", "script": "hiragana", "romaji": "ke", "strokeCount": 3, "examples": [{ "word": "いけ", "meaning": "lago" }] },
+    { "id": "c-ko", "char": "こ", "script": "hiragana", "romaji": "ko", "strokeCount": 2, "examples": [{ "word": "ここ", "meaning": "aqui" }] },
+    { "id": "c-sa", "char": "さ", "script": "hiragana", "romaji": "sa", "strokeCount": 3, "examples": [{ "word": "あさ", "meaning": "manhã", "vocabId": "v-asa" }] },
+    { "id": "c-shi", "char": "し", "script": "hiragana", "romaji": "shi", "strokeCount": 1, "examples": [{ "word": "すし", "meaning": "sushi", "vocabId": "v-sushi" }] },
+    { "id": "c-su", "char": "す", "script": "hiragana", "romaji": "su", "strokeCount": 2, "examples": [{ "word": "すし", "meaning": "sushi", "vocabId": "v-sushi" }] },
+    { "id": "c-se", "char": "せ", "script": "hiragana", "romaji": "se", "strokeCount": 3, "examples": [{ "word": "せき", "meaning": "assento" }] },
+    { "id": "c-so", "char": "そ", "script": "hiragana", "romaji": "so", "strokeCount": 1, "examples": [{ "word": "そこ", "meaning": "aí" }] }
+  ],
+  "vocabulary": [
+    { "id": "v-kao", "term": "かお", "meaning": "rosto", "pos": "substantivo", "transliteration": "kao", "exampleSentenceIds": ["s-kao"] },
+    { "id": "v-aki", "term": "あき", "meaning": "outono", "pos": "substantivo", "transliteration": "aki", "exampleSentenceIds": ["s-aki"] },
+    { "id": "v-eki", "term": "えき", "meaning": "estação (de trem)", "pos": "substantivo", "transliteration": "eki", "exampleSentenceIds": ["s-eki"] },
+    { "id": "v-sushi", "term": "すし", "meaning": "sushi", "pos": "substantivo", "transliteration": "sushi", "exampleSentenceIds": ["s-sushi"] },
+    { "id": "v-asa", "term": "あさ", "meaning": "manhã", "pos": "substantivo", "transliteration": "asa", "exampleSentenceIds": ["s-asa"] },
+    { "id": "v-kasa", "term": "かさ", "meaning": "guarda-chuva", "pos": "substantivo", "transliteration": "kasa", "exampleSentenceIds": ["s-kasa"] }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras",
+      "title": "Fileiras: consoante + vogal",
+      "estimatedMinutes": 6,
+      "blocks": [
+        { "type": "text", "md": "A partir daqui, cada sinal junta uma **consoante** a uma das 5 vogais. A tabela do hiragana é organizada em **fileiras**: a fileira K (か き く け こ) e a fileira S (さ し す せ そ)." },
+        {
+          "type": "table",
+          "headers": ["", "a", "i", "u", "e", "o"],
+          "rows": [
+            ["K", "か", "き", "く", "け", "こ"],
+            ["S", "さ", "し", "す", "せ", "そ"]
+          ]
+        },
+        { "type": "callout", "tone": "warning", "md": "**し** se lê \"shi\", e não \"si\". É a única irregular da fileira S." },
+        { "type": "callout", "tone": "tip", "md": "Entre consoantes surdas, o \"u\" de す e く quase some: すし soa \"s'shi\"." },
+        { "type": "example", "sentenceId": "s-sushi" }
+      ],
+      "practice": ["e1", "e3"]
+    }
+  ],
+  "sentences": [
+    { "id": "s-kao", "target": "かお", "translation": "rosto", "transliteration": "kao" },
+    { "id": "s-aki", "target": "あき", "translation": "outono", "transliteration": "aki" },
+    { "id": "s-eki", "target": "えき", "translation": "estação", "transliteration": "eki" },
+    { "id": "s-sushi", "target": "すし", "translation": "sushi", "transliteration": "sushi" },
+    { "id": "s-asa", "target": "あさ", "translation": "manhã", "transliteration": "asa" },
+    { "id": "s-kasa", "target": "かさ", "translation": "guarda-chuva", "transliteration": "kasa" }
+  ],
+  "situations": [],
+  "exercises": [
+    { "id": "e1", "type": "multiple_choice", "skill": "phonetic", "prompt": "Qual é a leitura deste hiragana?", "question": "し", "options": ["si", "shi", "chi"], "correct": [1], "shuffle": true, "explanation": "し é **shi**: a única irregular da fileira S." },
+    { "id": "e2", "type": "multiple_choice", "skill": "phonetic", "prompt": "Qual é a leitura deste hiragana?", "question": "き", "options": ["ki", "sa", "ke"], "correct": [0], "shuffle": true },
+    { "id": "e3", "type": "multiple_choice", "skill": "phonetic", "prompt": "Qual hiragana representa o som \"so\"?", "question": "so", "options": ["そ", "せ", "さ"], "correct": [0], "shuffle": true },
+    { "id": "e4", "type": "listening", "skill": "listening", "prompt": "Qual palavra você ouviu?", "sentenceId": "s-eki", "mode": "choose_text", "options": ["えき", "あき", "いけ"], "correct": [0] },
+    { "id": "e5", "type": "listening", "skill": "listening", "prompt": "O que significa a palavra que você ouviu?", "sentenceId": "s-kasa", "mode": "choose_translation", "options": ["guarda-chuva", "manhã", "estação"], "correct": [0] },
+    { "id": "e6", "type": "ordering", "skill": "writing", "prompt": "Monte a palavra \"sushi\".", "tokens": ["す", "し"], "distractors": ["さ", "せ"] },
+    { "id": "e7", "type": "fill_blank", "skill": "writing", "prompt": "Complete \"aki\" (outono).", "text": "あ[[1]]", "blanks": [{ "id": "1", "accept": ["き"] }], "wordBank": ["き", "く", "け"] }
+  ],
+  "flashcards": { "auto": { "vocabulary": true, "characters": true } }
+}

@@ -1,0 +1,878 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t3-l1",
+  "topicId": "basico-t3",
+  "title": "Eu sou…: は〜です, negação e perguntas",
+  "summary": "A frase mais importante do japonês (A は B です), a negação じゃありません e as perguntas com か. Primeiros kanji: 人, 日 e 本.",
+  "objectives": [
+    "Dizer quem você é e o que faz com は〜です",
+    "Negar com じゃありません / ではありません",
+    "Perguntar com か e responder com はい、そうです / いいえ、ちがいます",
+    "Ler e escrever os kanji 人, 日 e 本"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "人",
+      "日",
+      "本"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-hito",
+      "char": "人",
+      "script": "kanji",
+      "meaning": "pessoa",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ジン",
+            "ニン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ひと"
+          ]
+        }
+      ],
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "{人|ひと}",
+          "meaning": "pessoa",
+          "vocabId": "v-hito"
+        },
+        {
+          "word": "{日本人|にほんじん}",
+          "meaning": "japonês (pessoa)",
+          "vocabId": "v-nihonjin"
+        },
+        {
+          "word": "ブラジル{人|じん}",
+          "meaning": "brasileiro(a)"
+        }
+      ],
+      "mnemonic": "Uma pessoa caminhando, vista de lado: duas pernas."
+    },
+    {
+      "id": "k-nichi",
+      "char": "日",
+      "script": "kanji",
+      "meaning": "dia; sol",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ニチ",
+            "ジツ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ひ",
+            "か"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{日本|にほん}",
+          "meaning": "Japão",
+          "vocabId": "v-nihon"
+        },
+        {
+          "word": "{日|ひ}",
+          "meaning": "dia; sol"
+        }
+      ],
+      "mnemonic": "Uma janela com o sol no meio."
+    },
+    {
+      "id": "k-hon",
+      "char": "本",
+      "script": "kanji",
+      "meaning": "livro; origem",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ホン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "もと"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{本|ほん}",
+          "meaning": "livro",
+          "vocabId": "v-hon"
+        },
+        {
+          "word": "{日本|にほん}",
+          "meaning": "Japão (\"origem do sol\")",
+          "vocabId": "v-nihon"
+        }
+      ],
+      "mnemonic": "Uma árvore com um traço marcando a raiz: a origem. 日本 é a \"origem do sol\"."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-nihon",
+      "term": "{日本|にほん}",
+      "meaning": "Japão",
+      "pos": "substantivo (país)",
+      "transliteration": "Nihon",
+      "exampleSentenceIds": [
+        "s-nihon"
+      ],
+      "note": "Também se lê にっぽん (em selos, cédulas e torcidas)."
+    },
+    {
+      "id": "v-nihonjin",
+      "term": "{日本人|にほんじん}",
+      "meaning": "japonês, japonesa (pessoa)",
+      "pos": "substantivo",
+      "transliteration": "nihonjin",
+      "exampleSentenceIds": [
+        "s-nihonjin"
+      ]
+    },
+    {
+      "id": "v-jin",
+      "term": "〜{人|じん}",
+      "meaning": "(sufixo) pessoa de… / nacionalidade",
+      "pos": "sufixo",
+      "transliteration": "-jin",
+      "exampleSentenceIds": [
+        "s-burajirujin",
+        "s-jin"
+      ],
+      "note": "País + 人: ブラジル人, アメリカ人, 日本人."
+    },
+    {
+      "id": "v-hito",
+      "term": "{人|ひと}",
+      "meaning": "pessoa",
+      "pos": "substantivo",
+      "transliteration": "hito",
+      "exampleSentenceIds": [
+        "s-hito"
+      ]
+    },
+    {
+      "id": "v-hon",
+      "term": "{本|ほん}",
+      "meaning": "livro",
+      "pos": "substantivo",
+      "transliteration": "hon",
+      "exampleSentenceIds": [
+        "s-hon"
+      ]
+    },
+    {
+      "id": "v-isha",
+      "term": "いしゃ",
+      "meaning": "médico(a)",
+      "pos": "substantivo",
+      "transliteration": "isha",
+      "exampleSentenceIds": [
+        "s-isha"
+      ],
+      "note": "Em kanji: 医者 (fora do N5)."
+    },
+    {
+      "id": "v-enjinia",
+      "term": "エンジニア",
+      "meaning": "engenheiro(a)",
+      "pos": "substantivo",
+      "transliteration": "enjinia",
+      "exampleSentenceIds": [
+        "s-enjinia"
+      ]
+    },
+    {
+      "id": "v-kaishain",
+      "term": "かいしゃいん",
+      "meaning": "funcionário(a) de empresa",
+      "pos": "substantivo",
+      "transliteration": "kaishain",
+      "exampleSentenceIds": [
+        "s-kaishain"
+      ],
+      "note": "Resposta mais comum no Japão para \"o que você faz?\"."
+    },
+    {
+      "id": "v-tenin",
+      "term": "てんいん",
+      "meaning": "vendedor(a); atendente de loja",
+      "pos": "substantivo",
+      "transliteration": "ten'in",
+      "exampleSentenceIds": [
+        "s-tenin"
+      ]
+    },
+    {
+      "id": "v-ginkouin",
+      "term": "ぎんこういん",
+      "meaning": "bancário(a)",
+      "pos": "substantivo",
+      "transliteration": "ginkōin",
+      "exampleSentenceIds": [
+        "s-ginkouin"
+      ],
+      "note": "ぎんこう (banco) + いん (membro, funcionário)."
+    },
+    {
+      "id": "v-soudesu",
+      "term": "そうです",
+      "meaning": "isso mesmo; é isso",
+      "pos": "expressão",
+      "transliteration": "sō desu",
+      "exampleSentenceIds": [
+        "s-soudesu"
+      ]
+    },
+    {
+      "id": "v-chigaimasu",
+      "term": "ちがいます",
+      "meaning": "não é; está errado",
+      "pos": "expressão (verbo)",
+      "transliteration": "chigaimasu",
+      "exampleSentenceIds": [
+        "s-chigaimasu"
+      ],
+      "note": "Resposta negativa clara: いいえ、ちがいます. Com superiores, soa direto; tudo bem para corrigir informações."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-desu",
+      "title": "A は B です: \"A é B\"",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A estrutura mais básica do japonês: **[tema] は [informação] です**. は (lido **wa**) marca o assunto da frase; です fecha a frase de forma educada e equivale a \"é / sou / são\"."
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "わたし",
+              "role": "tema",
+              "fixed": false
+            },
+            {
+              "text": "は",
+              "role": "partícula",
+              "fixed": true
+            },
+            {
+              "text": "ブラジル{人|じん}",
+              "role": "informação",
+              "fixed": false
+            },
+            {
+              "text": "です",
+              "role": "é / sou",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "です não muda com a pessoa nem com o número: わたしは…です, ペドロさんは…です, みんな…です."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Quando o assunto está claro, ele some: em vez de repetir わたしは, os japoneses costumam dizer só ブラジルじんです."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-burajirujin"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nihonjin"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-enjinia"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-desu",
+          "title": "Afirmação, negação e pergunta",
+          "dimensions": [
+            {
+              "key": "forma",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Afirmativa"
+                },
+                {
+                  "key": "neg",
+                  "label": "Negativa"
+                },
+                {
+                  "key": "q",
+                  "label": "Pergunta"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "forma": "aff"
+              },
+              "sentenceId": "s-burajirujin"
+            },
+            {
+              "coords": {
+                "forma": "neg"
+              },
+              "sentenceId": "s-var-neg"
+            },
+            {
+              "coords": {
+                "forma": "q"
+              },
+              "sentenceId": "s-var-q"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-janai",
+      "title": "Negação: じゃありません / ではありません",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para negar, troque です por **じゃありません** (fala do dia a dia) ou **ではありません** (mais formal, comum na escrita)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmativa",
+            "Negativa (fala)",
+            "Negativa (formal)"
+          ],
+          "rows": [
+            [
+              "いしゃです",
+              "いしゃじゃありません",
+              "いしゃではありません"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Em ではありません, o は é partícula: lê-se **dewa**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-isha"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kaishain"
+        }
+      ],
+      "practice": [
+        "e2"
+      ]
+    },
+    {
+      "id": "g-ka",
+      "title": "Perguntas com か",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar, basta pôr **か** no fim. A ordem das palavras não muda."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmação",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "ペドロさんは エンジニアです。",
+              "ペドロさんは エンジニアですか。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Respostas: **はい、そうです** (sim, é isso) e **いいえ、ちがいます** (não, não é). Depois de いいえ, é comum corrigir: いいえ、ちがいます。いしゃです。"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Na fala, a pergunta com か sobe no fim, como em português. Na escrita, mantém-se o ponto 。 (ou usa-se ？)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tenin"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ginkouin"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-chigaimasu"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e14"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-burajirujin",
+      "target": "わたしは ブラジル{人|じん}です。",
+      "translation": "Eu sou brasileiro(a).",
+      "transliteration": "Watashi wa burajirujin desu."
+    },
+    {
+      "id": "s-var-neg",
+      "target": "わたしは {日本人|にほんじん}じゃありません。",
+      "translation": "Eu não sou japonês(a).",
+      "transliteration": "Watashi wa nihonjin ja arimasen."
+    },
+    {
+      "id": "s-var-q",
+      "target": "あなたは ブラジル{人|じん}ですか。",
+      "translation": "Você é brasileiro(a)?",
+      "transliteration": "Anata wa burajirujin desu ka."
+    },
+    {
+      "id": "s-nihonjin",
+      "target": "すずきさんは {日本人|にほんじん}です。",
+      "translation": "O Suzuki é japonês.",
+      "transliteration": "Suzuki-san wa nihonjin desu."
+    },
+    {
+      "id": "s-nihon",
+      "target": "{日本|にほん}は アジアです。",
+      "translation": "O Japão fica na Ásia.",
+      "transliteration": "Nihon wa Ajia desu.",
+      "note": "Literalmente \"o Japão é Ásia\": です também serve para localizar."
+    },
+    {
+      "id": "s-jin",
+      "target": "マリアさんは ポルトガル{人|じん}です。",
+      "translation": "A Maria é portuguesa.",
+      "transliteration": "Maria-san wa porutogarujin desu."
+    },
+    {
+      "id": "s-hito",
+      "target": "すずきさんは いい {人|ひと}です。",
+      "translation": "O Suzuki é uma boa pessoa.",
+      "transliteration": "Suzuki-san wa ii hito desu.",
+      "note": "いい = bom (adjetivo; Tópico 6)."
+    },
+    {
+      "id": "s-hon",
+      "target": "ノートですか。いいえ、{本|ほん}です。",
+      "translation": "É um caderno? Não, é um livro.",
+      "transliteration": "Nōto desu ka. Iie, hon desu."
+    },
+    {
+      "id": "s-isha",
+      "target": "わたしは いしゃじゃありません。",
+      "translation": "Eu não sou médico(a).",
+      "transliteration": "Watashi wa isha ja arimasen."
+    },
+    {
+      "id": "s-enjinia",
+      "target": "わたしは エンジニアです。",
+      "translation": "Eu sou engenheiro(a).",
+      "transliteration": "Watashi wa enjinia desu."
+    },
+    {
+      "id": "s-kaishain",
+      "target": "ペドロさんは かいしゃいんでは ありません。",
+      "translation": "O Pedro não é funcionário de empresa.",
+      "transliteration": "Pedoro-san wa kaishain de wa arimasen."
+    },
+    {
+      "id": "s-tenin",
+      "target": "サントスさんは てんいんですか。",
+      "translation": "O Santos é vendedor (de loja)?",
+      "transliteration": "Santosu-san wa ten'in desu ka."
+    },
+    {
+      "id": "s-ginkouin",
+      "target": "いいえ、ぎんこういんです。",
+      "translation": "Não, ele é bancário.",
+      "transliteration": "Iie, ginkōin desu."
+    },
+    {
+      "id": "s-soudesu",
+      "target": "はい、そうです。",
+      "translation": "Sim, isso mesmo.",
+      "transliteration": "Hai, sō desu."
+    },
+    {
+      "id": "s-chigaimasu",
+      "target": "いいえ、ちがいます。",
+      "translation": "Não, não é.",
+      "transliteration": "Iie, chigaimasu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-intercambio",
+      "title": "No encontro de intercâmbio",
+      "estimatedMinutes": 4,
+      "context": "Ana participa de um encontro de intercâmbio de idiomas e procura o Sr. Suzuki, com quem combinou conversar.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "suzuki",
+          "name": "Sr. Suzuki",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "sz-1",
+          "speaker": "ana",
+          "target": "すみません、すずきさんですか。",
+          "translation": "Com licença, o senhor é o Sr. Suzuki?",
+          "transliteration": "Sumimasen, Suzuki-san desu ka."
+        },
+        {
+          "id": "sz-2",
+          "speaker": "suzuki",
+          "target": "はい、そうです。",
+          "translation": "Sim, sou eu.",
+          "transliteration": "Hai, sō desu."
+        },
+        {
+          "id": "sz-3",
+          "speaker": "ana",
+          "target": "わたしは アナです。ブラジル{人|じん}です。",
+          "translation": "Eu sou a Ana. Sou brasileira.",
+          "transliteration": "Watashi wa Ana desu. Burajirujin desu."
+        },
+        {
+          "id": "sz-4",
+          "speaker": "suzuki",
+          "target": "すずきです。{日本人|にほんじん}です。",
+          "translation": "Sou o Suzuki. Sou japonês.",
+          "transliteration": "Suzuki desu. Nihonjin desu.",
+          "note": "Ao se apresentar, ninguém usa さん no próprio nome."
+        },
+        {
+          "id": "sz-5",
+          "speaker": "ana",
+          "target": "すずきさんは かいしゃいんですか。",
+          "translation": "O senhor é funcionário de empresa?",
+          "transliteration": "Suzuki-san wa kaishain desu ka.",
+          "note": "Em japonês, chamar a pessoa pelo nome (すずきさんは) é mais natural que usar あなた."
+        },
+        {
+          "id": "sz-6",
+          "speaker": "suzuki",
+          "target": "いいえ、かいしゃいんじゃありません。いしゃです。",
+          "translation": "Não, não sou funcionário de empresa. Sou médico.",
+          "transliteration": "Iie, kaishain ja arimasen. Isha desu."
+        },
+        {
+          "id": "sz-7",
+          "speaker": "suzuki",
+          "target": "アナさんは？",
+          "translation": "E você, Ana?",
+          "transliteration": "Ana-san wa?",
+          "note": "〜は？ = \"e…?\": pergunta curta, sem repetir o resto."
+        },
+        {
+          "id": "sz-8",
+          "speaker": "ana",
+          "target": "わたしは エンジニアです。",
+          "translation": "Eu sou engenheira.",
+          "transliteration": "Watashi wa enjinia desu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu sou brasileira.\"",
+      "type": "fill_blank",
+      "text": "わたしは ブラジル{人|じん}[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "です"
+          ]
+        }
+      ],
+      "wordBank": [
+        "です",
+        "か",
+        "じゃありません"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete na negativa: \"Eu não sou médico.\"",
+      "type": "fill_blank",
+      "text": "わたしは いしゃ[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "じゃありません",
+            "ではありません"
+          ]
+        }
+      ],
+      "wordBank": [
+        "じゃありません",
+        "です",
+        "ですか"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual frase pergunta \"O Pedro é engenheiro?\"",
+      "explanation": "Basta pôr **か** depois de です.",
+      "type": "multiple_choice",
+      "question": "O Pedro é engenheiro?",
+      "options": [
+        "ペドロさんは エンジニアですか。",
+        "ペドロさんは エンジニアか。",
+        "ペドロさんか エンジニアです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "日本人",
+      "options": [
+        "にほんじん",
+        "にほんにん",
+        "ひもとじん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê 人 nesta palavra?",
+      "explanation": "Depois de país, 人 se lê **じん**. Sozinho, 人 (ひと) = pessoa.",
+      "type": "multiple_choice",
+      "question": "ブラジル人",
+      "options": [
+        "じん",
+        "ひと",
+        "にん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "かいしゃいん",
+      "options": [
+        "funcionário(a) de empresa",
+        "bancário(a)",
+        "vendedor(a) de loja"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "ほん (livro)",
+      "options": [
+        "本",
+        "人",
+        "日"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-isha",
+      "mode": "choose_translation",
+      "options": [
+        "Eu não sou médico(a).",
+        "Eu sou médico(a).",
+        "Você é médico(a)?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kaishain",
+      "mode": "choose_text",
+      "options": [
+        "ペドロさんは かいしゃいんです。",
+        "ペドロさんは かいしゃいんでは ありません。",
+        "ペドロさんは かいしゃいんですか。"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-soudesu",
+      "mode": "dictation",
+      "accept": [
+        "はい、そうです。"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"A Maria é portuguesa.\"",
+      "type": "ordering",
+      "tokens": [
+        "マリアさん",
+        "は",
+        "ポルトガル{人|じん}",
+        "です"
+      ],
+      "distractors": [
+        "か"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "すずきさんは {日本人|にほんじん}です。いしゃです。",
+      "question": "すずきさんは エンジニアですか。",
+      "options": [
+        "いいえ、ちがいます。いしゃです。",
+        "はい、そうです。",
+        "いいえ、ブラジル{人|じん}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "listening",
+      "prompt": "O que o Sr. Suzuki disse?",
+      "type": "listening",
+      "sentenceId": "sz-6",
+      "mode": "choose_translation",
+      "options": [
+        "Não sou funcionário de empresa. Sou médico.",
+        "Sou funcionário de empresa, não médico.",
+        "Não sou médico. Sou funcionário de empresa."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e14",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta isto e você é a Maria. O que responde?",
+      "type": "multiple_choice",
+      "question": "マリアさんですか。",
+      "options": [
+        "はい、そうです。",
+        "いいえ、ちがいます。",
+        "はい、ちがいます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

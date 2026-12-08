@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t1-l3",
+  "topicId": "basico-t1",
+  "title": "Números 0–10, telefone e él/ella",
+  "summary": "Conte de 0 a 10, dê e peça o telefone e fale de outras pessoas com él, ella e usted.",
+  "objectives": [
+    "Contar de 0 a 10",
+    "Dar e pedir o número de telefone",
+    "Usar él, ella e usted com es"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-cero",
+      "term": "cero",
+      "meaning": "zero",
+      "pos": "num.",
+      "transliteration": "/ˈθeɾo/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Na Espanha, o **c** antes de **e** e **i** soa /θ/ (como o th de *think*); na América, soa /s/."
+    },
+    {
+      "id": "v-uno",
+      "term": "uno",
+      "meaning": "um",
+      "pos": "num.",
+      "transliteration": "/ˈuno/",
+      "exampleSentenceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "v-dos",
+      "term": "dos",
+      "meaning": "dois",
+      "pos": "num.",
+      "transliteration": "/ˈdos/",
+      "exampleSentenceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "v-tres",
+      "term": "tres",
+      "meaning": "três",
+      "pos": "num.",
+      "transliteration": "/ˈtɾes/",
+      "exampleSentenceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "v-cuatro",
+      "term": "cuatro",
+      "meaning": "quatro",
+      "pos": "num.",
+      "transliteration": "/ˈkwatɾo/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "O **o** final é **o** mesmo, não \"u\"."
+    },
+    {
+      "id": "v-cinco",
+      "term": "cinco",
+      "meaning": "cinco",
+      "pos": "num.",
+      "transliteration": "/ˈθinko/",
+      "exampleSentenceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "v-seis",
+      "term": "seis",
+      "meaning": "seis",
+      "pos": "num.",
+      "transliteration": "/ˈsejs/",
+      "exampleSentenceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "v-siete",
+      "term": "siete",
+      "meaning": "sete",
+      "pos": "num.",
+      "transliteration": "/ˈsjete/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Com ditongo **ie**: siete, não \"sete\"."
+    },
+    {
+      "id": "v-ocho",
+      "term": "ocho",
+      "meaning": "oito",
+      "pos": "num.",
+      "transliteration": "/ˈotʃo/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "**ch** soa /tʃ/, como o \"tch\" de tchau."
+    },
+    {
+      "id": "v-nueve",
+      "term": "nueve",
+      "meaning": "nove",
+      "pos": "num.",
+      "transliteration": "/ˈnwebe/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Com ditongo **ue**: nueve, não \"nove\"."
+    },
+    {
+      "id": "v-diez",
+      "term": "diez",
+      "meaning": "dez",
+      "pos": "num.",
+      "transliteration": "/ˈdjeθ/",
+      "exampleSentenceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "v-numero-telefono",
+      "term": "el número de teléfono",
+      "meaning": "o número de telefone",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈnumeɾo de teˈlefono/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Atenção à sílaba forte: te**LÉ**fo**no** (em português, tele**FO**ne). Também se diz só **el número**."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Números de 0 a 10",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Em espanhol"
+          ],
+          "rows": [
+            [
+              "0",
+              "cero"
+            ],
+            [
+              "1",
+              "uno"
+            ],
+            [
+              "2",
+              "dos"
+            ],
+            [
+              "3",
+              "tres"
+            ],
+            [
+              "4",
+              "cuatro"
+            ],
+            [
+              "5",
+              "cinco"
+            ],
+            [
+              "6",
+              "seis"
+            ],
+            [
+              "7",
+              "siete"
+            ],
+            [
+              "8",
+              "ocho"
+            ],
+            [
+              "9",
+              "nueve"
+            ],
+            [
+              "10",
+              "diez"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: **cero**, **cinco** e **diez** têm o som /θ/ na Espanha (língua entre os dentes, como o th de *think*). Na América, esse som é /s/. As duas pronúncias estão certas; escolha uma e use sempre a mesma. E lembre-se das vogais puras: **cuatro** e **ocho** terminam em **o**, não em \"u\"."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ sete, nove → ✓ siete, nueve.\n\nO espanhol tem ditongos onde o português não tem: s**ie**te, nu**e**ve."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Dar e pedir o telefone",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para pedir o telefone: **¿Cuál es tu número de teléfono?** A resposta pode ser só o número, dígito por dígito."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Na Espanha, os telefones têm **9 dígitos**. Os celulares começam com 6 ou 7, e os fixos de Madrid, com 91. Os números das lições são fictícios."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e5",
+        "e11"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Él, ella e usted: es",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Pessoa",
+            "ser"
+          ],
+          "rows": [
+            [
+              "yo (eu)",
+              "soy"
+            ],
+            [
+              "tú (você)",
+              "eres"
+            ],
+            [
+              "él (ele)",
+              "es"
+            ],
+            [
+              "ella (ela)",
+              "es"
+            ],
+            [
+              "usted (o senhor, a senhora)",
+              "es"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "text",
+          "md": "Como o verbo já mostra a pessoa, o pronome costuma ficar de fora quando está claro de quem se fala: **Es Javier.** = \"É o Javier.\" O pronome aparece para apresentar ou contrastar: **Él es Javier y ella es Lucía.**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Ele es Mateo. → ✓ Él es Mateo.\n\n✗ Ela es Lucía. → ✓ Ella es Lucía.\n\n✗ El es Mateo. → ✓ Él es Mateo.\n\n**Él**, com acento, é o pronome \"ele\"; **el**, sem acento, é o artigo \"o\"."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O **ll** de **ella** soa /ʝ/, parecido com o \"i\" de \"iate\", e não como o lh do português."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Cero, uno, dos, tres, cuatro, cinco.",
+      "translation": "Zero, um, dois, três, quatro, cinco."
+    },
+    {
+      "id": "s2",
+      "target": "Seis, siete, ocho, nueve, diez.",
+      "translation": "Seis, sete, oito, nove, dez."
+    },
+    {
+      "id": "s3",
+      "target": "¿Cuál es tu número de teléfono?",
+      "translation": "Qual é o seu número de telefone?"
+    },
+    {
+      "id": "s4",
+      "target": "Mi número de teléfono es 600 100 201.",
+      "translation": "Meu número de telefone é 600 100 201.",
+      "audio": {
+        "ttsText": "Mi número de teléfono es seis, cero, cero, uno, cero, cero, dos, cero, uno."
+      }
+    },
+    {
+      "id": "s5",
+      "target": "Él es Mateo.",
+      "translation": "Ele é o Mateo."
+    },
+    {
+      "id": "s6",
+      "target": "Ella es Lucía.",
+      "translation": "Ela é a Lucía."
+    },
+    {
+      "id": "s7",
+      "target": "Usted es Carmen Ruiz, ¿no?",
+      "translation": "A senhora é a Carmen Ruiz, não é?",
+      "register": "polite"
+    },
+    {
+      "id": "s8",
+      "target": "Es Javier.",
+      "translation": "É o Javier."
+    },
+    {
+      "id": "s9",
+      "target": "Él es Javier y ella es Lucía.",
+      "translation": "Ele é o Javier e ela é a Lucía."
+    },
+    {
+      "id": "s10",
+      "target": "Diez, nueve, ocho, siete, seis.",
+      "translation": "Dez, nove, oito, sete, seis."
+    },
+    {
+      "id": "s11",
+      "target": "Mi número es 600 100 202.",
+      "translation": "Meu número é 600 100 202.",
+      "audio": {
+        "ttsText": "Mi número es seis, cero, cero, uno, cero, cero, dos, cero, dos."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Trocando telefones",
+      "context": "Na cozinha do apartamento, Lucía e Júlia trocam os números de celular.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Júlia, ¿cuál es tu número de teléfono?",
+          "translation": "Júlia, qual é o seu número de telefone?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Es 600 100 201.",
+          "translation": "É 600 100 201.",
+          "audio": {
+            "ttsText": "Es seis, cero, cero, uno, cero, cero, dos, cero, uno."
+          },
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿600 100 201?",
+          "translation": "600 100 201?",
+          "audio": {
+            "ttsText": "¿Seis, cero, cero, uno, cero, cero, dos, cero, uno?"
+          },
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí. ¿Y tu número?",
+          "translation": "Isso. E o seu número?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Mi número es 600 100 202.",
+          "translation": "Meu número é 600 100 202.",
+          "audio": {
+            "ttsText": "Mi número es seis, cero, cero, uno, cero, cero, dos, cero, dos."
+          },
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-6",
+          "target": "Gracias, Lucía.",
+          "translation": "Obrigada, Lucía.",
+          "speaker": "julia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Apresentações no bar",
+      "context": "No bar da esquina, Júlia apresenta Lucía a Mateo. Depois, doña Carmen entra no bar.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "carmen",
+          "name": "Carmen",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Mateo, ella es Lucía.",
+          "translation": "Mateo, esta é a Lucía.",
+          "literal": "Mateo, ela é a Lucía.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "¡Hola, Lucía! Encantado.",
+          "translation": "Oi, Lucía! Prazer.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d2-3",
+          "target": "Mucho gusto, Mateo.",
+          "translation": "Muito prazer, Mateo.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-4",
+          "target": "Buenas tardes. Usted es Carmen Ruiz, ¿no?",
+          "translation": "Boa tarde. A senhora é a Carmen Ruiz, não é?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d2-5",
+          "target": "Sí, soy Carmen. ¿Y usted?",
+          "translation": "Sim, sou a Carmen. E você?",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d2-6",
+          "target": "Me llamo Mateo. Encantado.",
+          "translation": "Eu me chamo Mateo. Prazer.",
+          "speaker": "mateo"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o número 7?",
+      "question": "7",
+      "options": [
+        "siete",
+        "seis",
+        "diez"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Siete = 7, com ditongo ie.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz 9?",
+      "question": "9",
+      "options": [
+        "nueve",
+        "nove",
+        "diez"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Nueve = 9, com ditongo ue.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz 0?",
+      "question": "0",
+      "options": [
+        "cero",
+        "zero",
+        "uno"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Cero, com c: na Espanha soa /θ/; na América, /s/.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete a sequência.",
+      "text": "Cinco, seis, [[a]], ocho.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "siete"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva o número de telefone, só com algarismos.",
+      "sentenceId": "s4",
+      "mode": "dictation",
+      "accept": [
+        "600 100 201",
+        "600100201"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s6",
+      "mode": "choose_text",
+      "options": [
+        "Ella es Lucía.",
+        "Él es Mateo.",
+        "Usted es Lucía."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Ele é o Mateo.\"",
+      "question": "Ele é o Mateo.",
+      "options": [
+        "Él es Mateo.",
+        "Ele es Mateo.",
+        "El es Mateo."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Ele = él, com acento. Sem acento, el é o artigo \"o\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o pronome: \"Ela é a Lucía.\"",
+      "text": "[[a]] es Lucía.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Ella"
+          ]
+        }
+      ],
+      "explanation": "Ela = ella, com ll.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o pronome: \"Ele é o Javier.\"",
+      "text": "[[a]] es Javier.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Él"
+          ]
+        }
+      ],
+      "explanation": "Ele = él, com acento.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Qual é a sílaba forte de teléfono?",
+      "question": "teléfono",
+      "options": [
+        "te-LÉ-fo-no",
+        "te-le-FO-no",
+        "TE-le-fo-no"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "O acento gráfico mostra: te-LÉ-fo-no. Em português, a sílaba forte é outra (tele-FO-ne).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta.",
+      "sentenceId": "s3",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s10",
+      "mode": "choose_text",
+      "options": [
+        "Diez, nueve, ocho, siete, seis.",
+        "Diez, nueve, ocho, cinco, seis.",
+        "Dos, nueve, ocho, siete, seis."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s9",
+      "mode": "choose_translation",
+      "options": [
+        "Ele é o Javier e ela é a Lucía.",
+        "Ela é a Lucía e ele é o Mateo.",
+        "Eu sou o Javier e você é a Lucía."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "d1-1",
+        "d1-4",
+        "d2-1",
+        "d2-2",
+        "d2-4",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

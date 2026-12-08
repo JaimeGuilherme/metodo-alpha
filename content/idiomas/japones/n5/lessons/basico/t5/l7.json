@@ -1,0 +1,819 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l7",
+  "topicId": "basico-t5",
+  "title": "Ir fazer algo: radical + に 行きます, 〜に 会います e 〜に のります",
+  "summary": "Dizer o objetivo de ir a um lugar (本を 買いに 行きます), os verbos com に fixo (会います, のります) e as lojas com 〜や. Kanji: 買 e 魚.",
+  "objectives": [
+    "Dizer para que você vai a um lugar: radical + に 行きます",
+    "Usar 〜に 会います e 〜に のります / 〜を おります",
+    "Nomear lojas com 〜や (本や, 魚や)",
+    "Ler e escrever 買 e 魚"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "買",
+      "魚"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-kau",
+      "char": "買",
+      "script": "kanji",
+      "meaning": "comprar",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "バイ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "か.う"
+          ]
+        }
+      ],
+      "strokeCount": 12,
+      "examples": [
+        {
+          "word": "{買|か}います",
+          "meaning": "comprar",
+          "vocabId": "v-kaimasu"
+        },
+        {
+          "word": "{買|か}いもの",
+          "meaning": "compras",
+          "vocabId": "v-kaimono"
+        }
+      ],
+      "mnemonic": "Uma rede (罒) sobre conchas (貝), o dinheiro antigo: comprar."
+    },
+    {
+      "id": "k-sakana",
+      "char": "魚",
+      "script": "kanji",
+      "meaning": "peixe",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ギョ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "さかな",
+            "うお"
+          ]
+        }
+      ],
+      "strokeCount": 11,
+      "examples": [
+        {
+          "word": "{魚|さかな}",
+          "meaning": "peixe"
+        },
+        {
+          "word": "{魚|さかな}や",
+          "meaning": "peixaria",
+          "vocabId": "v-sakanaya"
+        },
+        {
+          "word": "{金魚|きんぎょ}",
+          "meaning": "peixinho dourado"
+        }
+      ],
+      "mnemonic": "Um peixe: cabeça, corpo com escamas (田) e a cauda (灬)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-kaimasu",
+      "term": "{買|か}います",
+      "meaning": "comprar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "kaimasu",
+      "exampleSentenceIds": [
+        "s-kau"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 買う."
+    },
+    {
+      "id": "v-aimasu",
+      "term": "{会|あ}います",
+      "meaning": "encontrar-se (com alguém)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "aimasu",
+      "exampleSentenceIds": [
+        "s-au"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 会う. A pessoa leva に: 友だちに 会います."
+    },
+    {
+      "id": "v-norimasu",
+      "term": "のります",
+      "meaning": "embarcar; pegar (condução)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "norimasu",
+      "exampleSentenceIds": [
+        "s-noru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): のる. O veículo leva に: 電車に のります."
+    },
+    {
+      "id": "v-orimasu",
+      "term": "おります",
+      "meaning": "descer (da condução)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "orimasu",
+      "exampleSentenceIds": [
+        "s-oriru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): おりる. O veículo leva を: 電車を おります."
+    },
+    {
+      "id": "v-kaimono",
+      "term": "{買|か}いもの",
+      "meaning": "compras",
+      "pos": "substantivo",
+      "transliteration": "kaimono",
+      "exampleSentenceIds": [
+        "s-kaimono"
+      ],
+      "note": "{買|か}いものを します = fazer compras."
+    },
+    {
+      "id": "v-oyogimasu",
+      "term": "およぎます",
+      "meaning": "nadar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "oyogimasu",
+      "exampleSentenceIds": [
+        "s-oyogu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): およぐ."
+    },
+    {
+      "id": "v-asobimasu",
+      "term": "あそびます",
+      "meaning": "brincar; divertir-se",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "asobimasu",
+      "exampleSentenceIds": [
+        "s-asobu"
+      ],
+      "note": "Forma de dicionário (Tópico 7): あそぶ."
+    },
+    {
+      "id": "v-torimasu",
+      "term": "とります",
+      "meaning": "tirar (foto)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "torimasu",
+      "exampleSentenceIds": [
+        "s-toru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): とる. しゃしんを とります."
+    },
+    {
+      "id": "v-yaoya",
+      "term": "やおや",
+      "meaning": "quitanda",
+      "pos": "substantivo",
+      "transliteration": "yaoya",
+      "exampleSentenceIds": [
+        "s-yaoya"
+      ]
+    },
+    {
+      "id": "v-sakanaya",
+      "term": "{魚|さかな}や",
+      "meaning": "peixaria",
+      "pos": "substantivo",
+      "transliteration": "sakanaya",
+      "exampleSentenceIds": [
+        "s-sakanaya"
+      ]
+    },
+    {
+      "id": "v-panya",
+      "term": "パンや",
+      "meaning": "padaria",
+      "pos": "substantivo",
+      "transliteration": "pan'ya",
+      "exampleSentenceIds": [
+        "s-panya"
+      ]
+    },
+    {
+      "id": "v-honya",
+      "term": "{本|ほん}や",
+      "meaning": "livraria",
+      "pos": "substantivo",
+      "transliteration": "hon'ya",
+      "exampleSentenceIds": [
+        "s-honya"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-ni-iku",
+      "title": "Ir fazer algo: radical + に 行きます",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer **para que** você vai a um lugar, use o **radical** do verbo (a forma -ます sem ます) + **に** + 行きます / 来ます / かえります."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo",
+            "Radical",
+            "Frase"
+          ],
+          "rows": [
+            [
+              "{買|か}います",
+              "{買|か}い",
+              "{本|ほん}を {買|か}いに {行|い}きます。"
+            ],
+            [
+              "およぎます",
+              "およぎ",
+              "およぎに {行|い}きます。"
+            ],
+            [
+              "あそびます",
+              "あそび",
+              "あそびに {行|い}きます。"
+            ],
+            [
+              "べんきょうします",
+              "べんきょう(し)",
+              "べんきょうに / べんきょうしに {来|き}ました。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Com substantivos de ação, basta substantivo + に: {買|か}いものに {行|い}きます, しょくじに {行|い}きます."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-honya"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kuru-mokuteki"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-mokuteki",
+          "title": "Para que você vai?",
+          "dimensions": [
+            {
+              "key": "fim",
+              "label": "Objetivo",
+              "values": [
+                {
+                  "key": "kau",
+                  "label": "Comprar"
+                },
+                {
+                  "key": "oyogu",
+                  "label": "Nadar"
+                },
+                {
+                  "key": "asobu",
+                  "label": "Brincar"
+                },
+                {
+                  "key": "toru",
+                  "label": "Tirar fotos"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "fim": "kau"
+              },
+              "sentenceId": "s-honya"
+            },
+            {
+              "coords": {
+                "fim": "oyogu"
+              },
+              "sentenceId": "s-oyogu"
+            },
+            {
+              "coords": {
+                "fim": "asobu"
+              },
+              "sentenceId": "s-asobu"
+            },
+            {
+              "coords": {
+                "fim": "toru"
+              },
+              "sentenceId": "s-toru"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-ni-fixo",
+      "title": "Partículas fixas: 〜に 会います, 〜に のります, 〜を おります",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo",
+            "Partícula",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "{会|あ}います",
+              "に (a pessoa)",
+              "{友|とも}だちに {会|あ}います。"
+            ],
+            [
+              "のります",
+              "に (o veículo)",
+              "{電車|でんしゃ}に のります。"
+            ],
+            [
+              "おります",
+              "を (o veículo)",
+              "{電車|でんしゃ}を おります。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Em português \"encontrar **o** amigo\" não tem preposição, mas em japonês é sempre **に**: 友だちに 会います."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-au"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-noru"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-oriru"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-ya-lojas",
+      "title": "〜や: as lojas",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Produto + や** = a loja que vende aquilo: {本|ほん}や (livraria), パンや (padaria), {魚|さかな}や (peixaria), やおや (quitanda)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Quando falamos do dono, é comum acrescentar さん: パンやさん."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sakanaya"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-panya"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-kau",
+      "target": "スーパーで {魚|さかな}を {買|か}います。",
+      "translation": "Compro peixe no supermercado.",
+      "transliteration": "Sūpā de sakana o kaimasu."
+    },
+    {
+      "id": "s-au",
+      "target": "{駅|えき}で {友|とも}だちに {会|あ}います。",
+      "translation": "Encontro um amigo na estação.",
+      "transliteration": "Eki de tomodachi ni aimasu."
+    },
+    {
+      "id": "s-noru",
+      "target": "{駅|えき}で {電車|でんしゃ}に のります。",
+      "translation": "Pego o trem na estação.",
+      "transliteration": "Eki de densha ni norimasu."
+    },
+    {
+      "id": "s-oriru",
+      "target": "つぎの {駅|えき}で {電車|でんしゃ}を おります。",
+      "translation": "Desço do trem na próxima estação.",
+      "transliteration": "Tsugi no eki de densha o orimasu."
+    },
+    {
+      "id": "s-kaimono",
+      "target": "デパートへ {買|か}いものに {行|い}きます。",
+      "translation": "Vou fazer compras na loja de departamentos.",
+      "transliteration": "Depāto e kaimono ni ikimasu."
+    },
+    {
+      "id": "s-honya",
+      "target": "{本|ほん}やへ {本|ほん}を {買|か}いに {行|い}きます。",
+      "translation": "Vou à livraria comprar um livro.",
+      "transliteration": "Hon'ya e hon o kai ni ikimasu."
+    },
+    {
+      "id": "s-oyogu",
+      "target": "プールへ およぎに {行|い}きます。",
+      "translation": "Vou à piscina nadar.",
+      "transliteration": "Pūru e oyogi ni ikimasu."
+    },
+    {
+      "id": "s-asobu",
+      "target": "{子|こ}どもは こうえんへ あそびに {行|い}きます。",
+      "translation": "As crianças vão ao parque brincar.",
+      "transliteration": "Kodomo wa kōen e asobi ni ikimasu."
+    },
+    {
+      "id": "s-toru",
+      "target": "{山|やま}へ しゃしんを とりに {行|い}きます。",
+      "translation": "Vou à montanha tirar fotos.",
+      "transliteration": "Yama e shashin o tori ni ikimasu."
+    },
+    {
+      "id": "s-kuru-mokuteki",
+      "target": "{日本|にほん}へ {日本語|にほんご}を べんきょうしに {来|き}ました。",
+      "translation": "Vim ao Japão para estudar japonês.",
+      "transliteration": "Nihon e nihongo o benkyō shi ni kimashita."
+    },
+    {
+      "id": "s-yaoya",
+      "target": "やおやで トマトを {買|か}います。",
+      "translation": "Compro tomate na quitanda.",
+      "transliteration": "Yaoya de tomato o kaimasu."
+    },
+    {
+      "id": "s-sakanaya",
+      "target": "{魚|さかな}やは {駅|えき}の {前|まえ}です。",
+      "translation": "A peixaria fica em frente à estação.",
+      "transliteration": "Sakanaya wa eki no mae desu."
+    },
+    {
+      "id": "s-panya",
+      "target": "パンやで パンを {買|か}いました。",
+      "translation": "Comprei pão na padaria.",
+      "transliteration": "Pan'ya de pan o kaimashita."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-compras",
+      "title": "Compras de sábado",
+      "estimatedMinutes": 4,
+      "context": "No sábado de manhã, a Ana sai para comprar um dicionário e encontra a Sra. Yamada na porta.",
+      "speakers": [
+        {
+          "id": "okusan",
+          "name": "Sra. Yamada",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "kp-1",
+          "speaker": "okusan",
+          "target": "アナさん、どこへ {行|い}きますか。",
+          "translation": "Ana, aonde você vai?",
+          "transliteration": "Ana-san, doko e ikimasu ka."
+        },
+        {
+          "id": "kp-2",
+          "speaker": "ana",
+          "target": "{駅|えき}の {前|まえ}の {本|ほん}やへ じしょを {買|か}いに {行|い}きます。",
+          "translation": "Vou à livraria em frente à estação comprar um dicionário.",
+          "transliteration": "Eki no mae no hon'ya e jisho o kai ni ikimasu.",
+          "note": "駅の 前の 本や = a livraria em frente à estação (の encadeado)."
+        },
+        {
+          "id": "kp-3",
+          "speaker": "okusan",
+          "target": "わたしも {買|か}いものに {行|い}きます。いっしょに {行|い}きませんか。",
+          "translation": "Eu também vou fazer compras. Vamos juntas?",
+          "transliteration": "Watashi mo kaimono ni ikimasu. Issho ni ikimasen ka."
+        },
+        {
+          "id": "kp-4",
+          "speaker": "ana",
+          "target": "ええ、{行|い}きましょう。{何|なに}を {買|か}いますか。",
+          "translation": "Sim, vamos. O que a senhora vai comprar?",
+          "transliteration": "Ē, ikimashō. Nani o kaimasu ka."
+        },
+        {
+          "id": "kp-5",
+          "speaker": "okusan",
+          "target": "{魚|さかな}やで {魚|さかな}を {買|か}います。それから、やおやで やさいも {買|か}います。",
+          "translation": "Vou comprar peixe na peixaria. E verduras na quitanda.",
+          "transliteration": "Sakanaya de sakana o kaimasu. Sorekara, yaoya de yasai mo kaimasu."
+        },
+        {
+          "id": "kp-6",
+          "speaker": "ana",
+          "target": "{何|なん}で {行|い}きますか。",
+          "translation": "Vamos de quê?",
+          "transliteration": "Nan de ikimasu ka."
+        },
+        {
+          "id": "kp-7",
+          "speaker": "okusan",
+          "target": "バスに のります。{駅|えき}で おりましょう。",
+          "translation": "Vamos pegar o ônibus. Descemos na estação.",
+          "transliteration": "Basu ni norimasu. Eki de orimashō."
+        },
+        {
+          "id": "kp-8",
+          "speaker": "ana",
+          "target": "はい。あ、{本|ほん}やで {山川|やまかわ}さんに {会|あ}いますよ。アルバイトです。",
+          "translation": "Certo. Ah, na livraria vamos encontrar o Yamakawa. Ele trabalha meio período lá.",
+          "transliteration": "Hai. A, hon'ya de Yamakawa-san ni aimasu yo. Arubaito desu.",
+          "note": "アルバイト = trabalho de meio período (do alemão *Arbeit*)."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Vou à livraria comprar um livro.\"",
+      "type": "fill_blank",
+      "text": "{本|ほん}やへ {本|ほん}を {買|か}い[[1]] {行|い}きます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "に"
+          ]
+        }
+      ],
+      "wordBank": [
+        "に",
+        "を",
+        "で"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual frase diz \"Vou à piscina nadar\"?",
+      "explanation": "Use o **radical** (およぎ) + に.",
+      "type": "multiple_choice",
+      "question": "Vou à piscina nadar.",
+      "options": [
+        "プールへ およぎに {行|い}きます。",
+        "プールへ およぎますに {行|い}きます。",
+        "プールで およぎに {行|い}きます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Encontro um amigo na estação.\"",
+      "type": "fill_blank",
+      "text": "{駅|えき}で {友|とも}だち[[1]] {会|あ}います。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "に"
+          ]
+        }
+      ],
+      "wordBank": [
+        "に",
+        "を",
+        "と"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Desço do trem.\"",
+      "type": "fill_blank",
+      "text": "{電車|でんしゃ}[[1]] おります。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "を"
+          ]
+        }
+      ],
+      "wordBank": [
+        "を",
+        "に",
+        "で"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Onde se compra pão?",
+      "type": "multiple_choice",
+      "question": "パンを {買|か}います。どこで？",
+      "options": [
+        "パンや",
+        "やおや",
+        "{本|ほん}や"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "買います",
+      "options": [
+        "かいます",
+        "ばいます",
+        "あいます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "さかな (peixe)",
+      "options": [
+        "魚",
+        "買",
+        "金"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "のります",
+      "options": [
+        "embarcar; pegar (condução)",
+        "descer",
+        "nadar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "kp-2",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}を {買|か}いに {行|い}きますか。",
+      "options": [
+        "じしょ",
+        "{魚|さかな}",
+        "やさい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Sra. Yamada e responda.",
+      "type": "listening",
+      "sentenceId": "kp-7",
+      "mode": "choose_text",
+      "question": "{何|なに}に のりますか。",
+      "options": [
+        "バス",
+        "{電車|でんしゃ}",
+        "タクシー"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kuru-mokuteki",
+      "mode": "choose_translation",
+      "options": [
+        "Vim ao Japão para estudar japonês.",
+        "Estudei japonês no Japão.",
+        "Vou ao Japão estudar japonês."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Vou à montanha tirar fotos.\"",
+      "type": "ordering",
+      "tokens": [
+        "{山|やま}",
+        "へ",
+        "しゃしんを",
+        "とりに",
+        "{行|い}きます"
+      ],
+      "distractors": [
+        "とります"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{土|ど}よう{日|び}、{子|こ}どもと こうえんへ あそびに {行|い}きました。それから、パンやで パンを {買|か}いました。",
+      "question": "パンやで {何|なに}を しましたか。",
+      "options": [
+        "パンを {買|か}いました。",
+        "あそびました。",
+        "しゃしんを とりました。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

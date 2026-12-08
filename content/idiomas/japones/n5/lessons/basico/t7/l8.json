@@ -1,0 +1,670 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l8",
+  "topicId": "basico-t7",
+  "title": "Integração: na estação e no hospital",
+  "summary": "Todos os usos da forma て juntos em duas situações reais: pedir informações sobre baldeação na estação e explicar um machucado no hospital.",
+  "objectives": [
+    "Entender instruções de baldeação (〜て、〜で のりかえて ください)",
+    "Explicar um problema de saúde e entender as orientações",
+    "Revisar os usos da forma て: ください, います, もいい, はいけない, から e sequência"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 45,
+  "vocabulary": [
+    {
+      "id": "v-norikaemasu",
+      "term": "のりかえます",
+      "meaning": "fazer baldeação; trocar de trem",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "norikaemasu",
+      "exampleSentenceIds": [
+        "s-norikae"
+      ],
+      "note": "Forma de dicionário: のりかえる."
+    },
+    {
+      "id": "v-kaisatsu",
+      "term": "かいさつ",
+      "meaning": "catraca (da estação)",
+      "pos": "substantivo",
+      "transliteration": "kaisatsu",
+      "exampleSentenceIds": [
+        "s-kaisatsu"
+      ]
+    },
+    {
+      "id": "v-sen",
+      "term": "〜せん",
+      "meaning": "linha… (de trem)",
+      "pos": "sufixo",
+      "transliteration": "-sen",
+      "exampleSentenceIds": [
+        "s-norikae"
+      ],
+      "note": "やまのてせん = linha Yamanote. Em kanji: 線 (fora do N5)."
+    },
+    {
+      "id": "v-hoomu",
+      "term": "ホーム",
+      "meaning": "plataforma",
+      "pos": "substantivo",
+      "transliteration": "hōmu",
+      "exampleSentenceIds": [
+        "s-hoomu"
+      ]
+    },
+    {
+      "id": "v-okuremasu",
+      "term": "おくれます",
+      "meaning": "atrasar-se",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "okuremasu",
+      "exampleSentenceIds": [
+        "s-okureru"
+      ],
+      "note": "Forma de dicionário: おくれる. O compromisso leva に: じゅぎょうに おくれます."
+    },
+    {
+      "id": "v-anaunsu",
+      "term": "アナウンス",
+      "meaning": "aviso pelo alto-falante",
+      "pos": "substantivo",
+      "transliteration": "anaunsu",
+      "exampleSentenceIds": [
+        "s-anaunsu"
+      ]
+    },
+    {
+      "id": "v-byouki",
+      "term": "びょうき",
+      "meaning": "doença",
+      "pos": "substantivo",
+      "transliteration": "byōki",
+      "exampleSentenceIds": [
+        "s-byouki"
+      ]
+    },
+    {
+      "id": "v-kazewohiku",
+      "term": "かぜを ひきます",
+      "meaning": "pegar um resfriado",
+      "pos": "expressão (verbo)",
+      "transliteration": "kaze o hikimasu",
+      "exampleSentenceIds": [
+        "s-kaze"
+      ],
+      "note": "Pegou = かぜを ひきました."
+    },
+    {
+      "id": "v-kega",
+      "term": "けが",
+      "meaning": "machucado; ferimento",
+      "pos": "substantivo",
+      "transliteration": "kega",
+      "exampleSentenceIds": [
+        "s-kega"
+      ],
+      "note": "けがを します = machucar-se."
+    },
+    {
+      "id": "v-daijoubu",
+      "term": "だいじょうぶ",
+      "meaning": "tudo bem; sem problema",
+      "pos": "adjetivo な",
+      "transliteration": "daijōbu",
+      "exampleSentenceIds": [
+        "s-daijoubu"
+      ]
+    },
+    {
+      "id": "v-odaijini",
+      "term": "おだいじに",
+      "meaning": "melhoras; cuide-se",
+      "pos": "expressão",
+      "transliteration": "odaiji ni",
+      "exampleSentenceIds": [
+        "s-odaijini"
+      ]
+    },
+    {
+      "id": "v-chuui",
+      "term": "ちゅうい",
+      "meaning": "cuidado; atenção",
+      "pos": "substantivo",
+      "transliteration": "chūi",
+      "exampleSentenceIds": [
+        "s-chuui"
+      ],
+      "note": "ちゅういして ください = tome cuidado."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-te-matome",
+      "title": "Os usos da forma て (resumo do Tópico 7)",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Função",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "〜てください",
+              "pedir uma ação",
+              "まってください。"
+            ],
+            [
+              "〜ています",
+              "ação em andamento / estado",
+              "{電車|でんしゃ}が おくれています。"
+            ],
+            [
+              "〜ても いいですか",
+              "pedir permissão",
+              "ここに すわっても いいですか。"
+            ],
+            [
+              "〜ては いけません",
+              "proibição",
+              "ここで たばこを すっては いけません。"
+            ],
+            [
+              "〜てから",
+              "depois de fazer…",
+              "かいさつを {出|で}てから、{右|みぎ}へ {行|い}ってください。"
+            ],
+            [
+              "〜て、〜て、〜",
+              "ações em sequência",
+              "{出|で}て、{右|みぎ}へ {行|い}って、まがってください。"
+            ],
+            [
+              "〜くて / 〜で",
+              "ligar descrições",
+              "{安|やす}くて おいしい · しずかで きれい"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Releia as situações desta lição procurando cada uso: elas foram escritas para que todos apareçam."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-de-genin",
+      "title": "で: causa ou contexto (サッカーで けがを しました)",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Substantivo + で** também indica o **contexto** ou a **causa**: サッカーで けがを しました (machuquei-me no futebol), びょうきで 休みます (falto por doença)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kega"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-byouki"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-norikae",
+      "target": "とうきょう{駅|えき}で やまのてせんに のりかえてください。",
+      "translation": "Faça baldeação para a linha Yamanote na estação de Tóquio.",
+      "transliteration": "Tōkyō-eki de Yamanote-sen ni norikaete kudasai."
+    },
+    {
+      "id": "s-kaisatsu",
+      "target": "かいさつを {出|で}て、{右|みぎ}へ {行|い}ってください。",
+      "translation": "Saia pela catraca e vá para a direita.",
+      "transliteration": "Kaisatsu o dete, migi e itte kudasai."
+    },
+    {
+      "id": "s-hoomu",
+      "target": "{三|さん}ばんせんの ホームで まってください。",
+      "translation": "Espere na plataforma 3, por favor.",
+      "transliteration": "Sanbansen no hōmu de matte kudasai."
+    },
+    {
+      "id": "s-okureru",
+      "target": "{電車|でんしゃ}が {十分|じゅっぷん} おくれています。",
+      "translation": "O trem está dez minutos atrasado.",
+      "transliteration": "Densha ga juppun okurete imasu."
+    },
+    {
+      "id": "s-anaunsu",
+      "target": "アナウンスを よく {聞|き}いてください。",
+      "translation": "Preste atenção aos avisos, por favor.",
+      "transliteration": "Anaunsu o yoku kiite kudasai."
+    },
+    {
+      "id": "s-byouki",
+      "target": "{母|はは}は びょうきで、びょういんに います。",
+      "translation": "Minha mãe está doente e está no hospital.",
+      "transliteration": "Haha wa byōki de, byōin ni imasu."
+    },
+    {
+      "id": "s-kaze",
+      "target": "かぜを ひきました。",
+      "translation": "Peguei um resfriado.",
+      "transliteration": "Kaze o hikimashita."
+    },
+    {
+      "id": "s-kega",
+      "target": "サッカーで {足|あし}に けがを しました。",
+      "translation": "Machuquei o pé jogando futebol.",
+      "transliteration": "Sakkā de ashi ni kega o shimashita."
+    },
+    {
+      "id": "s-daijoubu",
+      "target": "だいじょうぶですか。",
+      "translation": "Você está bem?",
+      "transliteration": "Daijōbu desu ka."
+    },
+    {
+      "id": "s-odaijini",
+      "target": "おだいじに。",
+      "translation": "Melhoras.",
+      "transliteration": "Odaiji ni."
+    },
+    {
+      "id": "s-chuui",
+      "target": "ホームでは ちゅういして ください。",
+      "translation": "Tome cuidado na plataforma.",
+      "transliteration": "Hōmu de wa chūi shite kudasai."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-norikae",
+      "title": "Como chego a Shinjuku?",
+      "estimatedMinutes": 4,
+      "context": "A Ana precisa ir a Shinjuku e pede ajuda a um funcionário da estação.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "ekiin",
+          "name": "Funcionário da estação",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "nr-1",
+          "speaker": "ana",
+          "target": "すみません、しんじゅくまで どうやって {行|い}きますか。",
+          "translation": "Com licença, como faço para ir a Shinjuku?",
+          "transliteration": "Sumimasen, Shinjuku made dō yatte ikimasu ka.",
+          "note": "どうやって = como, de que jeito."
+        },
+        {
+          "id": "nr-2",
+          "speaker": "ekiin",
+          "target": "まず、{二|に}ばんせんの {電車|でんしゃ}に のって、とうきょう{駅|えき}で おりてください。",
+          "translation": "Primeiro, pegue o trem da plataforma 2 e desça na estação de Tóquio.",
+          "transliteration": "Mazu, nibansen no densha ni notte, Tōkyō-eki de orite kudasai."
+        },
+        {
+          "id": "nr-3",
+          "speaker": "ekiin",
+          "target": "それから、やまのてせんに のりかえてください。",
+          "translation": "Depois, faça baldeação para a linha Yamanote.",
+          "transliteration": "Sorekara, Yamanote-sen ni norikaete kudasai."
+        },
+        {
+          "id": "nr-4",
+          "speaker": "ana",
+          "target": "とうきょう{駅|えき}で のりかえて…。{何分|なんぷん}ぐらい かかりますか。",
+          "translation": "Baldeação em Tóquio… Quanto tempo leva, mais ou menos?",
+          "transliteration": "Tōkyō-eki de norikaete… Nanpun gurai kakarimasu ka.",
+          "note": "かかります = levar (tempo, dinheiro)."
+        },
+        {
+          "id": "nr-5",
+          "speaker": "ekiin",
+          "target": "{四十分|よんじゅっぷん}ぐらいです。でも、{今日|きょう}は {電車|でんしゃ}が {十分|じゅっぷん} おくれています。",
+          "translation": "Uns quarenta minutos. Mas hoje os trens estão dez minutos atrasados.",
+          "transliteration": "Yonjuppun gurai desu. Demo, kyō wa densha ga juppun okurete imasu."
+        },
+        {
+          "id": "nr-6",
+          "speaker": "ana",
+          "target": "そうですか。きっぷを {買|か}ってから、ホームへ {行|い}きます。ありがとうございました。",
+          "translation": "Entendo. Vou comprar o bilhete e depois ir à plataforma. Muito obrigada.",
+          "transliteration": "Sō desu ka. Kippu o katte kara, hōmu e ikimasu. Arigatō gozaimashita."
+        }
+      ]
+    },
+    {
+      "id": "sit-kega",
+      "title": "Machucado no futebol",
+      "estimatedMinutes": 4,
+      "context": "O Pedro se machucou jogando futebol e vai ao Hospital Sakura.",
+      "speakers": [
+        {
+          "id": "suzuki",
+          "name": "Dr. Suzuki",
+          "voice": "male"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "kg-1",
+          "speaker": "suzuki",
+          "target": "ペドロさん、どうしましたか。",
+          "translation": "Pedro, o que houve?",
+          "transliteration": "Pedoro-san, dō shimashita ka."
+        },
+        {
+          "id": "kg-2",
+          "speaker": "pedro",
+          "target": "きのう サッカーで {足|あし}に けがを しました。",
+          "translation": "Ontem me machuquei no pé jogando futebol.",
+          "transliteration": "Kinō sakkā de ashi ni kega o shimashita."
+        },
+        {
+          "id": "kg-3",
+          "speaker": "suzuki",
+          "target": "ちょっと {見|み}せてください。…いたいですか。",
+          "translation": "Deixe-me ver… Dói?",
+          "transliteration": "Chotto misete kudasai… Itai desu ka."
+        },
+        {
+          "id": "kg-4",
+          "speaker": "pedro",
+          "target": "はい、すこし いたいです。あるいても だいじょうぶですか。",
+          "translation": "Sim, um pouco. Posso andar?",
+          "transliteration": "Hai, sukoshi itai desu. Aruitemo daijōbu desu ka.",
+          "note": "〜ても だいじょうぶですか = \"tudo bem se eu…?\" (variação de 〜ても いいですか)."
+        },
+        {
+          "id": "kg-5",
+          "speaker": "suzuki",
+          "target": "ええ、あるいても いいです。でも、{一週間|いっしゅうかん} サッカーを しては いけません。",
+          "translation": "Sim, pode andar. Mas não pode jogar futebol por uma semana.",
+          "transliteration": "Ē, aruitemo ii desu. Demo, isshūkan sakkā o shite wa ikemasen."
+        },
+        {
+          "id": "kg-6",
+          "speaker": "suzuki",
+          "target": "この くすりを {飲|の}んで、ゆっくり {休|やす}んでください。",
+          "translation": "Tome este remédio e descanse bem.",
+          "transliteration": "Kono kusuri o nonde, yukkuri yasunde kudasai."
+        },
+        {
+          "id": "kg-7",
+          "speaker": "pedro",
+          "target": "{分|わ}かりました。",
+          "translation": "Entendi.",
+          "transliteration": "Wakarimashita."
+        },
+        {
+          "id": "kg-8",
+          "speaker": "suzuki",
+          "target": "おだいじに。",
+          "translation": "Melhoras.",
+          "transliteration": "Odaiji ni."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Espere na plataforma 3, por favor.\"",
+      "type": "fill_blank",
+      "text": "{三|さん}ばんせんの ホームで [[1]]ください。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "まって"
+          ]
+        }
+      ],
+      "wordBank": [
+        "まって",
+        "まちて",
+        "まんで"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"O trem está atrasado.\"",
+      "type": "fill_blank",
+      "text": "{電車|でんしゃ}が [[1]]います。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "おくれて"
+          ]
+        }
+      ],
+      "wordBank": [
+        "おくれて",
+        "おくれって",
+        "おくって"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "O médico diz: サッカーを しては いけません。 O que isso significa?",
+      "type": "multiple_choice",
+      "question": "サッカーを しては いけません。",
+      "options": [
+        "Não pode jogar futebol.",
+        "Pode jogar futebol.",
+        "Jogue futebol, por favor."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual frase significa \"Compre o bilhete e depois vá à plataforma\"?",
+      "type": "multiple_choice",
+      "question": "Compre o bilhete e depois vá à plataforma.",
+      "options": [
+        "きっぷを {買|か}ってから、ホームへ {行|い}ってください。",
+        "ホームへ {行|い}ってから、きっぷを {買|か}ってください。",
+        "きっぷを {買|か}っても いいです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete: \"Machuquei o pé no futebol.\"",
+      "type": "fill_blank",
+      "text": "サッカー[[1]] {足|あし}に けがを しました。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "で"
+          ]
+        }
+      ],
+      "wordBank": [
+        "で",
+        "に",
+        "を"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "のりかえます",
+      "options": [
+        "fazer baldeação",
+        "descer do trem",
+        "atrasar-se"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "おだいじに",
+      "options": [
+        "melhoras",
+        "tudo bem",
+        "cuidado"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça o funcionário: para qual linha a Ana deve trocar?",
+      "type": "listening",
+      "sentenceId": "nr-3",
+      "mode": "choose_text",
+      "question": "{何|なに}に のりかえますか。",
+      "options": [
+        "やまのてせん",
+        "{二|に}ばんせん",
+        "しんじゅく"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça o funcionário e responda.",
+      "type": "listening",
+      "sentenceId": "nr-5",
+      "mode": "choose_text",
+      "question": "{電車|でんしゃ}は {何分|なんぷん} おくれていますか。",
+      "options": [
+        "{十分|じゅっぷん}",
+        "{四十分|よんじゅっぷん}",
+        "{二十分|にじゅっぷん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça o médico e responda.",
+      "type": "listening",
+      "sentenceId": "kg-5",
+      "mode": "choose_text",
+      "question": "ペドロさんは {何|なに}を しては いけませんか。",
+      "options": [
+        "サッカー",
+        "あるくこと",
+        "くすりを {飲|の}むこと"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Faça baldeação na estação de Tóquio.\"",
+      "type": "ordering",
+      "tokens": [
+        "とうきょう{駅|えき}で",
+        "のりかえて",
+        "ください"
+      ],
+      "distractors": [
+        "のりかえます"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-kaze",
+      "mode": "dictation",
+      "accept": [
+        "かぜを ひきました。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "【おしらせ】\n{今日|きょう} {午前|ごぜん}{八時|はちじ}から {十時|じゅうじ}まで、やまのてせんは {二十分|にじゅっぷん}ぐらい おくれています。ほかの せんを つかってください。",
+      "question": "{午前|ごぜん}{九時|くじ}の やまのてせんは どうですか。",
+      "options": [
+        "{二十分|にじゅっぷん}ぐらい おくれています。",
+        "{十時|じゅうじ}まで ありません。",
+        "おくれていません。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

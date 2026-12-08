@@ -1,0 +1,721 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l9",
+  "topicId": "basico-t1",
+  "title": "Hiragana: o som P (ぱ〜ぽ) e as combinações (きゃ, しゅ, ちょ…)",
+  "summary": "O círculo ゜ (handakuten) e os pequenos ゃ ゅ ょ, que fecham a tabela do hiragana.",
+  "objectives": [
+    "Ler e escrever ぱぴぷぺぽ",
+    "Ler e escrever combinações com ゃ ゅ ょ pequenos",
+    "Diferenciar びょういん (hospital) × びよういん (salão de beleza)"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "characters": [
+    {
+      "id": "c-pa",
+      "char": "ぱ",
+      "script": "hiragana",
+      "romaji": "pa",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "いっぱい",
+          "meaning": "cheio; muito",
+          "vocabId": "v-ippai"
+        }
+      ]
+    },
+    {
+      "id": "c-pi",
+      "char": "ぴ",
+      "script": "hiragana",
+      "romaji": "pi",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "えんぴつ",
+          "meaning": "lápis",
+          "vocabId": "v-enpitsu"
+        }
+      ]
+    },
+    {
+      "id": "c-pu",
+      "char": "ぷ",
+      "script": "hiragana",
+      "romaji": "pu",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "きっぷ",
+          "meaning": "bilhete",
+          "vocabId": "v-kippu"
+        }
+      ]
+    },
+    {
+      "id": "c-pe",
+      "char": "ぺ",
+      "script": "hiragana",
+      "romaji": "pe",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ぺこぺこ",
+          "meaning": "morrendo de fome"
+        }
+      ]
+    },
+    {
+      "id": "c-po",
+      "char": "ぽ",
+      "script": "hiragana",
+      "romaji": "po",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "さんぽ",
+          "meaning": "passeio",
+          "vocabId": "v-sanpo"
+        }
+      ]
+    },
+    {
+      "id": "c-xya",
+      "char": "ゃ",
+      "script": "hiragana",
+      "romaji": "ya (pequeno)",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "しゃしん",
+          "meaning": "foto",
+          "vocabId": "v-shashin"
+        },
+        {
+          "word": "おちゃ",
+          "meaning": "chá",
+          "vocabId": "v-ocha"
+        }
+      ],
+      "mnemonic": "É や escrito **pequeno**."
+    },
+    {
+      "id": "c-xyu",
+      "char": "ゅ",
+      "script": "hiragana",
+      "romaji": "yu (pequeno)",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "しゅくだい",
+          "meaning": "lição de casa",
+          "vocabId": "v-shukudai"
+        }
+      ],
+      "mnemonic": "É ゆ escrito **pequeno**."
+    },
+    {
+      "id": "c-xyo",
+      "char": "ょ",
+      "script": "hiragana",
+      "romaji": "yo (pequeno)",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "じしょ",
+          "meaning": "dicionário",
+          "vocabId": "v-jisho"
+        },
+        {
+          "word": "りょこう",
+          "meaning": "viagem",
+          "vocabId": "v-ryokou"
+        }
+      ],
+      "mnemonic": "É よ escrito **pequeno**."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-enpitsu",
+      "term": "えんぴつ",
+      "meaning": "lápis",
+      "pos": "substantivo",
+      "transliteration": "enpitsu",
+      "exampleSentenceIds": [
+        "s-enpitsu"
+      ]
+    },
+    {
+      "id": "v-sanpo",
+      "term": "さんぽ",
+      "meaning": "passeio; caminhada",
+      "pos": "substantivo",
+      "transliteration": "sanpo",
+      "exampleSentenceIds": [
+        "s-sanpo"
+      ],
+      "note": "さんぽを する = passear."
+    },
+    {
+      "id": "v-ippai",
+      "term": "いっぱい",
+      "meaning": "cheio; muito",
+      "pos": "advérbio",
+      "transliteration": "ippai",
+      "exampleSentenceIds": [
+        "s-ippai"
+      ],
+      "note": "おなかが いっぱい = \"estou cheio (de comida)\"."
+    },
+    {
+      "id": "v-kippu",
+      "term": "きっぷ",
+      "meaning": "bilhete; passagem (de trem)",
+      "pos": "substantivo",
+      "transliteration": "kippu",
+      "exampleSentenceIds": [
+        "s-kippu"
+      ]
+    },
+    {
+      "id": "v-shashin",
+      "term": "しゃしん",
+      "meaning": "foto",
+      "pos": "substantivo",
+      "transliteration": "shashin",
+      "exampleSentenceIds": [
+        "s-shashin"
+      ]
+    },
+    {
+      "id": "v-ocha",
+      "term": "おちゃ",
+      "meaning": "chá (verde)",
+      "pos": "substantivo",
+      "transliteration": "ocha",
+      "exampleSentenceIds": [
+        "s-ocha"
+      ]
+    },
+    {
+      "id": "v-jisho",
+      "term": "じしょ",
+      "meaning": "dicionário",
+      "pos": "substantivo",
+      "transliteration": "jisho",
+      "exampleSentenceIds": [
+        "s-jisho"
+      ]
+    },
+    {
+      "id": "v-byouin",
+      "term": "びょういん",
+      "meaning": "hospital",
+      "pos": "substantivo",
+      "transliteration": "byōin",
+      "exampleSentenceIds": [
+        "s-byouin"
+      ],
+      "note": "Cuidado: びょういん (**byō**-in, hospital) × びよういん (**bi-yō**-in, salão de beleza)."
+    },
+    {
+      "id": "v-gyuunyuu",
+      "term": "ぎゅうにゅう",
+      "meaning": "leite",
+      "pos": "substantivo",
+      "transliteration": "gyūnyū",
+      "exampleSentenceIds": [
+        "s-gyuunyuu"
+      ]
+    },
+    {
+      "id": "v-shukudai",
+      "term": "しゅくだい",
+      "meaning": "lição de casa",
+      "pos": "substantivo",
+      "transliteration": "shukudai",
+      "exampleSentenceIds": [
+        "s-shukudai"
+      ]
+    },
+    {
+      "id": "v-ryokou",
+      "term": "りょこう",
+      "meaning": "viagem",
+      "pos": "substantivo",
+      "transliteration": "ryokō",
+      "exampleSentenceIds": [
+        "s-ryokou"
+      ]
+    },
+    {
+      "id": "v-benkyou",
+      "term": "べんきょう",
+      "meaning": "estudo",
+      "pos": "substantivo",
+      "transliteration": "benkyō",
+      "exampleSentenceIds": [
+        "s-benkyou"
+      ],
+      "note": "べんきょうを する = estudar."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-handakuten",
+      "title": "Handakuten ゜: o som P",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O **círculo ゜ (handakuten)** só aparece na fileira H e a transforma em **P**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "H → P",
+              "ぱ",
+              "ぴ",
+              "ぷ",
+              "ぺ",
+              "ぽ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "A fileira H tem três versões: **は (ha) → ば (ba) → ぱ (pa)**. Tracinhos = b; bolinha = p."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-sanpo"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-yoon",
+      "title": "Combinações com ゃ ゅ ょ pequenos",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Um sinal da **coluna i** (き, し, ち, に, ひ, み, り e os sonoros) + **ゃ, ゅ ou ょ pequeno** forma **uma única sílaba**, de 1 tempo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "+ ゃ (ya)",
+            "+ ゅ (yu)",
+            "+ ょ (yo)"
+          ],
+          "rows": [
+            [
+              "き",
+              "きゃ (kya)",
+              "きゅ (kyu)",
+              "きょ (kyo)"
+            ],
+            [
+              "し",
+              "しゃ (sha)",
+              "しゅ (shu)",
+              "しょ (sho)"
+            ],
+            [
+              "ち",
+              "ちゃ (cha)",
+              "ちゅ (chu)",
+              "ちょ (cho)"
+            ],
+            [
+              "に",
+              "にゃ (nya)",
+              "にゅ (nyu)",
+              "にょ (nyo)"
+            ],
+            [
+              "ひ",
+              "ひゃ (hya)",
+              "ひゅ (hyu)",
+              "ひょ (hyo)"
+            ],
+            [
+              "み",
+              "みゃ (mya)",
+              "みゅ (myu)",
+              "みょ (myo)"
+            ],
+            [
+              "り",
+              "りゃ (rya)",
+              "りゅ (ryu)",
+              "りょ (ryo)"
+            ],
+            [
+              "ぎ",
+              "ぎゃ (gya)",
+              "ぎゅ (gyu)",
+              "ぎょ (gyo)"
+            ],
+            [
+              "じ",
+              "じゃ (ja)",
+              "じゅ (ju)",
+              "じょ (jo)"
+            ],
+            [
+              "び",
+              "びゃ (bya)",
+              "びゅ (byu)",
+              "びょ (byo)"
+            ],
+            [
+              "ぴ",
+              "ぴゃ (pya)",
+              "ぴゅ (pyu)",
+              "ぴょ (pyo)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O **tamanho** muda tudo: びょういん (byō-in, hospital) × びよういん (bi-yō-in, salão de beleza)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Com う depois, a combinação fica longa: きゅう (kyū), りょう (ryō), ぎゅうにゅう (gyū-nyū)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-byouin"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-biyouin"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-enpitsu",
+      "target": "えんぴつ",
+      "translation": "lápis",
+      "transliteration": "enpitsu"
+    },
+    {
+      "id": "s-sanpo",
+      "target": "さんぽ",
+      "translation": "passeio; caminhada",
+      "transliteration": "sanpo"
+    },
+    {
+      "id": "s-ippai",
+      "target": "いっぱい",
+      "translation": "cheio; muito",
+      "transliteration": "ippai"
+    },
+    {
+      "id": "s-kippu",
+      "target": "きっぷ",
+      "translation": "bilhete; passagem (de trem)",
+      "transliteration": "kippu"
+    },
+    {
+      "id": "s-shashin",
+      "target": "しゃしん",
+      "translation": "foto",
+      "transliteration": "shashin"
+    },
+    {
+      "id": "s-ocha",
+      "target": "おちゃ",
+      "translation": "chá (verde)",
+      "transliteration": "ocha"
+    },
+    {
+      "id": "s-jisho",
+      "target": "じしょ",
+      "translation": "dicionário",
+      "transliteration": "jisho"
+    },
+    {
+      "id": "s-byouin",
+      "target": "びょういん",
+      "translation": "hospital",
+      "transliteration": "byōin"
+    },
+    {
+      "id": "s-gyuunyuu",
+      "target": "ぎゅうにゅう",
+      "translation": "leite",
+      "transliteration": "gyūnyū"
+    },
+    {
+      "id": "s-shukudai",
+      "target": "しゅくだい",
+      "translation": "lição de casa",
+      "transliteration": "shukudai"
+    },
+    {
+      "id": "s-ryokou",
+      "target": "りょこう",
+      "translation": "viagem",
+      "transliteration": "ryokō"
+    },
+    {
+      "id": "s-benkyou",
+      "target": "べんきょう",
+      "translation": "estudo",
+      "transliteration": "benkyō"
+    },
+    {
+      "id": "s-biyouin",
+      "target": "びよういん",
+      "translation": "salão de beleza",
+      "transliteration": "biyōin"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "Bolinha ゜ = **p**.",
+      "type": "multiple_choice",
+      "question": "ぽ",
+      "options": [
+        "po",
+        "ho",
+        "bo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"pi\"?",
+      "type": "multiple_choice",
+      "question": "pi",
+      "options": [
+        "ぴ",
+        "び",
+        "ひ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura desta combinação?",
+      "explanation": "し + ゃ pequeno = uma sílaba só: **sha**.",
+      "type": "multiple_choice",
+      "question": "しゃ",
+      "options": [
+        "sha",
+        "shiya",
+        "sa"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual opção representa \"kyo\" (uma sílaba)?",
+      "explanation": "Com よ grande seria \"ki-yo\", duas sílabas.",
+      "type": "multiple_choice",
+      "question": "kyo",
+      "options": [
+        "きょ",
+        "きよ",
+        "こ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura desta combinação?",
+      "type": "multiple_choice",
+      "question": "じゅ",
+      "options": [
+        "ju",
+        "jiyu",
+        "zu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "explanation": "**byō**-in, com ょ pequeno: hospital.",
+      "type": "listening",
+      "sentenceId": "s-byouin",
+      "mode": "choose_text",
+      "options": [
+        "びよういん",
+        "びょういん",
+        "びょうい"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-ryokou",
+      "mode": "choose_text",
+      "options": [
+        "りよこう",
+        "りょうこう",
+        "りょこう"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-gyuunyuu",
+      "mode": "choose_translation",
+      "options": [
+        "leite",
+        "chá",
+        "lição de casa"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-shashin",
+      "mode": "dictation",
+      "accept": [
+        "しゃしん"
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "explanation": "Lembre do っ pequeno: **kip-pu**.",
+      "type": "listening",
+      "sentenceId": "s-kippu",
+      "mode": "dictation",
+      "accept": [
+        "きっぷ"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "じしょ",
+      "options": [
+        "dicionário",
+        "lápis",
+        "foto"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"benkyō\" (estudo).",
+      "type": "ordering",
+      "tokens": [
+        "べ",
+        "ん",
+        "きょ",
+        "う"
+      ],
+      "distractors": [
+        "き",
+        "よ"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Complete \"ocha\" (chá).",
+      "type": "fill_blank",
+      "text": "お[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ちゃ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ちゃ",
+        "ちや",
+        "しゃ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

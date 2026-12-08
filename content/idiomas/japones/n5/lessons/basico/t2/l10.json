@@ -1,0 +1,732 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l10",
+  "topicId": "basico-t2",
+  "title": "Integração: seu nome, o Brasil e o cardápio",
+  "summary": "Como escrever nomes brasileiros em katakana, países, as palavras que o japonês herdou do português e dois diálogos.",
+  "objectives": [
+    "Escrever o próprio nome em katakana pela pronúncia",
+    "Ler nomes de países e de pratos",
+    "Acompanhar um check-in de hotel e um pedido num café"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 45,
+  "vocabulary": [
+    {
+      "id": "v-burajiru",
+      "term": "ブラジル",
+      "meaning": "Brasil",
+      "pos": "substantivo (país)",
+      "transliteration": "burajiru",
+      "exampleSentenceIds": [
+        "s-burajiru"
+      ]
+    },
+    {
+      "id": "v-porutogaru",
+      "term": "ポルトガル",
+      "meaning": "Portugal",
+      "pos": "substantivo (país)",
+      "transliteration": "porutogaru",
+      "exampleSentenceIds": [
+        "s-porutogaru"
+      ]
+    },
+    {
+      "id": "v-amerika",
+      "term": "アメリカ",
+      "meaning": "Estados Unidos",
+      "pos": "substantivo (país)",
+      "transliteration": "amerika",
+      "exampleSentenceIds": [
+        "s-amerika"
+      ]
+    },
+    {
+      "id": "v-igirisu",
+      "term": "イギリス",
+      "meaning": "Reino Unido; Inglaterra",
+      "pos": "substantivo (país)",
+      "transliteration": "igirisu",
+      "exampleSentenceIds": [
+        "s-igirisu"
+      ]
+    },
+    {
+      "id": "v-furansu",
+      "term": "フランス",
+      "meaning": "França",
+      "pos": "substantivo (país)",
+      "transliteration": "furansu",
+      "exampleSentenceIds": [
+        "s-furansu"
+      ]
+    },
+    {
+      "id": "v-doitsu",
+      "term": "ドイツ",
+      "meaning": "Alemanha",
+      "pos": "substantivo (país)",
+      "transliteration": "doitsu",
+      "exampleSentenceIds": [
+        "s-doitsu"
+      ],
+      "note": "Vem do holandês *Duits* (\"alemão\"), não de *Germany*."
+    },
+    {
+      "id": "v-itaria",
+      "term": "イタリア",
+      "meaning": "Itália",
+      "pos": "substantivo (país)",
+      "transliteration": "itaria",
+      "exampleSentenceIds": [
+        "s-itaria"
+      ]
+    },
+    {
+      "id": "v-supein",
+      "term": "スペイン",
+      "meaning": "Espanha",
+      "pos": "substantivo (país)",
+      "transliteration": "supein",
+      "exampleSentenceIds": [
+        "s-supein"
+      ]
+    },
+    {
+      "id": "v-hanbaagaa",
+      "term": "ハンバーガー",
+      "meaning": "hambúrguer (sanduíche)",
+      "pos": "substantivo",
+      "transliteration": "hanbāgā",
+      "exampleSentenceIds": [
+        "s-hanbaagaa"
+      ],
+      "note": "O bife de hambúrguer no prato é ハンバーグ."
+    },
+    {
+      "id": "v-sarada",
+      "term": "サラダ",
+      "meaning": "salada",
+      "pos": "substantivo",
+      "transliteration": "sarada",
+      "exampleSentenceIds": [
+        "s-sarada"
+      ]
+    },
+    {
+      "id": "v-sandoitchi",
+      "term": "サンドイッチ",
+      "meaning": "sanduíche",
+      "pos": "substantivo",
+      "transliteration": "sandoitchi",
+      "exampleSentenceIds": [
+        "s-sandoitchi"
+      ]
+    },
+    {
+      "id": "v-koora",
+      "term": "コーラ",
+      "meaning": "refrigerante de cola",
+      "pos": "substantivo",
+      "transliteration": "kōra",
+      "exampleSentenceIds": [
+        "s-koora"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-nomes",
+      "title": "Seu nome em katakana",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Nomes estrangeiros se escrevem em katakana **pela pronúncia**, não pela grafia. Algumas regras práticas para nomes brasileiros:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Regra",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Consoante sem vogal ganha **u** (ou **o** depois de t/d)",
+              "Lucas → ルーカス · Pedro → ペドロ"
+            ],
+            [
+              "R e L viram a fileira ラ",
+              "Maria → マリア · Gabriel → ガブリエル"
+            ],
+            [
+              "Som nasal no fim (ão, m) vira ン",
+              "João → ジョアン · São Paulo → サンパウロ"
+            ],
+            [
+              "Sílaba forte pode ganhar ー",
+              "Lucas → ルーカス"
+            ],
+            [
+              "**・** separa nome e sobrenome",
+              "Ana Silva → アナ・シルバ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Não existe uma única grafia \"certa\": o importante é soar parecido. Pergunte a um japonês como ele escreveria o seu nome e use sempre a mesma forma."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "No Japão, o sobrenome vem **antes** do nome (たなか ひろし). Para nomes estrangeiros em katakana, é comum manter a ordem original."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-anashiruba"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-joan"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e10",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-gairaigo",
+      "title": "Palavras estrangeiras (gairaigo) e o português",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Palavras emprestadas de outras línguas se chamam **gairaigo**. A maioria vem do inglês, mas algumas das mais antigas vieram do **português**, trazidas por mercadores e missionários no século XVI:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Japonês",
+            "Do português"
+          ],
+          "rows": [
+            [
+              "パン",
+              "pão"
+            ],
+            [
+              "ボタン",
+              "botão"
+            ],
+            [
+              "カステラ",
+              "(pão de) Castela"
+            ],
+            [
+              "タバコ",
+              "tabaco"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Nem todo gairaigo vem do inglês: ドイツ (Alemanha) vem do holandês *Duits*, e コーヒー, do holandês *koffie*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hanbaagaa"
+        }
+      ],
+      "practice": [
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-burajiru",
+      "target": "ブラジル",
+      "translation": "Brasil",
+      "transliteration": "burajiru"
+    },
+    {
+      "id": "s-porutogaru",
+      "target": "ポルトガル",
+      "translation": "Portugal",
+      "transliteration": "porutogaru"
+    },
+    {
+      "id": "s-amerika",
+      "target": "アメリカ",
+      "translation": "Estados Unidos",
+      "transliteration": "amerika"
+    },
+    {
+      "id": "s-igirisu",
+      "target": "イギリス",
+      "translation": "Reino Unido; Inglaterra",
+      "transliteration": "igirisu"
+    },
+    {
+      "id": "s-furansu",
+      "target": "フランス",
+      "translation": "França",
+      "transliteration": "furansu"
+    },
+    {
+      "id": "s-doitsu",
+      "target": "ドイツ",
+      "translation": "Alemanha",
+      "transliteration": "doitsu"
+    },
+    {
+      "id": "s-itaria",
+      "target": "イタリア",
+      "translation": "Itália",
+      "transliteration": "itaria"
+    },
+    {
+      "id": "s-supein",
+      "target": "スペイン",
+      "translation": "Espanha",
+      "transliteration": "supein"
+    },
+    {
+      "id": "s-hanbaagaa",
+      "target": "ハンバーガー",
+      "translation": "hambúrguer (sanduíche)",
+      "transliteration": "hanbāgā"
+    },
+    {
+      "id": "s-sarada",
+      "target": "サラダ",
+      "translation": "salada",
+      "transliteration": "sarada"
+    },
+    {
+      "id": "s-sandoitchi",
+      "target": "サンドイッチ",
+      "translation": "sanduíche",
+      "transliteration": "sandoitchi"
+    },
+    {
+      "id": "s-koora",
+      "target": "コーラ",
+      "translation": "refrigerante de cola",
+      "transliteration": "kōra"
+    },
+    {
+      "id": "s-pedoro",
+      "target": "ペドロ",
+      "translation": "Pedro",
+      "transliteration": "pedoro"
+    },
+    {
+      "id": "s-joan",
+      "target": "ジョアン",
+      "translation": "João",
+      "transliteration": "joan"
+    },
+    {
+      "id": "s-gaburieru",
+      "target": "ガブリエル",
+      "translation": "Gabriel",
+      "transliteration": "gaburieru"
+    },
+    {
+      "id": "s-maria",
+      "target": "マリア",
+      "translation": "Maria",
+      "transliteration": "maria"
+    },
+    {
+      "id": "s-sanpauro",
+      "target": "サンパウロ",
+      "translation": "São Paulo",
+      "transliteration": "sanpauro"
+    },
+    {
+      "id": "s-rio",
+      "target": "リオデジャネイロ",
+      "translation": "Rio de Janeiro",
+      "transliteration": "riodejaneiro"
+    },
+    {
+      "id": "s-anashiruba",
+      "target": "アナ・シルバ",
+      "translation": "Ana Silva",
+      "transliteration": "ana shiruba"
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-hotel",
+      "title": "Check-in no hotel",
+      "estimatedMinutes": 4,
+      "context": "Pedro acaba de chegar a Osaka e faz o check-in num hotel.",
+      "speakers": [
+        {
+          "id": "recep",
+          "name": "Recepcionista",
+          "voice": "female"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "hotel-1",
+          "speaker": "recep",
+          "target": "いらっしゃいませ。",
+          "translation": "Bem-vindo.",
+          "transliteration": "Irasshaimase.",
+          "note": "Saudação de lojas, restaurantes e hotéis ao receber o cliente. O cliente não precisa responder."
+        },
+        {
+          "id": "hotel-2",
+          "speaker": "pedro",
+          "target": "こんばんは。ペドロ・サントスです。",
+          "translation": "Boa noite. Sou Pedro Santos.",
+          "transliteration": "Konbanwa. Pedoro Santosu desu.",
+          "note": "です (\"sou/é\") é o tema do Tópico 3. Aqui, repare no ・ entre nome e sobrenome."
+        },
+        {
+          "id": "hotel-3",
+          "speaker": "recep",
+          "target": "ペドロ・サントスさまですね。",
+          "translation": "O senhor é Pedro Santos, certo?",
+          "transliteration": "Pedoro Santosu-sama desu ne.",
+          "note": "さま é a versão muito educada de さん, usada com clientes."
+        },
+        {
+          "id": "hotel-4",
+          "speaker": "recep",
+          "target": "おくには どちらですか。",
+          "translation": "De que país o senhor é?",
+          "transliteration": "Okuni wa dochira desu ka."
+        },
+        {
+          "id": "hotel-5",
+          "speaker": "pedro",
+          "target": "ブラジルです。サンパウロから きました。",
+          "translation": "Sou do Brasil. Vim de São Paulo.",
+          "transliteration": "Burajiru desu. Sanpauro kara kimashita.",
+          "note": "〜から きました = \"vim de…\". Você aprende os verbos no Tópico 5."
+        },
+        {
+          "id": "hotel-6",
+          "speaker": "recep",
+          "target": "そうですか。では、こちらへ どうぞ。",
+          "translation": "Entendo. Então, por aqui, por favor.",
+          "transliteration": "Sō desu ka. Dewa, kochira e dōzo."
+        },
+        {
+          "id": "hotel-7",
+          "speaker": "pedro",
+          "target": "ありがとうございます。",
+          "translation": "Obrigado.",
+          "transliteration": "Arigatō gozaimasu."
+        }
+      ]
+    },
+    {
+      "id": "sit-cafe",
+      "title": "Pedido no café",
+      "estimatedMinutes": 3,
+      "context": "Mariana entra num café perto da estação e faz o pedido.",
+      "speakers": [
+        {
+          "id": "tenin",
+          "name": "Atendente",
+          "voice": "male"
+        },
+        {
+          "id": "mari",
+          "name": "Mariana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "cafe-1",
+          "speaker": "tenin",
+          "target": "いらっしゃいませ。メニューです。",
+          "translation": "Bem-vinda. Aqui está o cardápio.",
+          "transliteration": "Irasshaimase. Menyū desu."
+        },
+        {
+          "id": "cafe-2",
+          "speaker": "mari",
+          "target": "ありがとうございます。サンドイッチと コーラを ください。",
+          "translation": "Obrigada. Um sanduíche e uma coca, por favor.",
+          "transliteration": "Arigatō gozaimasu. Sandoitchi to kōra o kudasai.",
+          "note": "〜を ください = \"…, por favor\" (para pedir). É tema do Tópico 4."
+        },
+        {
+          "id": "cafe-3",
+          "speaker": "tenin",
+          "target": "サンドイッチと コーラですね。サラダは いかがですか。",
+          "translation": "Sanduíche e coca, certo? Que tal uma salada?",
+          "transliteration": "Sandoitchi to kōra desu ne. Sarada wa ikaga desu ka."
+        },
+        {
+          "id": "cafe-4",
+          "speaker": "mari",
+          "target": "いいえ、けっこうです。",
+          "translation": "Não, obrigada (está bom assim).",
+          "transliteration": "Iie, kekkō desu.",
+          "note": "けっこうです, com entonação descendente, é um \"não, obrigado\" educado."
+        },
+        {
+          "id": "cafe-5",
+          "speaker": "tenin",
+          "target": "はい。しょうしょう おまちください。",
+          "translation": "Certo. Aguarde um momento, por favor.",
+          "transliteration": "Hai. Shōshō omachi kudasai."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "reading",
+      "prompt": "Que nome brasileiro está escrito aqui?",
+      "type": "multiple_choice",
+      "question": "ペドロ",
+      "options": [
+        "Pedro",
+        "Pablo",
+        "Petra"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "reading",
+      "prompt": "Que nome brasileiro está escrito aqui?",
+      "type": "multiple_choice",
+      "question": "ガブリエル",
+      "options": [
+        "Gabriel",
+        "Gabriela",
+        "Graziela"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "reading",
+      "prompt": "Que nome está escrito aqui?",
+      "explanation": "O som nasal \"ão\" vira アン: ジョ・アン.",
+      "type": "multiple_choice",
+      "question": "ジョアン",
+      "options": [
+        "João",
+        "Joana",
+        "Juan"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "reading",
+      "prompt": "Que cidade é esta?",
+      "type": "multiple_choice",
+      "question": "サンパウロ",
+      "options": [
+        "São Paulo",
+        "Santos",
+        "Salvador"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "イギリス",
+      "options": [
+        "Reino Unido",
+        "Itália",
+        "Espanha"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual país você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-doitsu",
+      "mode": "choose_text",
+      "options": [
+        "ドイチ",
+        "ドイツ",
+        "トイツ"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual país você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-supein",
+      "mode": "choose_translation",
+      "options": [
+        "Portugal",
+        "França",
+        "Espanha"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-burajiru",
+      "mode": "dictation",
+      "accept": [
+        "ブラジル"
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que o Pedro disse?",
+      "type": "listening",
+      "sentenceId": "hotel-5",
+      "mode": "choose_translation",
+      "options": [
+        "Sou do Brasil. Vim de São Paulo.",
+        "Sou de Portugal. Vim de Lisboa.",
+        "Sou do Brasil. Vou para São Paulo."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "writing",
+      "prompt": "Monte o nome \"Maria\" em katakana.",
+      "type": "ordering",
+      "tokens": [
+        "マ",
+        "リ",
+        "ア"
+      ],
+      "distractors": [
+        "ラ",
+        "ヤ"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "phonetic",
+      "prompt": "Qual é a grafia em katakana de \"Rio de Janeiro\"?",
+      "type": "multiple_choice",
+      "question": "Rio de Janeiro",
+      "options": [
+        "リオデジャネイロ",
+        "リオデザネイロ",
+        "リオデジャネロ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete com o sinal que separa nome e sobrenome.",
+      "type": "fill_blank",
+      "text": "アナ[[1]]シルバ",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "・"
+          ]
+        }
+      ],
+      "wordBank": [
+        "・",
+        "ー",
+        "、"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "vocabulary",
+      "prompt": "Qual destas palavras veio do português?",
+      "explanation": "パン vem de \"pão\". コーヒー veio do holandês e テレビ, do inglês.",
+      "type": "multiple_choice",
+      "question": "Do português:",
+      "options": [
+        "パン",
+        "コーヒー",
+        "テレビ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e14",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-hanbaagaa",
+      "mode": "choose_text",
+      "options": [
+        "ハンバーグ",
+        "ハンガー",
+        "ハンバーガー"
+      ],
+      "correct": [
+        2
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true
+    }
+  }
+}

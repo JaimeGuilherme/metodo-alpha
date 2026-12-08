@@ -1,0 +1,803 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l1",
+  "topicId": "basico-t6",
+  "title": "Comida e bebida",
+  "summary": "Comida e bebida do dia a dia, a diferença entre contável e incontável, some/any com incontáveis e as refeições.",
+  "objectives": [
+    "Diferenciar substantivos contáveis e incontáveis",
+    "Usar some e any com incontáveis",
+    "Falar das refeições com have lunch e have dinner"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-food",
+      "term": "food",
+      "meaning": "comida",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/fuːd/",
+      "exampleSentenceIds": [
+        "t6l1-s10"
+      ],
+      "note": "Incontável: *some food*, nunca *a food* nem *foods* no sentido de \"comida\"."
+    },
+    {
+      "id": "v-drink",
+      "term": "drink",
+      "meaning": "beber; bebida",
+      "pos": "verbo / substantivo",
+      "transliteration": "/drɪŋk/",
+      "exampleSentenceIds": [
+        "t6l1-s9",
+        "t6l1-s11"
+      ],
+      "note": "Verbo: *I drink water.* Substantivo contável: *a drink*, *my favorite drink*."
+    },
+    {
+      "id": "v-water",
+      "term": "water",
+      "meaning": "água",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/ˈwɑːɾɚ/",
+      "exampleSentenceIds": [
+        "t6l1-s3"
+      ],
+      "note": "No americano, o *t* entre vogais vira um *r* rápido: \"UÓ-dər\"."
+    },
+    {
+      "id": "v-bread",
+      "term": "bread",
+      "meaning": "pão",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/bred/",
+      "exampleSentenceIds": [
+        "t6l1-s4"
+      ],
+      "note": "Incontável: *some bread*. ✗ *a bread*, ✗ *breads*."
+    },
+    {
+      "id": "v-rice",
+      "term": "rice",
+      "meaning": "arroz",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/raɪs/",
+      "exampleSentenceIds": [
+        "t6l1-s13"
+      ],
+      "note": "Incontável: *some rice*. Feijão é *beans* (sempre no plural)."
+    },
+    {
+      "id": "v-egg",
+      "term": "egg",
+      "meaning": "ovo",
+      "pos": "substantivo (contável)",
+      "transliteration": "/eɡ/",
+      "exampleSentenceIds": [
+        "t6l1-s7"
+      ],
+      "note": "Contável: *an egg*, *two eggs*."
+    },
+    {
+      "id": "v-apple",
+      "term": "apple",
+      "meaning": "maçã",
+      "pos": "substantivo (contável)",
+      "transliteration": "/ˈæpəl/",
+      "exampleSentenceIds": [
+        "t6l1-s6"
+      ],
+      "note": "Começa com som de vogal: **an** apple."
+    },
+    {
+      "id": "v-chicken",
+      "term": "chicken",
+      "meaning": "frango; galinha",
+      "pos": "substantivo",
+      "transliteration": "/ˈtʃɪkɪn/",
+      "exampleSentenceIds": [
+        "t6l1-s13"
+      ],
+      "note": "Como comida, é incontável: *I eat chicken.* O animal é contável: *a chicken*."
+    },
+    {
+      "id": "v-fish",
+      "term": "fish",
+      "meaning": "peixe",
+      "pos": "substantivo",
+      "transliteration": "/fɪʃ/",
+      "exampleSentenceIds": [
+        "t6l1-s8"
+      ],
+      "note": "Como comida, é incontável: *I don't eat fish.*"
+    },
+    {
+      "id": "v-cheese",
+      "term": "cheese",
+      "meaning": "queijo",
+      "pos": "substantivo (incontável)",
+      "transliteration": "/tʃiːz/",
+      "exampleSentenceIds": [
+        "t6l1-s5"
+      ],
+      "note": "O *ch* soa \"tch\" e o *s* final soa /z/: \"tchíz\"."
+    },
+    {
+      "id": "v-lunch",
+      "term": "lunch",
+      "meaning": "almoço",
+      "pos": "substantivo",
+      "transliteration": "/lʌntʃ/",
+      "exampleSentenceIds": [
+        "t6l1-s1"
+      ],
+      "note": "Falso cognato: *lunch* é o **almoço**, não o lanche. Lanche é *snack*."
+    },
+    {
+      "id": "v-dinner",
+      "term": "dinner",
+      "meaning": "jantar",
+      "pos": "substantivo",
+      "transliteration": "/ˈdɪnɚ/",
+      "exampleSentenceIds": [
+        "t6l1-s2"
+      ],
+      "note": "*Have dinner* = jantar. Sem *the* antes da refeição."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-contavel",
+      "title": "Contável × incontável",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em inglês, os substantivos se dividem em dois grupos:\n\n- **Contáveis**: dá para contar um por um. Aceitam *a/an* e plural: *an apple*, *two apples*, *an egg*, *three eggs*.\n- **Incontáveis**: líquidos, massas e coisas que não se contam uma a uma. **Não** aceitam *a/an* e **não** têm plural: *water*, *bread*, *rice*, *cheese*, *food*.\n\n*Chicken* e *fish* são incontáveis quando são comida (*I eat chicken*) e contáveis quando são o animal (*a chicken*)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Contável",
+            "Incontável"
+          ],
+          "rows": [
+            [
+              "an apple, two apples",
+              "water"
+            ],
+            [
+              "an egg, three eggs",
+              "bread"
+            ],
+            [
+              "a drink, two drinks",
+              "rice"
+            ],
+            [
+              "a book, four books",
+              "cheese"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *I eat a bread.* → ✓ *I eat bread.* / *I eat some bread.*\n- ✗ *breads*, ✗ *rices*, ✗ *cheeses* (no sentido de comida)\n- Em português, \"um pão\" é normal. Em inglês, *bread* é a massa: o pãozinho é *a roll*."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-some-any-inc",
+      "title": "Some e any com incontáveis",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A regra do T3 (*some* na afirmativa, *any* na negativa e na pergunta) vale também para os incontáveis. A diferença é o verbo: incontável é **singular**.\n\n- *There's **some** water.*\n- *There isn't **any** bread.*\n- *Is there **any** cheese?*"
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "There's",
+              "fixed": true
+            },
+            {
+              "text": "some",
+              "fixed": true
+            },
+            {
+              "text": "incontável",
+              "fixed": false
+            },
+            {
+              "text": "<lugar>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Negativa",
+          "slots": [
+            {
+              "text": "There isn't",
+              "fixed": true
+            },
+            {
+              "text": "any",
+              "fixed": true
+            },
+            {
+              "text": "<incontável>.",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "- ✗ *There are some water.* → ✓ *There's some water.*\n- ✗ *There aren't any breads.* → ✓ *There isn't any bread.*"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e8"
+      ]
+    },
+    {
+      "id": "g-refeicoes",
+      "title": "As refeições: have lunch, have dinner",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para as refeições, o inglês usa **have** (como *have breakfast*, do T4), **sem** artigo: *have lunch* (almoçar), *have dinner* (jantar). Para dizer o que se come numa refeição, use **for**: *rice and chicken **for lunch*** (no almoço).\n\nNa 3ª pessoa, *have* vira *has*: *Bia **has** lunch at twelve thirty.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** o *ch* de *chicken*, *cheese* e *lunch* soa \"tch\" /tʃ/. E o *t* de *water* vira um *r* rápido no americano: \"UÓ-dər\"."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, o almoço costuma ser rápido (muita gente almoça na própria mesa de trabalho), e o **jantar** é a refeição principal, cedo: entre 6 e 7 da noite."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e7",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l1-s1",
+      "target": "Bia has lunch at twelve thirty.",
+      "translation": "A Bia almoça ao meio-dia e meia.",
+      "highlight": [
+        "has lunch"
+      ]
+    },
+    {
+      "id": "t6l1-s2",
+      "target": "We have dinner at seven.",
+      "translation": "Nós jantamos às sete.",
+      "highlight": [
+        "have dinner"
+      ]
+    },
+    {
+      "id": "t6l1-s3",
+      "target": "There's some water in the fridge.",
+      "translation": "Tem água na geladeira.",
+      "highlight": [
+        "some water"
+      ]
+    },
+    {
+      "id": "t6l1-s4",
+      "target": "There isn't any bread.",
+      "translation": "Não tem pão.",
+      "highlight": [
+        "any bread"
+      ]
+    },
+    {
+      "id": "t6l1-s5",
+      "target": "Is there any cheese in the fridge? Yes, there is.",
+      "translation": "Tem queijo na geladeira? Tem, sim."
+    },
+    {
+      "id": "t6l1-s6",
+      "target": "I eat an apple every day.",
+      "translation": "Eu como uma maçã todo dia.",
+      "highlight": [
+        "an apple"
+      ]
+    },
+    {
+      "id": "t6l1-s7",
+      "target": "There are some eggs on the table.",
+      "translation": "Tem alguns ovos na mesa.",
+      "highlight": [
+        "some eggs"
+      ]
+    },
+    {
+      "id": "t6l1-s8",
+      "target": "Rafa doesn't eat fish.",
+      "translation": "O Rafa não come peixe."
+    },
+    {
+      "id": "t6l1-s9",
+      "target": "Do you drink water at work? Yes, I do.",
+      "translation": "Você bebe água no trabalho? Bebo, sim."
+    },
+    {
+      "id": "t6l1-s10",
+      "target": "Brazilian food is really nice.",
+      "translation": "A comida brasileira é muito boa."
+    },
+    {
+      "id": "t6l1-s11",
+      "target": "Water is my favorite drink.",
+      "translation": "A água é a minha bebida favorita."
+    },
+    {
+      "id": "t6l1-s12",
+      "target": "Sam drinks a lot of water.",
+      "translation": "O Sam bebe muita água."
+    },
+    {
+      "id": "t6l1-s13",
+      "target": "I have rice and chicken for lunch.",
+      "translation": "Eu como arroz com frango no almoço.",
+      "literal": "Eu tenho arroz e frango para o almoço.",
+      "highlight": [
+        "for lunch"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l1-d1",
+      "title": "O que tem na geladeira?",
+      "context": "Noite de quarta. A Bia chega cansada do trabalho, e o Rafa abre a geladeira para pensar no jantar.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l1-d1-1",
+          "target": "Rafa, is there any food in the fridge?",
+          "translation": "Rafa, tem comida na geladeira?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d1-2",
+          "target": "There's some cheese, and there are some eggs.",
+          "translation": "Tem queijo e tem alguns ovos.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-3",
+          "target": "There isn't any bread.",
+          "translation": "Não tem pão.",
+          "note": "O Rafa quase disse *There aren't any breads*. *Bread* é incontável: não tem plural e fica com *isn't*.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-4",
+          "target": "Is there any rice?",
+          "translation": "Tem arroz?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d1-5",
+          "target": "Yes, there is. And there's some chicken.",
+          "translation": "Tem, sim. E tem frango.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-6",
+          "target": "OK! We have rice and chicken for dinner.",
+          "translation": "Beleza! A gente janta arroz com frango.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t6l1-d2",
+      "title": "Na hora do almoço",
+      "context": "Meio-dia, no escritório. A Bia e a Emma falam de comida.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l1-d2-1",
+          "target": "Bia, what time do you have lunch?",
+          "translation": "Bia, a que horas você almoça?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-2",
+          "target": "At twelve thirty. And you?",
+          "translation": "Ao meio-dia e meia. E você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d2-3",
+          "target": "At one. Do you eat chicken?",
+          "translation": "À uma. Você come frango?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-4",
+          "target": "Yes, I do. I eat chicken, rice and a lot of bread!",
+          "translation": "Como, sim. Eu como frango, arroz e muito pão!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d2-5",
+          "target": "I don't eat chicken, and I don't eat fish.",
+          "translation": "Eu não como frango e não como peixe.",
+          "note": "Atenção: *too* não entra em frase negativa (✗ *I don't eat fish, too*). Por enquanto, repita o *don't*.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-6",
+          "target": "What do you drink at lunch?",
+          "translation": "O que você bebe no almoço?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d2-7",
+          "target": "Water. Water is my favorite drink.",
+          "translation": "Água. A água é a minha bebida favorita.",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "There's some ___ on the table.",
+      "options": [
+        "bread",
+        "breads",
+        "a bread"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Bread* é incontável: sem *a* e sem plural.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual destas palavras é contável (aceita *a/an* e plural)?",
+      "question": "Escolha a palavra contável.",
+      "options": [
+        "apple",
+        "water",
+        "rice"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*An apple, two apples.* *Water* e *rice* são incontáveis.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Não tem pão.\"",
+      "text": "There isn't [[1]] bread.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "any"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "There's some water in the fridge.",
+        "There are some water in the fridge.",
+        "There's some waters in the fridge."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Incontável é singular: *There's some water*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com *a* ou *an*: \"Eu como uma maçã todo dia.\"",
+      "text": "I eat [[1]] apple every day.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "an"
+          ]
+        }
+      ],
+      "explanation": "*Apple* começa com som de vogal → *an*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *lunch*?",
+      "question": "I have lunch at one.",
+      "options": [
+        "almoço",
+        "lanche",
+        "jantar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso cognato: *lunch* = almoço; lanche = *snack*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Nós jantamos às sete.\"",
+      "text": "We have [[1]] at seven.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "dinner"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Tem água na geladeira.\"",
+      "sentenceId": "t6l1-s3",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Bia ___ lunch at twelve thirty.",
+      "options": [
+        "has",
+        "have",
+        "takes"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Bia* = *she* → *has lunch*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t6l1-s8",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Rafa doesn't eat fish.",
+        "Rafa doesn't eat chicken.",
+        "Rafa eats fish."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t6l1-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "A água é a minha bebida favorita.",
+        "A água é a minha comida favorita.",
+        "Eu não bebo água."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l1-s7",
+      "mode": "dictation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "There are some eggs on the table."
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu como arroz com frango no almoço.\"",
+      "sentenceId": "t6l1-s13",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l1-s1",
+        "t6l1-s2",
+        "t6l1-s3",
+        "t6l1-s4",
+        "t6l1-s5",
+        "t6l1-s6",
+        "t6l1-s7",
+        "t6l1-s8",
+        "t6l1-s9",
+        "t6l1-s10",
+        "t6l1-s11",
+        "t6l1-s12",
+        "t6l1-s13",
+        "t6l1-d1-1",
+        "t6l1-d1-2",
+        "t6l1-d1-4",
+        "t6l1-d1-5",
+        "t6l1-d1-6",
+        "t6l1-d2-1",
+        "t6l1-d2-2",
+        "t6l1-d2-3",
+        "t6l1-d2-4",
+        "t6l1-d2-5",
+        "t6l1-d2-6",
+        "t6l1-d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

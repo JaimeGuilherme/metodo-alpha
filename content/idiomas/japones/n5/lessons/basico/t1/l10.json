@@ -1,0 +1,724 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l10",
+  "topicId": "basico-t1",
+  "title": "Integração: saudações do dia a dia",
+  "summary": "Revisão de todo o hiragana com as saudações essenciais, as partículas は/へ/を e dois diálogos.",
+  "objectives": [
+    "Usar as saudações de cada momento do dia",
+    "Ler は, へ e を corretamente quando são partículas",
+    "Escolher entre a forma educada e a casual"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 45,
+  "vocabulary": [
+    {
+      "id": "v-ohayou",
+      "term": "おはようございます",
+      "meaning": "bom dia",
+      "pos": "expressão",
+      "transliteration": "ohayō gozaimasu",
+      "exampleSentenceIds": [
+        "s-ohayou"
+      ],
+      "note": "Casual (família e amigos): おはよう."
+    },
+    {
+      "id": "v-konnichiwa",
+      "term": "こんにちは",
+      "meaning": "olá; boa tarde",
+      "pos": "expressão",
+      "transliteration": "konnichiwa",
+      "exampleSentenceIds": [
+        "s-konnichiwa"
+      ],
+      "note": "O は final se lê **wa**."
+    },
+    {
+      "id": "v-konbanwa",
+      "term": "こんばんは",
+      "meaning": "boa noite (ao encontrar alguém)",
+      "pos": "expressão",
+      "transliteration": "konbanwa",
+      "exampleSentenceIds": [
+        "s-konbanwa"
+      ],
+      "note": "O は final se lê **wa**."
+    },
+    {
+      "id": "v-sayounara",
+      "term": "さようなら",
+      "meaning": "adeus; tchau",
+      "pos": "expressão",
+      "transliteration": "sayōnara",
+      "exampleSentenceIds": [
+        "s-sayounara"
+      ],
+      "note": "Soa como uma despedida longa. Entre colegas que se veem amanhã, prefira じゃあ、また (\"então, até mais\")."
+    },
+    {
+      "id": "v-oyasumi",
+      "term": "おやすみなさい",
+      "meaning": "boa noite (ao ir dormir)",
+      "pos": "expressão",
+      "transliteration": "oyasuminasai",
+      "exampleSentenceIds": [
+        "s-oyasumi"
+      ],
+      "note": "Casual: おやすみ."
+    },
+    {
+      "id": "v-arigatou",
+      "term": "ありがとうございます",
+      "meaning": "muito obrigado(a)",
+      "pos": "expressão",
+      "transliteration": "arigatō gozaimasu",
+      "exampleSentenceIds": [
+        "s-arigatou"
+      ],
+      "note": "Casual: ありがとう."
+    },
+    {
+      "id": "v-douitashimashite",
+      "term": "どういたしまして",
+      "meaning": "de nada; não há de quê",
+      "pos": "expressão",
+      "transliteration": "dō itashimashite",
+      "exampleSentenceIds": [
+        "s-douitashimashite"
+      ]
+    },
+    {
+      "id": "v-sumimasen",
+      "term": "すみません",
+      "meaning": "com licença; desculpe",
+      "pos": "expressão",
+      "transliteration": "sumimasen",
+      "exampleSentenceIds": [
+        "s-sumimasen"
+      ],
+      "note": "Também serve para agradecer quando alguém teve trabalho por você."
+    },
+    {
+      "id": "v-itadakimasu",
+      "term": "いただきます",
+      "meaning": "(dito antes de comer)",
+      "pos": "expressão",
+      "transliteration": "itadakimasu",
+      "exampleSentenceIds": [
+        "s-itadakimasu"
+      ],
+      "note": "Agradece pela comida e por quem a preparou. Não tem tradução exata."
+    },
+    {
+      "id": "v-gochisousama",
+      "term": "ごちそうさまでした",
+      "meaning": "(dito depois de comer) obrigado pela refeição",
+      "pos": "expressão",
+      "transliteration": "gochisōsama deshita",
+      "exampleSentenceIds": [
+        "s-gochisousama"
+      ]
+    },
+    {
+      "id": "v-hai",
+      "term": "はい",
+      "meaning": "sim; pois não",
+      "pos": "expressão",
+      "transliteration": "hai",
+      "exampleSentenceIds": [
+        "s-hai"
+      ]
+    },
+    {
+      "id": "v-douzo",
+      "term": "どうぞ",
+      "meaning": "por favor; fique à vontade (ao oferecer)",
+      "pos": "expressão",
+      "transliteration": "dōzo",
+      "exampleSentenceIds": [
+        "s-douzo"
+      ],
+      "note": "Usa-se ao **oferecer** algo. Para **pedir** algo, você vai usar ください (Tópico 4)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-particulas-leitura",
+      "title": "は, へ e を como partículas",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Partículas** são palavrinhas que vêm depois de um substantivo e mostram a função dele na frase. Três sinais mudam de leitura quando são partículas:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sinal",
+            "Dentro de palavra",
+            "Como partícula"
+          ],
+          "rows": [
+            [
+              "は",
+              "はな (ha-na)",
+              "わたしは (wa)"
+            ],
+            [
+              "へ",
+              "へや (he-ya)",
+              "えきへ (e)"
+            ],
+            [
+              "を",
+              "—",
+              "ごはんを (o)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "こんにちは e こんばんは terminam com um は lido **wa**: na origem eram frases (\"quanto a hoje…\", \"quanto a esta noite…\")."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Em textos só com hiragana, colocamos **espaço** entre os blocos da frase para facilitar a leitura, como na prova N5."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-watashiwa"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ekie"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-gohanwo"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-registro",
+      "title": "Educado × casual",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Muitas saudações têm uma forma **longa (educada)** e uma **curta (casual)**:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Educado",
+            "Casual",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "おはようございます",
+              "おはよう",
+              "bom dia"
+            ],
+            [
+              "ありがとうございます",
+              "ありがとう",
+              "obrigado(a)"
+            ],
+            [
+              "おやすみなさい",
+              "おやすみ",
+              "boa noite (dormir)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Com professores, chefes, clientes e desconhecidos, use sempre a forma educada. A casual é para família, amigos e crianças."
+        }
+      ],
+      "practice": [
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ohayou",
+      "target": "おはようございます",
+      "translation": "bom dia",
+      "transliteration": "ohayō gozaimasu"
+    },
+    {
+      "id": "s-konnichiwa",
+      "target": "こんにちは",
+      "translation": "olá; boa tarde",
+      "transliteration": "konnichiwa"
+    },
+    {
+      "id": "s-konbanwa",
+      "target": "こんばんは",
+      "translation": "boa noite (ao encontrar alguém)",
+      "transliteration": "konbanwa"
+    },
+    {
+      "id": "s-sayounara",
+      "target": "さようなら",
+      "translation": "adeus; tchau",
+      "transliteration": "sayōnara"
+    },
+    {
+      "id": "s-oyasumi",
+      "target": "おやすみなさい",
+      "translation": "boa noite (ao ir dormir)",
+      "transliteration": "oyasuminasai"
+    },
+    {
+      "id": "s-arigatou",
+      "target": "ありがとうございます",
+      "translation": "muito obrigado(a)",
+      "transliteration": "arigatō gozaimasu"
+    },
+    {
+      "id": "s-douitashimashite",
+      "target": "どういたしまして",
+      "translation": "de nada; não há de quê",
+      "transliteration": "dō itashimashite"
+    },
+    {
+      "id": "s-sumimasen",
+      "target": "すみません",
+      "translation": "com licença; desculpe",
+      "transliteration": "sumimasen"
+    },
+    {
+      "id": "s-itadakimasu",
+      "target": "いただきます",
+      "translation": "(dito antes de comer)",
+      "transliteration": "itadakimasu"
+    },
+    {
+      "id": "s-gochisousama",
+      "target": "ごちそうさまでした",
+      "translation": "(dito depois de comer) obrigado pela refeição",
+      "transliteration": "gochisōsama deshita"
+    },
+    {
+      "id": "s-hai",
+      "target": "はい",
+      "translation": "sim; pois não",
+      "transliteration": "hai"
+    },
+    {
+      "id": "s-douzo",
+      "target": "どうぞ",
+      "translation": "por favor; fique à vontade (ao oferecer)",
+      "transliteration": "dōzo"
+    },
+    {
+      "id": "s-watashiwa",
+      "target": "わたしは がくせいです。",
+      "translation": "Eu sou estudante.",
+      "transliteration": "Watashi wa gakusei desu.",
+      "highlight": [
+        "は"
+      ],
+      "note": "Prévia do Tópico 3: por enquanto, só repare que este は se lê **wa**."
+    },
+    {
+      "id": "s-ekie",
+      "target": "えきへ いきます。",
+      "translation": "Vou para a estação.",
+      "transliteration": "Eki e ikimasu.",
+      "highlight": [
+        "へ"
+      ],
+      "note": "Prévia do Tópico 5: este へ se lê **e**."
+    },
+    {
+      "id": "s-gohanwo",
+      "target": "ごはんを たべます。",
+      "translation": "Eu como (a refeição).",
+      "transliteration": "Gohan o tabemasu.",
+      "highlight": [
+        "を"
+      ],
+      "note": "Prévia do Tópico 5: を marca o objeto e se lê **o**."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-escola",
+      "title": "Bom dia na escola",
+      "estimatedMinutes": 4,
+      "context": "Ana, estudante brasileira, chega cedo à escola de japonês em Osaka e encontra o professor Tanaka na sala dos professores.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "tanaka",
+          "name": "Prof. Tanaka",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "esc-1",
+          "speaker": "ana",
+          "target": "たなかせんせい、おはようございます。",
+          "translation": "Bom dia, professor Tanaka.",
+          "transliteration": "Tanaka sensei, ohayō gozaimasu."
+        },
+        {
+          "id": "esc-2",
+          "speaker": "tanaka",
+          "target": "おはようございます。おちゃを どうぞ。",
+          "translation": "Bom dia. Aceite um chá, por favor.",
+          "transliteration": "Ohayō gozaimasu. Ocha o dōzo."
+        },
+        {
+          "id": "esc-3",
+          "speaker": "ana",
+          "target": "ありがとうございます。いただきます。",
+          "translation": "Obrigada. (Vou tomar.)",
+          "transliteration": "Arigatō gozaimasu. Itadakimasu."
+        },
+        {
+          "id": "esc-4",
+          "speaker": "ana",
+          "target": "ごちそうさまでした。",
+          "translation": "(Depois do chá) Obrigada, estava ótimo.",
+          "transliteration": "Gochisōsama deshita."
+        },
+        {
+          "id": "esc-5",
+          "speaker": "tanaka",
+          "target": "いいえ、どういたしまして。",
+          "translation": "Não há de quê.",
+          "transliteration": "Iie, dō itashimashite."
+        },
+        {
+          "id": "esc-6",
+          "speaker": "ana",
+          "target": "じゃあ、しつれいします。",
+          "translation": "Bom, com licença. (Vou indo.)",
+          "transliteration": "Jā, shitsurei shimasu.",
+          "note": "しつれいします (literalmente \"vou cometer uma falta\") é a fórmula educada para sair de uma sala ou interromper alguém."
+        },
+        {
+          "id": "esc-7",
+          "speaker": "tanaka",
+          "target": "はい、また あした。",
+          "translation": "Certo, até amanhã.",
+          "transliteration": "Hai, mata ashita."
+        }
+      ]
+    },
+    {
+      "id": "sit-casa",
+      "title": "À noite, com a família anfitriã",
+      "estimatedMinutes": 3,
+      "context": "Ana mora com uma família japonesa. Ela chega em casa à noite e a Sra. Yamada a recebe.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "yamada",
+          "name": "Sra. Yamada",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "casa-1",
+          "speaker": "yamada",
+          "target": "おかえりなさい。",
+          "translation": "Bem-vinda de volta.",
+          "transliteration": "Okaerinasai.",
+          "note": "おかえりなさい é o que quem está em casa diz para quem chega."
+        },
+        {
+          "id": "casa-2",
+          "speaker": "ana",
+          "target": "ただいま。こんばんは。",
+          "translation": "Cheguei! Boa noite.",
+          "transliteration": "Tadaima. Konbanwa.",
+          "note": "ただいま (\"cheguei\") é o que diz quem chega em casa. As duas frases sempre andam juntas."
+        },
+        {
+          "id": "casa-3",
+          "speaker": "yamada",
+          "target": "ごはんを どうぞ。",
+          "translation": "O jantar está servido. Sirva-se.",
+          "transliteration": "Gohan o dōzo."
+        },
+        {
+          "id": "casa-4",
+          "speaker": "ana",
+          "target": "わあ、ありがとうございます。いただきます。",
+          "translation": "Uau, obrigada! (Vou comer.)",
+          "transliteration": "Wā, arigatō gozaimasu. Itadakimasu."
+        },
+        {
+          "id": "casa-5",
+          "speaker": "ana",
+          "target": "ごちそうさまでした。",
+          "translation": "(Depois do jantar) Obrigada pela refeição.",
+          "transliteration": "Gochisōsama deshita."
+        },
+        {
+          "id": "casa-6",
+          "speaker": "yamada",
+          "target": "おやすみなさい。",
+          "translation": "Boa noite. (Durma bem.)",
+          "transliteration": "Oyasuminasai."
+        },
+        {
+          "id": "casa-7",
+          "speaker": "ana",
+          "target": "おやすみなさい。",
+          "translation": "Boa noite.",
+          "transliteration": "Oyasuminasai."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê o último sinal desta saudação?",
+      "explanation": "No fim de こんにちは, は é **partícula** e se lê **wa**.",
+      "type": "multiple_choice",
+      "question": "こんにちは",
+      "options": [
+        "wa",
+        "ha",
+        "ba"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Como se lê o へ nesta frase?",
+      "explanation": "Como partícula de direção, へ se lê **e**.",
+      "type": "multiple_choice",
+      "question": "えきへ いきます。",
+      "options": [
+        "e",
+        "he",
+        "ha"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Como se lê o を nesta frase?",
+      "type": "multiple_choice",
+      "question": "ごはんを どうぞ。",
+      "options": [
+        "o",
+        "wa",
+        "n"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "vocabulary",
+      "prompt": "O que se diz **antes** de comer?",
+      "type": "multiple_choice",
+      "question": "Antes de comer, você diz:",
+      "options": [
+        "いただきます",
+        "ごちそうさまでした",
+        "おやすみなさい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "vocabulary",
+      "prompt": "O que se diz **depois** de comer?",
+      "type": "multiple_choice",
+      "question": "Depois de comer, você diz:",
+      "options": [
+        "ごちそうさまでした",
+        "いただきます",
+        "どうぞ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "reading",
+      "prompt": "O professor te oferece chá. Como você responde?",
+      "type": "multiple_choice",
+      "question": "おちゃを どうぞ。",
+      "options": [
+        "ありがとうございます",
+        "おやすみなさい",
+        "こんばんは"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "explanation": "こんばんは é o \"boa noite\" de **encontro**. Para ir dormir: おやすみなさい.",
+      "type": "listening",
+      "sentenceId": "s-konbanwa",
+      "mode": "choose_translation",
+      "options": [
+        "Bom dia",
+        "Boa noite (ao encontrar alguém)",
+        "Boa noite (ao ir dormir)"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Qual saudação você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-oyasumi",
+      "mode": "choose_text",
+      "options": [
+        "おはようございます",
+        "こんにちは",
+        "おやすみなさい"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-arigatou",
+      "mode": "dictation",
+      "accept": [
+        "ありがとうございます"
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "O que o professor disse?",
+      "type": "listening",
+      "sentenceId": "esc-5",
+      "mode": "choose_translation",
+      "options": [
+        "Com licença",
+        "Não há de quê",
+        "Obrigada"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase \"Aceite um chá, por favor.\"",
+      "type": "ordering",
+      "tokens": [
+        "おちゃ",
+        "を",
+        "どうぞ"
+      ],
+      "distractors": [
+        "は"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "grammar",
+      "prompt": "Complete com a partícula de objeto.",
+      "explanation": "O som é \"o\", mas a **partícula** se escreve **を**.",
+      "type": "fill_blank",
+      "text": "ごはん[[1]] どうぞ。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "を"
+          ]
+        }
+      ],
+      "wordBank": [
+        "を",
+        "お",
+        "は"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "vocabulary",
+      "prompt": "Alguém te agradece. O que você responde?",
+      "type": "multiple_choice",
+      "question": "ありがとうございます。",
+      "options": [
+        "どういたしまして",
+        "いただきます",
+        "すみません"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": [
+        "s-watashiwa",
+        "s-ekie",
+        "s-gohanwo"
+      ]
+    }
+  }
+}

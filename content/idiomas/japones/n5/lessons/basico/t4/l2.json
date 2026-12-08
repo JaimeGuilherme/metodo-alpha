@@ -1,0 +1,851 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l2",
+  "topicId": "basico-t4",
+  "title": "Números de 6 a 100 e o número de telefone",
+  "summary": "Os números de 6 a 100 (六 a 十 e 百), como montar as dezenas e como dizer um número de telefone.",
+  "objectives": [
+    "Dizer os números de 6 a 10 e montar qualquer número até 100",
+    "Usar as mudanças de som de 百 (さんびゃく, ろっぴゃく)",
+    "Dizer e entender números de telefone",
+    "Ler e escrever 六, 七, 八, 九, 十 e 百"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "六",
+      "七",
+      "八",
+      "九",
+      "十",
+      "百"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-roku",
+      "char": "六",
+      "script": "kanji",
+      "meaning": "seis",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ロク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "む",
+            "むっ.つ"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{六|ろく}",
+          "meaning": "seis",
+          "vocabId": "v-roku"
+        }
+      ],
+      "mnemonic": "Uma pessoa de chapéu com as pernas abertas."
+    },
+    {
+      "id": "k-nana",
+      "char": "七",
+      "script": "kanji",
+      "meaning": "sete",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シチ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "なな",
+            "なな.つ"
+          ]
+        }
+      ],
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "{七|なな}",
+          "meaning": "sete",
+          "vocabId": "v-nana"
+        }
+      ],
+      "mnemonic": "Um 7 de cabeça para baixo."
+    },
+    {
+      "id": "k-hachi",
+      "char": "八",
+      "script": "kanji",
+      "meaning": "oito",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ハチ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "や",
+            "やっ.つ"
+          ]
+        }
+      ],
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "{八|はち}",
+          "meaning": "oito",
+          "vocabId": "v-hachi"
+        }
+      ],
+      "mnemonic": "Duas linhas que se abrem para baixo. No Japão, o 8 é número de sorte: \"vai se alargando\" para o futuro."
+    },
+    {
+      "id": "k-kyuu",
+      "char": "九",
+      "script": "kanji",
+      "meaning": "nove",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "キュウ",
+            "ク"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ここの",
+            "ここの.つ"
+          ]
+        }
+      ],
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "{九|きゅう}",
+          "meaning": "nove",
+          "vocabId": "v-kyuu"
+        }
+      ]
+    },
+    {
+      "id": "k-juu",
+      "char": "十",
+      "script": "kanji",
+      "meaning": "dez",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ジュウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "とお"
+          ]
+        }
+      ],
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "{十|じゅう}",
+          "meaning": "dez",
+          "vocabId": "v-juu"
+        },
+        {
+          "word": "{二十|にじゅう}",
+          "meaning": "vinte"
+        }
+      ],
+      "mnemonic": "Uma cruz, como o X romano: dez."
+    },
+    {
+      "id": "k-hyaku",
+      "char": "百",
+      "script": "kanji",
+      "meaning": "cem",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ヒャク"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{百|ひゃく}",
+          "meaning": "cem",
+          "vocabId": "v-hyaku"
+        },
+        {
+          "word": "{三百|さんびゃく}",
+          "meaning": "trezentos"
+        }
+      ],
+      "mnemonic": "Um traço (一) sobre o branco (白): cem."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-roku",
+      "term": "{六|ろく}",
+      "meaning": "seis (6)",
+      "pos": "número",
+      "transliteration": "roku",
+      "exampleSentenceIds": [
+        "s-roku"
+      ]
+    },
+    {
+      "id": "v-nana",
+      "term": "{七|なな}",
+      "meaning": "sete (7)",
+      "pos": "número",
+      "transliteration": "nana",
+      "exampleSentenceIds": [
+        "s-nana"
+      ],
+      "note": "Também しち (nas horas e meses: 七時 しちじ)."
+    },
+    {
+      "id": "v-hachi",
+      "term": "{八|はち}",
+      "meaning": "oito (8)",
+      "pos": "número",
+      "transliteration": "hachi",
+      "exampleSentenceIds": [
+        "s-nana"
+      ]
+    },
+    {
+      "id": "v-kyuu",
+      "term": "{九|きゅう}",
+      "meaning": "nove (9)",
+      "pos": "número",
+      "transliteration": "kyū",
+      "exampleSentenceIds": [
+        "s-kyuu"
+      ],
+      "note": "Também く (nas horas e meses: 九時 くじ)."
+    },
+    {
+      "id": "v-juu",
+      "term": "{十|じゅう}",
+      "meaning": "dez (10)",
+      "pos": "número",
+      "transliteration": "jū",
+      "exampleSentenceIds": [
+        "s-roku"
+      ]
+    },
+    {
+      "id": "v-hyaku",
+      "term": "{百|ひゃく}",
+      "meaning": "cem (100)",
+      "pos": "número",
+      "transliteration": "hyaku",
+      "exampleSentenceIds": [
+        "s-hyaku"
+      ],
+      "note": "100 é só 百 (nunca いちひゃく)."
+    },
+    {
+      "id": "v-denwabangou",
+      "term": "でんわばんごう",
+      "meaning": "número de telefone",
+      "pos": "substantivo",
+      "transliteration": "denwa bangō",
+      "exampleSentenceIds": [
+        "s-denwa"
+      ]
+    },
+    {
+      "id": "v-keitai",
+      "term": "けいたい",
+      "meaning": "celular",
+      "pos": "substantivo",
+      "transliteration": "keitai",
+      "exampleSentenceIds": [
+        "s-keitai"
+      ],
+      "note": "Também スマホ (smartphone)."
+    },
+    {
+      "id": "v-meeruadoresu",
+      "term": "メールアドレス",
+      "meaning": "endereço de e-mail",
+      "pos": "substantivo",
+      "transliteration": "mēru adoresu",
+      "exampleSentenceIds": [
+        "s-mail"
+      ]
+    },
+    {
+      "id": "v-mouichido",
+      "term": "もういちど",
+      "meaning": "mais uma vez",
+      "pos": "expressão",
+      "transliteration": "mō ichido",
+      "exampleSentenceIds": [
+        "s-mouichido"
+      ],
+      "note": "もういちど おねがいします = pode repetir, por favor?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-num-610",
+      "title": "Números de 6 a 10",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Leitura",
+            "Kanji"
+          ],
+          "rows": [
+            [
+              "6",
+              "ろく",
+              "{六|ろく}"
+            ],
+            [
+              "7",
+              "なな / しち",
+              "{七|なな}"
+            ],
+            [
+              "8",
+              "はち",
+              "{八|はち}"
+            ],
+            [
+              "9",
+              "きゅう / く",
+              "{九|きゅう}"
+            ],
+            [
+              "10",
+              "じゅう",
+              "{十|じゅう}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Ao contar, use **なな** e **きゅう**. しち e く aparecem nas horas e nos meses (lições 4 e 6)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kyuu"
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-dezenas",
+      "title": "Dezenas e centenas",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os números se montam como uma conta: **二十** = 2 × 10 = 20; **二十三** = 2 × 10 + 3 = 23; **三百** = 3 × 100 = 300."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Kanji",
+            "Leitura"
+          ],
+          "rows": [
+            [
+              "11",
+              "{十一|じゅういち}",
+              "じゅういち"
+            ],
+            [
+              "20",
+              "{二十|にじゅう}",
+              "にじゅう"
+            ],
+            [
+              "35",
+              "{三十五|さんじゅうご}",
+              "さんじゅうご"
+            ],
+            [
+              "99",
+              "{九十九|きゅうじゅうきゅう}",
+              "きゅうじゅうきゅう"
+            ],
+            [
+              "100",
+              "{百|ひゃく}",
+              "ひゃく"
+            ],
+            [
+              "300",
+              "{三百|さんびゃく}",
+              "さん**びゃく**"
+            ],
+            [
+              "600",
+              "{六百|ろっぴゃく}",
+              "ろっ**ぴゃく**"
+            ],
+            [
+              "800",
+              "{八百|はっぴゃく}",
+              "はっ**ぴゃく**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "百 muda de som em 300 (さんびゃく), 600 (ろっぴゃく) e 800 (はっぴゃく). E 100 é só 百."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nijuu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-byaku"
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-denwa",
+      "title": "Números de telefone",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Telefones se dizem **dígito por dígito**, e o hífen se lê **の**. O 0 é **ゼロ** (ou れい)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Para manter o ritmo, 2 e 5 costumam virar にー e ごー: 090-3582 → ゼロきゅうゼロの さんごーはちにー."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-keitai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mouichido"
+        }
+      ],
+      "practice": [
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-roku",
+      "target": "{六|ろく} たす {四|よん}は {十|じゅう}です。",
+      "translation": "Seis mais quatro é dez.",
+      "transliteration": "Roku tasu yon wa jū desu."
+    },
+    {
+      "id": "s-nana",
+      "target": "{七|なな} たす {一|いち}は {八|はち}です。",
+      "translation": "Sete mais um é oito.",
+      "transliteration": "Nana tasu ichi wa hachi desu."
+    },
+    {
+      "id": "s-kyuu",
+      "target": "{十|じゅう} ひく {一|いち}は {九|きゅう}です。",
+      "translation": "Dez menos um é nove.",
+      "transliteration": "Jū hiku ichi wa kyū desu."
+    },
+    {
+      "id": "s-hyaku",
+      "target": "{五十|ごじゅう} たす {五十|ごじゅう}は {百|ひゃく}です。",
+      "translation": "Cinquenta mais cinquenta é cem.",
+      "transliteration": "Gojū tasu gojū wa hyaku desu."
+    },
+    {
+      "id": "s-nijuu",
+      "target": "{二十|にじゅう} たす {三十|さんじゅう}は {五十|ごじゅう}です。",
+      "translation": "Vinte mais trinta é cinquenta.",
+      "transliteration": "Nijū tasu sanjū wa gojū desu."
+    },
+    {
+      "id": "s-juuichi",
+      "target": "{十一|じゅういち}、{十二|じゅうに}、{十三|じゅうさん}。",
+      "translation": "Onze, doze, treze.",
+      "transliteration": "Jūichi, jūni, jūsan."
+    },
+    {
+      "id": "s-byaku",
+      "target": "{三百|さんびゃく}、{六百|ろっぴゃく}、{八百|はっぴゃく}。",
+      "translation": "Trezentos, seiscentos, oitocentos.",
+      "transliteration": "Sanbyaku, roppyaku, happyaku."
+    },
+    {
+      "id": "s-denwa",
+      "target": "{山田|やまだ}{先生|せんせい}の でんわばんごうは {何|なん}ばんですか。",
+      "translation": "Qual é o número de telefone do Prof. Yamada?",
+      "transliteration": "Yamada-sensei no denwa bangō wa nanban desu ka."
+    },
+    {
+      "id": "s-keitai",
+      "target": "けいたいの ばんごうは 090-3582-7146です。",
+      "translation": "O número do celular é 090-3582-7146.",
+      "transliteration": "Keitai no bangō wa zero-kyū-zero no san-go-hachi-ni no nana-yon-ichi-roku desu.",
+      "audio": {
+        "ttsText": "けいたいの ばんごうは ゼロきゅうゼロの さんごーはちにの ななよんいちろくです。"
+      }
+    },
+    {
+      "id": "s-mail",
+      "target": "メールアドレスは {何|なん}ですか。",
+      "translation": "Qual é o seu e-mail?",
+      "transliteration": "Mēru adoresu wa nan desu ka."
+    },
+    {
+      "id": "s-mouichido",
+      "target": "すみません、もういちど おねがいします。",
+      "translation": "Desculpe, pode repetir, por favor?",
+      "transliteration": "Sumimasen, mō ichido onegai shimasu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-contato",
+      "title": "Trocando contatos",
+      "estimatedMinutes": 4,
+      "context": "Depois da aula, a Sra. Sato e a Ana trocam os números de celular.",
+      "speakers": [
+        {
+          "id": "satou",
+          "name": "Sra. Sato",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tc-1",
+          "speaker": "satou",
+          "target": "アナさん、けいたいの でんわばんごうは {何|なん}ばんですか。",
+          "translation": "Ana, qual é o número do seu celular?",
+          "transliteration": "Ana-san, keitai no denwa bangō wa nanban desu ka."
+        },
+        {
+          "id": "tc-2",
+          "speaker": "ana",
+          "target": "090-3582-7146です。",
+          "translation": "É 090-3582-7146.",
+          "transliteration": "Zero-kyū-zero no san-go-hachi-ni no nana-yon-ichi-roku desu.",
+          "note": "Telefones aparecem em algarismos; leia dígito por dígito, com の no lugar do hífen.",
+          "audio": {
+            "ttsText": "ゼロきゅうゼロの さんごーはちにの ななよんいちろくです。"
+          }
+        },
+        {
+          "id": "tc-3",
+          "speaker": "satou",
+          "target": "すみません、もういちど おねがいします。",
+          "translation": "Desculpe, pode repetir?",
+          "transliteration": "Sumimasen, mō ichido onegai shimasu."
+        },
+        {
+          "id": "tc-4",
+          "speaker": "ana",
+          "target": "090の 3582の 7146です。",
+          "translation": "090, 3582, 7146.",
+          "transliteration": "Zero-kyū-zero no, san-go-hachi-ni no, nana-yon-ichi-roku desu.",
+          "audio": {
+            "ttsText": "ゼロきゅうゼロの、さんごーはちにの、ななよんいちろくです。"
+          }
+        },
+        {
+          "id": "tc-5",
+          "speaker": "satou",
+          "target": "ありがとうございます。わたしの ばんごうは 080-9417-2653です。",
+          "translation": "Obrigada. O meu número é 080-9417-2653.",
+          "transliteration": "Arigatō gozaimasu. Watashi no bangō wa zero-hachi-zero no kyū-yon-ichi-nana no ni-roku-go-san desu.",
+          "audio": {
+            "ttsText": "ありがとうございます。わたしの ばんごうは ゼロはちゼロの きゅうよんいちななの にろくごーさんです。"
+          }
+        },
+        {
+          "id": "tc-6",
+          "speaker": "ana",
+          "target": "080-9417-2653ですね。どうも ありがとうございます。",
+          "translation": "080-9417-2653, certo? Muito obrigada.",
+          "transliteration": "Zero-hachi-zero no kyū-yon-ichi-nana no ni-roku-go-san desu ne. Dōmo arigatō gozaimasu.",
+          "audio": {
+            "ttsText": "ゼロはちゼロの きゅうよんいちななの にろくごーさんですね。どうも ありがとうございます。"
+          }
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "七",
+      "options": [
+        "なな",
+        "ろく",
+        "はち"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "300 = さん**びゃく**.",
+      "type": "multiple_choice",
+      "question": "三百",
+      "options": [
+        "さんびゃく",
+        "さんひゃく",
+        "さんぴゃく"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "600 = ろっ**ぴゃく**.",
+      "type": "multiple_choice",
+      "question": "六百",
+      "options": [
+        "ろっぴゃく",
+        "ろくひゃく",
+        "ろくびゃく"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual é o número?",
+      "explanation": "四十八 = 4 × 10 + 8 = 48.",
+      "type": "multiple_choice",
+      "question": "{四十八|よんじゅうはち}",
+      "options": [
+        "48",
+        "84",
+        "408"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "ひゃく (100)",
+      "options": [
+        "百",
+        "十",
+        "六"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "けいたい",
+      "options": [
+        "celular",
+        "número de telefone",
+        "e-mail"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual número você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-keitai",
+      "mode": "choose_text",
+      "options": [
+        "けいたいの ばんごうは 090-3582-7146です。",
+        "けいたいの ばんごうは 090-3852-7146です。",
+        "けいたいの ばんごうは 090-3582-7164です。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "grammar",
+      "prompt": "Você não entendeu o número. O que diz?",
+      "type": "multiple_choice",
+      "question": "?",
+      "options": [
+        "すみません、もういちど おねがいします。",
+        "どういたしまして。",
+        "はじめまして。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-hyaku",
+      "mode": "choose_translation",
+      "options": [
+        "Cinquenta mais cinquenta é cem.",
+        "Cinquenta mais cem é cento e cinquenta.",
+        "Quinze mais quinze é trinta."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-juuichi",
+      "mode": "dictation",
+      "accept": [
+        "じゅういち、じゅうに、じゅうさん。",
+        "十一、十二、十三",
+        "11、12、13"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Vinte mais trinta é cinquenta.\"",
+      "type": "ordering",
+      "tokens": [
+        "{二十|にじゅう}",
+        "たす",
+        "{三十|さんじゅう}",
+        "は",
+        "{五十|ごじゅう}",
+        "です"
+      ],
+      "distractors": [
+        "{百|ひゃく}"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Ouça a Sra. Sato e responda.",
+      "type": "listening",
+      "sentenceId": "tc-5",
+      "mode": "choose_text",
+      "question": "さとうさんの でんわばんごうは {何|なん}ばんですか。",
+      "options": [
+        "080-9417-2653",
+        "090-3582-7146",
+        "080-9471-2653"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e13",
+      "skill": "grammar",
+      "prompt": "Complete com o número: 7 + 2 = 9.",
+      "type": "fill_blank",
+      "text": "{七|なな} たす {二|に}は [[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{九|きゅう}",
+            "きゅう"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{九|きゅう}",
+        "{八|はち}",
+        "{六|ろく}"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

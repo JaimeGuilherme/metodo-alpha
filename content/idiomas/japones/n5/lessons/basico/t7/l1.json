@@ -1,0 +1,651 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t7-l1",
+  "topicId": "basico-t7",
+  "title": "Os 3 grupos de verbos e a forma de dicionário",
+  "summary": "Como descobrir o grupo de um verbo e como passar da forma -ます para a forma de dicionário (a que aparece no dicionário e na fala casual).",
+  "objectives": [
+    "Classificar verbos nos grupos 1, 2 e 3",
+    "Passar da forma -ます para a forma de dicionário",
+    "Saber onde a forma de dicionário aparece"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-machimasu",
+      "term": "まちます",
+      "meaning": "esperar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "machimasu",
+      "exampleSentenceIds": [
+        "s-machimasu"
+      ],
+      "note": "Forma de dicionário: まつ."
+    },
+    {
+      "id": "v-mochimasu",
+      "term": "もちます",
+      "meaning": "segurar; carregar; ter",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "mochimasu",
+      "exampleSentenceIds": [
+        "s-mochimasu"
+      ],
+      "note": "Forma de dicionário: もつ."
+    },
+    {
+      "id": "v-tsukaimasu",
+      "term": "つかいます",
+      "meaning": "usar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "tsukaimasu",
+      "exampleSentenceIds": [
+        "s-tsukaimasu"
+      ],
+      "note": "Forma de dicionário: つかう."
+    },
+    {
+      "id": "v-tetsudaimasu",
+      "term": "てつだいます",
+      "meaning": "ajudar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "tetsudaimasu",
+      "exampleSentenceIds": [
+        "s-tetsudaimasu"
+      ],
+      "note": "Forma de dicionário: てつだう."
+    },
+    {
+      "id": "v-yobimasu",
+      "term": "よびます",
+      "meaning": "chamar",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "yobimasu",
+      "exampleSentenceIds": [
+        "s-yobimasu"
+      ],
+      "note": "Forma de dicionário: よぶ."
+    },
+    {
+      "id": "v-isogimasu",
+      "term": "いそぎます",
+      "meaning": "apressar-se",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "isogimasu",
+      "exampleSentenceIds": [
+        "s-isogimasu"
+      ],
+      "note": "Forma de dicionário: いそぐ."
+    },
+    {
+      "id": "v-kashimasu",
+      "term": "かします",
+      "meaning": "emprestar (a alguém)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "kashimasu",
+      "exampleSentenceIds": [
+        "s-kashimasu"
+      ],
+      "note": "Forma de dicionário: かす."
+    },
+    {
+      "id": "v-oshiemasu",
+      "term": "おしえます",
+      "meaning": "ensinar; informar",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "oshiemasu",
+      "exampleSentenceIds": [
+        "s-oshiemasu"
+      ],
+      "note": "Forma de dicionário: おしえる."
+    },
+    {
+      "id": "v-karimasu",
+      "term": "かります",
+      "meaning": "pegar emprestado",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "karimasu",
+      "exampleSentenceIds": [
+        "s-karimasu"
+      ],
+      "note": "Forma de dicionário: かりる. Atenção: grupo 2, apesar do り."
+    },
+    {
+      "id": "v-akemasu",
+      "term": "あけます",
+      "meaning": "abrir",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "akemasu",
+      "exampleSentenceIds": [
+        "s-akemasu"
+      ],
+      "note": "Forma de dicionário: あける."
+    },
+    {
+      "id": "v-shimemasu",
+      "term": "しめます",
+      "meaning": "fechar",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "shimemasu",
+      "exampleSentenceIds": [
+        "s-shimemasu"
+      ],
+      "note": "Forma de dicionário: しめる."
+    },
+    {
+      "id": "v-wasuremasu",
+      "term": "わすれます",
+      "meaning": "esquecer",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "wasuremasu",
+      "exampleSentenceIds": [
+        "s-wasuremasu"
+      ],
+      "note": "Forma de dicionário: わすれる."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-grupos",
+      "title": "Os 3 grupos de verbos",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para conjugar (forma de dicionário, forma て, negativa casual…), primeiro descubra o **grupo** do verbo. Olhe o som **antes de ます**:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Grupo",
+            "Como reconhecer",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "1",
+              "som **i** antes de ます (き, ち, み, り, い…)",
+              "{書|か}きます, まちます, {飲|の}みます, {買|か}います"
+            ],
+            [
+              "2",
+              "som **e** antes de ます + alguns com **i** (lista abaixo)",
+              "{食|た}べます, あけます, {見|み}ます, おきます"
+            ],
+            [
+              "3",
+              "só dois: する e 来る",
+              "します, {来|き}ます (e べんきょうします, うんどうします…)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Grupo 2 com som i, para decorar: **{見|み}ます, おきます, かります, あびます, おります, います, {出|で}ます** (でます tem e). Na dúvida, o vocabulário do app sempre indica o grupo."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Todos os verbos \"substantivo + します\" (べんきょうします, そうじします) são do grupo 3."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-jisho",
+      "title": "Da forma -ます para a forma de dicionário",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Grupo",
+            "Regra",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "1",
+              "som i → som **u** (tirando ます)",
+              "{書|か}き → {書|か}**く** · まち → ま**つ** · {飲|の}み → {飲|の}**む** · {買|か}い → {買|か}**う**"
+            ],
+            [
+              "2",
+              "ます → **る**",
+              "{食|た}べます → {食|た}べ**る** · {見|み}ます → {見|み}**る**"
+            ],
+            [
+              "3",
+              "irregulares",
+              "します → **する** · {来|き}ます → **{来|く}る**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "A forma de dicionário é a que aparece nos dicionários e na **fala casual** entre amigos (Tópico 9). Ela também é a base de muitas estruturas que você vai aprender."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-jisho1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-jisho2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-jisho3"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-machimasu",
+      "target": "{駅|えき}で {友|とも}だちを まちます。",
+      "translation": "Espero meu amigo na estação.",
+      "transliteration": "Eki de tomodachi o machimasu."
+    },
+    {
+      "id": "s-mochimasu",
+      "target": "かさを もちますか。",
+      "translation": "Vai levar guarda-chuva?",
+      "transliteration": "Kasa o mochimasu ka."
+    },
+    {
+      "id": "s-tsukaimasu",
+      "target": "パソコンを つかいます。",
+      "translation": "Uso o computador.",
+      "transliteration": "Pasokon o tsukaimasu."
+    },
+    {
+      "id": "s-tetsudaimasu",
+      "target": "{母|はは}を てつだいます。",
+      "translation": "Ajudo minha mãe.",
+      "transliteration": "Haha o tetsudaimasu."
+    },
+    {
+      "id": "s-yobimasu",
+      "target": "タクシーを よびます。",
+      "translation": "Vou chamar um táxi.",
+      "transliteration": "Takushī o yobimasu."
+    },
+    {
+      "id": "s-isogimasu",
+      "target": "{時間|じかん}が ありません。いそぎましょう。",
+      "translation": "Não temos tempo. Vamos nos apressar.",
+      "transliteration": "Jikan ga arimasen. Isogimashō."
+    },
+    {
+      "id": "s-kashimasu",
+      "target": "{友|とも}だちに {本|ほん}を かします。",
+      "translation": "Empresto um livro ao meu amigo.",
+      "transliteration": "Tomodachi ni hon o kashimasu."
+    },
+    {
+      "id": "s-oshiemasu",
+      "target": "{山田|やまだ}{先生|せんせい}は {日本語|にほんご}を おしえます。",
+      "translation": "O Prof. Yamada ensina japonês.",
+      "transliteration": "Yamada-sensei wa nihongo o oshiemasu."
+    },
+    {
+      "id": "s-karimasu",
+      "target": "としょかんで {本|ほん}を かります。",
+      "translation": "Pego livros emprestados na biblioteca.",
+      "transliteration": "Toshokan de hon o karimasu."
+    },
+    {
+      "id": "s-akemasu",
+      "target": "まどを あけます。",
+      "translation": "Abro a janela.",
+      "transliteration": "Mado o akemasu."
+    },
+    {
+      "id": "s-shimemasu",
+      "target": "ドアを しめます。",
+      "translation": "Fecho a porta.",
+      "transliteration": "Doa o shimemasu."
+    },
+    {
+      "id": "s-wasuremasu",
+      "target": "かさを わすれました。",
+      "translation": "Esqueci o guarda-chuva.",
+      "transliteration": "Kasa o wasuremashita."
+    },
+    {
+      "id": "s-jisho1",
+      "target": "「まちます」は じしょで「まつ」です。",
+      "translation": "\"Machimasu\" no dicionário é \"matsu\".",
+      "transliteration": "\"Machimasu\" wa jisho de \"matsu\" desu."
+    },
+    {
+      "id": "s-jisho2",
+      "target": "「{食|た}べます」は じしょで「{食|た}べる」です。",
+      "translation": "\"Tabemasu\" no dicionário é \"taberu\".",
+      "transliteration": "\"Tabemasu\" wa jisho de \"taberu\" desu."
+    },
+    {
+      "id": "s-jisho3",
+      "target": "「します」は「する」、「{来|き}ます」は「{来|く}る」です。",
+      "translation": "\"Shimasu\" é \"suru\", e \"kimasu\" é \"kuru\".",
+      "transliteration": "\"Shimasu\" wa \"suru\", \"kimasu\" wa \"kuru\" desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-dicionario",
+      "title": "Não está no dicionário!",
+      "estimatedMinutes": 4,
+      "context": "O Pedro procura uma palavra no dicionário e não encontra. A Ana explica por quê.",
+      "speakers": [
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ds-1",
+          "speaker": "pedro",
+          "target": "アナさん、この ことばは じしょに ありません。",
+          "translation": "Ana, esta palavra não está no dicionário.",
+          "transliteration": "Ana-san, kono kotoba wa jisho ni arimasen."
+        },
+        {
+          "id": "ds-2",
+          "speaker": "ana",
+          "target": "どの ことばですか。",
+          "translation": "Qual palavra?",
+          "transliteration": "Dono kotoba desu ka."
+        },
+        {
+          "id": "ds-3",
+          "speaker": "pedro",
+          "target": "「まちます」です。",
+          "translation": "\"Machimasu\".",
+          "transliteration": "\"Machimasu\" desu."
+        },
+        {
+          "id": "ds-4",
+          "speaker": "ana",
+          "target": "じしょは「まつ」ですよ。じしょの かたちです。",
+          "translation": "No dicionário é \"matsu\". É a forma de dicionário.",
+          "transliteration": "Jisho wa \"matsu\" desu yo. Jisho no katachi desu.",
+          "note": "かたち = forma."
+        },
+        {
+          "id": "ds-5",
+          "speaker": "pedro",
+          "target": "じしょの かたち？",
+          "translation": "Forma de dicionário?",
+          "transliteration": "Jisho no katachi?"
+        },
+        {
+          "id": "ds-6",
+          "speaker": "ana",
+          "target": "ええ。「まちます」は「まつ」、「{食|た}べます」は「{食|た}べる」です。",
+          "translation": "É. \"Machimasu\" vira \"matsu\", \"tabemasu\" vira \"taberu\".",
+          "transliteration": "Ē. \"Machimasu\" wa \"matsu\", \"tabemasu\" wa \"taberu\" desu."
+        },
+        {
+          "id": "ds-7",
+          "speaker": "pedro",
+          "target": "じゃあ、「します」は？",
+          "translation": "E \"shimasu\"?",
+          "transliteration": "Jā, \"shimasu\" wa?"
+        },
+        {
+          "id": "ds-8",
+          "speaker": "ana",
+          "target": "「する」です。「{来|き}ます」は「{来|く}る」です。これは とくべつです。",
+          "translation": "É \"suru\". E \"kimasu\" é \"kuru\". Esses são especiais.",
+          "transliteration": "\"Suru\" desu. \"Kimasu\" wa \"kuru\" desu. Kore wa tokubetsu desu.",
+          "note": "とくべつ = especial (aqui: irregular)."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "De que grupo é este verbo?",
+      "explanation": "Som **i** (き) antes de ます → grupo 1.",
+      "type": "multiple_choice",
+      "question": "{書|か}きます",
+      "options": [
+        "grupo 1",
+        "grupo 2",
+        "grupo 3"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "De que grupo é este verbo?",
+      "explanation": "Som **e** (け) antes de ます → grupo 2.",
+      "type": "multiple_choice",
+      "question": "あけます",
+      "options": [
+        "grupo 2",
+        "grupo 1",
+        "grupo 3"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "De que grupo é este verbo?",
+      "explanation": "見ます é um dos verbos do **grupo 2** com som i.",
+      "type": "multiple_choice",
+      "question": "{見|み}ます",
+      "options": [
+        "grupo 2",
+        "grupo 1",
+        "grupo 3"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual é a forma de dicionário?",
+      "explanation": "Grupo 1: み → **む**.",
+      "type": "multiple_choice",
+      "question": "{飲|の}みます",
+      "options": [
+        "{飲|の}む",
+        "{飲|の}みる",
+        "{飲|の}まう"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Qual é a forma de dicionário?",
+      "explanation": "Grupo 2: ます → **る**.",
+      "type": "multiple_choice",
+      "question": "{食|た}べます",
+      "options": [
+        "{食|た}べる",
+        "{食|た}ぶ",
+        "{食|た}べう"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "grammar",
+      "prompt": "Qual é a forma de dicionário?",
+      "explanation": "Irregular: 来ます → **来る (くる)**.",
+      "type": "multiple_choice",
+      "question": "{来|き}ます",
+      "options": [
+        "{来|く}る",
+        "{来|き}る",
+        "{来|く}く"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "grammar",
+      "prompt": "Escreva a forma de dicionário de まちます.",
+      "type": "fill_blank",
+      "text": "まちます → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "まつ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "まつ",
+        "まちる",
+        "まう"
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "explanation": "かります = pegar emprestado; かします = emprestar a alguém.",
+      "type": "multiple_choice",
+      "question": "かります",
+      "options": [
+        "pegar emprestado",
+        "emprestar",
+        "devolver"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "わすれます",
+      "options": [
+        "esquecer",
+        "esperar",
+        "ensinar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça o Pedro: que palavra ele procura?",
+      "type": "listening",
+      "sentenceId": "ds-3",
+      "mode": "choose_text",
+      "question": "ペドロさんは どの ことばを さがしていますか。",
+      "options": [
+        "まちます",
+        "{食|た}べます",
+        "します"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-karimasu",
+      "mode": "choose_text",
+      "options": [
+        "としょかんで {本|ほん}を かります。",
+        "としょかんで {本|ほん}を かします。",
+        "としょかんで {本|ほん}を {買|か}います。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Esqueci o guarda-chuva.\"",
+      "type": "ordering",
+      "tokens": [
+        "かさ",
+        "を",
+        "わすれました"
+      ],
+      "distractors": [
+        "が"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-akemasu",
+      "mode": "dictation",
+      "accept": [
+        "まどを あけます。"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

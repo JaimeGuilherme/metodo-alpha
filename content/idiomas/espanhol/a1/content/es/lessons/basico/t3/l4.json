@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t3-l4",
+  "topicId": "basico-t3",
+  "title": "Como chegar",
+  "summary": "Explique e pergunte um caminho com tienes que + infinitivo, os meios de transporte e os ordinais.",
+  "objectives": [
+    "Indicar um caminho com tienes que + infinitivo",
+    "Falar de transporte: en metro, coger el autobús",
+    "Usar a la derecha e a la izquierda",
+    "Usar os ordinais"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-metro",
+      "term": "el metro",
+      "meaning": "o metrô",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈmetɾo/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Sem acento: el metro (a sílaba forte é me-)."
+    },
+    {
+      "id": "v-autobus",
+      "term": "el autobús",
+      "meaning": "o ônibus",
+      "pos": "subst. m.",
+      "transliteration": "/el awtoˈbus/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Plural: los autobuses. Na América: el bus, el camión (México), el colectivo (Argentina)."
+    },
+    {
+      "id": "v-parada",
+      "term": "la parada",
+      "meaning": "o ponto (de ônibus); a parada",
+      "pos": "subst. f.",
+      "transliteration": "/la paˈɾada/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "v-coger",
+      "term": "coger",
+      "meaning": "pegar (um transporte)",
+      "pos": "verbo",
+      "transliteration": "/koˈxeɾ/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Na 1ª pessoa: yo cojo. Atenção: em vários países da América, coger tem sentido vulgar; lá se diz tomar el metro, tomar el bus."
+    },
+    {
+      "id": "v-bajar",
+      "term": "bajar",
+      "meaning": "descer",
+      "pos": "verbo",
+      "transliteration": "/baˈxaɾ/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "v-girar",
+      "term": "girar",
+      "meaning": "virar (dobrar)",
+      "pos": "verbo",
+      "transliteration": "/xiˈɾaɾ/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "O **g** antes de **i** e **e** soa /x/, como o j: /xiˈɾaɾ/."
+    },
+    {
+      "id": "v-cruzar",
+      "term": "cruzar",
+      "meaning": "atravessar",
+      "pos": "verbo",
+      "transliteration": "/kɾuˈθaɾ/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-recto",
+      "term": "recto",
+      "meaning": "reto (em frente)",
+      "pos": "adv.",
+      "transliteration": "/ˈrekto/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "O **r** do começo é vibrante múltiplo. Também se diz todo recto."
+    },
+    {
+      "id": "v-derecha",
+      "term": "la derecha",
+      "meaning": "a direita",
+      "pos": "subst. f.",
+      "transliteration": "/la deˈɾetʃa/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "A la derecha = à direita. O **r** entre vogais é fraco: de-re-cha."
+    },
+    {
+      "id": "v-izquierda",
+      "term": "la izquierda",
+      "meaning": "a esquerda",
+      "pos": "subst. f.",
+      "transliteration": "/la iθˈkjeɾda/",
+      "exampleSentenceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "v-primero",
+      "term": "primero, primera",
+      "meaning": "primeiro, primeira",
+      "pos": "adj.",
+      "transliteration": "/pɾiˈmeɾo, pɾiˈmeɾa/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Antes de substantivo masculino singular: primer (el primer piso)."
+    },
+    {
+      "id": "v-segundo",
+      "term": "segundo, segunda",
+      "meaning": "segundo, segunda",
+      "pos": "adj.",
+      "transliteration": "/seˈɡundo, seˈɡunda/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Tienes que + infinitivo para indicar o caminho",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para explicar um caminho, use **tener que** + infinitivo, como o nosso \"tem que\": **Tienes que coger el metro.** Com usted: **Tiene que girar a la derecha.** (A forma de ordem, o imperativo, fica para o A2.)"
+        },
+        {
+          "type": "pattern",
+          "label": "Indicar o caminho",
+          "slots": [
+            {
+              "text": "Tienes que",
+              "fixed": true
+            },
+            {
+              "text": "verbo no infinitivo",
+              "role": "ação",
+              "fixed": false
+            },
+            {
+              "text": "…",
+              "role": "complemento",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "text",
+          "md": "Para perguntar: **¿Qué tengo que coger?** / **¿Dónde tengo que bajar?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Meios de transporte: en metro, a pie",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Com transporte, use **en**: **ir en metro**, **ir en autobús**. Para pegar um transporte, na Espanha se diz **coger**: **coger el metro**. Com **derecha** e **izquierda**, use **a la**: **a la derecha**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ pegar el metro → ✓ coger el metro.\n\n✗ ir de metro → ✓ ir en metro.\n\n✗ girar en la derecha → ✓ girar a la derecha."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "América: **coger** tem sentido vulgar em vários países (como México e Argentina). Lá se diz **tomar**: tomar el metro, tomar el bus. O metrô de Madrid tem 12 linhas, e cada estação tem o nome do bairro ou da praça."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Os ordinais",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "1º / 1ª",
+              "primero (primer)",
+              "primera"
+            ],
+            [
+              "2º / 2ª",
+              "segundo",
+              "segunda"
+            ],
+            [
+              "3º / 3ª",
+              "tercero (tercer)",
+              "tercera"
+            ],
+            [
+              "4º / 4ª",
+              "cuarto",
+              "cuarta"
+            ],
+            [
+              "5º / 5ª",
+              "quinto",
+              "quinta"
+            ],
+            [
+              "6º / 6ª",
+              "sexto",
+              "sexta"
+            ],
+            [
+              "7º / 7ª",
+              "séptimo",
+              "séptima"
+            ],
+            [
+              "8º / 8ª",
+              "octavo",
+              "octava"
+            ],
+            [
+              "9º / 9ª",
+              "noveno",
+              "novena"
+            ],
+            [
+              "10º / 10ª",
+              "décimo",
+              "décima"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Os ordinais concordam com o substantivo: **la segunda parada**, **la tercera calle**. Antes de substantivo masculino singular, **primero** e **tercero** perdem o -o: **el primer piso**, **el tercer piso**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: o **r** de **recto** é forte (início de palavra), e o de **tercero** e **derecha** é fraco (entre vogais). O **c** de **cruzar** e o **z** soam /θ/ na Espanha."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Tienes que coger el metro.",
+      "translation": "Você tem que pegar o metrô."
+    },
+    {
+      "id": "s2",
+      "target": "Tienes que girar a la derecha.",
+      "translation": "Você tem que virar à direita."
+    },
+    {
+      "id": "s3",
+      "target": "Tienes que cruzar la calle.",
+      "translation": "Você tem que atravessar a rua."
+    },
+    {
+      "id": "s4",
+      "target": "Tienes que ir recto.",
+      "translation": "Você tem que seguir em frente."
+    },
+    {
+      "id": "s5",
+      "target": "Tienes que bajar en la segunda parada.",
+      "translation": "Você tem que descer no segundo ponto."
+    },
+    {
+      "id": "s6",
+      "target": "¿En metro o en autobús?",
+      "translation": "De metrô ou de ônibus?"
+    },
+    {
+      "id": "s7",
+      "target": "La primera calle a la izquierda.",
+      "translation": "A primeira rua à esquerda."
+    },
+    {
+      "id": "s8",
+      "target": "La oficina está en el primer piso.",
+      "translation": "O escritório fica no primeiro andar."
+    },
+    {
+      "id": "s9",
+      "target": "¿Dónde tengo que bajar?",
+      "translation": "Onde eu tenho que descer?"
+    },
+    {
+      "id": "s10",
+      "target": "Tiene que girar a la izquierda.",
+      "translation": "O senhor tem que virar à esquerda.",
+      "register": "polite"
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Como chegar ao escritório",
+      "context": "Júlia vai trabalhar sozinha pela primeira vez e pede à Lucía o caminho até o escritório.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Lucía, la oficina está lejos, ¿no?",
+          "translation": "Lucía, o escritório fica longe, não é?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Sí, está lejos. Tienes que coger el metro.",
+          "translation": "É, fica longe. Você tem que pegar o metrô.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿El metro? ¿Dónde está la estación?",
+          "translation": "O metrô? Onde fica a estação?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-4",
+          "target": "Está cerca, en la plaza. Tienes que ir recto y girar a la derecha.",
+          "translation": "Fica perto, na praça. Você tem que seguir em frente e virar à direita.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-5",
+          "target": "¿Y dónde tengo que bajar?",
+          "translation": "E onde eu tenho que descer?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-6",
+          "target": "Tienes que bajar en la tercera parada.",
+          "translation": "Você tem que descer na terceira parada.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-7",
+          "target": "¿En la tercera? ¡Gracias, Lucía!",
+          "translation": "Na terceira? Obrigada, Lucía!",
+          "speaker": "julia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "O ônibus para o hospital",
+      "context": "Júlia quer levar o almoço que a Lucía esqueceu em casa. Ela pergunta ao Mateo qual ônibus vai ao hospital.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Oye, Mateo, ¿dónde está la parada del autobús?",
+          "translation": "Ei, Mateo, onde fica o ponto de ônibus?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Tienes que cruzar la calle. La parada está a la izquierda, delante del banco.",
+          "translation": "Você tem que atravessar a rua. O ponto fica à esquerda, na frente do banco.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d2-3",
+          "target": "¿Y qué autobús tengo que coger?",
+          "translation": "E qual ônibus eu tenho que pegar?",
+          "note": "Júlia quase disse ✗ pegar el autobús. Na Espanha: coger el autobús.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-4",
+          "target": "El veintisiete.",
+          "translation": "O vinte e sete.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d2-5",
+          "target": "¿Y dónde tengo que bajar?",
+          "translation": "E onde eu tenho que descer?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-6",
+          "target": "En la segunda parada, delante del hospital.",
+          "translation": "No segundo ponto, na frente do hospital.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d2-7",
+          "target": "¡Gracias, Mateo!",
+          "translation": "Obrigada, Mateo!",
+          "speaker": "julia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a expressão de obrigação.",
+      "text": "Tienes [[a]] coger el metro.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "que"
+          ]
+        }
+      ],
+      "explanation": "Tener que + infinitivo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Você tem que atravessar a rua.\"",
+      "text": "Tienes que [[a]] la calle.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "cruzar"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Você tem que descer no segundo ponto.\"",
+      "text": "Tienes que [[a]] en la segunda parada.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "bajar"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Pego o metrô.\"",
+      "question": "pegar o metrô",
+      "options": [
+        "coger el metro",
+        "pegar el metro",
+        "coger de metro"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Na Espanha: coger el metro. Na América: tomar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a forma certa: \"de ônibus\".",
+      "question": "de ônibus",
+      "options": [
+        "en autobús",
+        "de autobús",
+        "a autobús"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Meio de transporte: en.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a forma certa: \"à direita\".",
+      "question": "à direita",
+      "options": [
+        "a la derecha",
+        "en la derecha",
+        "a derecha"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "À direita: a la derecha.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "O apartamento fica no 3º andar. Como se diz?",
+      "question": "3º andar",
+      "options": [
+        "el tercer piso",
+        "el tercero piso",
+        "el tres piso"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Antes de substantivo masculino: tercer.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é o ordinal feminino de 2?",
+      "question": "la ___ calle",
+      "options": [
+        "segunda",
+        "segundo",
+        "dos"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s5",
+      "mode": "choose_text",
+      "options": [
+        "Tienes que bajar en la segunda parada.",
+        "Tienes que bajar en la tercera parada.",
+        "Tienes que coger la segunda calle."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s2",
+      "mode": "choose_translation",
+      "options": [
+        "Você tem que virar à direita.",
+        "Você tem que virar à esquerda.",
+        "Você tem que seguir em frente."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s7",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s4",
+      "mode": "dictation",
+      "accept": [
+        "Tienes que ir recto."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "No México, o que se diz no lugar de coger el metro?",
+      "question": "coger el metro",
+      "options": [
+        "tomar el metro",
+        "pegar el metro",
+        "agarrar el metro"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Na América, coger tem sentido vulgar em vários países: use tomar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

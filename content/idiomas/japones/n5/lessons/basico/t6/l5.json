@@ -1,0 +1,885 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l5",
+  "topicId": "basico-t6",
+  "title": "Existe, há: あります・います e as posições (上・中・右・左…)",
+  "summary": "Dizer o que existe e onde está: あります (coisas) × います (seres vivos), 〜に〜が あります e as palavras de posição. Kanji: 中, 外, 右 e 左.",
+  "objectives": [
+    "Usar あります para coisas e います para pessoas e animais",
+    "Dizer onde algo está com 〜に〜が あります",
+    "Usar as posições: 上, 下, 中, 外, 右, 左, 後ろ, となり, ちかく, 間",
+    "Ler e escrever 中, 外, 右 e 左"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "中",
+      "外",
+      "右",
+      "左"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-naka",
+      "char": "中",
+      "script": "kanji",
+      "meaning": "dentro; meio",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "チュウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "なか"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{中|なか}",
+          "meaning": "dentro",
+          "vocabId": "v-naka"
+        },
+        {
+          "word": "{中国|ちゅうごく}",
+          "meaning": "China"
+        }
+      ],
+      "mnemonic": "Uma flecha atravessando o centro do alvo."
+    },
+    {
+      "id": "k-soto",
+      "char": "外",
+      "script": "kanji",
+      "meaning": "fora",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ガイ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "そと"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{外|そと}",
+          "meaning": "fora",
+          "vocabId": "v-soto"
+        },
+        {
+          "word": "{外国人|がいこくじん}",
+          "meaning": "estrangeiro"
+        }
+      ],
+      "mnemonic": "A noite (夕) e a adivinhação (卜): o que fica lá fora."
+    },
+    {
+      "id": "k-migi",
+      "char": "右",
+      "script": "kanji",
+      "meaning": "direita",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ウ",
+            "ユウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "みぎ"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{右|みぎ}",
+          "meaning": "direita",
+          "vocabId": "v-migi"
+        }
+      ],
+      "mnemonic": "A mão que leva a comida à boca (口): a direita."
+    },
+    {
+      "id": "k-hidari",
+      "char": "左",
+      "script": "kanji",
+      "meaning": "esquerda",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "サ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ひだり"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{左|ひだり}",
+          "meaning": "esquerda",
+          "vocabId": "v-hidari"
+        }
+      ],
+      "mnemonic": "A mão que segura a ferramenta (工): a esquerda."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-arimasu",
+      "term": "あります",
+      "meaning": "haver; existir; estar (coisas)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "arimasu",
+      "exampleSentenceIds": [
+        "s-arimasu"
+      ],
+      "note": "Para coisas e plantas. Forma de dicionário: ある."
+    },
+    {
+      "id": "v-imasu",
+      "term": "います",
+      "meaning": "haver; existir; estar (seres vivos)",
+      "pos": "verbo (grupo 2)",
+      "transliteration": "imasu",
+      "exampleSentenceIds": [
+        "s-imasu"
+      ],
+      "note": "Para pessoas e animais. Forma de dicionário: いる."
+    },
+    {
+      "id": "v-naka",
+      "term": "{中|なか}",
+      "meaning": "dentro; interior",
+      "pos": "substantivo",
+      "transliteration": "naka",
+      "exampleSentenceIds": [
+        "s-naka"
+      ]
+    },
+    {
+      "id": "v-soto",
+      "term": "{外|そと}",
+      "meaning": "fora; exterior",
+      "pos": "substantivo",
+      "transliteration": "soto",
+      "exampleSentenceIds": [
+        "s-soto"
+      ]
+    },
+    {
+      "id": "v-migi",
+      "term": "{右|みぎ}",
+      "meaning": "direita",
+      "pos": "substantivo",
+      "transliteration": "migi",
+      "exampleSentenceIds": [
+        "s-migi"
+      ]
+    },
+    {
+      "id": "v-hidari",
+      "term": "{左|ひだり}",
+      "meaning": "esquerda",
+      "pos": "substantivo",
+      "transliteration": "hidari",
+      "exampleSentenceIds": [
+        "s-migi"
+      ]
+    },
+    {
+      "id": "v-shita",
+      "term": "{下|した}",
+      "meaning": "embaixo; parte de baixo",
+      "pos": "substantivo",
+      "transliteration": "shita",
+      "exampleSentenceIds": [
+        "s-shita"
+      ]
+    },
+    {
+      "id": "v-ushiro",
+      "term": "{後|うし}ろ",
+      "meaning": "atrás; parte de trás",
+      "pos": "substantivo",
+      "transliteration": "ushiro",
+      "exampleSentenceIds": [
+        "s-ushiro"
+      ]
+    },
+    {
+      "id": "v-tonari",
+      "term": "となり",
+      "meaning": "ao lado (vizinho)",
+      "pos": "substantivo",
+      "transliteration": "tonari",
+      "exampleSentenceIds": [
+        "s-tonari"
+      ],
+      "note": "Para coisas do mesmo tipo lado a lado (casa ao lado, pessoa ao lado)."
+    },
+    {
+      "id": "v-chikaku",
+      "term": "ちかく",
+      "meaning": "perto; arredores",
+      "pos": "substantivo",
+      "transliteration": "chikaku",
+      "exampleSentenceIds": [
+        "s-chikaku"
+      ]
+    },
+    {
+      "id": "v-aida",
+      "term": "{間|あいだ}",
+      "meaning": "entre (A e B)",
+      "pos": "substantivo",
+      "transliteration": "aida",
+      "exampleSentenceIds": [
+        "s-aida"
+      ],
+      "note": "AとBの 間 = entre A e B."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-aru-iru",
+      "title": "あります × います",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo",
+            "Para",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "あります",
+              "coisas, plantas, eventos",
+              "テレビが あります。"
+            ],
+            [
+              "います",
+              "pessoas e animais",
+              "{子|こ}どもが います。 ねこが います。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Pessoas e animais: sempre **います**. Até um peixe no aquário います; já uma árvore あります."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Negativa: ありません / いません. Perguntas: 何が ありますか / だれが いますか."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nani-ga"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dare-ga"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-ni-ga-aru",
+      "title": "〜に〜が あります: o que há num lugar",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "へや",
+              "role": "lugar",
+              "fixed": false
+            },
+            {
+              "text": "に",
+              "fixed": true
+            },
+            {
+              "text": "テレビ",
+              "role": "o que há",
+              "fixed": false
+            },
+            {
+              "text": "が",
+              "fixed": true
+            },
+            {
+              "text": "あります",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "O **lugar** leva **に** e a coisa que existe leva **が**. É o jeito de apresentar algo **novo** na conversa: \"no quarto, há uma TV\"."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-arimasu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-imasu"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    },
+    {
+      "id": "g-ichi",
+      "title": "Posições: N の 上・下・中…",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Posição = **[referência] の [posição] に**: つくえの 上に (em cima da escrivaninha)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Posição",
+            "Sentido",
+            "Posição",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "{上|うえ}",
+              "em cima",
+              "{右|みぎ}",
+              "direita"
+            ],
+            [
+              "{下|した}",
+              "embaixo",
+              "{左|ひだり}",
+              "esquerda"
+            ],
+            [
+              "{中|なか}",
+              "dentro",
+              "{前|まえ}",
+              "frente"
+            ],
+            [
+              "{外|そと}",
+              "fora",
+              "{後|うし}ろ",
+              "atrás"
+            ],
+            [
+              "となり",
+              "ao lado",
+              "ちかく",
+              "perto"
+            ],
+            [
+              "AとBの {間|あいだ}",
+              "entre A e B",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ue"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-aida"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-ichi",
+          "title": "Onde está?",
+          "dimensions": [
+            {
+              "key": "pos",
+              "label": "Posição",
+              "values": [
+                {
+                  "key": "ue",
+                  "label": "Em cima"
+                },
+                {
+                  "key": "shita",
+                  "label": "Embaixo"
+                },
+                {
+                  "key": "naka",
+                  "label": "Dentro"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "pos": "ue"
+              },
+              "sentenceId": "s-ue"
+            },
+            {
+              "coords": {
+                "pos": "shita"
+              },
+              "sentenceId": "s-shita"
+            },
+            {
+              "coords": {
+                "pos": "naka"
+              },
+              "sentenceId": "s-naka"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e4",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-arimasu",
+      "target": "へやに テレビが あります。",
+      "translation": "Há uma TV no quarto.",
+      "transliteration": "Heya ni terebi ga arimasu."
+    },
+    {
+      "id": "s-imasu",
+      "target": "こうえんに {子|こ}どもが います。",
+      "translation": "Há crianças no parque.",
+      "transliteration": "Kōen ni kodomo ga imasu."
+    },
+    {
+      "id": "s-ue",
+      "target": "つくえの {上|うえ}に {本|ほん}が あります。",
+      "translation": "Há um livro em cima da escrivaninha.",
+      "transliteration": "Tsukue no ue ni hon ga arimasu."
+    },
+    {
+      "id": "s-shita",
+      "target": "いすの {下|した}に ねこが います。",
+      "translation": "Há um gato embaixo da cadeira.",
+      "transliteration": "Isu no shita ni neko ga imasu."
+    },
+    {
+      "id": "s-naka",
+      "target": "かばんの {中|なか}に さいふが あります。",
+      "translation": "A carteira está dentro da bolsa.",
+      "transliteration": "Kaban no naka ni saifu ga arimasu."
+    },
+    {
+      "id": "s-soto",
+      "target": "{外|そと}に いぬが います。",
+      "translation": "Há um cachorro lá fora.",
+      "transliteration": "Soto ni inu ga imasu."
+    },
+    {
+      "id": "s-migi",
+      "target": "{駅|えき}の {右|みぎ}に ぎんこう、{左|ひだり}に コンビニが あります。",
+      "translation": "À direita da estação há um banco, e à esquerda, uma loja de conveniência.",
+      "transliteration": "Eki no migi ni ginkō, hidari ni konbini ga arimasu."
+    },
+    {
+      "id": "s-ushiro",
+      "target": "{学校|がっこう}の {後|うし}ろに こうえんが あります。",
+      "translation": "Atrás da escola há um parque.",
+      "transliteration": "Gakkō no ushiro ni kōen ga arimasu."
+    },
+    {
+      "id": "s-tonari",
+      "target": "わたしの うちの となりに {山田|やまだ}さんが います。",
+      "translation": "A Sra. Yamada mora na casa ao lado da minha.",
+      "transliteration": "Watashi no uchi no tonari ni Yamada-san ga imasu."
+    },
+    {
+      "id": "s-chikaku",
+      "target": "{駅|えき}の ちかくに スーパーが あります。",
+      "translation": "Há um supermercado perto da estação.",
+      "transliteration": "Eki no chikaku ni sūpā ga arimasu."
+    },
+    {
+      "id": "s-aida",
+      "target": "ぎんこうと {本|ほん}やの {間|あいだ}に パンやが あります。",
+      "translation": "Entre o banco e a livraria há uma padaria.",
+      "transliteration": "Ginkō to hon'ya no aida ni pan'ya ga arimasu."
+    },
+    {
+      "id": "s-nani-ga",
+      "target": "はこの {中|なか}に {何|なに}が ありますか。",
+      "translation": "O que há dentro da caixa?",
+      "transliteration": "Hako no naka ni nani ga arimasu ka."
+    },
+    {
+      "id": "s-dare-ga",
+      "target": "へやに だれが いますか。",
+      "translation": "Quem está no quarto?",
+      "transliteration": "Heya ni dare ga imasu ka."
+    },
+    {
+      "id": "s-nanimo",
+      "target": "いいえ、だれも いません。",
+      "translation": "Não, não há ninguém.",
+      "transliteration": "Iie, dare mo imasen.",
+      "note": "だれも + negativa = ninguém (Tópico 9)."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-kagi",
+      "title": "Onde está a minha chave?",
+      "estimatedMinutes": 4,
+      "context": "De manhã, a Ana não encontra a chave e pede ajuda à Sra. Yamada.",
+      "speakers": [
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "okusan",
+          "name": "Sra. Yamada",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "kg-1",
+          "speaker": "ana",
+          "target": "すみません、わたしの かぎは どこに ありますか。",
+          "translation": "Com licença, onde está a minha chave?",
+          "transliteration": "Sumimasen, watashi no kagi wa doko ni arimasu ka.",
+          "note": "〜は どこに ありますか: aqui a chave já é o assunto (は); a próxima lição explica a diferença."
+        },
+        {
+          "id": "kg-2",
+          "speaker": "okusan",
+          "target": "かばんの {中|なか}は？",
+          "translation": "Olhou dentro da bolsa?",
+          "transliteration": "Kaban no naka wa?"
+        },
+        {
+          "id": "kg-3",
+          "speaker": "ana",
+          "target": "かばんの {中|なか}に ありません。",
+          "translation": "Não está dentro da bolsa.",
+          "transliteration": "Kaban no naka ni arimasen."
+        },
+        {
+          "id": "kg-4",
+          "speaker": "okusan",
+          "target": "あ、テーブルの {上|うえ}に ありますよ。{電話|でんわ}の {右|みぎ}です。",
+          "translation": "Ah, está em cima da mesa. À direita do telefone.",
+          "transliteration": "A, tēburu no ue ni arimasu yo. Denwa no migi desu."
+        },
+        {
+          "id": "kg-5",
+          "speaker": "ana",
+          "target": "よかった！ ありがとうございます。あれ、ねこは どこに いますか。",
+          "translation": "Ufa! Obrigada. Ué, cadê o gato?",
+          "transliteration": "Yokatta! Arigatō gozaimasu. Are, neko wa doko ni imasu ka."
+        },
+        {
+          "id": "kg-6",
+          "speaker": "okusan",
+          "target": "いすの {下|した}に いますよ。",
+          "translation": "Está embaixo da cadeira.",
+          "transliteration": "Isu no shita ni imasu yo."
+        },
+        {
+          "id": "kg-7",
+          "speaker": "ana",
+          "target": "ほんとうだ。ゆいちゃんは？",
+          "translation": "É mesmo. E a Yui?",
+          "transliteration": "Hontō da. Yui-chan wa?",
+          "note": "ほんとうだ = \"é mesmo!\" (forma casual, Tópico 9)."
+        },
+        {
+          "id": "kg-8",
+          "speaker": "okusan",
+          "target": "{外|そと}に います。{学校|がっこう}の {前|まえ}に {友|とも}だちと います。",
+          "translation": "Está lá fora. Está em frente à escola com as amigas.",
+          "transliteration": "Soto ni imasu. Gakkō no mae ni tomodachi to imasu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Há crianças no parque.\"",
+      "type": "fill_blank",
+      "text": "こうえんに {子|こ}どもが [[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "います"
+          ]
+        }
+      ],
+      "wordBank": [
+        "います",
+        "あります",
+        "です"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Há uma TV no quarto.\"",
+      "type": "fill_blank",
+      "text": "へやに テレビが [[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "あります"
+          ]
+        }
+      ],
+      "wordBank": [
+        "あります",
+        "います",
+        "です"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Há um supermercado perto da estação.\"",
+      "type": "fill_blank",
+      "text": "{駅|えき}の ちかく[[1]] スーパーが あります。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "に"
+          ]
+        }
+      ],
+      "wordBank": [
+        "に",
+        "で",
+        "を"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Como se diz \"embaixo da cadeira\"?",
+      "type": "multiple_choice",
+      "question": "embaixo da cadeira",
+      "options": [
+        "いすの {下|した}",
+        "{下|した}の いす",
+        "いすに {下|した}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "右",
+      "options": [
+        "みぎ",
+        "ひだり",
+        "う"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "外",
+      "options": [
+        "そと",
+        "なか",
+        "がい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "なか (dentro)",
+      "options": [
+        "中",
+        "外",
+        "左"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "となり",
+      "options": [
+        "ao lado",
+        "atrás",
+        "entre"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Sra. Yamada e responda.",
+      "type": "listening",
+      "sentenceId": "kg-4",
+      "mode": "choose_text",
+      "question": "かぎは どこに ありますか。",
+      "options": [
+        "テーブルの {上|うえ}",
+        "かばんの {中|なか}",
+        "いすの {下|した}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça e responda.",
+      "type": "listening",
+      "sentenceId": "kg-6",
+      "mode": "choose_text",
+      "question": "ねこは どこに いますか。",
+      "options": [
+        "いすの {下|した}",
+        "テーブルの {上|うえ}",
+        "{外|そと}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-aida",
+      "mode": "choose_text",
+      "options": [
+        "ぎんこうと {本|ほん}やの {間|あいだ}に パンやが あります。",
+        "ぎんこうの {後|うし}ろに パンやが あります。",
+        "{本|ほん}やの となりに ぎんこうが あります。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Há um livro em cima da escrivaninha.\"",
+      "type": "ordering",
+      "tokens": [
+        "つくえの",
+        "{上|うえ}に",
+        "{本|ほん}が",
+        "あります"
+      ],
+      "distractors": [
+        "います"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "わたしの へやに ベッドと つくえが あります。つくえの {上|うえ}に パソコンが あります。ベッドの {上|うえ}に ねこが います。",
+      "question": "ねこは どこに いますか。",
+      "options": [
+        "ベッドの {上|うえ}です。",
+        "つくえの {上|うえ}です。",
+        "へやの {外|そと}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t2-l2",
+  "topicId": "basico-t2",
+  "title": "Objetos, artigos e demonstrativos",
+  "summary": "Nomeie objetos com o artigo certo, mostre a distância com este, ese e aquel e pergunte ¿Qué es esto?",
+  "objectives": [
+    "Usar el, la, los, las, un, una",
+    "Usar este, ese e aquel",
+    "Perguntar ¿Qué es esto?",
+    "Não confundir goma e borracha"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-libro",
+      "term": "el libro",
+      "meaning": "o livro",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈlibɾo/",
+      "exampleSentenceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "v-cuaderno",
+      "term": "el cuaderno",
+      "meaning": "o caderno",
+      "pos": "subst. m.",
+      "transliteration": "/el kwaˈdeɾno/",
+      "exampleSentenceIds": [
+        "d2-4"
+      ]
+    },
+    {
+      "id": "v-boligrafo",
+      "term": "el bolígrafo",
+      "meaning": "a caneta (esferográfica)",
+      "pos": "subst. m.",
+      "transliteration": "/el boˈliɡɾafo/",
+      "exampleSentenceIds": [
+        "s14"
+      ],
+      "note": "No dia a dia da Espanha: **el boli**. América: el lapicero, la pluma (México), la birome (Argentina)."
+    },
+    {
+      "id": "v-lapiz",
+      "term": "el lápiz",
+      "meaning": "o lápis",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈlapiθ/",
+      "exampleSentenceIds": [
+        "s14"
+      ],
+      "note": "Plural: los lápices (o z vira c). Na Espanha, o z soa /θ/."
+    },
+    {
+      "id": "v-goma",
+      "term": "la goma",
+      "meaning": "a borracha (de apagar)",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈɡoma/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Falso amigo: **goma** = borracha de apagar ≠ **borracha** em espanhol, que quer dizer \"bêbada\". Também se diz la goma de borrar.",
+      "tags": [
+        "falso-amigo"
+      ]
+    },
+    {
+      "id": "v-mesa",
+      "term": "la mesa",
+      "meaning": "a mesa",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈmesa/",
+      "exampleSentenceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "v-silla",
+      "term": "la silla",
+      "meaning": "a cadeira",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈsiʝa/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "O **ll** soa /ʝ/, parecido com o \"i\" de iate: si-ya. Não é o lh do português."
+    },
+    {
+      "id": "v-ordenador",
+      "term": "el ordenador",
+      "meaning": "o computador",
+      "pos": "subst. m.",
+      "transliteration": "/el oɾdenaˈdoɾ/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "Na América: la computadora ou el computador."
+    },
+    {
+      "id": "v-movil",
+      "term": "el móvil",
+      "meaning": "o celular",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈmobil/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "Na América: el celular. O **v** soa igual ao **b**: /ˈmobil/."
+    },
+    {
+      "id": "v-papel",
+      "term": "el papel",
+      "meaning": "o papel",
+      "pos": "subst. m.",
+      "transliteration": "/el paˈpel/",
+      "exampleSentenceIds": [
+        "s12"
+      ],
+      "note": "O **l** final é claro e não vira \"u\"."
+    },
+    {
+      "id": "v-carpeta",
+      "term": "la carpeta",
+      "meaning": "a pasta (de papéis)",
+      "pos": "subst. f.",
+      "transliteration": "/la kaɾˈpeta/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Carpeta é a pasta de documentos. O carpete do português, em espanhol, é la alfombra."
+    },
+    {
+      "id": "v-mochila",
+      "term": "la mochila",
+      "meaning": "a mochila",
+      "pos": "subst. f.",
+      "transliteration": "/la moˈtʃila/",
+      "exampleSentenceIds": [
+        "s13"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Artigos e gênero",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em espanhol, os artigos funcionam como em português, mas com outras formas:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "Definido (o, a)",
+              "el libro",
+              "la mesa"
+            ],
+            [
+              "Definido plural (os, as)",
+              "los libros",
+              "las mesas"
+            ],
+            [
+              "Indefinido (um, uma)",
+              "un cuaderno",
+              "una silla"
+            ],
+            [
+              "Indefinido plural (uns, umas)",
+              "unos cuadernos",
+              "unas sillas"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Em geral, **-o** é masculino e **-a** é feminino. As palavras terminadas em consoante precisam ser decoradas com o artigo: **el** lápiz, **el** papel, **el** móvil. Por isso todo substantivo vai para o Anki com o artigo."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ lo libro → ✓ el libro.\n\nO \"o\" do português é **el** em espanhol. **Lo** nunca vem antes de substantivo."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Algumas palavras têm gênero diferente do português e aparecem nas próximas lições: em espanhol se diz **la** leche (o leite) e **el** viaje (a viagem)."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Demonstrativos: este, ese, aquel",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os demonstrativos mostram a distância, como \"este\", \"esse\" e \"aquele\":"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Distância",
+            "Masculino",
+            "Feminino",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Perto de quem fala (aqui)",
+              "este",
+              "esta",
+              "estos, estas"
+            ],
+            [
+              "Perto de quem ouve",
+              "ese",
+              "esa",
+              "esos, esas"
+            ],
+            [
+              "Longe dos dois (lá)",
+              "aquel",
+              "aquella",
+              "aquellos, aquellas"
+            ],
+            [
+              "Neutro (coisa sem nome)",
+              "esto",
+              "eso",
+              "aquello"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**Esto**, **eso** e **aquello** servem para algo que você ainda não sabe o que é. Nunca vêm antes de substantivo: **¿Qué es esto?**, mas **este libro**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Esto libro es de papel. → ✓ Este libro es de papel.\n\n✗ Esa es la mi mochila. → ✓ Esa es mi mochila."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: **b** e **v** soam igual em espanhol, sempre /b/: **libro** e **móvil** têm o mesmo som. E o **ll** de **silla** e **aquella** soa /ʝ/."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e3",
+        "e5",
+        "e12"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "¿Qué es esto? Es un…",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar o nome de uma coisa: **¿Qué es esto?** (perto), **¿Qué es eso?** (perto de quem ouve), **¿Qué es aquello?** (longe). Para responder: **Es un…** / **Es una…**"
+        },
+        {
+          "type": "pattern",
+          "label": "Identificar",
+          "slots": [
+            {
+              "text": "Es",
+              "fixed": true
+            },
+            {
+              "text": "un / una",
+              "role": "artigo",
+              "fixed": false
+            },
+            {
+              "text": "objeto",
+              "role": "objeto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e4",
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¿Qué es esto?",
+      "translation": "O que é isto?"
+    },
+    {
+      "id": "s2",
+      "target": "Es un libro.",
+      "translation": "É um livro."
+    },
+    {
+      "id": "s3",
+      "target": "¿Qué es eso?",
+      "translation": "O que é isso?"
+    },
+    {
+      "id": "s4",
+      "target": "Es una goma, no es un bolígrafo.",
+      "translation": "É uma borracha, não é uma caneta."
+    },
+    {
+      "id": "s5",
+      "target": "Esta es mi mesa.",
+      "translation": "Esta é a minha mesa."
+    },
+    {
+      "id": "s6",
+      "target": "Y esta es tu silla.",
+      "translation": "E esta é a sua cadeira."
+    },
+    {
+      "id": "s7",
+      "target": "Este es tu ordenador.",
+      "translation": "Este é o seu computador."
+    },
+    {
+      "id": "s8",
+      "target": "¿Es tu móvil?",
+      "translation": "É o seu celular?"
+    },
+    {
+      "id": "s9",
+      "target": "Sí, es mi móvil.",
+      "translation": "Sim, é o meu celular."
+    },
+    {
+      "id": "s10",
+      "target": "¿Y aquello? ¿Qué es?",
+      "translation": "E aquilo? O que é?"
+    },
+    {
+      "id": "s11",
+      "target": "Es una carpeta.",
+      "translation": "É uma pasta."
+    },
+    {
+      "id": "s12",
+      "target": "Estos cuadernos son de papel.",
+      "translation": "Estes cadernos são de papel."
+    },
+    {
+      "id": "s13",
+      "target": "¿Esa es tu mochila?",
+      "translation": "Essa é a sua mochila?"
+    },
+    {
+      "id": "s14",
+      "target": "Un lápiz y un bolígrafo, por favor.",
+      "translation": "Um lápis e uma caneta, por favor."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "A mesa nova da Júlia",
+      "context": "No escritório, Javier mostra à Júlia o lugar onde ela vai trabalhar.",
+      "speakers": [
+        {
+          "id": "javier",
+          "name": "Javier",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Júlia, esta es tu mesa.",
+          "translation": "Júlia, esta é a sua mesa.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-2",
+          "target": "¡Gracias! ¿Y esta silla?",
+          "translation": "Obrigada! E esta cadeira?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "Es tu silla. Y este es tu ordenador.",
+          "translation": "É a sua cadeira. E este é o seu computador.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-4",
+          "target": "¿Y aquel ordenador?",
+          "translation": "E aquele computador?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Es mi ordenador.",
+          "translation": "É o meu computador.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d1-6",
+          "target": "¿Y eso? ¿Qué es?",
+          "translation": "E isso? O que é?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-7",
+          "target": "Es una carpeta. ¡Bienvenida!",
+          "translation": "É uma pasta. Bem-vinda!",
+          "speaker": "javier"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Na mesa da sala",
+      "context": "Em casa, Júlia desenha na mesa da sala. Lucía chega e olha as coisas espalhadas.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "¿Qué es esto?",
+          "translation": "O que é isto?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Es una goma.",
+          "translation": "É uma borracha.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "¿Una goma? ¿Y esto?",
+          "translation": "Uma borracha? E isto?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-4",
+          "target": "Es un lápiz. Y esto es mi cuaderno.",
+          "translation": "É um lápis. E isto é o meu caderno.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¿Y ese móvil? ¿Es tu móvil?",
+          "translation": "E esse celular? É o seu celular?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-6",
+          "target": "No, es tu móvil, Lucía.",
+          "translation": "Não, é o seu celular, Lucía.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-7",
+          "target": "¡Ah, sí! ¡Gracias!",
+          "translation": "Ah, é! Obrigada!",
+          "speaker": "lucia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual artigo combina com mesa?",
+      "question": "___ mesa",
+      "options": [
+        "la",
+        "el",
+        "lo"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Mesa é feminino: la mesa.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é o artigo de \"um livro\"?",
+      "question": "___ libro",
+      "options": [
+        "un",
+        "uno",
+        "una"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Antes de substantivo masculino, uno vira un: un libro.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o demonstrativo de algo perto de quem fala.",
+      "text": "[[a]] cuaderno es de papel.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Este"
+          ]
+        }
+      ],
+      "explanation": "Perto de quem fala: este (masculino).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Pergunte o que é uma coisa que está longe de você e de quem ouve.",
+      "text": "¿Qué es [[a]]?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "aquello"
+          ]
+        }
+      ],
+      "explanation": "Longe dos dois, sem saber o nome: aquello.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa.",
+      "question": "Este livro é de papel.",
+      "options": [
+        "Este libro es de papel.",
+        "Esto libro es de papel.",
+        "Lo libro es de papel."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Esto nunca vem antes de substantivo, e lo não é artigo de substantivo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: em espanhol, goma é…",
+      "question": "goma",
+      "options": [
+        "borracha (de apagar)",
+        "bêbada",
+        "cola"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Goma = borracha de apagar. Borracha, em espanhol, é bêbada.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz \"celular\" na Espanha?",
+      "question": "celular",
+      "options": [
+        "el móvil",
+        "el ordenador",
+        "la carpeta"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Na Espanha, el móvil; na América, el celular.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é una carpeta?",
+      "question": "carpeta",
+      "options": [
+        "uma pasta de papéis",
+        "um carpete",
+        "um caderno"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Carpeta = pasta. O carpete é la alfombra.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s4",
+      "mode": "choose_text",
+      "options": [
+        "Es una goma, no es un bolígrafo.",
+        "Es una goma, no es un cuaderno.",
+        "Es una mesa, no es un bolígrafo."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s14",
+      "mode": "choose_translation",
+      "options": [
+        "Um lápis e uma caneta, por favor.",
+        "Um livro e uma caneta, por favor.",
+        "Um lápis e uma borracha, por favor."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta.",
+      "sentenceId": "s13",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "O computador está longe de você e de quem ouve. O que você diz?",
+      "question": "computador lá longe",
+      "options": [
+        "aquel ordenador",
+        "este ordenador",
+        "ese ordenador"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Longe dos dois: aquel.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a pergunta.",
+      "sentenceId": "s1",
+      "mode": "dictation",
+      "accept": [
+        "¿Qué es esto?"
+      ],
+      "explanation": "Qué com acento, porque é pergunta.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6",
+        "d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l4",
+  "topicId": "basico-t2",
+  "title": "Katakana: マ〜ヨ e o traço de alongamento ー",
+  "summary": "As fileiras マ e ヤ e a marca ー, que alonga a vogal em quase toda palavra estrangeira.",
+  "objectives": [
+    "Ler e escrever マミムメモ e ヤユヨ",
+    "Usar ー para vogais longas no katakana",
+    "Ler palavras como コーヒー, ケーキ e タクシー"
+  ],
+  "estimatedMinutes": 22,
+  "xp": 40,
+  "characters": [
+    {
+      "id": "k-ma",
+      "char": "マ",
+      "script": "katakana",
+      "romaji": "ma",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "トマト",
+          "meaning": "tomate",
+          "vocabId": "v-tomato"
+        }
+      ],
+      "mnemonic": "Um triângulo de ponta-cabeça com rabinho: **ma**."
+    },
+    {
+      "id": "k-mi",
+      "char": "ミ",
+      "script": "katakana",
+      "romaji": "mi",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "ミキサー",
+          "meaning": "liquidificador",
+          "vocabId": "v-mikisaa"
+        }
+      ],
+      "mnemonic": "Três tracinhos: é o 三 (três) inclinado."
+    },
+    {
+      "id": "k-mu",
+      "char": "ム",
+      "script": "katakana",
+      "romaji": "mu",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ハム",
+          "meaning": "presunto",
+          "vocabId": "v-hamu"
+        }
+      ],
+      "mnemonic": "Um nariz de perfil com uma pinta à direita: \"**mu**\"."
+    },
+    {
+      "id": "k-me",
+      "char": "メ",
+      "script": "katakana",
+      "romaji": "me",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "メモ",
+          "meaning": "anotação",
+          "vocabId": "v-memo"
+        },
+        {
+          "word": "アニメ",
+          "meaning": "anime",
+          "vocabId": "v-anime"
+        }
+      ],
+      "mnemonic": "Um **X** com um traço longo e um curto."
+    },
+    {
+      "id": "k-mo",
+      "char": "モ",
+      "script": "katakana",
+      "romaji": "mo",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "メモ",
+          "meaning": "anotação",
+          "vocabId": "v-memo"
+        }
+      ],
+      "mnemonic": "Igual ao hiragana も, mas sem a curva do alto."
+    },
+    {
+      "id": "k-ya",
+      "char": "ヤ",
+      "script": "katakana",
+      "romaji": "ya",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "タイヤ",
+          "meaning": "pneu",
+          "vocabId": "v-taiya"
+        }
+      ],
+      "mnemonic": "Igual a や, mas sem o pontinho."
+    },
+    {
+      "id": "k-yu",
+      "char": "ユ",
+      "script": "katakana",
+      "romaji": "yu",
+      "strokeCount": 2,
+      "examples": [],
+      "mnemonic": "Parece コ ao contrário, com a base mais comprida."
+    },
+    {
+      "id": "k-yo",
+      "char": "ヨ",
+      "script": "katakana",
+      "romaji": "yo",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "ヨーヨー",
+          "meaning": "ioiô"
+        }
+      ],
+      "mnemonic": "Um **E** espelhado."
+    },
+    {
+      "id": "k-choon",
+      "char": "ー",
+      "script": "katakana",
+      "romaji": "(alonga a vogal)",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "コーヒー",
+          "meaning": "café",
+          "vocabId": "v-kouhii"
+        },
+        {
+          "word": "ケーキ",
+          "meaning": "bolo",
+          "vocabId": "v-keeki"
+        }
+      ],
+      "mnemonic": "Um traço só, no sentido da escrita: deitado no texto horizontal, **em pé** no texto vertical."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-kouhii",
+      "term": "コーヒー",
+      "meaning": "café (a bebida)",
+      "pos": "substantivo",
+      "transliteration": "kōhī",
+      "exampleSentenceIds": [
+        "s-kouhii"
+      ],
+      "note": "Veio do holandês *koffie*. A cafeteria é きっさてん ou カフェ."
+    },
+    {
+      "id": "v-nooto",
+      "term": "ノート",
+      "meaning": "caderno",
+      "pos": "substantivo",
+      "transliteration": "nōto",
+      "exampleSentenceIds": [
+        "s-nooto"
+      ],
+      "note": "Falso amigo: o notebook (computador) é ノートパソコン."
+    },
+    {
+      "id": "v-memo",
+      "term": "メモ",
+      "meaning": "anotação; bilhete",
+      "pos": "substantivo",
+      "transliteration": "memo",
+      "exampleSentenceIds": [
+        "s-memo"
+      ]
+    },
+    {
+      "id": "v-takushii",
+      "term": "タクシー",
+      "meaning": "táxi",
+      "pos": "substantivo",
+      "transliteration": "takushī",
+      "exampleSentenceIds": [
+        "s-takushii"
+      ]
+    },
+    {
+      "id": "v-keeki",
+      "term": "ケーキ",
+      "meaning": "bolo",
+      "pos": "substantivo",
+      "transliteration": "kēki",
+      "exampleSentenceIds": [
+        "s-keeki"
+      ]
+    },
+    {
+      "id": "v-anime",
+      "term": "アニメ",
+      "meaning": "anime; desenho animado",
+      "pos": "substantivo",
+      "transliteration": "anime",
+      "exampleSentenceIds": [
+        "s-anime"
+      ]
+    },
+    {
+      "id": "v-tomato",
+      "term": "トマト",
+      "meaning": "tomate",
+      "pos": "substantivo",
+      "transliteration": "tomato",
+      "exampleSentenceIds": [
+        "s-tomato"
+      ]
+    },
+    {
+      "id": "v-hamu",
+      "term": "ハム",
+      "meaning": "presunto",
+      "pos": "substantivo",
+      "transliteration": "hamu",
+      "exampleSentenceIds": [
+        "s-hamu"
+      ]
+    },
+    {
+      "id": "v-mekishiko",
+      "term": "メキシコ",
+      "meaning": "México",
+      "pos": "substantivo (país)",
+      "transliteration": "mekishiko",
+      "exampleSentenceIds": [
+        "s-mekishiko"
+      ]
+    },
+    {
+      "id": "v-mikisaa",
+      "term": "ミキサー",
+      "meaning": "liquidificador",
+      "pos": "substantivo",
+      "transliteration": "mikisā",
+      "exampleSentenceIds": [
+        "s-mikisaa"
+      ]
+    },
+    {
+      "id": "v-taiya",
+      "term": "タイヤ",
+      "meaning": "pneu",
+      "pos": "substantivo",
+      "transliteration": "taiya",
+      "exampleSentenceIds": [
+        "s-taiya"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras-my",
+      "title": "Fileiras M e Y",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "M",
+              "マ",
+              "ミ",
+              "ム",
+              "メ",
+              "モ"
+            ],
+            [
+              "Y",
+              "ヤ",
+              "—",
+              "ユ",
+              "—",
+              "ヨ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Cuidado com **マ × ム** (マ tem o rabinho para baixo; ム é um triângulo fechado com uma pinta) e **メ × ナ** (メ é um X; ナ é uma cruz)."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-choon-katakana",
+      "title": "ー: vogal longa no katakana",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "No hiragana, a vogal longa se escreve com uma vogal extra (ほんとう). No katakana, usa-se o traço **ー**, que estica a vogal anterior por **1 tempo**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Palavra",
+            "Romaji",
+            "Origem"
+          ],
+          "rows": [
+            [
+              "コーヒー",
+              "kōhī",
+              "koffie / coffee"
+            ],
+            [
+              "ケーキ",
+              "kēki",
+              "cake"
+            ],
+            [
+              "タクシー",
+              "takushī",
+              "taxi"
+            ],
+            [
+              "ノート",
+              "nōto",
+              "note(book)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Regra prática: a sílaba **tônica** ou longa da palavra original costuma ganhar ー. *Cake* (\"keik\") → ケーキ; *taxi* → タクシー."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Esquecer o ー muda ou estraga a palavra: ケーキ (bolo) × ケキ (não existe)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-keeki"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-keki"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e7"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-kouhii",
+      "target": "コーヒー",
+      "translation": "café (a bebida)",
+      "transliteration": "kōhī"
+    },
+    {
+      "id": "s-nooto",
+      "target": "ノート",
+      "translation": "caderno",
+      "transliteration": "nōto"
+    },
+    {
+      "id": "s-memo",
+      "target": "メモ",
+      "translation": "anotação; bilhete",
+      "transliteration": "memo"
+    },
+    {
+      "id": "s-takushii",
+      "target": "タクシー",
+      "translation": "táxi",
+      "transliteration": "takushī"
+    },
+    {
+      "id": "s-keeki",
+      "target": "ケーキ",
+      "translation": "bolo",
+      "transliteration": "kēki"
+    },
+    {
+      "id": "s-anime",
+      "target": "アニメ",
+      "translation": "anime; desenho animado",
+      "transliteration": "anime"
+    },
+    {
+      "id": "s-tomato",
+      "target": "トマト",
+      "translation": "tomate",
+      "transliteration": "tomato"
+    },
+    {
+      "id": "s-hamu",
+      "target": "ハム",
+      "translation": "presunto",
+      "transliteration": "hamu"
+    },
+    {
+      "id": "s-mekishiko",
+      "target": "メキシコ",
+      "translation": "México",
+      "transliteration": "mekishiko"
+    },
+    {
+      "id": "s-mikisaa",
+      "target": "ミキサー",
+      "translation": "liquidificador",
+      "transliteration": "mikisā"
+    },
+    {
+      "id": "s-taiya",
+      "target": "タイヤ",
+      "translation": "pneu",
+      "transliteration": "taiya"
+    },
+    {
+      "id": "s-keki",
+      "target": "ケキ",
+      "translation": "(sem alongar: palavra que não existe)",
+      "transliteration": "keki"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "O ー estica o **e**: kē-ki.",
+      "type": "multiple_choice",
+      "question": "ケーキ",
+      "options": [
+        "kēki",
+        "keki",
+        "kekī"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "type": "multiple_choice",
+      "question": "ム",
+      "options": [
+        "mu",
+        "ma",
+        "yu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "explanation": "ユ tem a base comprida; コ (ko) não.",
+      "type": "multiple_choice",
+      "question": "ユ",
+      "options": [
+        "yu",
+        "ko",
+        "yo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"me\"?",
+      "type": "multiple_choice",
+      "question": "me",
+      "options": [
+        "メ",
+        "ナ",
+        "ヌ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"ma\"?",
+      "type": "multiple_choice",
+      "question": "ma",
+      "options": [
+        "マ",
+        "ム",
+        "ア"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "type": "multiple_choice",
+      "question": "ヨ",
+      "options": [
+        "よ",
+        "ゆ",
+        "こ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kouhii",
+      "mode": "choose_text",
+      "options": [
+        "ココア",
+        "コーヒー",
+        "ケーキ"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-nooto",
+      "mode": "choose_text",
+      "options": [
+        "ノート",
+        "ノト",
+        "メモ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-takushii",
+      "mode": "choose_translation",
+      "options": [
+        "táxi",
+        "tomate",
+        "presunto"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-tomato",
+      "mode": "dictation",
+      "accept": [
+        "トマト"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-mekishiko",
+      "mode": "dictation",
+      "accept": [
+        "メキシコ"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "explanation": "ノート é o **caderno**. O computador é ノートパソコン.",
+      "type": "multiple_choice",
+      "question": "ノート",
+      "options": [
+        "caderno",
+        "computador",
+        "bolo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"kēki\" (bolo).",
+      "type": "ordering",
+      "tokens": [
+        "ケ",
+        "ー",
+        "キ"
+      ],
+      "distractors": [
+        "ク",
+        "イ"
+      ]
+    },
+    {
+      "id": "e14",
+      "skill": "writing",
+      "prompt": "Complete \"anime\".",
+      "type": "fill_blank",
+      "text": "アニ[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "メ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "メ",
+        "ナ",
+        "ヌ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t3-l3",
+  "topicId": "basico-t3",
+  "title": "No bairro",
+  "summary": "Pergunte o que há no bairro, diga onde ficam os lugares e chame a atenção de alguém com oye e oiga.",
+  "objectives": [
+    "Perguntar ¿Hay un… por aquí?",
+    "Dizer onde fica um lugar com está, cerca de e lejos de",
+    "Chamar a atenção com oye, oiga, perdona e perdone",
+    "Ler placas e não confundir tienda"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-barrio",
+      "term": "el barrio",
+      "meaning": "o bairro",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈbarjo/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "O **rr** é vibrante múltipla: ba**rr**io."
+    },
+    {
+      "id": "v-calle",
+      "term": "la calle",
+      "meaning": "a rua",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈkaʝe/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "O **ll** soa /ʝ/: ca-ye. Não é o lh do português."
+    },
+    {
+      "id": "v-plaza",
+      "term": "la plaza",
+      "meaning": "a praça",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈplaθa/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-banco",
+      "term": "el banco",
+      "meaning": "o banco (agência; assento)",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈbanko/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-supermercado",
+      "term": "el supermercado",
+      "meaning": "o supermercado",
+      "pos": "subst. m.",
+      "transliteration": "/el supeɾmeɾˈkado/",
+      "exampleSentenceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "v-farmacia",
+      "term": "la farmacia",
+      "meaning": "a farmácia",
+      "pos": "subst. f.",
+      "transliteration": "/la faɾˈmaθja/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Sem acento: far-MA-cia. A sílaba forte é a mesma do português."
+    },
+    {
+      "id": "v-tienda",
+      "term": "la tienda",
+      "meaning": "a loja",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈtjenda/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Falso amigo: **tienda** = loja ≠ **tenda** do português. A barraca de acampar é la tienda de campaña.",
+      "tags": [
+        "falso-amigo"
+      ]
+    },
+    {
+      "id": "v-parque",
+      "term": "el parque",
+      "meaning": "o parque",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈpaɾke/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-restaurante",
+      "term": "el restaurante",
+      "meaning": "o restaurante",
+      "pos": "subst. m.",
+      "transliteration": "/el restawˈɾante/",
+      "exampleSentenceIds": [
+        "s8"
+      ]
+    },
+    {
+      "id": "v-hospital",
+      "term": "el hospital",
+      "meaning": "o hospital",
+      "pos": "subst. m.",
+      "transliteration": "/el ospiˈtal/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "O **h** é mudo e o **l** final é claro: os-pi-TAL."
+    },
+    {
+      "id": "v-estacion",
+      "term": "la estación",
+      "meaning": "a estação",
+      "pos": "subst. f.",
+      "transliteration": "/la estaˈθjon/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "Plural sem acento: las estaciones. La estación de metro, la estación de tren."
+    },
+    {
+      "id": "v-museo",
+      "term": "el museo",
+      "meaning": "o museu",
+      "pos": "subst. m.",
+      "transliteration": "/el muˈseo/",
+      "exampleSentenceIds": [
+        "s7"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "¿Hay un… por aquí? e el… está…",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar se existe um lugar por perto: **¿Hay un/una… por aquí?** Para dizer onde fica um lugar conhecido: **el/la… está…**. A resposta curta usa **uno** ou **una**: **Sí, hay uno en la plaza.**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "text",
+          "md": "**Cerca de** (perto de) e **lejos de** (longe de) também levam **de**: **cerca de la estación**, **lejos del parque**. Sem o lugar, ficam sozinhos: **Está cerca.** / **Está lejos.**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ ¿Tiene un banco por aquí? → ✓ ¿Hay un banco por aquí?\n\n✗ Hay el museo cerca. → ✓ El museo está cerca.\n\nPara perguntar se existe: **hay**. Para um lugar conhecido: **está**."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Oye, oiga, perdona, perdone",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para chamar a atenção de alguém na rua:\n\n- com **tú**: **oye** (ei, escuta) e **perdona** (desculpa);\n- com **usted**: **oiga** e **perdone**.\n\nSão fórmulas fixas: a gramática por trás delas (o imperativo) fica para o A2."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: o **rr** de **barrio** e o **r** depois de **l**, **n** ou **s** são vibrantes múltiplos. Compare **pero** (mas) e **perro** (cachorro): um toque ou vários."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nas portas da Espanha, **TIRAR** quer dizer **puxar** (não atirar) e **EMPUJAR** quer dizer **empurrar**. Outras placas comuns: **ABIERTO** (aberto), **CERRADO** (fechado), **SALIDA** (saída), **ASEOS** (banheiros). A farmácia tem uma cruz verde."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e5",
+        "e6",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Mi barrio es Lavapiés.",
+      "translation": "Meu bairro é Lavapiés."
+    },
+    {
+      "id": "s2",
+      "target": "¿Hay un supermercado por aquí?",
+      "translation": "Tem um supermercado por aqui?"
+    },
+    {
+      "id": "s3",
+      "target": "Sí, hay uno al lado de la farmacia.",
+      "translation": "Tem, tem um ao lado da farmácia."
+    },
+    {
+      "id": "s4",
+      "target": "El banco está en la plaza, delante del parque.",
+      "translation": "O banco fica na praça, na frente do parque."
+    },
+    {
+      "id": "s5",
+      "target": "Hay muchas tiendas en mi calle.",
+      "translation": "Há muitas lojas na minha rua."
+    },
+    {
+      "id": "s6",
+      "target": "El hospital está lejos.",
+      "translation": "O hospital fica longe."
+    },
+    {
+      "id": "s7",
+      "target": "El museo está cerca de la estación.",
+      "translation": "O museu fica perto da estação."
+    },
+    {
+      "id": "s8",
+      "target": "No hay restaurantes en esta calle.",
+      "translation": "Não há restaurantes nesta rua."
+    },
+    {
+      "id": "s9",
+      "target": "¿Dónde está la estación?",
+      "translation": "Onde fica a estação?"
+    },
+    {
+      "id": "s10",
+      "target": "Oye, ¿dónde está la calle del Olivo?",
+      "translation": "Ei, onde fica a rua do Olivo?"
+    },
+    {
+      "id": "s11",
+      "target": "Perdone, ¿hay una farmacia cerca?",
+      "translation": "Desculpe, tem uma farmácia perto?",
+      "register": "polite"
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Procurando o supermercado",
+      "context": "Júlia encontra doña Carmen na porta do prédio e pergunta o que há no bairro.",
+      "speakers": [
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "carmen",
+          "name": "Carmen",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Perdone, doña Carmen. ¿Hay un supermercado por aquí?",
+          "translation": "Com licença, dona Carmen. Tem um supermercado por aqui?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Sí, hay uno en mi calle, al lado de la farmacia.",
+          "translation": "Tem, tem um na minha rua, ao lado da farmácia.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Y hay un banco cerca?",
+          "translation": "E tem um banco perto?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-4",
+          "target": "Sí, el banco está en la plaza, delante del parque.",
+          "translation": "Tem, o banco fica na praça, na frente do parque.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-5",
+          "target": "¿Y el museo? ¿Está lejos?",
+          "translation": "E o museu? Fica longe?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-6",
+          "target": "No, está cerca, al lado de la estación.",
+          "translation": "Não, fica perto, ao lado da estação.",
+          "speaker": "carmen"
+        },
+        {
+          "id": "d1-7",
+          "target": "¡Gracias, doña Carmen!",
+          "translation": "Obrigada, dona Carmen!",
+          "speaker": "julia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Oye, Mateo",
+      "context": "Lucía precisa de um carregador e pergunta ao Mateo por uma loja de celulares.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Oye, Mateo, ¿hay una tienda de móviles en el barrio?",
+          "translation": "Ei, Mateo, tem uma loja de celulares no bairro?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-2",
+          "target": "Sí, hay una en la calle del Olivo.",
+          "translation": "Tem, tem uma na rua do Olivo.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d2-3",
+          "target": "¿En la calle del Olivo? ¡Es mi calle!",
+          "translation": "Na rua do Olivo? É a minha rua!",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-4",
+          "target": "Sí, está al lado del restaurante.",
+          "translation": "É, fica ao lado do restaurante.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d2-5",
+          "target": "¡Gracias, Mateo!",
+          "translation": "Obrigada, Mateo!",
+          "speaker": "lucia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a pergunta certa: \"Tem um banco por aqui?\"",
+      "question": "Tem um banco por aqui?",
+      "options": [
+        "¿Hay un banco por aquí?",
+        "¿Tiene un banco por aquí?",
+        "¿Está un banco por aquí?"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Para perguntar se existe: hay.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"O museu fica perto.\"",
+      "question": "O museu fica perto.",
+      "options": [
+        "El museo está cerca.",
+        "Hay el museo cerca.",
+        "El museo es cerca."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Lugar conhecido (el museo): está.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"Tem uma farmácia por aqui?\"",
+      "text": "¿[[a]] una farmacia por aquí?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Hay"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O hospital fica longe.\"",
+      "text": "El hospital está [[a]].",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "lejos"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você quer falar com uma senhora desconhecida na rua. Como começa?",
+      "question": "Com licença…",
+      "options": [
+        "Perdone…",
+        "Oye…",
+        "Perdona…"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Com usted: perdone ou oiga.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Na porta está escrito TIRAR. O que você faz?",
+      "question": "TIRAR",
+      "options": [
+        "Puxo a porta",
+        "Empurro a porta",
+        "Atiro algo"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Tirar = puxar. Empujar = empurrar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: em espanhol, tienda é…",
+      "question": "tienda",
+      "options": [
+        "a loja",
+        "a barraca",
+        "a tenda de feira"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Tienda = loja.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s7",
+      "mode": "choose_text",
+      "options": [
+        "El museo está cerca de la estación.",
+        "El museo está lejos de la estación.",
+        "El banco está cerca de la estación."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s5",
+      "mode": "choose_translation",
+      "options": [
+        "Há muitas lojas na minha rua.",
+        "Não há lojas na minha rua.",
+        "Há muitas lojas no meu bairro."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s4",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a pergunta.",
+      "sentenceId": "s2",
+      "mode": "dictation",
+      "accept": [
+        "¿Hay un supermercado por aquí?"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você chama o Mateo, um amigo. O que diz?",
+      "question": "Ei, Mateo…",
+      "options": [
+        "Oye, Mateo…",
+        "Oiga, Mateo…"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Com tú: oye. Com usted: oiga.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

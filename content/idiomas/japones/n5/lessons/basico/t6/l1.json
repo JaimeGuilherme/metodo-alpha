@@ -1,0 +1,922 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l1",
+  "topicId": "basico-t6",
+  "title": "Adjetivos い: 大きい, 高い, 新しい…",
+  "summary": "Os adjetivos terminados em い: afirmativa, negativa (〜くないです), antes do substantivo e a exceção いい. Kanji: 大, 小, 高, 安, 新 e 古.",
+  "objectives": [
+    "Descrever coisas com adjetivos い + です",
+    "Negar com 〜くないです (e いい → よくないです)",
+    "Usar o adjetivo antes do substantivo (高い かばん)",
+    "Ler e escrever 大, 小, 高, 安, 新 e 古"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "大",
+      "小",
+      "高",
+      "安",
+      "新",
+      "古"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-dai",
+      "char": "大",
+      "script": "kanji",
+      "meaning": "grande",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ダイ",
+            "タイ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "おお.きい"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{大|おお}きい",
+          "meaning": "grande",
+          "vocabId": "v-ookii"
+        },
+        {
+          "word": "{大学|だいがく}",
+          "meaning": "universidade"
+        },
+        {
+          "word": "{大人|おとな}",
+          "meaning": "adulto"
+        }
+      ],
+      "mnemonic": "Uma pessoa de braços bem abertos: grande."
+    },
+    {
+      "id": "k-shou",
+      "char": "小",
+      "script": "kanji",
+      "meaning": "pequeno",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ショウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ちい.さい",
+            "こ",
+            "お"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{小|ちい}さい",
+          "meaning": "pequeno",
+          "vocabId": "v-chiisai"
+        },
+        {
+          "word": "{小学生|しょうがくせい}",
+          "meaning": "aluno do ensino fundamental"
+        }
+      ],
+      "mnemonic": "Um traço no meio e dois pedacinhos ao lado: pequeno."
+    },
+    {
+      "id": "k-taka",
+      "char": "高",
+      "script": "kanji",
+      "meaning": "alto; caro",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "コウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "たか.い"
+          ]
+        }
+      ],
+      "strokeCount": 10,
+      "examples": [
+        {
+          "word": "{高|たか}い",
+          "meaning": "alto; caro",
+          "vocabId": "v-takai"
+        },
+        {
+          "word": "{高校|こうこう}",
+          "meaning": "ensino médio"
+        }
+      ],
+      "mnemonic": "Uma torre alta, com andares e um telhado."
+    },
+    {
+      "id": "k-yasu",
+      "char": "安",
+      "script": "kanji",
+      "meaning": "barato; tranquilo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "アン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "やす.い"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{安|やす}い",
+          "meaning": "barato",
+          "vocabId": "v-yasui"
+        }
+      ],
+      "mnemonic": "Uma mulher (女) protegida sob o telhado: tranquilidade. Daí, \"barato\" (que não preocupa)."
+    },
+    {
+      "id": "k-shin",
+      "char": "新",
+      "script": "kanji",
+      "meaning": "novo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "あたら.しい"
+          ]
+        }
+      ],
+      "strokeCount": 13,
+      "examples": [
+        {
+          "word": "{新|あたら}しい",
+          "meaning": "novo",
+          "vocabId": "v-atarashii"
+        },
+        {
+          "word": "{新聞|しんぶん}",
+          "meaning": "jornal"
+        }
+      ],
+      "mnemonic": "Uma árvore (木) recém-cortada pelo machado (斤): madeira nova."
+    },
+    {
+      "id": "k-furu",
+      "char": "古",
+      "script": "kanji",
+      "meaning": "velho; antigo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "コ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ふる.い"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{古|ふる}い",
+          "meaning": "velho; antigo",
+          "vocabId": "v-furui"
+        }
+      ],
+      "mnemonic": "Dez (十) gerações de bocas (口) contando a mesma história: antigo."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ookii",
+      "term": "{大|おお}きい",
+      "meaning": "grande",
+      "pos": "adjetivo い",
+      "transliteration": "ookii",
+      "exampleSentenceIds": [
+        "s-ookii"
+      ]
+    },
+    {
+      "id": "v-chiisai",
+      "term": "{小|ちい}さい",
+      "meaning": "pequeno",
+      "pos": "adjetivo い",
+      "transliteration": "chiisai",
+      "exampleSentenceIds": [
+        "s-chiisai"
+      ]
+    },
+    {
+      "id": "v-takai",
+      "term": "{高|たか}い",
+      "meaning": "caro; alto",
+      "pos": "adjetivo い",
+      "transliteration": "takai",
+      "exampleSentenceIds": [
+        "s-takai",
+        "s-takai2"
+      ],
+      "note": "Serve para preço (caro) e altura (alto)."
+    },
+    {
+      "id": "v-yasui",
+      "term": "{安|やす}い",
+      "meaning": "barato",
+      "pos": "adjetivo い",
+      "transliteration": "yasui",
+      "exampleSentenceIds": [
+        "s-yasui"
+      ]
+    },
+    {
+      "id": "v-atarashii",
+      "term": "{新|あたら}しい",
+      "meaning": "novo",
+      "pos": "adjetivo い",
+      "transliteration": "atarashii",
+      "exampleSentenceIds": [
+        "s-atarashii"
+      ]
+    },
+    {
+      "id": "v-furui",
+      "term": "{古|ふる}い",
+      "meaning": "velho; antigo (coisas)",
+      "pos": "adjetivo い",
+      "transliteration": "furui",
+      "exampleSentenceIds": [
+        "s-furui"
+      ],
+      "note": "Para pessoas idosas, não use 古い."
+    },
+    {
+      "id": "v-ii",
+      "term": "いい",
+      "meaning": "bom",
+      "pos": "adjetivo い (irregular)",
+      "transliteration": "ii",
+      "exampleSentenceIds": [
+        "s-ii"
+      ],
+      "note": "Negativa: よくないです (de よい)."
+    },
+    {
+      "id": "v-warui",
+      "term": "わるい",
+      "meaning": "ruim",
+      "pos": "adjetivo い",
+      "transliteration": "warui",
+      "exampleSentenceIds": [
+        "s-warui"
+      ]
+    },
+    {
+      "id": "v-muzukashii",
+      "term": "むずかしい",
+      "meaning": "difícil",
+      "pos": "adjetivo い",
+      "transliteration": "muzukashii",
+      "exampleSentenceIds": [
+        "s-muzukashii"
+      ]
+    },
+    {
+      "id": "v-yasashii",
+      "term": "やさしい",
+      "meaning": "fácil; gentil",
+      "pos": "adjetivo い",
+      "transliteration": "yasashii",
+      "exampleSentenceIds": [
+        "s-yasashii"
+      ],
+      "note": "\"Fácil\" e \"gentil\" têm kanji diferentes (易しい / 優しい), ambos fora do N5."
+    },
+    {
+      "id": "v-omoshiroi",
+      "term": "おもしろい",
+      "meaning": "interessante; divertido",
+      "pos": "adjetivo い",
+      "transliteration": "omoshiroi",
+      "exampleSentenceIds": [
+        "s-omoshiroi"
+      ]
+    },
+    {
+      "id": "v-oishii",
+      "term": "おいしい",
+      "meaning": "gostoso",
+      "pos": "adjetivo い",
+      "transliteration": "oishii",
+      "exampleSentenceIds": [
+        "s-oishii"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-i-adj",
+      "title": "Adjetivos い: afirmativa e negativa",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os **adjetivos い** terminam em い (大きい, 高い, おいしい). Na forma educada, basta acrescentar **です**. Para negar, troque o **い final por くない** + です."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmativa",
+            "Negativa"
+          ],
+          "rows": [
+            [
+              "{大|おお}きいです",
+              "{大|おお}き**くない**です"
+            ],
+            [
+              "{高|たか}いです",
+              "{高|たか}**くない**です"
+            ],
+            [
+              "おいしいです",
+              "おいし**くない**です"
+            ],
+            [
+              "いいです",
+              "**よくない**です"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**いい** é irregular: a negativa é **よくない**です (vem de よい, a forma antiga)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Também se ouve 高くありません: é a mesma negativa, um pouco mais formal."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yokunai"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-warui"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-i",
+          "title": "高い em três usos",
+          "dimensions": [
+            {
+              "key": "uso",
+              "label": "Uso",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Afirmativa"
+                },
+                {
+                  "key": "neg",
+                  "label": "Negativa"
+                },
+                {
+                  "key": "mae",
+                  "label": "Antes do substantivo"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "uso": "aff"
+              },
+              "sentenceId": "s-v-aff"
+            },
+            {
+              "coords": {
+                "uso": "neg"
+              },
+              "sentenceId": "s-v-neg"
+            },
+            {
+              "coords": {
+                "uso": "mae"
+              },
+              "sentenceId": "s-v-mae"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-i-mae",
+      "title": "Adjetivo い + substantivo",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Antes do substantivo, o adjetivo い entra **direto**, sem nada no meio: **高い 本** (livro caro), **新しい 車** (carro novo)."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Não coloque の entre os dois: nunca 高いの 本."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-takai2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-atarashii"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-furui"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e11"
+      ]
+    },
+    {
+      "id": "g-totemo",
+      "title": "とても e あまり: o grau",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**とても** = muito (com a afirmativa). **あまり** = não muito (com a negativa, como os verbos do Tópico 5)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-omoshiroi"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yokunai"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-ookii",
+      "target": "この かばんは {大|おお}きいです。",
+      "translation": "Esta bolsa é grande.",
+      "transliteration": "Kono kaban wa ookii desu."
+    },
+    {
+      "id": "s-chiisai",
+      "target": "わたしの へやは {小|ちい}さいです。",
+      "translation": "O meu quarto é pequeno.",
+      "transliteration": "Watashi no heya wa chiisai desu."
+    },
+    {
+      "id": "s-takai",
+      "target": "この とけいは {高|たか}いです。",
+      "translation": "Este relógio é caro.",
+      "transliteration": "Kono tokei wa takai desu."
+    },
+    {
+      "id": "s-takai2",
+      "target": "ふじ{山|さん}は {高|たか}い {山|やま}です。",
+      "translation": "O monte Fuji é uma montanha alta.",
+      "transliteration": "Fujisan wa takai yama desu."
+    },
+    {
+      "id": "s-yasui",
+      "target": "この {店|みせ}の パンは {安|やす}いです。",
+      "translation": "O pão desta loja é barato.",
+      "transliteration": "Kono mise no pan wa yasui desu."
+    },
+    {
+      "id": "s-atarashii",
+      "target": "{新|あたら}しい {車|くるま}を {買|か}いました。",
+      "translation": "Comprei um carro novo.",
+      "transliteration": "Atarashii kuruma o kaimashita."
+    },
+    {
+      "id": "s-furui",
+      "target": "これは {古|ふる}い {本|ほん}です。",
+      "translation": "Este é um livro antigo.",
+      "transliteration": "Kore wa furui hon desu."
+    },
+    {
+      "id": "s-ii",
+      "target": "{今日|きょう}は いい {日|ひ}です。",
+      "translation": "Hoje é um bom dia.",
+      "transliteration": "Kyō wa ii hi desu."
+    },
+    {
+      "id": "s-yokunai",
+      "target": "この カメラは あまり よくないです。",
+      "translation": "Esta câmera não é muito boa.",
+      "transliteration": "Kono kamera wa amari yokunai desu."
+    },
+    {
+      "id": "s-warui",
+      "target": "あの {店|みせ}は わるくないです。",
+      "translation": "Aquela loja não é ruim.",
+      "transliteration": "Ano mise wa warukunai desu."
+    },
+    {
+      "id": "s-muzukashii",
+      "target": "かんじは むずかしいです。",
+      "translation": "Kanji é difícil.",
+      "transliteration": "Kanji wa muzukashii desu."
+    },
+    {
+      "id": "s-yasashii",
+      "target": "{山田|やまだ}{先生|せんせい}は やさしいです。",
+      "translation": "O Prof. Yamada é gentil.",
+      "transliteration": "Yamada-sensei wa yasashii desu."
+    },
+    {
+      "id": "s-omoshiroi",
+      "target": "この まんがは とても おもしろいです。",
+      "translation": "Este mangá é muito divertido.",
+      "transliteration": "Kono manga wa totemo omoshiroi desu."
+    },
+    {
+      "id": "s-oishii",
+      "target": "{日本|にほん}の {魚|さかな}は おいしいです。",
+      "translation": "O peixe do Japão é gostoso.",
+      "transliteration": "Nihon no sakana wa oishii desu."
+    },
+    {
+      "id": "s-v-aff",
+      "target": "この {本|ほん}は {高|たか}いです。",
+      "translation": "Este livro é caro.",
+      "transliteration": "Kono hon wa takai desu."
+    },
+    {
+      "id": "s-v-neg",
+      "target": "この {本|ほん}は {高|たか}くないです。",
+      "translation": "Este livro não é caro.",
+      "transliteration": "Kono hon wa takakunai desu."
+    },
+    {
+      "id": "s-v-mae",
+      "target": "{高|たか}い {本|ほん}ですね。",
+      "translation": "Que livro caro, hein?",
+      "transliteration": "Takai hon desu ne."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-bolsa",
+      "title": "Na loja de bolsas",
+      "estimatedMinutes": 4,
+      "context": "A Ana procura uma bolsa nova numa loja de departamentos.",
+      "speakers": [
+        {
+          "id": "tenin",
+          "name": "Atendente",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "kb-1",
+          "speaker": "ana",
+          "target": "すみません、この かばんは いくらですか。",
+          "translation": "Com licença, quanto custa esta bolsa?",
+          "transliteration": "Sumimasen, kono kaban wa ikura desu ka."
+        },
+        {
+          "id": "kb-2",
+          "speaker": "tenin",
+          "target": "{一万二千|いちまんにせん}{円|えん}です。{新|あたら}しい かばんですよ。",
+          "translation": "Doze mil ienes. É uma bolsa nova, da coleção atual.",
+          "transliteration": "Ichiman nisen en desu. Atarashii kaban desu yo."
+        },
+        {
+          "id": "kb-3",
+          "speaker": "ana",
+          "target": "ちょっと {高|たか}いですね。{安|やす}い かばんは どれですか。",
+          "translation": "Está um pouco cara. Qual é a mais barata?",
+          "transliteration": "Chotto takai desu ne. Yasui kaban wa dore desu ka.",
+          "note": "ちょっと 高い = \"um pouco caro\": jeito suave de reclamar do preço."
+        },
+        {
+          "id": "kb-4",
+          "speaker": "tenin",
+          "target": "これは {三千|さんぜん}{円|えん}です。{安|やす}いですよ。",
+          "translation": "Esta custa três mil ienes. É barata.",
+          "transliteration": "Kore wa sanzen en desu. Yasui desu yo."
+        },
+        {
+          "id": "kb-5",
+          "speaker": "ana",
+          "target": "でも、ちょっと {小|ちい}さいですね。",
+          "translation": "Mas é um pouco pequena, né?",
+          "transliteration": "Demo, chotto chiisai desu ne."
+        },
+        {
+          "id": "kb-6",
+          "speaker": "tenin",
+          "target": "じゃあ、これは いかがですか。{大|おお}きいです。そして、{五千|ごせん}{円|えん}です。",
+          "translation": "Então, que tal esta? É grande. E custa cinco mil ienes.",
+          "transliteration": "Jā, kore wa ikaga desu ka. Ookii desu. Soshite, gosen en desu."
+        },
+        {
+          "id": "kb-7",
+          "speaker": "ana",
+          "target": "{古|ふる}い かばんじゃありませんか。",
+          "translation": "Não é uma bolsa velha?",
+          "transliteration": "Furui kaban ja arimasen ka.",
+          "note": "Pergunta negativa (〜じゃありませんか) pede confirmação: \"não é…?\""
+        },
+        {
+          "id": "kb-8",
+          "speaker": "tenin",
+          "target": "いいえ、{新|あたら}しいですよ。とても いい かばんです。",
+          "translation": "Não, é nova. É uma ótima bolsa.",
+          "transliteration": "Iie, atarashii desu yo. Totemo ii kaban desu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete na negativa: \"Esta bolsa não é cara.\"",
+      "type": "fill_blank",
+      "text": "この かばんは {高|たか}[[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "くない"
+          ]
+        }
+      ],
+      "wordBank": [
+        "くない",
+        "い",
+        "じゃない"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é a negativa de いいです?",
+      "explanation": "いい é irregular: **よくない**.",
+      "type": "multiple_choice",
+      "question": "いいです",
+      "options": [
+        "よくないです",
+        "いくないです",
+        "いいじゃありません"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "type": "multiple_choice",
+      "question": "É um carro novo.",
+      "options": [
+        "{新|あたら}しい {車|くるま}です。",
+        "{新|あたら}しいの {車|くるま}です。",
+        "{新|あたら}しいな {車|くるま}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"Este mangá é muito divertido.\"",
+      "type": "fill_blank",
+      "text": "この まんがは [[1]] おもしろいです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "とても"
+          ]
+        }
+      ],
+      "wordBank": [
+        "とても",
+        "あまり",
+        "ぜんぜん"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "大きい",
+      "options": [
+        "おおきい",
+        "だいきい",
+        "たいきい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "新しい",
+      "options": [
+        "あたらしい",
+        "しんしい",
+        "あらたしい"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "やすい (barato)",
+      "options": [
+        "安",
+        "高",
+        "古"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "むずかしい",
+      "options": [
+        "difícil",
+        "fácil",
+        "divertido"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a atendente e responda: quanto custa a primeira bolsa?",
+      "type": "listening",
+      "sentenceId": "kb-2",
+      "mode": "choose_text",
+      "question": "かばんは いくらですか。",
+      "options": [
+        "{一万二千|いちまんにせん}{円|えん}",
+        "{三千|さんぜん}{円|えん}",
+        "{五千|ごせん}{円|えん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "kb-5",
+      "mode": "choose_text",
+      "question": "アナさんは {三千|さんぜん}{円|えん}の かばんを どう {言|い}いましたか。",
+      "options": [
+        "ちょっと {小|ちい}さい",
+        "ちょっと {高|たか}い",
+        "とても いい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Comprei um carro novo.\"",
+      "type": "ordering",
+      "tokens": [
+        "{新|あたら}しい",
+        "{車|くるま}",
+        "を",
+        "{買|か}いました"
+      ],
+      "distractors": [
+        "の"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-muzukashii",
+      "mode": "dictation",
+      "accept": [
+        "かんじは むずかしいです。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "A：{三千|さんぜん}{円|えん}・{小|ちい}さい・{新|あたら}しい\nB：{五千|ごせん}{円|えん}・{大|おお}きい・{新|あたら}しい\nC：{一万|いちまん}{円|えん}・{大|おお}きい・{古|ふる}い",
+      "question": "{新|あたら}しい {大|おお}きい かばんは どれですか。",
+      "options": [
+        "B",
+        "A",
+        "C"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

@@ -1,0 +1,879 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l2",
+  "topicId": "basico-t6",
+  "title": "Adjetivos な, o tempo e a natureza: しずか, きれい, 天気",
+  "summary": "Os adjetivos な (しずかな まち), a negativa じゃありません, as armadilhas きれい e きらい, e o vocabulário do clima. Kanji: 天, 気, 雨, 空 e 花.",
+  "objectives": [
+    "Usar adjetivos な na afirmativa e na negativa",
+    "Usar な antes do substantivo (しずかな まち)",
+    "Falar do tempo (天気, 雨, はれ, くもり)",
+    "Ler e escrever 天, 気, 雨, 空 e 花"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "天",
+      "気",
+      "雨",
+      "空",
+      "花"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-ten",
+      "char": "天",
+      "script": "kanji",
+      "meaning": "céu",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "テン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "あめ",
+            "あま"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{天気|てんき}",
+          "meaning": "tempo (clima)",
+          "vocabId": "v-tenki"
+        }
+      ],
+      "mnemonic": "Uma pessoa (大) com o céu (一) sobre a cabeça."
+    },
+    {
+      "id": "k-ki",
+      "char": "気",
+      "script": "kanji",
+      "meaning": "espírito; ar; energia",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "キ",
+            "ケ"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{天気|てんき}",
+          "meaning": "tempo (clima)",
+          "vocabId": "v-tenki"
+        },
+        {
+          "word": "{電気|でんき}",
+          "meaning": "luz; eletricidade"
+        }
+      ],
+      "mnemonic": "Vapor subindo de uma panela de arroz: energia, ar."
+    },
+    {
+      "id": "k-ame",
+      "char": "雨",
+      "script": "kanji",
+      "meaning": "chuva",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "あめ"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{雨|あめ}",
+          "meaning": "chuva",
+          "vocabId": "v-ame"
+        }
+      ],
+      "mnemonic": "Uma nuvem com gotas caindo."
+    },
+    {
+      "id": "k-sora",
+      "char": "空",
+      "script": "kanji",
+      "meaning": "céu; vazio",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "クウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "そら",
+            "あ.く",
+            "から"
+          ]
+        }
+      ],
+      "strokeCount": 8,
+      "examples": [
+        {
+          "word": "{空|そら}",
+          "meaning": "céu",
+          "vocabId": "v-sora"
+        }
+      ],
+      "mnemonic": "Um buraco (穴) aberto para cima: o céu, o vazio."
+    },
+    {
+      "id": "k-hana",
+      "char": "花",
+      "script": "kanji",
+      "meaning": "flor",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "カ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "はな"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{花|はな}",
+          "meaning": "flor"
+        },
+        {
+          "word": "お{花見|はなみ}",
+          "meaning": "contemplar as cerejeiras"
+        }
+      ],
+      "mnemonic": "Uma planta (艹) que se transforma (化): a flor."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-shizuka",
+      "term": "しずか",
+      "meaning": "silencioso; tranquilo",
+      "pos": "adjetivo な",
+      "transliteration": "shizuka",
+      "exampleSentenceIds": [
+        "s-shizuka"
+      ]
+    },
+    {
+      "id": "v-nigiyaka",
+      "term": "にぎやか",
+      "meaning": "animado; movimentado",
+      "pos": "adjetivo な",
+      "transliteration": "nigiyaka",
+      "exampleSentenceIds": [
+        "s-nigiyaka"
+      ]
+    },
+    {
+      "id": "v-kirei",
+      "term": "きれい",
+      "meaning": "bonito; limpo",
+      "pos": "adjetivo な",
+      "transliteration": "kirei",
+      "exampleSentenceIds": [
+        "s-kirei"
+      ],
+      "note": "Termina em い, mas é adjetivo **な**: きれいじゃありません."
+    },
+    {
+      "id": "v-genki",
+      "term": "げんき",
+      "meaning": "saudável; animado",
+      "pos": "adjetivo な",
+      "transliteration": "genki",
+      "exampleSentenceIds": [
+        "s-genki"
+      ],
+      "note": "おげんきですか = Como vai? Em kanji: 元気 (o 元 fica fora do N5)."
+    },
+    {
+      "id": "v-benri",
+      "term": "べんり",
+      "meaning": "prático; conveniente",
+      "pos": "adjetivo な",
+      "transliteration": "benri",
+      "exampleSentenceIds": [
+        "s-benri"
+      ]
+    },
+    {
+      "id": "v-shinsetsu",
+      "term": "しんせつ",
+      "meaning": "gentil; prestativo",
+      "pos": "adjetivo な",
+      "transliteration": "shinsetsu",
+      "exampleSentenceIds": [
+        "s-shinsetsu"
+      ]
+    },
+    {
+      "id": "v-yuumei",
+      "term": "ゆうめい",
+      "meaning": "famoso",
+      "pos": "adjetivo な",
+      "transliteration": "yūmei",
+      "exampleSentenceIds": [
+        "s-yuumei"
+      ]
+    },
+    {
+      "id": "v-tenki",
+      "term": "{天気|てんき}",
+      "meaning": "tempo (clima)",
+      "pos": "substantivo",
+      "transliteration": "tenki",
+      "exampleSentenceIds": [
+        "s-tenki"
+      ],
+      "note": "いい 天気 = tempo bom."
+    },
+    {
+      "id": "v-ame",
+      "term": "{雨|あめ}",
+      "meaning": "chuva",
+      "pos": "substantivo",
+      "transliteration": "ame",
+      "exampleSentenceIds": [
+        "s-ame"
+      ]
+    },
+    {
+      "id": "v-sora",
+      "term": "{空|そら}",
+      "meaning": "céu",
+      "pos": "substantivo",
+      "transliteration": "sora",
+      "exampleSentenceIds": [
+        "s-sora"
+      ]
+    },
+    {
+      "id": "v-hare",
+      "term": "はれ",
+      "meaning": "tempo ensolarado; céu limpo",
+      "pos": "substantivo",
+      "transliteration": "hare",
+      "exampleSentenceIds": [
+        "s-hare"
+      ]
+    },
+    {
+      "id": "v-kumori",
+      "term": "くもり",
+      "meaning": "tempo nublado",
+      "pos": "substantivo",
+      "transliteration": "kumori",
+      "exampleSentenceIds": [
+        "s-hare"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-na-adj",
+      "title": "Adjetivos な: afirmativa e negativa",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os **adjetivos な** se comportam como substantivos: **しずかです / しずかじゃありません**. O な só aparece antes de substantivo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Adjetivo い",
+            "Adjetivo な"
+          ],
+          "rows": [
+            [
+              "Afirmativa",
+              "{高|たか}いです",
+              "しずかです"
+            ],
+            [
+              "Negativa",
+              "{高|たか}くないです",
+              "しずか**じゃありません**"
+            ],
+            [
+              "+ substantivo",
+              "{高|たか}い {本|ほん}",
+              "しずか**な** まち"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Armadilha: **きれい** e **きらい** terminam em い, mas são adjetivos **な**: きれいじゃありません (nunca きれくない)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-amari"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-na",
+          "title": "しずか em três usos",
+          "dimensions": [
+            {
+              "key": "uso",
+              "label": "Uso",
+              "values": [
+                {
+                  "key": "aff",
+                  "label": "Afirmativa"
+                },
+                {
+                  "key": "neg",
+                  "label": "Negativa"
+                },
+                {
+                  "key": "mae",
+                  "label": "Antes do substantivo"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "uso": "aff"
+              },
+              "sentenceId": "s-v-aff"
+            },
+            {
+              "coords": {
+                "uso": "neg"
+              },
+              "sentenceId": "s-v-neg"
+            },
+            {
+              "coords": {
+                "uso": "mae"
+              },
+              "sentenceId": "s-v-mae"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-na-mae",
+      "title": "Adjetivo な + な + substantivo",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Antes do substantivo, o adjetivo な ganha **な**: しんせつ**な** 人, ゆうめい**な** レストラン, きれい**な** 花."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-shinsetsu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yuumei"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e11"
+      ]
+    },
+    {
+      "id": "g-tenki",
+      "title": "Falando do tempo",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Palavra",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "はれ",
+              "ensolarado"
+            ],
+            [
+              "くもり",
+              "nublado"
+            ],
+            [
+              "{雨|あめ}",
+              "chuva"
+            ],
+            [
+              "ゆき",
+              "neve"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Para o tempo, basta **[dia] は [tempo] です**: あしたは 雨です = amanhã vai chover."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "No Japão, falar do tempo é o jeito mais comum de puxar conversa: いい 天気ですね."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tenki"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hare"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ame"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-shizuka",
+      "target": "この こうえんは しずかです。",
+      "translation": "Este parque é tranquilo.",
+      "transliteration": "Kono kōen wa shizuka desu."
+    },
+    {
+      "id": "s-nigiyaka",
+      "target": "{駅|えき}の {前|まえ}は にぎやかです。",
+      "translation": "Em frente à estação é movimentado.",
+      "transliteration": "Eki no mae wa nigiyaka desu."
+    },
+    {
+      "id": "s-kirei",
+      "target": "{日本|にほん}の {花|はな}は きれいです。",
+      "translation": "As flores do Japão são bonitas.",
+      "transliteration": "Nihon no hana wa kirei desu."
+    },
+    {
+      "id": "s-genki",
+      "target": "{父|ちち}も {母|はは}も げんきです。",
+      "translation": "Meu pai e minha mãe estão bem.",
+      "transliteration": "Chichi mo haha mo genki desu."
+    },
+    {
+      "id": "s-benri",
+      "target": "{電車|でんしゃ}は べんりです。",
+      "translation": "O trem é prático.",
+      "transliteration": "Densha wa benri desu."
+    },
+    {
+      "id": "s-shinsetsu",
+      "target": "{山田|やまだ}さんは しんせつな {人|ひと}です。",
+      "translation": "A Sra. Yamada é uma pessoa gentil.",
+      "transliteration": "Yamada-san wa shinsetsu na hito desu."
+    },
+    {
+      "id": "s-yuumei",
+      "target": "ここは ゆうめいな レストランです。",
+      "translation": "Este é um restaurante famoso.",
+      "transliteration": "Koko wa yūmei na resutoran desu."
+    },
+    {
+      "id": "s-tenki",
+      "target": "{今日|きょう}は いい {天気|てんき}ですね。",
+      "translation": "Hoje o tempo está bom, né?",
+      "transliteration": "Kyō wa ii tenki desu ne."
+    },
+    {
+      "id": "s-ame",
+      "target": "あしたは {雨|あめ}です。",
+      "translation": "Amanhã vai chover.",
+      "transliteration": "Ashita wa ame desu."
+    },
+    {
+      "id": "s-sora",
+      "target": "{空|そら}が きれいです。",
+      "translation": "O céu está bonito.",
+      "transliteration": "Sora ga kirei desu.",
+      "note": "が marca o sujeito descrito (lição 4)."
+    },
+    {
+      "id": "s-hare",
+      "target": "{今日|きょう}は はれです。あしたは くもりです。",
+      "translation": "Hoje está ensolarado. Amanhã vai estar nublado.",
+      "transliteration": "Kyō wa hare desu. Ashita wa kumori desu."
+    },
+    {
+      "id": "s-v-aff",
+      "target": "この まちは しずかです。",
+      "translation": "Esta cidade é tranquila.",
+      "transliteration": "Kono machi wa shizuka desu."
+    },
+    {
+      "id": "s-v-neg",
+      "target": "この まちは しずかじゃありません。",
+      "translation": "Esta cidade não é tranquila.",
+      "transliteration": "Kono machi wa shizuka ja arimasen."
+    },
+    {
+      "id": "s-v-mae",
+      "target": "しずかな まちです。",
+      "translation": "É uma cidade tranquila.",
+      "transliteration": "Shizuka na machi desu."
+    },
+    {
+      "id": "s-amari",
+      "target": "この へやは あまり きれいじゃありません。",
+      "translation": "Este quarto não está muito limpo.",
+      "transliteration": "Kono heya wa amari kirei ja arimasen."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-tempo",
+      "title": "Como é Kyoto?",
+      "estimatedMinutes": 4,
+      "context": "Numa manhã de sol, a Sra. Sato e a Ana conversam sobre a viagem da Sra. Sato para Kyoto.",
+      "speakers": [
+        {
+          "id": "satou",
+          "name": "Sra. Sato",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tk-1",
+          "speaker": "satou",
+          "target": "{今日|きょう}は いい {天気|てんき}ですね。",
+          "translation": "Hoje o tempo está bom, né?",
+          "transliteration": "Kyō wa ii tenki desu ne."
+        },
+        {
+          "id": "tk-2",
+          "speaker": "ana",
+          "target": "ええ。きのうは {雨|あめ}でしたね。",
+          "translation": "É. Ontem choveu, né?",
+          "transliteration": "Ē. Kinō wa ame deshita ne."
+        },
+        {
+          "id": "tk-3",
+          "speaker": "satou",
+          "target": "らいしゅう、きょうとへ {行|い}きます。",
+          "translation": "Semana que vem vou a Kyoto.",
+          "transliteration": "Raishū, Kyōto e ikimasu."
+        },
+        {
+          "id": "tk-4",
+          "speaker": "ana",
+          "target": "いいですね。きょうとは しずかな まちですか。",
+          "translation": "Que legal. Kyoto é uma cidade tranquila?",
+          "transliteration": "Ii desu ne. Kyōto wa shizuka na machi desu ka."
+        },
+        {
+          "id": "tk-5",
+          "speaker": "satou",
+          "target": "いいえ、あまり しずかじゃありません。にぎやかです。",
+          "translation": "Não muito. É bem movimentada.",
+          "transliteration": "Iie, amari shizuka ja arimasen. Nigiyaka desu."
+        },
+        {
+          "id": "tk-6",
+          "speaker": "satou",
+          "target": "でも、おてらが とても きれいです。ゆうめいな おてらが おおいですよ。",
+          "translation": "Mas os templos são muito bonitos. Há muitos templos famosos.",
+          "transliteration": "Demo, otera ga totemo kirei desu. Yūmei na otera ga ōi desu yo.",
+          "note": "おてら = templo budista. 多い = muitos (lição 3)."
+        },
+        {
+          "id": "tk-7",
+          "speaker": "ana",
+          "target": "はるは お{花見|はなみ}も いいですね。",
+          "translation": "Na primavera, o hanami também deve ser lindo.",
+          "transliteration": "Haru wa ohanami mo ii desu ne.",
+          "note": "お花見: o costume de fazer piquenique sob as cerejeiras em flor."
+        },
+        {
+          "id": "tk-8",
+          "speaker": "satou",
+          "target": "ええ。さくらの {花|はな}は ほんとうに きれいですよ。",
+          "translation": "Sim. As flores de cerejeira são realmente lindas.",
+          "transliteration": "Ē. Sakura no hana wa hontō ni kirei desu yo."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete na negativa: \"Esta cidade não é tranquila.\"",
+      "type": "fill_blank",
+      "text": "この まちは しずか[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "じゃありません"
+          ]
+        }
+      ],
+      "wordBank": [
+        "じゃありません",
+        "くないです",
+        "です"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é a negativa de きれいです?",
+      "explanation": "きれい é adjetivo **な**, apesar do い no fim.",
+      "type": "multiple_choice",
+      "question": "きれいです",
+      "options": [
+        "きれいじゃありません",
+        "きれくないです",
+        "きれいくないです"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"É um restaurante famoso.\"",
+      "type": "fill_blank",
+      "text": "ゆうめい[[1]] レストランです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "な"
+          ]
+        }
+      ],
+      "wordBank": [
+        "な",
+        "の",
+        "い"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Como se diz \"Amanhã vai chover\"?",
+      "type": "multiple_choice",
+      "question": "Amanhã vai chover.",
+      "options": [
+        "あしたは {雨|あめ}です。",
+        "あしたは {雨|あめ}いです。",
+        "あしたは {雨|あめ}なです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "天気",
+      "options": [
+        "てんき",
+        "てんけ",
+        "あまき"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "雨",
+      "options": [
+        "あめ",
+        "う",
+        "そら"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "そら (céu)",
+      "options": [
+        "空",
+        "天",
+        "雨"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "べんり",
+      "options": [
+        "prático; conveniente",
+        "famoso",
+        "silencioso"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Sra. Sato e responda.",
+      "type": "listening",
+      "sentenceId": "tk-5",
+      "mode": "choose_text",
+      "question": "きょうとは どんな まちですか。",
+      "options": [
+        "にぎやか",
+        "しずか",
+        "{小|ちい}さい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda: como estava o tempo ontem?",
+      "type": "listening",
+      "sentenceId": "tk-2",
+      "mode": "choose_text",
+      "question": "きのうの {天気|てんき}は {何|なん}でしたか。",
+      "options": [
+        "{雨|あめ}",
+        "はれ",
+        "くもり"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"A Sra. Yamada é uma pessoa gentil.\"",
+      "type": "ordering",
+      "tokens": [
+        "{山田|やまだ}さんは",
+        "しんせつ",
+        "な",
+        "{人|ひと}",
+        "です"
+      ],
+      "distractors": [
+        "の"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-benri",
+      "mode": "dictation",
+      "accept": [
+        "でんしゃは べんりです。",
+        "電車はべんりです。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "{月|げつ}：はれ\n{火|か}：くもり\n{水|すい}：{雨|あめ}\n{木|もく}：{雨|あめ}\n{金|きん}：はれ",
+      "question": "{雨|あめ}は {何|なん}よう{日|び}ですか。",
+      "options": [
+        "{水|すい}よう{日|び}と {木|もく}よう{日|び}です。",
+        "{月|げつ}よう{日|び}と {金|きん}よう{日|び}です。",
+        "{火|か}よう{日|び}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

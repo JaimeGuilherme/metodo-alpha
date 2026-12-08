@@ -1,0 +1,814 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t6-l4",
+  "topicId": "basico-t6",
+  "title": "Gostos e habilidades: 〜が すき, 〜が 上手, どんな e 〜は〜が",
+  "summary": "Dizer do que você gosta e no que é bom com が, perguntar \"que tipo de…?\" com どんな e descrever com 〜は〜が (せが 高い). Kanji: 上, 下 e 手.",
+  "objectives": [
+    "Dizer gostos com 〜が すき / きらい / だいすき",
+    "Dizer habilidades com 〜が 上手 / 下手",
+    "Perguntar \"que tipo de…?\" com どんな",
+    "Descrever com 〜は〜が + adjetivo",
+    "Ler e escrever 上, 下 e 手"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "上",
+      "下",
+      "手"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-ue",
+      "char": "上",
+      "script": "kanji",
+      "meaning": "em cima; acima",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ジョウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "うえ",
+            "あ.がる",
+            "のぼ.る"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{上|うえ}",
+          "meaning": "em cima"
+        },
+        {
+          "word": "{上手|じょうず}",
+          "meaning": "habilidoso",
+          "vocabId": "v-jouzu"
+        }
+      ],
+      "mnemonic": "Uma marca acima da linha do chão."
+    },
+    {
+      "id": "k-shita",
+      "char": "下",
+      "script": "kanji",
+      "meaning": "embaixo; abaixo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "カ",
+            "ゲ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "した",
+            "さ.がる",
+            "くだ.さる"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{下|した}",
+          "meaning": "embaixo"
+        },
+        {
+          "word": "{下手|へた}",
+          "meaning": "ruim (em algo)",
+          "vocabId": "v-heta"
+        }
+      ],
+      "mnemonic": "Uma marca abaixo da linha."
+    },
+    {
+      "id": "k-te",
+      "char": "手",
+      "script": "kanji",
+      "meaning": "mão",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シュ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "て"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{手|て}",
+          "meaning": "mão",
+          "vocabId": "v-te"
+        },
+        {
+          "word": "{上手|じょうず}",
+          "meaning": "habilidoso",
+          "vocabId": "v-jouzu"
+        }
+      ],
+      "mnemonic": "Uma mão aberta, com os dedos e o pulso."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-suki",
+      "term": "すき",
+      "meaning": "gostar de",
+      "pos": "adjetivo な",
+      "transliteration": "suki",
+      "exampleSentenceIds": [
+        "s-suki"
+      ],
+      "note": "O que se gosta leva が: サッカーが すきです."
+    },
+    {
+      "id": "v-kirai",
+      "term": "きらい",
+      "meaning": "não gostar de; detestar",
+      "pos": "adjetivo な",
+      "transliteration": "kirai",
+      "exampleSentenceIds": [
+        "s-kirai"
+      ],
+      "note": "Termina em い, mas é adjetivo **な**: きらいじゃありません."
+    },
+    {
+      "id": "v-daisuki",
+      "term": "だいすき",
+      "meaning": "adorar",
+      "pos": "adjetivo な",
+      "transliteration": "daisuki",
+      "exampleSentenceIds": [
+        "s-daisuki"
+      ]
+    },
+    {
+      "id": "v-jouzu",
+      "term": "{上手|じょうず}",
+      "meaning": "habilidoso; bom em",
+      "pos": "adjetivo な",
+      "transliteration": "jōzu",
+      "exampleSentenceIds": [
+        "s-jouzu"
+      ],
+      "note": "Não se usa para si mesmo (soa presunçoso). Para você, use とくい (N4)."
+    },
+    {
+      "id": "v-heta",
+      "term": "{下手|へた}",
+      "meaning": "ruim em; sem jeito",
+      "pos": "adjetivo な",
+      "transliteration": "heta",
+      "exampleSentenceIds": [
+        "s-heta"
+      ]
+    },
+    {
+      "id": "v-donna",
+      "term": "どんな",
+      "meaning": "que tipo de…?",
+      "pos": "interrogativo",
+      "transliteration": "donna",
+      "exampleSentenceIds": [
+        "s-donna"
+      ]
+    },
+    {
+      "id": "v-uta",
+      "term": "うた",
+      "meaning": "canção; música (cantada)",
+      "pos": "substantivo",
+      "transliteration": "uta",
+      "exampleSentenceIds": [
+        "s-uta"
+      ]
+    },
+    {
+      "id": "v-ryouri",
+      "term": "りょうり",
+      "meaning": "culinária; comida (pratos)",
+      "pos": "substantivo",
+      "transliteration": "ryōri",
+      "exampleSentenceIds": [
+        "s-ryouri"
+      ]
+    },
+    {
+      "id": "v-supootsu",
+      "term": "スポーツ",
+      "meaning": "esporte",
+      "pos": "substantivo",
+      "transliteration": "supōtsu",
+      "exampleSentenceIds": [
+        "s-supootsu"
+      ]
+    },
+    {
+      "id": "v-te",
+      "term": "{手|て}",
+      "meaning": "mão",
+      "pos": "substantivo",
+      "transliteration": "te",
+      "exampleSentenceIds": [
+        "s-te"
+      ]
+    },
+    {
+      "id": "v-se",
+      "term": "せ",
+      "meaning": "altura (de pessoa); costas",
+      "pos": "substantivo",
+      "transliteration": "se",
+      "exampleSentenceIds": [
+        "s-se"
+      ],
+      "note": "せが 高い = ser alto(a)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-ga-suki",
+      "title": "〜が すき / きらい / 上手 / 下手",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "わたし",
+              "role": "quem",
+              "fixed": false
+            },
+            {
+              "text": "は",
+              "fixed": true
+            },
+            {
+              "text": "サッカー",
+              "role": "o quê",
+              "fixed": false
+            },
+            {
+              "text": "が",
+              "fixed": true
+            },
+            {
+              "text": "すきです",
+              "role": "gosto",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Com **すき, きらい, だいすき, 上手 e 下手**, o objeto do gosto ou da habilidade leva **が** (não を)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Adjetivo",
+            "Sentido",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "すき",
+              "gostar",
+              "サッカーが すきです。"
+            ],
+            [
+              "だいすき",
+              "adorar",
+              "アニメが だいすきです。"
+            ],
+            [
+              "きらい",
+              "não gostar",
+              "やさいが きらいです。"
+            ],
+            [
+              "{上手|じょうず}",
+              "ser bom em",
+              "りょうりが {上手|じょうず}です。"
+            ],
+            [
+              "{下手|へた}",
+              "ser ruim em",
+              "うたが {下手|へた}です。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Elogiar é comum (日本語が 上手ですね!), e o costume é **recusar o elogio**: いいえ、まだまだです (\"imagina, ainda falta muito\")."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-jouzudesune"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mada"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-donna",
+      "title": "どんな + substantivo: que tipo de…?",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**どんな + substantivo** pergunta o tipo ou a característica: どんな まちですか (que tipo de cidade?), どんな スポーツが すきですか."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-donna"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-donna2"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-wa-ga",
+      "title": "〜は〜が + adjetivo: descrever partes",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para descrever uma **característica** de alguém ou de algo: **[todo] は [parte] が [adjetivo]**. ペドロさんは せが 高いです = \"O Pedro, a altura é alta\" → \"O Pedro é alto\"."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Frase",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "ペドロさんは せが {高|たか}いです。",
+              "O Pedro é alto."
+            ],
+            [
+              "アナさんは かみが {長|なが}いです。",
+              "A Ana tem cabelo comprido."
+            ],
+            [
+              "とうきょうは {人|ひと}が {多|おお}いです。",
+              "Tóquio tem muita gente."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-se"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kamiga"
+        }
+      ],
+      "practice": [
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-suki",
+      "target": "わたしは サッカーが すきです。",
+      "translation": "Eu gosto de futebol.",
+      "transliteration": "Watashi wa sakkā ga suki desu."
+    },
+    {
+      "id": "s-kirai",
+      "target": "ゆいちゃんは やさいが きらいです。",
+      "translation": "A Yui não gosta de verduras.",
+      "transliteration": "Yui-chan wa yasai ga kirai desu."
+    },
+    {
+      "id": "s-daisuki",
+      "target": "ペドロさんは {日本|にほん}の アニメが だいすきです。",
+      "translation": "O Pedro adora anime japonês.",
+      "transliteration": "Pedoro-san wa Nihon no anime ga daisuki desu."
+    },
+    {
+      "id": "s-jouzu",
+      "target": "{山田|やまだ}さんは りょうりが {上手|じょうず}です。",
+      "translation": "A Sra. Yamada cozinha muito bem.",
+      "transliteration": "Yamada-san wa ryōri ga jōzu desu."
+    },
+    {
+      "id": "s-heta",
+      "target": "わたしは うたが {下手|へた}です。",
+      "translation": "Eu canto mal.",
+      "transliteration": "Watashi wa uta ga heta desu."
+    },
+    {
+      "id": "s-donna",
+      "target": "どんな スポーツが すきですか。",
+      "translation": "De que tipo de esporte você gosta?",
+      "transliteration": "Donna supōtsu ga suki desu ka."
+    },
+    {
+      "id": "s-donna2",
+      "target": "どんな まちですか。",
+      "translation": "Que tipo de cidade é?",
+      "transliteration": "Donna machi desu ka."
+    },
+    {
+      "id": "s-uta",
+      "target": "{日本|にほん}の うたが すきです。",
+      "translation": "Gosto de músicas japonesas.",
+      "transliteration": "Nihon no uta ga suki desu."
+    },
+    {
+      "id": "s-ryouri",
+      "target": "ブラジルの りょうりは おいしいです。",
+      "translation": "A comida brasileira é gostosa.",
+      "transliteration": "Burajiru no ryōri wa oishii desu."
+    },
+    {
+      "id": "s-supootsu",
+      "target": "{山川|やまかわ}さんは スポーツが {上手|じょうず}です。",
+      "translation": "O Yamakawa é bom em esportes.",
+      "transliteration": "Yamakawa-san wa supōtsu ga jōzu desu."
+    },
+    {
+      "id": "s-te",
+      "target": "ゆいちゃんは {手|て}が {小|ちい}さいです。",
+      "translation": "A Yui tem mãos pequenas.",
+      "transliteration": "Yui-chan wa te ga chiisai desu."
+    },
+    {
+      "id": "s-se",
+      "target": "ペドロさんは せが {高|たか}いです。",
+      "translation": "O Pedro é alto.",
+      "transliteration": "Pedoro-san wa se ga takai desu."
+    },
+    {
+      "id": "s-kamiga",
+      "target": "アナさんは かみが {長|なが}いです。",
+      "translation": "A Ana tem cabelo comprido.",
+      "transliteration": "Ana-san wa kami ga nagai desu."
+    },
+    {
+      "id": "s-jouzudesune",
+      "target": "{日本語|にほんご}が {上手|じょうず}ですね。",
+      "translation": "Seu japonês é muito bom!",
+      "transliteration": "Nihongo ga jōzu desu ne."
+    },
+    {
+      "id": "s-mada",
+      "target": "いいえ、まだまだです。",
+      "translation": "Imagina, ainda tenho muito a aprender.",
+      "transliteration": "Iie, madamada desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-gostos",
+      "title": "Do que você gosta?",
+      "estimatedMinutes": 4,
+      "context": "No jantar, a Yui faz perguntas para a Ana.",
+      "speakers": [
+        {
+          "id": "yui",
+          "name": "Yui",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        },
+        {
+          "id": "okusan",
+          "name": "Sra. Yamada",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "gs-1",
+          "speaker": "yui",
+          "target": "アナさんは どんな {食|た}べものが すきですか。",
+          "translation": "Ana, de que comidas você gosta?",
+          "transliteration": "Ana-san wa donna tabemono ga suki desu ka."
+        },
+        {
+          "id": "gs-2",
+          "speaker": "ana",
+          "target": "すしが だいすきです。ゆいちゃんは？",
+          "translation": "Adoro sushi. E você, Yui?",
+          "transliteration": "Sushi ga daisuki desu. Yui-chan wa?"
+        },
+        {
+          "id": "gs-3",
+          "speaker": "yui",
+          "target": "わたしは カレーが すきです。でも、やさいが きらいです。",
+          "translation": "Eu gosto de curry. Mas não gosto de verduras.",
+          "transliteration": "Watashi wa karē ga suki desu. Demo, yasai ga kirai desu."
+        },
+        {
+          "id": "gs-4",
+          "speaker": "okusan",
+          "target": "ゆいちゃん、やさいも {食|た}べましょう。",
+          "translation": "Yui, vamos comer as verduras também.",
+          "transliteration": "Yui-chan, yasai mo tabemashō."
+        },
+        {
+          "id": "gs-5",
+          "speaker": "yui",
+          "target": "アナさんは スポーツが {上手|じょうず}ですか。",
+          "translation": "Ana, você é boa em esportes?",
+          "transliteration": "Ana-san wa supōtsu ga jōzu desu ka."
+        },
+        {
+          "id": "gs-6",
+          "speaker": "ana",
+          "target": "テニスは すきですが、{下手|へた}です。",
+          "translation": "Gosto de tênis, mas jogo mal.",
+          "transliteration": "Tenisu wa suki desu ga, heta desu."
+        },
+        {
+          "id": "gs-7",
+          "speaker": "okusan",
+          "target": "アナさんは {日本語|にほんご}が {上手|じょうず}ですね。",
+          "translation": "Seu japonês é muito bom, Ana.",
+          "transliteration": "Ana-san wa nihongo ga jōzu desu ne."
+        },
+        {
+          "id": "gs-8",
+          "speaker": "ana",
+          "target": "いいえ、まだまだです。",
+          "translation": "Imagina, ainda tenho muito a aprender.",
+          "transliteration": "Iie, madamada desu.",
+          "note": "Resposta típica a um elogio: no Japão, aceitar elogio direto soa pouco modesto."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu gosto de futebol.\"",
+      "type": "fill_blank",
+      "text": "わたしは サッカー[[1]] すきです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "が"
+          ]
+        }
+      ],
+      "wordBank": [
+        "が",
+        "を",
+        "に"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual é a negativa de きらいです?",
+      "explanation": "きらい é adjetivo **な**.",
+      "type": "multiple_choice",
+      "question": "きらいです",
+      "options": [
+        "きらいじゃありません",
+        "きらくないです",
+        "きらいくないです"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Alguém elogia: {日本語|にほんご}が {上手|じょうず}ですね。 Qual é a resposta mais natural?",
+      "type": "multiple_choice",
+      "question": "{日本語|にほんご}が {上手|じょうず}ですね。",
+      "options": [
+        "いいえ、まだまだです。",
+        "はい、{上手|じょうず}です。",
+        "どういたしまして。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete: \"De que tipo de música você gosta?\"",
+      "type": "fill_blank",
+      "text": "[[1]] うたが すきですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "どんな"
+          ]
+        }
+      ],
+      "wordBank": [
+        "どんな",
+        "どの",
+        "どれ"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "上手",
+      "options": [
+        "じょうず",
+        "うえて",
+        "じょうて"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "下手",
+      "options": [
+        "へた",
+        "したて",
+        "げしゅ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "て (mão)",
+      "options": [
+        "手",
+        "上",
+        "下"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "りょうり",
+      "options": [
+        "culinária; pratos",
+        "esporte",
+        "canção"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "gs-2",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}が だいすきですか。",
+      "options": [
+        "すし",
+        "カレー",
+        "やさい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "gs-6",
+      "mode": "choose_text",
+      "question": "アナさんは テニスが {上手|じょうず}ですか。",
+      "options": [
+        "{下手|へた}",
+        "{上手|じょうず}",
+        "きらい"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-se",
+      "mode": "choose_text",
+      "options": [
+        "ペドロさんは せが {高|たか}いです。",
+        "ペドロさんは せが {小|ちい}さいです。",
+        "ペドロさんは {手|て}が {大|おお}きいです。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"A Ana tem cabelo comprido.\"",
+      "type": "ordering",
+      "tokens": [
+        "アナさんは",
+        "かみが",
+        "{長|なが}い",
+        "です"
+      ],
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "ペドロさんは サッカーが だいすきです。でも、うたが {下手|へた}です。りょうりも あまり {上手|じょうず}じゃありません。",
+      "question": "ペドロさんは {何|なに}が すきですか。",
+      "options": [
+        "サッカーです。",
+        "うたです。",
+        "りょうりです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

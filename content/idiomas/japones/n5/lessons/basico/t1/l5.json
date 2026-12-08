@@ -1,0 +1,613 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l5",
+  "topicId": "basico-t1",
+  "title": "Hiragana: fileiras Y e R (や〜ろ)",
+  "summary": "A fileira や (só 3 sinais) e a fileira ら, com o \"r\" leve do japonês.",
+  "objectives": [
+    "Ler e escrever やゆよ e らりるれろ",
+    "Pronunciar o \"r\" japonês",
+    "Diferenciar る × ろ e れ × ね"
+  ],
+  "estimatedMinutes": 18,
+  "xp": 30,
+  "characters": [
+    {
+      "id": "c-ya",
+      "char": "や",
+      "script": "hiragana",
+      "romaji": "ya",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "やさい",
+          "meaning": "legumes",
+          "vocabId": "v-yasai"
+        },
+        {
+          "word": "へや",
+          "meaning": "quarto",
+          "vocabId": "v-heya"
+        }
+      ]
+    },
+    {
+      "id": "c-yu",
+      "char": "ゆ",
+      "script": "hiragana",
+      "romaji": "yu",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "ゆき",
+          "meaning": "neve",
+          "vocabId": "v-yuki"
+        },
+        {
+          "word": "ふゆ",
+          "meaning": "inverno",
+          "vocabId": "v-fuyu"
+        }
+      ],
+      "mnemonic": "Um peixe visto de frente: **yu**."
+    },
+    {
+      "id": "c-yo",
+      "char": "よ",
+      "script": "hiragana",
+      "romaji": "yo",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "よる",
+          "meaning": "noite",
+          "vocabId": "v-yoru"
+        },
+        {
+          "word": "よこ",
+          "meaning": "lado",
+          "vocabId": "v-yoko"
+        }
+      ]
+    },
+    {
+      "id": "c-ra",
+      "char": "ら",
+      "script": "hiragana",
+      "romaji": "ra",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "さくら",
+          "meaning": "cerejeira"
+        }
+      ]
+    },
+    {
+      "id": "c-ri",
+      "char": "り",
+      "script": "hiragana",
+      "romaji": "ri",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "くすり",
+          "meaning": "remédio",
+          "vocabId": "v-kusuri"
+        },
+        {
+          "word": "とり",
+          "meaning": "pássaro",
+          "vocabId": "v-tori"
+        }
+      ],
+      "mnemonic": "Dois traços verticais, o da direita mais longo. Não confunda com い, cujos traços são quase iguais."
+    },
+    {
+      "id": "c-ru",
+      "char": "る",
+      "script": "hiragana",
+      "romaji": "ru",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "よる",
+          "meaning": "noite",
+          "vocabId": "v-yoru"
+        },
+        {
+          "word": "はる",
+          "meaning": "primavera",
+          "vocabId": "v-haru"
+        }
+      ],
+      "mnemonic": "Termina num **laço**, como uma **ru**a sem saída que dá a volta."
+    },
+    {
+      "id": "c-re",
+      "char": "れ",
+      "script": "hiragana",
+      "romaji": "re",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "これ",
+          "meaning": "isto"
+        }
+      ],
+      "mnemonic": "Parece ね, mas termina com o traço **para fora**, sem laço."
+    },
+    {
+      "id": "c-ro",
+      "char": "ろ",
+      "script": "hiragana",
+      "romaji": "ro",
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "いろ",
+          "meaning": "cor",
+          "vocabId": "v-iro"
+        }
+      ],
+      "mnemonic": "É る **sem o laço**."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-yasai",
+      "term": "やさい",
+      "meaning": "legumes; verduras",
+      "pos": "substantivo",
+      "transliteration": "yasai",
+      "exampleSentenceIds": [
+        "s-yasai"
+      ]
+    },
+    {
+      "id": "v-yuki",
+      "term": "ゆき",
+      "meaning": "neve",
+      "pos": "substantivo",
+      "transliteration": "yuki",
+      "exampleSentenceIds": [
+        "s-yuki"
+      ]
+    },
+    {
+      "id": "v-yoru",
+      "term": "よる",
+      "meaning": "noite",
+      "pos": "substantivo",
+      "transliteration": "yoru",
+      "exampleSentenceIds": [
+        "s-yoru"
+      ]
+    },
+    {
+      "id": "v-heya",
+      "term": "へや",
+      "meaning": "quarto; cômodo",
+      "pos": "substantivo",
+      "transliteration": "heya",
+      "exampleSentenceIds": [
+        "s-heya"
+      ]
+    },
+    {
+      "id": "v-kusuri",
+      "term": "くすり",
+      "meaning": "remédio",
+      "pos": "substantivo",
+      "transliteration": "kusuri",
+      "exampleSentenceIds": [
+        "s-kusuri"
+      ],
+      "note": "くすりを のむ = tomar remédio (literalmente, \"beber\")."
+    },
+    {
+      "id": "v-haru",
+      "term": "はる",
+      "meaning": "primavera",
+      "pos": "substantivo",
+      "transliteration": "haru",
+      "exampleSentenceIds": [
+        "s-haru"
+      ]
+    },
+    {
+      "id": "v-fuyu",
+      "term": "ふゆ",
+      "meaning": "inverno",
+      "pos": "substantivo",
+      "transliteration": "fuyu",
+      "exampleSentenceIds": [
+        "s-fuyu"
+      ]
+    },
+    {
+      "id": "v-iro",
+      "term": "いろ",
+      "meaning": "cor",
+      "pos": "substantivo",
+      "transliteration": "iro",
+      "exampleSentenceIds": [
+        "s-iro"
+      ]
+    },
+    {
+      "id": "v-yoko",
+      "term": "よこ",
+      "meaning": "lado; ao lado",
+      "pos": "substantivo",
+      "transliteration": "yoko",
+      "exampleSentenceIds": [
+        "s-yoko"
+      ]
+    },
+    {
+      "id": "v-tori",
+      "term": "とり",
+      "meaning": "pássaro; ave",
+      "pos": "substantivo",
+      "transliteration": "tori",
+      "exampleSentenceIds": [
+        "s-tori"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras-yr",
+      "title": "Fileiras Y e R",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "Y",
+              "や",
+              "—",
+              "ゆ",
+              "—",
+              "よ"
+            ],
+            [
+              "R",
+              "ら",
+              "り",
+              "る",
+              "れ",
+              "ろ"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "A fileira Y só tem **3 sinais**: os sons \"yi\" e \"ye\" não existem no japonês moderno."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O **r japonês** é um toque leve da ponta da língua atrás dos dentes de cima, entre o \"r\" de \"caro\" e um \"l\". Nunca é o \"r\" forte de \"rato\". Por isso, よる soa quase \"yolu\"."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yoru"
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    },
+    {
+      "id": "g-confusoes-yr",
+      "title": "Sinais parecidos",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Sinal",
+            "Parecido com",
+            "Como diferenciar"
+          ],
+          "rows": [
+            [
+              "る (ru)",
+              "ろ (ro)",
+              "る termina num laço; ろ não"
+            ],
+            [
+              "れ (re)",
+              "ね (ne)",
+              "ね termina num laço; れ termina com o traço para fora"
+            ],
+            [
+              "り (ri)",
+              "い (i)",
+              "Em り o traço da direita é bem mais longo e os dois se ligam"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-yasai",
+      "target": "やさい",
+      "translation": "legumes; verduras",
+      "transliteration": "yasai"
+    },
+    {
+      "id": "s-yuki",
+      "target": "ゆき",
+      "translation": "neve",
+      "transliteration": "yuki"
+    },
+    {
+      "id": "s-yoru",
+      "target": "よる",
+      "translation": "noite",
+      "transliteration": "yoru"
+    },
+    {
+      "id": "s-heya",
+      "target": "へや",
+      "translation": "quarto; cômodo",
+      "transliteration": "heya"
+    },
+    {
+      "id": "s-kusuri",
+      "target": "くすり",
+      "translation": "remédio",
+      "transliteration": "kusuri"
+    },
+    {
+      "id": "s-haru",
+      "target": "はる",
+      "translation": "primavera",
+      "transliteration": "haru"
+    },
+    {
+      "id": "s-fuyu",
+      "target": "ふゆ",
+      "translation": "inverno",
+      "transliteration": "fuyu"
+    },
+    {
+      "id": "s-iro",
+      "target": "いろ",
+      "translation": "cor",
+      "transliteration": "iro"
+    },
+    {
+      "id": "s-yoko",
+      "target": "よこ",
+      "translation": "lado; ao lado",
+      "transliteration": "yoko"
+    },
+    {
+      "id": "s-tori",
+      "target": "とり",
+      "translation": "pássaro; ave",
+      "transliteration": "tori"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "る termina num laço; ろ (ro) não.",
+      "type": "multiple_choice",
+      "question": "る",
+      "options": [
+        "ru",
+        "ro",
+        "re"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "れ termina com o traço para fora; ね (ne) termina em laço.",
+      "type": "multiple_choice",
+      "question": "れ",
+      "options": [
+        "re",
+        "ne",
+        "ru"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"yu\"?",
+      "type": "multiple_choice",
+      "question": "yu",
+      "options": [
+        "ゆ",
+        "よ",
+        "や"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"ri\"?",
+      "type": "multiple_choice",
+      "question": "ri",
+      "options": [
+        "り",
+        "い",
+        "こ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "ろ",
+      "options": [
+        "ro",
+        "ru",
+        "so"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-yoru",
+      "mode": "choose_text",
+      "options": [
+        "よこ",
+        "よる",
+        "ゆき"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-kusuri",
+      "mode": "choose_translation",
+      "options": [
+        "legumes",
+        "pássaro",
+        "remédio"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-haru",
+      "mode": "dictation",
+      "accept": [
+        "はる"
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-heya",
+      "mode": "choose_text",
+      "options": [
+        "へや",
+        "はや",
+        "ふゆ"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "いろ",
+      "options": [
+        "cor",
+        "noite",
+        "neve"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"yasai\" (legumes).",
+      "type": "ordering",
+      "tokens": [
+        "や",
+        "さ",
+        "い"
+      ],
+      "distractors": [
+        "ゆ",
+        "よ"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete \"fuyu\" (inverno).",
+      "type": "fill_blank",
+      "text": "ふ[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ゆ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ゆ",
+        "よ",
+        "や"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

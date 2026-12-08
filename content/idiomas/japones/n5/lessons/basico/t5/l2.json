@@ -1,0 +1,860 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t5-l2",
+  "topicId": "basico-t5",
+  "title": "Ir, vir e voltar: へ/に, で (meio de transporte) e と (companhia)",
+  "summary": "Os verbos de movimento 行きます, 来ます e かえります, o destino com へ/に, o meio com で e a companhia com と. Kanji: 行, 来, 車, 電 e 駅.",
+  "objectives": [
+    "Dizer aonde você vai com へ / に",
+    "Dizer como você vai com で (電車で, あるいて)",
+    "Dizer com quem você vai com と, 一人で e いっしょに",
+    "Ler e escrever 行, 来, 車, 電 e 駅"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "行",
+      "来",
+      "車",
+      "電",
+      "駅"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-iku",
+      "char": "行",
+      "script": "kanji",
+      "meaning": "ir; linha",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "コウ",
+            "ギョウ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "い.く",
+            "おこな.う"
+          ]
+        }
+      ],
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "{行|い}きます",
+          "meaning": "ir",
+          "vocabId": "v-ikimasu"
+        }
+      ],
+      "mnemonic": "Um cruzamento de ruas: por onde se vai."
+    },
+    {
+      "id": "k-kuru",
+      "char": "来",
+      "script": "kanji",
+      "meaning": "vir",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ライ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "く.る",
+            "き.ます"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{来|き}ます",
+          "meaning": "vir",
+          "vocabId": "v-kimasu"
+        },
+        {
+          "word": "{来週|らいしゅう}",
+          "meaning": "semana que vem"
+        },
+        {
+          "word": "{来年|らいねん}",
+          "meaning": "ano que vem"
+        }
+      ],
+      "mnemonic": "Uma planta carregada de frutos: o que está por vir."
+    },
+    {
+      "id": "k-kuruma",
+      "char": "車",
+      "script": "kanji",
+      "meaning": "carro; veículo",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シャ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "くるま"
+          ]
+        }
+      ],
+      "strokeCount": 7,
+      "examples": [
+        {
+          "word": "{車|くるま}",
+          "meaning": "carro",
+          "vocabId": "v-kuruma"
+        },
+        {
+          "word": "{電車|でんしゃ}",
+          "meaning": "trem",
+          "vocabId": "v-densha"
+        }
+      ],
+      "mnemonic": "Um carro de boi visto de cima: o eixo e as rodas."
+    },
+    {
+      "id": "k-den",
+      "char": "電",
+      "script": "kanji",
+      "meaning": "eletricidade",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "デン"
+          ]
+        }
+      ],
+      "strokeCount": 13,
+      "examples": [
+        {
+          "word": "{電車|でんしゃ}",
+          "meaning": "trem (elétrico)",
+          "vocabId": "v-densha"
+        }
+      ],
+      "mnemonic": "Chuva (雨) e um raio caindo: eletricidade."
+    },
+    {
+      "id": "k-eki",
+      "char": "駅",
+      "script": "kanji",
+      "meaning": "estação",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "エキ"
+          ]
+        }
+      ],
+      "strokeCount": 14,
+      "examples": [
+        {
+          "word": "{駅|えき}",
+          "meaning": "estação"
+        },
+        {
+          "word": "{駅前|えきまえ}",
+          "meaning": "em frente à estação"
+        }
+      ],
+      "mnemonic": "Tem o kanji de cavalo (馬): as antigas estações eram paradas para trocar os cavalos."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ikimasu",
+      "term": "{行|い}きます",
+      "meaning": "ir",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "ikimasu",
+      "exampleSentenceIds": [
+        "s-iku"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 行く."
+    },
+    {
+      "id": "v-kimasu",
+      "term": "{来|き}ます",
+      "meaning": "vir",
+      "pos": "verbo (irregular)",
+      "transliteration": "kimasu",
+      "exampleSentenceIds": [
+        "s-kuru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): 来る (くる)."
+    },
+    {
+      "id": "v-kaerimasu",
+      "term": "かえります",
+      "meaning": "voltar (para casa, para o país)",
+      "pos": "verbo (grupo 1)",
+      "transliteration": "kaerimasu",
+      "exampleSentenceIds": [
+        "s-kaeru"
+      ],
+      "note": "Forma de dicionário (Tópico 7): かえる. Em kanji: 帰ります (fora do N5)."
+    },
+    {
+      "id": "v-densha",
+      "term": "{電車|でんしゃ}",
+      "meaning": "trem",
+      "pos": "substantivo",
+      "transliteration": "densha",
+      "exampleSentenceIds": [
+        "s-densha"
+      ]
+    },
+    {
+      "id": "v-kuruma",
+      "term": "{車|くるま}",
+      "meaning": "carro",
+      "pos": "substantivo",
+      "transliteration": "kuruma",
+      "exampleSentenceIds": [
+        "s-kuruma"
+      ]
+    },
+    {
+      "id": "v-jitensha",
+      "term": "じてんしゃ",
+      "meaning": "bicicleta",
+      "pos": "substantivo",
+      "transliteration": "jitensha",
+      "exampleSentenceIds": [
+        "s-jitensha"
+      ]
+    },
+    {
+      "id": "v-hikouki",
+      "term": "ひこうき",
+      "meaning": "avião",
+      "pos": "substantivo",
+      "transliteration": "hikōki",
+      "exampleSentenceIds": [
+        "s-hikouki"
+      ]
+    },
+    {
+      "id": "v-aruite",
+      "term": "あるいて",
+      "meaning": "a pé",
+      "pos": "expressão",
+      "transliteration": "aruite",
+      "exampleSentenceIds": [
+        "s-aruite"
+      ],
+      "note": "Sem で: あるいて 行きます."
+    },
+    {
+      "id": "v-uchi",
+      "term": "うち",
+      "meaning": "casa; lar (a própria)",
+      "pos": "substantivo",
+      "transliteration": "uchi",
+      "exampleSentenceIds": [
+        "s-kuru"
+      ],
+      "note": "いえ é o prédio; うち é o lar, \"a minha casa\"."
+    },
+    {
+      "id": "v-hitoride",
+      "term": "{一人|ひとり}で",
+      "meaning": "sozinho(a)",
+      "pos": "expressão",
+      "transliteration": "hitori de",
+      "exampleSentenceIds": [
+        "s-hitoride"
+      ]
+    },
+    {
+      "id": "v-isshoni",
+      "term": "いっしょに",
+      "meaning": "juntos; junto com",
+      "pos": "advérbio",
+      "transliteration": "issho ni",
+      "exampleSentenceIds": [
+        "s-issho"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-he-ni",
+      "title": "へ / に: o destino",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "{駅|えき}",
+              "role": "destino",
+              "fixed": false
+            },
+            {
+              "text": "へ",
+              "role": "para",
+              "fixed": true
+            },
+            {
+              "text": "{行|い}きます",
+              "role": "ir / vir / voltar",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Com **行きます (ir), 来ます (vir) e かえります (voltar)**, o destino leva **へ** (lido **e**) ou **に**. As duas estão certas."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "へ destaca a direção (\"rumo a\"); に, o ponto de chegada. No dia a dia, são intercambiáveis aqui."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-iku"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ni"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-doko"
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-de-meio",
+      "title": "で: o meio de transporte",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**[veículo] で** = \"de…\", \"por…\". Para perguntar: **何で (なんで)**."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "A pé é **あるいて**, sem で."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-densha"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nande"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-meio",
+          "title": "Como você vai?",
+          "dimensions": [
+            {
+              "key": "meio",
+              "label": "Meio",
+              "values": [
+                {
+                  "key": "densha",
+                  "label": "Trem"
+                },
+                {
+                  "key": "kuruma",
+                  "label": "Carro"
+                },
+                {
+                  "key": "jitensha",
+                  "label": "Bicicleta"
+                },
+                {
+                  "key": "aruite",
+                  "label": "A pé"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "meio": "densha"
+              },
+              "sentenceId": "s-densha"
+            },
+            {
+              "coords": {
+                "meio": "kuruma"
+              },
+              "sentenceId": "s-kuruma"
+            },
+            {
+              "coords": {
+                "meio": "jitensha"
+              },
+              "sentenceId": "s-jitensha"
+            },
+            {
+              "coords": {
+                "meio": "aruite"
+              },
+              "sentenceId": "s-aruite"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e2",
+        "e11"
+      ]
+    },
+    {
+      "id": "g-to-companhia",
+      "title": "と: com quem",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**[pessoa] と** = \"com…\". Para reforçar: **〜と いっしょに**. Sozinho: **一人で**. Para perguntar: **だれと**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-issho"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hitoride"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dareto"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-iku",
+      "target": "わたしは {駅|えき}へ {行|い}きます。",
+      "translation": "Eu vou à estação.",
+      "transliteration": "Watashi wa eki e ikimasu."
+    },
+    {
+      "id": "s-kuru",
+      "target": "ペドロさんは あした うちへ {来|き}ます。",
+      "translation": "O Pedro vem à minha casa amanhã.",
+      "transliteration": "Pedoro-san wa ashita uchi e kimasu."
+    },
+    {
+      "id": "s-kaeru",
+      "target": "{山田|やまだ}{先生|せんせい}は {七時|しちじ}に うちへ かえります。",
+      "translation": "O Prof. Yamada volta para casa às sete.",
+      "transliteration": "Yamada-sensei wa shichiji ni uchi e kaerimasu."
+    },
+    {
+      "id": "s-ni",
+      "target": "らいねん {日本|にほん}に {来|き}ます。",
+      "translation": "Ano que vem, venho ao Japão.",
+      "transliteration": "Rainen Nihon ni kimasu.",
+      "note": "に também marca o destino, como へ."
+    },
+    {
+      "id": "s-doko",
+      "target": "どこへ {行|い}きますか。",
+      "translation": "Aonde você vai?",
+      "transliteration": "Doko e ikimasu ka."
+    },
+    {
+      "id": "s-densha",
+      "target": "{電車|でんしゃ}で {会社|かいしゃ}へ {行|い}きます。",
+      "translation": "Vou para a empresa de trem.",
+      "transliteration": "Densha de kaisha e ikimasu."
+    },
+    {
+      "id": "s-kuruma",
+      "target": "{車|くるま}で スーパーへ {行|い}きます。",
+      "translation": "Vou de carro ao supermercado.",
+      "transliteration": "Kuruma de sūpā e ikimasu."
+    },
+    {
+      "id": "s-jitensha",
+      "target": "じてんしゃで {駅|えき}へ {行|い}きます。",
+      "translation": "Vou de bicicleta à estação.",
+      "transliteration": "Jitensha de eki e ikimasu."
+    },
+    {
+      "id": "s-aruite",
+      "target": "あるいて うちへ かえります。",
+      "translation": "Volto para casa a pé.",
+      "transliteration": "Aruite uchi e kaerimasu."
+    },
+    {
+      "id": "s-hikouki",
+      "target": "ひこうきで ブラジルへ かえります。",
+      "translation": "Volto para o Brasil de avião.",
+      "transliteration": "Hikōki de Burajiru e kaerimasu."
+    },
+    {
+      "id": "s-nande",
+      "target": "{何|なん}で {行|い}きますか。",
+      "translation": "Como (de quê) você vai?",
+      "transliteration": "Nan de ikimasu ka."
+    },
+    {
+      "id": "s-hitoride",
+      "target": "{一人|ひとり}で {行|い}きます。",
+      "translation": "Vou sozinho(a).",
+      "transliteration": "Hitori de ikimasu."
+    },
+    {
+      "id": "s-issho",
+      "target": "{友|とも}だちと いっしょに {行|い}きます。",
+      "translation": "Vou junto com um amigo.",
+      "transliteration": "Tomodachi to issho ni ikimasu."
+    },
+    {
+      "id": "s-dareto",
+      "target": "だれと {行|い}きますか。",
+      "translation": "Com quem você vai?",
+      "transliteration": "Dare to ikimasu ka."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-transporte",
+      "title": "Como você vem para a aula?",
+      "estimatedMinutes": 4,
+      "context": "Antes da aula, o Yamakawa e o Pedro conversam sobre como chegam ao centro cultural e sobre o fim de semana.",
+      "speakers": [
+        {
+          "id": "yamakawa",
+          "name": "Yamakawa",
+          "voice": "male"
+        },
+        {
+          "id": "pedro",
+          "name": "Pedro",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "tr-1",
+          "speaker": "yamakawa",
+          "target": "ペドロさんは {何|なん}で クラスへ {来|き}ますか。",
+          "translation": "Pedro, como você vem para a aula?",
+          "transliteration": "Pedoro-san wa nan de kurasu e kimasu ka."
+        },
+        {
+          "id": "tr-2",
+          "speaker": "pedro",
+          "target": "{電車|でんしゃ}で {来|き}ます。{山川|やまかわ}さんは？",
+          "translation": "Venho de trem. E você, Yamakawa?",
+          "transliteration": "Densha de kimasu. Yamakawa-san wa?"
+        },
+        {
+          "id": "tr-3",
+          "speaker": "yamakawa",
+          "target": "わたしは じてんしゃで {来|き}ます。",
+          "translation": "Eu venho de bicicleta.",
+          "transliteration": "Watashi wa jitensha de kimasu."
+        },
+        {
+          "id": "tr-4",
+          "speaker": "pedro",
+          "target": "アナさんも じてんしゃですか。",
+          "translation": "A Ana também vem de bicicleta?",
+          "transliteration": "Ana-san mo jitensha desu ka.",
+          "note": "じてんしゃですか: com です, o verbo fica subentendido (\"é de bicicleta?\")."
+        },
+        {
+          "id": "tr-5",
+          "speaker": "yamakawa",
+          "target": "いいえ、アナさんは あるいて {来|き}ます。うちは {駅|えき}の {前|まえ}です。",
+          "translation": "Não, a Ana vem a pé. A casa dela fica em frente à estação.",
+          "transliteration": "Iie, Ana-san wa aruite kimasu. Uchi wa eki no mae desu."
+        },
+        {
+          "id": "tr-6",
+          "speaker": "pedro",
+          "target": "いいですね。あしたは {土|ど}よう{日|び}ですね。どこへ {行|い}きますか。",
+          "translation": "Que bom. Amanhã é sábado, né? Aonde você vai?",
+          "transliteration": "Ii desu ne. Ashita wa doyōbi desu ne. Doko e ikimasu ka."
+        },
+        {
+          "id": "tr-7",
+          "speaker": "yamakawa",
+          "target": "{友|とも}だちと よこはまへ {行|い}きます。ペドロさんは？",
+          "translation": "Vou a Yokohama com um amigo. E você?",
+          "transliteration": "Tomodachi to Yokohama e ikimasu. Pedoro-san wa?"
+        },
+        {
+          "id": "tr-8",
+          "speaker": "pedro",
+          "target": "わたしは {一人|ひとり}で デパートへ {行|い}きます。",
+          "translation": "Eu vou sozinho à loja de departamentos.",
+          "transliteration": "Watashi wa hitori de depāto e ikimasu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"Vou à estação.\"",
+      "type": "fill_blank",
+      "text": "{駅|えき}[[1]] {行|い}きます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "へ",
+            "に"
+          ]
+        }
+      ],
+      "wordBank": [
+        "へ",
+        "を",
+        "で"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Complete: \"Vou de trem.\"",
+      "type": "fill_blank",
+      "text": "{電車|でんしゃ}[[1]] {行|い}きます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "で"
+          ]
+        }
+      ],
+      "wordBank": [
+        "で",
+        "へ",
+        "と"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"Vou com um amigo.\"",
+      "type": "fill_blank",
+      "text": "{友|とも}だち[[1]] {行|い}きます。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "と"
+          ]
+        }
+      ],
+      "wordBank": [
+        "と",
+        "で",
+        "を"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual frase diz \"Volto para casa a pé\"?",
+      "explanation": "A pé = あるいて, sem で.",
+      "type": "multiple_choice",
+      "question": "Volto para casa a pé.",
+      "options": [
+        "あるいて うちへ かえります。",
+        "あるいてで うちへ かえります。",
+        "あるいて うちを かえります。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "電車",
+      "options": [
+        "でんしゃ",
+        "でんくるま",
+        "てんしゃ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "explanation": "来ます se lê **きます**.",
+      "type": "multiple_choice",
+      "question": "来ます",
+      "options": [
+        "きます",
+        "くます",
+        "らいます"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "えき (estação)",
+      "options": [
+        "駅",
+        "車",
+        "電"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "いっしょに",
+      "options": [
+        "juntos",
+        "sozinho",
+        "a pé"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça o Yamakawa e responda.",
+      "type": "listening",
+      "sentenceId": "tr-3",
+      "mode": "choose_text",
+      "question": "{山川|やまかわ}さんは {何|なん}で {来|き}ますか。",
+      "options": [
+        "じてんしゃ",
+        "{電車|でんしゃ}",
+        "あるいて"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça e responda: com quem ele vai a Yokohama?",
+      "type": "listening",
+      "sentenceId": "tr-7",
+      "mode": "choose_text",
+      "question": "{山川|やまかわ}さんは だれと {行|い}きますか。",
+      "options": [
+        "{友|とも}だち",
+        "ペドロさん",
+        "{一人|ひとり}で"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Vou de carro ao supermercado.\"",
+      "type": "ordering",
+      "tokens": [
+        "{車|くるま}",
+        "で",
+        "スーパー",
+        "へ",
+        "{行|い}きます"
+      ],
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-doko",
+      "mode": "dictation",
+      "accept": [
+        "どこへ いきますか。",
+        "どこへ行きますか。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "わたしは {毎日|まいにち} {電車|でんしゃ}で {会社|かいしゃ}へ {行|い}きます。{土|ど}よう{日|び}は {友|とも}だちと {車|くるま}で うみへ {行|い}きます。",
+      "question": "{土|ど}よう{日|び}は {何|なん}で {行|い}きますか。",
+      "options": [
+        "{車|くるま}で {行|い}きます。",
+        "{電車|でんしゃ}で {行|い}きます。",
+        "あるいて {行|い}きます。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

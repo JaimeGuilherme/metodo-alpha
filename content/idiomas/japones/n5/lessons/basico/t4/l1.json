@@ -1,0 +1,824 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l1",
+  "topicId": "basico-t4",
+  "title": "Números de 0 a 5, 〜ばん e as primeiras contas",
+  "summary": "Os números de 0 a 5 (com os kanji 一 a 五), o \"número tal\" com 〜ばん e contas simples com たす e ひく.",
+  "objectives": [
+    "Dizer e escrever os números de 0 a 5",
+    "Perguntar e dizer o número de algo com 〜ばん",
+    "Fazer contas simples com たす (mais) e ひく (menos)",
+    "Ler e escrever 一, 二, 三, 四 e 五"
+  ],
+  "estimatedMinutes": 22,
+  "xp": 40,
+  "introduces": {
+    "phoneticUnits": [
+      "一",
+      "二",
+      "三",
+      "四",
+      "五"
+    ]
+  },
+  "characters": [
+    {
+      "id": "k-ichi",
+      "char": "一",
+      "script": "kanji",
+      "meaning": "um",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "イチ",
+            "イツ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ひと",
+            "ひと.つ"
+          ]
+        }
+      ],
+      "strokeCount": 1,
+      "examples": [
+        {
+          "word": "{一|いち}",
+          "meaning": "um",
+          "vocabId": "v-ichi"
+        },
+        {
+          "word": "{一|ひと}つ",
+          "meaning": "uma coisa"
+        }
+      ],
+      "mnemonic": "Um traço: um."
+    },
+    {
+      "id": "k-ni",
+      "char": "二",
+      "script": "kanji",
+      "meaning": "dois",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ニ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "ふた",
+            "ふた.つ"
+          ]
+        }
+      ],
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "{二|に}",
+          "meaning": "dois",
+          "vocabId": "v-ni"
+        }
+      ],
+      "mnemonic": "Dois traços: dois. O de baixo é mais longo."
+    },
+    {
+      "id": "k-san",
+      "char": "三",
+      "script": "kanji",
+      "meaning": "três",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "サン"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "み",
+            "みっ.つ"
+          ]
+        }
+      ],
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "{三|さん}",
+          "meaning": "três",
+          "vocabId": "v-san"
+        }
+      ],
+      "mnemonic": "Três traços: três."
+    },
+    {
+      "id": "k-yon",
+      "char": "四",
+      "script": "kanji",
+      "meaning": "quatro",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "シ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "よ",
+            "よっ.つ",
+            "よん"
+          ]
+        }
+      ],
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "{四|よん}",
+          "meaning": "quatro",
+          "vocabId": "v-yon"
+        }
+      ],
+      "mnemonic": "Uma janela com duas cortinas."
+    },
+    {
+      "id": "k-go",
+      "char": "五",
+      "script": "kanji",
+      "meaning": "cinco",
+      "readings": [
+        {
+          "type": "on",
+          "values": [
+            "ゴ"
+          ]
+        },
+        {
+          "type": "kun",
+          "values": [
+            "いつ",
+            "いつ.つ"
+          ]
+        }
+      ],
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "{五|ご}",
+          "meaning": "cinco",
+          "vocabId": "v-go"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-rei",
+      "term": "れい",
+      "meaning": "zero",
+      "pos": "número",
+      "transliteration": "rei",
+      "exampleSentenceIds": [
+        "s-rei"
+      ],
+      "note": "Também se diz ゼロ (mais comum em telefones e placares)."
+    },
+    {
+      "id": "v-ichi",
+      "term": "{一|いち}",
+      "meaning": "um (1)",
+      "pos": "número",
+      "transliteration": "ichi",
+      "exampleSentenceIds": [
+        "s-ichi"
+      ]
+    },
+    {
+      "id": "v-ni",
+      "term": "{二|に}",
+      "meaning": "dois (2)",
+      "pos": "número",
+      "transliteration": "ni",
+      "exampleSentenceIds": [
+        "s-ni"
+      ]
+    },
+    {
+      "id": "v-san",
+      "term": "{三|さん}",
+      "meaning": "três (3)",
+      "pos": "número",
+      "transliteration": "san",
+      "exampleSentenceIds": [
+        "s-san"
+      ]
+    },
+    {
+      "id": "v-yon",
+      "term": "{四|よん}",
+      "meaning": "quatro (4)",
+      "pos": "número",
+      "transliteration": "yon",
+      "exampleSentenceIds": [
+        "s-yon"
+      ],
+      "note": "Também し, mas よん é o mais comum: し soa como \"morte\" (死)."
+    },
+    {
+      "id": "v-go",
+      "term": "{五|ご}",
+      "meaning": "cinco (5)",
+      "pos": "número",
+      "transliteration": "go",
+      "exampleSentenceIds": [
+        "s-go"
+      ]
+    },
+    {
+      "id": "v-ban",
+      "term": "〜ばん",
+      "meaning": "número… (nº)",
+      "pos": "sufixo",
+      "transliteration": "-ban",
+      "exampleSentenceIds": [
+        "s-ban"
+      ],
+      "note": "Número + ばん: 三ばん = número 3 (armário, assento, questão)."
+    },
+    {
+      "id": "v-nanban",
+      "term": "{何|なん}ばん",
+      "meaning": "que número?",
+      "pos": "interrogativo",
+      "transliteration": "nanban",
+      "exampleSentenceIds": [
+        "s-nanban"
+      ]
+    },
+    {
+      "id": "v-bansen",
+      "term": "〜ばんせん",
+      "meaning": "plataforma (de trem) nº…",
+      "pos": "sufixo",
+      "transliteration": "-bansen",
+      "exampleSentenceIds": [
+        "s-bansen"
+      ],
+      "note": "Em kanji: 番線 (fora do N5)."
+    },
+    {
+      "id": "v-suuji",
+      "term": "すうじ",
+      "meaning": "algarismo; número",
+      "pos": "substantivo",
+      "transliteration": "sūji",
+      "exampleSentenceIds": [
+        "s-suuji"
+      ]
+    },
+    {
+      "id": "v-tasu",
+      "term": "たす",
+      "meaning": "somar; mais (+)",
+      "pos": "verbo",
+      "transliteration": "tasu",
+      "exampleSentenceIds": [
+        "s-san"
+      ]
+    },
+    {
+      "id": "v-hiku",
+      "term": "ひく",
+      "meaning": "subtrair; menos (−)",
+      "pos": "verbo",
+      "transliteration": "hiku",
+      "exampleSentenceIds": [
+        "s-ni"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-num-05",
+      "title": "Números de 0 a 5",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Leitura",
+            "Kanji"
+          ],
+          "rows": [
+            [
+              "0",
+              "れい / ゼロ",
+              "—"
+            ],
+            [
+              "1",
+              "いち",
+              "{一|いち}"
+            ],
+            [
+              "2",
+              "に",
+              "{二|に}"
+            ],
+            [
+              "3",
+              "さん",
+              "{三|さん}"
+            ],
+            [
+              "4",
+              "よん / し",
+              "{四|よん}"
+            ],
+            [
+              "5",
+              "ご",
+              "{五|ご}"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O 4 tem duas leituras. Use **よん** ao contar: し lembra \"morte\" (死), e muitos hospitais e prédios pulam o 4."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Em textos horizontais, os japoneses usam muito os algarismos 1, 2, 3. Os kanji aparecem em textos verticais, preços e datas formais."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-suuji"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-ban",
+      "title": "〜ばん: o \"número tal\"",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Número + ばん** = \"número tal\" (armário, assento, questão, plataforma). Para perguntar, **何ばん** (なんばん)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ban"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-nanban"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-bansen"
+        }
+      ],
+      "practice": [
+        "e3"
+      ]
+    },
+    {
+      "id": "g-contas",
+      "title": "Contas: たす, ひく e は",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Soma",
+          "slots": [
+            {
+              "text": "{一|いち}",
+              "fixed": false
+            },
+            {
+              "text": "たす",
+              "role": "+",
+              "fixed": true
+            },
+            {
+              "text": "{二|に}",
+              "fixed": false
+            },
+            {
+              "text": "は",
+              "role": "=",
+              "fixed": true
+            },
+            {
+              "text": "{三|さん}",
+              "fixed": false
+            },
+            {
+              "text": "です",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**A たす B は C です** = A + B = C. **A ひく B は C です** = A − B = C."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Contas em voz alta são um ótimo treino de números: faça as do dia a dia em japonês."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-san"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ni"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-rei",
+      "target": "れい たす {一|いち}は {一|いち}です。",
+      "translation": "Zero mais um é um.",
+      "transliteration": "Rei tasu ichi wa ichi desu."
+    },
+    {
+      "id": "s-ichi",
+      "target": "{四|よん} ひく {三|さん}は {一|いち}です。",
+      "translation": "Quatro menos três é um.",
+      "transliteration": "Yon hiku san wa ichi desu."
+    },
+    {
+      "id": "s-ni",
+      "target": "{五|ご} ひく {三|さん}は {二|に}です。",
+      "translation": "Cinco menos três é dois.",
+      "transliteration": "Go hiku san wa ni desu."
+    },
+    {
+      "id": "s-san",
+      "target": "{一|いち} たす {二|に}は {三|さん}です。",
+      "translation": "Um mais dois é três.",
+      "transliteration": "Ichi tasu ni wa san desu."
+    },
+    {
+      "id": "s-yon",
+      "target": "{二|に} たす {二|に}は {四|よん}です。",
+      "translation": "Dois mais dois é quatro.",
+      "transliteration": "Ni tasu ni wa yon desu."
+    },
+    {
+      "id": "s-go",
+      "target": "{四|よん} たす {一|いち}は {五|ご}です。",
+      "translation": "Quatro mais um é cinco.",
+      "transliteration": "Yon tasu ichi wa go desu."
+    },
+    {
+      "id": "s-ban",
+      "target": "わたしの ロッカーは {三|さん}ばんです。",
+      "translation": "O meu armário é o número 3.",
+      "transliteration": "Watashi no rokkā wa sanban desu."
+    },
+    {
+      "id": "s-nanban",
+      "target": "アナさんの ロッカーは {何|なん}ばんですか。",
+      "translation": "Qual é o número do armário da Ana?",
+      "transliteration": "Ana-san no rokkā wa nanban desu ka."
+    },
+    {
+      "id": "s-bansen",
+      "target": "でんしゃは {二|に}ばんせんです。",
+      "translation": "O trem sai da plataforma 2.",
+      "transliteration": "Densha wa nibansen desu."
+    },
+    {
+      "id": "s-suuji",
+      "target": "{一|いち}、{二|に}、{三|さん}は かんじの すうじです。",
+      "translation": "一, 二 e 三 são números em kanji.",
+      "transliteration": "Ichi, ni, san wa kanji no sūji desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-contas",
+      "title": "A lição de casa da Yui",
+      "estimatedMinutes": 4,
+      "context": "A Ana visita a família Yamada e ajuda a Yui, filha do professor, com a lição de matemática.",
+      "speakers": [
+        {
+          "id": "yui",
+          "name": "Yui",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ma-1",
+          "speaker": "yui",
+          "target": "アナさん、{三|さん} たす {二|に}は {何|なん}ですか。",
+          "translation": "Ana, quanto é três mais dois?",
+          "transliteration": "Ana-san, san tasu ni wa nan desu ka."
+        },
+        {
+          "id": "ma-2",
+          "speaker": "ana",
+          "target": "{五|ご}です。",
+          "translation": "É cinco.",
+          "transliteration": "Go desu."
+        },
+        {
+          "id": "ma-3",
+          "speaker": "yui",
+          "target": "じゃあ、{四|よん} ひく {一|いち}は？",
+          "translation": "E quatro menos um?",
+          "transliteration": "Jā, yon hiku ichi wa?"
+        },
+        {
+          "id": "ma-4",
+          "speaker": "ana",
+          "target": "{三|さん}です。かんたんですね。",
+          "translation": "Três. Fácil, né?",
+          "transliteration": "San desu. Kantan desu ne.",
+          "note": "かんたん = fácil."
+        },
+        {
+          "id": "ma-5",
+          "speaker": "ana",
+          "target": "ゆいちゃん、つぎは {何|なん}ばんですか。",
+          "translation": "Yui, qual é o próximo exercício?",
+          "transliteration": "Yui-chan, tsugi wa nanban desu ka.",
+          "note": "つぎ = próximo."
+        },
+        {
+          "id": "ma-6",
+          "speaker": "yui",
+          "target": "{五|ご}ばんです。さいごです。",
+          "translation": "É o número 5. É o último.",
+          "transliteration": "Goban desu. Saigo desu.",
+          "note": "さいご = último."
+        },
+        {
+          "id": "ma-7",
+          "speaker": "ana",
+          "target": "がんばって！",
+          "translation": "Força!",
+          "transliteration": "Ganbatte!",
+          "note": "がんばって = \"força!\", \"capricha!\". Você entende a forma no Tópico 7."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "四",
+      "options": [
+        "よん",
+        "ご",
+        "さん"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "reading",
+      "prompt": "Qual é o kanji certo?",
+      "type": "multiple_choice",
+      "question": "ご (5)",
+      "options": [
+        "五",
+        "四",
+        "三"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete: \"O meu armário é o número 2.\"",
+      "type": "fill_blank",
+      "text": "わたしの ロッカーは {二|に}[[1]]です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ばん"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ばん",
+        "の",
+        "は"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Quanto é?",
+      "type": "multiple_choice",
+      "question": "{二|に} たす {三|さん}は？",
+      "options": [
+        "{五|ご}です。",
+        "{四|よん}です。",
+        "{一|いち}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Quanto é?",
+      "type": "multiple_choice",
+      "question": "{五|ご} ひく {四|よん}は？",
+      "options": [
+        "{一|いち}です。",
+        "{二|に}です。",
+        "{三|さん}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "すうじ",
+      "options": [
+        "algarismo; número",
+        "conta",
+        "plataforma"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Ouça e responda: é o número de quê?",
+      "type": "listening",
+      "sentenceId": "s-nanban",
+      "mode": "choose_text",
+      "question": "{何|なん}の ばんごうですか。",
+      "options": [
+        "ロッカー",
+        "でんしゃ",
+        "すうじ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-bansen",
+      "mode": "choose_text",
+      "options": [
+        "でんしゃは {二|に}ばんせんです。",
+        "でんしゃは {三|さん}ばんせんです。",
+        "でんしゃは {五|ご}ばんせんです。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-ni",
+      "mode": "choose_translation",
+      "options": [
+        "Cinco menos três é dois.",
+        "Cinco mais três é dois.",
+        "Três menos dois é um."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-yon",
+      "mode": "dictation",
+      "accept": [
+        "に たす に は よん です。",
+        "にたすにはよんです。",
+        "2たす2は4です。"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Um mais dois é três.\"",
+      "type": "ordering",
+      "tokens": [
+        "{一|いち}",
+        "たす",
+        "{二|に}",
+        "は",
+        "{三|さん}",
+        "です"
+      ],
+      "distractors": [
+        "ひく"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "grammar",
+      "prompt": "Complete a conta: 5 − 2 = 3.",
+      "type": "fill_blank",
+      "text": "{五|ご} [[1]] {二|に}は {三|さん}です。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ひく"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ひく",
+        "たす",
+        "は"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "listening",
+      "prompt": "O que a Yui disse?",
+      "type": "listening",
+      "sentenceId": "ma-6",
+      "mode": "choose_translation",
+      "options": [
+        "É o número 5. É o último.",
+        "É o número 5. É o primeiro.",
+        "São cinco. É fácil."
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

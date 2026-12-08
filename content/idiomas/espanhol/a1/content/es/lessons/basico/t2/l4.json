@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t2-l4",
+  "topicId": "basico-t2",
+  "title": "Possessivos",
+  "summary": "Diga de quem são as coisas com mi, tu, su, nuestro, vuestro, de + nome e ¿De quién es?",
+  "objectives": [
+    "Usar os possessivos sem artigo",
+    "Dizer o dono com de + nome e del",
+    "Perguntar ¿De quién es?",
+    "Não confundir maleta e mala"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-bolso",
+      "term": "el bolso",
+      "meaning": "a bolsa (de mão)",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈbolso/",
+      "exampleSentenceIds": [
+        "s13"
+      ],
+      "note": "Na Espanha, a bolsa feminina é el bolso. Na América: la cartera ou la bolsa."
+    },
+    {
+      "id": "v-cartera",
+      "term": "la cartera",
+      "meaning": "a carteira (de dinheiro)",
+      "pos": "subst. f.",
+      "transliteration": "/la kaɾˈteɾa/",
+      "exampleSentenceIds": [
+        "s12"
+      ],
+      "note": "Na América, a carteira de dinheiro é la billetera, e la cartera costuma ser a bolsa."
+    },
+    {
+      "id": "v-llave",
+      "term": "la llave",
+      "meaning": "a chave",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈʝabe/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "O **ll** soa /ʝ/ e o **v** soa /b/: lla-ve = /ˈʝabe/."
+    },
+    {
+      "id": "v-gafas",
+      "term": "las gafas",
+      "meaning": "os óculos",
+      "pos": "subst. f.",
+      "transliteration": "/las ˈɡafas/",
+      "exampleSentenceIds": [
+        "s3"
+      ],
+      "note": "Sempre no plural e feminino: las gafas. Na América: los lentes, los anteojos."
+    },
+    {
+      "id": "v-coche",
+      "term": "el coche",
+      "meaning": "o carro",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈkotʃe/",
+      "exampleSentenceIds": [
+        "s6"
+      ],
+      "note": "Na América: el carro (México, Colômbia) ou el auto (Argentina)."
+    },
+    {
+      "id": "v-reloj",
+      "term": "el reloj",
+      "meaning": "o relógio",
+      "pos": "subst. m.",
+      "transliteration": "/el reˈlox/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "O **r** inicial é forte (vibrante múltipla), e o **j** final é fraco. Plural: relojes."
+    },
+    {
+      "id": "v-paraguas",
+      "term": "el paraguas",
+      "meaning": "o guarda-chuva",
+      "pos": "subst. m.",
+      "transliteration": "/el paˈɾaɡwas/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "A mesma forma no singular e no plural: el paraguas, los paraguas."
+    },
+    {
+      "id": "v-foto",
+      "term": "la foto",
+      "meaning": "a foto",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈfoto/",
+      "exampleSentenceIds": [
+        "s14"
+      ],
+      "note": "Feminino, apesar do -o, porque é a forma curta de la fotografía."
+    },
+    {
+      "id": "v-maleta",
+      "term": "la maleta",
+      "meaning": "a mala (de viagem)",
+      "pos": "subst. f.",
+      "transliteration": "/la maˈleta/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Falso amigo: **maleta** = mala de viagem ≠ **mala** em espanhol, que quer dizer \"ruim\" (una película mala = um filme ruim).",
+      "tags": [
+        "falso-amigo"
+      ]
+    },
+    {
+      "id": "v-regalo",
+      "term": "el regalo",
+      "meaning": "o presente (que se dá)",
+      "pos": "subst. m.",
+      "transliteration": "/el reˈɡalo/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Presente de aniversário = regalo. O presente do português (o tempo atual) é el presente."
+    },
+    {
+      "id": "v-bicicleta",
+      "term": "la bicicleta",
+      "meaning": "a bicicleta",
+      "pos": "subst. f.",
+      "transliteration": "/la biθiˈkleta/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "No dia a dia, la bici."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Os possessivos",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os possessivos concordam com a **coisa possuída**, como em português, e vêm **sem artigo**: **mi maleta**, não *la mi maleta*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dono",
+            "Uma coisa",
+            "Várias coisas"
+          ],
+          "rows": [
+            [
+              "yo",
+              "mi",
+              "mis"
+            ],
+            [
+              "tú",
+              "tu",
+              "tus"
+            ],
+            [
+              "él, ella, usted",
+              "su",
+              "sus"
+            ],
+            [
+              "nosotros, nosotras",
+              "nuestro, nuestra",
+              "nuestros, nuestras"
+            ],
+            [
+              "vosotros, vosotras",
+              "vuestro, vuestra",
+              "vuestros, vuestras"
+            ],
+            [
+              "ellos, ellas, ustedes",
+              "su",
+              "sus"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Esta es la mi maleta. → ✓ Esta es mi maleta.\n\nEm português dizemos \"a minha mala\", mas em espanhol o possessivo não leva artigo."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "De + nome e del",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer de quem é, use **de** + nome: **el coche de Javier** (o carro do Javier). Com o artigo **el**, **de + el** vira **del**: **la bicicleta del chico**. Com **la**, não muda: **el bolso de la chica**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s16"
+        },
+        {
+          "type": "text",
+          "md": "**Su** pode ser dele, dela, do senhor, da senhora ou deles. Quando houver dúvida, use **de** + nome: **su coche** → **el coche de Javier**."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ el coche de el chico → ✓ el coche del chico."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e3",
+        "e13"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "¿De quién es?",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar quem é o dono: **¿De quién es?** (uma coisa) e **¿De quién son?** (várias). Para responder: **Es de…** / **Son de…**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: em **llave** o **ll** soa /ʝ/; em **coche**, o **ch** soa /tʃ/, como o tch de tchau; e em **reloj**, o **r** do começo é forte e o **j** do fim é bem leve."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "América: o carro é **el carro** ou **el auto**, os óculos são **los lentes** e a carteira de dinheiro é **la billetera**."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e9",
+        "e11",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¿De quién es este paraguas?",
+      "translation": "De quem é este guarda-chuva?"
+    },
+    {
+      "id": "s2",
+      "target": "Es de Carmen.",
+      "translation": "É da Carmen."
+    },
+    {
+      "id": "s3",
+      "target": "¿De quién son estas gafas?",
+      "translation": "De quem são estes óculos?"
+    },
+    {
+      "id": "s4",
+      "target": "Son las gafas de Javier.",
+      "translation": "São os óculos do Javier."
+    },
+    {
+      "id": "s5",
+      "target": "Esta es mi maleta.",
+      "translation": "Esta é a minha mala."
+    },
+    {
+      "id": "s6",
+      "target": "Es el coche de Javier.",
+      "translation": "É o carro do Javier."
+    },
+    {
+      "id": "s7",
+      "target": "Es la bicicleta de Mateo.",
+      "translation": "É a bicicleta do Mateo."
+    },
+    {
+      "id": "s9",
+      "target": "¿Son vuestras llaves?",
+      "translation": "São as chaves de vocês?"
+    },
+    {
+      "id": "s10",
+      "target": "Sí, son nuestras llaves.",
+      "translation": "Sim, são as nossas chaves."
+    },
+    {
+      "id": "s11",
+      "target": "Este reloj es un regalo.",
+      "translation": "Este relógio é um presente."
+    },
+    {
+      "id": "s12",
+      "target": "Esta cartera es de Lucía.",
+      "translation": "Esta carteira é da Lucía."
+    },
+    {
+      "id": "s13",
+      "target": "¿Es tu bolso, Lucía?",
+      "translation": "É a sua bolsa, Lucía?"
+    },
+    {
+      "id": "s14",
+      "target": "¿De quién es esta foto?",
+      "translation": "De quem é esta foto?"
+    },
+    {
+      "id": "s15",
+      "target": "Son mis llaves y tus gafas.",
+      "translation": "São as minhas chaves e os seus óculos."
+    },
+    {
+      "id": "s16",
+      "target": "Es la bicicleta del chico.",
+      "translation": "É a bicicleta do menino."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Achados e perdidos no bar",
+      "context": "Fim de tarde no bar da esquina. Mateo junta as coisas esquecidas nas mesas e pergunta à Júlia de quem são.",
+      "speakers": [
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Júlia, ¿de quién es este paraguas?",
+          "translation": "Júlia, de quem é este guarda-chuva?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-2",
+          "target": "Es de Carmen.",
+          "translation": "É da Carmen.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "¿Y estas gafas?",
+          "translation": "E estes óculos?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-4",
+          "target": "Son las gafas de Javier.",
+          "translation": "São os óculos do Javier.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "¿Y esta maleta? ¿Es tu maleta?",
+          "translation": "E esta mala? É a sua mala?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-6",
+          "target": "No, no es mi maleta. Es de Lucía.",
+          "translation": "Não, não é a minha mala. É da Lucía.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-7",
+          "target": "¿De Lucía? ¿Y este móvil?",
+          "translation": "Da Lucía? E este celular?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-8",
+          "target": "¡Es mi móvil! ¡Gracias, Mateo!",
+          "translation": "É o meu celular! Obrigada, Mateo!",
+          "speaker": "julia"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Saindo de casa",
+      "context": "Júlia e Lucía vão sair juntas. Na porta, conferem as coisas de cada uma.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Júlia, ¿son tus llaves?",
+          "translation": "Júlia, são as suas chaves?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-2",
+          "target": "No, son tus llaves. Mis llaves son estas.",
+          "translation": "Não, são as suas chaves. As minhas são estas.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "¡Ah, sí! ¿Y mi cartera?",
+          "translation": "Ah, é! E a minha carteira?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-4",
+          "target": "Tu cartera es esa, con tu móvil.",
+          "translation": "A sua carteira é essa, com o seu celular.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¡Gracias! ¿Y nuestro paraguas?",
+          "translation": "Obrigada! E o nosso guarda-chuva?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d2-6",
+          "target": "Este es nuestro paraguas.",
+          "translation": "Este é o nosso guarda-chuva.",
+          "speaker": "julia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"As minhas chaves são estas.\"",
+      "text": "[[a]] llaves son estas.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "Mis"
+          ]
+        }
+      ],
+      "explanation": "Várias coisas: mis.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com o possessivo de tú: \"É o seu carro, Javier?\"",
+      "text": "¿Es [[a]] coche, Javier?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "tu"
+          ]
+        }
+      ],
+      "explanation": "Possessivo de tú: tu, sem acento.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com de + el.",
+      "text": "Es la bicicleta [[a]] chico.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "del"
+          ]
+        }
+      ],
+      "explanation": "De + el = del.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa.",
+      "question": "Esta é a minha mala.",
+      "options": [
+        "Esta es mi maleta.",
+        "Esta es la mi maleta.",
+        "Esta es mi la maleta."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "O possessivo não leva artigo em espanhol.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Nós temos um carro. Ele é…",
+      "question": "___ coche",
+      "options": [
+        "nuestro",
+        "nuestra",
+        "nosotros"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Coche é masculino: nuestro coche.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Na Espanha, você fala com duas amigas sobre as chaves delas.",
+      "question": "___ llaves",
+      "options": [
+        "vuestras",
+        "vuestros",
+        "nuestras"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Vosotras + llaves (feminino plural): vuestras llaves.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: em espanhol, maleta é…",
+      "question": "maleta",
+      "options": [
+        "a mala de viagem",
+        "uma coisa ruim",
+        "uma bolsa pequena"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Maleta = mala de viagem. Mala, em espanhol, é ruim.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que são las gafas?",
+      "question": "las gafas",
+      "options": [
+        "os óculos",
+        "as luvas",
+        "as garrafas"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Las gafas = os óculos, sempre no plural.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s1",
+      "mode": "choose_text",
+      "options": [
+        "¿De quién es este paraguas?",
+        "¿De quién es este reloj?",
+        "¿De quién son estas gafas?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s4",
+      "mode": "choose_translation",
+      "options": [
+        "São os óculos do Javier.",
+        "São as chaves do Javier.",
+        "É o carro do Javier."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta.",
+      "sentenceId": "s3",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s2",
+      "mode": "dictation",
+      "accept": [
+        "Es de Carmen."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Em \"su coche\", de quem pode ser o carro?",
+      "question": "su coche",
+      "options": [
+        "Dele, dela, do senhor ou deles",
+        "Só dele",
+        "Meu"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Su serve para él, ella, usted, ellos e ustedes. Na dúvida, use de + nome.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "d1-1",
+        "d1-3",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-8",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

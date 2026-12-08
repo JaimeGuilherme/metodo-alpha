@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t2-l1",
+  "topicId": "basico-t2",
+  "title": "Profissões",
+  "summary": "Diga e pergunte a profissão, com o gênero certo e o falso amigo oficina.",
+  "objectives": [
+    "Formar o feminino das profissões",
+    "Dizer a profissão com ser, sem artigo",
+    "Perguntar ¿A qué te dedicas? e ¿A qué se dedica usted?",
+    "Não confundir oficina com o português"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-a-que-te-dedicas",
+      "term": "¿A qué te dedicas?",
+      "meaning": "Qual é a sua profissão?; Você trabalha com quê?",
+      "pos": "expressão",
+      "transliteration": "/a ˈke te deˈdikas/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Com usted: ¿A qué se dedica usted? Também se ouve ¿En qué trabajas?"
+    },
+    {
+      "id": "v-trabajo",
+      "term": "el trabajo",
+      "meaning": "o trabalho",
+      "pos": "subst. m.",
+      "transliteration": "/el tɾaˈbaxo/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "O **j** soa /x/, um som de garganta, mais forte que o \"rr\" de carro no Rio."
+    },
+    {
+      "id": "v-estudiante",
+      "term": "el estudiante, la estudiante",
+      "meaning": "o estudante, a estudante",
+      "pos": "subst.",
+      "transliteration": "/el estuˈdjante, la estuˈdjante/",
+      "exampleSentenceIds": [
+        "s13"
+      ],
+      "note": "Termina em -e: a mesma forma para os dois gêneros."
+    },
+    {
+      "id": "v-profesor",
+      "term": "el profesor, la profesora",
+      "meaning": "o professor, a professora",
+      "pos": "subst.",
+      "transliteration": "/el pɾofeˈsoɾ, la pɾofeˈsoɾa/",
+      "exampleSentenceIds": [
+        "s11"
+      ]
+    },
+    {
+      "id": "v-medico",
+      "term": "el médico, la médica",
+      "meaning": "o médico, a médica",
+      "pos": "subst.",
+      "transliteration": "/el ˈmediko, la ˈmedika/",
+      "exampleSentenceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "v-enfermero",
+      "term": "el enfermero, la enfermera",
+      "meaning": "o enfermeiro, a enfermeira",
+      "pos": "subst.",
+      "transliteration": "/el enfeɾˈmeɾo, la enfeɾˈmeɾa/",
+      "exampleSentenceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "v-arquitecto",
+      "term": "el arquitecto, la arquitecta",
+      "meaning": "o arquiteto, a arquiteta",
+      "pos": "subst.",
+      "transliteration": "/el aɾkiˈtekto, la aɾkiˈtekta/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Com **c** antes do t: arqui**tec**to."
+    },
+    {
+      "id": "v-camarero",
+      "term": "el camarero, la camarera",
+      "meaning": "o garçom, a garçonete",
+      "pos": "subst.",
+      "transliteration": "/el kamaˈɾeɾo, la kamaˈɾeɾa/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Não confunda com o *camareiro* do português (quem arruma os quartos do hotel). América: el mesero (México), el mozo (Argentina)."
+    },
+    {
+      "id": "v-informatico",
+      "term": "el informático, la informática",
+      "meaning": "o profissional de informática",
+      "pos": "subst.",
+      "transliteration": "/el infoɾˈmatiko, la infoɾˈmatika/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-periodista",
+      "term": "el periodista, la periodista",
+      "meaning": "o jornalista, a jornalista",
+      "pos": "subst.",
+      "transliteration": "/el peɾjoˈdista, la peɾjoˈdista/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Termina em -ista: a mesma forma para os dois gêneros."
+    },
+    {
+      "id": "v-empresa",
+      "term": "la empresa",
+      "meaning": "a empresa",
+      "pos": "subst. f.",
+      "transliteration": "/la emˈpɾesa/",
+      "exampleSentenceIds": [
+        "s9"
+      ],
+      "note": "O **s** entre vogais é surdo: em-PRE-sa com o s de \"sapo\", não de \"casa\"."
+    },
+    {
+      "id": "v-oficina",
+      "term": "la oficina",
+      "meaning": "o escritório",
+      "pos": "subst. f.",
+      "transliteration": "/la ofiˈθina/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "Falso amigo: **oficina** = escritório ≠ **oficina** do português (de carros), que em espanhol é el taller.",
+      "tags": [
+        "falso-amigo"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Profissões: masculino e feminino",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O artigo mostra o gênero da profissão. A maioria muda o final, como em português:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Regra",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "-o → -a",
+              "el médico",
+              "la médica"
+            ],
+            [
+              "-o → -a",
+              "el arquitecto",
+              "la arquitecta"
+            ],
+            [
+              "-or → -ora",
+              "el profesor",
+              "la profesora"
+            ],
+            [
+              "-ista (igual)",
+              "el periodista",
+              "la periodista"
+            ],
+            [
+              "-e (igual)",
+              "el estudiante",
+              "la estudiante"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: em **oficina** o **ci** soa /θ/ na Espanha (/s/ na América), e em **trabajo** o **j** soa /x/, um som raspado na garganta. O **h** continua mudo e o **j** nunca é o j do português."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "América: o garçom é **el mesero** no México e **el mozo** na Argentina. Na Espanha, para chamar o garçom, as pessoas dizem simplesmente **perdón** ou fazem um gesto."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e7"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Ser + profissão e ¿A qué te dedicas?",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer a profissão, use **ser** + profissão, **sem artigo**, como em português: **Soy arquitecta.** Para perguntar: **¿A qué te dedicas?** (tú) ou **¿A qué se dedica usted?** (usted)."
+        },
+        {
+          "type": "pattern",
+          "label": "Profissão",
+          "slots": [
+            {
+              "text": "Soy",
+              "fixed": true
+            },
+            {
+              "text": "profissão",
+              "role": "profissão",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Mi coche es en la oficina. → ✓ Mi coche está en el taller.\n\n**Oficina** é o escritório, onde a Júlia trabalha. A oficina de carros, em espanhol, é **el taller**."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Soy un médico. → ✓ Soy médico.\n\nComo em português, a profissão vem sem artigo depois de ser."
+        }
+      ],
+      "estimatedMinutes": 5,
+      "practice": [
+        "e4",
+        "e5",
+        "e6",
+        "e8"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "¿A qué te dedicas?",
+      "translation": "Qual é a sua profissão?",
+      "literal": "A que você se dedica?"
+    },
+    {
+      "id": "s2",
+      "target": "Soy arquitecta, ¿y tú?",
+      "translation": "Sou arquiteta, e você?"
+    },
+    {
+      "id": "s3",
+      "target": "Thiago es informático.",
+      "translation": "Thiago trabalha com informática."
+    },
+    {
+      "id": "s4",
+      "target": "Lucía es enfermera.",
+      "translation": "Lucía é enfermeira."
+    },
+    {
+      "id": "s5",
+      "target": "Mateo es camarero y estudiante.",
+      "translation": "Mateo é garçom e estudante."
+    },
+    {
+      "id": "s6",
+      "target": "¿A qué se dedica usted?",
+      "translation": "Qual é a profissão do senhor?",
+      "register": "polite"
+    },
+    {
+      "id": "s7",
+      "target": "Soy médica, ¿y usted?",
+      "translation": "Sou médica, e o senhor?",
+      "register": "polite"
+    },
+    {
+      "id": "s8",
+      "target": "¿Qué tal el trabajo?",
+      "translation": "Como vai o trabalho?"
+    },
+    {
+      "id": "s9",
+      "target": "La empresa es española.",
+      "translation": "A empresa é espanhola."
+    },
+    {
+      "id": "s10",
+      "target": "¿Eres de la oficina?",
+      "translation": "Você é do escritório?"
+    },
+    {
+      "id": "s11",
+      "target": "Él es profesor y ella es periodista.",
+      "translation": "Ele é professor e ela é jornalista."
+    },
+    {
+      "id": "s12",
+      "target": "Javier también es arquitecto.",
+      "translation": "Javier também é arquiteto."
+    },
+    {
+      "id": "s13",
+      "target": "No soy profesora, soy estudiante.",
+      "translation": "Não sou professora, sou estudante."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "No bar: e você, faz o quê?",
+      "context": "Júlia e Lucía tomam algo no bar da esquina. Mateo, que já as conhece, puxa conversa.",
+      "speakers": [
+        {
+          "id": "mateo",
+          "name": "Mateo",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        },
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Júlia, ¿a qué te dedicas?",
+          "translation": "Júlia, qual é a sua profissão?",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-2",
+          "target": "Soy arquitecta. ¿Y tú? ¿Eres camarero?",
+          "translation": "Sou arquiteta. E você? É garçom?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-3",
+          "target": "Soy camarero y también estudiante.",
+          "translation": "Sou garçom e também estudante.",
+          "speaker": "mateo"
+        },
+        {
+          "id": "d1-4",
+          "target": "¿Y tú, Lucía?",
+          "translation": "E você, Lucía?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d1-5",
+          "target": "Yo soy enfermera.",
+          "translation": "Eu sou enfermeira.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-6",
+          "target": "¡Enfermera, arquitecta y camarero!",
+          "translation": "Enfermeira, arquiteta e garçom!",
+          "speaker": "mateo"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "No escritório",
+      "context": "Fim do primeiro dia. Javier conversa com a Júlia sobre o trabalho e os amigos dela.",
+      "speakers": [
+        {
+          "id": "javier",
+          "name": "Javier",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Júlia, ¿qué tal el trabajo?",
+          "translation": "Júlia, como vai o trabalho?",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-2",
+          "target": "¡Muy bien, gracias!",
+          "translation": "Muito bem, obrigada!",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "¿Y tu amigo Thiago? ¿A qué se dedica?",
+          "translation": "E o seu amigo Thiago? Qual é a profissão dele?",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-4",
+          "target": "Es informático.",
+          "translation": "Trabalha com informática.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "¡Muy bien! ¿Y Lucía? ¿Es arquitecta?",
+          "translation": "Muito bem! E a Lucía? É arquiteta?",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-6",
+          "target": "No, Lucía es enfermera.",
+          "translation": "Não, a Lucía é enfermeira.",
+          "speaker": "julia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o feminino de profesor?",
+      "question": "el profesor → la…",
+      "options": [
+        "profesora",
+        "profesoria",
+        "profesorra"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "-or → -ora: profesor, profesora.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual é o feminino de periodista?",
+      "question": "el periodista → …",
+      "options": [
+        "la periodista",
+        "la periodisto",
+        "la periodiste"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Profissões em -ista têm a mesma forma: muda só o artigo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Lucía é enfermeira.\"",
+      "text": "Lucía es [[a]].",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "enfermera"
+          ]
+        }
+      ],
+      "explanation": "Feminino de enfermero: enfermera.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta sobre a profissão (com tú).",
+      "text": "¿A qué te [[a]]?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "dedicas"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como perguntar a profissão a uma senhora que você não conhece?",
+      "question": "Qual é a sua profissão?",
+      "options": [
+        "¿A qué se dedica usted?",
+        "¿A qué te dedicas?"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Com usted: ¿A qué se dedica usted?",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: em espanhol, oficina significa…",
+      "question": "oficina",
+      "options": [
+        "escritório",
+        "oficina mecânica",
+        "consultório"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Oficina = escritório. A oficina de carros é el taller.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que faz um camarero?",
+      "question": "camarero",
+      "options": [
+        "Serve as mesas (garçom)",
+        "Arruma os quartos do hotel",
+        "Cozinha no restaurante"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Camarero = garçom. Não confunda com o camareiro do português.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Sou médico.\"",
+      "question": "Sou médico.",
+      "options": [
+        "Soy médico.",
+        "Soy un médico.",
+        "Soy de médico."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Profissão depois de ser vem sem artigo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s5",
+      "mode": "choose_text",
+      "options": [
+        "Mateo es camarero y estudiante.",
+        "Mateo es camarero y periodista.",
+        "Mateo es médico y estudiante."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s10",
+      "mode": "choose_translation",
+      "options": [
+        "Você é do escritório?",
+        "Você é da oficina?",
+        "Você é da empresa?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase.",
+      "sentenceId": "s11",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s4",
+      "mode": "dictation",
+      "accept": [
+        "Lucía es enfermera."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-5",
+        "d2-6"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

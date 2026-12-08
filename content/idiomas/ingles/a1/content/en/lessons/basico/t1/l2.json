@@ -1,0 +1,828 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l2",
+  "topicId": "basico-t1",
+  "title": "O alfabeto e como soletrar",
+  "summary": "Os nomes das letras por grupos de som, How do you spell it? e e-mails em voz alta.",
+  "objectives": [
+    "Dizer as letras do alfabeto em inglês",
+    "Soletrar o nome e o sobrenome",
+    "Dizer e entender um e-mail",
+    "Pedir para repetir com Sorry?"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-whats-your-name",
+      "term": "What's your name?",
+      "meaning": "Qual é o seu nome?",
+      "pos": "expressão",
+      "transliteration": "/ˌwʌts jʊr ˈneɪm/",
+      "exampleSentenceIds": [
+        "t1l2-s1"
+      ],
+      "note": "*What's* = *what is*. *Your* = seu, sua (os possessivos completos vêm no Tópico 2)."
+    },
+    {
+      "id": "v-my-name-is",
+      "term": "My name is…",
+      "meaning": "Meu nome é…",
+      "pos": "expressão",
+      "transliteration": "/maɪ ˈneɪm ɪz/",
+      "exampleSentenceIds": [
+        "t1l2-s2"
+      ],
+      "note": "Mais formal que *I'm…*. Os dois estão certos."
+    },
+    {
+      "id": "v-first-name",
+      "term": "first name",
+      "meaning": "primeiro nome; nome",
+      "pos": "substantivo",
+      "transliteration": "/ˈfɝːst ˌneɪm/",
+      "exampleSentenceIds": [
+        "t1l2-s3"
+      ]
+    },
+    {
+      "id": "v-last-name",
+      "term": "last name",
+      "meaning": "sobrenome",
+      "pos": "substantivo",
+      "transliteration": "/ˈlæst ˌneɪm/",
+      "exampleSentenceIds": [
+        "t1l2-s4"
+      ],
+      "note": "Nos EUA, o sobrenome usado é o último, que em geral é o do pai. *Bia Martins* → *last name: Martins*."
+    },
+    {
+      "id": "v-how-do-you-spell-it",
+      "term": "How do you spell it?",
+      "meaning": "Como se escreve?",
+      "pos": "expressão",
+      "transliteration": "/ˌhaʊ də jə ˈspel ɪt/",
+      "exampleSentenceIds": [
+        "t1l2-s5"
+      ],
+      "note": "Pergunta-padrão para nomes, ruas e e-mails. *Spell* = soletrar."
+    },
+    {
+      "id": "v-letter",
+      "term": "letter",
+      "meaning": "letra",
+      "pos": "substantivo",
+      "transliteration": "/ˈletɚ/",
+      "exampleSentenceIds": [
+        "t1l2-s13"
+      ],
+      "note": "No inglês americano, o *tt* entre vogais soa quase como o \"r\" de \"caro\": \"lérer\"."
+    },
+    {
+      "id": "v-double",
+      "term": "double",
+      "meaning": "duplo; dois (ao soletrar letra repetida)",
+      "pos": "adjetivo",
+      "transliteration": "/ˈdʌbəl/",
+      "exampleSentenceIds": [
+        "t1l2-s10"
+      ],
+      "note": "*Emma* = E, *double M*, A. Também se pode dizer \"E, M, M, A\"."
+    },
+    {
+      "id": "v-email",
+      "term": "email",
+      "meaning": "e-mail",
+      "pos": "substantivo",
+      "transliteration": "/ˈiːmeɪl/",
+      "exampleSentenceIds": [
+        "t1l2-s12"
+      ],
+      "note": "Soa \"íi-meil\"."
+    },
+    {
+      "id": "v-at",
+      "term": "at",
+      "meaning": "arroba (@, num e-mail)",
+      "pos": "preposição",
+      "transliteration": "/æt/",
+      "exampleSentenceIds": [
+        "t1l2-d1-7"
+      ],
+      "note": "Em e-mails, *@* se lê *at*. Em outras frases, *at* é preposição (\"em\", \"às\")."
+    },
+    {
+      "id": "v-dot",
+      "term": "dot",
+      "meaning": "ponto (num e-mail ou site)",
+      "pos": "substantivo",
+      "transliteration": "/dɑːt/",
+      "exampleSentenceIds": [
+        "t1l2-d1-7"
+      ],
+      "note": "*.com* = *dot com*. No fim de uma frase, o ponto se chama *period*."
+    },
+    {
+      "id": "v-sorry-question",
+      "term": "Sorry?",
+      "meaning": "Como? (pedindo para repetir)",
+      "pos": "expressão",
+      "transliteration": "/ˈsɑːri/",
+      "exampleSentenceIds": [
+        "t1l2-s8"
+      ],
+      "note": "Com entonação de pergunta, pede para a pessoa repetir. Mais educado que *What?*."
+    },
+    {
+      "id": "v-phone-number",
+      "term": "phone number",
+      "meaning": "número de telefone",
+      "pos": "substantivo",
+      "transliteration": "/ˈfoʊn ˌnʌmbɚ/",
+      "exampleSentenceIds": [
+        "t1l2-s11"
+      ],
+      "note": "Os números de 0 a 10 vêm na próxima lição."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-alfabeto",
+      "title": "O alfabeto em inglês",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As letras são as mesmas do português, mas os **nomes** delas mudam. O jeito mais fácil de aprender é por grupos de som: todas as letras de um grupo rimam entre si."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Som",
+            "Letras do grupo"
+          ],
+          "rows": [
+            [
+              "/eɪ/ (\"ei\")",
+              "A H J K"
+            ],
+            [
+              "/iː/ (\"ii\")",
+              "B C D E G P T V Z"
+            ],
+            [
+              "/e/ (\"é\")",
+              "F L M N S X"
+            ],
+            [
+              "/aɪ/ (\"ai\")",
+              "I Y"
+            ],
+            [
+              "/oʊ/ (\"ou\")",
+              "O"
+            ],
+            [
+              "/juː/ (\"iu\")",
+              "Q U W"
+            ],
+            [
+              "/ɑːr/ (\"ar\")",
+              "R"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "As trocas mais comuns de brasileiros:\n\n- **E** soa /iː/ (\"ii\") e **I** soa /aɪ/ (\"ai\"): é o contrário do que parece.\n- **G** soa /dʒiː/ (\"djii\") e **J** soa /dʒeɪ/ (\"djei\").\n- **H** soa /eɪtʃ/ (\"eitch\"); **R**, /ɑːr/; **Y**, /waɪ/ (\"uai\").\n- **W** se diz *double U* (\"dâbol iu\"). **Z** é /ziː/ (\"zii\") no inglês americano."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**IPA aos poucos:** /iː/ é um \"i\" longo, /aɪ/ é \"ai\", /eɪ/ é \"ei\". Os dois pontos (ː) indicam som **longo**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l2-s14"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-soletrar",
+      "title": "Soletrar nomes e e-mails",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para pedir a grafia, use **How do you spell it?** A resposta vem letra por letra. Letra repetida pode ser dita com **double**: *Emma* = E, *double M*, A."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l2-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l2-s10"
+        },
+        {
+          "type": "text",
+          "md": "Para perguntar dados pessoais, use **What's your…?** (*What's* = *What is*):\n\n- *What's your name?*\n- *What's your email?*\n- *What's your phone number?*"
+        },
+        {
+          "type": "pattern",
+          "label": "E-mail em voz alta",
+          "slots": [
+            {
+              "text": "bia",
+              "fixed": true
+            },
+            {
+              "text": "dot",
+              "fixed": true
+            },
+            {
+              "text": "martins",
+              "fixed": true
+            },
+            {
+              "text": "at",
+              "fixed": true
+            },
+            {
+              "text": "example",
+              "fixed": true
+            },
+            {
+              "text": "dot",
+              "fixed": true
+            },
+            {
+              "text": "com",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l2-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Em cafés americanos, o barista costuma perguntar o seu nome para escrever no copo. Nomes brasileiros quase sempre vêm com *How do you spell it?*: tenha a sua soletração pronta."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e7",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-repetir",
+      "title": "Pedir para repetir: Sorry?",
+      "estimatedMinutes": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Não entendeu? Diga **Sorry?**, com entonação de pergunta. É o jeito educado de pedir que a pessoa repita. Para um detalhe, junte uma pergunta: *Sorry? What's the last letter?*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l2-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "*What?* sozinho soa brusco, quase como \"Hã?\". Prefira *Sorry?*."
+        }
+      ],
+      "practice": [
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l2-s1",
+      "target": "What's your name?",
+      "translation": "Qual é o seu nome?",
+      "literal": "O que é o seu nome?"
+    },
+    {
+      "id": "t1l2-s2",
+      "target": "My name is Bia Martins.",
+      "translation": "Meu nome é Bia Martins."
+    },
+    {
+      "id": "t1l2-s3",
+      "target": "My first name is Bia.",
+      "translation": "Meu primeiro nome é Bia."
+    },
+    {
+      "id": "t1l2-s4",
+      "target": "My last name is Martins.",
+      "translation": "Meu sobrenome é Martins.",
+      "literal": "Meu último nome é Martins."
+    },
+    {
+      "id": "t1l2-s5",
+      "target": "How do you spell it?",
+      "translation": "Como se escreve?",
+      "literal": "Como você soletra isso?"
+    },
+    {
+      "id": "t1l2-s6",
+      "target": "B-I-A, Bia.",
+      "translation": "B-I-A, Bia.",
+      "audio": {
+        "ttsText": "B. I. A. Bia."
+      }
+    },
+    {
+      "id": "t1l2-s7",
+      "target": "M-A-R-T-I-N-S, Martins.",
+      "translation": "M-A-R-T-I-N-S, Martins.",
+      "audio": {
+        "ttsText": "M. A. R. T. I. N. S. Martins."
+      }
+    },
+    {
+      "id": "t1l2-s8",
+      "target": "Sorry? How do you spell it?",
+      "translation": "Como? Como se escreve?"
+    },
+    {
+      "id": "t1l2-s9",
+      "target": "My email is bia.martins@example.com.",
+      "translation": "Meu e-mail é bia.martins@example.com.",
+      "audio": {
+        "ttsText": "My email is bia dot martins at example dot com."
+      }
+    },
+    {
+      "id": "t1l2-s10",
+      "target": "My name is Emma: E, double M, A.",
+      "translation": "Meu nome é Emma: E, dois M, A.",
+      "audio": {
+        "ttsText": "My name is Emma: E, double M, A."
+      }
+    },
+    {
+      "id": "t1l2-s11",
+      "target": "What's your phone number?",
+      "translation": "Qual é o seu telefone?",
+      "literal": "Qual é o seu número de telefone?"
+    },
+    {
+      "id": "t1l2-s12",
+      "target": "What's your email, please?",
+      "translation": "Qual é o seu e-mail, por favor?"
+    },
+    {
+      "id": "t1l2-s13",
+      "target": "Sorry? What's the last letter?",
+      "translation": "Como? Qual é a última letra?"
+    },
+    {
+      "id": "t1l2-s14",
+      "target": "My name is Gabi: G-A-B-I.",
+      "translation": "Meu nome é Gabi: G-A-B-I.",
+      "audio": {
+        "ttsText": "My name is Gabi: G. A. B. I."
+      }
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l2-d1",
+      "title": "O cadastro com a Linda",
+      "context": "A Bia chega ao prédio onde vai morar. A Linda Park, dona do apartamento, preenche a ficha dela.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l2-d1-1",
+          "target": "Hello! What's your name, please?",
+          "translation": "Olá! Qual é o seu nome, por favor?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l2-d1-2",
+          "target": "My name is Bia Martins.",
+          "translation": "Meu nome é Bia Martins.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l2-d1-3",
+          "target": "Sorry? How do you spell it?",
+          "translation": "Como? Como se escreve?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l2-d1-4",
+          "target": "B-I-A. My last name is Martins: M-A-R-T-I-N-S.",
+          "translation": "B-I-A. Meu sobrenome é Martins: M-A-R-T-I-N-S.",
+          "audio": {
+            "ttsText": "B. I. A. My last name is Martins: M. A. R. T. I. N. S."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l2-d1-5",
+          "target": "Thank you. And your email?",
+          "translation": "Obrigada. E o seu e-mail?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l2-d1-6",
+          "target": "My email is bia.martins@example.com.",
+          "translation": "Meu e-mail é bia.martins@example.com.",
+          "audio": {
+            "ttsText": "My email is bia dot martins at example dot com."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l2-d1-7",
+          "target": "Bia dot Martins at example dot com?",
+          "translation": "Bia ponto Martins arroba example ponto com?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l2-d1-8",
+          "target": "Yes.",
+          "translation": "Isso.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l2-d1-9",
+          "target": "Thank you, Bia. I'm Linda Park. Nice to meet you.",
+          "translation": "Obrigada, Bia. Eu sou a Linda Park. Prazer em conhecer você.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l2-d1-10",
+          "target": "Nice to meet you, Linda.",
+          "translation": "Prazer em conhecer você, Linda.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t1l2-d2",
+      "title": "O nome no copo",
+      "context": "No café embaixo do prédio, o barista Sam anota o pedido da Bia.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l2-d2-1",
+          "target": "Hi! What's your name?",
+          "translation": "Oi! Qual é o seu nome?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l2-d2-2",
+          "target": "Bia.",
+          "translation": "Bia.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l2-d2-3",
+          "target": "Sorry? How do you spell it?",
+          "translation": "Como? Como se escreve?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l2-d2-4",
+          "target": "B-I-A.",
+          "translation": "B-I-A.",
+          "audio": {
+            "ttsText": "B. I. A."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l2-d2-5",
+          "target": "B-I-A. Thank you, Bia!",
+          "translation": "B-I-A. Obrigado, Bia!",
+          "audio": {
+            "ttsText": "B. I. A. Thank you, Bia!"
+          },
+          "speaker": "sam"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Qual letra tem o som /aɪ/ (\"ai\")?",
+      "question": "/aɪ/",
+      "options": [
+        "I",
+        "E",
+        "A"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "**I** soa /aɪ/. O **E** soa /iː/, e o **A**, /eɪ/.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Qual letra soa /dʒeɪ/ (\"djei\")?",
+      "question": "/dʒeɪ/",
+      "options": [
+        "J",
+        "G",
+        "H"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "**J** = /dʒeɪ/. **G** = /dʒiː/ e **H** = /eɪtʃ/.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual sobrenome você ouviu?",
+      "sentenceId": "t1l2-s7",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "M-A-R-T-I-N-S, Martins.",
+        "M-A-R-T-E-N-S, Martens.",
+        "M-A-R-T-I-M-S, Martims."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual nome foi soletrado? Escreva só o nome.",
+      "sentenceId": "t1l2-s14",
+      "mode": "dictation",
+      "explanation": "G (/dʒiː/), A (/eɪ/), B (/biː/), I (/aɪ/): **Gabi**.",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "accept": [
+        "Gabi"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "phonetic",
+      "prompt": "Qual letra rima com B, C e D?",
+      "question": "B, C, D…",
+      "options": [
+        "E",
+        "I",
+        "A"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "B, C, D e **E** terminam todas em /iː/.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se lê o símbolo @ num e-mail?",
+      "question": "@",
+      "options": [
+        "at",
+        "dot",
+        "double"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*@* = **at**; *.* = **dot**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Meu e-mail é bia.martins@example.com.\"",
+      "text": "My [[1]] is bia.martins@example.com.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "email",
+            "e-mail"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"Como se escreve?\"",
+      "sentenceId": "t1l2-s5",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Você não entendeu o nome da pessoa. O que diz?",
+      "question": "Escolha a reação educada.",
+      "options": [
+        "Sorry?",
+        "Goodbye.",
+        "Nice to meet you."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Sorry?* com entonação de pergunta pede para repetir.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Qual é o seu sobrenome?\"",
+      "text": "What's your [[1]] name?",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "last"
+          ]
+        }
+      ],
+      "explanation": "*Last name* = sobrenome; *first name* = nome.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l2-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Como? Como se escreve?",
+        "Qual é o seu nome?",
+        "Meu sobrenome é Martins."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz em voz alta o e-mail ana.lee@example.com?",
+      "question": "ana.lee@example.com",
+      "options": [
+        "ana dot lee at example dot com",
+        "ana at lee dot example at com",
+        "ana dot lee dot example at com"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O ponto é *dot* e a arroba é *at*, na ordem em que aparecem.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Meu nome é Bia Martins.\"",
+      "sentenceId": "t1l2-s2",
+      "use": [
+        "practice"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l2-s1",
+        "t1l2-s2",
+        "t1l2-s3",
+        "t1l2-s4",
+        "t1l2-s5",
+        "t1l2-s8",
+        "t1l2-s9",
+        "t1l2-s10",
+        "t1l2-s11",
+        "t1l2-s12",
+        "t1l2-s13",
+        "t1l2-s14",
+        "t1l2-d1-1",
+        "t1l2-d1-4",
+        "t1l2-d1-5",
+        "t1l2-d1-7",
+        "t1l2-d1-9",
+        "t1l2-d1-10",
+        "t1l2-d2-1",
+        "t1l2-d2-5"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

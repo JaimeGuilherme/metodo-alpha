@@ -1,0 +1,596 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l8",
+  "topicId": "basico-t1",
+  "title": "Hiragana: sons sonoros D e B (だ〜ぼ)",
+  "summary": "Dakuten nas fileiras T e H: t → d e h → b, com os raros ぢ e づ.",
+  "objectives": [
+    "Ler e escrever だぢづでど e ばびぶべぼ",
+    "Saber quando aparecem ぢ e づ",
+    "Ler palavras como まど, かばん e どうぶつ"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "c-da",
+      "char": "だ",
+      "script": "hiragana",
+      "romaji": "da",
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "だいどころ",
+          "meaning": "cozinha",
+          "vocabId": "v-daidokoro"
+        }
+      ]
+    },
+    {
+      "id": "c-dji",
+      "char": "ぢ",
+      "script": "hiragana",
+      "romaji": "ji",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "はなぢ",
+          "meaning": "sangramento nasal"
+        }
+      ],
+      "mnemonic": "Soa igual a じ. Raríssimo: aparece quase só em palavras compostas."
+    },
+    {
+      "id": "c-dzu",
+      "char": "づ",
+      "script": "hiragana",
+      "romaji": "zu",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "こづつみ",
+          "meaning": "pacote",
+          "vocabId": "v-kozutsumi"
+        }
+      ],
+      "mnemonic": "Soa igual a ず. Também é raro."
+    },
+    {
+      "id": "c-de",
+      "char": "で",
+      "script": "hiragana",
+      "romaji": "de",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "でんわ",
+          "meaning": "telefone"
+        }
+      ]
+    },
+    {
+      "id": "c-do",
+      "char": "ど",
+      "script": "hiragana",
+      "romaji": "do",
+      "strokeCount": 4,
+      "examples": [
+        {
+          "word": "まど",
+          "meaning": "janela",
+          "vocabId": "v-mado"
+        },
+        {
+          "word": "かど",
+          "meaning": "esquina",
+          "vocabId": "v-kado"
+        }
+      ]
+    },
+    {
+      "id": "c-ba",
+      "char": "ば",
+      "script": "hiragana",
+      "romaji": "ba",
+      "strokeCount": 5,
+      "examples": [
+        {
+          "word": "かばん",
+          "meaning": "bolsa",
+          "vocabId": "v-kaban"
+        },
+        {
+          "word": "ばんごう",
+          "meaning": "número",
+          "vocabId": "v-bangou"
+        }
+      ]
+    },
+    {
+      "id": "c-bi",
+      "char": "び",
+      "script": "hiragana",
+      "romaji": "bi",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "くび",
+          "meaning": "pescoço"
+        }
+      ]
+    },
+    {
+      "id": "c-bu",
+      "char": "ぶ",
+      "script": "hiragana",
+      "romaji": "bu",
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "どうぶつ",
+          "meaning": "animal",
+          "vocabId": "v-doubutsu"
+        }
+      ]
+    },
+    {
+      "id": "c-be",
+      "char": "べ",
+      "script": "hiragana",
+      "romaji": "be",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "おべんとう",
+          "meaning": "marmita",
+          "vocabId": "v-obentou"
+        }
+      ]
+    },
+    {
+      "id": "c-bo",
+      "char": "ぼ",
+      "script": "hiragana",
+      "romaji": "bo",
+      "strokeCount": 6,
+      "examples": [
+        {
+          "word": "ぼうし",
+          "meaning": "chapéu",
+          "vocabId": "v-boushi"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-mado",
+      "term": "まど",
+      "meaning": "janela",
+      "pos": "substantivo",
+      "transliteration": "mado",
+      "exampleSentenceIds": [
+        "s-mado"
+      ]
+    },
+    {
+      "id": "v-kado",
+      "term": "かど",
+      "meaning": "esquina; canto",
+      "pos": "substantivo",
+      "transliteration": "kado",
+      "exampleSentenceIds": [
+        "s-kado"
+      ]
+    },
+    {
+      "id": "v-kaban",
+      "term": "かばん",
+      "meaning": "bolsa; mochila; pasta",
+      "pos": "substantivo",
+      "transliteration": "kaban",
+      "exampleSentenceIds": [
+        "s-kaban"
+      ]
+    },
+    {
+      "id": "v-bangou",
+      "term": "ばんごう",
+      "meaning": "número (de telefone, de quarto…)",
+      "pos": "substantivo",
+      "transliteration": "bangō",
+      "exampleSentenceIds": [
+        "s-bangou"
+      ]
+    },
+    {
+      "id": "v-boushi",
+      "term": "ぼうし",
+      "meaning": "chapéu; boné",
+      "pos": "substantivo",
+      "transliteration": "bōshi",
+      "exampleSentenceIds": [
+        "s-boushi"
+      ]
+    },
+    {
+      "id": "v-daidokoro",
+      "term": "だいどころ",
+      "meaning": "cozinha",
+      "pos": "substantivo",
+      "transliteration": "daidokoro",
+      "exampleSentenceIds": [
+        "s-daidokoro"
+      ]
+    },
+    {
+      "id": "v-doubutsu",
+      "term": "どうぶつ",
+      "meaning": "animal",
+      "pos": "substantivo",
+      "transliteration": "dōbutsu",
+      "exampleSentenceIds": [
+        "s-doubutsu"
+      ]
+    },
+    {
+      "id": "v-obentou",
+      "term": "おべんとう",
+      "meaning": "marmita (bentô)",
+      "pos": "substantivo",
+      "transliteration": "obentō",
+      "exampleSentenceIds": [
+        "s-obentou"
+      ]
+    },
+    {
+      "id": "v-kozutsumi",
+      "term": "こづつみ",
+      "meaning": "pacote; encomenda (postal)",
+      "pos": "substantivo",
+      "transliteration": "kozutsumi",
+      "exampleSentenceIds": [
+        "s-kozutsumi"
+      ],
+      "note": "Um dos raros casos com づ: こ (pequeno) + つつみ (embrulho) → こ**づ**つみ."
+    },
+    {
+      "id": "v-soba",
+      "term": "そば",
+      "meaning": "perto; ao lado | soba (macarrão)",
+      "pos": "substantivo",
+      "transliteration": "soba",
+      "exampleSentenceIds": [
+        "s-soba"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-dakuten-db",
+      "title": "Dakuten nas fileiras T e H",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O mesmo ゛ da lição anterior: **t → d** e **h → b**. Repare que a fileira H vira **B** (e não \"v\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "T → D",
+              "だ",
+              "ぢ (ji)",
+              "づ (zu)",
+              "で",
+              "ど"
+            ],
+            [
+              "H → B",
+              "ば",
+              "び",
+              "ぶ",
+              "べ",
+              "ぼ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**ぢ e づ** soam exatamente como **じ e ず**. Escreva じ e ず no dia a dia. ぢ e づ só aparecem quando um ち/つ \"sonoriza\" ao juntar palavras (はな + ち → はなぢ; こ + つつみ → こづつみ) ou numa repetição (つづく, \"continuar\")."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Esse \"sonorizar ao juntar palavras\" tem nome: **rendaku**. Você vai encontrá-lo em muitos compostos."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-kozutsumi"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-mado",
+      "target": "まど",
+      "translation": "janela",
+      "transliteration": "mado"
+    },
+    {
+      "id": "s-kado",
+      "target": "かど",
+      "translation": "esquina; canto",
+      "transliteration": "kado"
+    },
+    {
+      "id": "s-kaban",
+      "target": "かばん",
+      "translation": "bolsa; mochila; pasta",
+      "transliteration": "kaban"
+    },
+    {
+      "id": "s-bangou",
+      "target": "ばんごう",
+      "translation": "número (de telefone, de quarto…)",
+      "transliteration": "bangō"
+    },
+    {
+      "id": "s-boushi",
+      "target": "ぼうし",
+      "translation": "chapéu; boné",
+      "transliteration": "bōshi"
+    },
+    {
+      "id": "s-daidokoro",
+      "target": "だいどころ",
+      "translation": "cozinha",
+      "transliteration": "daidokoro"
+    },
+    {
+      "id": "s-doubutsu",
+      "target": "どうぶつ",
+      "translation": "animal",
+      "transliteration": "dōbutsu"
+    },
+    {
+      "id": "s-obentou",
+      "target": "おべんとう",
+      "translation": "marmita (bentô)",
+      "transliteration": "obentō"
+    },
+    {
+      "id": "s-kozutsumi",
+      "target": "こづつみ",
+      "translation": "pacote; encomenda (postal)",
+      "transliteration": "kozutsumi"
+    },
+    {
+      "id": "s-soba",
+      "target": "そば",
+      "translation": "perto; ao lado | soba (macarrão)",
+      "transliteration": "soba"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "ぢ soa igual a じ: **ji**.",
+      "type": "multiple_choice",
+      "question": "ぢ",
+      "options": [
+        "ji",
+        "chi",
+        "zu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "explanation": "づ soa igual a ず: **zu**.",
+      "type": "multiple_choice",
+      "question": "づ",
+      "options": [
+        "zu",
+        "tsu",
+        "du"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste hiragana?",
+      "type": "multiple_choice",
+      "question": "ぶ",
+      "options": [
+        "bu",
+        "fu",
+        "mu"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"de\"?",
+      "type": "multiple_choice",
+      "question": "de",
+      "options": [
+        "で",
+        "て",
+        "ど"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual hiragana representa o som \"bo\"?",
+      "type": "multiple_choice",
+      "question": "bo",
+      "options": [
+        "ぼ",
+        "ほ",
+        "ば"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-mado",
+      "mode": "choose_text",
+      "options": [
+        "まど",
+        "まと",
+        "かど"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-doubutsu",
+      "mode": "choose_translation",
+      "options": [
+        "cozinha",
+        "animal",
+        "chapéu"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-kaban",
+      "mode": "dictation",
+      "accept": [
+        "かばん"
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-bangou",
+      "mode": "choose_text",
+      "options": [
+        "ばんこう",
+        "はんごう",
+        "ばんごう"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "おべんとう",
+      "options": [
+        "marmita",
+        "pacote",
+        "janela"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e11",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"daidokoro\" (cozinha).",
+      "type": "ordering",
+      "tokens": [
+        "だ",
+        "い",
+        "ど",
+        "こ",
+        "ろ"
+      ],
+      "distractors": [
+        "た",
+        "と"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Complete \"kozutsumi\" (pacote).",
+      "explanation": "こ + つつみ → こ**づ**つみ: o つ sonoriza ao juntar as palavras, e por isso se escreve づ.",
+      "type": "fill_blank",
+      "text": "こ[[1]]つみ",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "づ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "づ",
+        "ず",
+        "つ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

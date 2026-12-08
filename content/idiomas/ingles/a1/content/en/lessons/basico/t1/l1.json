@@ -1,0 +1,799 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t1-l1",
+  "topicId": "basico-t1",
+  "title": "Hello! Eu sou…",
+  "summary": "Cumprimentar, dizer o nome e responder a How are you? com I'm e You're.",
+  "objectives": [
+    "Cumprimentar e se despedir em inglês",
+    "Apresentar-se com I'm",
+    "Usar I am / you are e as contrações",
+    "Responder a How are you? de forma natural"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-hello",
+      "term": "hello",
+      "meaning": "olá",
+      "pos": "interjeição",
+      "transliteration": "/heˈloʊ/",
+      "exampleSentenceIds": [
+        "t1l1-s1"
+      ],
+      "note": "Neutro: serve para qualquer pessoa. O *h* é aspirado, como um sopro leve; não é o \"r\" de \"rato\"."
+    },
+    {
+      "id": "v-hi",
+      "term": "hi",
+      "meaning": "oi",
+      "pos": "interjeição",
+      "transliteration": "/haɪ/",
+      "exampleSentenceIds": [
+        "t1l1-s2"
+      ],
+      "note": "Informal, mas usado até no trabalho."
+    },
+    {
+      "id": "v-good-morning",
+      "term": "good morning",
+      "meaning": "bom dia",
+      "pos": "expressão",
+      "transliteration": "/ˌɡʊd ˈmɔːrnɪŋ/",
+      "exampleSentenceIds": [
+        "t1l1-s6"
+      ],
+      "note": "Só para cumprimentar (até o meio-dia). Para se despedir de manhã, use *goodbye*."
+    },
+    {
+      "id": "v-goodbye",
+      "term": "goodbye",
+      "meaning": "tchau; até logo",
+      "pos": "interjeição",
+      "transliteration": "/ɡʊdˈbaɪ/",
+      "exampleSentenceIds": [
+        "t1l1-s12"
+      ],
+      "note": "Na conversa do dia a dia, muita gente diz só *bye*."
+    },
+    {
+      "id": "v-yes",
+      "term": "yes",
+      "meaning": "sim",
+      "pos": "advérbio",
+      "transliteration": "/jes/",
+      "exampleSentenceIds": [
+        "t1l1-s10"
+      ]
+    },
+    {
+      "id": "v-no",
+      "term": "no",
+      "meaning": "não",
+      "pos": "advérbio",
+      "transliteration": "/noʊ/",
+      "exampleSentenceIds": [
+        "t1l1-s11"
+      ],
+      "note": "Soa \"nou\", com o ditongo /oʊ/."
+    },
+    {
+      "id": "v-and",
+      "term": "and",
+      "meaning": "e",
+      "pos": "conjunção",
+      "transliteration": "/ænd/",
+      "exampleSentenceIds": [
+        "t1l1-s5"
+      ],
+      "note": "Na fala rápida, fica fraco: /ənd/ ou só /ən/."
+    },
+    {
+      "id": "v-please",
+      "term": "please",
+      "meaning": "por favor",
+      "pos": "advérbio",
+      "transliteration": "/pliːz/",
+      "exampleSentenceIds": [
+        "t1l1-s13"
+      ],
+      "note": "O som final é /z/, vibrado: \"plíiz\", não \"plís\"."
+    },
+    {
+      "id": "v-thank-you",
+      "term": "thank you",
+      "meaning": "obrigado; obrigada",
+      "pos": "expressão",
+      "transliteration": "/ˈθæŋk juː/",
+      "exampleSentenceIds": [
+        "t1l1-s9"
+      ],
+      "note": "Não varia: homens e mulheres dizem *thank you*. O *th* é /θ/: ponta da língua entre os dentes, soprando o ar."
+    },
+    {
+      "id": "v-fine",
+      "term": "fine",
+      "meaning": "bem (de saúde, de ânimo)",
+      "pos": "adjetivo",
+      "transliteration": "/faɪn/",
+      "exampleSentenceIds": [
+        "t1l1-s9"
+      ]
+    },
+    {
+      "id": "v-nice-to-meet-you",
+      "term": "Nice to meet you.",
+      "meaning": "Prazer em conhecer você.",
+      "pos": "expressão",
+      "transliteration": "/ˌnaɪs tə ˈmiːt juː/",
+      "exampleSentenceIds": [
+        "t1l1-s7"
+      ],
+      "note": "Só no **primeiro** encontro. Em encontros seguintes, o normal é *How are you?*."
+    },
+    {
+      "id": "v-how-are-you",
+      "term": "How are you?",
+      "meaning": "Como vai?; Tudo bem?",
+      "pos": "expressão",
+      "transliteration": "/ˌhaʊ ɚ ˈjuː/",
+      "exampleSentenceIds": [
+        "t1l1-s8"
+      ],
+      "note": "O *are* fica fraco: /ɚ/. Resposta mais comum: *I'm fine, thank you.*"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-i-am-you-are",
+      "title": "I am e you are: o verbo to be",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O verbo **to be** é \"ser\" **e** \"estar\" ao mesmo tempo. Nesta lição, só duas pessoas:\n\n- **I am** = eu sou / eu estou\n- **You are** = você é / você está (também \"vocês\")\n\nNa fala, quase sempre se usa a **contração**: o apóstrofo (') ocupa o lugar da letra que saiu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma cheia",
+            "Contração",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "I am",
+              "I'm",
+              "eu sou / eu estou"
+            ],
+            [
+              "You are",
+              "You're",
+              "você é / você está"
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Apresentar-se",
+          "slots": [
+            {
+              "text": "I'm",
+              "fixed": true
+            },
+            {
+              "text": "seu nome",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "**I** é sempre maiúsculo, até no meio da frase: ✓ *Yes, I'm Bia.* ✗ *yes, i'm Bia.*\n\nE não junte *I'm* com *is*: ✗ *I'm is Bia.* O *'m* já é o verbo."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *I'm* soa /aɪm/ (\"áim\"), e *you're* soa /jʊr/, quase igual a *your*. A contração é uma sílaba só."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-to-be",
+          "title": "A mesma estrutura, pessoas diferentes",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "I'm"
+                },
+                {
+                  "key": "k1",
+                  "label": "I am"
+                },
+                {
+                  "key": "k2",
+                  "label": "You are"
+                },
+                {
+                  "key": "k3",
+                  "label": "You're / I'm"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t1l1-s1"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t1l1-s3"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t1l1-s4"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t1l1-s5"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-cumprimentos",
+      "title": "Cumprimentar, apresentar-se e despedir-se",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Uma conversa curta em inglês costuma ter quatro momentos:\n\n1. **Cumprimento:** *Hello.* / *Hi.* / *Good morning.*\n2. **Nome:** *I'm Bia.*\n3. **Primeiro encontro:** *Nice to meet you.*\n4. **Despedida:** *Goodbye.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s12"
+        },
+        {
+          "type": "pattern",
+          "label": "Responder a How are you?",
+          "slots": [
+            {
+              "text": "I'm fine,",
+              "fixed": true
+            },
+            {
+              "text": "thank you.",
+              "fixed": true
+            },
+            {
+              "text": "And you?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "*How are you?* é parte do cumprimento, não uma pergunta sobre a sua vida. A resposta esperada é curta e positiva (*I'm fine, thank you.*), de preferência devolvendo a pergunta: *And you?*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l1-s1",
+      "target": "Hello, I'm Bia.",
+      "translation": "Olá, eu sou a Bia.",
+      "highlight": [
+        "I'm"
+      ]
+    },
+    {
+      "id": "t1l1-s2",
+      "target": "Hi, I'm Emma.",
+      "translation": "Oi, eu sou a Emma.",
+      "highlight": [
+        "I'm"
+      ]
+    },
+    {
+      "id": "t1l1-s3",
+      "target": "I am Bia Martins.",
+      "translation": "Eu sou a Bia Martins.",
+      "note": "Forma cheia (*I am*): mais formal ou com ênfase. Na fala, o normal é *I'm*.",
+      "highlight": [
+        "I am"
+      ]
+    },
+    {
+      "id": "t1l1-s4",
+      "target": "You are Tom Wilson.",
+      "translation": "Você é o Tom Wilson.",
+      "highlight": [
+        "You are"
+      ]
+    },
+    {
+      "id": "t1l1-s5",
+      "target": "You're Tom, and I'm Bia.",
+      "translation": "Você é o Tom, e eu sou a Bia.",
+      "highlight": [
+        "You're",
+        "I'm"
+      ]
+    },
+    {
+      "id": "t1l1-s6",
+      "target": "Good morning, Tom.",
+      "translation": "Bom dia, Tom."
+    },
+    {
+      "id": "t1l1-s7",
+      "target": "Nice to meet you, Emma.",
+      "translation": "Prazer em conhecer você, Emma.",
+      "literal": "Bom conhecer você, Emma."
+    },
+    {
+      "id": "t1l1-s8",
+      "target": "How are you, Tom?",
+      "translation": "Como vai, Tom?"
+    },
+    {
+      "id": "t1l1-s9",
+      "target": "I'm fine, thank you.",
+      "translation": "Estou bem, obrigada.",
+      "note": "*I'm* serve para \"eu sou\" e \"eu estou\": o verbo *to be* é os dois."
+    },
+    {
+      "id": "t1l1-s10",
+      "target": "Yes, I'm Bia.",
+      "translation": "Sim, eu sou a Bia."
+    },
+    {
+      "id": "t1l1-s11",
+      "target": "No, I'm Emma.",
+      "translation": "Não, eu sou a Emma."
+    },
+    {
+      "id": "t1l1-s12",
+      "target": "Goodbye, and thank you.",
+      "translation": "Tchau, e obrigada."
+    },
+    {
+      "id": "t1l1-s13",
+      "target": "Yes, please. Thank you.",
+      "translation": "Sim, por favor. Obrigada."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l1-d1",
+      "title": "Primeiro encontro no escritório",
+      "context": "Primeiro dia da Bia na empresa em Chicago. Ela encontra a Emma, colega de equipe, no corredor.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l1-d1-1",
+          "target": "Hi! I'm Emma.",
+          "translation": "Oi! Eu sou a Emma.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l1-d1-2",
+          "target": "Hello, Emma. I'm Bia.",
+          "translation": "Olá, Emma. Eu sou a Bia.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-3",
+          "target": "Nice to meet you, Bia.",
+          "translation": "Prazer em conhecer você, Bia.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l1-d1-4",
+          "target": "Nice to meet you, Emma.",
+          "translation": "Prazer em conhecer você, Emma.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-5",
+          "target": "How are you?",
+          "translation": "Como vai?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t1l1-d1-6",
+          "target": "I'm fine, thank you. And you?",
+          "translation": "Estou bem, obrigada. E você?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-7",
+          "target": "I'm fine.",
+          "translation": "Estou bem.",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t1l1-d2",
+      "title": "Bom dia, Tom!",
+      "context": "Logo depois, o gerente da equipe passa pela mesa da Bia.",
+      "estimatedMinutes": 1,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l1-d2-1",
+          "target": "Good morning! You're Bia?",
+          "translation": "Bom dia! Você é a Bia?",
+          "note": "Na fala, uma afirmação com entonação de pergunta (*You're Bia?*) confirma uma informação. A pergunta completa você aprende na lição 4.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l1-d2-2",
+          "target": "Yes, I'm Bia. Good morning.",
+          "translation": "Sim, sou a Bia. Bom dia.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d2-3",
+          "target": "Hi, Bia. I'm Tom.",
+          "translation": "Oi, Bia. Eu sou o Tom.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l1-d2-4",
+          "target": "Nice to meet you, Tom.",
+          "translation": "Prazer em conhecer você, Tom.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d2-5",
+          "target": "Goodbye, Bia!",
+          "translation": "Tchau, Bia!",
+          "speaker": "tom"
+        },
+        {
+          "id": "t1l1-d2-6",
+          "target": "Goodbye!",
+          "translation": "Tchau!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como dizer \"Prazer em conhecer você\" num primeiro encontro?",
+      "question": "Prazer em conhecer você.",
+      "options": [
+        "Nice to meet you.",
+        "How are you?",
+        "Goodbye.",
+        "Thank you."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Nice to meet you* é só para o primeiro encontro. *How are you?* é \"como vai?\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a apresentação.",
+      "question": "Hi, ___ Bia.",
+      "options": [
+        "I'm",
+        "I",
+        "I is"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "**I'm** = *I am*. Sem o verbo (✗ *I Bia*) a frase fica incompleta, e *is* não combina com *I*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Estou bem, obrigada.\"",
+      "text": "[[1]] fine, thank you.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "I'm",
+            "I am"
+          ]
+        }
+      ],
+      "explanation": "*I'm fine* = estou bem. *To be* também é \"estar\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Você é o Tom.\"",
+      "text": "[[1]] Tom.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "You're",
+            "You are"
+          ]
+        }
+      ],
+      "explanation": "*You are* / *You're* = você é.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Prazer em conhecer você, Emma.\"",
+      "sentenceId": "t1l1-s7",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Estou bem, obrigada.\"",
+      "sentenceId": "t1l1-s9",
+      "distractors": [
+        "is"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t1l1-s1",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Hello, I'm Bia.",
+        "Hello, I'm Emma.",
+        "Hi, you're Bia."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l1-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Como vai, Tom?",
+        "Bom dia, Tom.",
+        "Tchau, Tom."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Emma pergunta: *How are you?* Qual é a resposta natural?",
+      "question": "How are you?",
+      "options": [
+        "I'm fine, thank you. And you?",
+        "I'm Bia.",
+        "Goodbye."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*How are you?* pede uma resposta curta sobre como você está, e o educado é devolver: *And you?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "Yes, I'm Bia.",
+        "yes, i'm Bia.",
+        "Yes, I'm is Bia."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*I* é sempre maiúsculo, e *I'm* já contém o verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t1l1-s2",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Hi, I'm Emma.",
+        "Hi, I am Emma."
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Você está saindo do escritório às 9h da manhã. Como se despede?",
+      "question": "Escolha a despedida.",
+      "options": [
+        "Goodbye!",
+        "Good morning!",
+        "Nice to meet you!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Good morning* só cumprimenta. Para ir embora, a qualquer hora: *Goodbye*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l1-s1",
+        "t1l1-s2",
+        "t1l1-s3",
+        "t1l1-s4",
+        "t1l1-s5",
+        "t1l1-s6",
+        "t1l1-s7",
+        "t1l1-s8",
+        "t1l1-s9",
+        "t1l1-s10",
+        "t1l1-s11",
+        "t1l1-s12",
+        "t1l1-s13",
+        "t1l1-d1-2",
+        "t1l1-d1-3",
+        "t1l1-d1-5",
+        "t1l1-d1-6",
+        "t1l1-d2-1",
+        "t1l1-d2-2",
+        "t1l1-d2-3",
+        "t1l1-d2-4"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

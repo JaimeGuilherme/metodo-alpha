@@ -1,0 +1,267 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t00-l1",
+  "topicId": "basico-t00",
+  "title": "Comece por aqui: como estudar pelo Método Alpha",
+  "summary": "Em 5 minutos: o ritmo diário, o Pomodoro, os 2 subbaralhos do Anki e como funcionam os Desafios, o Exame de Progressão e o Simulado.",
+  "objectives": [
+    "Montar um ritmo diário realista com o Cronograma e o Pomodoro",
+    "Usar os 2 subbaralhos do Anki: Japones::Frases e Japones::Kanji_e_Kana",
+    "Entender como funcionam a Prática, os Desafios, o Exame de Progressão e o Simulado"
+  ],
+  "estimatedMinutes": 5,
+  "xp": 10,
+  "vocabulary": [],
+  "grammar": [
+    {
+      "id": "g-ritmo",
+      "title": "O ritmo diário",
+      "estimatedMinutes": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O Método Alpha troca maratonas por **constância**: um pouco todo dia rende mais que muito de vez em quando. Cada lição leva de 20 a 30 min e traz **no máximo 20 itens novos** (palavras + caracteres), o teto saudável para a memória."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Passo",
+            "O que fazer",
+            "Tempo"
+          ],
+          "rows": [
+            [
+              "1. Anki",
+              "Faça as revisões do dia (primeiro as atrasadas)",
+              "10–15 min"
+            ],
+            [
+              "2. Lição",
+              "Leia, ouça cada frase em 0,75× e depois em 1× e repita em voz alta",
+              "15–20 min"
+            ],
+            [
+              "3. Prática",
+              "Faça os exercícios do fim da lição: é ela que conclui a lição",
+              "5–10 min"
+            ],
+            [
+              "4. Cartões",
+              "Exporte os cartões da lição para o Anki",
+              "1 min"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Em **Cronograma**, diga quantos minutos você tem em cada dia da semana. O app mede o seu ritmo real e recalcula a semana sozinho: se um dia ficar para trás, o restante é redistribuído nos próximos."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O **furigana** (a leitura em cima dos kanji) some aos poucos, conforme você aprende cada kanji. Você pode mudar isso no Perfil."
+        }
+      ],
+      "practice": [
+        "e1"
+      ]
+    },
+    {
+      "id": "g-pomodoro-anki",
+      "title": "Pomodoro e os 2 subbaralhos do Anki",
+      "estimatedMinutes": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Use o **Pomodoro** do app: 25 min de foco e 5 de pausa (a cada 4 focos, uma pausa de 15). O timer mede o seu tempo **real** em cada atividade, e é esse tempo que ajusta o Cronograma."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Subbaralho",
+            "O que entra",
+            "Para que serve"
+          ],
+          "rows": [
+            [
+              "Japones::Frases",
+              "Frases das lições e falas dos diálogos, com furigana",
+              "Entender estrutura e gramática em contexto"
+            ],
+            [
+              "Japones::Kanji_e_Kana",
+              "Kana, kanji, palavras e verbos, com a ordem dos traços",
+              "Memorizar leitura, escrita e significado"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Na aba **Revisão → Anki** há um tutorial passo a passo (computador, AnkiDroid e AnkiMobile). Configure **20 cartões novos por dia**, o mesmo teto das lições, e faça as revisões **antes** da lição."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Não deixe as revisões acumularem: no Anki, revisão atrasada vira bola de neve. Se o tempo apertar, reduza os cartões **novos**, nunca as revisões."
+        }
+      ],
+      "practice": [
+        "e2",
+        "e3",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-provas",
+      "title": "Desafios, Exame de Progressão e Simulado",
+      "estimatedMinutes": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Etapa",
+            "Como funciona"
+          ],
+          "rows": [
+            [
+              "Prática da lição",
+              "Conclui a lição. O XP depende do seu aproveitamento."
+            ],
+            [
+              "Desafio do Tópico",
+              "Abre quando todas as lições do Tópico estão concluídas. As questões são sorteadas a cada tentativa (Tópicos 1 e 2: 20 questões, 80%, 15 min; Tópicos 3 a 9: 25 questões, 70%, 20 min). Aprovado, libera o próximo Tópico."
+            ],
+            [
+              "Exame de Progressão",
+              "Conclui a Série Básico. Tem 3 seções (vocabulário; gramática e leitura; escuta), cada uma com nota mínima. Também serve de nivelamento: quem já sabe pode fazer o Exame e pular a Série."
+            ],
+            [
+              "Simulado JLPT N5",
+              "Prova no formato oficial, com 90 min. Dá para pausar e retomar depois."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Errou no Desafio? A revisão mostra a resposta certa e a explicação, e cada nova tentativa sorteia outras questões. Os guias (como este) não têm Desafio nem cartões: é só ler e seguir."
+        }
+      ],
+      "practice": [
+        "e4"
+      ]
+    }
+  ],
+  "sentences": [],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "reading",
+      "prompt": "Escolha a alternativa certa.",
+      "explanation": "Revisar primeiro aquece a memória e evita acumular cartões; a Prática conclui a lição; os cartões novos vão para o Anki no fim.",
+      "use": [
+        "practice"
+      ],
+      "type": "multiple_choice",
+      "question": "Qual é a ordem recomendada para o estudo do dia?",
+      "options": [
+        "Anki → lição → Prática → exportar os cartões",
+        "Lição → Desafio → Anki",
+        "Só a Prática, sem revisar o Anki"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "reading",
+      "prompt": "Escolha a alternativa certa.",
+      "use": [
+        "practice"
+      ],
+      "type": "multiple_choice",
+      "question": "Uma fala de um diálogo da lição vai para qual subbaralho do Anki?",
+      "options": [
+        "Japones::Frases",
+        "Japones::Kanji_e_Kana",
+        "Para nenhum dos dois"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "reading",
+      "prompt": "Escolha a alternativa certa.",
+      "explanation": "Caracteres, palavras e verbos vão para Kanji_e_Kana; frases e falas, para Frases.",
+      "use": [
+        "practice"
+      ],
+      "type": "multiple_choice",
+      "question": "E um kanji novo, com a ordem dos traços?",
+      "options": [
+        "Japones::Kanji_e_Kana",
+        "Japones::Frases",
+        "Para os dois"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "reading",
+      "prompt": "Escolha a alternativa certa.",
+      "use": [
+        "practice"
+      ],
+      "type": "multiple_choice",
+      "question": "Quando o Desafio do Tópico abre?",
+      "options": [
+        "Quando todas as lições do Tópico estão concluídas",
+        "Logo na primeira lição",
+        "Só depois do Simulado"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "reading",
+      "prompt": "Escolha a alternativa certa.",
+      "use": [
+        "practice"
+      ],
+      "type": "multiple_choice",
+      "question": "As revisões do Anki acumularam. O que fazer?",
+      "options": [
+        "Reduzir os cartões novos e manter as revisões",
+        "Apagar as revisões atrasadas",
+        "Parar o Anki até a semana que vem"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": false,
+      "characters": false,
+      "situations": false,
+      "sentences": []
+    }
+  }
+}

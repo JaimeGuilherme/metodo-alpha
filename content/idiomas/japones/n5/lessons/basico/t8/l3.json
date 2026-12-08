@@ -1,0 +1,706 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t8-l3",
+  "topicId": "basico-t8",
+  "title": "Comparações: より, どちらが・〜の ほうが e 〜の 中で いちばん",
+  "summary": "Comparar duas coisas (A は B より…), perguntar qual das duas (どちらが) e dizer qual é o mais… de um grupo (いちばん).",
+  "objectives": [
+    "Comparar com A は B より〜",
+    "Perguntar e responder entre duas opções: どちらが / 〜の ほうが",
+    "Dizer o superlativo: 〜の 中で 〜が いちばん〜"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-yori",
+      "term": "〜より",
+      "meaning": "do que… (comparação)",
+      "pos": "partícula",
+      "transliteration": "yori",
+      "exampleSentenceIds": [
+        "s-yori"
+      ]
+    },
+    {
+      "id": "v-nohouga",
+      "term": "〜の ほうが",
+      "meaning": "o lado de…; …é mais",
+      "pos": "expressão",
+      "transliteration": "no hō ga",
+      "exampleSentenceIds": [
+        "s-hou"
+      ]
+    },
+    {
+      "id": "v-ichiban",
+      "term": "いちばん",
+      "meaning": "o mais; número um",
+      "pos": "advérbio",
+      "transliteration": "ichiban",
+      "exampleSentenceIds": [
+        "s-ichiban"
+      ],
+      "note": "Em kanji: 一番 (o 番 fica fora do N5)."
+    },
+    {
+      "id": "v-nonakade",
+      "term": "〜の {中|なか}で",
+      "meaning": "entre…; dentre…",
+      "pos": "expressão",
+      "transliteration": "no naka de",
+      "exampleSentenceIds": [
+        "s-ichiban"
+      ]
+    },
+    {
+      "id": "v-zutto",
+      "term": "ずっと",
+      "meaning": "muito mais; o tempo todo",
+      "pos": "advérbio",
+      "transliteration": "zutto",
+      "exampleSentenceIds": [
+        "s-zutto"
+      ]
+    },
+    {
+      "id": "v-onaji",
+      "term": "おなじ",
+      "meaning": "mesmo; igual",
+      "pos": "pré-substantivo",
+      "transliteration": "onaji",
+      "exampleSentenceIds": [
+        "s-onaji"
+      ],
+      "note": "Antes de substantivo, sem な nem の: おなじ クラス."
+    },
+    {
+      "id": "v-kisetsu",
+      "term": "きせつ",
+      "meaning": "estação do ano",
+      "pos": "substantivo",
+      "transliteration": "kisetsu",
+      "exampleSentenceIds": [
+        "s-kisetsu"
+      ]
+    },
+    {
+      "id": "v-kudamono",
+      "term": "くだもの",
+      "meaning": "fruta",
+      "pos": "substantivo",
+      "transliteration": "kudamono",
+      "exampleSentenceIds": [
+        "s-kudamono"
+      ]
+    },
+    {
+      "id": "v-nomimono",
+      "term": "{飲|の}みもの",
+      "meaning": "bebida",
+      "pos": "substantivo",
+      "transliteration": "nomimono",
+      "exampleSentenceIds": [
+        "s-nomimono"
+      ]
+    },
+    {
+      "id": "v-zenbu",
+      "term": "ぜんぶ",
+      "meaning": "tudo; todos",
+      "pos": "substantivo",
+      "transliteration": "zenbu",
+      "exampleSentenceIds": [
+        "s-zenbu"
+      ]
+    },
+    {
+      "id": "v-ringo",
+      "term": "りんご",
+      "meaning": "maçã",
+      "pos": "substantivo",
+      "transliteration": "ringo",
+      "exampleSentenceIds": [
+        "s-kudamono"
+      ]
+    },
+    {
+      "id": "v-banana",
+      "term": "バナナ",
+      "meaning": "banana",
+      "pos": "substantivo",
+      "transliteration": "banana",
+      "exampleSentenceIds": [
+        "s-kudamono"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-yori",
+      "title": "A は B より〜: A é mais… do que B",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "ブラジル",
+              "role": "A",
+              "fixed": false
+            },
+            {
+              "text": "は",
+              "fixed": true
+            },
+            {
+              "text": "{日本|にほん}",
+              "role": "B",
+              "fixed": false
+            },
+            {
+              "text": "より",
+              "role": "do que",
+              "fixed": true
+            },
+            {
+              "text": "{大|おお}きいです",
+              "role": "adjetivo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "O adjetivo **não muda**: não existe \"mais grande\". O より já faz a comparação. Para reforçar: **ずっと** (muito mais)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-yori"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-zutto"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-dochira-hou",
+      "title": "どちらが? / 〜の ほうが: entre duas opções",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Pergunta",
+            "Resposta"
+          ],
+          "rows": [
+            [
+              "A と B と どちらが〜ですか。",
+              "A の ほうが〜です。"
+            ],
+            [
+              "コーヒーと おちゃと どちらが すきですか。",
+              "コーヒーの ほうが すきです。 / どちらも すきです。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Entre duas opções, a pergunta é sempre **どちら** (não どれ). Para \"os dois\": **どちらも**."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dochira"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hou"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dochiramo"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-ichiban",
+      "title": "〜の 中で 〜が いちばん〜: o mais… de todos",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para três ou mais opções: **[grupo] の 中で [item] が いちばん [adjetivo]**. Nas perguntas, use **何** (coisas), **だれ** (pessoas), **どこ** (lugares) ou **いつ** (tempo)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ichiban"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dore-ichiban"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-dare-ichiban"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-hikaku",
+          "title": "Comparar: duas opções × o grupo todo",
+          "dimensions": [
+            {
+              "key": "tipo",
+              "label": "Tipo",
+              "values": [
+                {
+                  "key": "yori",
+                  "label": "A より B"
+                },
+                {
+                  "key": "hou",
+                  "label": "A の ほうが"
+                },
+                {
+                  "key": "ichiban",
+                  "label": "いちばん"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "tipo": "yori"
+              },
+              "sentenceId": "s-yori"
+            },
+            {
+              "coords": {
+                "tipo": "hou"
+              },
+              "sentenceId": "s-hou"
+            },
+            {
+              "coords": {
+                "tipo": "ichiban"
+              },
+              "sentenceId": "s-ichiban"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e5",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-yori",
+      "target": "ブラジルは {日本|にほん}より {大|おお}きいです。",
+      "translation": "O Brasil é maior que o Japão.",
+      "transliteration": "Burajiru wa Nihon yori ookii desu."
+    },
+    {
+      "id": "s-zutto",
+      "target": "ブラジルは {日本|にほん}より ずっと {大|おお}きいです。",
+      "translation": "O Brasil é muito maior que o Japão.",
+      "transliteration": "Burajiru wa Nihon yori zutto ookii desu."
+    },
+    {
+      "id": "s-dochira",
+      "target": "コーヒーと おちゃと どちらが すきですか。",
+      "translation": "Do que você gosta mais, café ou chá?",
+      "transliteration": "Kōhī to ocha to dochira ga suki desu ka."
+    },
+    {
+      "id": "s-hou",
+      "target": "コーヒーの ほうが すきです。",
+      "translation": "Gosto mais de café.",
+      "transliteration": "Kōhī no hō ga suki desu."
+    },
+    {
+      "id": "s-dochiramo",
+      "target": "どちらも すきです。",
+      "translation": "Gosto dos dois.",
+      "transliteration": "Dochira mo suki desu."
+    },
+    {
+      "id": "s-ichiban",
+      "target": "きせつの {中|なか}で はるが いちばん すきです。",
+      "translation": "Das estações, a primavera é a que eu mais gosto.",
+      "transliteration": "Kisetsu no naka de haru ga ichiban suki desu."
+    },
+    {
+      "id": "s-dore-ichiban",
+      "target": "くだものの {中|なか}で {何|なに}が いちばん すきですか。",
+      "translation": "Que fruta você prefere entre todas?",
+      "transliteration": "Kudamono no naka de nani ga ichiban suki desu ka."
+    },
+    {
+      "id": "s-dare-ichiban",
+      "target": "クラスの {中|なか}で だれが いちばん せが {高|たか}いですか。",
+      "translation": "Quem é o mais alto da turma?",
+      "transliteration": "Kurasu no naka de dare ga ichiban se ga takai desu ka."
+    },
+    {
+      "id": "s-onaji",
+      "target": "ペドロさんと わたしは おなじ クラスです。",
+      "translation": "O Pedro e eu somos da mesma turma.",
+      "transliteration": "Pedoro-san to watashi wa onaji kurasu desu."
+    },
+    {
+      "id": "s-kisetsu",
+      "target": "{日本|にほん}には きせつが {四|よっ}つ あります。",
+      "translation": "O Japão tem quatro estações.",
+      "transliteration": "Nihon ni wa kisetsu ga yottsu arimasu."
+    },
+    {
+      "id": "s-kudamono",
+      "target": "りんごと バナナと どちらが {安|やす}いですか。",
+      "translation": "O que é mais barato, maçã ou banana?",
+      "transliteration": "Ringo to banana to dochira ga yasui desu ka."
+    },
+    {
+      "id": "s-nomimono",
+      "target": "{飲|の}みものは {何|なに}が いいですか。",
+      "translation": "O que você quer beber?",
+      "transliteration": "Nomimono wa nani ga ii desu ka."
+    },
+    {
+      "id": "s-zenbu",
+      "target": "ぜんぶ おいしかったです。",
+      "translation": "Estava tudo gostoso.",
+      "transliteration": "Zenbu oishikatta desu."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-comparar",
+      "title": "Brasil ou Japão?",
+      "estimatedMinutes": 4,
+      "context": "No intervalo, a Sra. Sato pergunta à Ana sobre as diferenças entre o Brasil e o Japão.",
+      "speakers": [
+        {
+          "id": "satou",
+          "name": "Sra. Sato",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "hc-1",
+          "speaker": "satou",
+          "target": "アナさん、ブラジルと {日本|にほん}と どちらが {大|おお}きいですか。",
+          "translation": "Ana, o que é maior, o Brasil ou o Japão?",
+          "transliteration": "Ana-san, Burajiru to Nihon to dochira ga ookii desu ka."
+        },
+        {
+          "id": "hc-2",
+          "speaker": "ana",
+          "target": "ブラジルの ほうが ずっと {大|おお}きいです。",
+          "translation": "O Brasil é muito maior.",
+          "transliteration": "Burajiru no hō ga zutto ookii desu."
+        },
+        {
+          "id": "hc-3",
+          "speaker": "satou",
+          "target": "じゃあ、{日本|にほん}の きせつの {中|なか}で いつが いちばん すきですか。",
+          "translation": "E das estações do Japão, qual você prefere?",
+          "transliteration": "Jā, Nihon no kisetsu no naka de itsu ga ichiban suki desu ka.",
+          "note": "いつが いちばん: para estações, a pergunta usa いつ (quando)."
+        },
+        {
+          "id": "hc-4",
+          "speaker": "ana",
+          "target": "あきが いちばん すきです。すずしくて、きれいですから。",
+          "translation": "Gosto mais do outono. Porque é fresco e bonito.",
+          "transliteration": "Aki ga ichiban suki desu. Suzushikute, kirei desu kara.",
+          "note": "〜ですから = porque… (Tópico 9)."
+        },
+        {
+          "id": "hc-5",
+          "speaker": "satou",
+          "target": "ブラジルの くだものと {日本|にほん}の くだものと どちらが おいしいですか。",
+          "translation": "E a fruta: a do Brasil ou a do Japão, qual é mais gostosa?",
+          "transliteration": "Burajiru no kudamono to Nihon no kudamono to dochira ga oishii desu ka."
+        },
+        {
+          "id": "hc-6",
+          "speaker": "ana",
+          "target": "うーん、どちらも おいしいです。でも、ブラジルの ほうが {安|やす}いです！",
+          "translation": "Hum, as duas são gostosas. Mas a do Brasil é mais barata!",
+          "transliteration": "Ūn, dochira mo oishii desu. Demo, Burajiru no hō ga yasui desu!"
+        },
+        {
+          "id": "hc-7",
+          "speaker": "satou",
+          "target": "そうですね。{日本|にほん}の くだものは {高|たか}いですね。",
+          "translation": "É verdade. A fruta no Japão é cara, né?",
+          "transliteration": "Sō desu ne. Nihon no kudamono wa takai desu ne.",
+          "note": "No Japão, frutas são caras e muitas vezes dadas de presente."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Complete: \"O Brasil é maior que o Japão.\"",
+      "type": "fill_blank",
+      "text": "ブラジルは {日本|にほん}[[1]] {大|おお}きいです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "より"
+          ]
+        }
+      ],
+      "wordBank": [
+        "より",
+        "の ほうが",
+        "から"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Qual frase diz \"O trem é mais rápido que o ônibus\"?",
+      "type": "multiple_choice",
+      "question": "O trem é mais rápido que o ônibus.",
+      "options": [
+        "{電車|でんしゃ}は バスより はやいです。",
+        "バスは {電車|でんしゃ}より はやいです。",
+        "{電車|でんしゃ}より バスは はやいです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"Do que você gosta mais, café ou chá?\"",
+      "explanation": "Entre **duas** opções, use **どちら**.",
+      "type": "fill_blank",
+      "text": "コーヒーと おちゃと [[1]]が すきですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "どちら"
+          ]
+        }
+      ],
+      "wordBank": [
+        "どちら",
+        "どれ",
+        "なに"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Complete a resposta: \"Gosto mais de café.\"",
+      "type": "fill_blank",
+      "text": "コーヒーの [[1]]が すきです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ほう"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ほう",
+        "より",
+        "なか"
+      ]
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete: \"Das estações, a primavera é a que eu mais gosto.\"",
+      "type": "fill_blank",
+      "text": "きせつの {中|なか}で はるが [[1]] すきです。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "いちばん"
+          ]
+        }
+      ],
+      "wordBank": [
+        "いちばん",
+        "ずっと",
+        "より"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "おなじ",
+      "options": [
+        "mesmo; igual",
+        "diferente",
+        "tudo"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "きせつ",
+      "options": [
+        "estação do ano",
+        "fruta",
+        "bebida"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "hc-2",
+      "mode": "choose_text",
+      "question": "どちらが {大|おお}きいですか。",
+      "options": [
+        "ブラジル",
+        "{日本|にほん}",
+        "どちらも"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda: qual estação ela prefere?",
+      "type": "listening",
+      "sentenceId": "hc-4",
+      "mode": "choose_text",
+      "question": "アナさんは いつが いちばん すきですか。",
+      "options": [
+        "あき",
+        "はる",
+        "ふゆ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "hc-6",
+      "mode": "choose_text",
+      "question": "どちらの くだものが {安|やす}いですか。",
+      "options": [
+        "ブラジル",
+        "{日本|にほん}",
+        "どちらも"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-dochiramo",
+      "mode": "choose_text",
+      "options": [
+        "どちらも すきです。",
+        "どちらが すきですか。",
+        "どれも すきじゃありません。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Quem é o mais alto da turma?\"",
+      "type": "ordering",
+      "tokens": [
+        "クラスの {中|なか}で",
+        "だれが",
+        "いちばん",
+        "せが {高|たか}いですか"
+      ],
+      "distractors": [
+        "どちらが"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "コーヒー：{三百|さんびゃく}{円|えん}\nこうちゃ：{二百五十|にひゃくごじゅう}{円|えん}\nジュース：{二百|にひゃく}{円|えん}",
+      "question": "{飲|の}みものの {中|なか}で {何|なに}が いちばん {安|やす}いですか。",
+      "options": [
+        "ジュースです。",
+        "コーヒーです。",
+        "こうちゃです。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

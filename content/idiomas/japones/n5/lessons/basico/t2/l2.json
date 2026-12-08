@@ -1,0 +1,618 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t2-l2",
+  "topicId": "basico-t2",
+  "title": "Katakana: サ〜ト (fileiras S e T)",
+  "summary": "As fileiras サ e タ e o par que mais confunde no katakana: シ (shi) × ツ (tsu).",
+  "objectives": [
+    "Ler e escrever サシスセソ e タチツテト",
+    "Diferenciar シ × ツ",
+    "Ler palavras como テスト, アイス e スイス"
+  ],
+  "estimatedMinutes": 20,
+  "xp": 35,
+  "characters": [
+    {
+      "id": "k-sa",
+      "char": "サ",
+      "script": "katakana",
+      "romaji": "sa",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "サイト",
+          "meaning": "site",
+          "vocabId": "v-saito"
+        }
+      ]
+    },
+    {
+      "id": "k-shi",
+      "char": "シ",
+      "script": "katakana",
+      "romaji": "shi",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "スシ",
+          "meaning": "sushi (como aparece em cardápios)"
+        }
+      ],
+      "mnemonic": "Os dois pontos ficam **à esquerda, um em cima do outro**, e o traço longo sobe de baixo para cima: um rosto **sorrindo de lado**."
+    },
+    {
+      "id": "k-su",
+      "char": "ス",
+      "script": "katakana",
+      "romaji": "su",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "アイス",
+          "meaning": "sorvete",
+          "vocabId": "v-aisu"
+        },
+        {
+          "word": "スイカ",
+          "meaning": "melancia",
+          "vocabId": "v-suika"
+        }
+      ]
+    },
+    {
+      "id": "k-se",
+      "char": "セ",
+      "script": "katakana",
+      "romaji": "se",
+      "strokeCount": 2,
+      "examples": [],
+      "mnemonic": "Quase igual ao hiragana せ."
+    },
+    {
+      "id": "k-so",
+      "char": "ソ",
+      "script": "katakana",
+      "romaji": "so",
+      "strokeCount": 2,
+      "examples": [],
+      "mnemonic": "Um tracinho quase vertical e um traço longo que **desce** da direita para a esquerda."
+    },
+    {
+      "id": "k-ta",
+      "char": "タ",
+      "script": "katakana",
+      "romaji": "ta",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "タコス",
+          "meaning": "tacos",
+          "vocabId": "v-takosu"
+        },
+        {
+          "word": "タイ",
+          "meaning": "Tailândia",
+          "vocabId": "v-tai"
+        }
+      ],
+      "mnemonic": "É ク com um tracinho **dentro**."
+    },
+    {
+      "id": "k-chi",
+      "char": "チ",
+      "script": "katakana",
+      "romaji": "chi",
+      "strokeCount": 3,
+      "examples": []
+    },
+    {
+      "id": "k-tsu",
+      "char": "ツ",
+      "script": "katakana",
+      "romaji": "tsu",
+      "strokeCount": 3,
+      "examples": [],
+      "mnemonic": "Os dois pontos ficam **em cima, lado a lado**, e o traço longo **desce** de cima para baixo."
+    },
+    {
+      "id": "k-te",
+      "char": "テ",
+      "script": "katakana",
+      "romaji": "te",
+      "strokeCount": 3,
+      "examples": [
+        {
+          "word": "テスト",
+          "meaning": "prova",
+          "vocabId": "v-tesuto"
+        }
+      ],
+      "mnemonic": "Dois traços horizontais e uma perninha: parece uma **mesa (Table)**."
+    },
+    {
+      "id": "k-to",
+      "char": "ト",
+      "script": "katakana",
+      "romaji": "to",
+      "strokeCount": 2,
+      "examples": [
+        {
+          "word": "サイト",
+          "meaning": "site",
+          "vocabId": "v-saito"
+        },
+        {
+          "word": "テスト",
+          "meaning": "prova",
+          "vocabId": "v-tesuto"
+        }
+      ],
+      "mnemonic": "Igual ao hiragana と sem a curva: um poste com placa."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-aisu",
+      "term": "アイス",
+      "meaning": "sorvete",
+      "pos": "substantivo",
+      "transliteration": "aisu",
+      "exampleSentenceIds": [
+        "s-aisu"
+      ],
+      "note": "Abreviação de アイスクリーム (*ice cream*)."
+    },
+    {
+      "id": "v-tesuto",
+      "term": "テスト",
+      "meaning": "prova; teste",
+      "pos": "substantivo",
+      "transliteration": "tesuto",
+      "exampleSentenceIds": [
+        "s-tesuto"
+      ]
+    },
+    {
+      "id": "v-tekisuto",
+      "term": "テキスト",
+      "meaning": "livro didático; apostila",
+      "pos": "substantivo",
+      "transliteration": "tekisuto",
+      "exampleSentenceIds": [
+        "s-tekisuto"
+      ],
+      "note": "Do inglês *text(book)*: não é \"texto\" em geral."
+    },
+    {
+      "id": "v-takosu",
+      "term": "タコス",
+      "meaning": "tacos (comida mexicana)",
+      "pos": "substantivo",
+      "transliteration": "takosu",
+      "exampleSentenceIds": [
+        "s-takosu"
+      ]
+    },
+    {
+      "id": "v-suika",
+      "term": "スイカ",
+      "meaning": "melancia",
+      "pos": "substantivo",
+      "transliteration": "suika",
+      "exampleSentenceIds": [
+        "s-suika"
+      ],
+      "note": "Palavra japonesa. Também é o nome do cartão de transporte de Tóquio (Suica)."
+    },
+    {
+      "id": "v-saito",
+      "term": "サイト",
+      "meaning": "site (da internet)",
+      "pos": "substantivo",
+      "transliteration": "saito",
+      "exampleSentenceIds": [
+        "s-saito"
+      ]
+    },
+    {
+      "id": "v-tai",
+      "term": "タイ",
+      "meaning": "Tailândia",
+      "pos": "substantivo (país)",
+      "transliteration": "tai",
+      "exampleSentenceIds": [
+        "s-tai"
+      ]
+    },
+    {
+      "id": "v-suisu",
+      "term": "スイス",
+      "meaning": "Suíça",
+      "pos": "substantivo (país)",
+      "transliteration": "suisu",
+      "exampleSentenceIds": [
+        "s-suisu"
+      ]
+    },
+    {
+      "id": "v-kosuto",
+      "term": "コスト",
+      "meaning": "custo",
+      "pos": "substantivo",
+      "transliteration": "kosuto",
+      "exampleSentenceIds": [
+        "s-kosuto"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-fileiras-st",
+      "title": "Fileiras S e T",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "a",
+            "i",
+            "u",
+            "e",
+            "o"
+          ],
+          "rows": [
+            [
+              "S",
+              "サ",
+              "シ",
+              "ス",
+              "セ",
+              "ソ"
+            ],
+            [
+              "T",
+              "タ",
+              "チ",
+              "ツ",
+              "テ",
+              "ト"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "As leituras irregulares são as mesmas do hiragana: **シ = shi, チ = chi, ツ = tsu**."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Em palavras estrangeiras, consoantes soltas ganham uma vogal: *test* → テスト (te-su-to), *cost* → コスト. O **u** depois de s/k e o **o** depois de t/d são os mais comuns."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tesuto"
+        }
+      ],
+      "practice": [
+        "e7"
+      ]
+    },
+    {
+      "id": "g-shi-tsu",
+      "title": "シ × ツ (e o aviso sobre ソ)",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "São o par mais confundido de todo o japonês. Olhe a **posição dos pontos** e a **direção do traço longo**:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sinal",
+            "Pontos",
+            "Traço longo"
+          ],
+          "rows": [
+            [
+              "シ (shi)",
+              "à esquerda, um em cima do outro",
+              "sobe de baixo para cima"
+            ],
+            [
+              "ツ (tsu)",
+              "em cima, lado a lado",
+              "desce de cima para baixo"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "ソ (so) tem um par traiçoeiro que você conhece na lição 5: ン (n). Por enquanto, guarde que o traço longo de ソ **desce**."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-aisu",
+      "target": "アイス",
+      "translation": "sorvete",
+      "transliteration": "aisu"
+    },
+    {
+      "id": "s-tesuto",
+      "target": "テスト",
+      "translation": "prova; teste",
+      "transliteration": "tesuto"
+    },
+    {
+      "id": "s-tekisuto",
+      "target": "テキスト",
+      "translation": "livro didático; apostila",
+      "transliteration": "tekisuto"
+    },
+    {
+      "id": "s-takosu",
+      "target": "タコス",
+      "translation": "tacos (comida mexicana)",
+      "transliteration": "takosu"
+    },
+    {
+      "id": "s-suika",
+      "target": "スイカ",
+      "translation": "melancia",
+      "transliteration": "suika"
+    },
+    {
+      "id": "s-saito",
+      "target": "サイト",
+      "translation": "site (da internet)",
+      "transliteration": "saito"
+    },
+    {
+      "id": "s-tai",
+      "target": "タイ",
+      "translation": "Tailândia",
+      "transliteration": "tai"
+    },
+    {
+      "id": "s-suisu",
+      "target": "スイス",
+      "translation": "Suíça",
+      "transliteration": "suisu"
+    },
+    {
+      "id": "s-kosuto",
+      "target": "コスト",
+      "translation": "custo",
+      "transliteration": "kosuto"
+    }
+  ],
+  "situations": [],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "explanation": "Pontos à esquerda e traço que sobe: **shi**.",
+      "type": "multiple_choice",
+      "question": "シ",
+      "options": [
+        "shi",
+        "tsu",
+        "so"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Qual é a leitura deste katakana?",
+      "explanation": "Pontos em cima e traço que desce: **tsu**.",
+      "type": "multiple_choice",
+      "question": "ツ",
+      "options": [
+        "tsu",
+        "shi",
+        "so"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"so\"?",
+      "type": "multiple_choice",
+      "question": "so",
+      "options": [
+        "ソ",
+        "シ",
+        "ツ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "phonetic",
+      "prompt": "Qual katakana representa o som \"chi\"?",
+      "type": "multiple_choice",
+      "question": "chi",
+      "options": [
+        "チ",
+        "テ",
+        "ト"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "type": "multiple_choice",
+      "question": "セ",
+      "options": [
+        "せ",
+        "さ",
+        "ち"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "phonetic",
+      "prompt": "Qual é o hiragana com o mesmo som?",
+      "type": "multiple_choice",
+      "question": "ス",
+      "options": [
+        "す",
+        "ぬ",
+        "む"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-tesuto",
+      "mode": "choose_text",
+      "options": [
+        "テスト",
+        "テキスト",
+        "タコス"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Qual palavra você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-suika",
+      "mode": "choose_text",
+      "options": [
+        "スイス",
+        "スイカ",
+        "サイト"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "O que significa o que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-aisu",
+      "mode": "choose_translation",
+      "options": [
+        "sorvete",
+        "prova",
+        "custo"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Escreva em katakana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-tai",
+      "mode": "dictation",
+      "accept": [
+        "タイ"
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "explanation": "テキスト é o **livro didático** (do inglês *textbook*).",
+      "type": "multiple_choice",
+      "question": "テキスト",
+      "options": [
+        "livro didático",
+        "prova",
+        "site"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a palavra \"takosu\" (tacos).",
+      "type": "ordering",
+      "tokens": [
+        "タ",
+        "コ",
+        "ス"
+      ],
+      "distractors": [
+        "ク",
+        "ソ"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "writing",
+      "prompt": "Complete \"saito\" (site).",
+      "type": "fill_blank",
+      "text": "サイ[[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "ト"
+          ]
+        }
+      ],
+      "wordBank": [
+        "ト",
+        "ソ",
+        "ツ"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "characters": true
+    }
+  }
+}

@@ -1,0 +1,642 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t4-l8",
+  "topicId": "basico-t4",
+  "title": "Contadores 1: o contador universal 〜つ",
+  "summary": "Contar objetos de 1 a 10 com 〜つ, a pergunta いくつ e a posição do número na frase.",
+  "objectives": [
+    "Contar coisas de 1 a 10 com ひとつ, ふたつ, みっつ…",
+    "Perguntar a quantidade com いくつ",
+    "Pedir quantidades: りんごを 三つ ください"
+  ],
+  "estimatedMinutes": 22,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-hitotsu",
+      "term": "{一|ひと}つ",
+      "meaning": "um (objeto)",
+      "pos": "número + contador",
+      "transliteration": "hitotsu",
+      "exampleSentenceIds": [
+        "s-hitotsu"
+      ]
+    },
+    {
+      "id": "v-futatsu",
+      "term": "{二|ふた}つ",
+      "meaning": "dois (objetos)",
+      "pos": "número + contador",
+      "transliteration": "futatsu",
+      "exampleSentenceIds": [
+        "s-futatsu"
+      ]
+    },
+    {
+      "id": "v-mittsu",
+      "term": "{三|みっ}つ",
+      "meaning": "três (objetos)",
+      "pos": "número + contador",
+      "transliteration": "mittsu",
+      "exampleSentenceIds": [
+        "s-mittsu"
+      ]
+    },
+    {
+      "id": "v-yottsu",
+      "term": "{四|よっ}つ",
+      "meaning": "quatro (objetos)",
+      "pos": "número + contador",
+      "transliteration": "yottsu",
+      "exampleSentenceIds": [
+        "s-yottsu"
+      ]
+    },
+    {
+      "id": "v-itsutsu",
+      "term": "{五|いつ}つ",
+      "meaning": "cinco (objetos)",
+      "pos": "número + contador",
+      "transliteration": "itsutsu",
+      "exampleSentenceIds": [
+        "s-itsutsu"
+      ]
+    },
+    {
+      "id": "v-muttsu",
+      "term": "{六|むっ}つ",
+      "meaning": "seis (objetos)",
+      "pos": "número + contador",
+      "transliteration": "muttsu",
+      "exampleSentenceIds": [
+        "s-muttsu"
+      ]
+    },
+    {
+      "id": "v-nanatsu",
+      "term": "{七|なな}つ",
+      "meaning": "sete (objetos)",
+      "pos": "número + contador",
+      "transliteration": "nanatsu",
+      "exampleSentenceIds": [
+        "s-nanatsu"
+      ]
+    },
+    {
+      "id": "v-yattsu",
+      "term": "{八|やっ}つ",
+      "meaning": "oito (objetos)",
+      "pos": "número + contador",
+      "transliteration": "yattsu",
+      "exampleSentenceIds": [
+        "s-yattsu"
+      ]
+    },
+    {
+      "id": "v-kokonotsu",
+      "term": "{九|ここの}つ",
+      "meaning": "nove (objetos)",
+      "pos": "número + contador",
+      "transliteration": "kokonotsu",
+      "exampleSentenceIds": [
+        "s-kokonotsu"
+      ]
+    },
+    {
+      "id": "v-too",
+      "term": "{十|とお}",
+      "meaning": "dez (objetos)",
+      "pos": "número + contador",
+      "transliteration": "tō",
+      "exampleSentenceIds": [
+        "s-too"
+      ],
+      "note": "O 10 não leva つ."
+    },
+    {
+      "id": "v-ikutsu",
+      "term": "いくつ",
+      "meaning": "quantos?; quantos anos? (idade)",
+      "pos": "interrogativo",
+      "transliteration": "ikutsu",
+      "exampleSentenceIds": [
+        "s-ikutsu"
+      ],
+      "note": "Para idade, a forma educada é おいくつですか."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tsu",
+      "title": "O contador universal 〜つ (1 a 10)",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O japonês usa **contadores** depois dos números, conforme o tipo de coisa. O mais versátil é **〜つ**, que serve para quase qualquer objeto (frutas, copos, ideias…)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Leitura",
+            "",
+            "Leitura"
+          ],
+          "rows": [
+            [
+              "1",
+              "ひとつ",
+              "6",
+              "むっつ"
+            ],
+            [
+              "2",
+              "ふたつ",
+              "7",
+              "ななつ"
+            ],
+            [
+              "3",
+              "みっつ",
+              "8",
+              "やっつ"
+            ],
+            [
+              "4",
+              "よっつ",
+              "9",
+              "ここのつ"
+            ],
+            [
+              "5",
+              "いつつ",
+              "10",
+              "**とお**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "O 10 é **とお**, sem つ. Acima de 10, use o número puro: 十一 (じゅういち), 十二…"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Esses números são de uma série antiga (japonesa). Você já viu os parentes deles nos dias do mês: ふつか, みっか, よっか…"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-too"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-juuichi-ko"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-posicao-num",
+      "title": "Onde fica o número na frase",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "pattern",
+          "label": "Pedido com quantidade",
+          "slots": [
+            {
+              "text": "りんご",
+              "role": "coisa",
+              "fixed": false
+            },
+            {
+              "text": "を",
+              "fixed": true
+            },
+            {
+              "text": "{三|みっ}つ",
+              "role": "quantidade",
+              "fixed": false
+            },
+            {
+              "text": "ください",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "A quantidade vem **depois da partícula** e **não leva partícula**: りんごを 三つ ください (e não 三つの りんご, na fala do dia a dia)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hitotsu"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-mittsu"
+        }
+      ],
+      "practice": [
+        "e4",
+        "e12"
+      ]
+    },
+    {
+      "id": "g-ikutsu",
+      "title": "いくつ: quantos?",
+      "estimatedMinutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**いくつ** pergunta a quantidade de coisas contadas com 〜つ. Também pergunta a idade: おいくつですか (educado)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-ikutsu"
+        }
+      ],
+      "practice": [
+        "e5"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-hitotsu",
+      "target": "りんごを {一|ひと}つ ください。",
+      "translation": "Uma maçã, por favor.",
+      "transliteration": "Ringo o hitotsu kudasai."
+    },
+    {
+      "id": "s-futatsu",
+      "target": "おにぎりを {二|ふた}つ ください。",
+      "translation": "Dois onigiris, por favor.",
+      "transliteration": "Onigiri o futatsu kudasai."
+    },
+    {
+      "id": "s-mittsu",
+      "target": "ケーキを {三|みっ}つ ください。",
+      "translation": "Três bolos, por favor.",
+      "transliteration": "Kēki o mittsu kudasai."
+    },
+    {
+      "id": "s-yottsu",
+      "target": "いすは {四|よっ}つです。",
+      "translation": "São quatro cadeiras.",
+      "transliteration": "Isu wa yottsu desu."
+    },
+    {
+      "id": "s-itsutsu",
+      "target": "たまごを {五|いつ}つ ください。",
+      "translation": "Cinco ovos, por favor.",
+      "transliteration": "Tamago o itsutsu kudasai."
+    },
+    {
+      "id": "s-muttsu",
+      "target": "コップは {六|むっ}つです。",
+      "translation": "São seis copos.",
+      "transliteration": "Koppu wa muttsu desu."
+    },
+    {
+      "id": "s-nanatsu",
+      "target": "あめを {七|なな}つ ください。",
+      "translation": "Sete balas, por favor.",
+      "transliteration": "Ame o nanatsu kudasai."
+    },
+    {
+      "id": "s-yattsu",
+      "target": "みかんは {八|やっ}つです。",
+      "translation": "São oito tangerinas.",
+      "transliteration": "Mikan wa yattsu desu."
+    },
+    {
+      "id": "s-kokonotsu",
+      "target": "ボールは {九|ここの}つです。",
+      "translation": "São nove bolas.",
+      "transliteration": "Bōru wa kokonotsu desu."
+    },
+    {
+      "id": "s-too",
+      "target": "りんごは {十|とお}です。",
+      "translation": "São dez maçãs.",
+      "transliteration": "Ringo wa tō desu."
+    },
+    {
+      "id": "s-ikutsu",
+      "target": "みかんは いくつですか。",
+      "translation": "Quantas tangerinas são?",
+      "transliteration": "Mikan wa ikutsu desu ka."
+    },
+    {
+      "id": "s-juuichi-ko",
+      "target": "りんごは {十一|じゅういち}です。",
+      "translation": "São onze maçãs.",
+      "transliteration": "Ringo wa jūichi desu.",
+      "note": "Acima de 10, usa-se o número puro."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-quitanda",
+      "title": "Na quitanda",
+      "estimatedMinutes": 4,
+      "context": "Sábado de manhã, a Ana compra frutas numa quitanda perto de casa.",
+      "speakers": [
+        {
+          "id": "tenshu",
+          "name": "Dono da quitanda",
+          "voice": "male"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ya-1",
+          "speaker": "tenshu",
+          "target": "いらっしゃいませ！",
+          "translation": "Bem-vinda!",
+          "transliteration": "Irasshaimase!"
+        },
+        {
+          "id": "ya-2",
+          "speaker": "ana",
+          "target": "すみません、この りんごは いくらですか。",
+          "translation": "Com licença, quanto custa esta maçã?",
+          "transliteration": "Sumimasen, kono ringo wa ikura desu ka."
+        },
+        {
+          "id": "ya-3",
+          "speaker": "tenshu",
+          "target": "{一|ひと}つ {百|ひゃく}{円|えん}です。",
+          "translation": "Cem ienes cada.",
+          "transliteration": "Hitotsu hyaku en desu.",
+          "note": "一つ 百円 = cem ienes **cada** (por unidade)."
+        },
+        {
+          "id": "ya-4",
+          "speaker": "ana",
+          "target": "じゃあ、{三|みっ}つ ください。それから、みかんも {五|いつ}つ ください。",
+          "translation": "Então quero três. E também cinco tangerinas, por favor.",
+          "transliteration": "Jā, mittsu kudasai. Sorekara, mikan mo itsutsu kudasai."
+        },
+        {
+          "id": "ya-5",
+          "speaker": "tenshu",
+          "target": "みかんは {一|ひと}つ {五十|ごじゅう}{円|えん}です。{五百五十|ごひゃくごじゅう}{円|えん}です。",
+          "translation": "A tangerina é cinquenta ienes cada. São quinhentos e cinquenta ienes.",
+          "transliteration": "Mikan wa hitotsu gojū en desu. Gohyakugojū en desu."
+        },
+        {
+          "id": "ya-6",
+          "speaker": "ana",
+          "target": "{千|せん}{円|えん}で おねがいします。",
+          "translation": "Vou pagar com mil ienes.",
+          "transliteration": "Sen en de onegai shimasu."
+        },
+        {
+          "id": "ya-7",
+          "speaker": "tenshu",
+          "target": "{四百五十|よんひゃくごじゅう}{円|えん}の おつりです。まいど ありがとうございます！",
+          "translation": "Aqui está o troco de quatrocentos e cinquenta ienes. Muito obrigado, volte sempre!",
+          "transliteration": "Yonhyakugojū en no otsuri desu. Maido arigatō gozaimasu!",
+          "note": "まいど ありがとうございます: agradecimento típico de comerciantes a clientes frequentes."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "三つ",
+      "options": [
+        "みっつ",
+        "さんつ",
+        "みつ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e2",
+      "skill": "phonetic",
+      "prompt": "Como se lê esta palavra?",
+      "type": "multiple_choice",
+      "question": "八つ",
+      "options": [
+        "やっつ",
+        "はちつ",
+        "やつ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Como se diz \"dez (coisas)\"?",
+      "explanation": "O 10 é **とお**, sem つ.",
+      "type": "multiple_choice",
+      "question": "10 (objetos)",
+      "options": [
+        "{十|とお}",
+        "{十|とお}つ",
+        "{十|じゅう}つ"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual frase pede \"duas maçãs\" do jeito mais natural?",
+      "type": "multiple_choice",
+      "question": "Duas maçãs, por favor.",
+      "options": [
+        "りんごを {二|ふた}つ ください。",
+        "{二|ふた}つを りんご ください。",
+        "りんごの {二|ふた}つ ください。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta: \"Quantas tangerinas são?\"",
+      "explanation": "いくつ = quantos; いくら = quanto custa; いつ = quando.",
+      "type": "fill_blank",
+      "text": "みかんは [[1]]ですか。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "いくつ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "いくつ",
+        "いくら",
+        "いつ"
+      ]
+    },
+    {
+      "id": "e6",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "いくつ",
+      "options": [
+        "quantos?",
+        "quanto custa?",
+        "quando?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "listening",
+      "prompt": "Ouça a Ana: quantas maçãs ela pede?",
+      "type": "listening",
+      "sentenceId": "ya-4",
+      "mode": "choose_text",
+      "question": "りんごは いくつですか。",
+      "options": [
+        "{三|みっ}つ",
+        "{五|いつ}つ",
+        "{一|ひと}つ"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça o dono da quitanda: qual é o total?",
+      "type": "listening",
+      "sentenceId": "ya-5",
+      "mode": "choose_text",
+      "question": "ぜんぶ いくらですか。",
+      "options": [
+        "{五百五十|ごひゃくごじゅう}{円|えん}",
+        "{四百五十|よんひゃくごじゅう}{円|えん}",
+        "{五十|ごじゅう}{円|えん}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-futatsu",
+      "mode": "choose_text",
+      "options": [
+        "おにぎりを {二|ふた}つ ください。",
+        "おにぎりを {一|ひと}つ ください。",
+        "おにぎりを {八|やっ}つ ください。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-yottsu",
+      "mode": "choose_translation",
+      "options": [
+        "São quatro cadeiras.",
+        "São oito cadeiras.",
+        "Quatro cadeiras, por favor."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "Escreva em hiragana o que você ouviu.",
+      "type": "listening",
+      "sentenceId": "s-nanatsu",
+      "mode": "dictation",
+      "accept": [
+        "あめを ななつ ください。",
+        "あめを七つください。"
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a frase: \"Cinco ovos, por favor.\"",
+      "type": "ordering",
+      "tokens": [
+        "たまご",
+        "を",
+        "{五|いつ}つ",
+        "ください"
+      ],
+      "distractors": [
+        "の"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "りんご：{三|みっ}つ\nみかん：{六|むっ}つ\nたまご：{十|とお}",
+      "question": "みかんは いくつですか。",
+      "options": [
+        "{六|むっ}つです。",
+        "{三|みっ}つです。",
+        "{十|とお}です。"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}

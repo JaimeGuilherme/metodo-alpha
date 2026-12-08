@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 3,
+  "id": "basico-t6-l1",
+  "topicId": "basico-t6",
+  "title": "Comida e bebida",
+  "summary": "Comida e bebida do dia a dia, contável × incontável, heterogenéricos como la leche e o falso amigo jamón.",
+  "objectives": [
+    "Nomear comida e bebida do dia a dia",
+    "Usar mucho/mucha e cuánto/cuántos com o substantivo certo",
+    "Evitar os heterogenéricos (la leche, el agua)",
+    "Diferenciar pescado e pez"
+  ],
+  "estimatedMinutes": 30,
+  "xp": 50,
+  "vocabulary": [
+    {
+      "id": "v-pan",
+      "term": "el pan",
+      "meaning": "o pão",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈpan/",
+      "exampleSentenceIds": [
+        "s1"
+      ],
+      "note": "Pan rima com a vogal pura: /pan/, sem nasal como em pão."
+    },
+    {
+      "id": "v-agua",
+      "term": "el agua",
+      "meaning": "a água",
+      "pos": "subst. f.",
+      "transliteration": "/el ˈaɡwa/",
+      "exampleSentenceIds": [
+        "s2"
+      ],
+      "note": "Feminina, mas com el no singular (porque começa com a tônica): el agua, mucha agua, las aguas."
+    },
+    {
+      "id": "v-leche",
+      "term": "la leche",
+      "meaning": "o leite",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈletʃe/",
+      "exampleSentenceIds": [
+        "s8"
+      ],
+      "note": "Feminina em espanhol: la leche (heterogenérico). Café con leche = café com leite."
+    },
+    {
+      "id": "v-cafe",
+      "term": "el café",
+      "meaning": "o café",
+      "pos": "subst. m.",
+      "transliteration": "/el kaˈfe/",
+      "exampleSentenceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "v-te",
+      "term": "el té",
+      "meaning": "o chá",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈte/",
+      "exampleSentenceIds": [
+        "s4"
+      ],
+      "note": "Com acento: té (bebida) × te (pronome: te llamas)."
+    },
+    {
+      "id": "v-zumo",
+      "term": "el zumo",
+      "meaning": "o suco",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈθumo/",
+      "exampleSentenceIds": [
+        "s11"
+      ],
+      "note": "Na Espanha, el zumo; na América, el jugo."
+    },
+    {
+      "id": "v-carne",
+      "term": "la carne",
+      "meaning": "a carne",
+      "pos": "subst. f.",
+      "transliteration": "/la ˈkaɾne/",
+      "exampleSentenceIds": [
+        "s6"
+      ]
+    },
+    {
+      "id": "v-pollo",
+      "term": "el pollo",
+      "meaning": "o frango",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈpoʝo/",
+      "exampleSentenceIds": [
+        "s5"
+      ],
+      "note": "Pollo é frango (o animal e a carne). O ll soa /ʝ/: po-llo."
+    },
+    {
+      "id": "v-pescado",
+      "term": "el pescado",
+      "meaning": "o peixe (para comer)",
+      "pos": "subst. m.",
+      "transliteration": "/el pesˈkado/",
+      "exampleSentenceIds": [
+        "s10"
+      ],
+      "note": "O peixe no prato é el pescado; o peixe vivo, na água, é el pez (plural: los peces)."
+    },
+    {
+      "id": "v-huevo",
+      "term": "el huevo",
+      "meaning": "o ovo",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈwebo/",
+      "exampleSentenceIds": [
+        "s7"
+      ],
+      "note": "O h é mudo, e hue soa /we/: /ˈwebo/."
+    },
+    {
+      "id": "v-queso",
+      "term": "el queso",
+      "meaning": "o queijo",
+      "pos": "subst. m.",
+      "transliteration": "/el ˈkeso/",
+      "exampleSentenceIds": [
+        "s12"
+      ]
+    },
+    {
+      "id": "v-jamon",
+      "term": "el jamón",
+      "meaning": "o presunto",
+      "pos": "subst. m.",
+      "transliteration": "/el xaˈmon/",
+      "exampleSentenceIds": [
+        "s13"
+      ],
+      "note": "O presunto é el jamón ≠ presunto em espanhol, que quer dizer suposto (el presunto ladrón). El jamón serrano é o curado, o mais famoso da Espanha.",
+      "tags": [
+        "falso-amigo"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Contável × incontável",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Coisas que se contam vão com número e plural: **un huevo, dos huevos, muchos huevos**. Coisas que não se contam (líquidos, massas) ficam no singular e sem número: **pan, leche, agua, carne**. Para a quantidade, use **mucho, mucha, muchos, muchas** (concordando com o substantivo) ou **un poco de**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Substantivo",
+            "Quantidade",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "el pan (masc.)",
+              "mucho pan, un poco de pan",
+              "¿Cuánto pan?"
+            ],
+            [
+              "la leche (fem.)",
+              "mucha leche",
+              "¿Cuánta leche?"
+            ],
+            [
+              "el agua (fem.)",
+              "mucha agua",
+              "¿Cuánta agua?"
+            ],
+            [
+              "los huevos (masc. pl.)",
+              "muchos huevos",
+              "¿Cuántos huevos?"
+            ],
+            [
+              "las fotos (fem. pl.)",
+              "muchas fotos",
+              "¿Cuántas fotos?"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s14"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Bebo mucho agua. → ✓ Bebo mucha agua.\n\n✗ ¿Cuántos pan hay? → ✓ ¿Cuánto pan hay?\n\n✗ Un poco pan. → ✓ Un poco de pan."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Pronúncia: em espanhol as vogais nunca ficam nasais. **Pan** é /pan/, sem o \"ão\" de pão; **jamón** termina num n limpo, sem nasalizar o o."
+        }
+      ],
+      "estimatedMinutes": 6,
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Heterogenéricos e el agua",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Algumas palavras mudam de gênero do português para o espanhol. Na comida, a mais importante é **la leche** (o leite). Outras do mesmo tipo: la sal (o sal), la miel (o mel), el color (a cor). E **el agua** é feminina, mas leva **el** no singular porque começa com a tônica: el agua, mas mucha agua e las aguas."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ El leche está en la nevera. → ✓ La leche está en la nevera.\n\n✗ La agua. → ✓ El agua (e mucha agua)."
+        },
+        {
+          "type": "text",
+          "md": "No bar e em casa, beber e comer também se dizem com **tomar**, regular: tomo, tomas, toma, tomamos, tomáis, toman. **¿Tomas café con leche?**"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s4"
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e4",
+        "e5",
+        "e8"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Pescado × pez e o jamón",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "O peixe que se come é **el pescado**; o peixe vivo, que nada, é **el pez** (los peces). E o presunto da Espanha é **el jamón**: presunto em espanhol quer dizer suposto."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s16"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ Como pez los viernes. → ✓ Como pescado los viernes.\n\n✗ Un bocadillo de presunto. → ✓ Un bocadillo de jamón."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "O café da manhã espanhol é pequeno: **café con leche** e uma torrada (con tomate, com azeite, ou com jamón). A comida forte é o almoço, por volta das duas. Na América, o suco é **jugo**."
+        }
+      ],
+      "estimatedMinutes": 4,
+      "practice": [
+        "e6",
+        "e7",
+        "e13"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "target": "Desayuno pan con jamón.",
+      "translation": "Tomo café da manhã com pão e presunto."
+    },
+    {
+      "id": "s2",
+      "target": "Bebo mucha agua.",
+      "translation": "Bebo muita água."
+    },
+    {
+      "id": "s3",
+      "target": "¿Tomas café con leche?",
+      "translation": "Você toma café com leite?"
+    },
+    {
+      "id": "s4",
+      "target": "Lucía toma té por la tarde.",
+      "translation": "A Lucía toma chá à tarde."
+    },
+    {
+      "id": "s5",
+      "target": "Los domingos comemos pollo en casa.",
+      "translation": "Aos domingos comemos frango em casa."
+    },
+    {
+      "id": "s6",
+      "target": "No como carne.",
+      "translation": "Não como carne."
+    },
+    {
+      "id": "s7",
+      "target": "¿Cuántos huevos hay en la nevera?",
+      "translation": "Quantos ovos tem na geladeira?"
+    },
+    {
+      "id": "s8",
+      "target": "Hay mucha leche en la nevera.",
+      "translation": "Tem muito leite na geladeira."
+    },
+    {
+      "id": "s9",
+      "target": "¿Cuánto pan hay?",
+      "translation": "Quanto pão tem?"
+    },
+    {
+      "id": "s10",
+      "target": "Prefiero el pescado.",
+      "translation": "Prefiro o peixe."
+    },
+    {
+      "id": "s11",
+      "target": "Thiago bebe zumo por la mañana.",
+      "translation": "O Thiago bebe suco de manhã."
+    },
+    {
+      "id": "s12",
+      "target": "Comemos pan con queso.",
+      "translation": "Comemos pão com queijo."
+    },
+    {
+      "id": "s13",
+      "target": "El jamón de Javier es de Toledo.",
+      "translation": "O presunto do Javier é de Toledo."
+    },
+    {
+      "id": "s14",
+      "target": "¿Quieres un poco de agua?",
+      "translation": "Quer um pouco de água?"
+    },
+    {
+      "id": "s15",
+      "target": "La leche está en la nevera.",
+      "translation": "O leite está na geladeira."
+    },
+    {
+      "id": "s16",
+      "target": "Diego y Lucas tienen un pez.",
+      "translation": "O Diego e o Lucas têm um peixe."
+    }
+  ],
+  "situations": [
+    {
+      "id": "d1",
+      "title": "Café da manhã espanhol",
+      "context": "Domingo, 18 de outubro, de manhã. O Thiago e a Lucía tomam o café da manhã na cozinha.",
+      "speakers": [
+        {
+          "id": "lucia",
+          "name": "Lucía",
+          "voice": "female"
+        },
+        {
+          "id": "thiago",
+          "name": "Thiago",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1-1",
+          "target": "Thiago, ¿qué desayunas?",
+          "translation": "Thiago, o que você toma no café da manhã?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-2",
+          "target": "Café con leche y pan con queso. ¿Y tú?",
+          "translation": "Café com leite e pão com queijo. E você?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-3",
+          "target": "Yo tomo té y pan con jamón.",
+          "translation": "Eu tomo chá e pão com presunto.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-4",
+          "target": "¿Jamón? ¿Por la mañana?",
+          "translation": "Presunto? De manhã?",
+          "note": "O Thiago quase disse ✗ ¿Presunto? Em espanhol, presunto quer dizer suposto; o presunto é el jamón.",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-5",
+          "target": "Sí, en España desayunamos jamón. ¿Quieres un poco?",
+          "translation": "É, na Espanha a gente come presunto no café da manhã. Quer um pouco?",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-6",
+          "target": "Sí, gracias. ¿Hay leche?",
+          "translation": "Quero, obrigado. Tem leite?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-7",
+          "target": "Sí, hay mucha leche en la nevera.",
+          "translation": "Tem, tem muito leite na geladeira.",
+          "note": "La leche é feminina: mucha leche.",
+          "speaker": "lucia"
+        },
+        {
+          "id": "d1-8",
+          "target": "¿Y huevos?",
+          "translation": "E ovos?",
+          "speaker": "thiago"
+        },
+        {
+          "id": "d1-9",
+          "target": "No, no hay huevos.",
+          "translation": "Não, não tem ovos.",
+          "speaker": "lucia"
+        }
+      ],
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d2",
+      "title": "Carne ou peixe?",
+      "context": "Segunda, 19 de outubro, duas da tarde. A Júlia e o Javier vão almoçar perto do escritório.",
+      "speakers": [
+        {
+          "id": "javier",
+          "name": "Javier",
+          "voice": "male"
+        },
+        {
+          "id": "julia",
+          "name": "Júlia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "d2-1",
+          "target": "Júlia, ¿comes carne?",
+          "translation": "Júlia, você come carne?",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-2",
+          "target": "Sí, como carne y pescado.",
+          "translation": "Como, como carne e peixe.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-3",
+          "target": "Hoy en el restaurante hay pescado.",
+          "translation": "Hoje no restaurante tem peixe.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-4",
+          "target": "¡Muy bien! Prefiero el pescado.",
+          "translation": "Ótimo! Prefiro o peixe.",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-5",
+          "target": "Yo no como pescado. Prefiero el pollo.",
+          "translation": "Eu não como peixe. Prefiro o frango.",
+          "speaker": "javier"
+        },
+        {
+          "id": "d2-6",
+          "target": "¿Y qué bebes?",
+          "translation": "E o que você bebe?",
+          "speaker": "julia"
+        },
+        {
+          "id": "d2-7",
+          "target": "Agua. Siempre bebo mucha agua.",
+          "translation": "Água. Sempre bebo muita água.",
+          "speaker": "javier"
+        }
+      ],
+      "estimatedMinutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa?",
+      "question": "Bebo ___ agua.",
+      "options": [
+        "mucha",
+        "mucho",
+        "muchas"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "El agua é feminina: mucha agua.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual forma completa?",
+      "question": "¿___ huevos hay en la nevera?",
+      "options": [
+        "Cuántos",
+        "Cuánto",
+        "Cuántas"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Huevos é masculino plural: cuántos.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete com mucho na forma certa: \"Tem muito leite na geladeira.\"",
+      "text": "Hay [[a]] leche en la nevera.",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "mucha"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"O leite está na geladeira.\"",
+      "question": "O leite está na geladeira.",
+      "options": [
+        "La leche está en la nevera.",
+        "El leche está en la nevera.",
+        "El leite está en la nevera."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Leche é feminina em espanhol: la leche.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Escolha a frase certa: \"Bebo muita água.\"",
+      "question": "Bebo muita água.",
+      "options": [
+        "Bebo mucha agua.",
+        "Bebo mucho agua.",
+        "Bebo mucha água."
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "El agua é feminina (com el só no singular): mucha agua.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Falso amigo: como se diz presunto (o frio) em espanhol?",
+      "question": "presunto (o frio)",
+      "options": [
+        "el jamón",
+        "el presunto",
+        "el queso"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Presunto em espanhol é suposto. O presunto é el jamón.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "No restaurante, o peixe do prato é…",
+      "question": "Prefiero el ___.",
+      "options": [
+        "pescado",
+        "pez",
+        "peces"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Pez é o peixe vivo; para comer, pescado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "prompt": "Complete: \"Você toma café com leite?\"",
+      "text": "¿Tomas café con [[a]]?",
+      "blanks": [
+        {
+          "id": "a",
+          "accept": [
+            "leche"
+          ]
+        }
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha o que foi dito.",
+      "sentenceId": "s3",
+      "mode": "choose_text",
+      "options": [
+        "¿Tomas café con leche?",
+        "¿Tomas té con leche?",
+        "¿Tomas café con queso?"
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escolha a tradução.",
+      "sentenceId": "s8",
+      "mode": "choose_translation",
+      "options": [
+        "Tem muito leite na geladeira.",
+        "Não tem leite na geladeira.",
+        "Tem muita água na geladeira."
+      ],
+      "correct": [
+        0
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta.",
+      "sentenceId": "s7",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Ouça e escreva a frase.",
+      "sentenceId": "s6",
+      "mode": "dictation",
+      "accept": [
+        "No como carne."
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como se diz suco na Espanha?",
+      "question": "suco",
+      "options": [
+        "el zumo",
+        "el jugo",
+        "el suco"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Na Espanha, el zumo; el jugo é da América.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "d1-1",
+        "d1-2",
+        "d1-3",
+        "d1-4",
+        "d1-5",
+        "d1-6",
+        "d1-7",
+        "d1-9",
+        "d2-1",
+        "d2-2",
+        "d2-3",
+        "d2-4",
+        "d2-5",
+        "d2-6",
+        "d2-7"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

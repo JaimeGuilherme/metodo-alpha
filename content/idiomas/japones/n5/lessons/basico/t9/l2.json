@@ -1,0 +1,770 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "basico-t9-l2",
+  "topicId": "basico-t9",
+  "title": "A forma comum: falando com amigos e família",
+  "summary": "O estilo casual (forma comum): verbos (行く/行かない/行った/行かなかった), adjetivos e だ, e as perguntas sem か.",
+  "objectives": [
+    "Passar verbos do estilo educado para a forma comum",
+    "Usar adjetivos e substantivos na forma comum (だ, じゃない, だった)",
+    "Fazer perguntas casuais e responder com うん/ううん",
+    "Saber com quem usar cada estilo"
+  ],
+  "estimatedMinutes": 25,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v-un",
+      "term": "うん",
+      "meaning": "sim (casual)",
+      "pos": "interjeição",
+      "transliteration": "un",
+      "exampleSentenceIds": [
+        "s-un"
+      ]
+    },
+    {
+      "id": "v-uun",
+      "term": "ううん",
+      "meaning": "não (casual)",
+      "pos": "interjeição",
+      "transliteration": "ūn",
+      "exampleSentenceIds": [
+        "s-uun"
+      ]
+    },
+    {
+      "id": "v-sugoi",
+      "term": "すごい",
+      "meaning": "incrível; demais",
+      "pos": "adjetivo い",
+      "transliteration": "sugoi",
+      "exampleSentenceIds": [
+        "s-sugoi"
+      ]
+    },
+    {
+      "id": "v-boku",
+      "term": "ぼく",
+      "meaning": "eu (usado por homens e meninos)",
+      "pos": "pronome",
+      "transliteration": "boku",
+      "exampleSentenceIds": [
+        "s-boku"
+      ]
+    },
+    {
+      "id": "v-jaane",
+      "term": "じゃあね",
+      "meaning": "tchau; até mais (casual)",
+      "pos": "expressão",
+      "transliteration": "jā ne",
+      "exampleSentenceIds": [
+        "s-jaane"
+      ]
+    },
+    {
+      "id": "v-matane",
+      "term": "またね",
+      "meaning": "até a próxima (casual)",
+      "pos": "expressão",
+      "transliteration": "mata ne",
+      "exampleSentenceIds": [
+        "s-jaane"
+      ]
+    },
+    {
+      "id": "v-hisashiburi",
+      "term": "ひさしぶり",
+      "meaning": "quanto tempo! (sem se ver)",
+      "pos": "expressão",
+      "transliteration": "hisashiburi",
+      "exampleSentenceIds": [
+        "s-hisashiburi"
+      ],
+      "note": "Educado: おひさしぶりです."
+    },
+    {
+      "id": "v-hee",
+      "term": "へえ",
+      "meaning": "é mesmo?; olha só!",
+      "pos": "interjeição",
+      "transliteration": "hē",
+      "exampleSentenceIds": [
+        "s-sugoi"
+      ]
+    },
+    {
+      "id": "v-mochiron",
+      "term": "もちろん",
+      "meaning": "claro; com certeza",
+      "pos": "advérbio",
+      "transliteration": "mochiron",
+      "exampleSentenceIds": [
+        "s-mochiron"
+      ]
+    },
+    {
+      "id": "v-uso",
+      "term": "うそ",
+      "meaning": "mentira; (surpresa) sério?!",
+      "pos": "substantivo",
+      "transliteration": "uso",
+      "exampleSentenceIds": [
+        "s-uso"
+      ]
+    },
+    {
+      "id": "v-majime",
+      "term": "まじめ",
+      "meaning": "sério; dedicado",
+      "pos": "adjetivo な",
+      "transliteration": "majime",
+      "exampleSentenceIds": [
+        "s-majime"
+      ]
+    },
+    {
+      "id": "v-tamani",
+      "term": "たまに",
+      "meaning": "de vez em quando (raramente)",
+      "pos": "advérbio",
+      "transliteration": "tamani",
+      "exampleSentenceIds": [
+        "s-tamani"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-futsuu-v",
+      "title": "Verbos na forma comum",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A **forma comum** (ふつうけい) é o estilo **casual**: sem です/ます. Você já conhece todas as peças: forma de dicionário, ない e た."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Educado",
+            "Comum",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "{行|い}きます",
+              "{行|い}**く**",
+              "vou"
+            ],
+            [
+              "{行|い}きません",
+              "{行|い}**かない**",
+              "não vou"
+            ],
+            [
+              "{行|い}きました",
+              "{行|い}**った**",
+              "fui"
+            ],
+            [
+              "{行|い}きませんでした",
+              "{行|い}**かなかった**",
+              "não fui"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "O passado negativo é fácil: **ない → なかった**, igual a um adjetivo い."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Forma comum com **amigos, família e crianças**. Forma educada (です/ます) com professores, chefes, atendentes e desconhecidos. Na dúvida, fique no educado."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-un"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-uun"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "id": "g-futsuu-adj",
+      "title": "Adjetivos e substantivos: だ, じゃない, だった",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Presente",
+            "Negativo",
+            "Passado",
+            "Passado negativo"
+          ],
+          "rows": [
+            [
+              "Adj. い",
+              "{高|たか}い",
+              "{高|たか}くない",
+              "{高|たか}かった",
+              "{高|たか}くなかった"
+            ],
+            [
+              "Adj. な",
+              "ひまだ",
+              "ひまじゃない",
+              "ひまだった",
+              "ひまじゃなかった"
+            ],
+            [
+              "Subst.",
+              "{休|やす}みだ",
+              "{休|やす}みじゃない",
+              "{休|やす}みだった",
+              "{休|やす}みじゃなかった"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "Adjetivo い **não** leva だ: {高|たか}い (e não {高|たか}いだ)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-da"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-majime"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-futsuu-q",
+      "title": "Perguntas casuais",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na fala casual, a pergunta **não leva か**: basta subir a entonação. Com adjetivo な e substantivo, o **だ cai**: ひま？ (e não ひまだ？)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Educado",
+            "Casual",
+            "Resposta"
+          ],
+          "rows": [
+            [
+              "ひまですか。",
+              "ひま？",
+              "うん、ひま。 / ううん、いそがしい。"
+            ],
+            [
+              "{食|た}べましたか。",
+              "{食|た}べた？",
+              "うん、{食|た}べた。"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Convite casual: forma ない + ？ → {見|み}に {行|い}かない？ (\"vamos ver?\")."
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-hima"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-tabeta"
+        },
+        {
+          "type": "example",
+          "sentenceId": "s-iku-q"
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-casual",
+          "title": "Perguntas casuais",
+          "dimensions": [
+            {
+              "key": "tipo",
+              "label": "Tipo",
+              "values": [
+                {
+                  "key": "v",
+                  "label": "Verbo"
+                },
+                {
+                  "key": "na",
+                  "label": "Adjetivo な"
+                },
+                {
+                  "key": "i",
+                  "label": "Adjetivo い (passado)"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "tipo": "v"
+              },
+              "sentenceId": "s-iku-q"
+            },
+            {
+              "coords": {
+                "tipo": "na"
+              },
+              "sentenceId": "s-hima"
+            },
+            {
+              "coords": {
+                "tipo": "i"
+              },
+              "sentenceId": "s-takakatta"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e5",
+        "e12"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-iku-q",
+      "target": "あした、{学校|がっこう}へ {行|い}く？",
+      "translation": "Você vai à escola amanhã?",
+      "transliteration": "Ashita, gakkō e iku?"
+    },
+    {
+      "id": "s-un",
+      "target": "うん、{行|い}く。",
+      "translation": "Vou, sim.",
+      "transliteration": "Un, iku."
+    },
+    {
+      "id": "s-uun",
+      "target": "ううん、{行|い}かない。",
+      "translation": "Não, não vou.",
+      "transliteration": "Ūn, ikanai."
+    },
+    {
+      "id": "s-tabeta",
+      "target": "もう ごはん {食|た}べた？",
+      "translation": "Já comeu?",
+      "transliteration": "Mō gohan tabeta?",
+      "note": "Na fala casual, partículas como を costumam cair."
+    },
+    {
+      "id": "s-hima",
+      "target": "{今日|きょう}、ひま？",
+      "translation": "Está livre hoje?",
+      "transliteration": "Kyō, hima?"
+    },
+    {
+      "id": "s-da",
+      "target": "あしたは {休|やす}みだ。",
+      "translation": "Amanhã é folga.",
+      "transliteration": "Ashita wa yasumi da."
+    },
+    {
+      "id": "s-takakatta",
+      "target": "その カメラ、{高|たか}かった？",
+      "translation": "Essa câmera foi cara?",
+      "transliteration": "Sono kamera, takakatta?"
+    },
+    {
+      "id": "s-sugoi",
+      "target": "へえ、すごい！",
+      "translation": "Olha só, que demais!",
+      "transliteration": "Hē, sugoi!"
+    },
+    {
+      "id": "s-boku",
+      "target": "ぼくも {行|い}きたい！",
+      "translation": "Eu também quero ir!",
+      "transliteration": "Boku mo ikitai!"
+    },
+    {
+      "id": "s-jaane",
+      "target": "じゃあね、またね。",
+      "translation": "Tchau, até a próxima.",
+      "transliteration": "Jā ne, mata ne."
+    },
+    {
+      "id": "s-hisashiburi",
+      "target": "ひさしぶり！ げんき？",
+      "translation": "Quanto tempo! Tudo bem?",
+      "transliteration": "Hisashiburi! Genki?"
+    },
+    {
+      "id": "s-mochiron",
+      "target": "もちろん、いいよ。",
+      "translation": "Claro, pode ser.",
+      "transliteration": "Mochiron, ii yo."
+    },
+    {
+      "id": "s-uso",
+      "target": "うそ！ ほんとう？",
+      "translation": "Sério?! É verdade?",
+      "transliteration": "Uso! Hontō?"
+    },
+    {
+      "id": "s-majime",
+      "target": "ペドロは まじめだね。",
+      "translation": "O Pedro é dedicado, né?",
+      "transliteration": "Pedoro wa majime da ne."
+    },
+    {
+      "id": "s-tamani",
+      "target": "たまに {日本|にほん}の えいがを {見|み}る。",
+      "translation": "De vez em quando vejo filmes japoneses.",
+      "transliteration": "Tamani Nihon no eiga o miru."
+    }
+  ],
+  "situations": [
+    {
+      "id": "sit-yui",
+      "title": "Conversa com a Yui",
+      "estimatedMinutes": 4,
+      "context": "A Ana chega em casa, e a Yui, filha dos Yamada, vem conversar. Com crianças, todo mundo fala no estilo casual.",
+      "speakers": [
+        {
+          "id": "yui",
+          "name": "Yui",
+          "voice": "female"
+        },
+        {
+          "id": "ana",
+          "name": "Ana",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "yu-1",
+          "speaker": "yui",
+          "target": "アナさん、おかえり！",
+          "translation": "Ana, bem-vinda de volta!",
+          "transliteration": "Ana-san, okaeri!",
+          "note": "おかえり / ただいま: \"bem-vindo de volta\" / \"cheguei\" (educado: おかえりなさい)."
+        },
+        {
+          "id": "yu-2",
+          "speaker": "ana",
+          "target": "ただいま。ゆいちゃん、{今日|きょう}の {学校|がっこう}、どうだった？",
+          "translation": "Cheguei. Yui, como foi a escola hoje?",
+          "transliteration": "Tadaima. Yui-chan, kyō no gakkō, dō datta?",
+          "note": "どうだった？ = casual de どうでしたか。"
+        },
+        {
+          "id": "yu-3",
+          "speaker": "yui",
+          "target": "たのしかった！ {今日|きょう}は ねこの えを かいた。",
+          "translation": "Foi legal! Hoje eu desenhei um gato.",
+          "transliteration": "Tanoshikatta! Kyō wa neko no e o kaita.",
+          "note": "かいた: forma た de かく (desenhar), aqui em kana."
+        },
+        {
+          "id": "yu-4",
+          "speaker": "ana",
+          "target": "へえ、すごい！ ゆいちゃんは ねこが すき？",
+          "translation": "Olha só, que demais! Você gosta de gato?",
+          "transliteration": "Hē, sugoi! Yui-chan wa neko ga suki?"
+        },
+        {
+          "id": "yu-5",
+          "speaker": "yui",
+          "target": "うん、だいすき。アナさんは？",
+          "translation": "Sim, adoro. E você?",
+          "transliteration": "Un, daisuki. Ana-san wa?"
+        },
+        {
+          "id": "yu-6",
+          "speaker": "ana",
+          "target": "わたしも すき。でも、いぬは あまり すきじゃない。",
+          "translation": "Eu também gosto. Mas de cachorro não gosto muito.",
+          "transliteration": "Watashi mo suki. Demo, inu wa amari suki ja nai."
+        },
+        {
+          "id": "yu-7",
+          "speaker": "yui",
+          "target": "うそ！ となりの いぬ、かわいいよ。いっしょに {見|み}に {行|い}かない？",
+          "translation": "Sério?! O cachorro do vizinho é fofo. Vamos ver juntas?",
+          "transliteration": "Uso! Tonari no inu, kawaii yo. Issho ni mi ni ikanai?"
+        },
+        {
+          "id": "yu-8",
+          "speaker": "ana",
+          "target": "もちろん、いいよ。",
+          "translation": "Claro, vamos.",
+          "transliteration": "Mochiron, ii yo."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "skill": "grammar",
+      "prompt": "Passe para a forma comum.",
+      "type": "fill_blank",
+      "text": "{飲|の}みました → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{飲|の}んだ",
+            "のんだ",
+            "飲んだ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{飲|の}んだ",
+        "{飲|の}みた",
+        "{飲|の}まない"
+      ]
+    },
+    {
+      "id": "e2",
+      "skill": "grammar",
+      "prompt": "Passe para a forma comum.",
+      "explanation": "ない → **なかった**.",
+      "type": "fill_blank",
+      "text": "{行|い}きませんでした → [[1]]",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "{行|い}かなかった",
+            "いかなかった",
+            "行かなかった"
+          ]
+        }
+      ],
+      "wordBank": [
+        "{行|い}かなかった",
+        "{行|い}かないでした",
+        "{行|い}きなかった"
+      ]
+    },
+    {
+      "id": "e3",
+      "skill": "grammar",
+      "prompt": "Complete (forma comum): \"Amanhã é folga.\"",
+      "type": "fill_blank",
+      "text": "あしたは {休|やす}み[[1]]。",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "だ"
+          ]
+        }
+      ],
+      "wordBank": [
+        "だ",
+        "い",
+        "です"
+      ]
+    },
+    {
+      "id": "e4",
+      "skill": "grammar",
+      "prompt": "Qual é a forma comum de {高|たか}くなかったです?",
+      "type": "multiple_choice",
+      "question": "{高|たか}くなかったです",
+      "options": [
+        "{高|たか}くなかった",
+        "{高|たか}くないだった",
+        "{高|たか}いじゃなかった"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e5",
+      "skill": "grammar",
+      "prompt": "Como perguntar \"Está livre hoje?\" para um amigo?",
+      "explanation": "Na pergunta casual, o だ cai e não se usa か.",
+      "type": "multiple_choice",
+      "question": "Está livre hoje?",
+      "options": [
+        "{今日|きょう}、ひま？",
+        "{今日|きょう}、ひまだか。",
+        "{今日|きょう}、ひまだ？です"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e6",
+      "skill": "grammar",
+      "prompt": "Com quem a forma comum é adequada?",
+      "type": "multiple_choice",
+      "question": "Escolha a situação.",
+      "options": [
+        "Com um amigo da mesma idade.",
+        "Com o professor na sala de aula.",
+        "Com o atendente de uma loja."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e7",
+      "skill": "vocabulary",
+      "prompt": "O que significa esta palavra?",
+      "type": "multiple_choice",
+      "question": "ひさしぶり",
+      "options": [
+        "quanto tempo (sem se ver)",
+        "até a próxima",
+        "claro"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "e8",
+      "skill": "listening",
+      "prompt": "Ouça a Yui e responda.",
+      "type": "listening",
+      "sentenceId": "yu-3",
+      "mode": "choose_text",
+      "question": "ゆいちゃんは {学校|がっこう}で {何|なに}を かきましたか。",
+      "options": [
+        "ねこの え",
+        "いぬの え",
+        "{山|やま}の え"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e9",
+      "skill": "listening",
+      "prompt": "Ouça a Ana e responda.",
+      "type": "listening",
+      "sentenceId": "yu-6",
+      "mode": "choose_text",
+      "question": "アナさんは {何|なに}が あまり すきじゃないですか。",
+      "options": [
+        "いぬ",
+        "ねこ",
+        "{学校|がっこう}"
+      ],
+      "correct": [
+        0
+      ],
+      "maxPlays": 2
+    },
+    {
+      "id": "e10",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-uun",
+      "mode": "choose_text",
+      "options": [
+        "ううん、{行|い}かない。",
+        "うん、{行|い}く。",
+        "ううん、{行|い}かなかった。"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "type": "listening",
+      "sentenceId": "s-tabeta",
+      "mode": "choose_translation",
+      "options": [
+        "Já comeu?",
+        "Vamos comer?",
+        "Você não comeu?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "skill": "writing",
+      "prompt": "Monte a pergunta casual: \"Essa câmera foi cara?\"",
+      "type": "ordering",
+      "tokens": [
+        "その カメラ、",
+        "{高|たか}かった？"
+      ],
+      "distractors": [
+        "{高|たか}いでしたか。"
+      ]
+    },
+    {
+      "id": "e13",
+      "skill": "reading",
+      "prompt": "Leia e responda.",
+      "type": "multiple_choice",
+      "passage": "【メッセージ】\nペドロ：アナ、あした ひま？ えいが {見|み}に {行|い}かない？\nアナ：ごめん、あしたは アルバイト。あさっては？\nペドロ：うん、いいよ！",
+      "question": "{二人|ふたり}は いつ えいがを {見|み}に {行|い}きますか。",
+      "options": [
+        "あさって",
+        "あした",
+        "{今日|きょう}"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "vocabulary": true,
+      "situations": true,
+      "sentences": "all"
+    }
+  }
+}
