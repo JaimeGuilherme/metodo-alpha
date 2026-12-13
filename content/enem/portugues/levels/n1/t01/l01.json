@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n1-t01-l01",
+  "subjectId": "portugues",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Ler o comando e localizar evidências",
+  "subtitle": "Marque a operação pedida e encontre a passagem que sustenta a resposta",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Distinguir a operação pedida do assunto tratado no texto.",
+    "Localizar um trecho que sustente uma resposta ao comando.",
+    "Eliminar alternativas verdadeiras sobre o texto que respondem a outra pergunta."
+  ],
+  "prerequisites": [
+    "por-n1-t00-l01"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Uma questão pode usar a mesma notícia para perguntar o motivo de uma decisão, sua consequência ou o público atendido. O assunto é o mesmo, mas cada comando pede uma evidência diferente.",
+    "concepts": [
+      {
+        "title": "Ação e alvo do comando",
+        "explanation": "Circule o verbo do comando e sublinhe o alvo. Em «identifique o motivo do remanejamento», o alvo é o remanejamento e a resposta precisa apresentar sua causa. Reformule a pergunta em poucas palavras antes de olhar as alternativas.",
+        "keyTerms": [
+          {
+            "term": "Operação de leitura",
+            "definition": "Ação pedida ao leitor, como localizar, comparar ou explicar."
+          }
+        ]
+      },
+      {
+        "title": "Pista e evidência",
+        "explanation": "Busque palavras que indiquem a relação pedida. «Porque», «por isso» e «para» podem ajudar a localizar motivo, consequência ou finalidade. Leia o trecho inteiro para confirmar qual evento vem antes e qual depende dele.",
+        "keyTerms": [
+          {
+            "term": "Evidência textual",
+            "definition": "Trecho específico que permite verificar a resposta a uma pergunta."
+          }
+        ]
+      },
+      {
+        "title": "Teste de resposta",
+        "explanation": "Diga sua resposta em uma frase sem olhar as letras. Depois, compare a formulação com o texto. Uma alternativa pode trazer um fato verdadeiro e ainda falhar se ele ocupar outro papel ou responder a um alvo diferente.",
+        "keyTerms": [
+          {
+            "term": "Fuga ao comando",
+            "definition": "Erro que ocorre quando a opção atende a uma pergunta diferente da que foi feita."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "É comum que um distrator reaproveite dados corretos do texto-base. Pôr a relação pedida no centro da resposta ajuda a distinguir um dado relevante de um detalhe verdadeiro."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Relações pedidas pelo comando",
+    "items": [
+      "Causa",
+      "Consequência",
+      "Finalidade"
+    ],
+    "rows": [
+      {
+        "criterion": "Pergunta de conferência",
+        "values": [
+          "O que levou ao fato?",
+          "O que aconteceu como resultado?",
+          "Que objetivo orientou a ação?"
+        ]
+      },
+      {
+        "criterion": "Como testar",
+        "values": [
+          "A causa explica a decisão.",
+          "A consequência depende da decisão.",
+          "A finalidade descreve um resultado pretendido."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n1-t01-l01-s01",
+      "title": "Um aviso de remanejamento",
+      "sourceText": "O encontro sobre compostagem será transferido para o galpão porque a previsão indica chuva. A mudança permite receber mais participantes. As inscrições continuam limitadas a uma por pessoa.",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "«Porque a previsão indica chuva» explica o remanejamento.",
+        "«A mudança permite» introduz um efeito adicional.",
+        "O limite por pessoa é uma regra de inscrição."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "A organização do encontro informa aos inscritos uma mudança de local e as condições de participação.",
+        "centralThesis": "A previsão de chuva motiva a troca de local. O ganho de capacidade é um efeito apresentado à parte.",
+        "conceptLink": "Para responder à pergunta sobre a causa, marque «porque a previsão indica chuva». Se o comando pedir um efeito, use o aumento da capacidade."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n1-t01-l01-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "Em abril, o posto de atendimento passou a entregar senhas por telefone para reduzir o tempo de espera na entrada. A retirada de documentos continuou presencial.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual finalidade orientou a mudança na entrega de senhas?",
+      "options": {
+        "A": "Diminuir o tempo de espera na entrada do posto.",
+        "B": "Mudar a retirada de documentos para o telefone.",
+        "C": "Antecipar a abertura do posto durante abril.",
+        "D": "Reduzir a emissão de documentos no atendimento.",
+        "E": "Manter presencial a retirada de documentos."
+      },
+      "answer": "A",
+      "resolutionSummary": "«Para reduzir» apresenta o objetivo da mudança. Abril indica quando ela ocorreu, e a retirada presencial é uma condição mantida.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A expressão «para reduzir o tempo de espera» apresenta explicitamente a finalidade."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A segunda frase mantém a retirada presencial de documentos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Abril informa o momento da adoção da medida, sem alteração do horário do posto."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O texto trata de organizar a espera e não menciona diminuir a emissão de documentos."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A manutenção da retirada presencial é uma condição do serviço, não a finalidade da nova senha."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t01-l01-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "O conserto da passarela terminou na sexta. O acesso só foi liberado na segunda, pois a equipe precisava verificar a resistência do guarda-corpo antes da reabertura.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual motivo explica a liberação do acesso apenas na segunda?",
+      "options": {
+        "A": "O encerramento do conserto na própria segunda.",
+        "B": "A falta de equipes de manutenção no fim de semana.",
+        "C": "A necessidade de instalar uma nova passarela.",
+        "D": "A necessidade de testar a resistência do guarda-corpo.",
+        "E": "A conclusão do conserto na sexta-feira."
+      },
+      "answer": "D",
+      "resolutionSummary": "A oração iniciada por «pois» explica a espera. Entre o fim do conserto e a liberação ainda era preciso verificar a resistência do guarda-corpo.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O conserto terminou na sexta, segundo a primeira frase."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O comunicado não informa falta de pessoal. Ele justifica a espera pela verificação técnica."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O aviso trata do conserto de uma passarela, sem indicar a instalação de outra."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A necessidade de verificação antes da reabertura aparece como a causa explícita do intervalo."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Sexta-feira marca o início do intervalo, mas a data sozinha não explica a espera."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t01-l01-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "Aviso do armazém: pedidos de retirada feitos até as 14h ficam disponíveis no mesmo dia. Depois desse horário, a entrega no balcão ocorre no próximo dia útil.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual condição permite retirar o pedido no dia em que foi feito?",
+      "options": {
+        "A": "Chegar ao balcão antes das 14h.",
+        "B": "Fazer o pedido até as 14h.",
+        "C": "Solicitar a retirada depois das 14h.",
+        "D": "Fazer o pedido no próximo dia útil.",
+        "E": "Apresentar o comprovante do pedido no balcão."
+      },
+      "answer": "B",
+      "resolutionSummary": "O aviso liga a retirada no mesmo dia ao horário do pedido, que deve ser feito até as 14h.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O horário informado limita a realização do pedido, e não a chegada ao balcão."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "Essa é a condição que o aviso associa de forma direta à retirada no mesmo dia."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Pedidos feitos depois das 14h só ficam disponíveis no próximo dia útil."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O próximo dia útil é o prazo de entrega para pedidos tardios, não a condição procurada."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "senso_comum",
+          "explanation": "O aviso informa um horário-limite e não estabelece exigência de comprovante."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t01-l01-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "O jornal do bairro passou a publicar um resumo semanal em um mural. A editora informa que a mudança foi feita para alcançar moradores sem internet. No primeiro mês, visitantes também começaram a consultar o mural.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual resultado foi relatado além do objetivo declarado pela editora?",
+      "options": {
+        "A": "A consulta ao mural também por visitantes.",
+        "B": "A publicação de um resumo todas as semanas.",
+        "C": "A redução do número de leitores na internet.",
+        "D": "A criação de novos pontos de acesso à internet.",
+        "E": "A intenção de alcançar moradores sem internet."
+      },
+      "answer": "A",
+      "resolutionSummary": "O objetivo declarado era alcançar moradores sem internet. O resultado adicional observado foi a consulta ao mural por visitantes.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "«Visitantes também começaram» apresenta um efeito observado além da finalidade declarada."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A periodicidade caracteriza a ação adotada pelo jornal e não o efeito adicional."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O texto não compara o número de leitores digitais com o de leitores do mural."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O mural foi usado para atender quem não tem acesso. O texto não relata instalação de internet."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Essa é precisamente a meta declarada e não o resultado adicional pedido."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t01-l01-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "A coordenação divulgou: «O bazar terá entrada pela Rua do Sol, pois o portão lateral está em reparo. Quem chegar pela praça encontrará placas até a nova entrada».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "A que se refere a orientação sobre as placas no aviso?",
+      "options": {
+        "A": "À data em que o portão lateral voltará a funcionar.",
+        "B": "À localização das bancas montadas dentro do bazar.",
+        "C": "Ao motivo pelo qual o portão lateral está em reparo.",
+        "D": "Ao caminho até a praça para quem entra pela Rua do Sol.",
+        "E": "Ao trajeto de quem chega pela praça até a entrada da Rua do Sol."
+      },
+      "answer": "E",
+      "resolutionSummary": "A última frase especifica onde a orientação fará diferença. As placas guiam quem chega pela praça até a entrada da Rua do Sol.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O aviso menciona o reparo, mas não fornece data para sua conclusão."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O trecho orienta o acesso ao bazar, sem indicar como circular entre as bancas."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A mensagem informa que há reparo, mas as placas servem para orientar o trajeto."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A alternativa inverte os extremos do trajeto indicado pela mensagem."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A mensagem une o ponto de partida «pela praça» ao destino «nova entrada»."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t01-l01-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "O estúdio comunicou: «Aos domingos, as visitas passam a ser autoguiadas. O folheto está na entrada e descreve a sequência das salas. Nos outros dias, o percurso com mediador ocorre às 15h».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Que informação do aviso indica como o visitante se orienta no domingo?",
+      "options": {
+        "A": "O percurso com mediador ocorre às 15h.",
+        "B": "As visitas de domingo podem ocorrer sem reserva.",
+        "C": "A entrada abre mais cedo aos domingos.",
+        "D": "O folheto na entrada explica a sequência das salas.",
+        "E": "O mediador entrega o folheto às 15h."
+      },
+      "answer": "D",
+      "resolutionSummary": "Em visitas autoguiadas, o instrumento de orientação informado é o folheto. Sua função aparece em «descreve a sequência das salas».",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O horário e o mediador dizem respeito aos outros dias, não à visita de domingo."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A modalidade autoguiada não informa se é preciso reservar."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O aviso não compara horários de abertura entre os dias."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "O material e a informação que ele contém são indicados no trecho sobre a visita autoguiada."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O percurso com mediador está previsto para outros dias, e o folheto fica na entrada."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t01-l01-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "Em uma unidade de atendimento, as filas foram separadas por tipo de solicitação após a equipe constatar que casos simples demoravam tanto quanto os complexos. A mudança pretendia acelerar os casos simples. No primeiro mês, somente a fila complexa ficou mais rápida.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Que relação o texto estabelece entre a mudança e o resultado do primeiro mês?",
+      "options": {
+        "A": "A piora na fila simples foi a causa da divisão das filas.",
+        "B": "A fila complexa ficou mais rápida, como a equipe planejava.",
+        "C": "A redução da espera ocorreu em uma fila diferente da priorizada.",
+        "D": "O tempo de todos os atendimentos caiu na mesma proporção.",
+        "E": "As filas foram divididas depois da melhora no atendimento complexo."
+      },
+      "answer": "C",
+      "resolutionSummary": "O objetivo era acelerar os casos simples. O único resultado relatado foi a aceleração dos casos complexos, portanto o resultado descrito diverge do objetivo.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A equipe constatou demora semelhante antes da mudança. O texto não registra piora anterior na fila simples."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A equipe pretendia acelerar os casos simples, enquanto a melhora ocorreu nos complexos."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "«Somente a fila complexa» registra melhora em um grupo distinto daquele indicado na meta inicial."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O resultado informado restringe a melhora à fila complexa e não apresenta proporções."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A melhora foi registrada no primeiro mês após a separação das filas, e não antes dela."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n1-t01-l01-c01",
+      "kind": "definicao",
+      "front": "Em um comando de questão, o que é a operação de leitura?",
+      "back": "É a ação pedida ao leitor, como localizar, inferir, explicar ou comparar."
+    },
+    {
+      "id": "por-n1-t01-l01-c02",
+      "kind": "definicao",
+      "front": "O que torna um trecho uma evidência para uma resposta?",
+      "back": "Ele permite verificar no texto a afirmação feita e atende à relação pedida."
+    },
+    {
+      "id": "por-n1-t01-l01-c03",
+      "kind": "relacao",
+      "front": "Em um aviso, que perguntas distinguem causa de finalidade?",
+      "back": "Causa: o que levou à ação? Finalidade: que resultado a ação buscava?"
+    },
+    {
+      "id": "por-n1-t01-l01-c04",
+      "kind": "pegadinha",
+      "front": "Quando uma opção verdadeira comete fuga ao comando?",
+      "back": "Quando a afirmação aparece no texto, mas resolve outra pergunta."
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n1-t04-l02",
+  "subjectId": "portugues",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Pronomes, retomadas lexicais e ambiguidade",
+  "subtitle": "Rastreie quem ou o que cada expressão retoma antes de reescrever",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Rastrear antecedentes de pronomes e expressões nominais.",
+    "Corrigir uma retomada ambígua preservando o agente ou objeto."
+  ],
+  "prerequisites": [
+    "por-n1-t04-l01"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Retomadas ligam as frases. Quando dois nomes podem ocupar a mesma função, um pronome pode deixar o leitor sem saber de quem se fala.",
+    "concepts": [
+      {
+        "title": "Referência pronominal",
+        "explanation": "Pronomes evitam repetições e ajudam a manter um referente em circulação. Confira o trecho anterior e teste candidatos compatíveis.",
+        "keyTerms": [
+          {
+            "term": "Antecedente",
+            "definition": "Elemento que fornece o referente de uma palavra ou expressão de retomada."
+          }
+        ]
+      },
+      {
+        "title": "Retomada lexical",
+        "explanation": "Um nome, sinônimo contextual ou descrição pode recuperar um referente. Verifique se a troca preserva o mesmo objeto e o mesmo alcance.",
+        "keyTerms": [
+          {
+            "term": "Retomada lexical",
+            "definition": "Recuperação de um referente por um nome ou uma expressão nominal."
+          }
+        ]
+      },
+      {
+        "title": "Reescrita em papel",
+        "explanation": "Leia «A bibliotecária falou com a pesquisadora quando ela chegou». Suponha que a pesquisadora tenha chegado. Reescreva em papel e nomeie o agente da chegada. Checklist: há um referente recuperável? A reescrita manteve quem falou com quem? Modelo: «Quando a pesquisadora chegou, a bibliotecária falou com ela».",
+        "keyTerms": [
+          {
+            "term": "Ambiguidade referencial",
+            "definition": "Possibilidade de associar uma retomada a mais de um referente plausível."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "Substitua a expressão pelo antecedente que você propõe e releia. Observe concordância, continuidade temática e compatibilidade com a ação."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Escolher uma retomada",
+    "items": [
+      "Pronome",
+      "Nome ou descrição"
+    ],
+    "rows": [
+      {
+        "criterion": "Vantagem",
+        "values": [
+          "Retoma com economia quando o referente está claro.",
+          "Pode distinguir referentes concorrentes."
+        ]
+      },
+      {
+        "criterion": "Teste",
+        "values": [
+          "Substituir o pronome pelo candidato.",
+          "Confirmar se a descrição preserva o mesmo objeto."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n1-t04-l02-s01",
+      "title": "A revisão do relatório",
+      "sourceText": "Rascunho: «A coordenadora entregou o relatório à consultora depois que ela concluiu a revisão». Versão revista: «Depois que a consultora concluiu a revisão, a coordenadora entregou-lhe o relatório».",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "«Ela» pode apontar para duas pessoas.",
+        "A versão revista nomeia a responsável pela revisão.",
+        "O pronome «lhe» retoma a destinatária da entrega."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "O autor de um registro reescreve a frase para esclarecer o papel de cada pessoa.",
+        "centralThesis": "A consultora revisou e a coordenadora entregou o relatório.",
+        "conceptLink": "Nomear uma agente na oração temporal resolve a ambiguidade sem alterar as duas ações."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n1-t04-l02-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "O informe cita «O reservatório foi esvaziado. O recipiente receberá um novo filtro».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "A expressão «o recipiente» retoma qual elemento?",
+      "options": {
+        "A": "O filtro que será instalado.",
+        "B": "O reservatório esvaziado.",
+        "C": "Uma segunda caixa não mencionada antes.",
+        "D": "A água eliminada no esvaziamento.",
+        "E": "A ação de esvaziar o reservatório."
+      },
+      "answer": "B",
+      "resolutionSummary": "O segundo período descreve o mesmo objeto com outra denominação.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O filtro aparece como objeto que o recipiente receberá, não como o próprio recipiente."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "O segundo período descreve o mesmo objeto com outra denominação."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Nada indica introdução de um novo recipiente independente."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A água seria o conteúdo, enquanto o termo nomeia o objeto que a contém."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O nome aponta para um objeto, sem retomar uma ação."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l02-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "«A arquiteta avaliou a maquete no escritório. Depois, fotografou-a para o catálogo».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Que elemento é retomado por «a» em «fotografou-a»?",
+      "options": {
+        "A": "A arquiteta.",
+        "B": "O escritório.",
+        "C": "O catálogo.",
+        "D": "A avaliação feita no escritório.",
+        "E": "A maquete."
+      },
+      "answer": "E",
+      "resolutionSummary": "O pronome feminino singular ocupa o lugar do objeto fotografado: a maquete.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A arquiteta é o sujeito recuperado de «fotografou», e o objeto é a peça avaliada."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O substantivo é masculino e funciona como local da avaliação."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O catálogo é o destino da fotografia e tem forma masculina."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A ação de avaliar não é o objeto apresentado como fotografado."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "O pronome feminino singular ocupa o lugar do objeto fotografado: a maquete."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l02-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "«O gerente informou ao técnico que seu crachá venceria». A data de validade é a do crachá do técnico.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual revisão explicita de quem é o crachá?",
+      "options": {
+        "A": "O gerente informou ao técnico que o crachá do gerente venceria.",
+        "B": "O gerente informou que seu crachá venceria.",
+        "C": "O gerente informou ao técnico que o crachá do técnico venceria.",
+        "D": "O gerente informou ao técnico que aquele crachá venceria.",
+        "E": "O técnico informou ao gerente que o crachá já havia vencido."
+      },
+      "answer": "C",
+      "resolutionSummary": "A expressão «do técnico» identifica diretamente o titular e conserva o conteúdo informado.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A revisão explicita outro titular, invertendo o referente exigido."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A versão deixa de indicar o técnico como destinatário e não esclarece a posse solicitada."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A expressão «do técnico» identifica diretamente o titular e conserva o conteúdo informado."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Sem nomear o titular, o demonstrativo não resolve a ambiguidade indicada."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Mudam o agente do informe e o momento de vencimento."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l02-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "«As taxas de inscrição e o reajuste do aluguel entraram na discussão. A relatora citou esse aumento ao apresentar as despesas fixas».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual antecedente se ajusta melhor a «esse aumento»?",
+      "options": {
+        "A": "A discussão em que os pontos entraram.",
+        "B": "O reajuste do aluguel.",
+        "C": "Todas as taxas de inscrição em seu valor original.",
+        "D": "A relatora que apresentou as despesas fixas.",
+        "E": "O aumento no número de inscritos."
+      },
+      "answer": "B",
+      "resolutionSummary": "«Aumento» recupera o reajuste, associado à apresentação das despesas fixas.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "«Discussão» nomeia o evento, e não uma despesa que aumentou."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "«Aumento» recupera o reajuste, associado à apresentação das despesas fixas."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "As taxas são mencionadas sem mudança de valor no primeiro período."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A expressão recupera um fato sobre valores, e não uma pessoa."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O texto não menciona o número de inscritos nem variação nessa quantidade."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l02-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "«A praça ganhou rampas e placas. Essas melhorias facilitam a circulação».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual é o efeito de «essas melhorias»?",
+      "options": {
+        "A": "Reúne as duas mudanças num só referente para avaliá-las em conjunto.",
+        "B": "Isola apenas as placas como mudança relevante.",
+        "C": "Usa um pronome para falar exclusivamente da praça.",
+        "D": "Inclui uma reforma do entorno que o texto não descreve.",
+        "E": "Apresenta os responsáveis pela execução das melhorias."
+      },
+      "answer": "A",
+      "resolutionSummary": "O plural recupera rampas e placas como intervenções, permitindo atribuir-lhes um efeito comum.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "O plural recupera rampas e placas como intervenções, permitindo atribuir-lhes um efeito comum."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A expressão plural resume as intervenções mencionadas em conjunto."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A expressão nominal recupera as mudanças realizadas na praça, e não o local inteiro."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A retomada pode ser recuperada a partir das duas alterações já nomeadas."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O texto descreve os elementos inseridos, sem nomear responsáveis."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l02-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "«A chefa convocou a agente quando ela entrou no pátio». Ambas poderiam ter entrado, segundo o relato.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual problema a frase apresenta?",
+      "options": {
+        "A": "O verbo «convocou» ficou sem complemento recuperável.",
+        "B": "A frase apresenta duas pessoas como sujeito gramatical de «convocou».",
+        "C": "O texto garante que as duas pessoas entraram juntas.",
+        "D": "A pontuação identifica de modo explícito quem entrou no pátio.",
+        "E": "O pronome «ela» admite mais de um antecedente compatível."
+      },
+      "answer": "E",
+      "resolutionSummary": "As duas pessoas são nomeadas no feminino singular e ambas podem realizar a ação de entrar.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O complemento está explícito em «a agente»."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O sujeito da primeira oração é «a chefa», e a outra pessoa recebe a convocação."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O pronome singular não estabelece uma entrada conjunta."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A frase não marca o referente da segunda oração de modo suficiente."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "As duas pessoas são nomeadas no feminino singular e ambas podem realizar a ação de entrar."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l02-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "«A organização recebeu cabos novos e caixas reaproveitadas. Os equipamentos novos são resistentes à umidade». O redator sabe que o teste só foi feito nos cabos.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Que revisão mantém a coesão e impede ampliar o resultado às caixas?",
+      "options": {
+        "A": "Todo o material recebido apresentou resistência à umidade.",
+        "B": "As caixas reaproveitadas são resistentes à umidade.",
+        "C": "A organização recebeu materiais. Eles são resistentes à umidade.",
+        "D": "A organização recebeu cabos novos e caixas reaproveitadas. Os cabos testados são resistentes à umidade.",
+        "E": "Os equipamentos da organização foram testados."
+      },
+      "answer": "D",
+      "resolutionSummary": "O nome recupera os cabos e restringe a afirmação às unidades testadas.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A versão estende o resultado às caixas e a qualquer unidade recebida."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O resultado é atribuído a um grupo que não passou pelo teste."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A retomada amplia o referente e perde a delimitação aos cabos."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "O nome recupera os cabos e restringe a afirmação às unidades testadas."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O trecho troca a afirmação do resultado por uma afirmação genérica sobre a realização de testes."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n1-t04-l02-c01",
+      "kind": "definicao",
+      "front": "O que é o antecedente de um pronome de retomada?",
+      "back": "É o elemento que permite identificar a pessoa, objeto, fato ou ideia retomada."
+    },
+    {
+      "id": "por-n1-t04-l02-c02",
+      "kind": "relacao",
+      "front": "Como uma descrição nominal pode resolver uma retomada ambígua?",
+      "back": "Nomeia ou distingue o referente que o pronome deixava em aberto."
+    },
+    {
+      "id": "por-n1-t04-l02-c03",
+      "kind": "pegadinha",
+      "front": "Por que gênero e número iguais não bastam para escolher o antecedente?",
+      "back": "Pode haver mais de um candidato compatível. Compare também o contexto e a ação."
+    },
+    {
+      "id": "por-n1-t04-l02-c04",
+      "kind": "definicao",
+      "front": "Em «doaram livros e cadernos; esses materiais serão distribuídos», o que faz «esses materiais»?",
+      "back": "Resume os dois itens doados num referente comum."
+    }
+  ]
+}

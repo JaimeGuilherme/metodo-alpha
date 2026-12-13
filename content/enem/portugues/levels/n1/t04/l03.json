@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n1-t04-l03",
+  "subjectId": "portugues",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Conectores e relações de sentido",
+  "subtitle": "Teste causa, oposição, concessão e conclusão antes de escolher o conector",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Identificar relações de sentido sinalizadas por conectores.",
+    "Comparar reescritas e preservar a direção da relação entre as ideias."
+  ],
+  "prerequisites": [
+    "por-n1-t04-l02"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Uma pista do texto pode explicar uma decisão ou sustentar uma conclusão. A troca de um conector por outro pode inverter qual informação justifica a outra.",
+    "concepts": [
+      {
+        "title": "Causa e conclusão",
+        "explanation": "Uma causa responde pelo motivo de um fato. Uma conclusão decorre de uma premissa. Compare «Fechou porque faltou água» e «Faltou água, portanto fechou».",
+        "keyTerms": [
+          {
+            "term": "Conector",
+            "definition": "Palavra ou expressão que orienta a relação entre trechos."
+          }
+        ]
+      },
+      {
+        "title": "Oposição e concessão",
+        "explanation": "«Mas» contrapõe informações. «Embora» pode admitir uma circunstância desfavorável e preparar uma afirmação que se mantém apesar dela.",
+        "keyTerms": [
+          {
+            "term": "Concessão",
+            "definition": "Relação em que se reconhece um obstáculo insuficiente para impedir o que a oração principal afirma."
+          }
+        ]
+      },
+      {
+        "title": "Teste em papel",
+        "explanation": "Una «A versão está clara. Ainda falta indicar a fonte» usando oposição. Depois escreva uma formulação com concessão. Checklist: a revisão conserva as duas afirmações e destaca a pendência? Compare «A versão está clara, mas falta indicar a fonte» e «Embora a versão esteja clara, falta indicar a fonte».",
+        "keyTerms": [
+          {
+            "term": "Direção da relação",
+            "definition": "Papel de cada ideia na ligação, como explicar uma decisão ou ser explicada por outra."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "Leia as duas ideias e pergunte qual papel cada uma cumpre. «Embora» reconhece uma circunstância que criaria outra expectativa. «Portanto» anuncia uma conclusão."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Conectores e perguntas de conferência",
+    "items": [
+      "Causa",
+      "Oposição",
+      "Concessão",
+      "Conclusão"
+    ],
+    "rows": [
+      {
+        "criterion": "Marcador",
+        "values": [
+          "Porque.",
+          "Mas.",
+          "Embora.",
+          "Portanto."
+        ]
+      },
+      {
+        "criterion": "Pergunta",
+        "values": [
+          "Qual é o motivo?",
+          "Que ideias são contrapostas?",
+          "Que fator poderia impedir o fato?",
+          "O que decorre da premissa?"
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n1-t04-l03-s01",
+      "title": "Uma exigência que permanece",
+      "sourceText": "Embora a equipe tenha atualizado o cadastro, a inscrição ainda não foi concluída. Falta o comprovante, portanto o setor manterá o pedido em análise.",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "«Embora» admite a atualização sem tratá-la como suficiente.",
+        "«Ainda» marca a pendência.",
+        "«Portanto» apresenta a consequência da falta do documento."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "O setor explica por que uma inscrição permanece em análise.",
+        "centralThesis": "A atualização ocorreu, mas a falta do comprovante impede a conclusão.",
+        "conceptLink": "A concessão explica uma expectativa frustrada. O conector conclusivo vincula a pendência à decisão."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n1-t04-l03-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "«O toldo foi recolhido porque o vento aumentou no fim da tarde».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Que relação a expressão «porque» estabelece?",
+      "options": {
+        "A": "O aumento do vento é consequência de recolher o toldo.",
+        "B": "O recolhimento ocorre apesar da ausência de vento.",
+        "C": "O aumento do vento é apresentado como motivo do recolhimento.",
+        "D": "O conector apenas localiza o acontecimento no tempo.",
+        "E": "O toldo foi recolhido para diminuir a força do vento."
+      },
+      "answer": "C",
+      "resolutionSummary": "A oração introduzida por «porque» explica por que o toldo foi recolhido.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A relação de causa e efeito é apresentada na direção inversa."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O trecho afirma que o vento aumentou e motivou a ação."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A oração introduzida por «porque» explica por que o toldo foi recolhido."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A expressão temporal é «no fim da tarde». «Porque» assinala a causa."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O trecho apresenta o vento como causa, sem sugerir que se pretendesse controlá-lo."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l03-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "«Embora estivesse chovendo, o encontro ocorreu na praça».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Que leitura é sustentada pelo conector?",
+      "options": {
+        "A": "A chuva poderia dificultar o encontro, mas ele ocorreu.",
+        "B": "A chuva foi o motivo para marcar o encontro na praça.",
+        "C": "O encontro foi transferido para um espaço coberto.",
+        "D": "A chuva terminou antes que qualquer pessoa chegasse.",
+        "E": "O encontro ocorreu na praça para impedir a chuva."
+      },
+      "answer": "A",
+      "resolutionSummary": "A oração com «embora» reconhece uma circunstância incompatível com a expectativa de realização ao ar livre.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A oração com «embora» reconhece uma circunstância incompatível com a expectativa de realização ao ar livre."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A construção admite a chuva como obstáculo possível, sem apresentá-la como causa do agendamento."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O trecho afirma que aconteceu na praça."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A frase não apresenta uma sequência que indique o fim da chuva."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Essa finalidade não aparece na relação entre as orações."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l03-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "«As vagas terminaram. A lista de espera foi aberta em seguida». A segunda medida decorreu da primeira.",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual conector explicita a relação solicitada?",
+      "options": {
+        "A": "Embora.",
+        "B": "Portanto.",
+        "C": "Entretanto.",
+        "D": "Enquanto.",
+        "E": "Porque."
+      },
+      "answer": "B",
+      "resolutionSummary": "«Portanto» introduz a abertura da lista de espera como desdobramento do preenchimento das vagas.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O conector introduz concessão, e a abertura da lista decorreu da lotação."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "«Portanto» introduz a abertura da lista de espera como desdobramento do preenchimento das vagas."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A oposição sugerida pelo termo não corresponde ao desdobramento indicado."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A simultaneidade sugerida não representa a relação de consequência solicitada."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Nessa ordem, «porque» apresentaria a abertura da lista como razão de as vagas terem terminado."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l03-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "«O aviso é breve, mas indica com clareza o procedimento».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Que expectativa a segunda parte contraria?",
+      "options": {
+        "A": "A expectativa de que o texto indique um procedimento diferente.",
+        "B": "A certeza de que todos os avisos breves são complexos.",
+        "C": "A expectativa de que o procedimento já tenha sido realizado.",
+        "D": "A ideia de que a clareza causou a brevidade da mensagem.",
+        "E": "A expectativa de que um aviso curto possa deixar o procedimento pouco claro."
+      },
+      "answer": "E",
+      "resolutionSummary": "O «mas» põe a brevidade em contraste com a clareza alcançada.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A mensagem não fala de procedimentos concorrentes, apenas avalia a clareza."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O texto apresenta um contraste local, sem generalizar a todos os avisos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O aviso explica como agir e não registra se alguém já seguiu as instruções."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O conector contrapõe duas propriedades e não estabelece uma causa entre elas."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "O «mas» põe a brevidade em contraste com a clareza alcançada."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l03-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "«Como o prazo terminou, o formulário foi fechado».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Em qual reescrita a mesma relação é preservada?",
+      "options": {
+        "A": "O prazo terminou porque o formulário foi fechado.",
+        "B": "O formulário permaneceu disponível apesar do término do prazo.",
+        "C": "O formulário foi fechado porque o prazo terminou.",
+        "D": "O prazo terminou quando o formulário abriu pela primeira vez.",
+        "E": "O formulário foi fechado, e o prazo terminou."
+      },
+      "answer": "C",
+      "resolutionSummary": "As orações mudam de posição, mas o término do prazo continua explicando o fechamento.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A nova formulação transforma o fechamento em causa do término do prazo."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A reescrita contradiz o fechamento e introduz concessão."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "As orações mudam de posição, mas o término do prazo continua explicando o fechamento."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A frase troca o fechamento por abertura e introduz outra relação temporal."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A adição conserva os fatos, mas não torna explícita a causa."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l03-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "«Os testes melhoraram a nitidez, porém o som continuou irregular».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Qual substituição mantém o contraste entre os resultados?",
+      "options": {
+        "A": "No entanto.",
+        "B": "Por conseguinte.",
+        "C": "Uma vez que.",
+        "D": "Além disso.",
+        "E": "Da mesma forma."
+      },
+      "answer": "A",
+      "resolutionSummary": "«No entanto» conserva a oposição entre a melhora de um aspecto e a persistência do outro problema.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "«No entanto» conserva a oposição entre a melhora de um aspecto e a persistência do outro problema."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O termo projeta uma consequência que o trecho original não estabelece."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Essa locução apresentaria a irregularidade do som como justificativa da melhora visual."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A adição pode enumerar fatos, mas não sinaliza o contraste destacado no original."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A expressão sugere paralelismo de resultados, embora um tenha melhorado e o outro não."
+        }
+      }
+    },
+    {
+      "id": "por-n1-t04-l03-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "«A proposta foi aprovada mesmo com ressalvas. Por isso, o trabalho começou. A compra dos materiais, porém, aguardou uma nova autorização».",
+      "sourceCitation": "Método Alpha. Texto didático autoral para esta questão.",
+      "command": "Como os conectores organizam a sequência?",
+      "options": {
+        "A": "A compra anterior dos materiais explica por que a proposta foi aprovada.",
+        "B": "A aprovação sustenta o início do trabalho, e a compra é apresentada como uma pendência contrastante.",
+        "C": "As ressalvas impediram que todo trabalho fosse iniciado.",
+        "D": "A nova autorização justificou o início imediato da compra.",
+        "E": "Os dois conectores apenas registram simultaneidade entre ações."
+      },
+      "answer": "B",
+      "resolutionSummary": "«Por isso» liga o início à aprovação. «Porém» contrasta o andamento do trabalho com a espera pela compra.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A compra ficou pendente e não é apresentada como motivo da aprovação."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "«Por isso» liga o início à aprovação. «Porém» contrasta o andamento do trabalho com a espera pela compra."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O texto afirma que o trabalho começou, apesar das ressalvas."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A compra aguardava a autorização, e o trecho não informa que ela foi concedida."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "As marcas organizam conclusão e contraste, não apenas uma localização no tempo."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n1-t04-l03-c01",
+      "kind": "definicao",
+      "front": "Que relação «portanto» sinaliza entre duas afirmações?",
+      "back": "Introduz uma conclusão ou consequência apoiada na afirmação anterior."
+    },
+    {
+      "id": "por-n1-t04-l03-c02",
+      "kind": "definicao",
+      "front": "O que «embora» faz numa oração concessiva?",
+      "back": "Admite um fator que poderia criar outra expectativa, sem impedir o fato da oração principal."
+    },
+    {
+      "id": "por-n1-t04-l03-c03",
+      "kind": "relacao",
+      "front": "Por que «A fechou porque B ocorreu» equivale a «B ocorreu, portanto A fechou» quanto à direção causal?",
+      "back": "Nos dois casos, B oferece o motivo do fechamento de A."
+    },
+    {
+      "id": "por-n1-t04-l03-c04",
+      "kind": "pegadinha",
+      "front": "Inserir «além disso» preserva sempre o efeito de «porém»?",
+      "back": "Não. «Além disso» acrescenta informação; «porém» marca oposição."
+    }
+  ]
+}
