@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t05-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Prismas retos: cubo, paralelepípedo e prismas poligonais",
+  "subtitle": "Volume V = A_b · h, áreas lateral e total, diagonais espaciais, prisma hexagonal e conversão para litros",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular área lateral, área total e volume de qualquer prisma reto ($V = A_b \\cdot h$, $A_T = 2A_b + A_L$), incluindo cubo, paralelepípedo, prisma triangular e prisma hexagonal regular.",
+    "Distinguir a diagonal de face ($a\\sqrt{2}$) da diagonal espacial do cubo ($a\\sqrt{3}$) e do paralelepípedo ($d = \\sqrt{a^2 + b^2 + c^2}$).",
+    "Converter volumes de reservatórios, caixas e piscinas diretamente em litros ($1\\text{ dm}^3 = 1\\text{ L}$, $1\\text{ m}^3 = 1\\,000\\text{ L}$, $1\\,000\\text{ cm}^3 = 1\\text{ L}$)."
+  ],
+  "prerequisites": ["mat-n2-t05-l02", "mat-n1-t02-l05"],
+  "theory": {
+    "hook": "Quase toda piscina, contêiner, caixa de leite ou aquário do ENEM é um **prisma reto**. A beleza dos prismas é que você não precisa decorar uma fórmula diferente para cada base: todo prisma reto tem volume igual à **área da base multiplicada pela altura** ($V = A_b \\cdot h$) — mude o polígono da base e a estrutura do cálculo continua idêntica!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Volume, Área Total e Diagonais de Prismas Retos",
+        "latex": "V = A_b \\cdot h, \\qquad A_T = 2A_b + A_L, \\qquad d_{\\text{paralel.}} = \\sqrt{a^2 + b^2 + c^2}, \\qquad d_{\\text{cubo}} = a\\sqrt{3}",
+        "variables": [
+          { "symbol": "A_b, A_L", "meaning": "Área de uma base poligonal e soma das áreas de todas as faces laterais retangulares (A_L = P_base · h)", "unitSI": "m²" },
+          { "symbol": "h", "meaning": "Altura do prisma reto (comprimento da aresta lateral perpendicular às bases)", "unitSI": "m" },
+          { "symbol": "a, b, c", "meaning": "Comprimento, largura e altura de um paralelepípedo reto-retângulo (V = abc; A_T = 2(ab + ac + bc))", "unitSI": "m" },
+          { "symbol": "d", "meaning": "Diagonal interna (espacial) unindo dois vértices opostos pelo interior do sólido", "unitSI": "m" }
+        ],
+        "proportionality": "Em qualquer prisma, o volume cresce **linearmente** com a altura $h$; para o cubo de aresta $a$, $A_T = 6a^2$ cresce com $a^2$ e $V = a^3$ cresce com $a^3$.",
+        "conditions": "Atenção ao enunciado de caixas **abertas** (piscinas, aquários sem tampa, calhas): desconte a base superior e use $A_{\\text{revest.}} = A_b + A_L$ em vez de $2A_b + A_L$!"
+      },
+      {
+        "type": "concept",
+        "title": "Triângulo Pitagórico Interno e Prismas Regulares (Triangular e Hexagonal)",
+        "intuition": "A diagonal espacial $d$ de uma caixa retangular nasce aplicando Pitágoras **duas vezes**: primeiro no chão ($d_{\\text{base}}^2 = a^2 + b^2$) e depois na parede vertical formada por $d_{\\text{base}}$ e pela altura $c$ ($d^2 = d_{\\text{base}}^2 + c^2$).",
+        "formalDefinition": "Para prismas regulares de aresta da base $\\ell$ e altura $h$: (1) **triangular regular** tem $A_b = \\frac{\\ell^2\\sqrt{3}}{4}$ e $A_L = 3\\ell h$; (2) **hexagonal regular** (6 triângulos equiláteros na base) tem $A_b = 6 \\cdot \\frac{\\ell^2\\sqrt{3}}{4} = \\frac{3\\ell^2\\sqrt{3}}{2}$ e $A_L = 6\\ell h$.",
+        "figure": {
+          "src": "figures/n2-t05-prisma-diagonal.svg",
+          "alt": "Paralelepípedo reto de arestas a, b e c evidenciando o triângulo retângulo interno formado pela diagonal da base d_base, altura c e diagonal espacial d = √(a² + b² + c²)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá dimensões de uma caixa/piscina em metros ou centímetros e pede a capacidade em litros.",
+        "rule": "Converta **antes de multiplicar** para **decímetros** ($1\\text{ m} = 10\\text{ dm}$ e $10\\text{ cm} = 1\\text{ dm}$): o produto em $\\text{dm}^3$ já sai **exatamente em litros** sem risco de errar zeros!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t05-l03-ex01",
+      "title": "Haste rígida máxima dentro de uma caixa (diagonal espacial)",
+      "statement": "Uma caixa em formato de paralelepípedo reto-retângulo possui dimensões internas de 30 cm, 40 cm e 120 cm. Qual é o comprimento máximo de uma vareta rígida retilínea que cabe inteiramente dentro dessa caixa fechada?",
+      "extractedData": [
+        "$a = 30\\text{ cm}$, $b = 40\\text{ cm}$ e $c = 120\\text{ cm}$"
+      ],
+      "strategy": "Calcular a diagonal espacial $d = \\sqrt{a^2 + b^2 + c^2}$ aproveitando os ternos pitagóricos $(3, 4, 5)$ e $(5, 12, 13)$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos primeiro a diagonal da base ($30$ e $40$ formam terno $3\\text{–}4\\text{–}5$ multiplicado por $10$):",
+          "expression": "$d_{\\text{base}} = \\sqrt{30^2 + 40^2} = 50\\text{ cm}$"
+        },
+        {
+          "reasoning": "Combinamos $d_{\\text{base}} = 50$ com a altura $c = 120$ (terno $5\\text{–}12\\text{–}13$ multiplicado por $10$):",
+          "expression": "$d = \\sqrt{50^2 + 120^2} = 130\\text{ cm}$"
+        }
+      ],
+      "sanityCheck": "$30^2 + 40^2 + 120^2 = 900 + 1\\,600 + 14\\,400 = 16\\,900 = 130^2$. Exato!",
+      "conclusion": "A vareta rígida pode medir no máximo 130 cm."
+    },
+    {
+      "id": "mat-n2-t05-l03-ex02",
+      "title": "Volume em litros de um tanque hexagonal regular",
+      "statement": "Um tanque de armazenamento aberto no topo tem formato de prisma hexagonal regular cuja aresta da base mede 2 m e cuja altura mede 3 m. Adotando √3 ≈ 1,7, determine a capacidade máxima desse tanque em litros.",
+      "extractedData": [
+        "Prisma hexagonal regular: $\\ell = 2\\text{ m}$, $h = 3\\text{ m}$, $\\sqrt{3} \\approx 1{,}7$"
+      ],
+      "strategy": "Calcular a área da base hexagonal como $6$ triângulos equiláteros, multiplicar pela altura $h$ e converter $\\text{m}^3$ em litros ($\\times 1\\,000$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos a área da base hexagonal regular:",
+          "expression": "$A_b = 6 \\cdot \\frac{2^2\\sqrt{3}}{4} = 6\\sqrt{3} \\approx 6 \\cdot 1{,}7 = 10{,}2\\text{ m}^2$"
+        },
+        {
+          "reasoning": "Multiplicamos pela altura e convertemos para litros:",
+          "expression": "$V = 10{,}2 \\cdot 3 = 30{,}6\\text{ m}^3 = 30\\,600\\text{ L}$"
+        }
+      ],
+      "sanityCheck": "Cerca de $30\\text{ m}^3$ equivalem a $30\\,000\\text{ L}$ — ordem de grandeza totalmente coerente com um tanque de $4\\text{ m}$ de largura por $3\\text{ m}$ de altura.",
+      "conclusion": "A capacidade máxima do tanque é aproximadamente 30 600 litros."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t05-l03-tr01",
+      "title": "Incluir a tampa na área de revestimento de piscinas e caixas abertas",
+      "mistake": "Calcular $2(ab + ac + bc)$ para azulejar o interior de uma piscina retangular, cobrando azulejo na superfície livre da água!",
+      "fix": "Leia com atenção se o reservatório é **fechado** ($2ab + 2ac + 2bc$) ou **aberto no topo** ($ab + 2ac + 2bc$)."
+    },
+    {
+      "id": "mat-n2-t05-l03-tr02",
+      "title": "Trocar a diagonal espacial do cubo (a√3) pela diagonal da face (a√2)",
+      "mistake": "Em um cubo de aresta $5\\text{ cm}$, responder $5\\sqrt{2}\\text{ cm}$ quando a questão pede a distância entre dois vértices opostos do cubo.",
+      "fix": "Na face quadrada (2D) há $2$ dimensões $\\to a\\sqrt{2}$; no cubo inteiro (3D) há $3$ dimensões $\\to a\\sqrt{3}$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t05-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cubo possui área total igual a $150\\text{ cm}^2$. O volume desse cubo, em $\\text{cm}^3$, é:",
+      "options": {
+        "A": "$25$",
+        "B": "$75$",
+        "C": "$100$",
+        "D": "$150$",
+        "E": "$125$"
+      },
+      "answer": "E",
+      "resolution": "De $A_T = 6a^2 = 150 \\implies a^2 = 25 \\implies a = 5\\text{ cm}$. Logo o volume vale $V = a^3 = 5^3 = 125\\text{ cm}^3$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t05-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Qual é a medida da diagonal espacial de um paralelepípedo reto-retângulo de dimensões $2\\text{ cm}$, $3\\text{ cm}$ e $6\\text{ cm}$?",
+      "options": {
+        "A": "$7\\text{ cm}$",
+        "B": "$6\\text{ cm}$",
+        "C": "$8\\text{ cm}$",
+        "D": "$11\\text{ cm}$",
+        "E": "$5\\sqrt{2}\\text{ cm}$"
+      },
+      "answer": "A",
+      "resolution": "Aplicando $d = \\sqrt{2^2 + 3^2 + 6^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7\\text{ cm}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um prisma triangular regular possui aresta da base igual a $4\\text{ cm}$ e altura igual a $10\\text{ cm}$. O volume desse prisma é:",
+      "options": {
+        "A": "$20\\sqrt{3}\\text{ cm}^3$",
+        "B": "$80\\sqrt{3}\\text{ cm}^3$",
+        "C": "$160\\sqrt{3}\\text{ cm}^3$",
+        "D": "$40\\text{ cm}^3$",
+        "E": "$40\\sqrt{3}\\text{ cm}^3$"
+      },
+      "answer": "E",
+      "resolution": "A base é um triângulo equilátero de área $A_b = \\frac{4^2\\sqrt{3}}{4} = 4\\sqrt{3}\\text{ cm}^2$. Logo $V = A_b \\cdot h = 4\\sqrt{3} \\cdot 10 = 40\\sqrt{3}\\text{ cm}^3$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t05-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cubo tem diagonal espacial medindo $4\\sqrt{3}\\text{ cm}$. A área total desse cubo é:",
+      "options": {
+        "A": "$96\\text{ cm}^2$",
+        "B": "$64\\text{ cm}^2$",
+        "C": "$48\\text{ cm}^2$",
+        "D": "$144\\text{ cm}^2$",
+        "E": "$24\\text{ cm}^2$"
+      },
+      "answer": "A",
+      "resolution": "De $d = a\\sqrt{3} = 4\\sqrt{3} \\implies a = 4\\text{ cm}$. Portanto $A_T = 6a^2 = 6 \\cdot 16 = 96\\text{ cm}^2$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t05-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Um aquário em formato de paralelepípedo reto-retângulo, aberto no topo, tem dimensões internas de $80\\text{ cm}$ de comprimento, $50\\text{ cm}$ de largura e $60\\text{ cm}$ de altura. Por segurança, ele será preenchido com água até atingir $75\\%$ de sua altura total.",
+      "command": "Quantos litros de água serão colocados nesse aquário?",
+      "options": {
+        "A": "$160\\text{ L}$",
+        "B": "$180\\text{ L}$",
+        "C": "$240\\text{ L}$",
+        "D": "$200\\text{ L}$",
+        "E": "$150\\text{ L}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo para decímetros: $8\\text{ dm} \\times 5\\text{ dm} \\times 6\\text{ dm} = 240\\text{ L}$ (volume total). Com $75\\%$ ($3/4$) da altura: $V = 240 \\cdot 0{,}75 = 180\\text{ L}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma piscina retangular aberta no topo possui $10\\text{ m}$ de comprimento, $5\\text{ m}$ de largura e $2\\text{ m}$ de profundidade constante. O proprietário revestirá todo o fundo e as quatro paredes internas com pastilhas cerâmicas.",
+      "command": "Qual é a área total que receberá revestimento cerâmico?",
+      "options": {
+        "A": "$100\\text{ m}^2$",
+        "B": "$160\\text{ m}^2$",
+        "C": "$110\\text{ m}^2$",
+        "D": "$120\\text{ m}^2$",
+        "E": "$140\\text{ m}^2$"
+      },
+      "answer": "C",
+      "resolution": "Como não há tampa: fundo $10 \\cdot 5 = 50\\text{ m}^2$ + duas paredes maiores $2(10 \\cdot 2) = 40\\text{ m}^2$ + duas paredes menores $2(5 \\cdot 2) = 20\\text{ m}^2$. Total: $50 + 40 + 20 = 110\\text{ m}^2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um contêiner retangular fechado tem dimensões internas de $6\\text{ m}$ de comprimento, $2{,}4\\text{ m}$ de largura e $2{,}4\\text{ m}$ de altura. Nele serão empilhadas caixas cúbicas idênticas de aresta $60\\text{ cm}$, todas alinhadas paralelamente às paredes do contêiner.",
+      "command": "Qual é o número máximo de caixas cúbicas que podem ser acomodadas dentro desse contêiner?",
+      "options": {
+        "A": "$120$",
+        "B": "$144$",
+        "C": "$180$",
+        "D": "$160$",
+        "E": "$200$"
+      },
+      "answer": "D",
+      "resolution": "Cada caixa mede $0{,}6\\text{ m}$ de aresta. Quantidade exata em cada direção: $\\frac{6}{0{,}6} = 10$ no comprimento, $\\frac{2{,}4}{0{,}6} = 4$ na largura e $\\frac{2{,}4}{0{,}6} = 4$ na altura. Total: $10 \\cdot 4 \\cdot 4 = 160$ caixas (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma embalagem de chocolate em formato de prisma triangular regular fechado tem aresta da base medindo $6\\text{ cm}$ e altura (comprimento da barra) medindo $20\\text{ cm}$. Adote $\\sqrt{3} \\approx 1{,}7$.",
+      "command": "Qual é a área total aproximada de papel-cartão usada nessa embalagem (sem considerar abas de colagem)?",
+      "options": {
+        "A": "$360{,}0\\text{ cm}^2$",
+        "B": "$375{,}3\\text{ cm}^2$",
+        "C": "$380{,}4\\text{ cm}^2$",
+        "D": "$421{,}2\\text{ cm}^2$",
+        "E": "$390{,}6\\text{ cm}^2$"
+      },
+      "answer": "E",
+      "resolution": "Área lateral: $A_L = 3 \\cdot (6 \\cdot 20) = 360\\text{ cm}^2$. Duas bases triangulares equiláteras: $2A_b = 2 \\cdot \\frac{6^2\\sqrt{3}}{4} = 18\\sqrt{3} \\approx 18 \\cdot 1{,}7 = 30{,}6\\text{ cm}^2$. Total: $360 + 30{,}6 = 390{,}6\\text{ cm}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t05-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um reservatório em formato de paralelepípedo reto de base $2\\text{ m} \\times 3\\text{ m}$ contém água até a altura de $1{,}2\\text{ m}$. Um bloco metálico cúbico maciço de aresta $60\\text{ cm}$ é totalmente submerso no fundo do reservatório, sem provocar transbordamento.",
+      "command": "Em quantos centímetros o nível da água subirá após a imersão total desse bloco?",
+      "options": {
+        "A": "$3{,}6\\text{ cm}$",
+        "B": "$6{,}0\\text{ cm}$",
+        "C": "$1{,}8\\text{ cm}$",
+        "D": "$4{,}5\\text{ cm}$",
+        "E": "$7{,}2\\text{ cm}$"
+      },
+      "answer": "A",
+      "resolution": "O volume deslocado iguala o volume do cubo: $V_{\\text{cubo}} = (0{,}6)^3 = 0{,}216\\text{ m}^3$. Como a área da base do reservatório é $A_b = 2 \\cdot 3 = 6\\text{ m}^2$, a subida $\\Delta h$ satisfaz $6 \\cdot \\Delta h = 0{,}216 \\implies \\Delta h = 0{,}036\\text{ m} = 3{,}6\\text{ cm}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t05-l03-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas gerais de volume e área total para qualquer prisma reto?",
+      "back": "$V = A_b \\cdot h$ e $A_T = 2A_b + A_L$ (onde $A_L = P_{\\text{base}} \\cdot h$)."
+    },
+    {
+      "id": "mat-n2-t05-l03-c02",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da diagonal espacial de um paralelepípedo $(a, b, c)$ e de um cubo de aresta $a$?",
+      "back": "Paralelepípedo: $d = \\sqrt{a^2 + b^2 + c^2}$. Cubo: $d = a\\sqrt{3}$ (enquanto a diagonal da face é $a\\sqrt{2}$)."
+    },
+    {
+      "id": "mat-n2-t05-l03-c03",
+      "kind": "formula",
+      "front": "Qual é a área da base de um prisma hexagonal regular de aresta da base $\\ell$?",
+      "back": "$A_b = 6 \\cdot \\frac{\\ell^2\\sqrt{3}}{4} = \\frac{3\\ell^2\\sqrt{3}}{2}$ (equivale a $6$ triângulos equiláteros)."
+    },
+    {
+      "id": "mat-n2-t05-l03-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao calcular a área de revestimento de uma piscina ou aquário aberto, o que muda em $A_T = 2A_b + A_L$?",
+      "back": "Retira-se a tampa superior: use apenas **$1$ base** ($A_{\\text{revest.}} = A_b + A_L$)."
+    },
+    {
+      "id": "mat-n2-t05-l03-c05",
+      "kind": "relacao",
+      "front": "Ao mergulhar um sólido de volume $V_s$ totalmente em um reservatório prismático de base $A_b$ (sem transbordar), quanto sobe o nível da água ($\\Delta h$)?",
+      "back": "$\\Delta h = \\frac{V_s}{A_b}$ (o volume da fatia d'água elevada iguala o volume submerso)."
+    },
+    {
+      "id": "mat-n2-t05-l03-c06",
+      "kind": "relacao",
+      "front": "Ao empilhar caixas menores dentro de um contêiner retangular, por que dividir o volume total pelo volume da caixa pode enganar?",
+      "back": "Porque pode haver sobra inutilizável nas bordas: divida **dimensão por dimensão** (pegando a parte inteira de cada lado) e multiplique as $3$ quantidades!"
+    }
+  ]
+}

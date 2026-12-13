@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t08-l02",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Probabilidade condicional formal e eventos independentes vs. dependentes",
+  "subtitle": "Redução do espaço amostral P(A|B), regra do produto, retiradas sem reposição e sistemas em série vs. paralelo",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a definição de probabilidade condicional $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$ enxergando o evento dado $B$ como o **novo espaço amostral reduzido**.",
+    "Distinguir eventos **independentes** ($P(A \\cap B) = P(A) \\cdot P(B)$) de eventos **dependentes** (retiradas sem reposição: $P(A \\cap B) = P(A) \\cdot P(B \\mid A)$).",
+    "Modelar confiabilidade de sistemas redundantes (**em série** vs. **em paralelo**) e leitura de testes diagnósticos em tabelas de contingência."
+  ],
+  "prerequisites": ["mat-n2-t08-l01"],
+  "theory": {
+    "hook": "Quando um enunciado diz **'sabendo que o paciente testou positivo...'** ou **'dado que a soma dos dados foi 8...'**, o universo inteiro encolhe instantaneamente: tudo que não satisfaz essa condição desaparece do denominador! Essa redução do denominador é a essência da **probabilidade condicional**.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Probabilidade Condicional, Regra do Produto e Independência",
+        "latex": "P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}, \\qquad P(A \\cap B) = P(A) \\cdot P(B \\mid A), \\qquad \\text{Indep.: } P(A \\cap B) = P(A) \\cdot P(B)",
+        "variables": [
+          { "symbol": "P(A \\mid B)", "meaning": "Probabilidade de ocorrer A, SABENDO QUE (dado que) o evento B já ocorreu (com P(B) > 0)", "unitSI": "adimensional" },
+          { "symbol": "P(B \\mid A)", "meaning": "Probabilidade de ocorrer B na 2ª etapa após A ter ocorrido na 1ª etapa", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em sorteios **com reposição** (ou lançamentos independentes de dados/moedas), o denominador não muda ($P(B \\mid A) = P(B)$); em sorteios **sem reposição**, a 1ª retirada remove um elemento da urna, reduzindo o denominador em $1$ (eventos dependentes!).",
+        "conditions": "Cuidado na ordem de leitura: $P(A \\mid B)$ ('chance de $A$ dado $B$') é quase sempre diferente de $P(B \\mid A)$ ('chance de $B$ dado $A$')!"
+      },
+      {
+        "type": "concept",
+        "title": "Sistemas em Série vs. em Paralelo (Confiabilidade no ENEM)",
+        "intuition": "Dois componentes independentes ligados **em série** só funcionam se **ambos** funcionarem ($A$ **E** $B$); já dois componentes ligados **em paralelo** (redundância de segurança) só falham se **ambos** falharem ao mesmo tempo!",
+        "formalDefinition": "Se dois sensores independentes têm probabilidades de funcionamento $p_1$ e $p_2$ (e de falha $q_1 = 1 - p_1$ e $q_2 = 1 - p_2$): (1) **Em série**: $P(\\text{funcionar}) = p_1 \\cdot p_2$; (2) **Em paralelo** (basta pelo menos $1$ funcionar): use o complementar! $P(\\text{funcionar}) = 1 - P(\\text{ambos falharem}) = 1 - q_1 \\cdot q_2$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá uma tabela de dupla entrada (ex.: vacinados/não vacinados × doentes/sadios) e pergunta 'sabendo que é X, qual a probabilidade de ser Y?'.",
+        "rule": "**Risque todas as linhas/colunas que não sejam X**! O denominador passa a ser **apenas o subtotal de X** (nunca o total geral da tabela!), e o numerador é a célula que cruza X com Y."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t08-l02-ex01",
+      "title": "Sorteios sucessivos sem reposição (regra do produto)",
+      "statement": "Uma caixa contém 6 lâmpadas boas e 4 queimadas. Retiram-se 2 lâmpadas sucessivamente, ao acaso e **sem reposição**. Qual é a probabilidade de ambas as lâmpadas retiradas estarem boas?",
+      "extractedData": [
+        "Total inicial $= 10$ lâmpadas ($6$ boas e $4$ queimadas) · $2$ retiradas **sem reposição**"
+      ],
+      "strategy": "Multiplicar a probabilidade de tirar uma boa na 1ª tentativa pela probabilidade condicional de tirar outra boa na 2ª tentativa (com $5$ boas em $9$ restantes).",
+      "steps": [
+        {
+          "reasoning": "Calculamos $P(B_1)$ na 1ª retirada e $P(B_2 \\mid B_1)$ na 2ª retirada:",
+          "expression": "$P(B_1) = \\frac{6}{10} = \\frac{3}{5}; \\qquad P(B_2 \\mid B_1) = \\frac{5}{9}$"
+        },
+        {
+          "reasoning": "Aplicamos a regra do produto para eventos dependentes:",
+          "expression": "$P(B_1 \\cap B_2) = \\frac{3}{5} \\cdot \\frac{5}{9} = \\frac{3}{9} = \\frac{1}{3}$"
+        }
+      ],
+      "sanityCheck": "Se fosse com reposição seria $(3/5)^2 = 9/25 = 0{,}36$; sem reposição cai ligeiramente para $1/3 \\approx 0{,}333$, como esperado! Exato.",
+      "conclusion": "A probabilidade de ambas as lâmpadas retiradas estarem boas é 1/3."
+    },
+    {
+      "id": "mat-n2-t08-l02-ex02",
+      "title": "Confiabilidade de um sistema de backup em paralelo",
+      "statement": "Um hospital possui dois geradores elétricos independentes ligados em paralelo (basta que pelo menos um funcione para manter a UTI energizada durante um apagão). A probabilidade de falha do gerador principal é 10% (0,1) e a do gerador reserva é 20% (0,2). Qual é a probabilidade de a UTI permanecer energizada durante um apagão?",
+      "extractedData": [
+        "Eventos independentes em paralelo: $P(\\text{falha}_1) = 0{,}1$ e $P(\\text{falha}_2) = 0{,}2$"
+      ],
+      "strategy": "Usar o complementar: a UTI só fica sem energia se os dois geradores falharem simultaneamente.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a probabilidade de **ambos falharem** (eventos independentes):",
+          "expression": "$P(F_1 \\cap F_2) = 0{,}1 \\cdot 0{,}2 = 0{,}02 = 2\\%$"
+        },
+        {
+          "reasoning": "Subtraímos de $100\\%$ para obter a chance de pelo menos um funcionar:",
+          "expression": "$P(\\text{energizada}) = 1 - 0{,}02 = 0{,}98 = 98\\%$"
+        }
+      ],
+      "sanityCheck": "Ligando em paralelo, a confiabilidade sobe de $90\\%$ para $98\\%$ — muito maior que qualquer gerador sozinho! Perfeito.",
+      "conclusion": "A probabilidade de a UTI permanecer energizada é 98%."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t08-l02-tr01",
+      "title": "Esquecer de reduzir o denominador em sorteios sem reposição",
+      "mistake": "Para tirar $2$ ases seguidos de um baralho de $52$ cartas sem reposição, calcular $\\frac{4}{52} \\cdot \\frac{4}{52}$ em vez de $\\frac{4}{52} \\cdot \\frac{3}{51}$.",
+      "fix": "Sublinhe sempre se o enunciado diz **'com reposição'** (fração igual) ou **'sem reposição / simultaneamente'** (reduza $1$ do total — e do numerador, se for o mesmo tipo!)."
+    },
+    {
+      "id": "mat-n2-t08-l02-tr02",
+      "title": "Usar o total geral da tabela no denominador de uma probabilidade condicional",
+      "mistake": "Diante de 'escolhido um candidato **entre os aprovados**, qual a chance de ser mulher?', dividir pelo total geral de inscritos em vez de dividir apenas pelo total de aprovados.",
+      "fix": "As expressões **'sabendo que'**, **'dado que'**, **'dentre os...'** ou **'se o sorteado é...'** fixam imediatamente o **novo denominador**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t08-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Dois eventos $A$ e $B$ são **independentes**, com $P(A) = 0{,}6$ e $P(B) = 0{,}5$. A probabilidade de ocorrerem $A$ **e** $B$ simultaneamente é:",
+      "options": {
+        "A": "$1{,}10$",
+        "B": "$0{,}80$",
+        "C": "$0{,}10$",
+        "D": "$0{,}55$",
+        "E": "$0{,}30$"
+      },
+      "answer": "E",
+      "resolution": "Para eventos independentes: $P(A \\cap B) = P(A) \\cdot P(B) = 0{,}6 \\cdot 0{,}5 = 0{,}30$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t08-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Sabe-se que $P(B) = 0{,}40$ e $P(A \\cap B) = 0{,}12$. O valor da probabilidade condicional $P(A \\mid B)$ é:",
+      "options": {
+        "A": "$0{,}048$",
+        "B": "$0{,}28$",
+        "C": "$0{,}52$",
+        "D": "$0{,}30$",
+        "E": "$0{,}48$"
+      },
+      "answer": "D",
+      "resolution": "Pela definição de condicional: $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}12}{0{,}40} = 0{,}30$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t08-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um dado honesto de $6$ faces é lançado. **Sabendo que o número obtido foi ímpar**, qual é a probabilidade de ele ser um número primo?",
+      "options": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$\\frac{1}{6}$",
+        "D": "$\\frac{5}{6}$",
+        "E": "$\\frac{2}{3}$"
+      },
+      "answer": "E",
+      "resolution": "O espaço amostral reduz-se aos ímpares $\\{1, 3, 5\\}$ ($3$ elementos). Dentre eles, os primos são $\\{3, 5\\}$ ($2$ elementos, pois $1$ não é primo). Logo $P = \\frac{2}{3}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t08-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Uma urna contém $5$ bolas vermelhas e $3$ brancas. Retirando-se $2$ bolas sucessivamente **sem reposição**, qual é a probabilidade de a 1ª ser vermelha e a 2ª ser branca?",
+      "options": {
+        "A": "$\\frac{15}{56}$",
+        "B": "$\\frac{15}{64}$",
+        "C": "$\\frac{15}{28}$",
+        "D": "$\\frac{3}{8}$",
+        "E": "$\\frac{5}{14}$"
+      },
+      "answer": "A",
+      "resolution": "Na 1ª retirada (vermelha): $\\frac{5}{8}$. Na 2ª retirada (branca, com $7$ bolas restantes): $\\frac{3}{7}$. Produto: $\\frac{5}{8} \\cdot \\frac{3}{7} = \\frac{15}{56}$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t08-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um circuito eletrônico possui dois fusíveis independentes ligados **em série**, de modo que o circuito só opera corretamente se ambos os fusíveis estiverem íntegros. A probabilidade de integridade do fusível $1$ é $90\\%$ e a do fusível $2$ é $80\\%$.",
+      "command": "Qual é a probabilidade de esse circuito operar corretamente?",
+      "options": {
+        "A": "$85\\%$",
+        "B": "$72\\%$",
+        "C": "$98\\%$",
+        "D": "$70\\%$",
+        "E": "$18\\%$"
+      },
+      "answer": "B",
+      "resolution": "Em sistema ligado em série (ambos precisam funcionar), multiplicamos as probabilidades independentes: $0{,}90 \\cdot 0{,}80 = 0{,}72 = 72\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t08-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um teste rápido foi aplicado em $100$ voluntários: $20$ eram portadores do vírus (dos quais $18$ testaram positivo e $2$ negativo) e $80$ eram saudáveis (dos quais $6$ testaram positivo — falsos positivos — e $74$ negativo).",
+      "command": "**Sabendo que um voluntário escolhido ao acaso obteve resultado positivo**, qual é a probabilidade de ele ser realmente portador do vírus?",
+      "options": {
+        "A": "$90\\%$",
+        "B": "$18\\%$",
+        "C": "$75\\%$",
+        "D": "$24\\%$",
+        "E": "$80\\%$"
+      },
+      "answer": "C",
+      "resolution": "O novo denominador é o total de resultados positivos: $18 + 6 = 24$. Dentre esses $24$, os realmente portadores são $18$. Logo $P = \\frac{18}{24} = \\frac{3}{4} = 75\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t08-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Um arqueiro acerta o alvo com probabilidade $0{,}7$ em cada disparo, de forma independente entre disparos. Ele efetua exatamente $2$ disparos consecutivos.",
+      "command": "Qual é a probabilidade de o arqueiro acertar o alvo **pelo menos uma vez** nesses $2$ disparos?",
+      "options": {
+        "A": "$0{,}49$",
+        "B": "$0{,}70$",
+        "C": "$0{,}84$",
+        "D": "$0{,}91$",
+        "E": "$0{,}95$"
+      },
+      "answer": "D",
+      "resolution": "Pelo complementar, a chance de errar $1$ disparo é $1 - 0{,}7 = 0{,}3$. A chance de errar ambos os disparos é $0{,}3 \\cdot 0{,}3 = 0{,}09$. Logo $P(\\text{ao menos } 1) = 1 - 0{,}09 = 0{,}91$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t08-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Em um sorteio de brindes, há $8$ envelopes lacrados idênticos, dos quais exatamente $3$ contêm ingressos premiados e $5$ estão vazios. Dois participantes retiram, um após o outro e **sem reposição**, um envelope cada.",
+      "command": "Qual é a probabilidade de que **exatamente um** dos dois participantes retire um envelope premiado?",
+      "options": {
+        "A": "$\\frac{15}{56}$",
+        "B": "$\\frac{3}{28}$",
+        "C": "$\\frac{5}{14}$",
+        "D": "$\\frac{15}{32}$",
+        "E": "$\\frac{15}{28}$"
+      },
+      "answer": "E",
+      "resolution": "Há duas ordens disjuntas: (1º ganha e 2º perde) OU (1º perde e 2º ganha). $P = \\frac{3}{8} \\cdot \\frac{5}{7} + \\frac{5}{8} \\cdot \\frac{3}{7} = \\frac{15}{56} + \\frac{15}{56} = \\frac{30}{56} = \\frac{15}{28}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t08-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Dois dados honestos (um branco e um preto) são lançados simultaneamente. **Sabendo que a soma das faces voltadas para cima foi igual a $8$**, observa-se os dois números sorteados.",
+      "command": "Qual é a probabilidade de que os dois dados tenham apresentado **faces iguais** (ou seja, $4$ e $4$)?",
+      "options": {
+        "A": "$\\frac{1}{5}$",
+        "B": "$\\frac{1}{6}$",
+        "C": "$\\frac{1}{36}$",
+        "D": "$\\frac{2}{5}$",
+        "E": "$\\frac{1}{4}$"
+      },
+      "answer": "A",
+      "resolution": "Os pares ordenados $(b, p)$ com soma $8$ são exatamente $5$: $(2,6), (3,5), (4,4), (5,3), (6,2)$. Apenas $1$ deles tem faces iguais: $(4,4)$. Portanto $P = \\frac{1}{5}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t08-l02-c01",
+      "kind": "formula",
+      "front": "Qual é a definição formal de probabilidade condicional $P(A \\mid B)$ e da regra do produto?",
+      "back": "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$ e $P(A \\cap B) = P(A) \\cdot P(B \\mid A)$."
+    },
+    {
+      "id": "mat-n2-t08-l02-c02",
+      "kind": "definicao",
+      "front": "Qual é a condição matemática que define dois eventos **independentes**?",
+      "back": "$P(A \\cap B) = P(A) \\cdot P(B)$ (equivalente a $P(A \\mid B) = P(A)$: saber que $B$ ocorreu não altera a chance de $A$)."
+    },
+    {
+      "id": "mat-n2-t08-l02-c03",
+      "kind": "relacao",
+      "front": "Em sistemas com dois componentes independentes (chances de funcionar $p_1, p_2$ e de falhar $q_1, q_2$), qual a chance de funcionar **em série** vs. **em paralelo**?",
+      "back": "Em série: $p_1 \\cdot p_2$. Em paralelo (pelo menos $1$ funciona): $1 - q_1 \\cdot q_2$."
+    },
+    {
+      "id": "mat-n2-t08-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em retiradas **sem reposição** pedindo 'um vermelho e um branco' (sem fixar ordem), qual erro clássico ocorre?",
+      "back": "Calcular apenas uma ordem ($V$ depois $B$) e esquecer de somar a ordem inversa ($B$ depois $V$ — multiplica por $2$!)."
+    },
+    {
+      "id": "mat-n2-t08-l02-c05",
+      "kind": "relacao",
+      "front": "Em tabelas de testes diagnósticos ('sabendo que testou positivo, qual a chance de estar doente?'), qual valor vai no denominador?",
+      "back": "Apenas o **total de testes positivos** (verdadeiros positivos + falsos positivos), nunca o total geral da amostra!"
+    },
+    {
+      "id": "mat-n2-t08-l02-c06",
+      "kind": "relacao",
+      "front": "Para $n$ tentativas independentes com probabilidade de erro $q$ em cada uma, qual a probabilidade de acertar **pelo menos uma vez**?",
+      "back": "$P(\\text{ao menos } 1) = 1 - q^n$ (complementar de errar todas as $n$ vezes)."
+    }
+  ]
+}

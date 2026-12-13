@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t01-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Regra de três composta: análise causal com 3 ou mais grandezas",
+  "subtitle": "Comparação par a par com a incógnita, método processo/produto, eficiência relativa e obra parcialmente concluída",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Resolver problemas com 3 a 5 grandezas interdependentes isolando a razão da incógnita e analisando a proporcionalidade de cada fator par a par.",
+    "Aplicar o atalho estrutural $\\frac{\\text{Processo (Esforço)}}{\\text{Produto (Resultado)}} = \\text{constante}$ em problemas de produção, equipes, frotas e consumo.",
+    "Incorporar variações de eficiência relativa e reescalonar equipes após uma fração da tarefa já ter sido concluída."
+  ],
+  "prerequisites": ["mat-n1-t03-l03"],
+  "theory": {
+    "hook": "Quando $12$ técnicos trabalham $8\\text{ h/dia}$ por $9$ dias para instalar $360\\text{ m}$ de cabo e a empresa muda simultaneamente a jornada, o prazo e a metragem, multiplicar cruzado às cegas é derrota garantida. Existe um método causal limpo que resolve qualquer regra de três composta em duas linhas.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Equação da Regra de Três Composta e Invariante Processo/Produto",
+        "latex": "\\frac{x}{x_0} = \\prod_{\\text{diretas}} \\frac{d_i}{d_{i,0}} \\cdot \\prod_{\\text{inversas}} \\frac{v_{j,0}}{v_j} \\qquad \\text{ou} \\qquad \\frac{\\text{Esforço}_1}{\\text{Produto}_1} = \\frac{\\text{Esforço}_2}{\\text{Produto}_2}",
+        "variables": [
+          { "symbol": "x, x_0", "meaning": "Valor procurado e valor de referência da grandeza-alvo", "unitSI": "unidade da incógnita" },
+          { "symbol": "\\text{Esforço}", "meaning": "Produto de todos os recursos que trabalham juntos (operários × dias × h/dia × eficiência)", "unitSI": "homens-hora ou equivalente" },
+          { "symbol": "\\text{Produto}", "meaning": "Resultado efetivamente entregue ou consumido (peças, metros, hectares, toneladas, kWh)", "unitSI": "unidade do resultado" }
+        ],
+        "proportionality": "A razão da incógnita fica isolada no primeiro membro; cada grandeza **diretamente** proporcional a ela entra no segundo membro na mesma ordem, e cada grandeza **inversamente** proporcional entra **invertida**.",
+        "conditions": "Ao testar se uma grandeza $G$ é direta ou inversa em relação à incógnita $x$, mantenha mentalmente **todas as demais grandezas congeladas**."
+      },
+      {
+        "type": "mechanism",
+        "title": "Protocolo Seguro em 3 Passos (Sem Confundir Setas)",
+        "steps": [
+          "Separe mentalmente o que é **Esforço/Recurso** (máquinas, pessoas, dias, horas/dia, eficiência, capacidade) do que é **Produto/Entrega** (peças fabricadas, área arada, volume envasado, extensão asfaltada).",
+          "Se o problema envolver entrega de trabalho ou consumo proporcional ao tempo, iguale diretamente a taxa unitária: $\\frac{\\text{Recursos}_1}{\\text{Entrega}_1} = \\frac{\\text{Recursos}_2}{\\text{Entrega}_2}$.",
+          "Simplifique as frações **antes** de multiplicar os números grandes e faça um teste físico rápido de coerência (ex.: reduzir a jornada de $8\\text{ h}$ para $6\\text{ h}$ deve exigir mais dias ou mais pessoas)."
+        ],
+        "summary": "O método Esforço/Produto dispensa dezenas de setas cruzadas e reduz erros de inversão a quase zero."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A obra já teve parte executada (ex.: 6 dias cumpridos de 24 previstos) e, a partir daí, mudam o número de trabalhadores e a jornada diária.",
+        "rule": "**Descarte a parte já concluída** e monte a regra de três composta apenas para o **saldo restante** da tarefa: compare o que a equipe original faria nos dias que faltavam ($15 \\text{ op.} \\times 18 \\text{ dias} \\times 8\\text{ h}$) com o que a nova equipe fará em $x$ dias."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t01-l01-ex01",
+      "title": "Regra de três composta com 4 grandezas pelo invariante Esforço/Produto",
+      "statement": "Em uma gráfica, 4 máquinas idênticas operando 6 horas por dia imprimem 18 000 livros em 5 dias. Quantos dias serão necessários para que 6 máquinas iguais, operando 8 horas por dia, imprimam 48 000 livros?",
+      "extractedData": [
+        "Cenário 1 — Esforço: $4\\text{ máq.} \\times 6\\text{ h/dia} \\times 5\\text{ dias}$ · Produto: $18\\,000\\text{ livros}$",
+        "Cenário 2 — Esforço: $6\\text{ máq.} \\times 8\\text{ h/dia} \\times x\\text{ dias}$ · Produto: $48\\,000\\text{ livros}$"
+      ],
+      "strategy": "Igualar a razão Esforço/Produto dos dois cenários e cancelar zeros e fatores comuns antes de isolar $x$.",
+      "steps": [
+        {
+          "reasoning": "Igualamos os esforços por livro impresso nos dois cenários:",
+          "expression": "$\\frac{4 \\cdot 6 \\cdot 5}{18\\,000} = \\frac{6 \\cdot 8 \\cdot x}{48\\,000}$"
+        },
+        {
+          "reasoning": "Cancelamos $1\\,000$ nos denominadores e simplificamos $\\frac{120}{18} = \\frac{20}{3}$ e $\\frac{48x}{48} = x$:",
+          "expression": "$\\frac{120}{18} = \\frac{48x}{48} \\implies x = \\frac{20}{3} \\approx 6{,}67 \\quad (\\text{ou } 6\\text{ dias e } 16\\text{ h})$"
+        }
+      ],
+      "sanityCheck": "No Cenário 1, cada máquina-hora imprime $18\\,000 / 120 = 150\\text{ livros}$; no Cenário 2, $48\\text{ máq-h/dia} \\times 150 = 7\\,200\\text{ livros/dia}$; $48\\,000 / 7\\,200 = 20/3\\text{ dias}$. Exato!",
+      "conclusion": "Serão necessários 20/3 dias (isto é, 6 dias completos mais 2/3 de dia de trabalho)."
+    },
+    {
+      "id": "mat-n2-t01-l01-ex02",
+      "title": "Incorporação de eficiência relativa superior em frota de máquinas",
+      "statement": "Seis colheitadeiras convencionais (eficiência 100%) colhem 90 hectares em 4 dias operando 9 horas por dia. Quantos hectares serão colhidos por 5 colheitadeiras novas com eficiência 20% superior, operando 8 horas por dia durante 6 dias?",
+      "extractedData": [
+        "Cenário 1 — Esforço: $6 \\times 1{,}00 \\times 4 \\times 9 = 216$ · Produto: $90\\text{ ha}$",
+        "Cenário 2 — Esforço: $5 \\times 1{,}20 \\times 6 \\times 8 = 288$ · Produto: $x\\text{ ha}$"
+      ],
+      "strategy": "Tratar a eficiência ($1{,}00$ vs. $1{,}20$) como mais um fator multiplicativo do Esforço.",
+      "steps": [
+        {
+          "reasoning": "Montamos a igualdade Esforço/Produto incorporando o fator $1{,}20$:",
+          "expression": "$\\frac{6 \\cdot 1{,}00 \\cdot 4 \\cdot 9}{90} = \\frac{5 \\cdot 1{,}20 \\cdot 6 \\cdot 8}{x} \\implies \\frac{216}{90} = \\frac{288}{x}$"
+        },
+        {
+          "reasoning": "Simplificamos $\\frac{216}{90} = \\frac{12}{5} = 2{,}4$ e isolamos $x$:",
+          "expression": "$2{,}4 = \\frac{288}{x} \\implies x = \\frac{288}{2{,}4} = 120\\text{ ha}$"
+        }
+      ],
+      "sanityCheck": "O esforço total subiu de $216$ para $288$ (fator $4/3$), logo a área colhida também sobe pelo fator $4/3$: $90 \\times 4/3 = 120\\text{ ha}$.",
+      "conclusion": "As 5 colheitadeiras novas colherão 120 hectares."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t01-l01-tr01",
+      "title": "Inverter ou manter todas as frações em bloco sem testar cada grandeza com a incógnita",
+      "mistake": "Na regra de três composta para achar o número de dias, multiplicar todas as outras colunas como se fossem diretas (esquecendo que mais máquinas e mais horas/dia **reduzem** o número de dias).",
+      "fix": "Use o invariante $\\frac{\\text{Esforço}}{\\text{Produto}} = \\text{cte}$: tudo que ajuda a realizar a tarefa fica no numerador multiplicado, e o trabalho entregue fica no denominador."
+    },
+    {
+      "id": "mat-n2-t01-l01-tr02",
+      "title": "Recalcular a obra inteira quando o enunciado já descontou dias trabalhados",
+      "mistake": "Após $6$ dias concluídos de uma obra prevista para $24$ dias, usar $24$ em vez dos $18$ dias restantes ao reescalonar a nova equipe.",
+      "fix": "Subtraia imediatamente o tempo já executado: a nova equipe herda exclusivamente o **trabalho restante** ($24 - 6 = 18$ dias equivalentes da equipe original)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t01-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "command": "Em uma linha de montagem, $4$ máquinas idênticas produzem $360$ peças em $6$ horas de operação. Mantido o mesmo ritmo, quantas peças serão produzidas por $7$ máquinas idênticas em $8$ horas?",
+      "options": {
+        "A": "$840$",
+        "B": "$720$",
+        "C": "$630$",
+        "D": "$480$",
+        "E": "$960$"
+      },
+      "answer": "A",
+      "resolution": "Pelo invariante Esforço/Produto: $\\frac{4 \\cdot 6}{360} = \\frac{7 \\cdot 8}{x} \\implies \\frac{24}{360} = \\frac{56}{x} \\implies \\frac{1}{15} = \\frac{56}{x} \\implies x = 15 \\times 56 = 840$ peças (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t01-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "command": "Seis operários, trabalhando $8$ horas por dia, concluem a construção de um muro em $15$ dias. Em quantos dias $10$ operários de mesma produtividade, trabalhando $6$ horas por dia, construirão um muro idêntico?",
+      "options": {
+        "A": "$12$",
+        "B": "$10$",
+        "C": "$18$",
+        "D": "$16$",
+        "E": "$9$"
+      },
+      "answer": "A",
+      "resolution": "Como o muro (produto) é idêntico, o esforço total em homens-hora conserva-se: $6 \\cdot 8 \\cdot 15 = 10 \\cdot 6 \\cdot x \\implies 720 = 60x \\implies x = 12$ dias (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t01-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "command": "Cinco impressoras industriais imprimem $12\\,000$ folhetos em $4$ dias operando $6\\text{ h/dia}$. Quantas impressoras idênticas são necessárias para imprimir $27\\,000$ folhetos em $3$ dias operando $9\\text{ h/dia}$?",
+      "options": {
+        "A": "$8$",
+        "B": "$10$",
+        "C": "$12$",
+        "D": "$9$",
+        "E": "$15$"
+      },
+      "answer": "B",
+      "resolution": "Igualando Esforço/Produto: $\\frac{5 \\cdot 4 \\cdot 6}{12\\,000} = \\frac{x \\cdot 3 \\cdot 9}{27\\,000} \\implies \\frac{120}{12\\,000} = \\frac{27x}{27\\,000} \\implies \\frac{1}{100} = \\frac{x}{1\\,000} \\implies x = 10$ impressoras (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t01-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "command": "Em um criadouro, $120$ aves consomem $180\\text{ kg}$ de ração durante $15$ dias. Mantido o mesmo consumo diário por ave, quantos dias durarão $210\\text{ kg}$ da mesma ração para alimentar $100$ aves?",
+      "options": {
+        "A": "$14$",
+        "B": "$18$",
+        "C": "$21$",
+        "D": "$24$",
+        "E": "$16$"
+      },
+      "answer": "C",
+      "resolution": "O consumo por ave-dia é constante: $\\frac{180}{120 \\cdot 15} = \\frac{210}{100 \\cdot x} \\implies \\frac{180}{1\\,800} = \\frac{210}{100x} \\implies \\frac{1}{10} = \\frac{21}{10x} \\implies x = 21$ dias (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t01-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Uma empresa de telecomunicações mobilizou $12$ técnicos em jornadas de $8\\text{ h/dia}$ durante $9$ dias para lançar $360\\text{ m}$ de cabo de fibra óptica subterrânea. Na fase seguinte, precisará lançar um novo trecho de $600\\text{ m}$ em até $10$ dias, porém com a jornada reduzida para $6\\text{ h/dia}$ devido às restrições de tráfego local.",
+      "command": "Mantendo a mesma produtividade individual por hora trabalhada, quantos técnicos deverão ser alocados nessa segunda fase?",
+      "options": {
+        "A": "$16$",
+        "B": "$18$",
+        "C": "$20$",
+        "D": "$24$",
+        "E": "$30$"
+      },
+      "answer": "D",
+      "resolution": "Pelo invariante Esforço/Produto: $\\frac{12 \\cdot 9 \\cdot 8}{360} = \\frac{x \\cdot 10 \\cdot 6}{600} \\implies \\frac{864}{360} = \\frac{60x}{600} \\implies 2{,}4 = \\frac{x}{10} \\implies x = 24$ técnicos (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t01-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H16",
+      "context": "Em uma fazenda de grãos, $8$ tratores padrão (eficiência $100\\%$) operando $6\\text{ h/dia}$ preparam $40\\text{ hectares}$ de solo em $5$ dias. Para a próxima safra, a propriedade alugará $6$ tratores mais modernos, cuja eficiência operacional é $25\\%$ superior à dos modelos padrão, colocando-os em operação por $8\\text{ h/dia}$ para preparar $60\\text{ hectares}$ de solo semelhante.",
+      "command": "Em quantos dias os $6$ tratores modernos concluirão o preparo dos $60\\text{ hectares}$?",
+      "options": {
+        "A": "$4$",
+        "B": "$5$",
+        "C": "$7{,}5$",
+        "D": "$8$",
+        "E": "$6$"
+      },
+      "answer": "E",
+      "resolution": "Incluindo a eficiência ($1{,}00$ vs. $1{,}25$) no esforço: $\\frac{8 \\cdot 1{,}00 \\cdot 5 \\cdot 6}{40} = \\frac{6 \\cdot 1{,}25 \\cdot x \\cdot 8}{60} \\implies \\frac{240}{40} = \\frac{60x}{60} \\implies x = 6$ dias (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t01-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C4-H16",
+      "context": "No escoamento de minério de uma jazida, $5$ caminhões com capacidade de $12\\text{ toneladas}$ cada um, realizando $4$ viagens completas por dia, transportam exatamente $720\\text{ toneladas}$ em $3$ dias. Para atender a um pedido maior de $1\\,080\\text{ toneladas}$, a transportadora escalará $6$ caminhões com capacidade de $15\\text{ toneladas}$ cada um, limitados a $3$ viagens completas por dia.",
+      "command": "Quantos dias serão necessários para completar o transporte das $1\\,080\\text{ toneladas}$?",
+      "options": {
+        "A": "$4$",
+        "B": "$3$",
+        "C": "$5$",
+        "D": "$6$",
+        "E": "$4{,}5$"
+      },
+      "answer": "A",
+      "resolution": "A carga transportada por dia no novo esquema é $6 \\times 15 \\times 3 = 270\\text{ t/dia}$. Para escoar $1\\,080\\text{ t}$ (mesma taxa unitária confirmada pelo 1º cenário: $5 \\times 12 \\times 4 \\times 3 = 720\\text{ t}$), o tempo necessário é $x = \\frac{1\\,080}{270} = 4$ dias (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t01-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C4-H17",
+      "context": "Uma construtora designou $15$ operários em jornada de $8\\text{ h/dia}$ para concluir a restauração de um viaduto em $24$ dias. Após exatamente $6$ dias completos de trabalho nesse ritmo regular, $3$ operários foram remanejados para outra frente (permanecendo $12$ operários) e a jornada diária foi reduzida para $6\\text{ h/dia}$.",
+      "command": "Mantido o mesmo rendimento por homem-hora, em quantos dias os $12$ operários concluirão o **restante** da restauração?",
+      "options": {
+        "A": "$24$",
+        "B": "$30$",
+        "C": "$36$",
+        "D": "$40$",
+        "E": "$27$"
+      },
+      "answer": "B",
+      "resolution": "Após $6$ dias, faltavam $24 - 6 = 18$ dias no ritmo inicial, ou seja, um saldo de trabalho de $15 \\times 18 \\times 8 = 2\\,160$ homens-hora. Com $12$ operários trabalhando $6\\text{ h/dia}$ ($72$ homens-hora por dia), o prazo restante será $x = \\frac{2\\,160}{72} = 30$ dias (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t01-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C4-H17",
+      "context": "Em um centro de processamento de dados, $16$ servidores idênticos operando a $75\\%$ de sua carga máxima durante $10\\text{ h/dia}$ consomem $480\\text{ kWh}$ de energia elétrica ao longo de $5$ dias. Para uma rodada intensiva de simulações com duração de $6$ dias, servidores desse mesmo modelo operarão a $100\\%$ de carga durante $12\\text{ h/dia}$, sob um teto de consumo de $1\\,152\\text{ kWh}$.",
+      "command": "Qual é o número máximo de servidores que podem operar simultaneamente nessa rodada respeitando o teto de $1\\,152\\text{ kWh}$?",
+      "options": {
+        "A": "$16$",
+        "B": "$18$",
+        "C": "$20$",
+        "D": "$24$",
+        "E": "$25$"
+      },
+      "answer": "C",
+      "resolution": "O consumo é proporcional ao produto (servidores $\\times$ carga $\\times$ h/dia $\\times$ dias): $\\frac{480}{16 \\cdot 0{,}75 \\cdot 10 \\cdot 5} = \\frac{1\\,152}{x \\cdot 1{,}00 \\cdot 12 \\cdot 6} \\implies \\frac{480}{600} = \\frac{1\\,152}{72x} \\implies 0{,}8 = \\frac{16}{x} \\implies x = 20$ servidores (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t01-l01-c01",
+      "kind": "formula",
+      "front": "Qual invariante resolve rapidamente regras de três compostas de trabalho, produção ou consumo sem desenhar setas?",
+      "back": "$\\frac{\\text{Esforço}_1}{\\text{Produto}_1} = \\frac{\\text{Esforço}_2}{\\text{Produto}_2}$, onde Esforço $= \\text{equipe} \\times \\text{dias} \\times \\text{h/dia} \\times \\text{eficiência}$."
+    },
+    {
+      "id": "mat-n2-t01-l01-c02",
+      "kind": "definicao",
+      "front": "Na regra de três composta pelo método das razões, como testar se cada grandeza é direta ou inversa em relação à incógnita?",
+      "back": "Compare **cada grandeza individualmente com a incógnita**, mantendo todas as outras grandezas congeladas."
+    },
+    {
+      "id": "mat-n2-t01-l01-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quando uma equipe trabalha $d_1$ dias de um prazo $D$ e depois muda de tamanho, qual prazo entra na conta do restante?",
+      "back": "Apenas o **saldo restante** $(D - d_1)$ que a equipe original levaria para concluir a fração inacabada da tarefa."
+    },
+    {
+      "id": "mat-n2-t01-l01-c04",
+      "kind": "relacao",
+      "front": "Como incluir uma máquina com eficiência $25\\%$ superior na regra de três composta pelo método Esforço/Produto?",
+      "back": "Multiplique o esforço do novo cenário pelo fator **$1{,}25$** (enquanto a máquina padrão entra com fator $1{,}00$)."
+    },
+    {
+      "id": "mat-n2-t01-l01-c05",
+      "kind": "relacao",
+      "front": "Se o número de operários dobra ($2\\times$) e a jornada diária cai pela metade ($0{,}5\\times$), o que ocorre com o prazo para a mesma obra?",
+      "back": "O prazo **não muda** ($2 \\times 0{,}5 = 1$), pois o total de homens-hora entregues por dia permanece constante."
+    },
+    {
+      "id": "mat-n2-t01-l01-c06",
+      "kind": "pegadinha",
+      "front": "No método Esforço/Produto, o consumo total de energia ($\\text{kWh}$) ou de ração ($\\text{kg}$) entra no numerador ou no denominador?",
+      "back": "No **denominador** (como 'Produto/Consumo'), pois cresce proporcionalmente ao esforço acumulado (máquinas $\\times$ tempo)."
+    }
+  ]
+}

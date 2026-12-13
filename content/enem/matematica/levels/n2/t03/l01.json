@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t03-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Função exponencial: gráfico, assíntota e equações exponenciais por mesma base",
+  "subtitle": "Crescimento vs. decaimento, assíntota horizontal, redução à mesma base, substituição u = aˣ e inequações",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Interpretar o gráfico de $f(x) = k \\cdot a^x$ (crescente para $a > 1$, decrescente para $0 < a < 1$, corte em $(0, k)$ e assíntota horizontal).",
+    "Resolver equações exponenciais reduzindo ambos os membros à mesma base, colocando potências em evidência ou usando substituição $u = a^x$.",
+    "Resolver inequações exponenciais aplicando corretamente a inversão do sentido quando a base está entre $0$ e $1$."
+  ],
+  "prerequisites": ["mat-n1-t02-l01", "mat-n2-t01-l02"],
+  "theory": {
+    "hook": "Sempre que a incógnita sobe para o **expoente** ($2^x = 32$ ou $3^{x+1} + 3^x = 108$), entramos no território das funções exponenciais — a matemática por trás de juros compostos, epidemias, radioatividade e descarga de capacitores.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Função Exponencial e Regra da Mesma Base",
+        "latex": "f(x) = k \\cdot a^x \\;(a > 0,\\; a \\neq 1), \\qquad a^{u} = a^{v} \\iff u = v",
+        "variables": [
+          { "symbol": "a", "meaning": "Base da potência (fator multiplicativo por unidade de x): a > 1 cresce; 0 < a < 1 decresce", "unitSI": "adimensional" },
+          { "symbol": "k", "meaning": "Valor inicial f(0) = k · a⁰ = k (corte da curva no eixo vertical y)", "unitSI": "unidade de y" },
+          { "symbol": "a^x > 0", "meaning": "Propriedade inviolável: toda potência de base positiva é estritamente positiva para qualquer x real", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em uma função exponencial, acréscimos **iguais** em $x$ multiplicam $y$ sempre pelo **mesmo fator** $a$: $f(x + 1) = a \\cdot f(x)$ (enquanto na função afim somam uma constante).",
+        "conditions": "Nas **inequações** $a^u > a^v$: se $a > 1$, mantém-se o sinal ($u > v$); se $0 < a < 1$, **inverte-se o sinal** ($u < v$)."
+      },
+      {
+        "type": "concept",
+        "title": "Assíntota Horizontal e Positividade Estrita",
+        "intuition": "Por menor que seja $(0{,}5)^x$ quando $x$ cresce muito, o resultado nunca chega a zero nem fica negativo — a curva aproxima-se indefinidamente do eixo $x$ (ou de $y = c$ em $c + k \\cdot a^x$) sem jamais cruzá-lo.",
+        "formalDefinition": "As três técnicas clássicas para equações exponenciais sem logaritmo são: (1) **Redução à mesma base** (fatorando em bases $2, 3, 5, 7$); (2) **Fator comum em evidência** em somas de potências ($3^{x+1} + 3^x = 3^x(3 + 1) = 4 \\cdot 3^x$); e (3) **Substituição quadrática** $u = a^x$ (descartando obrigatoriamente qualquer raiz $u \\le 0$, pois $a^x > 0$ sempre!).",
+        "figure": {
+          "src": "figures/n2-t03-curva-exponencial.svg",
+          "alt": "Gráfico de funções exponenciais crescente (a > 1) e decrescente (0 < a < 1) cruzando o eixo y em (0, 1) com assíntota horizontal no eixo x (y = 0)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Resolver uma equação com soma ou subtração de potências de mesma base, como 2ˣ⁺² + 2ˣ = 40 ou 4ˣ − 5·2ˣ + 4 = 0.",
+        "rule": "Se todos os expoentes têm o mesmo múltiplo de $x$ ($x+2$ e $x$), **coloque $2^x$ em evidência** ($2^x(4 + 1) = 40$). Se um expoente é o dobro do outro ($4^x = (2^x)^2$ e $2^x$), faça a **substituição $u = 2^x$** e descarte qualquer raiz $u \\le 0$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t03-l01-ex01",
+      "title": "Equação exponencial por substituição u = aˣ com descarte de raiz negativa",
+      "statement": "Determine todas as soluções reais da equação 4ˣ − 3 · 2ˣ − 4 = 0.",
+      "extractedData": [
+        "Equação: $4^x - 3 \\cdot 2^x - 4 = 0$, notando que $4^x = (2^2)^x = (2^x)^2$"
+      ],
+      "strategy": "Substituir $u = 2^x$ (com $u > 0$), resolver a equação do 2º grau em $u$ e desfazer a substituição apenas para $u > 0$.",
+      "steps": [
+        {
+          "reasoning": "Fazendo $u = 2^x$ ($u > 0$), obtemos uma quadrática simples:",
+          "expression": "$u^2 - 3u - 4 = 0 \\implies (u - 4)(u + 1) = 0 \\implies u_1 = 4 \\quad \\text{ou} \\quad u_2 = -1$"
+        },
+        {
+          "reasoning": "Descartamos $u_2 = -1$ (pois $2^x > 0$ para todo $x$ real) e resolvemos $2^x = 4$:",
+          "expression": "$2^x = 4 = 2^2 \\implies x = 2$"
+        }
+      ],
+      "sanityCheck": "Substituindo $x = 2$: $4^2 - 3 \\cdot 2^2 - 4 = 16 - 12 - 4 = 0$. Exato!",
+      "conclusion": "A única solução real é x = 2."
+    },
+    {
+      "id": "mat-n2-t03-l01-ex02",
+      "title": "Determinação da lei f(x) = k · aˣ a partir de dois pontos",
+      "statement": "O gráfico de uma função exponencial f(x) = k · aˣ (com a > 0) passa pelos pontos (0, 12) e (3, 96). Determine a lei de f(x) e calcule f(4).",
+      "extractedData": [
+        "$f(0) = 12$ e $f(3) = 96$"
+      ],
+      "strategy": "Ler $k = f(0) = 12$ imediatamente, substituir $(3, 96)$ para achar $a^3$ e calcular $f(4)$.",
+      "steps": [
+        {
+          "reasoning": "Como $f(0) = k \\cdot a^0 = k$, temos $k = 12$. Substituindo $x = 3$:",
+          "expression": "$12 \\cdot a^3 = 96 \\implies a^3 = \\frac{96}{12} = 8 \\implies a = 2$"
+        },
+        {
+          "reasoning": "Escrevemos a lei completa e calculamos $f(4)$:",
+          "expression": "$f(x) = 12 \\cdot 2^x \\implies f(4) = 12 \\cdot 2^4 = 12 \\times 16 = 192$"
+        }
+      ],
+      "sanityCheck": "De $f(3) = 96$ para $f(4)$ multiplicamos pela base $a = 2$: $96 \\times 2 = 192$.",
+      "conclusion": "A lei é f(x) = 12 · 2ˣ e f(4) = 192."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t03-l01-tr01",
+      "title": "Não inverter o sentido da inequação exponencial quando 0 < a < 1",
+      "mistake": "De $(0{,}5)^{2x - 1} \\ge (0{,}5)^3$, cortar as bases escrevendo $2x - 1 \\ge 3$ em vez de inverter para $2x - 1 \\le 3$.",
+      "fix": "Base menor que $1$ ($1/2, 0{,}5, 0{,}8$) define função **decrescente**: ao cancelar as bases, **inverta imediatamente** a desigualdade."
+    },
+    {
+      "id": "mat-n2-t03-l01-tr02",
+      "title": "Somar bases em 3ˣ⁺¹ + 3ˣ como se fosse 6²ˣ⁺¹",
+      "mistake": "Tentar juntar uma soma de potências somando bases ou expoentes sem colocar o fator comum $3^x$ em evidência.",
+      "fix": "Em soma de potências de mesma base, **fatore**: $3^{x+1} + 3^x = 3^x \\cdot 3^1 + 3^x \\cdot 1 = 4 \\cdot 3^x$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t03-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A solução real da equação exponencial $2^{3x - 1} = 32$ é:",
+      "options": {
+        "A": "$x = 2$",
+        "B": "$x = 3$",
+        "C": "$x = 5$",
+        "D": "$x = \\frac{4}{3}$",
+        "E": "$x = 6$"
+      },
+      "answer": "A",
+      "resolution": "Reescrevendo $32 = 2^5$, igualamos os expoentes da mesma base: $2^{3x - 1} = 2^5 \\implies 3x - 1 = 5 \\implies 3x = 6 \\implies x = 2$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t03-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Resolvendo em $\\mathbb{R}$ a equação exponencial $\\left(\\frac{1}{3}\\right)^{x - 2} = 81$, encontra-se:",
+      "options": {
+        "A": "$x = 6$",
+        "B": "$x = 2$",
+        "C": "$x = -2$",
+        "D": "$x = -6$",
+        "E": "$x = 4$"
+      },
+      "answer": "C",
+      "resolution": "Convertendo ambos os membros para a base $3$: $(3^{-1})^{x - 2} = 3^4 \\implies 3^{-x + 2} = 3^4 \\implies -x + 2 = 4 \\implies x = -2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t03-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O conjunto solução real da equação $2^{2x} - 6 \\cdot 2^x - 16 = 0$ contém exclusivamente o valor:",
+      "options": {
+        "A": "$x = 3$",
+        "B": "$x = 8$",
+        "C": "$x = 3 \\text{ e } x = -1$",
+        "D": "$x = 2$",
+        "E": "$x = 4$"
+      },
+      "answer": "A",
+      "resolution": "Fazendo $u = 2^x$ ($u > 0$): $u^2 - 6u - 16 = 0 \\implies (u - 8)(u + 2) = 0$. Descartamos $u = -2 < 0$ e resolvemos $2^x = 8 = 2^3 \\implies x = 3$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t03-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Sabendo que uma função exponencial $f(x) = k \\cdot a^x$ ($a > 0$) satisfaz $f(0) = 5$ e $f(2) = 45$, o valor de $f(3)$ é:",
+      "options": {
+        "A": "$85$",
+        "B": "$135$",
+        "C": "$90$",
+        "D": "$225$",
+        "E": "$405$"
+      },
+      "answer": "B",
+      "resolution": "De $f(0) = 5$, temos $k = 5$. De $f(2) = 5 \\cdot a^2 = 45$, obtemos $a^2 = 9 \\implies a = 3$ (pois $a > 0$). Logo, $f(3) = 5 \\cdot 3^3 = 5 \\times 27 = 135$ (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t03-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "A temperatura $T(t)$ (em graus Celsius) de um componente eletrônico após ser desligado é modelada para $t \\ge 0$ pela função exponencial deslocada $T(t) = 20 + 80 \\cdot (0{,}5)^t$.",
+      "command": "Analisando o comportamento dessa curva para $t = 0$ e quando $t$ cresce indefinidamente ($t \\to +\\infty$), conclui-se corretamente que a temperatura:",
+      "options": {
+        "A": "inicia em $80\\,^\\circ\\text{C}$ e cai linearmente até atingir $0\\,^\\circ\\text{C}$.",
+        "B": "inicia em $100\\,^\\circ\\text{C}$ e cai até atingir exatamente $0\\,^\\circ\\text{C}$ em tempo finito.",
+        "C": "inicia em $100\\,^\\circ\\text{C}$ e decresce aproximando-se assintoticamente de $20\\,^\\circ\\text{C}$ sem nunca ficar abaixo desse valor.",
+        "D": "inicia em $20\\,^\\circ\\text{C}$ e cresce indefinidamente acima de $100\\,^\\circ\\text{C}$.",
+        "E": "permanece constante em $80\\,^\\circ\\text{C}$ por causa da base $0{,}5$."
+      },
+      "answer": "C",
+      "resolution": "Em $t = 0$, $T(0) = 20 + 80(1) = 100\\,^\\circ\\text{C}$. Como $0 < 0{,}5 < 1$, $(0{,}5)^t$ é estritamente positiva e tende a zero quando $t \\to +\\infty$, fazendo $T(t)$ decrescer em direção à assíntota horizontal $y = 20\\,^\\circ\\text{C}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t03-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um algoritmo de propagação de pacotes em rede, o número total de nós acionados em dois estágios consecutivos ($x$ e $x + 1$) satisfaz a equação $3^{x + 1} + 3^x = 108$.",
+      "command": "O valor inteiro do estágio $x$ que satisfaz essa condição é:",
+      "options": {
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$5$",
+        "D": "$3$",
+        "E": "$6$"
+      },
+      "answer": "D",
+      "resolution": "Colocando $3^x$ em evidência: $3^x(3^1 + 1) = 108 \\implies 4 \\cdot 3^x = 108 \\implies 3^x = 27 = 3^3 \\implies x = 3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t03-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A atenuação relativa da intensidade de um sinal em uma fibra óptica de comprimento $x$ deve atender ao critério de qualidade expresso pela inequação exponencial $(0{,}5)^{2x - 1} \\ge \\frac{1}{8}$.",
+      "command": "O conjunto de valores reais de $x$ que satisfazem esse critério de qualidade é:",
+      "options": {
+        "A": "$x \\ge 2$",
+        "B": "$x \\ge 1$",
+        "C": "$x \\le 1$",
+        "D": "$x \\le 4$",
+        "E": "$x \\le 2$"
+      },
+      "answer": "E",
+      "resolution": "Reescrevendo $\\frac{1}{8} = (0{,}5)^3$: $(0{,}5)^{2x - 1} \\ge (0{,}5)^3$. Como a base $0{,}5$ está entre $0$ e $1$, **invertemos** a desigualdade ao comparar os expoentes: $2x - 1 \\le 3 \\implies 2x \\le 4 \\implies x \\le 2$ (alternativa E; o distrator A esquece de inverter)."
+    },
+    {
+      "id": "mat-n2-t03-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um servidor de alto desempenho adquirido por R\\$ 16 000,00 desvaloriza-se exponencialmente perdendo $25\\%$ de seu valor de mercado a cada ano de uso, segundo $V(t) = 16\\,000 \\cdot (0{,}75)^t$.",
+      "command": "Qual será o valor de mercado desse servidor exatamente ao completar $2$ anos de uso?",
+      "options": {
+        "A": "R\\$ 9 000,00",
+        "B": "R\\$ 8 000,00",
+        "C": "R\\$ 12 000,00",
+        "D": "R\\$ 10 000,00",
+        "E": "R\\$ 9 500,00"
+      },
+      "answer": "A",
+      "resolution": "Escrevendo $0{,}75 = \\frac{3}{4}$: $V(2) = 16\\,000 \\cdot \\left(\\frac{3}{4}\\right)^2 = 16\\,000 \\cdot \\frac{9}{16} = 1\\,000 \\times 9 = \\text{R\\$ } 9\\,000{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t03-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um ensaio microbiológico simultâneo, o número de células em duas placas de Petri cresce em função do tempo $t$ (em horas) segundo as leis $A(t) = 16 \\cdot 2^t$ e $B(t) = 2 \\cdot 4^t$.",
+      "command": "Após quantas horas do início do ensaio as duas placas apresentarão exatamente a mesma quantidade de células?",
+      "options": {
+        "A": "$2\\text{ h}$",
+        "B": "$3\\text{ h}$",
+        "C": "$4\\text{ h}$",
+        "D": "$5\\text{ h}$",
+        "E": "$6\\text{ h}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo tudo para a base $2$: $A(t) = 2^4 \\cdot 2^t = 2^{t + 4}$ e $B(t) = 2^1 \\cdot (2^2)^t = 2^{2t + 1}$. Igualando os expoentes: $t + 4 = 2t + 1 \\implies t = 3\\text{ h}$ (ambas atingem $128$ células, alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t03-l01-c01",
+      "kind": "definicao",
+      "front": "Na função exponencial $f(x) = k \\cdot a^x$ ($k > 0$), quando ela é crescente, quando é decrescente e onde corta o eixo $y$?",
+      "back": "$a > 1$: **crescente** · $0 < a < 1$: **decrescente** · Corta o eixo $y$ em $(0, k)$, com assíntota horizontal $y = 0$."
+    },
+    {
+      "id": "mat-n2-t03-l01-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao cancelar bases iguais em uma inequação exponencial $a^u \\ge a^v$, quando se deve **inverter** o sinal?",
+      "back": "Sempre que a base estiver entre $0$ e $1$ ($0 < a < 1$), pois a função exponencial é decrescente."
+    },
+    {
+      "id": "mat-n2-t03-l01-c03",
+      "kind": "pegadinha",
+      "front": "Ao resolver $2^{2x} - 6 \\cdot 2^x - 16 = 0$ fazendo $u = 2^x$ e achando $u = 8$ e $u = -2$, o que fazer com $u = -2$?",
+      "back": "**Descartar** $u = -2$, pois $a^x > 0$ para todo número real $x$ (potência de base positiva nunca é negativa ou zero)."
+    },
+    {
+      "id": "mat-n2-t03-l01-c04",
+      "kind": "relacao",
+      "front": "Como simplificar uma soma de potências de mesma base como $3^{x+1} + 3^x = 108$?",
+      "back": "Coloque a menor potência em evidência: $3^x(3 + 1) = 4 \\cdot 3^x = 108 \\implies 3^x = 27 \\implies x = 3$."
+    },
+    {
+      "id": "mat-n2-t03-l01-c05",
+      "kind": "relacao",
+      "front": "Qual é a assíntota horizontal (valor-limite para $t \\to +\\infty$) da curva $T(t) = c + k \\cdot a^t$ quando $0 < a < 1$?",
+      "back": "Como $a^t \\to 0$, a curva aproxima-se indefinidamente de **$y = c$** (sem nunca atingi-lo)."
+    },
+    {
+      "id": "mat-n2-t03-l01-c06",
+      "kind": "relacao",
+      "front": "Qual é a diferença fundamental de crescimento entre uma função afim e uma função exponencial para passos iguais em $x$?",
+      "back": "Na **afim**, cada passo $+1$ em $x$ **soma** uma constante $a$; na **exponencial**, cada passo $+1$ **multiplica** por uma constante $a$."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t05-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Cilindros retos: planificação, áreas, volume e tubos ocos",
+  "subtitle": "Rótulo retangular (2πRh), área total, volume (πR²h), cilindro equilátero, tubos ocos e sensibilidade ao raio",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular área lateral ($A_L = 2\\pi R h$), área total ($A_T = 2\\pi R(R + h)$) e volume ($V = \\pi R^2 h$) de cilindros retos e cilindros equiláteros ($h = 2R$).",
+    "Determinar o volume de material em tubos e canos ocos pela diferença de cilindros concêntricos: $V = \\pi(R^2 - r^2)h$.",
+    "Avaliar a sensibilidade quadrática do volume ao raio ($R^2$) versus linear à altura ($h$) em problemas de comparação de embalagens do ENEM."
+  ],
+  "prerequisites": ["mat-n2-t05-l03", "mat-n1-t07-l04"],
+  "theory": {
+    "hook": "O cilindro reto é o sólido mais cobrado em toda a história do ENEM: latas de refrigerante, rótulos de papel, silos agrícolas, poços, canos e copos! Se você abrir o rótulo de uma lata, ele vira um **retângulo perfeito** cuja base é a circunferência da tampa ($2\\pi R$) — e essa única imagem desbloqueia todas as fórmulas do cilindro.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Áreas, Volume e Tubo Oco no Cilindro Reto",
+        "latex": "A_L = 2\\pi R h, \\qquad A_T = 2\\pi R(R + h), \\qquad V = \\pi R^2 h, \\qquad V_{\\text{oco}} = \\pi(R^2 - r^2)h",
+        "variables": [
+          { "symbol": "R, r", "meaning": "Raio da base do cilindro (e raio interno r no caso de tubos/canos ocos)", "unitSI": "m" },
+          { "symbol": "h", "meaning": "Altura do cilindro (no cilindro equilátero, a secção meridiana é um quadrado: h = 2R)", "unitSI": "m" },
+          { "symbol": "A_L, A_T", "meaning": "Área da superfície lateral (rótulo) e área total (rótulo + 2 tampas circulares)", "unitSI": "m²" },
+          { "symbol": "V", "meaning": "Volume interno (ou volume da parede sólida em tubos ocos)", "unitSI": "m³" }
+        ],
+        "proportionality": "O volume é proporcional a **$R^2$** e a **$h^1$**: dobrar a altura dobra o volume ($\\times 2$), mas **dobrar o raio quadruplica o volume** ($2^2 = \\times 4$)! Se dobrar o raio e reduzir a altura à metade, o volume ainda dobra ($4 \\cdot 0{,}5 = 2$).",
+        "conditions": "No cilindro equilátero ($h = 2R$), a secção meridiana (corte vertical pelo eixo) é um quadrado de lado $2R$, e o volume simplifica para $V = 2\\pi R^3$."
+      },
+      {
+        "type": "concept",
+        "title": "Planificação do Cilindro e Corte de Rótulos",
+        "intuition": "A superfície lateral de um cilindro reto não tem mistério: ao cortar uma lata verticalmente e esticá-la sobre a mesa, surge um retângulo de altura $h$ e comprimento $2\\pi R$ (exatamente o perímetro do círculo da base).",
+        "formalDefinition": "Na planificação de um cilindro reto fechado de raio $R$ e altura $h$, obtêm-se **dois círculos** de área $\\pi R^2$ cada e **um retângulo** de dimensões $2\\pi R \\times h$. Em problemas de folha dobrada para formar um cilindro, o lado que forma a circunferência satisfaz $L = 2\\pi R \\implies R = \\frac{L}{2\\pi}$.",
+        "figure": {
+          "src": "figures/n2-t05-cilindro-planificado.svg",
+          "alt": "Cilindro reto de raio R e altura h ao lado de sua planificação composta por dois círculos de raio R e um retângulo lateral de largura 2πR e altura h."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão fornece o **diâmetro** de uma lata ou reservatório cilíndrico e pede volume ou área lateral.",
+        "rule": "**Divida o diâmetro por 2 na primeira linha do rascunho** ($R = D/2$) e circule $R$ antes de escrever qualquer fórmula — usar o diâmetro em $\\pi R^2 h$ multiplica o volume por $4$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t05-l04-ex01",
+      "title": "Comparação de embalagens cilíndricas por fator de escala",
+      "statement": "Uma indústria deseja substituir uma lata cilíndrica tradicional de raio R e altura h por uma nova embalagem também cilíndrica com o dobro do raio (2R) e metade da altura (h/2). Qual é a razão entre o volume da nova lata e o volume da lata tradicional?",
+      "extractedData": [
+        "Lata tradicional: $(R, h)$ · Nova lata: $(2R, h/2)$"
+      ],
+      "strategy": "Escrever o volume da nova lata em função de $V_1 = \\pi R^2 h$ sem precisar atribuir números a $\\pi$, $R$ ou $h$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos $R_2 = 2R$ e $h_2 = h/2$ na fórmula do volume:",
+          "expression": "$V_2 = \\pi (2R)^2 \\cdot \\left(\\frac{h}{2}\\right) = \\pi \\cdot 4R^2 \\cdot \\frac{h}{2} = 2\\pi R^2 h = 2V_1$"
+        },
+        {
+          "reasoning": "Calculamos a razão pedida:",
+          "expression": "$\\frac{V_2}{V_1} = 2$"
+        }
+      ],
+      "sanityCheck": "O raio ao quadrado gera fator $2^2 = 4$ e a altura gera fator $1/2$: $4 \\times 1/2 = 2$. Exato!",
+      "conclusion": "O volume da nova lata é o dobro (razão 2) do volume da lata tradicional."
+    },
+    {
+      "id": "mat-n2-t05-l04-ex02",
+      "title": "Volume de concreto em uma manilha (tubo oco)",
+      "statement": "Uma manilha cilíndrica oca de concreto tem 2 m de comprimento, raio externo de 50 cm e raio interno de 40 cm. Adotando π ≈ 3, determine o volume de concreto, em litros (dm³), necessário para moldar essa manilha.",
+      "extractedData": [
+        "$h = 2\\text{ m} = 20\\text{ dm}$ · $R = 50\\text{ cm} = 5\\text{ dm}$ · $r = 40\\text{ cm} = 4\\text{ dm}$ · $\\pi \\approx 3$"
+      ],
+      "strategy": "Converter tudo para decímetros e aplicar $V_{\\text{oco}} = \\pi(R^2 - r^2)h$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a área da coroa circular ($R^2 - r^2$):",
+          "expression": "$A_{\\text{coroa}} = \\pi(5^2 - 4^2) = 3 \\cdot (25 - 16) = 3 \\cdot 9 = 27\\text{ dm}^2$"
+        },
+        {
+          "reasoning": "Multiplicamos pelo comprimento $h = 20\\text{ dm}$:",
+          "expression": "$V_{\\text{oco}} = 27 \\cdot 20 = 540\\text{ dm}^3 = 540\\text{ L}$"
+        }
+      ],
+      "sanityCheck": "Cuidado: $(5 - 4)^2 = 1 \\neq 5^2 - 4^2 = 9$! Usando a diferença de quadrados $(5 - 4)(5 + 4) = 9$, $3 \\cdot 9 \\cdot 20 = 540\\text{ dm}^3$. Perfeito!",
+      "conclusion": "São necessários 540 litros (0,54 m³) de concreto para moldar a manilha."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t05-l04-tr01",
+      "title": "Usar (R − r)² em vez de (R² − r²) no volume de um tubo oco",
+      "mistake": "Para um cano de raio externo $5\\text{ cm}$ e interno $4\\text{ cm}$, calcular a área da parede como $\\pi(5 - 4)^2 = \\pi$ em vez de $\\pi(5^2 - 4^2) = 9\\pi$ (erro de 9 vezes!).",
+      "fix": "O tubo oco é o **cilindro grande menos o cilindro pequeno**: $\\pi R^2 h - \\pi r^2 h = \\pi(R^2 - r^2)h$. Nunca eleve a diferença ao quadrado!"
+    },
+    {
+      "id": "mat-n2-t05-l04-tr02",
+      "title": "Substituir o diâmetro no lugar do raio em V = πR²h",
+      "mistake": "Em uma lata de $8\\text{ cm}$ de diâmetro, colocar $R = 8$ na fórmula e obter um volume $4$ vezes maior que o real.",
+      "fix": "Diâmetro é $2R$: corte-o imediatamente ao meio ($R = 4\\text{ cm}$) antes de substituir na fórmula."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t05-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cilindro reto possui raio da base $R = 3\\text{ cm}$ e altura $h = 10\\text{ cm}$. Adotando $\\pi \\approx 3$, o volume desse cilindro é:",
+      "options": {
+        "A": "$90\\text{ cm}^3$",
+        "B": "$180\\text{ cm}^3$",
+        "C": "$270\\text{ cm}^3$",
+        "D": "$300\\text{ cm}^3$",
+        "E": "$540\\text{ cm}^3$"
+      },
+      "answer": "C",
+      "resolution": "Aplicando $V = \\pi R^2 h = 3 \\cdot 3^2 \\cdot 10 = 3 \\cdot 9 \\cdot 10 = 270\\text{ cm}^3$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Qual é a área lateral de um cilindro reto de diâmetro $10\\text{ cm}$ e altura $12\\text{ cm}$ (em função de $\\pi$)?",
+      "options": {
+        "A": "$60\\pi\\text{ cm}^2$",
+        "B": "$100\\pi\\text{ cm}^2$",
+        "C": "$144\\pi\\text{ cm}^2$",
+        "D": "$240\\pi\\text{ cm}^2$",
+        "E": "$120\\pi\\text{ cm}^2$"
+      },
+      "answer": "E",
+      "resolution": "O raio é $R = 10/2 = 5\\text{ cm}$. Logo $A_L = 2\\pi R h = 2\\pi \\cdot 5 \\cdot 12 = 120\\pi\\text{ cm}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t05-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cilindro equilátero ($h = 2R$) tem raio da base igual a $4\\text{ cm}$. A área total desse cilindro vale:",
+      "options": {
+        "A": "$64\\pi\\text{ cm}^2$",
+        "B": "$96\\pi\\text{ cm}^2$",
+        "C": "$80\\pi\\text{ cm}^2$",
+        "D": "$128\\pi\\text{ cm}^2$",
+        "E": "$48\\pi\\text{ cm}^2$"
+      },
+      "answer": "B",
+      "resolution": "Como $h = 2R = 8\\text{ cm}$, temos $A_T = 2\\pi R(R + h) = 2\\pi \\cdot 4 \\cdot (4 + 8) = 8\\pi \\cdot 12 = 96\\pi\\text{ cm}^2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Se o raio da base de um cilindro reto for reduzido à metade e sua altura for quadruplicada, o novo volume em relação ao volume original:",
+      "options": {
+        "A": "Reduz-se à metade.",
+        "B": "Dobra.",
+        "C": "Permanece exatamente igual.",
+        "D": "Quadruplica.",
+        "E": "Cai para um quarto."
+      },
+      "answer": "C",
+      "resolution": "Substituindo $R' = R/2$ e $h' = 4h$: $V' = \\pi(R/2)^2(4h) = \\pi \\frac{R^2}{4} \\cdot 4h = \\pi R^2 h = V$ (permanece exatamente igual, alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t05-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Uma caixa-d'água cilíndrica de uma propriedade rural possui diâmetro interno de $2\\text{ m}$ e altura interna de $2{,}5\\text{ m}$. Adote $\\pi \\approx 3{,}14$.",
+      "command": "Qual é a capacidade máxima aproximada, em litros, dessa caixa-d'água?",
+      "options": {
+        "A": "$3\\,140\\text{ L}$",
+        "B": "$6\\,280\\text{ L}$",
+        "C": "$15\\,700\\text{ L}$",
+        "D": "$7\\,850\\text{ L}$",
+        "E": "$31\\,400\\text{ L}$"
+      },
+      "answer": "D",
+      "resolution": "Com raio $R = 1\\text{ m}$ e $h = 2{,}5\\text{ m}$: $V = 3{,}14 \\cdot 1^2 \\cdot 2{,}5 = 7{,}85\\text{ m}^3 = 7\\,850\\text{ L}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma fábrica produz rótulos de papel retangulares que envolvem completamente, sem sobreposição, toda a superfície lateral de latas cilíndricas de raio $5\\text{ cm}$ e altura $14\\text{ cm}$. Adote $\\pi \\approx 3$.",
+      "command": "Qual é a área de papel, em $\\text{cm}^2$, consumida em cada rótulo?",
+      "options": {
+        "A": "$210\\text{ cm}^2$",
+        "B": "$300\\text{ cm}^2$",
+        "C": "$350\\text{ cm}^2$",
+        "D": "$840\\text{ cm}^2$",
+        "E": "$420\\text{ cm}^2$"
+      },
+      "answer": "E",
+      "resolution": "A área do rótulo é a área lateral do cilindro: $A_L = 2\\pi R h = 2 \\cdot 3 \\cdot 5 \\cdot 14 = 30 \\cdot 14 = 420\\text{ cm}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t05-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um poço artesiano cilíndrico de $1\\text{ m}$ de diâmetro e $12\\text{ m}$ de profundidade foi escavado em terreno uniforme. Adotando $\\pi \\approx 3$, toda a terra retirada será transportada por um caminhão cuja caçamba comporta $3\\text{ m}^3$ por viagem.",
+      "command": "Quantas viagens completas desse caminhão serão necessárias para remover toda a terra escavada?",
+      "options": {
+        "A": "$3$ viagens.",
+        "B": "$4$ viagens.",
+        "C": "$6$ viagens.",
+        "D": "$12$ viagens.",
+        "E": "$2$ viagens."
+      },
+      "answer": "A",
+      "resolution": "O raio do poço é $R = 0{,}5\\text{ m}$. O volume de terra vale $V = 3 \\cdot (0{,}5)^2 \\cdot 12 = 3 \\cdot 0{,}25 \\cdot 12 = 9\\text{ m}^3$. Com $3\\text{ m}^3$ por viagem, são necessárias $9 / 3 = 3$ viagens (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um rolo de papel higiênico tem formato de cilindro oco com $10\\text{ cm}$ de altura, raio externo de $6\\text{ cm}$ e raio do tubete interno vazio de $2\\text{ cm}$. Adote $\\pi \\approx 3$.",
+      "command": "Qual é o volume aproximado ocupado exclusivamente pelo papel nesse rolo?",
+      "options": {
+        "A": "$480\\text{ cm}^3$",
+        "B": "$960\\text{ cm}^3$",
+        "C": "$1\\,080\\text{ cm}^3$",
+        "D": "$720\\text{ cm}^3$",
+        "E": "$320\\text{ cm}^3$"
+      },
+      "answer": "B",
+      "resolution": "Aplicando a fórmula do cilindro oco: $V = \\pi(R^2 - r^2)h = 3(6^2 - 2^2) \\cdot 10 = 3(36 - 4) \\cdot 10 = 3 \\cdot 32 \\cdot 10 = 960\\text{ cm}^3$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma folha metálica retangular de $24\\text{ cm}$ por $12\\text{ cm}$ pode ser enrolada (sem sobreposição) de duas maneiras para formar a superfície lateral de um cilindro aberto: no Modo I, o lado de $24\\text{ cm}$ vira a circunferência da base e $12\\text{ cm}$ vira a altura; no Modo II, o lado de $12\\text{ cm}$ vira a circunferência da base e $24\\text{ cm}$ vira a altura.",
+      "command": "A razão entre o volume do cilindro do Modo I e o volume do cilindro do Modo II ($V_I / V_{II}$) é igual a:",
+      "options": {
+        "A": "$1$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$2$",
+        "D": "$4$",
+        "E": "$\\frac{1}{4}$"
+      },
+      "answer": "C",
+      "resolution": "Como $2\\pi R = C \\implies R = \\frac{C}{2\\pi}$, temos $V = \\pi\\left(\\frac{C}{2\\pi}\\right)^2 h = \\frac{C^2 h}{4\\pi}$. Assim, $V_I = \\frac{24^2 \\cdot 12}{4\\pi}$ e $V_{II} = \\frac{12^2 \\cdot 24}{4\\pi}$. Dividindo: $\\frac{V_I}{V_{II}} = \\frac{24^2 \\cdot 12}{12^2 \\cdot 24} = \\frac{24}{12} = 2$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t05-l04-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas de área lateral, área total e volume de um cilindro reto de raio $R$ e altura $h$?",
+      "back": "$A_L = 2\\pi R h$ · $A_T = 2\\pi R(R + h)$ · $V = \\pi R^2 h$."
+    },
+    {
+      "id": "mat-n2-t05-l04-c02",
+      "kind": "definicao",
+      "front": "O que caracteriza um **cilindro equilátero**?",
+      "back": "Sua altura é igual ao diâmetro da base (**$h = 2R$**), de modo que a secção meridiana é um quadrado."
+    },
+    {
+      "id": "mat-n2-t05-l04-c03",
+      "kind": "formula",
+      "front": "Qual é a fórmula do volume da parede sólida de um tubo/cilindro oco de raio externo $R$, raio interno $r$ e altura $h$?",
+      "back": "$V = \\pi(R^2 - r^2)h$ (nunca use $(R - r)^2$!)."
+    },
+    {
+      "id": "mat-n2-t05-l04-c04",
+      "kind": "relacao",
+      "front": "Ao dobrar o raio $R$ de um cilindro mantendo a altura $h$ fixa, o que acontece com o volume?",
+      "back": "O volume **quadruplica** ($2^2 = 4$), pois depende de $R^2$ (sensibilidade quadrática ao raio)."
+    },
+    {
+      "id": "mat-n2-t05-l04-c05",
+      "kind": "relacao",
+      "front": "Ao enrolar uma folha retangular $L \\times W$ para formar um cilindro, qual modo gera maior volume: usar o lado maior como circunferência ou como altura?",
+      "back": "Usar o **lado maior como circunferência** gera maior volume, pois $V = \\frac{C^2 h}{4\\pi}$ cresce com o quadrado da circunferência $C$!"
+    },
+    {
+      "id": "mat-n2-t05-l04-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se uma questão fornece o **diâmetro** $D$ de um reservatório cilíndrico, qual é o primeiro passo obrigatório?",
+      "back": "Dividir por $2$ imediatamente ($R = D/2$); usar $D$ no lugar de $R$ em $\\pi R^2 h$ multiplica o volume por $4$!"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t07-l02",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Permutações simples, com elementos repetidos e circular",
+  "subtitle": "Ordenação de filas (n!), anagramas com repetição, técnica do bloco para elementos juntos e mesa redonda",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular permutações simples ($P_n = n!$) e aplicar a **técnica do bloco** quando elementos específicos precisam permanecer sempre juntos.",
+    "Resolver anagramas e caminhos mínimos em malhas retangulares usando permutação com elementos repetidos: $P_n^{a,b,\\dots} = \\frac{n!}{a!\\,b!\\cdots}$.",
+    "Aplicar permutação circular ($P_c(n) = (n - 1)!$) em rodas, mesas redondas e colares onde giros mantêm a mesma disposição relativa."
+  ],
+  "prerequisites": ["mat-n2-t07-l01"],
+  "theory": {
+    "hook": "Quantos caminhos mínimos existem para ir de uma esquina a outra em uma malha quadriculada dando $4$ passos para a Direita ($D$) e $3$ passos para Cima ($C$)? Cada caminho é simplesmente um anagrama da palavra **DDDDCCC**! Com a permutação com repetição, o que parecia um labirinto vira uma fração de $10$ segundos: $\\frac{7!}{4!\\,3!} = 35$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Permutação Simples, com Repetição e Circular",
+        "latex": "P_n = n!, \\qquad P_n^{a,b,\\dots} = \\frac{n!}{a!\\,b!\\cdots}, \\qquad P_c(n) = (n - 1)!",
+        "variables": [
+          { "symbol": "n", "meaning": "Quantidade total de elementos que serão todos ordenados", "unitSI": "adimensional" },
+          { "symbol": "a, b, \\dots", "meaning": "Quantidades de repetições de cada elemento idêntico (dividimos por a! b! para descontar trocas indistinguíveis)", "unitSI": "adimensional" },
+          { "symbol": "P_c(n)", "meaning": "Permutação circular: fixamos 1 elemento como referência e permutamos os (n − 1) restantes", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em uma fila reta, girar todo mundo gera uma nova fila; em uma **mesa circular**, girar todos os $n$ lugares produz a mesma disposição relativa, por isso dividimos $n!$ por $n$: $\\frac{n!}{n} = (n - 1)!$.",
+        "conditions": "Permutação usa **todos** os $n$ elementos disponíveis apenas trocando suas posições (ordem importa e $p = n$)."
+      },
+      {
+        "type": "mechanism",
+        "title": "A Técnica do Bloco (Elementos Sempre Juntos) em 2 Passos",
+        "steps": [
+          "**Amarre os elementos que devem ficar juntos dentro de um único bloco** e conte quantos objetos passam a existir na fila (ex.: $5$ pessoas com $2$ amigas juntas viram $4$ objetos: o bloco + $3$ pessoas soltas $\\to 4!$ ordens).",
+          "**Multiplique pelas permutações internas do bloco** (as $2$ amigas podem trocar de lugar dentro do bloco de $2!$ formas), obtendo $4! \\cdot 2! = 48$!",
+          "Se o problema pedir que $2$ pessoas fiquem **separadas**, use o complementar: **Total ($n!$) − Juntas ($\\text{bloco}$)**."
+        ],
+        "summary": "Regra de ouro do bloco: **permuta fora $\\times$ permuta dentro**! Se a questão exigir ordem fixa dentro do bloco (ex.: 'na ordem A–B'), a permutação interna vale $1$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra uma malha quadriculada (ruas horizontais e verticais) e pede o número de caminhos mínimos de A até B sem obstáculos.",
+        "rule": "Conte quantos passos horizontais ($h$) e verticais ($v$) separam $A$ de $B$: todo caminho mínimo é um anagrama de $h$ letras $D$ e $v$ letras $C$, logo $N = \\frac{(h + v)!}{h!\\,v!}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t07-l02-ex01",
+      "title": "Anagramas com repetição e técnica do bloco",
+      "statement": "Considere a palavra BANANA (6 letras). Determine: (a) o total de anagramas distintos; (b) quantos anagramas mantêm as três letras A sempre juntas.",
+      "extractedData": [
+        "Palavra BANANA: $n = 6$ letras ($3$ letras A, $2$ letras N, $1$ letra B)"
+      ],
+      "strategy": "Em (a), dividir $6!$ pelas repetições $3!\\,2!$; em (b), fundir o trio `[AAA]` em um único bloco (que tem apenas $1$ ordem interna) e permutar os $4$ objetos resultantes com $2$ letras N repetidas.",
+      "steps": [
+        {
+          "reasoning": "(a) Permutação com repetição de $6$ letras com $3$ A's e $2$ N's:",
+          "expression": "$P_6^{3,2} = \\frac{6!}{3!\\,2!} = \\frac{720}{6 \\cdot 2} = 60\\text{ anagramas}$"
+        },
+        {
+          "reasoning": "(b) Com o bloco `[AAA]` fixo, restam $4$ objetos (`[AAA]`, B, N, N) com $2$ letras N repetidas:",
+          "expression": "$P_4^{2} = \\frac{4!}{2!} = \\frac{24}{2} = 12\\text{ anagramas}$"
+        }
+      ],
+      "sanityCheck": "Como as três letras A são idênticas, a permutação interna do bloco `[AAA]` é $\\frac{3!}{3!} = 1$ (não multiplica por $6$!). Exato!",
+      "conclusion": "A palavra BANANA tem 60 anagramas no total, dos quais 12 mantêm os três A's juntos."
+    },
+    {
+      "id": "mat-n2-t07-l02-ex02",
+      "title": "Mesa circular com casal sentado lado a lado",
+      "statement": "Seis amigos, entre eles Ana e Bruno, vão se sentar ao redor de uma mesa circular com 6 lugares. De quantas maneiras distintas eles podem se acomodar de modo que Ana e Bruno fiquem sempre lado a lado?",
+      "extractedData": [
+        "$n = 6$ pessoas em mesa circular · Bloco: `[Ana, Bruno]` ($2$ pessoas juntas)"
+      ],
+      "strategy": "Tratar o casal como $1$ bloco (reduzindo para $5$ objetos na mesa circular $\\to (5 - 1)! = 4!$) e multiplicar pelas $2!$ trocas internas do casal.",
+      "steps": [
+        {
+          "reasoning": "Permutação circular dos $5$ objetos (bloco do casal + $4$ amigos):",
+          "expression": "$P_c(5) = (5 - 1)! = 4! = 24$"
+        },
+        {
+          "reasoning": "Multiplicamos pelas $2!$ ordens possíveis de Ana e Bruno dentro do bloco:",
+          "expression": "$N = 24 \\cdot 2! = 48\\text{ maneiras}$"
+        }
+      ],
+      "sanityCheck": "O total sem restrição na mesa circular é $5! = 120$. Como cada pessoa tem $2$ vizinhos entre os $5$ outros amigos, a fração em que Ana e Bruno ficam juntos é $2/5$ de $120 = 48$! Perfeito.",
+      "conclusion": "Há 48 maneiras distintas de acomodar os 6 amigos com Ana e Bruno lado a lado."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t07-l02-tr01",
+      "title": "Esquecer de multiplicar pelas permutações internas do bloco",
+      "mistake": "Para ordenar $5$ livros na estante mantendo $3$ de Matemática juntos, fazer apenas $3! = 6$ em vez de $3! \\cdot 3! = 36$.",
+      "fix": "Se os elementos dentro do bloco são **distintos** entre si, eles também se embaralham internamente: sempre faça **permuta fora $\\times$ permuta dentro**!"
+    },
+    {
+      "id": "mat-n2-t07-l02-tr02",
+      "title": "Usar n! em vez de (n − 1)! na permutação circular",
+      "mistake": "Calcular a disposição de $5$ pessoas em uma roda de conversa como $5! = 120$ em vez de $4! = 24$.",
+      "fix": "Se a mesa ou roda **não tem cadeiras numeradas** (apenas importa quem está ao lado de quem), fixe $1$ pessoa como âncora e permute as $(n - 1)$ restantes!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t07-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Quantos anagramas distintos podem ser formados com todas as letras da palavra **ENEM**?",
+      "options": {
+        "A": "$24$",
+        "B": "$12$",
+        "C": "$6$",
+        "D": "$16$",
+        "E": "$8$"
+      },
+      "answer": "B",
+      "resolution": "São $4$ letras com $2$ repetições da letra E: $P_4^2 = \\frac{4!}{2!} = \\frac{24}{2} = 12$ anagramas (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t07-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Cinco pessoas devem formar uma fila única para embarque. De quantas maneiras distintas essa fila pode ser organizada?",
+      "options": {
+        "A": "$24$",
+        "B": "$60$",
+        "C": "$25$",
+        "D": "$120$",
+        "E": "$720$"
+      },
+      "answer": "D",
+      "resolution": "Permutação simples de $5$ elementos: $P_5 = 5! = 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 120$ maneiras (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t07-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "De quantas maneiras distintas $5$ amigos podem sentar-se em torno de uma mesa redonda sem lugares numerados?",
+      "options": {
+        "A": "$120$",
+        "B": "$60$",
+        "C": "$12$",
+        "D": "$20$",
+        "E": "$24$"
+      },
+      "answer": "E",
+      "resolution": "Permutação circular de $5$ elementos: $P_c(5) = (5 - 1)! = 4! = 24$ maneiras (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t07-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Quantos anagramas da palavra **PROVA** começam obrigatoriamente por uma vogal?",
+      "options": {
+        "A": "$48$",
+        "B": "$24$",
+        "C": "$60$",
+        "D": "$72$",
+        "E": "$96$"
+      },
+      "answer": "A",
+      "resolution": "A palavra PROVA tem $5$ letras distintas, sendo $2$ vogais (O, A). Escolhemos a 1ª letra ($2$ opções) e permutamos as $4$ letras restantes ($4! = 24$): $2 \\cdot 24 = 48$ anagramas (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t07-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um entregador desloca-se em um bairro planejado com ruas perfeitamente quadriculadas. Para ir da padaria $P$ até a casa $C$ seguindo apenas caminhos mínimos, ele precisa caminhar exatamente $4$ quarteirões para Leste ($L$) e $2$ quarteirões para Norte ($N$), em qualquer ordem.",
+      "command": "Quantos caminhos mínimos distintos existem entre $P$ e $C$?",
+      "options": {
+        "A": "$8$",
+        "B": "$15$",
+        "C": "$20$",
+        "D": "$30$",
+        "E": "$12$"
+      },
+      "answer": "B",
+      "resolution": "Cada caminho é um anagrama de `LLLLNN` ($6$ passos com $4$ L's e $2$ N's): $P_6^{4,2} = \\frac{6!}{4!\\,2!} = \\frac{6 \\cdot 5}{2} = 15$ caminhos (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t07-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma estante receberá $5$ volumes distintos: $2$ de Física e $3$ de Química. O organizador decidiu que os $2$ volumes de Física devem ficar sempre lado a lado, um colado ao outro.",
+      "command": "De quantas maneiras distintas os $5$ livros podem ser enfileirados nessa estante?",
+      "options": {
+        "A": "$24$",
+        "B": "$120$",
+        "C": "$48$",
+        "D": "$36$",
+        "E": "$72$"
+      },
+      "answer": "C",
+      "resolution": "Pela técnica do bloco, os $2$ livros de Física viram $1$ bloco + $3$ livros de Química = $4$ objetos ($4! = 24$). Multiplicando pelas $2!$ trocas internas do bloco: $24 \\cdot 2 = 48$ maneiras (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t07-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um sinalizador naval usa $7$ bandeiras idênticas em formato, sendo $3$ vermelhas, $2$ azuis e $2$ brancas, hasteadas simultaneamente em fila vertical em um mastro. Cada ordem visual distinta representa um código diferente.",
+      "command": "Quantos códigos distintos podem ser transmitidos hasteando todas as $7$ bandeiras?",
+      "options": {
+        "A": "$105$",
+        "B": "$420$",
+        "C": "$840$",
+        "D": "$210$",
+        "E": "$630$"
+      },
+      "answer": "D",
+      "resolution": "Permutação com repetição de $7$ elementos ($3$ vermelhas, $2$ azuis, $2$ brancas): $P_7^{3,2,2} = \\frac{7!}{3!\\,2!\\,2!} = \\frac{5\\,040}{6 \\cdot 2 \\cdot 2} = \\frac{5\\,040}{24} = 210$ códigos (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t07-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em uma foto de equipe, $6$ atletas alinham-se lado a lado. Dois desses atletas — o capitão e o goleiro — não podem ficar adjacentes (um ao lado do outro) por critério visual do fotógrafo.",
+      "command": "De quantas maneiras distintas os $6$ atletas podem ser posicionados na fila?",
+      "options": {
+        "A": "$120$",
+        "B": "$240$",
+        "C": "$360$",
+        "D": "$600$",
+        "E": "$480$"
+      },
+      "answer": "E",
+      "resolution": "Usamos o complementar (Total − Juntos): Total = $6! = 720$. Juntos (técnica do bloco: $5$ objetos $\\times 2!$ internas) = $5! \\cdot 2! = 120 \\cdot 2 = 240$. Separados: $720 - 240 = 480$ maneiras (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t07-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Para uma reunião de planejamento, $3$ engenheiros e $3$ arquitetos (todos distintos) sentar-se-ão em torno de uma mesa circular com $6$ lugares, de modo que os cargos fiquem **alternados** (nenhum engenheiro ao lado de outro engenheiro, nem arquiteto ao lado de arquiteto).",
+      "command": "De quantas maneiras distintas o grupo pode se acomodar ao redor dessa mesa?",
+      "options": {
+        "A": "$12$",
+        "B": "$36$",
+        "C": "$24$",
+        "D": "$72$",
+        "E": "$18$"
+      },
+      "answer": "A",
+      "resolution": "Primeiro acomodamos os $3$ engenheiros em permutação circular: $(3 - 1)! = 2! = 2$ formas. Isso cria $3$ espaços distintos entre eles, onde os $3$ arquitetos se distribuem livremente (agora com referência fixa!) de $3! = 6$ maneiras. Total: $2 \\cdot 6 = 12$ maneiras (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t07-l02-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da permutação simples, com repetição e circular?",
+      "back": "Simples: $P_n = n!$ · Repetição: $P_n^{a,b} = \\frac{n!}{a!\\,b!}$ · Circular: $P_c(n) = (n - 1)!$."
+    },
+    {
+      "id": "mat-n2-t07-l02-c02",
+      "kind": "relacao",
+      "front": "Como contar caminhos mínimos em uma malha quadriculada com $h$ passos horizontais e $v$ passos verticais (sem obstáculos)?",
+      "back": "Permutação com repetição: $N = \\frac{(h + v)!}{h!\\,v!}$ (anagramas das direções)."
+    },
+    {
+      "id": "mat-n2-t07-l02-c03",
+      "kind": "relacao",
+      "front": "Qual é a regra de dois passos da **técnica do bloco** quando $k$ elementos distintos precisam ficar sempre juntos?",
+      "back": "1) Funda os $k$ elementos em $1$ bloco e permute os objetos externos; 2) multiplique pelas $k!$ permutações internas do bloco."
+    },
+    {
+      "id": "mat-n2-t07-l02-c04",
+      "kind": "relacao",
+      "front": "Qual é o atalho mais rápido para contar filas em que **dois elementos específicos NÃO ficam juntos**?",
+      "back": "Use o complementar: **Total ($n!$) − Juntos ($(n - 1)! \\cdot 2!$)**."
+    },
+    {
+      "id": "mat-n2-t07-l02-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao juntar letras **idênticas** em um bloco (ex.: `[AAA]` em BANANA), devemos multiplicar por $3!$ interno?",
+      "back": "**Não!** Trocar letras idênticas entre si não gera novo anagrama ($\\frac{3!}{3!} = 1$)."
+    },
+    {
+      "id": "mat-n2-t07-l02-c06",
+      "kind": "definicao",
+      "front": "Por que na permutação circular dividimos $n!$ por $n$, chegando a $(n - 1)!$?",
+      "back": "Porque girar os $n$ elementos ao redor da mesa produz $n$ posições visualmente equivalentes (só importa a ordem relativa)."
+    }
+  ]
+}

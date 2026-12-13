@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t06-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Lei dos Senos e área trigonométrica do triângulo",
+  "subtitle": "Proporcionalidade entre lados e senos opostos (a/sen A = 2R), triangulação e área geral (1/2)ab·sen C",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a Lei dos Senos ($\\frac{a}{\\operatorname{sen}\\hat{A}} = \\frac{b}{\\operatorname{sen}\\hat{B}} = \\frac{c}{\\operatorname{sen}\\hat{C}} = 2R$) em triângulos quaisquer (acutângulos ou obtusângulos).",
+    "Determinar o raio $R$ da circunferência circunscrita a um triângulo a partir de um único par lado–ângulo oposto.",
+    "Calcular a área de qualquer triângulo conhecendo dois lados e o ângulo compreendido entre eles: $A = \\frac{1}{2}ab\\operatorname{sen}\\hat{C}$."
+  ],
+  "prerequisites": ["mat-n2-t06-l02"],
+  "theory": {
+    "hook": "Como um farol ou uma equipe de topografia mede a distância até um navio no mar sem nunca entrar na água? Basta medir a distância entre dois postos na praia e os dois ângulos de visada: em segundos, a **Lei dos Senos** resolve qualquer triângulo sem precisar de ângulo reto!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Lei dos Senos e Área Trigonométrica de um Triângulo Qualquer",
+        "latex": "\\frac{a}{\\operatorname{sen}\\hat{A}} = \\frac{b}{\\operatorname{sen}\\hat{B}} = \\frac{c}{\\operatorname{sen}\\hat{C}} = 2R, \\qquad A_{\\triangle} = \\frac{1}{2} \\cdot a \\cdot b \\cdot \\operatorname{sen}\\hat{C}",
+        "variables": [
+          { "symbol": "a, b, c", "meaning": "Comprimentos dos três lados do triângulo ABC, respectivamente opostos aos ângulos Â, B̂ e Ĉ", "unitSI": "m" },
+          { "symbol": "R", "meaning": "Raio da circunferência circunscrita ao triângulo (passa pelos 3 vértices A, B e C)", "unitSI": "m" },
+          { "symbol": "A_{\\triangle}", "meaning": "Área do triângulo calculada com dois lados adjacentes (a, b) e o ângulo Ĉ compreendido entre eles", "unitSI": "m²" }
+        ],
+        "proportionality": "Em qualquer triângulo, a razão entre cada lado e o seno do seu **ângulo oposto** é constante e igual ao **diâmetro $2R$** da circunferência circunscrita.",
+        "conditions": "Na fórmula da área $A = \\frac{1}{2}ab\\operatorname{sen}\\hat{C}$, o ângulo $\\hat{C}$ precisa ser obrigatoriamente o ângulo **formado entre os lados $a$ e $b$** (e como $\\operatorname{sen}\\hat{C} \\le 1$, a área é máxima quando $\\hat{C} = 90^\\circ$!)."
+      },
+      {
+        "type": "concept",
+        "title": "Leitura Rápida do Par Lado–Ângulo Oposto",
+        "intuition": "A Lei dos Senos brilha sempre que você enxerga um **par completo** (um lado conhecido e o ângulo **em frente** a ele também conhecido). E lembre-se: se a questão der dois ângulos do triângulo, o 3º ângulo é grátis pela soma $180^\\circ$!",
+        "formalDefinition": "A constante $2R$ transforma problemas de geometria em círculos em uma divisão direta: qualquer corda $c$ que enxerga um ângulo inscrito $\\theta$ em uma circunferência de raio $R$ satisfaz $c = 2R\\operatorname{sen}\\theta$.",
+        "figure": {
+          "src": "figures/n2-t06-lei-senos.svg",
+          "alt": "Triângulo ABC inscrito em circunferência de raio R com os lados opostos a, b e c destacados, mostrando a Lei dos Senos igual a 2R e a área trigonométrica (1/2)ab·sen C."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá um triângulo não retângulo com 2 ângulos e 1 lado (ALA / LAAo) ou menciona circunferência circunscrita / raio R.",
+        "rule": "Calcule o 3º ângulo por $180^\\circ - (\\hat{A} + \\hat{B})$ se necessário, emparelhe cada lado com o seno do ângulo **oposto** e monte a proporção da **Lei dos Senos**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t06-l03-ex01",
+      "title": "Triangulação com ângulo obtuso pela Lei dos Senos",
+      "statement": "Em um triângulo ABC, o lado AC (oposto ao ângulo B̂) mede 10√2 m, o ângulo B̂ mede 45° e o ângulo Â mede 120°. Determine o comprimento do lado BC (oposto ao ângulo Â).",
+      "extractedData": [
+        "$b = 10\\sqrt{2}\\text{ m}$ (oposto a $\\hat{B} = 45^\\circ$) · $\\hat{A} = 120^\\circ$ · Incógnita: $a = BC$"
+      ],
+      "strategy": "Aplicar $\\frac{a}{\\operatorname{sen}120^\\circ} = \\frac{b}{\\operatorname{sen}45^\\circ}$ lembrando que $\\operatorname{sen}(120^\\circ) = \\frac{\\sqrt{3}}{2}$.",
+      "steps": [
+        {
+          "reasoning": "Montamos a proporção com os pares opostos:",
+          "expression": "$\\frac{a}{\\operatorname{sen}120^\\circ} = \\frac{10\\sqrt{2}}{\\operatorname{sen}45^\\circ} \\implies \\frac{a}{\\sqrt{3}/2} = \\frac{10\\sqrt{2}}{\\sqrt{2}/2}$"
+        },
+        {
+          "reasoning": "Simplificamos $\\frac{10\\sqrt{2}}{\\sqrt{2}/2} = 20$ e isolamos $a$:",
+          "expression": "$a = 20 \\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Como $\\hat{A} = 120^\\circ > \\hat{B} = 45^\\circ$, o lado $a = 10\\sqrt{3} \\approx 17{,}3\\text{ m}$ é maior que $b = 10\\sqrt{2} \\approx 14{,}1\\text{ m}$. Coerente!",
+      "conclusion": "O lado BC mede 10√3 m."
+    },
+    {
+      "id": "mat-n2-t06-l03-ex02",
+      "title": "Área de um terreno triangular sem altura explícita",
+      "statement": "Um terreno triangular possui dois lados adjacentes medindo 40 m e 50 m que formam entre si um ângulo de 150°. Determine a área desse terreno.",
+      "extractedData": [
+        "$a = 40\\text{ m}$, $b = 50\\text{ m}$ e ângulo compreendido $\\hat{C} = 150^\\circ$"
+      ],
+      "strategy": "Aplicar diretamente $A = \\frac{1}{2}ab\\operatorname{sen}(150^\\circ)$, usando $\\operatorname{sen}(150^\\circ) = \\operatorname{sen}(30^\\circ) = \\frac{1}{2}$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos os dados na fórmula da área trigonométrica:",
+          "expression": "$A = \\frac{1}{2} \\cdot 40 \\cdot 50 \\cdot \\operatorname{sen}(150^\\circ)$"
+        },
+        {
+          "reasoning": "Usamos $\\operatorname{sen}(150^\\circ) = \\frac{1}{2}$ e efetuamos o produto:",
+          "expression": "$A = 1\\,000 \\cdot \\frac{1}{2} = 500\\text{ m}^2$"
+        }
+      ],
+      "sanityCheck": "Se o ângulo fosse $90^\\circ$, a área seria $1\\,000\\text{ m}^2$; a $150^\\circ$ a altura cai à metade ($\\operatorname{sen} 150^\\circ = 1/2$), dando exatamente $500\\text{ m}^2$. Perfeito!",
+      "conclusion": "A área do terreno é 500 m²."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t06-l03-tr01",
+      "title": "Esquecer o fator 1/2 na área trigonométrica do triângulo",
+      "mistake": "Calcular $A = a \\cdot b \\cdot \\operatorname{sen}\\hat{C}$ (que na verdade é a área do **paralelogramo**, o dobro da área do triângulo!).",
+      "fix": "Triângulo é metade do paralelogramo: nunca esqueça o **$\\frac{1}{2}$** em $A_{\\triangle} = \\frac{1}{2}ab\\operatorname{sen}\\hat{C}$!"
+    },
+    {
+      "id": "mat-n2-t06-l03-tr02",
+      "title": "Igualar a/sen Â ao raio R em vez do diâmetro 2R",
+      "mistake": "Obter $\\frac{a}{\\operatorname{sen}\\hat{A}} = 16$ e responder que o raio da circunferência circunscrita é $R = 16$ em vez de $R = 8$.",
+      "fix": "A constante da Lei dos Senos é o **diâmetro ($2R$)** — sempre divida o resultado por $2$ para obter o raio $R$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t06-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Em um triângulo $ABC$, o lado oposto ao ângulo de $30^\\circ$ mede $8\\text{ cm}$. O comprimento do lado oposto ao ângulo de $45^\\circ$ é:",
+      "options": {
+        "A": "$8\\text{ cm}$",
+        "B": "$8\\sqrt{2}\\text{ cm}$",
+        "C": "$4\\sqrt{2}\\text{ cm}$",
+        "D": "$16\\text{ cm}$",
+        "E": "$8\\sqrt{3}\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Pela Lei dos Senos: $\\frac{x}{\\operatorname{sen}45^\\circ} = \\frac{8}{\\operatorname{sen}30^\\circ} \\implies \\frac{x}{\\sqrt{2}/2} = \\frac{8}{1/2} = 16 \\implies x = 16 \\cdot \\frac{\\sqrt{2}}{2} = 8\\sqrt{2}\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t06-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um triângulo possui dois lados medindo $6\\text{ cm}$ e $10\\text{ cm}$ que formam entre si um ângulo de $30^\\circ$. A área desse triângulo é:",
+      "options": {
+        "A": "$30\\text{ cm}^2$",
+        "B": "$60\\text{ cm}^2$",
+        "C": "$15\\sqrt{3}\\text{ cm}^2$",
+        "D": "$12\\text{ cm}^2$",
+        "E": "$15\\text{ cm}^2$"
+      },
+      "answer": "E",
+      "resolution": "Aplicando $A = \\frac{1}{2} \\cdot 6 \\cdot 10 \\cdot \\operatorname{sen}30^\\circ = 30 \\cdot \\frac{1}{2} = 15\\text{ cm}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t06-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um triângulo está inscrito em uma circunferência de raio $R$. Sabe-se que um lado desse triângulo mede $12\\text{ cm}$ e é oposto a um ângulo interno de $30^\\circ$. O raio $R$ mede:",
+      "options": {
+        "A": "$6\\text{ cm}$",
+        "B": "$12\\text{ cm}$",
+        "C": "$24\\text{ cm}$",
+        "D": "$6\\sqrt{3}\\text{ cm}$",
+        "E": "$8\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Pela Lei dos Senos: $2R = \\frac{12}{\\operatorname{sen}30^\\circ} = \\frac{12}{1/2} = 24 \\implies R = 12\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t06-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um paralelogramo tem lados adjacentes medindo $8\\text{ cm}$ e $5\\text{ cm}$ formando entre si um ângulo de $60^\\circ$. A área total desse paralelogramo é:",
+      "options": {
+        "A": "$10\\sqrt{3}\\text{ cm}^2$",
+        "B": "$20\\text{ cm}^2$",
+        "C": "$20\\sqrt{3}\\text{ cm}^2$",
+        "D": "$40\\sqrt{3}\\text{ cm}^2$",
+        "E": "$40\\text{ cm}^2$"
+      },
+      "answer": "C",
+      "resolution": "O paralelogramo equivale a $2$ triângulos congruentes: $A = 2 \\cdot \\left(\\frac{1}{2} \\cdot 8 \\cdot 5 \\cdot \\operatorname{sen}60^\\circ\\right) = 40 \\cdot \\frac{\\sqrt{3}}{2} = 20\\sqrt{3}\\text{ cm}^2$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t06-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Dois postos de observação $A$ e $B$ na margem reta de um rio distam $60\\text{ m}$ entre si. Um barco parado no ponto $C$ da outra margem é avistado sob um ângulo $\\hat{A} = 75^\\circ$ a partir do posto $A$ e sob um ângulo $\\hat{B} = 60^\\circ$ a partir do posto $B$.",
+      "command": "Qual é a distância exata entre o posto $A$ e o barco $C$?",
+      "options": {
+        "A": "$30\\sqrt{3}\\text{ m}$",
+        "B": "$30\\sqrt{2}\\text{ m}$",
+        "C": "$60\\sqrt{3}\\text{ m}$",
+        "D": "$30\\sqrt{6}\\text{ m}$",
+        "E": "$60\\sqrt{2}\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "O 3º ângulo no barco vale $\\hat{C} = 180^\\circ - (75^\\circ + 60^\\circ) = 45^\\circ$. Pela Lei dos Senos: $\\frac{AC}{\\operatorname{sen}60^\\circ} = \\frac{60}{\\operatorname{sen}45^\\circ} \\implies AC = 60 \\cdot \\frac{\\sqrt{3}/2}{\\sqrt{2}/2} = 60 \\cdot \\frac{\\sqrt{3}}{\\sqrt{2}} = 30\\sqrt{6}\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t06-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um paisagista projeta um canteiro triangular cujas duas bordas retas medem $12\\text{ m}$ e $16\\text{ m}$, encontrando-se sob um ângulo de $120^\\circ$. Adote $\\sqrt{3} \\approx 1{,}7$.",
+      "command": "Qual é a área aproximada desse canteiro?",
+      "options": {
+        "A": "$48{,}0\\text{ m}^2$",
+        "B": "$96{,}0\\text{ m}^2$",
+        "C": "$163{,}2\\text{ m}^2$",
+        "D": "$64{,}8\\text{ m}^2$",
+        "E": "$81{,}6\\text{ m}^2$"
+      },
+      "answer": "E",
+      "resolution": "Usando $A = \\frac{1}{2} \\cdot 12 \\cdot 16 \\cdot \\operatorname{sen}120^\\circ = 96 \\cdot \\frac{\\sqrt{3}}{2} = 48\\sqrt{3} \\approx 48 \\cdot 1{,}7 = 81{,}6\\text{ m}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t06-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Três torres de transmissão $P$, $Q$ e $R$ precisam ser atendidas por uma antena central instalada no circuncentro do triângulo $PQR$ (equidistante das três torres). A distância entre $P$ e $Q$ é $900\\text{ m}$ e o ângulo $\\widehat{PRQ}$ mede $60^\\circ$. Adote $\\sqrt{3} \\approx 1{,}73$ — ou deixe na forma exata.",
+      "command": "Qual é a distância exata (raio da circunferência circunscrita) da antena central até cada uma das três torres?",
+      "options": {
+        "A": "$300\\sqrt{3}\\text{ m}$",
+        "B": "$450\\sqrt{3}\\text{ m}$",
+        "C": "$600\\sqrt{3}\\text{ m}$",
+        "D": "$450\\text{ m}$",
+        "E": "$900\\sqrt{3}\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "Pela Lei dos Senos: $2R = \\frac{PQ}{\\operatorname{sen}60^\\circ} = \\frac{900}{\\sqrt{3}/2} = \\frac{1\\,800}{\\sqrt{3}} = 600\\sqrt{3}\\text{ m}$. Dividindo por $2$: $R = 300\\sqrt{3}\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t06-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um guindaste possui uma lança articulada formada por duas hastes fixas de comprimentos $a = 8\\text{ m}$ e $b = 10\\text{ m}$ unidas por um pivô que permite variar o ângulo $\\theta$ entre elas de $30^\\circ$ até $150^\\circ$.",
+      "command": "Qual é a área máxima possível do triângulo formado pelas duas hastes e pelo cabo que liga suas extremidades, e em qual ângulo $\\theta$ ela ocorre?",
+      "options": {
+        "A": "$20\\text{ m}^2$, em $\\theta = 30^\\circ$.",
+        "B": "$40\\text{ m}^2$, em $\\theta = 90^\\circ$.",
+        "C": "$80\\text{ m}^2$, em $\\theta = 90^\\circ$.",
+        "D": "$40\\text{ m}^2$, em $\\theta = 150^\\circ$.",
+        "E": "$20\\sqrt{3}\\text{ m}^2$, em $\\theta = 120^\\circ$."
+      },
+      "answer": "B",
+      "resolution": "A área vale $A(\\theta) = \\frac{1}{2} \\cdot 8 \\cdot 10 \\cdot \\operatorname{sen}\\theta = 40\\operatorname{sen}\\theta$. Como o valor máximo de $\\operatorname{sen}\\theta$ é $1$ (atingido em $\\theta = 90^\\circ$), a área máxima é $40\\text{ m}^2$ em $\\theta = 90^\\circ$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t06-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Em um projeto arquitetônico, um vitral octogonal regular está inscrito em uma circunferência de raio $R = 4\\text{ m}$. O vitral é decomposto a partir do centro em $8$ triângulos isósceles congruentes de lados iguais a $R$ e ângulo central $45^\\circ$.",
+      "command": "Qual é a área exata desse vitral octogonal?",
+      "options": {
+        "A": "$16\\sqrt{2}\\text{ m}^2$",
+        "B": "$64\\sqrt{2}\\text{ m}^2$",
+        "C": "$32\\sqrt{2}\\text{ m}^2$",
+        "D": "$32\\text{ m}^2$",
+        "E": "$48\\sqrt{2}\\text{ m}^2$"
+      },
+      "answer": "C",
+      "resolution": "A área de cada um dos $8$ triângulos é $A_1 = \\frac{1}{2} \\cdot 4 \\cdot 4 \\cdot \\operatorname{sen}45^\\circ = 8 \\cdot \\frac{\\sqrt{2}}{2} = 4\\sqrt{2}\\text{ m}^2$. Multiplicando por $8$: $A_{\\text{total}} = 8 \\cdot 4\\sqrt{2} = 32\\sqrt{2}\\text{ m}^2$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t06-l03-c01",
+      "kind": "formula",
+      "front": "Qual é o enunciado completo da Lei dos Senos (incluindo o raio circunscrito $R$)?",
+      "back": "$\\frac{a}{\\operatorname{sen}\\hat{A}} = \\frac{b}{\\operatorname{sen}\\hat{B}} = \\frac{c}{\\operatorname{sen}\\hat{C}} = 2R$."
+    },
+    {
+      "id": "mat-n2-t06-l03-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula da área trigonométrica de um triângulo dados dois lados ($a, b$) e o ângulo compreendido $\\hat{C}$?",
+      "back": "$A_{\\triangle} = \\frac{1}{2} \\cdot a \\cdot b \\cdot \\operatorname{sen}\\hat{C}$."
+    },
+    {
+      "id": "mat-n2-t06-l03-c03",
+      "kind": "relacao",
+      "front": "Qual é a área de um paralelogramo com lados adjacentes $a$ e $b$ formando ângulo $\\theta$?",
+      "back": "$A = a \\cdot b \\cdot \\operatorname{sen}\\theta$ (exatamente o dobro da área do triângulo!)."
+    },
+    {
+      "id": "mat-n2-t06-l03-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: na Lei dos Senos, $\\frac{a}{\\operatorname{sen}\\hat{A}}$ é igual ao raio $R$ ou ao diâmetro $2R$?",
+      "back": "Ao **diâmetro $2R$**! Sempre divida o resultado por $2$ quando o comando pedir o raio $R$."
+    },
+    {
+      "id": "mat-n2-t06-l03-c05",
+      "kind": "relacao",
+      "front": "Para dois lados fixos $a$ e $b$ de um triângulo, em qual ângulo $\\theta$ entre eles a área é máxima?",
+      "back": "Em **$\\theta = 90^\\circ$** (pois $\\operatorname{sen}90^\\circ = 1$ é o máximo valor do seno), dando $A_{\\max} = \\frac{ab}{2}$."
+    },
+    {
+      "id": "mat-n2-t06-l03-c06",
+      "kind": "definicao",
+      "front": "Em quais cenários geométricos a Lei dos Senos é a ferramenta ideal no ENEM?",
+      "back": "Quando temos **2 ângulos e 1 lado** (ALA / LAAo), um par lado–ângulo oposto completo, ou quando o problema envolve **circunferência circunscrita ($R$)**."
+    }
+  ]
+}

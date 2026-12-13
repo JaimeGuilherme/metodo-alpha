@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t03-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Definição de logaritmo, condições de existência e função logarítmica",
+  "subtitle": "Equivalência log_b(a) = c ⇔ bᶜ = a, consequências imediatas, domínio estrito e simetria gráfica com a exponencial",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a definição $\\log_b a = c \\iff b^c = a$ e suas consequências imediatas para resolver logaritmos e equações básicas.",
+    "Impor rigorosamente as condições de existência ($a > 0$, $b > 0$ e $b \\neq 1$) ao determinar domínios e filtrar raízes.",
+    "Interpretar o gráfico da função logarítmica $f(x) = \\log_b x$ como inversa simétrica da exponencial $b^x$ em torno de $y = x$."
+  ],
+  "prerequisites": ["mat-n2-t03-l02"],
+  "theory": {
+    "hook": "O logaritmo não é um bicho de sete cabeças: ele é apenas **um expoente disfarçado**. Perguntar 'quanto vale $\\log_2 32$?' é exatamente o mesmo que perguntar 'a qual expoente devo elevar a base $2$ para obter $32$?' — resposta: $5$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Definição Fundamental, Condições de Existência e Consequências",
+        "latex": "\\log_b a = c \\iff b^c = a \\qquad (a > 0,\\; b > 0,\\; b \\neq 1)",
+        "variables": [
+          { "symbol": "a", "meaning": "Logaritmando (obrigatoriamente estritamente positivo: a > 0)", "unitSI": "adimensional" },
+          { "symbol": "b", "meaning": "Base do logaritmo (positiva e diferente de 1; quando omitida no ENEM, é base 10: log a = log₁₀ a)", "unitSI": "adimensional" },
+          { "symbol": "c", "meaning": "Logaritmo (o expoente real resultante — pode ser positivo, zero ou negativo!)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Quatro consequências imediatas da definição: (1) $\\log_b 1 = 0$; (2) $\\log_b b = 1$; (3) $\\log_b (b^k) = k$; e (4) $b^{\\log_b a} = a$.",
+        "conditions": "Nunca existe logaritmo real de zero ou de número negativo ($a \\le 0$), nem em base negativa, nula ou igual a $1$."
+      },
+      {
+        "type": "concept",
+        "title": "Função Logarítmica como Inversa Simétrica da Exponencial",
+        "intuition": "Trocar $x$ por $y$ na função $y = b^x$ produz exatamente $y = \\log_b x$. Por isso, os dois gráficos são espelhos perfeitos em relação à reta diagonal $y = x$: o corte $(0, 1)$ da exponencial vira o corte $(1, 0)$ da logarítmica!",
+        "formalDefinition": "Para $f(x) = \\log_b x$: o **domínio** é $(0, +\\infty)$ (com assíntota vertical no eixo $y$, $x = 0$), a **imagem** é todo $\\mathbb{R}$, e o gráfico é **crescente** (crescimento desacelerado) para $b > 1$ ou **decrescente** para $0 < b < 1$. Todo ponto $(p, q)$ da exponencial $b^x$ espelha-se em $(q, p)$ na logarítmica $\\log_b x$.",
+        "figure": {
+          "src": "figures/n2-t03-exponencial-log-simetria.svg",
+          "alt": "Gráfico mostrando a simetria entre y = bˣ passando por (0,1) e y = log_b(x) passando por (1,0) em torno da reta bissetriz y = x, com condições de existência a > 0, b > 0 e b ≠ 1."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Resolver uma equação logarítmica onde a incógnita x aparece na base ou no logaritmando (ex.: log_x(2x + 3) = 2).",
+        "rule": "Aplique a definição ($x^2 = 2x + 3$) para achar as raízes candidatas e **teste obrigatoriamente cada raiz nas condições de existência** ($a > 0$, $b > 0$, $b \\neq 1$) antes de marcar a resposta!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t03-l03-ex01",
+      "title": "Cálculo direto por definição e potências negativas/fracionárias",
+      "statement": "Calcule o valor exato da expressão E = log₂(1/8) + log₉(3) + 5^(log₅ 4).",
+      "extractedData": [
+        "Parcelas: $\\log_2(1/8)$, $\\log_9(3)$ e $5^{\\log_5 4}$"
+      ],
+      "strategy": "Resolver cada logaritmo pela definição $b^c = a$ e aplicar a identidade $b^{\\log_b a} = a$ na terceira parcela.",
+      "steps": [
+        {
+          "reasoning": "Calculamos cada termo separadamente:",
+          "expression": "$2^{c_1} = \\frac{1}{8} = 2^{-3} \\implies c_1 = -3; \\quad 9^{c_2} = 3 \\implies 3^{2c_2} = 3^1 \\implies c_2 = \\frac{1}{2}; \\quad 5^{\\log_5 4} = 4$"
+        },
+        {
+          "reasoning": "Somamos os três resultados:",
+          "expression": "$E = -3 + \\frac{1}{2} + 4 = 1 + 0{,}5 = 1{,}5$"
+        }
+      ],
+      "sanityCheck": "Conferindo: $2^{-3} = 1/8$, $9^{1/2} = \\sqrt{9} = 3$ e $5^{\\log_5 4} = 4$.",
+      "conclusion": "O valor exato da expressão é E = 1,5 (ou 3/2)."
+    },
+    {
+      "id": "mat-n2-t03-l03-ex02",
+      "title": "Equação logarítmica com verificação da condição de existência",
+      "statement": "Determine o conjunto solução real da equação log_(x−1)(x + 5) = 2.",
+      "extractedData": [
+        "Base: $b = x - 1$ (exige $x - 1 > 0 \\implies x > 1$ e $x - 1 \\neq 1 \\implies x \\neq 2$)",
+        "Logaritmando: $a = x + 5$ (exige $x > -5$)"
+      ],
+      "strategy": "Aplicar a definição $(x - 1)^2 = x + 5$, resolver a equação do 2º grau e filtrar as raízes pela condição de existência.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos a definição e reduzimos à equação do 2º grau:",
+          "expression": "$(x - 1)^2 = x + 5 \\implies x^2 - 2x + 1 = x + 5 \\implies x^2 - 3x - 4 = 0$"
+        },
+        {
+          "reasoning": "Resolvemos por Soma/Produto ($S = 3, P = -4$) e testamos a condição $x > 1$ e $x \\neq 2$:",
+          "expression": "$x_1 = 4 \\;(\\text{válida}) \\quad \\text{ou} \\quad x_2 = -1 \\;(\\text{descartada: base } -2 < 0)$"
+        }
+      ],
+      "sanityCheck": "Substituindo $x = 4$: $\\log_3(9) = 2$ (verdadeiro!).",
+      "conclusion": "A única solução real é x = 4."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t03-l03-tr01",
+      "title": "Esquecer a restrição b ≠ 1 na condição de existência da base",
+      "mistake": "Para $\\log_{(x - 2)}(10 - x)$, impor apenas $x - 2 > 0$ e $10 - x > 0$, aceitando $x = 3$ (que torna a base igual a $1$!).",
+      "fix": "Recite sempre as **três** restrições em coro: logaritmando $> 0$, base $> 0$ e **base $\\neq 1$**."
+    },
+    {
+      "id": "mat-n2-t03-l03-tr02",
+      "title": "Achar que o resultado de um logaritmo não pode ser negativo",
+      "mistake": "Descartar $\\log_{10}(0{,}01) = -2$ achando que 'não existe logaritmo negativo'.",
+      "fix": "O que não pode ser negativo é o **logaritmando** ($a > 0$). O **resultado** $c$ é um expoente — e pode perfeitamente ser negativo (sempre que $0 < a < 1$ e $b > 1$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t03-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O valor numérico da expressão $\\log_2 32 + \\log_5 1 - \\log_3 \\left(\\frac{1}{9}\\right)$ é:",
+      "options": {
+        "A": "$3$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$8$",
+        "E": "$7$"
+      },
+      "answer": "E",
+      "resolution": "Calculando cada parcela pela definição: $\\log_2 32 = 5$ ($2^5 = 32$), $\\log_5 1 = 0$ ($5^0 = 1$) e $\\log_3(1/9) = -2$ ($3^{-2} = 1/9$). Logo, $5 + 0 - (-2) = 7$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t03-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Aplicando a definição e as consequências imediatas dos logaritmos, o valor de $3^{\\log_3 7} + \\log_{10} (0{,}01)$ é igual a:",
+      "options": {
+        "A": "$5$",
+        "B": "$9$",
+        "C": "$7$",
+        "D": "$6$",
+        "E": "$1$"
+      },
+      "answer": "A",
+      "resolution": "Pela identidade $b^{\\log_b a} = a$, temos $3^{\\log_3 7} = 7$. Como $0{,}01 = 10^{-2}$, temos $\\log_{10}(0{,}01) = -2$. Somando ambos: $7 + (-2) = 5$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t03-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A raiz real da equação logarítmica $\\log_2(3x - 2) = 4$ é:",
+      "options": {
+        "A": "$x = 2$",
+        "B": "$x = \\frac{10}{3}$",
+        "C": "$x = 4$",
+        "D": "$x = 8$",
+        "E": "$x = 6$"
+      },
+      "answer": "E",
+      "resolution": "Aplicando a definição de logaritmo: $3x - 2 = 2^4 = 16 \\implies 3x = 18 \\implies x = 6$. Verificando a condição de existência: $3(6) - 2 = 16 > 0$ (válido, alternativa E)."
+    },
+    {
+      "id": "mat-n2-t03-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Quantos números **inteiros** $x$ pertencem ao domínio de existência real da expressão $f(x) = \\log_{(x - 2)}(10 - x)$?",
+      "options": {
+        "A": "$6$",
+        "B": "$7$",
+        "C": "$8$",
+        "D": "$5$",
+        "E": "$9$"
+      },
+      "answer": "A",
+      "resolution": "As três condições de existência impõem: $10 - x > 0 \\implies x < 10$; $x - 2 > 0 \\implies x > 2$; e $x - 2 \\neq 1 \\implies x \\neq 3$. Os inteiros em $2 < x < 10$ excluindo $3$ são $\\{4, 5, 6, 7, 8, 9\\}$, totalizando $6$ inteiros (alternativa A; o distrator B esquece $x \\neq 3$)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t03-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "O gráfico de uma função logarítmica crescente $f(x) = \\log_b x$ ($b > 1$) utilizada na calibração de um sensor óptico passa exatamente pelo ponto $(9, 2)$.",
+      "command": "Nessas condições, qual é o valor de $f(27)$?",
+      "options": {
+        "A": "$2{,}5$",
+        "B": "$3$",
+        "C": "$6$",
+        "D": "$4$",
+        "E": "$9$"
+      },
+      "answer": "B",
+      "resolution": "Substituindo $(9, 2)$: $\\log_b 9 = 2 \\implies b^2 = 9 \\implies b = 3$ (pois $b > 1$). Logo, $f(27) = \\log_3 27 = 3$, pois $3^3 = 27$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t03-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "No plano cartesiano, as curvas $y = 2^x$ e $y = \\log_2 x$ são funções inversas e, portanto, perfeitamente simétricas em relação à reta bissetriz $y = x$.",
+      "command": "Como o ponto $P(3, 8)$ pertence ao gráfico de $y = 2^x$, o ponto $P'$ simétrico a $P$ em relação à reta $y = x$ — pertencente ao gráfico de $y = \\log_2 x$ — tem coordenadas:",
+      "options": {
+        "A": "$(-3, 8)$",
+        "B": "$(3, -8)$",
+        "C": "$(8, 3)$",
+        "D": "$(-8, -3)$",
+        "E": "$(1/3, 1/8)$"
+      },
+      "answer": "C",
+      "resolution": "A reflexão em relação à bissetriz $y = x$ permuta as coordenadas $(x, y) \\mapsto (y, x)$: o ponto $(3, 8)$ reflete-se em $(8, 3)$, confirmando que $\\log_2 8 = 3$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t03-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na modelagem de uma escala de resposta de um circuito, o fator de ganho $x$ deve satisfazer a equação logarítmica $\\log_x(2x + 3) = 2$.",
+      "command": "Respeitando rigorosamente as condições de existência do logaritmo, a solução real dessa equação é:",
+      "options": {
+        "A": "$x = -1 \\text{ ou } x = 3$.",
+        "B": "$x = -1$ apenas.",
+        "C": "inexistente (conjunto vazio).",
+        "D": "$x = 3$ apenas.",
+        "E": "$x = 1 \\text{ ou } x = 3$."
+      },
+      "answer": "D",
+      "resolution": "Pela definição: $x^2 = 2x + 3 \\implies x^2 - 2x - 3 = 0 \\implies (x - 3)(x + 1) = 0$, fornecendo $x = 3$ ou $x = -1$. Como a base $x$ deve ser positiva e diferente de $1$, descartamos $x = -1$ e resta exclusivamente $x = 3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t03-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A curva de aprendizagem de uma nova linha de montagem descreve a produtividade $P(t)$ (em pontos) após $t$ semanas de operação pela lei logarítmica $P(t) = 20 + 15 \\cdot \\log_2(t + 1)$.",
+      "command": "Após quantas semanas $t$ de operação a linha de montagem alcançará a meta de $80$ pontos de produtividade?",
+      "options": {
+        "A": "$4$",
+        "B": "$7$",
+        "C": "$16$",
+        "D": "$31$",
+        "E": "$15$"
+      },
+      "answer": "E",
+      "resolution": "Igualando $P(t) = 80$: $20 + 15\\log_2(t + 1) = 80 \\implies 15\\log_2(t + 1) = 60 \\implies \\log_2(t + 1) = 4 \\implies t + 1 = 2^4 = 16 \\implies t = 15$ semanas (alternativa E; o distrator C esquece de subtrair $1$)."
+    },
+    {
+      "id": "mat-n2-t03-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um protocolo de compressão de dados em dois estágios logarítmicos encadeados, o tamanho do bloco $x$ satisfaz a equação $\\log_2\\big(\\log_3(2x - 1)\\big) = 1$.",
+      "command": "Qual é o valor exato de $x$ que satisfaz esse protocolo?",
+      "options": {
+        "A": "$5$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$10$",
+        "E": "$3$"
+      },
+      "answer": "A",
+      "resolution": "Desfazendo o logaritmo externo (base $2$): $\\log_3(2x - 1) = 2^1 = 2$. Desfazendo agora o logaritmo interno (base $3$): $2x - 1 = 3^2 = 9 \\implies 2x = 10 \\implies x = 5$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t03-l03-c01",
+      "kind": "formula",
+      "front": "Qual é a definição fundamental de $\\log_b a = c$ e quais são suas **3 condições de existência**?",
+      "back": "$\\log_b a = c \\iff b^c = a$, com **$a > 0$**, **$b > 0$** e **$b \\neq 1$**."
+    },
+    {
+      "id": "mat-n2-t03-l03-c02",
+      "kind": "formula",
+      "front": "Quais são as $4$ consequências imediatas da definição de logaritmo?",
+      "back": "$\\log_b 1 = 0$ · $\\log_b b = 1$ · $\\log_b(b^k) = k$ · $b^{\\log_b a} = a$."
+    },
+    {
+      "id": "mat-n2-t03-l03-c03",
+      "kind": "definicao",
+      "front": "Qual é o domínio, a imagem e o ponto fixo de corte no eixo $x$ da função $f(x) = \\log_b x$?",
+      "back": "Domínio: $(0, +\\infty)$ (assíntota $x = 0$) · Imagem: $\\mathbb{R}$ · Corta o eixo $x$ sempre em **$(1, 0)$**."
+    },
+    {
+      "id": "mat-n2-t03-l03-c04",
+      "kind": "relacao",
+      "front": "Como se relacionam geometricamente os gráficos de $y = b^x$ e $y = \\log_b x$?",
+      "back": "São **simétricos em relação à reta $y = x$**: cada ponto $(p, q)$ de $b^x$ corresponde ao ponto $(q, p)$ de $\\log_b x$."
+    },
+    {
+      "id": "mat-n2-t03-l03-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: existe logaritmo real de número negativo? E o resultado de um logaritmo pode ser negativo?",
+      "back": "Logaritmando negativo **não existe** ($a > 0$), mas o **resultado** $c$ pode perfeitamente ser negativo (ex.: $\\log_{10} 0{,}01 = -2$)."
+    },
+    {
+      "id": "mat-n2-t03-l03-c06",
+      "kind": "definicao",
+      "front": "Quando a base de um logaritmo é omitida no ENEM (escrevendo apenas $\\log a$), qual é a base implícita?",
+      "back": "**Base $10$** (logaritmo decimal): $\\log a = \\log_{10} a$ (já $\\ln a$ indica base $e$)."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t04-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sequências, padrões figurados e Progressão Aritmética (PA): termo geral",
+  "subtitle": "Leis de recorrência, padrões geométricos passo a passo, razão constante e termo geral da PA",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Reconhecer padrões numéricos e figurados (palitos, azulejos, assentos) e traduzir sua regularidade em uma Progressão Aritmética (PA).",
+    "Aplicar a fórmula do termo geral $a_n = a_1 + (n - 1)r$ e a forma relativa $a_n = a_k + (n - k)r$ para saltar entre quaisquer posições.",
+    "Utilizar a propriedade do termo médio ($a_k = \\frac{a_{k-1} + a_{k+1}}{2}$) e a simetria de termos equidistantes para resolver equações com rapidez."
+  ],
+  "prerequisites": ["mat-n2-t03-l05"],
+  "theory": {
+    "hook": "Na arquibancada de um teatro, a 1ª fileira tem $18$ assentos e cada fileira seguinte ganha exatamente $3$ assentos a mais. Você não precisa listar $40$ fileiras uma por uma para saber quantos lugares há na 40ª: o salto constante define uma **Progressão Aritmética (PA)**, que é a versão discreta da função afim!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Termo Geral da PA e Forma Relativa entre Termos Quaisquer",
+        "latex": "a_n = a_1 + (n - 1)r \\qquad \\text{e} \\qquad a_n = a_k + (n - k)r",
+        "variables": [
+          { "symbol": "a_n", "meaning": "Termo que ocupa a n-ésima posição da sequência", "unitSI": "adimensional" },
+          { "symbol": "a_1, a_k", "meaning": "Primeiro termo e um termo conhecido na posição k", "unitSI": "adimensional" },
+          { "symbol": "r", "meaning": "Razão constante da PA (r = a_{n+1} - a_n): crescente (r > 0), decrescente (r < 0) ou constante (r = 0)", "unitSI": "adimensional" },
+          { "symbol": "n", "meaning": "Índice inteiro positivo que indica a posição do termo (n ≥ 1)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "A diferença entre dois termos de posições $n$ e $k$ é sempre $(n - k)$ saltos de razão $r$: $a_n - a_k = (n - k)r$, o que dá a razão imediatamente por $r = \\frac{a_n - a_k}{n - k}$.",
+        "conditions": "De $a_1$ até $a_n$ existem exatamente $(n - 1)$ intervalos (saltos), nunca $n$ intervalos!"
+      },
+      {
+        "type": "concept",
+        "title": "Termo Médio, Equidistantes e Notação Simétrica",
+        "intuition": "Em qualquer sequência com passo constante, o termo do meio é exatamente a **média aritmética** dos seus dois vizinhos. E se a questão falar em $3$ termos em PA cuja soma é conhecida, escrever $(x - r,\\; x,\\; x + r)$ cancela $r$ na hora!",
+        "formalDefinition": "Em toda PA: (1) $a_k = \\frac{a_{k-1} + a_{k+1}}{2}$ para todo $k \\ge 2$; (2) para quaisquer índices com mesma soma ($p + q = u + v$), vale $a_p + a_q = a_u + a_v$; (3) para três termos em PA, a notação simétrica $(x - r,\\; x,\\; x + r)$ garante soma igual a $3x$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão apresenta figuras em etapas (palitos, triângulos, quadrados ou ladrilhos) e pede a quantidade na etapa n (ex.: 50ª figura).",
+        "rule": "Conte apenas as **3 primeiras figuras** ($a_1, a_2, a_3$), verifique se $a_2 - a_1 = a_3 - a_2 = r$ é constante e aplique direto $a_n = a_1 + (n - 1)r$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t04-l01-ex01",
+      "title": "Saltando entre termos sem calcular a₁ primeiro",
+      "statement": "Em uma Progressão Aritmética, o 5º termo vale 19 e o 14º termo vale 55. Determine a razão r e o 20º termo dessa PA.",
+      "extractedData": [
+        "$a_5 = 19$ e $a_{14} = 55$",
+        "Incógnitas: $r$ e $a_{20}$"
+      ],
+      "strategy": "Usar a forma relativa $a_{14} = a_5 + (14 - 5)r$ para obter $r$ em um passo e depois saltar de $a_{14}$ até $a_{20}$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a razão pela diferença de posições:",
+          "expression": "$55 = 19 + 9r \\implies 9r = 36 \\implies r = 4$"
+        },
+        {
+          "reasoning": "Saltamos $20 - 14 = 6$ posições a partir de $a_{14}$:",
+          "expression": "$a_{20} = a_{14} + 6r = 55 + 6 \\cdot 4 = 55 + 24 = 79$"
+        }
+      ],
+      "sanityCheck": "Se $a_5 = 19$ e $r = 4$, então $a_1 = 19 - 4 \\cdot 4 = 3$ e $a_{20} = 3 + 19 \\cdot 4 = 3 + 76 = 79$. Exato!",
+      "conclusion": "A razão da PA é r = 4 e o 20º termo vale 79."
+    },
+    {
+      "id": "mat-n2-t04-l01-ex02",
+      "title": "Padrão figurado de palitos em etapas no estilo ENEM",
+      "statement": "Um artesão monta módulos hexagonais ligados em linha usando hastes de madeira: o 1º módulo consome 6 hastes; ao acoplar o 2º módulo lado a lado, aproveita-se uma haste comum e o total passa a 11 hastes; com 3 módulos, o total é 16 hastes. Quantas hastes serão necessárias para montar uma estrutura com 30 módulos?",
+      "extractedData": [
+        "Sequência de hastes: $a_1 = 6$, $a_2 = 11$, $a_3 = 16$",
+        "Etapa desejada: $n = 30$"
+      ],
+      "strategy": "Confirmar que a diferença entre etapas consecutivas é constante ($r = 5$) e aplicar o termo geral $a_{30} = a_1 + 29r$.",
+      "steps": [
+        {
+          "reasoning": "Verificamos a razão constante: $11 - 6 = 5$ e $16 - 11 = 5$ (cada novo hexágono acrescenta $5$ hastes):",
+          "expression": "$a_1 = 6, \\qquad r = 5$"
+        },
+        {
+          "reasoning": "Substituímos $n = 30$ no termo geral:",
+          "expression": "$a_{30} = 6 + (30 - 1) \\cdot 5 = 6 + 29 \\cdot 5 = 6 + 145 = 151\\text{ hastes}$"
+        }
+      ],
+      "sanityCheck": "Note o atalho $a_n = 5n + 1$: para $n = 1 \\to 6$, $n = 2 \\to 11$, $n = 30 \\to 151$. Perfeito!",
+      "conclusion": "Serão necessárias 151 hastes para montar 30 módulos hexagonais."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t04-l01-tr01",
+      "title": "Multiplicar a razão por n em vez de (n − 1)",
+      "mistake": "Para achar o 30º termo a partir de $a_1 = 6$ com $r = 5$, calcular $6 + 30 \\cdot 5 = 156$ (na verdade $156$ é o 31º termo!).",
+      "fix": "Para sair do 1º degrau e chegar ao $n$-ésimo degrau você dá $(n - 1)$ passos. Sempre confira com $n = 1$: a fórmula precisa devolver $a_1$!"
+    },
+    {
+      "id": "mat-n2-t04-l01-tr02",
+      "title": "Contar os extremos errado ao determinar quantos múltiplos existem em um intervalo",
+      "mistake": "Achar que o número de termos de $a_1 = 12$ até $a_n = 96$ com $r = 6$ é $\\frac{96 - 12}{6} = 14$, esquecendo de somar $+1$.",
+      "fix": "Isole $n$ na fórmula do termo geral: $n = \\frac{a_n - a_1}{r} + 1$. No exemplo, $\\frac{84}{6} + 1 = 15$ múltiplos!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t04-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Em uma PA de primeiro termo $a_1 = 7$ e razão $r = 4$, o valor do 15º termo ($a_{15}$) é:",
+      "options": {
+        "A": "$63$",
+        "B": "$67$",
+        "C": "$59$",
+        "D": "$60$",
+        "E": "$71$"
+      },
+      "answer": "A",
+      "resolution": "Aplicando o termo geral: $a_{15} = a_1 + 14r = 7 + 14 \\cdot 4 = 7 + 56 = 63$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t04-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Em uma PA decrescente, sabe-se que $a_3 = 42$ e $a_9 = 18$. A razão $r$ dessa progressão é:",
+      "options": {
+        "A": "$-4$",
+        "B": "$-3$",
+        "C": "$-6$",
+        "D": "$4$",
+        "E": "$-2$"
+      },
+      "answer": "A",
+      "resolution": "Pela forma relativa, $a_9 = a_3 + (9 - 3)r \\implies 18 = 42 + 6r \\implies 6r = -24 \\implies r = -4$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t04-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Os três números $(2x - 1,\\; 3x + 2,\\; 5x + 1)$ formam, nessa ordem, uma Progressão Aritmética. O valor de $x$ é:",
+      "options": {
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$3$",
+        "D": "$5$",
+        "E": "$1$"
+      },
+      "answer": "B",
+      "resolution": "Pela propriedade do termo médio: $2(3x + 2) = (2x - 1) + (5x + 1) \\implies 6x + 4 = 7x \\implies x = 4$ (alternativa B; a PA é $7, 14, 21$)."
+    },
+    {
+      "id": "mat-n2-t04-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Quantos números inteiros múltiplos de $7$ existem entre $20$ e $150$?",
+      "options": {
+        "A": "$17$",
+        "B": "$18$",
+        "C": "$19$",
+        "D": "$20$",
+        "E": "$21$"
+      },
+      "answer": "C",
+      "resolution": "O primeiro múltiplo de $7$ acima de $20$ é $a_1 = 21$ e o último abaixo de $150$ é $a_n = 147$. Logo $n = \\frac{147 - 21}{7} + 1 = \\frac{126}{7} + 1 = 18 + 1 = 19$ múltiplos (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t04-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Um auditório foi projetado em formato trapezoidal: a 1ª fileira possui $14$ poltronas, a 2ª possui $17$, a 3ª possui $20$, mantendo esse acréscimo fixo até a última fileira.",
+      "command": "Quantas poltronas existem na 25ª fileira desse auditório?",
+      "options": {
+        "A": "$83$",
+        "B": "$89$",
+        "C": "$75$",
+        "D": "$86$",
+        "E": "$80$"
+      },
+      "answer": "D",
+      "resolution": "Temos uma PA com $a_1 = 14$ e $r = 3$. Assim, $a_{25} = 14 + (25 - 1) \\cdot 3 = 14 + 72 = 86$ poltronas (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t04-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Uma calçada decorativa é montada com ladrilhos triangulares alinhados: a 1ª peça usa $3$ segmentos metálicos de contorno; ao acoplar a 2ª peça compartilhando um lado, usam-se $5$ segmentos no total; com $3$ peças, são $7$ segmentos, e assim sucessivamente.",
+      "command": "Para construir uma faixa com $45$ ladrilhos triangulares acoplados seguindo esse padrão, quantos segmentos metálicos serão usados?",
+      "options": {
+        "A": "$89$",
+        "B": "$90$",
+        "C": "$93$",
+        "D": "$135$",
+        "E": "$91$"
+      },
+      "answer": "E",
+      "resolution": "A sequência $(3, 5, 7, \\dots)$ é uma PA com $a_1 = 3$ e $r = 2$. Para $n = 45$: $a_{45} = 3 + 44 \\cdot 2 = 3 + 88 = 91$ segmentos (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t04-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um reservatório industrial contendo $4\\,800\\text{ L}$ de água entra em manutenção e passa a ser esvaziado a uma vazão constante, perdendo $350\\text{ L}$ a cada hora de bombeamento. O volume restante ao final da 1ª hora é $4\\,450\\text{ L}$, ao final da 2ª hora é $4\\,100\\text{ L}$, e assim por diante.",
+      "command": "Ao final de qual hora de bombeamento o volume de água no reservatório atingirá exatamente $950\\text{ L}$?",
+      "options": {
+        "A": "11ª hora.",
+        "B": "10ª hora.",
+        "C": "12ª hora.",
+        "D": "9ª hora.",
+        "E": "13ª hora."
+      },
+      "answer": "A",
+      "resolution": "Na PA com $a_1 = 4\\,450$ e $r = -350$, queremos $a_n = 950$: $950 = 4\\,450 + (n - 1)(-350) \\implies 350(n - 1) = 3\\,500 \\implies n - 1 = 10 \\implies n = 11$ (11ª hora, alternativa A)."
+    },
+    {
+      "id": "mat-n2-t04-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um evento científico ocorre regularmente de $4$ em $4$ anos. Sabe-se que a 1ª edição aconteceu em $1986$ e que o calendário nunca foi interrompido.",
+      "command": "Qual será o número da edição desse evento programada para o ano de $2034$?",
+      "options": {
+        "A": "12ª edição.",
+        "B": "13ª edição.",
+        "C": "14ª edição.",
+        "D": "11ª edição.",
+        "E": "15ª edição."
+      },
+      "answer": "B",
+      "resolution": "Os anos formam uma PA com $a_1 = 1986$ e $r = 4$. Logo $2034 = 1986 + (n - 1) \\cdot 4 \\implies 48 = 4(n - 1) \\implies n - 1 = 12 \\implies n = 13$ (13ª edição, alternativa B)."
+    },
+    {
+      "id": "mat-n2-t04-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "As medidas dos três ângulos internos de um triângulo estão em Progressão Aritmética. Sabe-se que o maior ângulo mede o dobro do menor ângulo.",
+      "command": "A medida do maior ângulo interno desse triângulo é:",
+      "options": {
+        "A": "$60^\\circ$",
+        "B": "$75^\\circ$",
+        "C": "$80^\\circ$",
+        "D": "$90^\\circ$",
+        "E": "$100^\\circ$"
+      },
+      "answer": "C",
+      "resolution": "Usando a notação simétrica $(x - r,\\; x,\\; x + r)$, a soma dos ângulos é $3x = 180^\\circ \\implies x = 60^\\circ$. Como o maior é o dobro do menor: $60 + r = 2(60 - r) \\implies 60 + r = 120 - 2r \\implies 3r = 60 \\implies r = 20^\\circ$. Portanto o maior ângulo mede $60^\\circ + 20^\\circ = 80^\\circ$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t04-l01-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do termo geral de uma Progressão Aritmética (PA) a partir de $a_1$ e a partir de um termo qualquer $a_k$?",
+      "back": "$a_n = a_1 + (n - 1)r$ e $a_n = a_k + (n - k)r$."
+    },
+    {
+      "id": "mat-n2-t04-l01-c02",
+      "kind": "formula",
+      "front": "Conhecendo dois termos $a_n$ e $a_k$ de uma PA, como calcular a razão $r$ em um único passo?",
+      "back": "$r = \\frac{a_n - a_k}{n - k}$ (diferença dos valores dividida pela diferença das posições)."
+    },
+    {
+      "id": "mat-n2-t04-l01-c03",
+      "kind": "relacao",
+      "front": "O que afirma a propriedade do termo médio em uma PA?",
+      "back": "Todo termo (exceto extremos) é a média aritmética dos vizinhos: $a_k = \\frac{a_{k-1} + a_{k+1}}{2}$."
+    },
+    {
+      "id": "mat-n2-t04-l01-c04",
+      "kind": "relacao",
+      "front": "Qual é a notação simétrica ideal para representar $3$ números em PA quando sua soma é dada?",
+      "back": "$(x - r,\\; x,\\; x + r)$, pois a soma cancela a razão $r$ e resulta direto em $3x$."
+    },
+    {
+      "id": "mat-n2-t04-l01-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quantos termos existem em uma PA que vai de $a_1$ até $a_n$ com razão $r$?",
+      "back": "$n = \\frac{a_n - a_1}{r} + 1$ (nunca esqueça o $+1$ dos extremos!)."
+    },
+    {
+      "id": "mat-n2-t04-l01-c06",
+      "kind": "definicao",
+      "front": "Qual é a conexão direta entre uma Progressão Aritmética e a função afim?",
+      "back": "A PA é uma função afim restrita a índices naturais ($n \\in \\mathbb{N}^*$), com taxa de variação constante igual à razão $r$."
+    }
+  ]
+}

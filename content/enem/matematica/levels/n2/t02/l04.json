@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t02-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Estudo do sinal da parábola e inequações do 2º grau",
+  "subtitle": "Sinal de ax² + bx + c conforme a e Δ, intervalos de lucro positivo, domínio de raízes e inequações mistas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Determinar instantaneamente o sinal de $f(x) = ax^2 + bx + c$ esboçando a concavidade e as raízes reais (casos $\\Delta > 0$, $\\Delta = 0$ e $\\Delta < 0$).",
+    "Resolver inequações do 2º grau aplicadas a faixas de lucro positivo, tempo de voo acima de uma altura e domínio de funções irracionais.",
+    "Aplicar a condição de positividade absoluta ($a > 0$ e $\\Delta < 0$) e combinar parábolas com retas em inequações-quociente."
+  ],
+  "prerequisites": ["mat-n2-t02-l03"],
+  "theory": {
+    "hook": "'Para quais quantidades vendidas a empresa tem lucro positivo?' ou 'Durante quantos segundos o projétil permanece acima de $60\\text{ m}$?' Em vez de decorar tabelas mecânicas de sinais, um rascunho de $3$ segundos da concavidade da parábola entrega a resposta sem chance de erro.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Regra Visual do Sinal da Parábola (Os 3 Casos de Δ)",
+        "intuition": "Onde a curva está **acima** do eixo $x$, $f(x) > 0$ ($+$); onde está **abaixo**, $f(x) < 0$ ($-$); onde **encosta** no eixo $x$, $f(x) = 0$.",
+        "formalDefinition": "Com $\\Delta > 0$ (duas raízes $x_1 < x_2$): a função tem o **mesmo sinal de $a$ fora das raízes** ($x < x_1$ ou $x > x_2$) e o **sinal oposto ao de $a$ entre as raízes** ($x_1 < x < x_2$). Com $\\Delta = 0$ (raiz dupla $x_0$): tem sempre o mesmo sinal de $a$, exceto em $x_0$ onde vale $0$. Com $\\Delta < 0$ (nenhuma raiz real): tem **sempre o mesmo sinal de $a$** para todo $x \\in \\mathbb{R}$.",
+        "figure": {
+          "src": "figures/n2-t02-sinal-parabola.svg",
+          "alt": "Dois diagramas de sinal da parábola com Δ > 0: para a > 0 positiva fora das raízes e negativa dentro; para a < 0 negativa fora das raízes e positiva dentro."
+        }
+      },
+      {
+        "type": "mechanism",
+        "title": "Roteiro em 3 Passos para Qualquer Inequação do 2º Grau",
+        "steps": [
+          "Transfira todos os termos para o primeiro membro deixando $0$ à direita ($ax^2 + bx + c \\lesseqgtr 0$).",
+          "Encontre as raízes reais da equação associada $ax^2 + bx + c = 0$ (por Soma/Produto ou Bhaskara) e desenhe a reta horizontal com a parábola abrindo para cima ($a > 0$) ou para baixo ($a < 0$).",
+          "Pinte a região pedida pela desigualdade ($+$ para $> 0$, $-$ para $< 0$) e verifique se as raízes ficam fechadas ($\\ge, \\le$) ou abertas ($>, <$)."
+        ],
+        "summary": "Desenhar o arco sobre o eixo $x$ torna impossível confundir 'entre as raízes' com 'fora das raízes'."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado exige que ax² + bx + c > 0 seja verdadeira para **todo** número real x (positividade absoluta).",
+        "rule": "Exija duas condições simultâneas: concavidade para cima (**$a > 0$**) e ausência de contato com o eixo horizontal (**$\\Delta < 0$**)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t02-l04-ex01",
+      "title": "Intervalo de tempo acima de uma altura mínima",
+      "statement": "A altura h(t) (em metros) de um drone em manobra parabólica é dada por h(t) = −2t² + 16t (para t ≥ 0). Durante quantos segundos o drone permanece a uma altura maior ou igual a 24 m?",
+      "extractedData": [
+        "Condição: $-2t^2 + 16t \\ge 24$"
+      ],
+      "strategy": "Passar $24$ para o primeiro membro, simplificar dividindo por $-2$ (**invertendo o sinal**!) e resolver a inequação do 2º grau.",
+      "steps": [
+        {
+          "reasoning": "Rearranjamos e dividimos toda a inequação por $-2$ (invertendo $\\ge$ para $\\le$):",
+          "expression": "$-2t^2 + 16t - 24 \\ge 0 \\xrightarrow{\\div (-2)} t^2 - 8t + 12 \\le 0$"
+        },
+        {
+          "reasoning": "As raízes são $2$ e $6$ ($S = 8, P = 12$); com $a = 1 > 0$, a expressão é $\\le 0$ entre as raízes:",
+          "expression": "$2 \\le t \\le 6 \\implies \\Delta t = 6 - 2 = 4\\text{ s}$"
+        }
+      ],
+      "sanityCheck": "Em $t = 2$: $-8 + 32 = 24\\text{ m}$; em $t = 4$ (vértice): $-32 + 64 = 32\\text{ m} \\ge 24\\text{ m}$; em $t = 6$: $-72 + 96 = 24\\text{ m}$.",
+      "conclusion": "O drone permanece a pelo menos 24 m durante 4 segundos."
+    },
+    {
+      "id": "mat-n2-t02-l04-ex02",
+      "title": "Positividade absoluta de um trinômio do 2º grau",
+      "statement": "Para quais valores do parâmetro real k a expressão f(x) = x² − 6x + k é estritamente positiva para todo número real x?",
+      "extractedData": [
+        "Coeficientes: $a = 1$, $b = -6$, $c = k$",
+        "Condição: $f(x) > 0,\\; \\forall x \\in \\mathbb{R}$"
+      ],
+      "strategy": "Verificar $a > 0$ (já satisfeito por $a = 1$) e impor $\\Delta < 0$.",
+      "steps": [
+        {
+          "reasoning": "Montamos $\\Delta = b^2 - 4ac < 0$:",
+          "expression": "$(-6)^2 - 4(1)(k) < 0 \\implies 36 - 4k < 0$"
+        },
+        {
+          "reasoning": "Isolamos o parâmetro $k$:",
+          "expression": "$4k > 36 \\implies k > 9$"
+        }
+      ],
+      "sanityCheck": "Se $k = 9$, $f(x) = (x - 3)^2$, que zera em $x = 3$ (não é estritamente positiva!). Com $k > 9$, o mínimo $y_v = k - 9$ fica sempre acima de zero.",
+      "conclusion": "A expressão é sempre positiva para todo k > 9."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t02-l04-tr01",
+      "title": "Esquecer o caso Δ = 0 em inequação estrita (x − 3)² > 0",
+      "mistake": "Afirmar que $(x - 3)^2 > 0$ vale para todo $x \\in \\mathbb{R}$, esquecendo que em $x = 3$ a expressão vale **zero** (violando $>$).",
+      "fix": "Para $\\Delta = 0$ e $a > 0$: $f(x) \\ge 0$ vale para todo $x \\in \\mathbb{R}$, mas $f(x) > 0$ exige excluir a raiz ($x \\neq x_0$)."
+    },
+    {
+      "id": "mat-n2-t02-l04-tr02",
+      "title": "Não inverter a desigualdade ao multiplicar a inequação do 2º grau por −1",
+      "mistake": "Transformar $-x^2 + 14x - 40 > 0$ em $x^2 - 14x + 40 > 0$ mantendo o sinal $>$, o que troca o interior $(4, 10)$ pelo exterior.",
+      "fix": "Ou mantenha $a < 0$ e desenhe a parábola de boca para baixo ($\\cap$), ou multiplique por $-1$ **invertendo imediatamente** $>$ para $<$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t02-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O conjunto solução real da inequação $x^2 - 7x + 10 \\le 0$ é:",
+      "options": {
+        "A": "$x \\le 2 \\text{ ou } x \\ge 5$",
+        "B": "$2 < x < 5$",
+        "C": "$2 \\le x \\le 5$",
+        "D": "$-5 \\le x \\le -2$",
+        "E": "$x \\le 5$"
+      },
+      "answer": "C",
+      "resolution": "As raízes de $x^2 - 7x + 10 = 0$ são $2$ e $5$. Como $a = 1 > 0$ (concavidade para cima), a parábola fica abaixo ou sobre o eixo $x$ entre as raízes: $2 \\le x \\le 5$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t02-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Quantos números inteiros satisfazem a inequação estrita $-x^2 + 6x - 5 > 0$?",
+      "options": {
+        "A": "$5$",
+        "B": "$4$",
+        "C": "$2$",
+        "D": "$6$",
+        "E": "$3$"
+      },
+      "answer": "E",
+      "resolution": "As raízes de $-x^2 + 6x - 5 = 0$ são $1$ e $5$. Como $a = -1 < 0$ (boca para baixo), a expressão é estritamente positiva entre as raízes: $1 < x < 5$. Os inteiros são $\\{2, 3, 4\\}$, ou seja, $3$ números (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t02-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O conjunto solução, em $\\mathbb{R}$, da inequação $x^2 - 6x + 9 > 0$ é:",
+      "options": {
+        "A": "$\\mathbb{R}$ (todos os números reais).",
+        "B": "$\\{x \\in \\mathbb{R} \\mid x \\neq 3\\}$.",
+        "C": "$\\{x \\in \\mathbb{R} \\mid x > 3\\}$.",
+        "D": "$\\emptyset$ (conjunto vazio).",
+        "E": "$\\{3\\}$."
+      },
+      "answer": "B",
+      "resolution": "Fatorando o trinômio quadrado perfeito: $(x - 3)^2 > 0$. Todo quadrado de número real é positivo, exceto quando a base é zero ($x = 3$). Logo, $S = \\{x \\in \\mathbb{R} \\mid x \\neq 3\\}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t02-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para que a desigualdade $x^2 - 4x + k > 0$ seja verdadeira para **todo** número real $x$, a constante $k$ deve satisfazer:",
+      "options": {
+        "A": "$k \\ge 4$",
+        "B": "$k < 4$",
+        "C": "$k > 4$",
+        "D": "$k > 16$",
+        "E": "$k > 0$"
+      },
+      "answer": "C",
+      "resolution": "Como $a = 1 > 0$, para que a parábola nunca toque nem cruze o eixo $x$, exigimos $\\Delta < 0$: $(-4)^2 - 4(1)(k) < 0 \\implies 16 - 4k < 0 \\implies k > 4$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t02-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "O lucro líquido diário $L(x)$ (em milhares de reais) de uma cooperativa de embalagens em função do número inteiro $x$ de lotes fabricados é modelado por $L(x) = -x^2 + 14x - 40$.",
+      "command": "Quantas quantidades inteiras distintas de lotes $x$ garantem à cooperativa um lucro diário **estritamente positivo** ($L(x) > 0$)?",
+      "options": {
+        "A": "$7$",
+        "B": "$6$",
+        "C": "$4$",
+        "D": "$5$",
+        "E": "$8$"
+      },
+      "answer": "D",
+      "resolution": "Encontrando as raízes de $-x^2 + 14x - 40 = 0 \\iff x^2 - 14x + 40 = 0$: $x_1 = 4$ e $x_2 = 10$. Como $a = -1 < 0$, $L(x) > 0$ no intervalo aberto $4 < x < 10$, cujos inteiros são $\\{5, 6, 7, 8, 9\\}$, totalizando $5$ quantidades (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t02-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um treinamento de lançamento vertical de foguete experimental, a altura $h(t)$ (em metros) em função do tempo $t$ (em segundos) após a ignição obedece a $h(t) = -5t^2 + 40t$. Uma câmera panorâmica só consegue registrar telemetria óptica enquanto o foguete estiver a uma altura **maior ou igual a $60\\text{ m}$**.",
+      "command": "Durante quantos segundos a câmera panorâmica consegue registrar a telemetria óptica do foguete?",
+      "options": {
+        "A": "$2\\text{ s}$",
+        "B": "$6\\text{ s}$",
+        "C": "$8\\text{ s}$",
+        "D": "$3\\text{ s}$",
+        "E": "$4\\text{ s}$"
+      },
+      "answer": "E",
+      "resolution": "Resolvendo $-5t^2 + 40t \\ge 60 \\xrightarrow{\\div (-5)} t^2 - 8t + 12 \\le 0$: as raízes são $2$ e $6$, logo $2 \\le t \\le 6$. O intervalo de duração é $6 - 2 = 4\\text{ s}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t02-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Um software de engenharia estrutural calcula o coeficiente de segurança de uma viga pela expressão real $S(x) = \\sqrt{-x^2 + 9x - 14}$, onde $x$ é a posição de carga (em metros). O algoritmo só aceita valores de $x$ para os quais o radicando é maior ou igual a zero.",
+      "command": "Qual é o intervalo de valores reais de $x$ aceito pelo algoritmo?",
+      "options": {
+        "A": "$[2,\\; 7]$",
+        "B": "$(-\\infty,\\; 2] \\cup [7,\\; +\\infty)$",
+        "C": "$(2,\\; 7)$",
+        "D": "$[0,\\; 9]$",
+        "E": "$[-7,\\; -2]$"
+      },
+      "answer": "A",
+      "resolution": "Impondo $-x^2 + 9x - 14 \\ge 0 \\iff x^2 - 9x + 14 \\le 0$: por Soma ($9$) e Produto ($14$), as raízes são $2$ e $7$. Como $a = 1 > 0$ após a troca de sinal, a solução é o intervalo fechado $[2, 7]$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t02-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "O consumo específico de combustível $C(v)$ de uma embarcação de patrulha varia com sua velocidade de cruzeiro $v$ (em nós) segundo $C(v) = v^2 - 12v + 45$. Para operar na faixa verde de economia, exige-se $C(v) \\le 18$.",
+      "command": "Qual é a amplitude (diferença entre a velocidade máxima e a mínima) da faixa verde de operação?",
+      "options": {
+        "A": "$3\\text{ nós}$",
+        "B": "$6\\text{ nós}$",
+        "C": "$9\\text{ nós}$",
+        "D": "$12\\text{ nós}$",
+        "E": "$4\\text{ nós}$"
+      },
+      "answer": "B",
+      "resolution": "De $v^2 - 12v + 45 \\le 18$, obtemos $v^2 - 12v + 27 \\le 0$. As raízes são $3$ e $9$ ($3 + 9 = 12$ e $3 \\times 9 = 27$), logo a faixa verde é $3 \\le v \\le 9$, cuja amplitude vale $9 - 3 = 6\\text{ nós}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t02-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "No ajuste de um filtro eletrônico, o parâmetro de ganho $x$ deve atender à condição de estabilidade expressa pela inequação-quociente $\\frac{x^2 - 5x + 6}{x - 4} \\le 0$.",
+      "command": "O conjunto de todos os valores reais de $x$ que satisfazem essa condição de estabilidade é:",
+      "options": {
+        "A": "$[2,\\; 3] \\cup (4,\\; +\\infty)$",
+        "B": "$(-\\infty,\\; 2] \\cup [3,\\; 4]$",
+        "C": "$(-\\infty,\\; 2] \\cup [3,\\; 4)$",
+        "D": "$[2,\\; 4)$",
+        "E": "$[3,\\; 4)$"
+      },
+      "answer": "C",
+      "resolution": "O numerador $x^2 - 5x + 6 = (x - 2)(x - 3)$ tem raízes fechadas $2$ e $3$ ($+$ fora, $-$ entre $2$ e $3$), e o denominador $(x - 4)$ tem raiz aberta $4$ ($-$ antes de $4$, $+$ depois). Pelo quadro de sinais, o quociente é $\\le 0$ em $(-\\infty, 2]$ e em $[3, 4)$ (alternativa C; o distrator B inclui $x = 4$)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t02-l04-c01",
+      "kind": "formula",
+      "front": "Quando $f(x) = ax^2 + bx + c$ tem duas raízes reais ($\\Delta > 0$), onde ela tem o mesmo sinal de $a$ e onde tem o sinal oposto?",
+      "back": "**Fora das raízes:** mesmo sinal de $a$ · **Entre as raízes:** sinal oposto ao de $a$."
+    },
+    {
+      "id": "mat-n2-t02-l04-c02",
+      "kind": "formula",
+      "front": "Quais duas condições garantem que $ax^2 + bx + c > 0$ para **todo** número real $x$ (positividade absoluta)?",
+      "back": "**$a > 0$** (concavidade para cima) **e** **$\\Delta < 0$** (nenhuma raiz real, parábola inteiramente acima do eixo $x$)."
+    },
+    {
+      "id": "mat-n2-t02-l04-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é o conjunto solução de $(x - k)^2 > 0$ versus $(x - k)^2 \\ge 0$?",
+      "back": "$(x - k)^2 \\ge 0 \\implies \\mathbb{R}$ · $(x - k)^2 > 0 \\implies \\mathbb{R} - \\{k\\}$ (em $x = k$ vale zero, não estritamente positivo!)."
+    },
+    {
+      "id": "mat-n2-t02-l04-c04",
+      "kind": "pegadinha",
+      "front": "Ao multiplicar $-x^2 + 14x - 40 > 0$ por $-1$ para deixar $a > 0$, o que muda na inequação?",
+      "back": "Todos os sinais trocam **e** o operador inverte: vira $x^2 - 14x + 40 < 0$."
+    },
+    {
+      "id": "mat-n2-t02-l04-c05",
+      "kind": "relacao",
+      "front": "Como determinar o domínio real de uma função irracional do tipo $f(x) = \\sqrt{ax^2 + bx + c}$?",
+      "back": "Impondo a inequação do 2º grau $ax^2 + bx + c \\ge 0$ (radicando não negativo)."
+    },
+    {
+      "id": "mat-n2-t02-l04-c06",
+      "kind": "relacao",
+      "front": "Em uma função lucro $L(x) = ax^2 + bx + c$ com $a < 0$ e raízes $x_1 < x_2$, em que região o lucro é positivo?",
+      "back": "No intervalo **entre as duas raízes** ($x_1 < x < x_2$), onde o arco da parábola está acima do eixo horizontal."
+    }
+  ]
+}

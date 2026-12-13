@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t02-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Vértice da parábola (xv, yv), imagem e problemas de máximo e mínimo",
+  "subtitle": "Coordenadas do vértice, atalho do ponto médio das raízes, conjunto imagem e otimização de receita, lucro e área",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular $x_v$ e $y_v$ com rapidez tanto por $-\\frac{b}{2a}$ e $f(x_v)$ quanto pelo atalho do ponto médio das raízes $\\frac{x_1 + x_2}{2}$.",
+    "Determinar o conjunto imagem de funções quadráticas ($[y_v, +\\infty)$ para $a > 0$; $(-\\infty, y_v]$ para $a < 0$).",
+    "Modelar e resolver problemas campeões do ENEM de receita máxima, lucro máximo, área cercada máxima e altura máxima sem trocar $x_v$ por $y_v$."
+  ],
+  "prerequisites": ["mat-n2-t02-l02"],
+  "theory": {
+    "hook": "'Qual preço maximiza a receita?' ou 'Qual é a receita máxima possível?' Essas duas perguntas caem quase todo ano no ENEM e têm a mesma parábola — mas a primeira pede **$x_v$** (ou o preço em função de $x_v$) e a segunda pede **$y_v$**. Dominar essa distinção vale pontos garantidos na TRI.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Coordenadas do Vértice e Conjunto Imagem",
+        "latex": "x_v = -\\frac{b}{2a} = \\frac{x_1 + x_2}{2}, \\qquad y_v = -\\frac{\\Delta}{4a} = f(x_v)",
+        "variables": [
+          { "symbol": "x_v", "meaning": "Abscissa do ótimo: ONDE ocorre o máximo ou mínimo (tempo, preço, número de aumentos)", "unitSI": "unidade de x" },
+          { "symbol": "y_v", "meaning": "Ordenada do ótimo: QUAL é o valor máximo (a < 0) ou mínimo (a > 0) atingido (receita, área, altura)", "unitSI": "unidade de y" }
+        ],
+        "proportionality": "Quando $a < 0$ (concavidade para baixo), a função tem **valor máximo** $y_v$ e imagem $\\operatorname{Im}(f) = (-\\infty, y_v]$; quando $a > 0$ (concavidade para cima), tem **valor mínimo** $y_v$ e imagem $\\operatorname{Im}(f) = [y_v, +\\infty)$.",
+        "conditions": "Na prática, calcular $y_v = f(x_v)$ (substituindo $x_v$ na fórmula) é quase sempre muito mais rápido e menos sujeito a erro de sinal do que calcular $-\\frac{\\Delta}{4a}$."
+      },
+      {
+        "type": "concept",
+        "title": "O Atalho de Ouro em Produtos (p₀ + kx)(q₀ − mx)",
+        "intuition": "Em problemas de precificação ou densidade de plantio, a função já nasce **fatorada**: $R(x) = (200 + 10x)(60 - 2x)$. Você **não precisa expandir** o polinômio para achar $x_v$!",
+        "formalDefinition": "Basta zerar mentalmente cada parêntese para ler as duas raízes ($x_1 = -20$ e $x_2 = 30$) e tirar a **média aritmética** delas: $x_v = \\frac{-20 + 30}{2} = 5$. Depois substitua $x = 5$ direto nos parênteses para obter tanto o preço ótimo ($200 + 50 = 250$) quanto a receita máxima ($250 \\times 50 = 12\\,500$) em 15 segundos!",
+        "figure": {
+          "src": "figures/n2-t02-vertice-otimizacao.svg",
+          "alt": "Parábola com concavidade para baixo destacando o vértice de máximo V(xᵥ, yᵥ) no ponto médio das raízes x₁ e x₂ e diferenciando xᵥ (onde ocorre) de yᵥ (valor máximo)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Decidir se o comando pede x_v, y_v ou uma expressão derivada de x_v (como o novo preço p₀ + k·x_v).",
+        "rule": "Cheque a **unidade** da pergunta: se pede 'em quantos segundos', 'quantos reais de aumento' ou 'qual preço', use $x_v$ (e substitua na expressão do preço se $x$ for o número de aumentos!); se pede 'qual a altura máxima', 'qual a área máxima' ou 'qual a arrecadação máxima', calcule $y_v = f(x_v)$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t02-l03-ex01",
+      "title": "Otimização de receita pelo atalho das raízes sem expandir",
+      "statement": "Uma companhia aérea vende 120 passagens por voo quando a tarifa custa R\\$ 300,00. Uma pesquisa indica que, a cada redução de R\\$ 20,00 na tarifa (x reduções), vendem-se 10 passagens a mais. Qual tarifa maximiza a receita por voo e qual é essa receita máxima?",
+      "extractedData": [
+        "Tarifa: $(300 - 20x)$ · Passageiros: $(120 + 10x)$",
+        "Receita: $R(x) = (300 - 20x)(120 + 10x)$"
+      ],
+      "strategy": "Ler as raízes zerando cada parêntese, tirar a média para obter $x_v$ e substituir $x_v$ nos fatores.",
+      "steps": [
+        {
+          "reasoning": "Achamos as duas raízes e seu ponto médio $x_v$ sem expandir:",
+          "expression": "$300 - 20x = 0 \\implies x_1 = 15; \\quad 120 + 10x = 0 \\implies x_2 = -12 \\implies x_v = \\frac{15 + (-12)}{2} = 1{,}5$"
+        },
+        {
+          "reasoning": "Substituímos $x_v = 1{,}5$ na tarifa e na quantidade de passagens:",
+          "expression": "$p_{\\text{ótimo}} = 300 - 20(1{,}5) = \\text{R\\$ } 270{,}00; \\quad q = 120 + 15 = 135 \\implies R_{\\max} = 270 \\times 135 = \\text{R\\$ } 36\\,450{,}00$"
+        }
+      ],
+      "sanityCheck": "Em $x = 0$, $R = 300 \\times 120 = 36\\,000$; em $x = 1{,}5$, $R = 36\\,450 > 36\\,000$; em $x = 3$, $240 \\times 150 = 36\\,000$ (simétrico!).",
+      "conclusion": "A tarifa ótima é R\\$ 270,00, gerando receita máxima de R\\$ 36 450,00 por voo."
+    },
+    {
+      "id": "mat-n2-t02-l03-ex02",
+      "title": "Área máxima cercada aproveitando um muro existente",
+      "statement": "Um agricultor dispõe de 60 m de tela para cercar uma horta retangular utilizando um muro reto já existente como um dos quatro lados (ou seja, a tela cercará apenas 3 lados). Quais dimensões maximizam a área da horta e qual é essa área máxima?",
+      "extractedData": [
+        "Lados perpendiculares ao muro: $x$ e $x$ · Lado paralelo ao muro: $y = 60 - 2x$",
+        "Área: $A(x) = x(60 - 2x)$"
+      ],
+      "strategy": "Zerar os fatores $x = 0$ e $60 - 2x = 0$, achar $x_v$ pela média e calcular $y$ e $A(x_v)$.",
+      "steps": [
+        {
+          "reasoning": "As raízes de $A(x) = x(60 - 2x)$ são $0$ e $30$, logo o vértice está no ponto médio:",
+          "expression": "$x_v = \\frac{0 + 30}{2} = 15\\text{ m} \\implies y = 60 - 2(15) = 30\\text{ m}$"
+        },
+        {
+          "reasoning": "Calculamos a área máxima substituindo $x_v = 15\\text{ m}$:",
+          "expression": "$A_{\\max} = 15 \\times 30 = 450\\text{ m}^2$"
+        }
+      ],
+      "sanityCheck": "Se fosse um quadrado de $20 \\times 20$ ($3$ lados $= 60\\text{ m}$), a área seria apenas $400\\text{ m}^2 < 450\\text{ m}^2$!",
+      "conclusion": "As dimensões ótimas são 15 m por 30 m, com área máxima de 450 m²."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t02-l03-tr01",
+      "title": "Responder x_v (número de aumentos) quando o comando pede o novo preço ou a receita máxima",
+      "mistake": "Em $R(x) = (200 + 10x)(60 - 2x)$, achar corretamente $x_v = 5$ e marcar '$5$' quando o comando pergunta qual preço de diária maximiza a receita (R\\$ 250,00).",
+      "fix": "Anote no topo do rascunho o significado de $x$ e substitua $x_v$ de volta na grandeza exata pedida no comando."
+    },
+    {
+      "id": "mat-n2-t02-l03-tr02",
+      "title": "Maximizar a receita bruta quando a questão pede o lucro máximo",
+      "mistake": "Com custo unitário de R\\$ 20,00 e demanda $q = 120 - 2p$, maximizar $p(120 - 2p)$ achando $p = 30$ em vez de maximizar $(p - 20)(120 - 2p)$ achando $p = 40$.",
+      "fix": "Lucro é sempre **Receita menos Custo**: monte $(p - c_{\\text{unit}})\\cdot q(p) - C_{\\text{fixo}}$ antes de calcular o vértice!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t02-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "As coordenadas do vértice $V(x_v, y_v)$ da parábola definida por $f(x) = x^2 - 6x + 5$ são:",
+      "options": {
+        "A": "$(-3, 32)$",
+        "B": "$(3, 4)$",
+        "C": "$(6, 5)$",
+        "D": "$(-3, -4)$",
+        "E": "$(3, -4)$"
+      },
+      "answer": "E",
+      "resolution": "Calculando $x_v = -\\frac{-6}{2(1)} = 3$ e substituindo na lei: $y_v = f(3) = 3^2 - 6(3) + 5 = 9 - 18 + 5 = -4$. Logo, $V(3, -4)$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t02-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "O conjunto imagem $\\operatorname{Im}(f)$ da função real $f(x) = -2x^2 + 8x + 1$ é o intervalo:",
+      "options": {
+        "A": "$(-\\infty,\\; 9]$",
+        "B": "$[9,\\; +\\infty)$",
+        "C": "$(-\\infty,\\; 2]$",
+        "D": "$(-\\infty,\\; 17]$",
+        "E": "$[1,\\; 9]$"
+      },
+      "answer": "A",
+      "resolution": "Como $a = -2 < 0$, a parábola tem ponto de máximo em $x_v = -\\frac{8}{2(-2)} = 2$ com valor máximo $y_v = f(2) = -2(4) + 8(2) + 1 = 9$. Logo, $\\operatorname{Im}(f) = (-\\infty, 9]$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t02-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para a função receita modelada na forma fatorada $R(x) = (20 + 2x)(100 - 5x)$ (em reais), o valor **máximo** da receita é:",
+      "options": {
+        "A": "R\\$ 2 000,00",
+        "B": "R\\$ 2 100,00",
+        "C": "R\\$ 2 400,00",
+        "D": "R\\$ 2 500,00",
+        "E": "R\\$ 2 250,00"
+      },
+      "answer": "E",
+      "resolution": "Zerando os fatores, as raízes são $x_1 = -10$ e $x_2 = 20$. Pelo ponto médio: $x_v = \\frac{-10 + 20}{2} = 5$. Substituindo em $R(5) = (20 + 10)(100 - 25) = 30 \\times 75 = \\text{R\\$ } 2\\,250{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t02-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O custo operacional diário (em reais) de uma bomba industrial em função da vazão $x$ é dado por $C(x) = 2x^2 - 40x + 350$. O **menor** custo operacional diário possível é:",
+      "options": {
+        "A": "R\\$ 150,00",
+        "B": "R\\$ 10,00",
+        "C": "R\\$ 350,00",
+        "D": "R\\$ 200,00",
+        "E": "R\\$ 100,00"
+      },
+      "answer": "A",
+      "resolution": "Como $a = 2 > 0$, o mínimo ocorre em $x_v = -\\frac{-40}{2(2)} = 10$ (distrator B). O custo mínimo vale $C(10) = 2(100) - 40(10) + 350 = 200 - 400 + 350 = \\text{R\\$ } 150{,}00$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t02-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um parque ecológico dispõe de exatamente $80\\text{ m}$ de gradil metálico para delimitar um recinto retangular de reabilitação de aves, aproveitando um paredão de pedra retilíneo já existente como um dos lados maiores do retângulo (o gradil cercará apenas os outros três lados).",
+      "command": "Qual é a **área máxima** possível, em metros quadrados, para esse recinto retangular?",
+      "options": {
+        "A": "$400$",
+        "B": "$800$",
+        "C": "$640$",
+        "D": "$1\\,600$",
+        "E": "$600$"
+      },
+      "answer": "B",
+      "resolution": "Chamando de $x$ cada lado perpendicular ao paredão, o lado paralelo mede $(80 - 2x)$ e a área vale $A(x) = x(80 - 2x)$. As raízes são $0$ e $40$, logo $x_v = 20\\text{ m}$ e o lado paralelo mede $40\\text{ m}$. A área máxima é $20 \\times 40 = 800\\text{ m}^2$ (alternativa B; o distrator A cerca os 4 lados)."
+    },
+    {
+      "id": "mat-n2-t02-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um hotel de negócios mantém média de $60$ apartamentos ocupados por noite quando a diária custa R\\$ 200,00. O gerente constatou que, para cada acréscimo de R\\$ 10,00 na diária ($x$ acréscimos), o hotel deixa de ocupar $2$ apartamentos por noite.",
+      "command": "Qual valor de diária o gerente deve fixar para obter a **maior receita diária possível**?",
+      "options": {
+        "A": "R\\$ 205,00",
+        "B": "R\\$ 300,00",
+        "C": "R\\$ 250,00",
+        "D": "R\\$ 240,00",
+        "E": "R\\$ 260,00"
+      },
+      "answer": "C",
+      "resolution": "A receita é $R(x) = (200 + 10x)(60 - 2x)$, cujas raízes são $x_1 = -20$ e $x_2 = 30$. O ótimo ocorre em $x_v = \\frac{-20 + 30}{2} = 5$ acréscimos. Assim, a diária ótima é $200 + 10(5) = \\text{R\\$ } 250{,}00$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t02-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um foguete sinalizador é disparado verticalmente do topo de uma plataforma elevada. Sua altura $h(t)$ em relação ao nível do mar (em metros), após $t$ segundos do disparo, é descrita pela função $h(t) = -5t^2 + 30t + 20$.",
+      "command": "Qual é a **altura máxima** atingida pelo foguete sinalizador em relação ao nível do mar?",
+      "options": {
+        "A": "$45\\text{ m}$",
+        "B": "$50\\text{ m}$",
+        "C": "$60\\text{ m}$",
+        "D": "$65\\text{ m}$",
+        "E": "$75\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "O instante de ápice é $t_v = -\\frac{30}{2(-5)} = 3\\text{ s}$. Substituindo na lei: $h_{\\max} = -5(3)^2 + 30(3) + 20 = -45 + 90 + 20 = 65\\text{ m}$ (alternativa D; o distrator A esquece os $20\\text{ m}$ iniciais)."
+    },
+    {
+      "id": "mat-n2-t02-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um talhão de pomar contém atualmente $40$ laranjeiras, cada uma produzindo em média $500$ frutos por safra. Estudos agronômicos mostram que, para cada nova laranjeira plantada nesse mesmo espaço ($x$ árvores extras), a competição por nutrientes reduz em $10$ frutos a produção média de **cada** árvore do talhão.",
+      "command": "Qual deve ser o **número total de laranjeiras** no talhão para maximizar a produção total de frutos da safra?",
+      "options": {
+        "A": "$5$",
+        "B": "$50$",
+        "C": "$40$",
+        "D": "$60$",
+        "E": "$45$"
+      },
+      "answer": "E",
+      "resolution": "A produção total é $P(x) = (40 + x)(500 - 10x)$, com raízes $x_1 = -40$ e $x_2 = 50$. O máximo ocorre em $x_v = \\frac{-40 + 50}{2} = 5$ árvores extras (distrator A). Logo, o total ótimo no talhão é $40 + 5 = 45$ laranjeiras (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t02-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma microindústria comercializa um sensor ao preço unitário $p$ (em reais) com demanda mensal dada por $q(p) = 120 - 2p$. Sabe-se que o custo de fabricação é de R\\$ 20,00 por unidade produzida, além de um custo fixo mensal de R\\$ 400,00.",
+      "command": "Qual preço unitário $p$ maximiza o **lucro líquido mensal** dessa microindústria?",
+      "options": {
+        "A": "R\\$ 40,00",
+        "B": "R\\$ 30,00",
+        "C": "R\\$ 50,00",
+        "D": "R\\$ 35,00",
+        "E": "R\\$ 45,00"
+      },
+      "answer": "A",
+      "resolution": "O lucro líquido é $L(p) = (p - 20)(120 - 2p) - 400$. Como o custo fixo ($-400$) apenas desloca a parábola verticalmente sem alterar $p_v$, o máximo ocorre no ponto médio das raízes do termo variável ($p_1 = 20$ e $p_2 = 60$): $p_v = \\frac{20 + 60}{2} = \\text{R\\$ } 40{,}00$ (alternativa A; o distrator B maximiza apenas a receita)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t02-l03-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas das coordenadas do vértice $(x_v, y_v)$ da parábola $f(x) = ax^2 + bx + c$?",
+      "back": "$x_v = -\\frac{b}{2a} = \\frac{x_1 + x_2}{2}$ e $y_v = -\\frac{\\Delta}{4a} = f(x_v)$."
+    },
+    {
+      "id": "mat-n2-t02-l03-c02",
+      "kind": "relacao",
+      "front": "Como achar o ponto ótimo de uma função receita já fatorada $R(x) = (p_0 + kx)(q_0 - mx)$ sem expandir o polinômio?",
+      "back": "Zere cada parêntese para achar as raízes $x_1$ e $x_2$ e tome a média: $x_v = \\frac{x_1 + x_2}{2}$."
+    },
+    {
+      "id": "mat-n2-t02-l03-c03",
+      "kind": "definicao",
+      "front": "Qual é o conjunto imagem $\\operatorname{Im}(f)$ de uma função quadrática quando $a > 0$ e quando $a < 0$?",
+      "back": "$a > 0$ (mínimo): $[y_v,\\; +\\infty)$ · $a < 0$ (máximo): $(-\\infty,\\; y_v]$."
+    },
+    {
+      "id": "mat-n2-t02-l03-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em problemas de otimização, qual a diferença entre o que representam $x_v$ e $y_v$?",
+      "back": "**$x_v$** diz **ONDE** ocorre o ótimo (instante, quantidade de aumentos) · **$y_v$** diz **QUAL** é o valor ótimo (receita máxima, altura máxima)."
+    },
+    {
+      "id": "mat-n2-t02-l03-c05",
+      "kind": "pegadinha",
+      "front": "O preço que maximiza a **receita** $p \\cdot q(p)$ é o mesmo preço que maximiza o **lucro** $(p - c)\\cdot q(p) - C_f$?",
+      "back": "**Não!** Quando há custo unitário $c > 0$, o preço de lucro máximo é sempre maior que o de receita máxima."
+    },
+    {
+      "id": "mat-n2-t02-l03-c06",
+      "kind": "relacao",
+      "front": "Com perímetro de tela $P$ cercando apenas $3$ lados de um retângulo encostado em um muro, qual é a razão ótima entre os lados?",
+      "back": "O lado paralelo ao muro vale o **dobro** do lado perpendicular ($y = P/2$ e $x = P/4$), maximizando a área."
+    }
+  ]
+}

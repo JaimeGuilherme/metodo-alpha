@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t05-l06",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Esferas, hemisférios, secções planas e conservação de volume",
+  "subtitle": "Área 4πR², volume (4/3)πR³, corte plano (R² = d² + r²), fuso/cunha e imersão ou fundição de sólidos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular área da superfície esférica ($A = 4\\pi R^2$), volume da esfera ($V = \\frac{4}{3}\\pi R^3$) e área total de hemisférios fechados ($3\\pi R^2$).",
+    "Determinar o raio $r$ e a área $\\pi r^2$ de qualquer secção plana a distância $d$ do centro pela relação pitagórica $R^2 = d^2 + r^2$.",
+    "Resolver problemas clássicos do ENEM de **conservação de volume** (fundição de esferas, reenvase entre sólidos e elevação de nível de líquido por imersão)."
+  ],
+  "prerequisites": ["mat-n2-t05-l05"],
+  "theory": {
+    "hook": "Ao derreter $8$ esferas metálicas pequenas de raio $r$ para fundir uma única esfera maciça maior, o novo raio não é $8r$ — é apenas **$2r$**! Isso acontece porque o volume da esfera cresce com o **cubo do raio ($R^3$)**, um princípio de conservação volumétrica que o ENEM adora combinar com cilindros e hemisférios.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Área, Volume, Secção Plana, Fuso e Cunha Esféricos",
+        "latex": "A = 4\\pi R^2, \\qquad V = \\frac{4}{3}\\pi R^3, \\qquad R^2 = d^2 + r^2, \\qquad \\frac{A_{\\text{fuso}}}{4\\pi R^2} = \\frac{V_{\\text{cunha}}}{\\frac{4}{3}\\pi R^3} = \\frac{\\alpha}{360^\\circ}",
+        "variables": [
+          { "symbol": "R", "meaning": "Raio da esfera", "unitSI": "m" },
+          { "symbol": "d, r", "meaning": "Distância do plano de corte ao centro O da esfera e raio r do círculo de secção", "unitSI": "m" },
+          { "symbol": "\\alpha", "meaning": "Ângulo diedro (em graus) de um fuso (casca) ou cunha (gomo) esférico", "unitSI": "graus (°)" }
+        ],
+        "proportionality": "A área esférica cresce com **$R^2$** (vale exatamente $4$ círculos máximos!) e o volume cresce com **$R^3$**: dobrar o raio multiplica a área por $4$ e o volume por **$8$** ($2^3$).",
+        "conditions": "Atenção ao **hemisfério** (meia esfera): sua **casca curva** mede $2\\pi R^2$, mas se o hemisfério for **maciço/fechado** (com a base plana circular $\\pi R^2$), sua área total é **$3\\pi R^2$**!"
+      },
+      {
+        "type": "concept",
+        "title": "Secção Plana e Princípio da Conservação de Volume",
+        "intuition": "Qualquer corte plano em uma esfera produz um **círculo** (como cortar uma laranja). O raio da esfera $R$ é sempre a hipotenusa do triângulo retângulo formado com a distância $d$ ao centro e o raio $r$ do corte!",
+        "formalDefinition": "Em problemas de **imersão** (mergulhar $N$ esferas em um cilindro/prisma com água sem transbordar), o volume da camada de água que sobe iguala o volume total das esferas: $A_{\\text{base}} \\cdot \\Delta h = N \\cdot \\frac{4}{3}\\pi r^3$. Em problemas de **fundição**, o volume total se conserva: $N \\cdot \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi R^3 \\implies R = r\\sqrt[3]{N}$.",
+        "figure": {
+          "src": "figures/n2-t05-esfera-secao.svg",
+          "alt": "Esfera de centro O e raio R cortada por um plano a distância d do centro formando uma secção circular de raio r, com o triângulo retângulo destacado R² = d² + r²."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve fundir, derreter ou transferir líquido entre esfera, cilindro e cone.",
+        "rule": "**Iguale os volumes simbolicamente ANTES de substituir $\\pi$**! Em quase todos os itens do ENEM, $\\pi$ aparece nos dois lados da equação e se cancela integralmente, eliminando contas decimais demoradas."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t05-l06-ex01",
+      "title": "Secção plana em uma esfera (R² = d² + r²)",
+      "statement": "Uma esfera maciça de raio R = 10 cm é seccionada por um plano situado a uma distância d = 6 cm de seu centro. Determine a área do círculo formado nessa secção plana (em função de π).",
+      "extractedData": [
+        "$R = 10\\text{ cm}$ e $d = 6\\text{ cm}$"
+      ],
+      "strategy": "Aplicar $R^2 = d^2 + r^2$ para achar o raio $r$ da secção e calcular $A_{\\text{sec}} = \\pi r^2$.",
+      "steps": [
+        {
+          "reasoning": "Isolamos $r^2$ diretamente no triângulo pitagórico $(6, 8, 10)$:",
+          "expression": "$10^2 = 6^2 + r^2 \\implies r^2 = 100 - 36 = 64 \\implies r = 8\\text{ cm}$"
+        },
+        {
+          "reasoning": "Calculamos a área do círculo de secção:",
+          "expression": "$A_{\\text{sec}} = \\pi r^2 = 64\\pi\\text{ cm}^2$"
+        }
+      ],
+      "sanityCheck": "Note que nem era preciso extrair $\\sqrt{64}$ — o valor $r^2 = 64$ entra direto em $\\pi r^2 = 64\\pi\\text{ cm}^2$! E $r = 8 < R = 10$. Exato.",
+      "conclusion": "A área da secção plana é 64π cm²."
+    },
+    {
+      "id": "mat-n2-t05-l06-ex02",
+      "title": "Subida do nível de água ao imergir esferas em um cilindro",
+      "statement": "Um recipiente cilíndrico reto de raio interno R = 6 cm contém água até certa altura. Mergulham-se completamente 3 bolinhas esféricas maciças idênticas de raio r = 3 cm nesse recipiente, sem que a água transborde. Quantos centímetros o nível da água sobe?",
+      "extractedData": [
+        "Cilindro: $R = 6\\text{ cm}$ · $N = 3$ esferas de raio $r = 3\\text{ cm}$"
+      ],
+      "strategy": "Igualar o volume do cilindro de água deslocado ($\\pi R^2 \\Delta h$) ao volume das $3$ esferas ($3 \\cdot \\frac{4}{3}\\pi r^3$), cancelando $\\pi$ e o fator $3$.",
+      "steps": [
+        {
+          "reasoning": "Montamos a equação de conservação de volume:",
+          "expression": "$\\pi \\cdot 6^2 \\cdot \\Delta h = 3 \\cdot \\frac{4}{3}\\pi \\cdot 3^3$"
+        },
+        {
+          "reasoning": "Cancelamos $\\pi$ e o fator $3$ e isolamos $\\Delta h$:",
+          "expression": "$36 \\cdot \\Delta h = 4 \\cdot 27 = 108 \\implies \\Delta h = \\frac{108}{36} = 3\\text{ cm}$"
+        }
+      ],
+      "sanityCheck": "Sem usar nenhum valor aproximado de $\\pi$, a conta fecha exata em $\\Delta h = 3\\text{ cm}$!",
+      "conclusion": "O nível da água no cilindro sobe exatamente 3 cm."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t05-l06-tr01",
+      "title": "Esquecer o círculo da base na área total de um hemisfério maciço",
+      "mistake": "Para pintar toda a superfície externa de uma peça hemisférica maciça de raio $R$, calcular apenas metade da esfera ($2\\pi R^2$) e esquecer o fundo plano circular ($\\pi R^2$).",
+      "fix": "Casca aberta (ex.: cúpula de planetário) $\\to 2\\pi R^2$; peça maciça fechada (ex.: peso de papel hemisférico) $\\to 2\\pi R^2 + \\pi R^2 = 3\\pi R^2$!"
+    },
+    {
+      "id": "mat-n2-t05-l06-tr02",
+      "title": "Trocar 4/3 por 4 ou usar R² no volume da esfera",
+      "mistake": "Escrever $V = 4\\pi R^3$ ou $V = \\frac{4}{3}\\pi R^2$ por confusão com a fórmula da área $A = 4\\pi R^2$.",
+      "fix": "Confira sempre as dimensões: **área** é 2D ($R^2$, sem denominador: $4\\pi R^2$); **volume** é 3D ($R^3$, com denominador $3$: $\\frac{4}{3}\\pi R^3$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t05-l06-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma esfera tem raio $R = 3\\text{ cm}$. Sua área superficial e seu volume (em função de $\\pi$) são, respectivamente:",
+      "options": {
+        "A": "$36\\pi\\text{ cm}^2$ e $36\\pi\\text{ cm}^3$.",
+        "B": "$18\\pi\\text{ cm}^2$ e $36\\pi\\text{ cm}^3$.",
+        "C": "$36\\pi\\text{ cm}^2$ e $108\\pi\\text{ cm}^3$.",
+        "D": "$12\\pi\\text{ cm}^2$ e $27\\pi\\text{ cm}^3$.",
+        "E": "$27\\pi\\text{ cm}^2$ e $36\\pi\\text{ cm}^3$."
+      },
+      "answer": "A",
+      "resolution": "Área: $A = 4\\pi \\cdot 3^2 = 36\\pi\\text{ cm}^2$. Volume: $V = \\frac{4}{3}\\pi \\cdot 3^3 = 4\\pi \\cdot 9 = 36\\pi\\text{ cm}^3$ (para $R = 3$, ambos têm o mesmo valor numérico, alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l06-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma esfera de raio $R = 13\\text{ cm}$ é cortada por um plano a $5\\text{ cm}$ de seu centro. O raio $r$ do círculo obtido na secção plana mede:",
+      "options": {
+        "A": "$8\\text{ cm}$",
+        "B": "$12\\text{ cm}$",
+        "C": "$10\\text{ cm}$",
+        "D": "$9\\text{ cm}$",
+        "E": "$14\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Por $R^2 = d^2 + r^2$: $13^2 = 5^2 + r^2 \\implies r^2 = 169 - 25 = 144 \\implies r = 12\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l06-f03",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma laranja esférica de raio $R = 6\\text{ cm}$ é dividida em $12$ gomos (cunhas esféricas) congruentes de ângulo central $30^\\circ$ cada. O volume de um único gomo é:",
+      "options": {
+        "A": "$12\\pi\\text{ cm}^3$",
+        "B": "$18\\pi\\text{ cm}^3$",
+        "C": "$24\\pi\\text{ cm}^3$",
+        "D": "$36\\pi\\text{ cm}^3$",
+        "E": "$48\\pi\\text{ cm}^3$"
+      },
+      "answer": "C",
+      "resolution": "Volume total da esfera: $V = \\frac{4}{3}\\pi \\cdot 6^3 = \\frac{4}{3}\\pi \\cdot 216 = 288\\pi\\text{ cm}^3$. Dividindo por $12$ gomos ($30^\\circ/360^\\circ = 1/12$): $V_{\\text{cunha}} = \\frac{288\\pi}{12} = 24\\pi\\text{ cm}^3$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l06-f04",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A superfície externa total de um peso de papel maciço em formato de hemisfério (meia esfera fechada) de raio $R = 4\\text{ cm}$ mede:",
+      "options": {
+        "A": "$16\\pi\\text{ cm}^2$",
+        "B": "$32\\pi\\text{ cm}^2$",
+        "C": "$64\\pi\\text{ cm}^2$",
+        "D": "$48\\pi\\text{ cm}^2$",
+        "E": "$24\\pi\\text{ cm}^2$"
+      },
+      "answer": "D",
+      "resolution": "Somando a casca hemisférica ($2\\pi R^2$) com o círculo plano da base ($\\pi R^2$): $A_T = 3\\pi R^2 = 3\\pi \\cdot 16 = 48\\pi\\text{ cm}^2$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t05-l06-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um ourives derrete $27$ pequenas esferas de ouro idênticas, cada uma de raio $r = 2\\text{ mm}$, para fundir uma única esfera maciça maior, sem perda de metal.",
+      "command": "Qual será o raio $R$ da nova esfera de ouro obtida?",
+      "options": {
+        "A": "$6\\text{ mm}$",
+        "B": "$9\\text{ mm}$",
+        "C": "$18\\text{ mm}$",
+        "D": "$54\\text{ mm}$",
+        "E": "$12\\text{ mm}$"
+      },
+      "answer": "A",
+      "resolution": "Igualando os volumes: $\\frac{4}{3}\\pi R^3 = 27 \\cdot \\frac{4}{3}\\pi r^3 \\implies R^3 = 27r^3 \\implies R = 3r = 3 \\cdot 2 = 6\\text{ mm}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l06-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "A cúpula de um observatório astronômico tem o formato de uma semiesfera oca (apenas a casca externa curva) de diâmetro interno/externo aproximado igual a $10\\text{ m}$. Adotando $\\pi \\approx 3{,}14$, um pintor aplicará tinta refletiva em toda a superfície curva externa dessa cúpula.",
+      "command": "Qual é a área aproximada que será pintada?",
+      "options": {
+        "A": "$78{,}5\\text{ m}^2$",
+        "B": "$157{,}0\\text{ m}^2$",
+        "C": "$235{,}5\\text{ m}^2$",
+        "D": "$314{,}0\\text{ m}^2$",
+        "E": "$628{,}0\\text{ m}^2$"
+      },
+      "answer": "B",
+      "resolution": "Com raio $R = 10/2 = 5\\text{ m}$, a área da casca hemisférica é $A = 2\\pi R^2 = 2 \\cdot 3{,}14 \\cdot 25 = 50 \\cdot 3{,}14 = 157{,}0\\text{ m}^2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l06-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Em um laboratório de física, um técnico mergulha completamente $6$ esferas metálicas idênticas de raio $2\\text{ cm}$ em uma proveta cilíndrica de raio interno $4\\text{ cm}$ contendo água, sem que haja transbordamento.",
+      "command": "Qual é a elevação exata ($\\Delta h$) do nível da água nessa proveta?",
+      "options": {
+        "A": "$1\\text{ cm}$",
+        "B": "$2\\text{ cm}$",
+        "C": "$4\\text{ cm}$",
+        "D": "$6\\text{ cm}$",
+        "E": "$8\\text{ cm}$"
+      },
+      "answer": "C",
+      "resolution": "Conservação de volume: $\\pi \\cdot 4^2 \\cdot \\Delta h = 6 \\cdot \\frac{4}{3}\\pi \\cdot 2^3 \\implies 16\\pi \\Delta h = 8\\pi \\cdot 8 = 64\\pi \\implies \\Delta h = \\frac{64}{16} = 4\\text{ cm}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l06-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma sorveteria serve uma bola de sorvete perfeitamente esférica de raio $3\\text{ cm}$ apoiada sobre uma casquinha cônica reta de raio interno $3\\text{ cm}$ e altura interna $12\\text{ cm}$. Suponha que toda a bola de sorvete derreta e escorra inteiramente para dentro da casquinha.",
+      "command": "Qual fração da capacidade total da casquinha cônica ficará preenchida pelo sorvete derretido?",
+      "options": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{2}{3}$",
+        "D": "$1$ (preenche exatamente toda a casquinha, sem transbordar).",
+        "E": "$\\frac{3}{4}$"
+      },
+      "answer": "D",
+      "resolution": "Volume da bola esférica: $V_{\\text{esf}} = \\frac{4}{3}\\pi \\cdot 3^3 = 36\\pi\\text{ cm}^3$. Volume da casquinha cônica: $V_{\\text{cone}} = \\frac{1}{3}\\pi \\cdot 3^2 \\cdot 12 = 36\\pi\\text{ cm}^3$. Como $V_{\\text{esf}} / V_{\\text{cone}} = 1$, preenche exatamente toda a casquinha (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l06-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma cápsula farmacêutica fechada tem formato composto por um cilindro reto central de raio $R = 3\\text{ mm}$ e comprimento $L = 10\\text{ mm}$, fechado em suas duas extremidades por dois hemisférios (meias esferas) de mesmo raio $R = 3\\text{ mm}$. Adote $\\pi \\approx 3$.",
+      "command": "Qual é o volume interno total, em $\\text{mm}^3$, dessa cápsula?",
+      "options": {
+        "A": "$270\\text{ mm}^3$",
+        "B": "$324\\text{ mm}^3$",
+        "C": "$360\\text{ mm}^3$",
+        "D": "$432\\text{ mm}^3$",
+        "E": "$378\\text{ mm}^3$"
+      },
+      "answer": "E",
+      "resolution": "Os dois hemisférios juntos formam exatamente $1$ esfera completa de raio $3\\text{ mm}$: $V_{\\text{esf}} = \\frac{4}{3} \\cdot 3 \\cdot 3^3 = 108\\text{ mm}^3$. O cilindro central tem $V_{\\text{cil}} = 3 \\cdot 3^2 \\cdot 10 = 270\\text{ mm}^3$. Volume total: $270 + 108 = 378\\text{ mm}^3$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t05-l06-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da área da superfície e do volume de uma esfera de raio $R$?",
+      "back": "$A = 4\\pi R^2$ e $V = \\frac{4}{3}\\pi R^3$."
+    },
+    {
+      "id": "mat-n2-t05-l06-c02",
+      "kind": "formula",
+      "front": "Ao cortar uma esfera de raio $R$ por um plano a distância $d$ do centro, qual relação determina o raio $r$ da secção circular?",
+      "back": "$R^2 = d^2 + r^2$ (o raio da esfera $R$ é sempre a hipotenusa!)."
+    },
+    {
+      "id": "mat-n2-t05-l06-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a diferença entre a área da **casca** de um hemisfério e a **área total** de um hemisfério maciço fechado?",
+      "back": "Casca aberta: **$2\\pi R^2$**. Hemisfério maciço fechado: $2\\pi R^2 + \\pi R^2 =$ **$3\\pi R^2$**."
+    },
+    {
+      "id": "mat-n2-t05-l06-c04",
+      "kind": "relacao",
+      "front": "Ao fundir $N$ esferas idênticas de raio $r$ em uma única esfera maior de raio $R$ (sem perda), qual é a relação direta entre $R$ e $r$?",
+      "back": "$R = r \\cdot \\sqrt[3]{N}$ (ex.: $8$ esferas $\\to R = 2r$; $27$ esferas $\\to R = 3r$)."
+    },
+    {
+      "id": "mat-n2-t05-l06-c05",
+      "kind": "formula",
+      "front": "Como calcular a área de um fuso esférico e o volume de uma cunha esférica de ângulo $\\alpha$ (em graus)?",
+      "back": "Proporção direta a $360^\\circ$: $A_{\\text{fuso}} = \\frac{\\alpha}{360^\\circ} \\cdot 4\\pi R^2$ e $V_{\\text{cunha}} = \\frac{\\alpha}{360^\\circ} \\cdot \\frac{4}{3}\\pi R^3$."
+    },
+    {
+      "id": "mat-n2-t05-l06-c06",
+      "kind": "definicao",
+      "front": "Qual é o atalho algébrico principal em problemas de conservação de volume entre esfera, cilindro e cone?",
+      "back": "Igualar as fórmulas **simbolicamente antes** de aproximar $\\pi$: o fator $\\pi$ se cancela nos dois membros!"
+    }
+  ]
+}

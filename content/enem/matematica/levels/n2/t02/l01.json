@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t02-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Função afim aprofundada: estudo do sinal, interseção múltipla e inequações",
+  "subtitle": "Sinal de ax + b, comparação de três planos por faixas, sistemas de inequações e inequação-produto/quociente",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o estudo completo do sinal de $f(x) = ax + b$ para resolver inequações-produto e inequações-quociente respeitando restrições de domínio.",
+    "Determinar faixas ótimas de domínio na comparação simultânea de três funções afins (planos tarifários e orçamentos).",
+    "Resolver sistemas de inequações lineares e problemas de ponto de equilíbrio financeiro (break-even)."
+  ],
+  "prerequisites": ["mat-n1-t06-l04", "mat-n1-t05-l05"],
+  "theory": {
+    "hook": "No Nível 1, você comparou dois planos achando um único ponto de empate; no Nível 2, o ENEM apresenta **três planos simultâneos** e pergunta em qual intervalo exato o plano intermediário é o mais econômico — ou exige resolver inequações combinadas de lucro positivo sob teto de estoque.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Estudo do Sinal da Função Afim e Regra do Varal",
+        "latex": "f(x) = a x + b \\;(a \\neq 0), \\quad x_0 = -\\frac{b}{a} \\implies \\begin{cases} x > x_0: \\text{mesmo sinal de } a \\\\ x < x_0: \\text{sinal contrário ao de } a \\end{cases}",
+        "variables": [
+          { "symbol": "x_0", "meaning": "Raiz da função afim (ponto de troca de sinal no eixo horizontal)", "unitSI": "unidade de x" },
+          { "symbol": "a", "meaning": "Coeficiente angular: se a > 0 sobe (− para +); se a < 0 desce (+ para −)", "unitSI": "unidade de y / unidade de x" }
+        ],
+        "proportionality": "Em uma **inequação-produto** $f(x) \\cdot g(x) \\ge 0$ ou **inequação-quociente** $\\frac{f(x)}{g(x)} \\le 0$, basta montar o quadro de sinais (regra do varal) com as raízes ordenadas e aplicar a regra de sinais da multiplicação.",
+        "conditions": "Em toda **inequação-quociente** $\\frac{f(x)}{g(x)} \\le 0$ (ou $\\ge 0$), a raiz do **denominador** $g(x) = 0$ é sempre **bolinha aberta (excluída)** — jamais pode entrar no conjunto solução!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Comparação de Três Planos Lineares por Faixas de Consumo",
+        "steps": [
+          "Ordene os planos pelo custo fixo inicial ($b_1 < b_2 < b_3$) e pela taxa variável ($a_1 > a_2 > a_3$): quem começa mais barato sobe mais rápido.",
+          "Calcule o ponto de empate $x_{12}$ entre o Plano 1 e o Plano 2, e o ponto de empate $x_{23}$ entre o Plano 2 e o Plano 3.",
+          "Leia diretamente os intervalos ótimos: Plano 1 vence em $0 \\le x < x_{12}$; Plano 2 vence na faixa intermediária $x_{12} < x < x_{23}$; Plano 3 vence em $x > x_{23}$."
+        ],
+        "summary": "Achar os dois pontos de interseção separa o eixo horizontal nas três faixas de domínio sem precisar testar dezenas de valores."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Resolver uma inequação-quociente com constante não nula no segundo membro, como (2x − 1)/(x − 3) ≤ 1.",
+        "rule": "**Nunca multiplique cruzado por $(x - 3)$** (pois não sabemos se $x - 3$ é positivo ou negativo!). Passe $1$ para o primeiro membro, tire o MMC $\\frac{(2x - 1) - (x - 3)}{x - 3} \\le 0$ e aplique o quadro de sinais."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t02-l01-ex01",
+      "title": "Inequação-quociente pelo quadro de sinais (regra do varal)",
+      "statement": "Determine o conjunto solução real da inequação (x + 2) / (3 − x) ≥ 0.",
+      "extractedData": [
+        "Numerador: $f(x) = x + 2$ (raiz $x = -2$, crescente $a = 1 > 0$, bolinha fechada)",
+        "Denominador: $g(x) = 3 - x$ (raiz $x = 3$, decrescente $a = -1 < 0$, bolinha **aberta**: $x \\neq 3$)"
+      ],
+      "strategy": "Avaliar o sinal de $f(x)$ e $g(x)$ nos três intervalos definidos por $-2$ e $3$ e tomar onde o quociente é positivo ou nulo.",
+      "steps": [
+        {
+          "reasoning": "Analisamos o sinal em cada um dos três intervalos ($x < -2$, $-2 \\le x < 3$ e $x > 3$):",
+          "expression": "$x < -2: \\frac{(-)}{(+)} = (-) \\;\\cdot\\; -2 \\le x < 3: \\frac{(+)}{(+)} = (+) \\;\\cdot\\; x > 3: \\frac{(+)}{(-)} = (-)$"
+        },
+        {
+          "reasoning": "Incluímos $x = -2$ (zera o numerador) e excluímos $x = 3$ (anularia o denominador):",
+          "expression": "$S = \\{x \\in \\mathbb{R} \\mid -2 \\le x < 3\\} = [-2,\\; 3[$"
+        }
+      ],
+      "sanityCheck": "Testando $x = 0 \\in [-2, 3[$: $2/3 \\ge 0$ (verdadeiro); testando $x = 4$: $6/(-1) = -6$ (falso); $x = 3$ gera divisão por zero.",
+      "conclusion": "O conjunto solução é −2 ≤ x < 3."
+    },
+    {
+      "id": "mat-n2-t02-l01-ex02",
+      "title": "Faixas ótimas de três planos de nuvem",
+      "statement": "Um provedor oferece três planos mensais para armazenamento de x TB extras: Plano A cobra R\\$ 20,00 por TB (sem taxa fixa); Plano B cobra R\\$ 100,00 fixos mais R\\$ 10,00 por TB; Plano C cobra R\\$ 260,00 fixos mais R\\$ 6,00 por TB. Para qual faixa de consumo x o Plano B é estritamente o mais econômico?",
+      "extractedData": [
+        "$A(x) = 20x$ · $B(x) = 100 + 10x$ · $C(x) = 260 + 6x$"
+      ],
+      "strategy": "Encontrar os pontos de empate $A(x) = B(x)$ e $B(x) = C(x)$ para delimitar o intervalo intermediário.",
+      "steps": [
+        {
+          "reasoning": "Igualamos Plano A com Plano B e Plano B com Plano C:",
+          "expression": "$20x = 100 + 10x \\implies x_{AB} = 10\\text{ TB} \\qquad \\text{e} \\qquad 100 + 10x = 260 + 6x \\implies 4x = 160 \\implies x_{BC} = 40\\text{ TB}$"
+        },
+        {
+          "reasoning": "Verificamos o intervalo intermediário ($10 < x < 40$) testando $x = 20\\text{ TB}$:",
+          "expression": "$A(20) = 400,\\; B(20) = 300,\\; C(20) = 380 \\implies B \\text{ é estritamente menor em } 10 < x < 40$"
+        }
+      ],
+      "sanityCheck": "Em $x = 10$, $A = B = 200 < C = 320$; em $x = 40$, $B = C = 500 < A = 800$. Faixa exata!",
+      "conclusion": "O Plano B é estritamente o mais econômico para 10 < x < 40 TB."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t02-l01-tr01",
+      "title": "Incluir a raiz do denominador na solução de uma inequação-quociente",
+      "mistake": "Em $\\frac{x - 1}{x - 4} \\le 0$, responder $1 \\le x \\le 4$ esquecendo que $x = 4$ zera o denominador.",
+      "fix": "Raiz do denominador é **sempre proibida** (bolinha aberta $<$ ou $>$), mesmo quando o símbolo da inequação é $\\le$ ou $\\ge$."
+    },
+    {
+      "id": "mat-n2-t02-l01-tr02",
+      "title": "Multiplicar cruzado por uma expressão com variável x em uma inequação",
+      "mistake": "Em $\\frac{x + 1}{x - 2} > 2$, multiplicar ambos os lados por $(x - 2)$ sem saber se $(x - 2)$ é positivo ou negativo (o que inverteria o sinal!).",
+      "fix": "Passe tudo para o primeiro membro deixando $0$ à direita, unifique num único denominador e faça o quadro de sinais."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t02-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para a função afim decrescente $f(x) = -3x + 12$, os valores reais de $x$ para os quais $f(x) > 0$ são exatamente:",
+      "options": {
+        "A": "$x < 4$",
+        "B": "$x > 4$",
+        "C": "$x < -4$",
+        "D": "$x \\le 4$",
+        "E": "$x > -4$"
+      },
+      "answer": "A",
+      "resolution": "A raiz de $f(x) = -3x + 12$ é $x_0 = 4$. Como $a = -3 < 0$, a função é positiva à esquerda da raiz ($x < 4$) e negativa à direita (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t02-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Quantos números inteiros satisfazem simultaneamente o sistema de inequações $\\begin{cases} 2x - 3 > 1 \\\\ 15 - x \\ge 9 \\end{cases}$?",
+      "options": {
+        "A": "$3$",
+        "B": "$5$",
+        "C": "$4$",
+        "D": "$6$",
+        "E": "$2$"
+      },
+      "answer": "C",
+      "resolution": "Da 1ª inequação: $2x > 4 \\implies x > 2$. Da 2ª: $-x \\ge -6 \\implies x \\le 6$. Na interseção $2 < x \\le 6$, os inteiros são $\\{3, 4, 5, 6\\}$, totalizando $4$ inteiros (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t02-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O conjunto solução real da inequação-produto $(x - 2)(5 - x) \\ge 0$ é:",
+      "options": {
+        "A": "$2 \\le x \\le 5$",
+        "B": "$x \\le 2 \\text{ ou } x \\ge 5$",
+        "C": "$2 < x < 5$",
+        "D": "$x \\ge 5$",
+        "E": "$-5 \\le x \\le 2$"
+      },
+      "answer": "A",
+      "resolution": "As raízes são $2$ e $5$. Pelo quadro de sinais: para $x < 2$, $(-)(+) = (-)$; para $2 \\le x \\le 5$, $(+)(+) = (+)$; para $x > 5$, $(+)(-) = (-)$. Logo, $S = [2, 5]$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t02-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Resolvendo no conjunto dos números reais a inequação-quociente $\\frac{x - 1}{x - 4} \\le 0$, obtém-se:",
+      "options": {
+        "A": "$1 \\le x \\le 4$",
+        "B": "$1 \\le x < 4$",
+        "C": "$1 < x < 4$",
+        "D": "$x \\le 1 \\text{ ou } x > 4$",
+        "E": "$1 < x \\le 4$"
+      },
+      "answer": "B",
+      "resolution": "As raízes são $1$ (numerador, fechada) e $4$ (denominador, aberta: $x \\neq 4$). O quociente é negativo apenas entre as raízes ($x - 1 \\ge 0$ e $x - 4 < 0$), fornecendo $1 \\le x < 4$ (alternativa B; o distrator A inclui $x = 4$)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t02-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma plataforma de envio de mensagens corporativas oferece três planos mensais para o disparo de $x$ mil mensagens: Plano Start cobra $P_1(x) = 3x$; Plano Plus cobra $P_2(x) = 40 + 2x$; e Plano Pro cobra $P_3(x) = 100 + x$ (todos em reais).",
+      "command": "O Plano Plus ($P_2$) é estritamente a opção mais econômica dentre os três planos exatamente quando $x$ (em milhares de mensagens) pertence ao intervalo:",
+      "options": {
+        "A": "$0 < x < 40$",
+        "B": "$20 < x < 60$",
+        "C": "$40 < x < 60$",
+        "D": "$40 < x < 100$",
+        "E": "$x > 60$"
+      },
+      "answer": "C",
+      "resolution": "Igualando $P_1 = P_2$: $3x = 40 + 2x \\implies x = 40$. Igualando $P_2 = P_3$: $40 + 2x = 100 + x \\implies x = 60$. Testando $x = 50$: $P_1 = 150$, $P_2 = 140$ e $P_3 = 150$. Logo, $P_2$ vence exclusivamente em $40 < x < 60$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t02-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma pequena confecção possui custo mensal modelado pela função afim $C(x) = 4\\,500 + 35x$ e receita mensal dada por $R(x) = 60x$, onde $x$ é a quantidade de peças produzidas e vendidas no mês. O ponto de equilíbrio operacional (break-even) ocorre quando o lucro é nulo ($R(x) = C(x)$).",
+      "command": "A quantidade de peças e o faturamento mensal correspondentes exatamente ao ponto de equilíbrio são, respectivamente:",
+      "options": {
+        "A": "$180$ peças e R\\$ 6 300,00.",
+        "B": "$150$ peças e R\\$ 9 000,00.",
+        "C": "$200$ peças e R\\$ 12 000,00.",
+        "D": "$180$ peças e R\\$ 10 800,00.",
+        "E": "$129$ peças e R\\$ 7 740,00."
+      },
+      "answer": "D",
+      "resolution": "Igualando $R(x) = C(x)$: $60x = 4\\,500 + 35x \\implies 25x = 4\\,500 \\implies x = 180$ peças. O faturamento nesse ponto é $R(180) = 60 \\times 180 = \\text{R\\$ } 10\\,800{,}00$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t02-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Dois reservatórios industriais têm seus volumes de água monitorados simultaneamente a partir de $t = 0$: o Reservatório A inicia com $1\\,200\\text{ L}$ e é drenado à taxa constante de $30\\text{ L/min}$; o Reservatório B inicia com $300\\text{ L}$ e recebe água à taxa constante de $15\\text{ L/min}$.",
+      "command": "Em qual instante $t$ os dois reservatórios estarão com exatamente o mesmo volume de água, e qual será esse volume comum?",
+      "options": {
+        "A": "$t = 15\\text{ min}$ e $750\\text{ L}$.",
+        "B": "$t = 25\\text{ min}$ e $450\\text{ L}$.",
+        "C": "$t = 30\\text{ min}$ e $300\\text{ L}$.",
+        "D": "$t = 20\\text{ min}$ e $900\\text{ L}$.",
+        "E": "$t = 20\\text{ min}$ e $600\\text{ L}$."
+      },
+      "answer": "E",
+      "resolution": "Modelando $V_A(t) = 1\\,200 - 30t$ e $V_B(t) = 300 + 15t$: $1\\,200 - 30t = 300 + 15t \\implies 45t = 900 \\implies t = 20\\text{ min}$. Substituindo em $V_B(20) = 300 + 15(20) = 600\\text{ L}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t02-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um ateliê de cerâmica fabrica $n$ lotes mensais ($n \\in \\mathbb{N}$) com função lucro $L(n) = 80n - 1\\,200$ (em reais). Cada lote consome $5\\text{ kg}$ de argila especial, e o estoque mensal máximo disponível desse insumo é de $112\\text{ kg}$.",
+      "command": "Quantas quantidades inteiras distintas de lotes $n$ garantem simultaneamente **lucro estritamente positivo** e respeito ao estoque máximo de argila?",
+      "options": {
+        "A": "$7$",
+        "B": "$6$",
+        "C": "$8$",
+        "D": "$9$",
+        "E": "$5$"
+      },
+      "answer": "A",
+      "resolution": "Do lucro positivo: $80n - 1\\,200 > 0 \\implies n > 15 \\implies n \\ge 16$. Do estoque: $5n \\le 112 \\implies n \\le 22{,}4 \\implies n \\le 22$. No intervalo inteiro $16 \\le n \\le 22$, há $22 - 16 + 1 = 7$ opções (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t02-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma cooperativa de energia solar oferece três planos mensais para um consumo de $x\\text{ kWh}$: Plano A cobra $A(x) = 0{,}90x$; Plano B cobra $B(x) = 60 + 0{,}60x$; e Plano C cobra $C(x) = 150 + 0{,}30x$ (valores em reais). Um comércio com consumo estável de $350\\text{ kWh/mês}$ quer contratar o plano mais barato.",
+      "command": "Para esse consumo de $350\\text{ kWh/mês}$, qual plano deve ser contratado e qual é a economia mensal em relação à **segunda melhor** opção?",
+      "options": {
+        "A": "Plano B, economizando R\\$ 45,00.",
+        "B": "Plano C, economizando R\\$ 15,00.",
+        "C": "Plano C, economizando R\\$ 60,00.",
+        "D": "Plano B, economizando R\\$ 15,00.",
+        "E": "Plano C, economizando R\\$ 30,00."
+      },
+      "answer": "B",
+      "resolution": "Calculando os três planos em $x = 350\\text{ kWh}$: $A(350) = 0{,}90(350) = \\text{R\\$ } 315{,}00$; $B(350) = 60 + 0{,}60(350) = \\text{R\\$ } 270{,}00$; $C(350) = 150 + 0{,}30(350) = \\text{R\\$ } 255{,}00$. O mais econômico é o Plano C, com economia de $270 - 255 = \\text{R\\$ } 15{,}00$ sobre o 2º melhor (Plano B, alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t02-l01-c01",
+      "kind": "formula",
+      "front": "Como se comporta o sinal da função afim $f(x) = ax + b$ à direita e à esquerda de sua raiz $x_0 = -b/a$?",
+      "back": "À **direita** de $x_0$: mesmo sinal de $a$ · À **esquerda** de $x_0$: sinal contrário ao de $a$."
+    },
+    {
+      "id": "mat-n2-t02-l01-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em uma inequação-quociente $\\frac{f(x)}{g(x)} \\le 0$, o que se deve fazer com a raiz do denominador $g(x) = 0$?",
+      "back": "Deixá-la sempre **aberta (excluída)** do conjunto solução, pois divisão por zero não existe."
+    },
+    {
+      "id": "mat-n2-t02-l01-c03",
+      "kind": "pegadinha",
+      "front": "Por que é proibido multiplicar cruzado por $(x - k)$ em uma inequação do tipo $\\frac{f(x)}{x - k} \\ge 2$?",
+      "back": "Porque o sinal de $(x - k)$ depende de $x$ (se for negativo, inverteria a desigualdade). Passe $2$ para o 1º membro e use o quadro de sinais."
+    },
+    {
+      "id": "mat-n2-t02-l01-c04",
+      "kind": "relacao",
+      "front": "Ao comparar $3$ planos lineares ($P_1, P_2, P_3$) com custos fixos crescentes e taxas decrescentes, como achar a faixa em que $P_2$ vence?",
+      "back": "Calcule os dois empates $x_{12}$ ($P_1 = P_2$) e $x_{23}$ ($P_2 = P_3$): o plano intermediário $P_2$ vence em $x_{12} < x < x_{23}$."
+    },
+    {
+      "id": "mat-n2-t02-l01-c05",
+      "kind": "definicao",
+      "front": "O que é o **ponto de equilíbrio operacional (break-even)** em modelos de custo $C(x)$ e receita $R(x)$?",
+      "back": "É a quantidade $x_0$ em que $R(x_0) = C(x_0)$ (lucro nulo $L(x_0) = 0$); acima dela a empresa passa a ter lucro positivo."
+    },
+    {
+      "id": "mat-n2-t02-l01-c06",
+      "kind": "relacao",
+      "front": "Como resolver um sistema com duas inequações lineares simultâneas sobre a mesma variável $x$?",
+      "back": "Resolva cada inequação separadamente e tome a **interseção** (os valores de $x$ que satisfazem ambas ao mesmo tempo)."
+    }
+  ]
+}

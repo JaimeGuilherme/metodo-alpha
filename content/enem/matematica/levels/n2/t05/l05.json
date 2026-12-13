@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t05-l05",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Pirâmides e cones retos: apótema, geratriz, áreas e volume (1/3)",
+  "subtitle": "Fator 1/3 no volume, triângulos pitagóricos internos (apótema e geratriz) e planificação do cone",
+  "estimatedMinutes": 45,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o fator universal $\\frac{1}{3}$ no cálculo do volume de qualquer pirâmide ($V = \\frac{1}{3}A_b h$) e cone reto ($V = \\frac{1}{3}\\pi R^2 h$).",
+    "Resolver os triângulos retângulos internos de pirâmides regulares ($a_p^2 = h^2 + a_b^2$) e cones retos ($g^2 = h^2 + R^2$) para transitar entre altura, apótema e geratriz.",
+    "Calcular área lateral e total de pirâmides e cones ($A_L = \\pi R g$, $A_T = \\pi R(R + g)$) e relacionar o setor circular planificado ao raio da base ($\\theta_{\\text{rad}} = \\frac{2\\pi R}{g}$)."
+  ],
+  "prerequisites": ["mat-n2-t05-l04", "mat-n1-t07-l05"],
+  "theory": {
+    "hook": "Compare um copo cilíndrico e uma taça cônica com **mesma base** e **mesma altura**: você precisa esvaziar exatamente **3 taças cônicas** cheias para encher 1 único copo cilíndrico! Todo sólido que afunila até um vértice pontiagudo (pirâmide ou cone) carrega o fator mágico **$\\frac{1}{3}$** no volume.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Volumes (Fator 1/3), Pitágoras Internos e Áreas do Cone",
+        "latex": "V = \\frac{1}{3}A_b h, \\qquad a_p^2 = h^2 + a_b^2, \\qquad g^2 = h^2 + R^2, \\qquad A_{L,\\text{cone}} = \\pi R g",
+        "variables": [
+          { "symbol": "h", "meaning": "Altura perpendicular do vértice até o plano da base", "unitSI": "m" },
+          { "symbol": "a_p, a_b", "meaning": "Apótema da pirâmide (altura da face lateral triangular) e apótema da base (no quadrado de lado L, a_b = L/2)", "unitSI": "m" },
+          { "symbol": "g, R", "meaning": "Geratriz do cone reto (segmento inclinado do vértice à borda) e raio da base circular", "unitSI": "m" },
+          { "symbol": "A_{L,\\text{cone}}", "meaning": "Área lateral do cone reto; a área total é A_T = πR² + πRg = πR(R + g)", "unitSI": "m²" }
+        ],
+        "proportionality": "O volume de uma pirâmide ou cone é exatamente **um terço** do volume do prisma ou cilindro de mesma base $A_b$ e mesma altura $h$.",
+        "conditions": "No **cone equilátero**, a secção meridiana é um triângulo equilátero: a geratriz iguala o diâmetro (**$g = 2R$**) e a altura vale $h = R\\sqrt{3}$."
+      },
+      {
+        "type": "concept",
+        "title": "Os Triângulos Retângulos Internos e a Planificação do Cone",
+        "intuition": "A geratriz $g$ do cone e o apótema $a_p$ da pirâmide são sempre a **hipotenusa** — nunca a altura! Na planificação do cone, a superfície lateral abre-se em um setor circular de raio **$g$** cujo arco externo mede exatamente $2\\pi R$ (o perímetro da base).",
+        "formalDefinition": "Na pirâmide quadrangular regular de aresta da base $L$, o apótema da base é $a_b = L/2$, logo $a_p^2 = h^2 + (L/2)^2$ e a área de cada face triangular é $\\frac{L \\cdot a_p}{2}$. No cone reto, o ângulo central $\\alpha$ do setor planificado satisfaz a regra de três $\\frac{\\alpha}{360^\\circ} = \\frac{2\\pi R}{2\\pi g} = \\frac{R}{g}$.",
+        "figure": {
+          "src": "figures/n2-t05-piramide-cone.svg",
+          "alt": "Comparação entre pirâmide quadrangular reta destacando o triângulo retângulo (h, a_b, a_p) com a_p² = h² + a_b² e cone reto destacando o triângulo (h, R, g) com g² = h² + R²."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá a geratriz g (ou apótema a_p) e pede o volume, ou dá a altura h e pede a área lateral.",
+        "rule": "**Volume exige sempre a altura perpendicular $h$**; **área lateral exige sempre o segmento inclinado ($g$ ou $a_p$)**. Sempre que tiver um e precisar do outro, desenhe o triângulo retângulo interno e aplique Pitágoras!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t05-l05-ex01",
+      "title": "Área total e volume de uma pirâmide quadrangular regular",
+      "statement": "Uma barraca em formato de pirâmide quadrangular regular possui aresta da base medindo 6 m e altura perpendicular medindo 4 m. Determine o volume interno e a área lateral (lona das quatro faces triangulares) dessa barraca.",
+      "extractedData": [
+        "Base quadrada: $L = 6\\text{ m} \\implies a_b = L/2 = 3\\text{ m}$",
+        "Altura: $h = 4\\text{ m}$"
+      ],
+      "strategy": "Calcular o volume por $V = \\frac{1}{3}A_b h$ e usar o triângulo pitagórico $(3, 4, 5)$ para achar o apótema $a_p$ e a área das $4$ faces triangulares.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o volume interno:",
+          "expression": "$V = \\frac{1}{3} \\cdot 6^2 \\cdot 4 = \\frac{1}{3} \\cdot 36 \\cdot 4 = 12 \\cdot 4 = 48\\text{ m}^3$"
+        },
+        {
+          "reasoning": "Obtemos o apótema da pirâmide $a_p$ por Pitágoras e somamos as $4$ faces triangulares:",
+          "expression": "$a_p = \\sqrt{4^2 + 3^2} = 5\\text{ m} \\implies A_L = 4 \\cdot \\frac{6 \\cdot 5}{2} = 60\\text{ m}^2$"
+        }
+      ],
+      "sanityCheck": "Note que $a_p = 5\\text{ m} > h = 4\\text{ m}$ (a hipotenusa inclinada é sempre maior que a altura perpendicular). Exato!",
+      "conclusion": "O volume interno é 48 m³ e a área lateral da barraca é 60 m²."
+    },
+    {
+      "id": "mat-n2-t05-l05-ex02",
+      "title": "Planificação do cone: ângulo do setor circular e área lateral",
+      "statement": "Um chapéu de festa em formato de cone reto (sem base) tem raio da abertura R = 6 cm e altura h = 8 cm. Determine a geratriz g, a área lateral (em função de π) e o ângulo central α do setor circular obtido ao planificar esse chapéu.",
+      "extractedData": [
+        "$R = 6\\text{ cm}$ e $h = 8\\text{ cm}$"
+      ],
+      "strategy": "Achar $g$ pelo terno $(6, 8, 10)$, calcular $A_L = \\pi R g$ e usar a proporção $\\frac{\\alpha}{360^\\circ} = \\frac{R}{g}$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos Pitágoras para obter a geratriz e calculamos a área lateral:",
+          "expression": "$g = \\sqrt{6^2 + 8^2} = 10\\text{ cm} \\implies A_L = \\pi \\cdot 6 \\cdot 10 = 60\\pi\\text{ cm}^2$"
+        },
+        {
+          "reasoning": "Determinamos o ângulo central $\\alpha$ do setor planificado:",
+          "expression": "$\\frac{\\alpha}{360^\\circ} = \\frac{R}{g} = \\frac{6}{10} \\implies \\alpha = 0{,}6 \\cdot 360^\\circ = 216^\\circ$"
+        }
+      ],
+      "sanityCheck": "A área do setor de raio $g = 10$ e ângulo $216^\\circ$ é $\\frac{216}{360} \\cdot \\pi \\cdot 10^2 = 0{,}6 \\cdot 100\\pi = 60\\pi\\text{ cm}^2$, idêntica a $\\pi R g$! Perfeito.",
+      "conclusion": "A geratriz mede 10 cm, a área lateral vale 60π cm² e o setor circular tem ângulo central de 216°."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t05-l05-tr01",
+      "title": "Esquecer o fator 1/3 no volume de pirâmides e cones",
+      "mistake": "Calcular o volume de uma taça cônica fazendo apenas $\\pi R^2 h$ (o volume do cilindro equivalente, que é o triplo do valor correto!).",
+      "fix": "Sólido com **duas bases paralelas** (prisma/cilindro) $\\to A_b h$; sólido com **ponta/vértice** (pirâmide/cone) $\\to \\frac{1}{3}A_b h$!"
+    },
+    {
+      "id": "mat-n2-t05-l05-tr02",
+      "title": "Usar a altura h no lugar da geratriz g em A_L = πRg",
+      "mistake": "Em um cone de raio $6\\text{ cm}$ e altura $8\\text{ cm}$, calcular a área lateral como $\\pi \\cdot 6 \\cdot 8 = 48\\pi$ em vez de achar $g = 10$ e fazer $\\pi \\cdot 6 \\cdot 10 = 60\\pi$.",
+      "fix": "O papel que reveste a lateral do cone acompanha a borda **inclinada** ($g$), nunca o eixo interno vertical ($h$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t05-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma pirâmide quadrangular reta tem aresta da base $5\\text{ cm}$ e altura $12\\text{ cm}$. O volume dessa pirâmide é:",
+      "options": {
+        "A": "$300\\text{ cm}^3$",
+        "B": "$150\\text{ cm}^3$",
+        "C": "$60\\text{ cm}^3$",
+        "D": "$100\\text{ cm}^3$",
+        "E": "$200\\text{ cm}^3$"
+      },
+      "answer": "D",
+      "resolution": "Aplicando $V = \\frac{1}{3}A_b h = \\frac{1}{3} \\cdot 5^2 \\cdot 12 = 25 \\cdot 4 = 100\\text{ cm}^3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cone reto possui raio da base $R = 3\\text{ cm}$ e geratriz $g = 5\\text{ cm}$. O volume desse cone (em função de $\\pi$) é:",
+      "options": {
+        "A": "$15\\pi\\text{ cm}^3$",
+        "B": "$12\\pi\\text{ cm}^3$",
+        "C": "$36\\pi\\text{ cm}^3$",
+        "D": "$45\\pi\\text{ cm}^3$",
+        "E": "$9\\pi\\text{ cm}^3$"
+      },
+      "answer": "B",
+      "resolution": "Primeiro achamos a altura por Pitágoras: $h = \\sqrt{5^2 - 3^2} = 4\\text{ cm}$. Depois $V = \\frac{1}{3}\\pi R^2 h = \\frac{1}{3}\\pi \\cdot 9 \\cdot 4 = 12\\pi\\text{ cm}^3$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cone reto tem raio da base $R = 5\\text{ cm}$ e altura $h = 12\\text{ cm}$. A área lateral desse cone é:",
+      "options": {
+        "A": "$60\\pi\\text{ cm}^2$",
+        "B": "$90\\pi\\text{ cm}^2$",
+        "C": "$130\\pi\\text{ cm}^2$",
+        "D": "$65\\pi\\text{ cm}^2$",
+        "E": "$100\\pi\\text{ cm}^2$"
+      },
+      "answer": "D",
+      "resolution": "Pelo terno pitagórico $(5, 12, 13)$, a geratriz mede $g = 13\\text{ cm}$. Logo $A_L = \\pi R g = \\pi \\cdot 5 \\cdot 13 = 65\\pi\\text{ cm}^2$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cone equilátero ($g = 2R$) tem raio da base $R = 6\\text{ cm}$. A área total desse cone é:",
+      "options": {
+        "A": "$72\\pi\\text{ cm}^2$",
+        "B": "$96\\pi\\text{ cm}^2$",
+        "C": "$144\\pi\\text{ cm}^2$",
+        "D": "$36\\pi\\text{ cm}^2$",
+        "E": "$108\\pi\\text{ cm}^2$"
+      },
+      "answer": "E",
+      "resolution": "Como $g = 2R = 12\\text{ cm}$, temos $A_T = \\pi R(R + g) = \\pi \\cdot 6 \\cdot (6 + 12) = 6\\pi \\cdot 18 = 108\\pi\\text{ cm}^2$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t05-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um restaurante serve suco em jarras cilíndricas de raio $6\\text{ cm}$ e altura $20\\text{ cm}$, transferindo o líquido para taças cônicas de raio $3\\text{ cm}$ e altura $10\\text{ cm}$, preenchidas até a borda.",
+      "command": "Com uma jarra cilíndrica completamente cheia, quantas taças cônicas cheias podem ser servidas exatamente?",
+      "options": {
+        "A": "$24$ taças.",
+        "B": "$8$ taças.",
+        "C": "$12$ taças.",
+        "D": "$16$ taças.",
+        "E": "$18$ taças."
+      },
+      "answer": "A",
+      "resolution": "Volume da jarra: $V_J = \\pi \\cdot 6^2 \\cdot 20 = 720\\pi\\text{ cm}^3$. Volume de $1$ taça: $V_T = \\frac{1}{3}\\pi \\cdot 3^2 \\cdot 10 = 30\\pi\\text{ cm}^3$. Razão: $\\frac{720\\pi}{30\\pi} = 24$ taças (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um monumento tem formato de pirâmide quadrangular regular com aresta da base medindo $10\\text{ m}$ e altura medindo $12\\text{ m}$. O projeto prevê revestir apenas as quatro faces laterais triangulares com placas de granito.",
+      "command": "Qual é a área total de granito necessária para revestir as quatro faces laterais desse monumento?",
+      "options": {
+        "A": "$240\\text{ m}^2$",
+        "B": "$260\\text{ m}^2$",
+        "C": "$360\\text{ m}^2$",
+        "D": "$130\\text{ m}^2$",
+        "E": "$520\\text{ m}^2$"
+      },
+      "answer": "B",
+      "resolution": "O apótema da base quadrada é $a_b = 10/2 = 5\\text{ m}$. Por Pitágoras, o apótema da pirâmide é $a_p = \\sqrt{12^2 + 5^2} = 13\\text{ m}$. Área lateral: $A_L = 4 \\cdot \\frac{10 \\cdot 13}{2} = 260\\text{ m}^2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um silo agrícola metálico é formado por um cilindro reto de raio $4\\text{ m}$ e altura $6\\text{ m}$, encimado por uma cobertura cônica de mesmo raio ($4\\text{ m}$) e altura $3\\text{ m}$. Adote $\\pi \\approx 3$.",
+      "command": "Qual é a capacidade volumétrica total desse silo (parte cilíndrica + parte cônica)?",
+      "options": {
+        "A": "$288\\text{ m}^3$",
+        "B": "$312\\text{ m}^3$",
+        "C": "$336\\text{ m}^3$",
+        "D": "$432\\text{ m}^3$",
+        "E": "$384\\text{ m}^3$"
+      },
+      "answer": "C",
+      "resolution": "Volume do cilindro: $V_{\\text{cil}} = 3 \\cdot 4^2 \\cdot 6 = 288\\text{ m}^3$. Volume do cone: $V_{\\text{cone}} = \\frac{1}{3} \\cdot 3 \\cdot 4^2 \\cdot 3 = 48\\text{ m}^3$. Total: $288 + 48 = 336\\text{ m}^3$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Para fabricar um funil cônico sem desperdício, um serralheiro recorta um semicírculo (setor circular de ângulo central $180^\\circ$) de raio $20\\text{ cm}$ em chapa de alumínio e une seus dois raios retos, formando um cone reto aberto na base.",
+      "command": "Qual é o raio $R$ da abertura circular (base) desse funil cônico?",
+      "options": {
+        "A": "$5\\text{ cm}$",
+        "B": "$20\\text{ cm}$",
+        "C": "$10\\sqrt{3}\\text{ cm}$",
+        "D": "$10\\text{ cm}$",
+        "E": "$15\\text{ cm}$"
+      },
+      "answer": "D",
+      "resolution": "O raio do setor circular ($20\\text{ cm}$) torna-se a geratriz $g = 20\\text{ cm}$ do cone. Pela proporção $\\frac{\\alpha}{360^\\circ} = \\frac{R}{g}$: $\\frac{180^\\circ}{360^\\circ} = \\frac{R}{20} \\implies \\frac{1}{2} = \\frac{R}{20} \\implies R = 10\\text{ cm}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma tenda de circo tem o formato lateral de um cone reto construído com $180\\pi\\text{ m}^2$ de lona, sem cobertura no chão, e diâmetro circular da base igual a $24\\text{ m}$.",
+      "command": "Qual é a altura vertical do mastro central dessa tenda?",
+      "options": {
+        "A": "$15\\text{ m}$",
+        "B": "$12\\text{ m}$",
+        "C": "$6\\text{ m}$",
+        "D": "$10\\text{ m}$",
+        "E": "$9\\text{ m}$"
+      },
+      "answer": "E",
+      "resolution": "O raio da base é $R = 24/2 = 12\\text{ m}$. Da área lateral $A_L = \\pi R g = 180\\pi \\implies 12g = 180 \\implies g = 15\\text{ m}$. Pelo terno $(9, 12, 15)$: $h = \\sqrt{15^2 - 12^2} = \\sqrt{225 - 144} = \\sqrt{81} = 9\\text{ m}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t05-l05-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula universal do volume de qualquer pirâmide ou cone reto?",
+      "back": "$V = \\frac{1}{3}A_b \\cdot h$ (para o cone reto, $V = \\frac{1}{3}\\pi R^2 h$)."
+    },
+    {
+      "id": "mat-n2-t05-l05-c02",
+      "kind": "formula",
+      "front": "Quais são as duas relações pitagóricas internas na pirâmide regular e no cone reto?",
+      "back": "Pirâmide: $a_p^2 = h^2 + a_b^2$ (no quadrado de lado $L$, $a_b = L/2$). Cone: $g^2 = h^2 + R^2$."
+    },
+    {
+      "id": "mat-n2-t05-l05-c03",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da área lateral e da área total de um cone reto de raio $R$ e geratriz $g$?",
+      "back": "$A_L = \\pi R g$ e $A_T = \\pi R(R + g)$."
+    },
+    {
+      "id": "mat-n2-t05-l05-c04",
+      "kind": "relacao",
+      "front": "Na planificação da superfície lateral de um cone reto (setor circular de raio $g$ e ângulo $\\alpha$), qual é a relação direta entre $\\alpha$, $R$ e $g$?",
+      "back": "$\\frac{\\alpha}{360^\\circ} = \\frac{R}{g}$ (ex.: um semicírculo de $180^\\circ$ sempre gera um cone equilátero com $R = g/2$!)."
+    },
+    {
+      "id": "mat-n2-t05-l05-c05",
+      "kind": "definicao",
+      "front": "O que caracteriza um **cone equilátero**?",
+      "back": "Sua geratriz é igual ao diâmetro da base (**$g = 2R$**), logo sua secção meridiana é um triângulo equilátero e $h = R\\sqrt{3}$."
+    },
+    {
+      "id": "mat-n2-t05-l05-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quando usar a altura $h$ e quando usar a geratriz $g$ (ou apótema $a_p$) em cones e pirâmides?",
+      "back": "**Volume** usa sempre a altura perpendicular **$h$**; **área lateral** usa sempre o segmento inclinado (**$g$** ou **$a_p$**)."
+    }
+  ]
+}

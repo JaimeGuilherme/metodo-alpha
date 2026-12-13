@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Cilindro reto de raio R e altura h ao lado de sua planificacao: dois circulos de raio R e um retangulo lateral de base 2piR e altura h">
+  <title>Planificação do cilindro reto</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 12.5px; font-weight: 700; }
+    .sub { font-size: 10.5px; opacity: 0.84; }
+    .edge { fill: none; stroke: currentColor; stroke-width: 1.6; }
+    .back { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: 0.55; }
+    .accfill { fill: var(--fig-accent, currentColor); fill-opacity: 0.16; stroke: var(--fig-accent, currentColor); stroke-width: 1.6; }
+  </style>
+
+  <!-- Cilindro 3D -->
+  <ellipse cx="82" cy="56" rx="42" ry="13" class="edge"/>
+  <line x1="40" y1="56" x2="40" y2="156" class="edge"/>
+  <line x1="124" y1="56" x2="124" y2="156" class="edge"/>
+  <path d="M 40,156 A 42,13 0 0,0 124,156" class="edge"/>
+  <path d="M 40,156 A 42,13 0 0,1 124,156" class="back"/>
+  <!-- Raio R e altura h -->
+  <line x1="82" y1="56" x2="124" y2="56" stroke="var(--fig-accent, currentColor)" stroke-width="1.8"/>
+  <text x="103" y="51" text-anchor="middle" class="lbl" fill="var(--fig-accent, currentColor)">R</text>
+  <text x="27" y="110" text-anchor="middle" class="lbl">h</text>
+  <text x="82" y="192" text-anchor="middle" class="sub">V = πR² · h</text>
+
+  <!-- Seta de planificacao -->
+  <line x1="146" y1="106" x2="178" y2="106" stroke="currentColor" stroke-width="1.6"/>
+  <polygon points="178,101 188,106 178,111" fill="currentColor"/>
+
+  <!-- Planificacao: retangulo + 2 circulos -->
+  <circle cx="272" cy="36" r="22" class="edge"/>
+  <line x1="272" y1="36" x2="294" y2="36" stroke="var(--fig-accent, currentColor)" stroke-width="1.5"/>
+  <text x="283" y="32" text-anchor="middle" class="sub">R</text>
+
+  <rect x="202" y="60" width="184" height="92" class="accfill"/>
+  <text x="294" y="102" text-anchor="middle" class="lbl">Rótulo (Área Lateral)</text>
+  <text x="294" y="122" text-anchor="middle" class="lbl" fill="var(--fig-accent, currentColor)">A_L = 2πR · h</text>
+  <text x="294" y="144" text-anchor="middle" class="sub">base = comprimento 2πR</text>
+  <text x="398" y="110" class="lbl">h</text>
+
+  <circle cx="272" cy="176" r="22" class="edge"/>
+  <text x="342" y="180" class="sub">A_T = 2πR(R + h)</text>
+</svg>

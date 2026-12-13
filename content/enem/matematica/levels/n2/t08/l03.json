@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t08-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Probabilidade com combinatória e probabilidade geométrica",
+  "subtitle": "Razão P(E) = n(E)/n(Ω) via Combinação ou PFC e razão de áreas/comprimentos em alvos geométricos",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular probabilidades em sorteios de equipes, loterias e senhas usando $P(E) = \\frac{n(E)}{n(\\Omega)}$ com Combinações ($C_{n,p}$) ou PFC.",
+    "Manter coerência estrita entre numerador e denominador (ambos não ordenados via $C_{n,p}$, ou ambos ordenados via PFC/Arranjo).",
+    "Resolver problemas de **probabilidade geométrica** por razão de áreas ($\\frac{A_{\\text{fav}}}{A_{\\text{total}}}$) ou de comprimentos de intervalos."
+  ],
+  "prerequisites": ["mat-n2-t08-l02"],
+  "theory": {
+    "hook": "Qual é a chance de dois amigos serem sorteados juntos em uma dupla escolhida ao acaso dentre $10$ pessoas? Ou de um dardo lançado uniformemente sobre um alvo quadrado acertar o círculo inscrito nele? Basta combinar **dois motores que você já domina**: contagem ($C_{n,p}$) no universo discreto e áreas/intervalos no universo contínuo!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Probabilidade Combinatória e Probabilidade Geométrica",
+        "latex": "P(E) = \\frac{n(E)}{n(\\Omega)} = \\frac{C_{\\text{fav}}}{C_{\\text{total}}}, \\qquad P_{\\text{geom}} = \\frac{\\text{Medida favorável (comprimento, área ou volume)}}{\\text{Medida total do domínio}}",
+        "variables": [
+          { "symbol": "n(E), n(\\Omega)", "meaning": "Quantidades de casos favoráveis e de casos totais calculadas pelo mesmo critério de ordem", "unitSI": "adimensional" },
+          { "symbol": "P_{\\text{geom}}", "meaning": "Probabilidade em espaço contínuo uniforme (sorteio de ponto em segmento, figura plana ou intervalo de tempo)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em probabilidade geométrica, **o tamanho absoluto da figura se cancela** quando as regiões são semelhantes: em um alvo com dois círculos concêntricos de raios $r$ e $R$, a chance de acertar o miolo é diretamente $(r/R)^2$!",
+        "conditions": "Na probabilidade combinatória, jamais misture métodos de ordem diferente: se o denominador usa Combinação ($C_{n,p}$, sem ordem), o numerador também deve contar subconjuntos sem ordem!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Receita em 3 Passos para Probabilidade de Equipes e Loterias",
+        "steps": [
+          "Calcule o **denominador $n(\\Omega)$**: total de subconjuntos de tamanho $p$ escolhidos do universo inteiro $N$ ($C_{N,p}$).",
+          "Calcule o **numerador $n(E)$**: multiplique as combinações dos grupos desejados (ex.: $C_{A,a} \\cdot C_{B,b}$ para equipes mistas) ou use o complementar ($n(\\Omega) - n(\\bar{E})$) para 'pelo menos um'.",
+          "**Simplifique os fatoriais antes de multiplicar** — quase todos os fatores do numerador e do denominador se cancelam na fração $\\frac{n(E)}{n(\\Omega)}$!"
+        ],
+        "summary": "Em sorteios simultâneos (como selecionar $3$ pessoas ou $6$ dezenas de uma vez), a razão de Combinações dá o mesmo valor que a regra do produto somando todas as ordens — e com menos chance de erro!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão menciona um dardo, gota de chuva, ônibus chegando em intervalo contínuo ou ponto escolhido aleatoriamente em uma região geométrica.",
+        "rule": "Trate como **Probabilidade Geométrica**: calcule a área (ou comprimento de intervalo) da região favorável e divida pela área (ou comprimento) total!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t08-l03-ex01",
+      "title": "Probabilidade de formar uma dupla mista via Combinações",
+      "statement": "Em uma sala há 6 homens e 4 mulheres. Sorteando-se simultaneamente 2 pessoas ao acaso para representar o grupo, qual é a probabilidade de a dupla ser formada por 1 homem e 1 mulher?",
+      "extractedData": [
+        "Total $= 10$ pessoas ($6$ homens, $4$ mulheres) · Sorteio simultâneo de $2$ pessoas"
+      ],
+      "strategy": "Usar Combinação no denominador ($C_{10,2}$) e produto de Combinações no numerador ($C_{6,1} \\cdot C_{4,1}$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos o total de duplas possíveis $n(\\Omega)$ e as duplas mistas $n(E)$:",
+          "expression": "$n(\\Omega) = C_{10,2} = \\frac{10 \\cdot 9}{2} = 45; \\qquad n(E) = C_{6,1} \\cdot C_{4,1} = 6 \\cdot 4 = 24$"
+        },
+        {
+          "reasoning": "Dividimos e simplificamos por $3$:",
+          "expression": "$P(E) = \\frac{24}{45} = \\frac{8}{15}$"
+        }
+      ],
+      "sanityCheck": "Pela regra do produto com as $2$ ordens: $\\frac{6}{10}\\cdot\\frac{4}{9} + \\frac{4}{10}\\cdot\\frac{6}{9} = \\frac{48}{90} = \\frac{8}{15}$. Exatamente igual!",
+      "conclusion": "A probabilidade de sortear uma dupla com 1 homem e 1 mulher é 8/15."
+    },
+    {
+      "id": "mat-n2-t08-l03-ex02",
+      "title": "Probabilidade geométrica em alvo circular inscrito em quadrado",
+      "statement": "Um dardo é lançado ao acaso e atinge uniformemente algum ponto de um painel quadrado de lado 20 cm, dentro do qual está pintado o maior círculo possível (inscrito no quadrado). Adotando π ≈ 3, qual é a probabilidade de o dardo acertar a região **fora** do círculo (nos quatro cantos do quadrado)?",
+      "extractedData": [
+        "Quadrado: $L = 20\\text{ cm}$ · Círculo inscrito: $R = L/2 = 10\\text{ cm}$ · $\\pi \\approx 3$"
+      ],
+      "strategy": "Calcular a área total do quadrado, a área do círculo inscrito e dividir a área dos cantos ($A_{\\text{quad}} - A_{\\text{circ}}$) pela área total.",
+      "steps": [
+        {
+          "reasoning": "Calculamos as áreas do quadrado e do círculo inscrito:",
+          "expression": "$A_{\\text{quad}} = 20^2 = 400\\text{ cm}^2; \\qquad A_{\\text{circ}} = \\pi R^2 \\approx 3 \\cdot 10^2 = 300\\text{ cm}^2$"
+        },
+        {
+          "reasoning": "Dividimos a área externa ($400 - 300 = 100\\text{ cm}^2$) pela área total:",
+          "expression": "$P(\\text{fora}) = \\frac{100}{400} = \\frac{1}{4} = 25\\%$"
+        }
+      ],
+      "sanityCheck": "Independe do lado $L$: $1 - \\frac{\\pi R^2}{(2R)^2} = 1 - \\frac{\\pi}{4} \\approx 1 - 0{,}75 = 25\\%$. Perfeito!",
+      "conclusion": "A probabilidade de o dardo acertar fora do círculo é aproximadamente 25% (1/4)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t08-l03-tr01",
+      "title": "Misturar Arranjo no numerador com Combinação no denominador (ou vice-versa)",
+      "mistake": "Para achar a chance de escolher $2$ letras específicas em um sorteio simultâneo de $2$ dentre $5$, escrever $\\frac{2!}{C_{5,2}} = \\frac{2}{10}$ em vez de $\\frac{1}{C_{5,2}} = \\frac{1}{10}$.",
+      "fix": "Mantenha a **mesma régua de ordem** em cima e embaixo: se o denominador é $C_{n,p}$ (não ordenado), cada subconjunto favorável conta como **$1$**, nunca $p!$."
+    },
+    {
+      "id": "mat-n2-t08-l03-tr02",
+      "title": "Usar razão de raios (r/R) em vez da razão de áreas (r/R)² em alvos circulares",
+      "mistake": "Em um alvo circular de raio $10\\text{ cm}$ com centro premiado de raio $5\\text{ cm}$, achar que a probabilidade de acertar o centro é $\\frac{5}{10} = 50\\%$ (na verdade é $(5/10)^2 = 25\\%$!).",
+      "fix": "O dardo acerta uma **área** (2D), nunca um raio (1D): sempre eleve a razão linear ao quadrado!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t08-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "De um grupo de $6$ pessoas (entre elas Ana e Bruno), sorteiam-se simultaneamente $2$ pessoas para uma viagem. Qual é a probabilidade de os dois sorteados serem exatamente Ana e Bruno?",
+      "options": {
+        "A": "$\\frac{1}{15}$",
+        "B": "$\\frac{1}{30}$",
+        "C": "$\\frac{2}{15}$",
+        "D": "$\\frac{1}{6}$",
+        "E": "$\\frac{1}{12}$"
+      },
+      "answer": "A",
+      "resolution": "Há $C_{6,2} = \\frac{6 \\cdot 5}{2} = 15$ duplas possíveis e apenas $1$ dupla favorável (`{Ana, Bruno}`). Logo $P = \\frac{1}{15}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t08-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um ônibus passa em determinado ponto rigorosamente a cada $20$ minutos. Se um passageiro chega ao ponto em um instante aleatório uniformemente distribuído, qual é a probabilidade de ele esperar **no máximo $5$ minutos** pelo próximo ônibus?",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$50\\%$",
+        "C": "$75\\%$",
+        "D": "$25\\%$",
+        "E": "$15\\%$"
+      },
+      "answer": "D",
+      "resolution": "Probabilidade geométrica em intervalo de tempo: o intervalo favorável mede $5\\text{ min}$ dentro de um ciclo de $20\\text{ min}$. Logo $P = \\frac{5}{20} = \\frac{1}{4} = 25\\%$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t08-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um alvo circular de raio $12\\text{ cm}$ possui uma região central circular pintada de vermelho com raio $4\\text{ cm}$. Acertando um ponto aleatório desse alvo, qual é a probabilidade de atingir a região vermelha?",
+      "options": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{1}{9}$",
+        "C": "$\\frac{1}{4}$",
+        "D": "$\\frac{1}{16}$",
+        "E": "$\\frac{2}{9}$"
+      },
+      "answer": "B",
+      "resolution": "Razão entre as áreas dos círculos: $P = \\frac{\\pi \\cdot 4^2}{\\pi \\cdot 12^2} = \\left(\\frac{4}{12}\\right)^2 = \\left(\\frac{1}{3}\\right)^2 = \\frac{1}{9}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t08-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um anagrama da palavra **MARTA** ($5$ letras, sendo $2$ letras A) é sorteado ao acaso. Qual é a probabilidade de o anagrama sorteado começar pela letra **M**?",
+      "options": {
+        "A": "$\\frac{1}{4}$",
+        "B": "$\\frac{2}{5}$",
+        "C": "$\\frac{1}{5}$",
+        "D": "$\\frac{1}{12}$",
+        "E": "$\\frac{1}{60}$"
+      },
+      "answer": "C",
+      "resolution": "Total de anagramas: $P_5^2 = \\frac{5!}{2!} = 60$. Começando por M (permutam-se `ARTA` com $2$ A's): $P_4^2 = \\frac{4!}{2!} = 12$. Logo $P = \\frac{12}{60} = \\frac{1}{5}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t08-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Em uma loteria simplificada, são sorteadas simultaneamente $4$ dezenas distintas entre os números de $1$ a $10$. Um apostador preenche exatamente $1$ bilhete simples com $4$ dezenas.",
+      "command": "Qual é a probabilidade de esse apostador acertar as $4$ dezenas sorteadas?",
+      "options": {
+        "A": "$\\frac{1}{5\\,040}$",
+        "B": "$\\frac{1}{40}$",
+        "C": "$\\frac{1}{120}$",
+        "D": "$\\frac{1}{210}$",
+        "E": "$\\frac{1}{24}$"
+      },
+      "answer": "D",
+      "resolution": "O total de combinações de $4$ dezenas dentre $10$ é $C_{10,4} = \\frac{10 \\cdot 9 \\cdot 8 \\cdot 7}{4 \\cdot 3 \\cdot 2 \\cdot 1} = 210$. Como há apenas $1$ combinação premiada, $P = \\frac{1}{210}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t08-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um lote de $8$ pen drives contém exatamente $3$ unidades com defeito e $5$ perfeitas. Um inspetor seleciona simultaneamente $2$ unidades ao acaso para teste.",
+      "command": "Qual é a probabilidade de **ambas** as unidades selecionadas serem perfeitas?",
+      "options": {
+        "A": "$\\frac{5}{16}$",
+        "B": "$\\frac{25}{64}$",
+        "C": "$\\frac{3}{28}$",
+        "D": "$\\frac{15}{28}$",
+        "E": "$\\frac{5}{14}$"
+      },
+      "answer": "E",
+      "resolution": "Total de pares: $C_{8,2} = 28$. Pares com $2$ perfeitas: $C_{5,2} = 10$. Logo $P = \\frac{10}{28} = \\frac{5}{14}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t08-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Um terreno retangular de $20\\text{ m}$ por $15\\text{ m}$ possui em seu interior um galpão retangular de $10\\text{ m}$ por $6\\text{ m}$. Um balão meteorológico cai aleatoriamente e de forma uniforme em algum ponto desse terreno.",
+      "command": "Qual é a probabilidade de o balão cair sobre o telhado do galpão?",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$25\\%$",
+        "C": "$15\\%$",
+        "D": "$30\\%$",
+        "E": "$10\\%$"
+      },
+      "answer": "A",
+      "resolution": "Área total do terreno: $20 \\cdot 15 = 300\\text{ m}^2$. Área do galpão: $10 \\cdot 6 = 60\\text{ m}^2$. Probabilidade geométrica: $P = \\frac{60}{300} = \\frac{1}{5} = 20\\%$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t08-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Uma comissão de $3$ membros será sorteada ao acaso dentre $4$ arquitetos e $4$ engenheiros (total de $8$ profissionais).",
+      "command": "Qual é a probabilidade de a comissão sorteada conter **pelo menos $1$ arquiteto**?",
+      "options": {
+        "A": "$\\frac{1}{14}$",
+        "B": "$\\frac{13}{14}$",
+        "C": "$\\frac{7}{8}$",
+        "D": "$\\frac{3}{4}$",
+        "E": "$\\frac{5}{7}$"
+      },
+      "answer": "B",
+      "resolution": "Total de comissões: $C_{8,3} = 56$. Comissões sem nenhum arquiteto (só engenheiros): $C_{4,3} = 4$. Pelo complementar: $P = 1 - \\frac{4}{56} = 1 - \\frac{1}{14} = \\frac{13}{14}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t08-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Cinco livros numerados de $1$ a $5$ são colocados em fila sobre uma prateleira em ordem completamente aleatória (todas as $5!$ ordenações são igualmente prováveis).",
+      "command": "Qual é a probabilidade de os livros $1$ e $2$ ficarem **lado a lado** na prateleira?",
+      "options": {
+        "A": "$\\frac{1}{5}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{2}{5}$",
+        "D": "$\\frac{3}{5}$",
+        "E": "$\\frac{1}{10}$"
+      },
+      "answer": "C",
+      "resolution": "Total de filas: $5! = 120$. Filas com $1$ e $2$ juntos (técnica do bloco: $4$ objetos $\\times 2!$ internas): $4! \\cdot 2! = 24 \\cdot 2 = 48$. Logo $P = \\frac{48}{120} = \\frac{2}{5}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t08-l03-c01",
+      "kind": "formula",
+      "front": "Como calcular a probabilidade de um evento usando combinatória em sorteios simultâneos?",
+      "back": "$P(E) = \\frac{n(E)}{n(\\Omega)} = \\frac{\\text{Combinações favoráveis}}{C_{N,p}}$ (mantendo a mesma regra de ordem no numerador e no denominador!)."
+    },
+    {
+      "id": "mat-n2-t08-l03-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula geral da **probabilidade geométrica** para sorteios uniformes em figuras planas ou intervalos?",
+      "back": "$P = \\frac{\\text{Área (ou comprimento) favorável}}{\\text{Área (ou comprimento) total}}$."
+    },
+    {
+      "id": "mat-n2-t08-l03-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em dois círculos concêntricos de raios $r$ e $R$, qual é a probabilidade geométrica de um ponto aleatório cair no círculo menor?",
+      "back": "$\\left(\\frac{r}{R}\\right)^2$ — nunca $\\frac{r}{R}$, pois a chance depende da **área** (2D)!"
+    },
+    {
+      "id": "mat-n2-t08-l03-c04",
+      "kind": "relacao",
+      "front": "Qual é a probabilidade geométrica de um ponto aleatório dentro de um quadrado cair dentro do círculo inscrito nele?",
+      "back": "$P = \\frac{\\pi R^2}{(2R)^2} = \\frac{\\pi}{4} \\approx 78{,}5\\%$ (independe do tamanho do quadrado!)."
+    },
+    {
+      "id": "mat-n2-t08-l03-c05",
+      "kind": "relacao",
+      "front": "Em uma fila aleatória de $n$ objetos distintos, qual é a probabilidade de $2$ objetos específicos ficarem lado a lado?",
+      "back": "$P = \\frac{(n - 1)! \\cdot 2!}{n!} = \\frac{2}{n}$ (ex.: para $5$ livros, $2/5 = 40\\%$!)."
+    },
+    {
+      "id": "mat-n2-t08-l03-c06",
+      "kind": "definicao",
+      "front": "Por que nunca se deve misturar Arranjo no numerador com Combinação no denominador em $P(E) = \\frac{n(E)}{n(\\Omega)}$?",
+      "back": "Porque o numerador contaria permutações repetidas ($p!$ vezes) enquanto o denominador não, distorcendo a probabilidade por um fator $p!$."
+    }
+  ]
+}

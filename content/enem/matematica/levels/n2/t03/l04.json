@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t03-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Propriedades operatórias dos logaritmos e mudança de base",
+  "subtitle": "Produto em soma, quociente em diferença, tombo do expoente, atalho do log 5 e mudança para base 10",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar com precisão as propriedades operatórias (produto, quociente e potência) tanto para expandir quanto para condensar expressões logarítmicas.",
+    "Usar a mudança de base $\\log_b a = \\frac{\\log a}{\\log b}$ e o atalho $\\log 5 = 1 - \\log 2$ em questões do ENEM com aproximações fornecidas.",
+    "Determinar o número de algarismos de potências gigantes usando a característica do logaritmo decimal."
+  ],
+  "prerequisites": ["mat-n2-t03-l03"],
+  "theory": {
+    "hook": "O ENEM fornece quase sempre apenas $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$ — e, no meio da conta, aparece $\\log 5$, $\\log 18$ ou $\\log_2 3$! Com quatro propriedades operatórias e o truque $\\log 5 = \\log(10/2) = 1 - \\log 2$, você destrava qualquer logaritmo da prova.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "As Quatro Propriedades Operatórias dos Logaritmos",
+        "latex": "\\log_b(xy) = \\log_b x + \\log_b y, \\quad \\log_b\\left(\\frac{x}{y}\\right) = \\log_b x - \\log_b y, \\quad \\log_b(x^k) = k\\log_b x, \\quad \\log_b a = \\frac{\\log_c a}{\\log_c b}",
+        "variables": [
+          { "symbol": "x, y, a", "meaning": "Logaritmandos estritamente positivos", "unitSI": "adimensional" },
+          { "symbol": "b, c", "meaning": "Bases válidas (> 0 e ≠ 1); na mudança de base do ENEM escolhe-se quase sempre c = 10", "unitSI": "adimensional" },
+          { "symbol": "k", "meaning": "Expoente real qualquer (também vale para raízes: log_b(√x) = (1/2) log_b x)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "O logaritmo transforma operações difíceis em operações um degrau mais simples: **multiplicação vira soma**, **divisão vira subtração** e **potenciação vira multiplicação**.",
+        "conditions": "Atenção absoluta ao que **NÃO** existe: $\\log_b(x + y) \\neq \\log_b x + \\log_b y$ e $\\frac{\\log x}{\\log y} \\neq \\log(x - y)$!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Kit de Sobrevivência para Aproximações no ENEM (log 2 e log 3)",
+        "steps": [
+          "**Fatore o logaritmando em primos** ($2, 3, 5$) e potências de $10$ (ex.: $720 = 2^3 \\cdot 3^2 \\cdot 10$).",
+          "**Use o atalho campeão do $\\log 5$:** como o INEP raramente informa $\\log 5$, escreva sempre $\\log 5 = \\log\\left(\\frac{10}{2}\\right) = \\log 10 - \\log 2 = 1 - \\log 2 \\approx 0{,}70$.",
+          "**Para bases diferentes de $10$:** aplique imediatamente a mudança de base $\\log_b a = \\frac{\\log a}{\\log b}$ e use os valores decimais dados."
+        ],
+        "summary": "Apenas com $\\log 2$, $\\log 3$ e $\\log 10 = 1$, você calcula o logaritmo de dezenas de números compostos e decimais."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pergunta quantos algarismos tem uma potência gigante como 2⁵⁰ ou 3¹⁰⁰ no sistema decimal.",
+        "rule": "Calcule $\\log(N)$ usando o tombo do expoente: se $\\log(N) = m + d$ (com parte inteira $m$ e decimal $0 \\le d < 1$), então $10^m \\le N < 10^{m+1}$ e o número possui exatamente **$m + 1$ algarismos**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t03-l04-ex01",
+      "title": "Fatoração e atalho do log 5 para calcular log 450",
+      "statement": "Adotando log 2 ≈ 0,30 e log 3 ≈ 0,48, calcule o valor aproximado de log 450.",
+      "extractedData": [
+        "$\\log 2 \\approx 0{,}30$ · $\\log 3 \\approx 0{,}48$ · $\\log 10 = 1$"
+      ],
+      "strategy": "Decompor $450 = 9 \\times 50 = 3^2 \\times \\frac{100}{2}$ (evitando até precisar separar $\\log 5$!) e aplicar produto, quociente e potência.",
+      "steps": [
+        {
+          "reasoning": "Reescrevemos $450$ usando apenas potências de $2, 3$ e $10$:",
+          "expression": "$450 = \\frac{900}{2} = \\frac{3^2 \\cdot 10^2}{2}$"
+        },
+        {
+          "reasoning": "Aplicamos as propriedades operatórias e substituímos os valores:",
+          "expression": "$\\log 450 = 2\\log 3 + 2\\log 10 - \\log 2 = 2(0{,}48) + 2(1) - 0{,}30 = 0{,}96 + 2 - 0{,}30 = 2{,}66$"
+        }
+      ],
+      "sanityCheck": "Como $10^2 = 100 < 450 < 1\\,000 = 10^3$, $\\log 450$ deve ficar entre $2$ e $3$ — $2{,}66$ é perfeitamente coerente!",
+      "conclusion": "O valor aproximado de log 450 é 2,66."
+    },
+    {
+      "id": "mat-n2-t03-l04-ex02",
+      "title": "Equação logarítmica condensada com verificação de domínio",
+      "statement": "Resolva em ℝ a equação log₃(x + 6) − log₃(x) = 2.",
+      "extractedData": [
+        "Condição de existência: $x + 6 > 0$ e $x > 0 \\implies x > 0$"
+      ],
+      "strategy": "Condensar a diferença de logaritmos de mesma base em um único quociente e aplicar a definição $3^2 = 9$.",
+      "steps": [
+        {
+          "reasoning": "Transformamos a subtração de logaritmos no logaritmo do quociente:",
+          "expression": "$\\log_3\\left(\\frac{x + 6}{x}\\right) = 2 \\implies \\frac{x + 6}{x} = 3^2 = 9$"
+        },
+        {
+          "reasoning": "Resolvemos a equação linear e conferimos $x > 0$:",
+          "expression": "$x + 6 = 9x \\implies 8x = 6 \\implies x = \\frac{6}{8} = 0{,}75 \\;(\\text{válida, pois } 0{,}75 > 0)$"
+        }
+      ],
+      "sanityCheck": "Substituindo $x = 0{,}75$: $(0{,}75 + 6) / 0{,}75 = 6{,}75 / 0{,}75 = 9$, e $\\log_3 9 = 2$. Exato!",
+      "conclusion": "A solução real é x = 0,75 (ou 3/4)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t03-l04-tr01",
+      "title": "Distribuir o logaritmo sobre uma soma ou transformar quociente de logs em subtração",
+      "mistake": "Escrever $\\log(2 + 3) = \\log 2 + \\log 3$ (na verdade $\\log 2 + \\log 3 = \\log 6$!) ou simplificar $\\frac{\\log 3}{\\log 2}$ como $\\log(3 - 2) = 0$.",
+      "fix": "Soma de logaritmos vira **produto** dentro de um único log; quociente de dois logs na mesma base é **mudança de base** ($\\log_2 3$), nunca subtração."
+    },
+    {
+      "id": "mat-n2-t03-l04-tr02",
+      "title": "Esquecer de somar +1 à parte inteira de log(N) ao contar algarismos",
+      "mistake": "Achar $\\log(2^{50}) = 15{,}05$ e responder que $2^{50}$ tem $15$ algarismos (esquecendo que $10^{15}$ já tem $1$ seguido de $15$ zeros = $16$ algarismos!).",
+      "fix": "Teste sempre no caso pequeno $10^2 = 100$: $\\log(100) = 2$, mas $100$ tem $2 + 1 = 3$ algarismos!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t03-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Adotando $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log 18$ é:",
+      "options": {
+        "A": "$0{,}78$",
+        "B": "$1{,}08$",
+        "C": "$1{,}26$",
+        "D": "$1{,}44$",
+        "E": "$0{,}96$"
+      },
+      "answer": "C",
+      "resolution": "Fatorando $18 = 2 \\cdot 3^2$: $\\log 18 = \\log 2 + 2\\log 3 = 0{,}30 + 2(0{,}48) = 0{,}30 + 0{,}96 = 1{,}26$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t03-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Utilizando apenas $\\log 2 \\approx 0{,}30$ e $\\log 10 = 1$, o valor aproximado de $\\log 50$ é:",
+      "options": {
+        "A": "$1{,}30$",
+        "B": "$1{,}50$",
+        "C": "$0{,}70$",
+        "D": "$2{,}30$",
+        "E": "$1{,}70$"
+      },
+      "answer": "E",
+      "resolution": "Reescrevendo $50 = \\frac{100}{2} = \\frac{10^2}{2}$: $\\log 50 = \\log 100 - \\log 2 = 2 - 0{,}30 = 1{,}70$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t03-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Adotando $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, o valor aproximado de $\\log_2 3$ obtido por mudança de base é:",
+      "options": {
+        "A": "$0{,}18$",
+        "B": "$1{,}60$",
+        "C": "$0{,}625$",
+        "D": "$0{,}78$",
+        "E": "$1{,}50$"
+      },
+      "answer": "B",
+      "resolution": "Pela fórmula de mudança para base $10$: $\\log_2 3 = \\frac{\\log 3}{\\log 2} = \\frac{0{,}48}{0{,}30} = \\frac{48}{30} = 1{,}60$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t03-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Resolvendo no conjunto dos números reais a equação $\\log_2(x) + \\log_2(x - 2) = 3$, encontra-se exclusivamente:",
+      "options": {
+        "A": "$x = -2 \\text{ ou } x = 4$.",
+        "B": "$x = 5$.",
+        "C": "$x = 4$.",
+        "D": "$x = 3$.",
+        "E": "$x = 2$."
+      },
+      "answer": "C",
+      "resolution": "Condição de existência: $x > 0$ e $x - 2 > 0 \\implies x > 2$. Condensando o produto: $\\log_2(x(x - 2)) = 3 \\implies x^2 - 2x = 2^3 = 8 \\implies x^2 - 2x - 8 = 0 \\implies x = 4$ ou $x = -2$. Descartando $-2$, resta apenas $x = 4$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t03-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "No processamento de sinais acústicos, um software precisa estimar o logaritmo decimal de $720$ dispondo em sua tabela interna apenas das constantes $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$.",
+      "command": "Qual valor aproximado o software obtém para $\\log 720$?",
+      "options": {
+        "A": "$1{,}86$",
+        "B": "$2{,}56$",
+        "C": "$2{,}68$",
+        "D": "$2{,}86$",
+        "E": "$3{,}16$"
+      },
+      "answer": "D",
+      "resolution": "Fatorando $720 = 72 \\times 10 = 2^3 \\cdot 3^2 \\cdot 10$: $\\log 720 = 3\\log 2 + 2\\log 3 + \\log 10 = 3(0{,}30) + 2(0{,}48) + 1 = 0{,}90 + 0{,}96 + 1 = 2{,}86$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t03-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um algoritmo de compressão hierárquica de dados, o fator de ganho total $G$ resulta do produto de três razões logarítmicas encadeadas: $G = \\log_2 3 \\cdot \\log_3 5 \\cdot \\log_5 16$.",
+      "command": "Aplicando a mudança para a base $10$ e simplificando a expressão, o valor exato do fator $G$ é:",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$8$",
+        "D": "$16$",
+        "E": "$4$"
+      },
+      "answer": "E",
+      "resolution": "Convertendo os três fatores para a base $10$: $G = \\frac{\\log 3}{\\log 2} \\cdot \\frac{\\log 5}{\\log 3} \\cdot \\frac{\\log 16}{\\log 5}$. Cancelando $\\log 3$ e $\\log 5$, resta $G = \\frac{\\log 16}{\\log 2} = \\log_2 16 = 4$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t03-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um índice de atenuação óptica é calculado pela expressão $I = \\log\\left(\\frac{\\sqrt{3}}{5}\\right)$, utilizando as aproximações $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$.",
+      "command": "Qual é o valor aproximado desse índice $I$?",
+      "options": {
+        "A": "$-0{,}46$",
+        "B": "$-0{,}22$",
+        "C": "$+0{,}46$",
+        "D": "$-0{,}06$",
+        "E": "$-0{,}94$"
+      },
+      "answer": "A",
+      "resolution": "Aplicando quociente, potência ($\\sqrt{3} = 3^{1/2}$) e $\\log 5 = 1 - \\log 2 = 0{,}70$: $I = \\frac{1}{2}\\log 3 - \\log 5 = \\frac{0{,}48}{2} - 0{,}70 = 0{,}24 - 0{,}70 = -0{,}46$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t03-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Em um simulador numérico simbólico, as constantes $p = \\log 2$ e $q = \\log 3$ são armazenadas em memória para expressar outros logaritmos decimais sem arredondamento.",
+      "command": "Qual expressão fornece exatamente $\\log 15$ em função de $p$ e $q$?",
+      "options": {
+        "A": "$q + p$",
+        "B": "$q + 1 - p$",
+        "C": "$q - p$",
+        "D": "$1 - p - q$",
+        "E": "$q + p - 1$"
+      },
+      "answer": "B",
+      "resolution": "Escrevendo $15 = \\frac{30}{2} = \\frac{3 \\cdot 10}{2}$: $\\log 15 = \\log 3 + \\log 10 - \\log 2 = q + 1 - p$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t03-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em criptografia computacional, uma chave binária de $50$ bits permite gerar $N = 2^{50}$ combinações distintas. Para dimensionar a exibição desse número no sistema decimal, um programador utiliza a aproximação $\\log 2 \\approx 0{,}301$.",
+      "command": "Quantos **algarismos** possui o número $2^{50}$ quando escrito na base decimal?",
+      "options": {
+        "A": "$14$",
+        "B": "$15$",
+        "C": "$16$",
+        "D": "$17$",
+        "E": "$25$"
+      },
+      "answer": "C",
+      "resolution": "Calculando o logaritmo decimal: $\\log(2^{50}) = 50 \\cdot \\log 2 \\approx 50 \\times 0{,}301 = 15{,}05$. Isso significa que $2^{50} \\approx 10^{15{,}05}$, ou seja, $10^{15} < 2^{50} < 10^{16}$. Como $10^{15}$ já tem $16$ algarismos, $2^{50}$ possui exatamente $15 + 1 = 16$ algarismos (alternativa C; o distrator B esquece o $+1$)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t03-l04-c01",
+      "kind": "formula",
+      "front": "Quais são as $3$ propriedades operatórias do logaritmo de um produto, de um quociente e de uma potência?",
+      "back": "$\\log_b(xy) = \\log_b x + \\log_b y$ · $\\log_b(x/y) = \\log_b x - \\log_b y$ · $\\log_b(x^k) = k\\log_b x$."
+    },
+    {
+      "id": "mat-n2-t03-l04-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula de **mudança de base** para calcular $\\log_b a$ usando a base $10$?",
+      "back": "$\\log_b a = \\frac{\\log a}{\\log b}$ (o logaritmando vai no numerador; a base antiga vai no denominador)."
+    },
+    {
+      "id": "mat-n2-t03-l04-c03",
+      "kind": "formula",
+      "front": "Qual é o atalho obrigatório do ENEM para obter $\\log 5$ quando a questão só informa $\\log 2$?",
+      "back": "$\\log 5 = \\log\\left(\\frac{10}{2}\\right) = 1 - \\log 2$ (para $\\log 2 \\approx 0{,}30$, temos $\\log 5 \\approx 0{,}70$)."
+    },
+    {
+      "id": "mat-n2-t03-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: $\\log(x + y)$ é igual a $\\log x + \\log y$?",
+      "back": "**Nunca!** $\\log x + \\log y = \\log(x \\cdot y)$ (produto, não soma). Não existe propriedade para abrir soma dentro do log."
+    },
+    {
+      "id": "mat-n2-t03-l04-c05",
+      "kind": "relacao",
+      "front": "Se $\\log(N) = 15{,}05$, quantos algarismos possui o inteiro positivo $N$ no sistema decimal?",
+      "back": "**$16$ algarismos** (parte inteira $+ 1$, pois $10^{15} < N < 10^{16}$)."
+    },
+    {
+      "id": "mat-n2-t03-l04-c06",
+      "kind": "relacao",
+      "front": "Como simplificar o produto telescópico $\\log_a b \\cdot \\log_b c$?",
+      "back": "Pela mudança de base, $\\frac{\\log b}{\\log a} \\cdot \\frac{\\log c}{\\log b} = \\frac{\\log c}{\\log a} = \\log_a c$."
+    }
+  ]
+}

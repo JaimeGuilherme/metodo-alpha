@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t01-l02",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Juros compostos: capitalização exponencial e contraste com juros simples",
+  "subtitle": "Fórmula M = C(1 + i)ᵗ, comportamento exponencial vs. linear, resgates intermediários e busca da taxa",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar $M = C(1 + i)^t$ e $J = M - C$ no regime de capitalização composta, respeitando a unidade comum entre $i$ e $t$.",
+    "Contrastar o crescimento exponencial dos juros compostos com o crescimento linear dos juros simples para $t = 1$ e $t > 1$.",
+    "Resolver problemas do ENEM envolvendo descoberta de capital inicial, taxa composta, resgate parcial intermediário e tempo mínimo de dobra."
+  ],
+  "prerequisites": ["mat-n2-t01-l01", "mat-n1-t04-l04"],
+  "theory": {
+    "hook": "Nos juros simples, os rendimentos de cada mês ficam congelados sempre sobre o capital inicial; nos **juros compostos**, os juros ganhos no mês $1$ incorporam-se ao saldo e passam a render juros no mês $2$ — exatamente como os fatores multiplicativos sucessivos $(1 + i)$ que você já dominou no Nível 1.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Lei da Capitalização Composta e Juros Acumulados",
+        "latex": "M = C \\cdot (1 + i)^t \\qquad \\text{e} \\qquad J = M - C = C \\cdot \\left[(1 + i)^t - 1\\right]",
+        "variables": [
+          { "symbol": "C", "meaning": "Capital inicial aplicado ou emprestado em t = 0", "unitSI": "R$" },
+          { "symbol": "i", "meaning": "Taxa de juros por período em forma decimal (ex.: 10% a.m. -> 0,10)", "unitSI": "adimensional / período" },
+          { "symbol": "t", "meaning": "Número de períodos de capitalização (mesma unidade temporal de i)", "unitSI": "períodos" },
+          { "symbol": "M, J", "meaning": "Montante acumulado ao final do prazo t e juros puros ganhos (J = M − C)", "unitSI": "R$" }
+        ],
+        "proportionality": "A cada período completo, o saldo multiplica-se pelo fator constante $(1 + i)$ — formando uma Progressão Geométrica (crescimento exponencial), enquanto os juros simples crescem em Progressão Aritmética (reta linear).",
+        "conditions": "Taxa $i$ e tempo $t$ devem estar rigorosamente na mesma unidade de capitalização; para $t = 1$ período, ambos os regimes geram o **mesmo** montante $C(1 + i)$, mas para $t > 1$ os juros compostos sempre superam os simples."
+      },
+      {
+        "type": "concept",
+        "title": "Contraste Geométrico: Reta (Simples) versus Curva Exponencial (Compostos)",
+        "intuition": "No 1º período ($t = 1$), ainda não existem juros anteriores para capitalizar, logo as duas curvas coincidem. A partir do 2º período ($t > 1$), a curva dos juros compostos descola para cima da reta dos juros simples — esse vão vertical crescente é o efeito 'juros sobre juros'.",
+        "formalDefinition": "Potências rápidas indispensáveis no ENEM (economizam minutos de conta à mão): $1{,}1^2 = 1{,}21$, $1{,}1^3 = 1{,}331$, $1{,}1^4 = 1{,}4641$; $1{,}2^2 = 1{,}44$, $1{,}2^3 = 1{,}728$; $1{,}05^2 = 1{,}1025$; $1{,}25^2 = 1{,}5625$. Quando há **resgate ou aporte intermediário**, atualize o saldo até a data do evento, some/subtraia o valor e reaplique $(1 + i)$ no prazo restante.",
+        "figure": {
+          "src": "figures/n2-t01-juros-simples-compostos.svg",
+          "alt": "Gráfico comparando a reta tracejada de juros simples M = C(1 + i·t) e a curva exponencial contínua de juros compostos M = C(1 + i)ᵗ, coincidentes em t = 1 e divergindo para t > 1."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Descobrir a taxa composta $i$ conhecidos $C$, $M$ e $t = 2$ (ou $t = 3$) períodos.",
+        "rule": "Isole primeiro o fator acumulado $\\frac{M}{C} = (1 + i)^t$ e extraia a raiz $t$-ésima: $1 + i = \\sqrt[t]{M/C}$ — **nunca** divida a variação percentual total por $t$ (isso só vale no regime simples!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t01-l02-ex01",
+      "title": "Montante, juros puros e contraste direto com juros simples",
+      "statement": "Um capital de R\\$ 5 000,00 é aplicado durante 3 meses à taxa de 10% ao mês. Calcule o montante e os juros puros no regime de juros compostos e determine quanto ele rende a mais do que no regime de juros simples nas mesmas condições.",
+      "extractedData": [
+        "Capital $C = \\text{R\\$ } 5\\,000{,}00$ · Taxa $i = 10\\%$ a.m. ($0{,}10$) · Prazo $t = 3$ meses"
+      ],
+      "strategy": "Calcular $M_{\\text{comp}} = 5\\,000 \\cdot 1{,}1^3$, obter $J_{\\text{comp}} = M - C$ e comparar com $J_{\\text{simp}} = C \\cdot i \\cdot t$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos $M = C(1 + i)^t$ usando $1{,}1^3 = 1{,}331$:",
+          "expression": "$M_{\\text{comp}} = 5\\,000 \\times 1{,}331 = \\text{R\\$ } 6\\,655{,}00 \\implies J_{\\text{comp}} = 6\\,655 - 5\\,000 = \\text{R\\$ } 1\\,655{,}00$"
+        },
+        {
+          "reasoning": "Calculamos os juros simples no mesmo prazo e tiramos a diferença:",
+          "expression": "$J_{\\text{simp}} = 5\\,000 \\times 0{,}10 \\times 3 = \\text{R\\$ } 1\\,500{,}00 \\implies \\Delta J = 1\\,655 - 1\\,500 = \\text{R\\$ } 155{,}00$"
+        }
+      ],
+      "sanityCheck": "Mês a mês nos compostos: $5\\,000 \\to 5\\,500 (+500) \\to 6\\,050 (+550) \\to 6\\,655 (+605)$; o excesso acima de $500$/mês é $0 + 50 + 105 = \\text{R\\$ } 155{,}00$.",
+      "conclusion": "O montante composto é R\\$ 6 655,00 (R\\$ 1 655,00 de juros), superando os juros simples em R\\$ 155,00."
+    },
+    {
+      "id": "mat-n2-t01-l02-ex02",
+      "title": "Aplicação composta com aporte adicional intermediário",
+      "statement": "Uma empreendedora aplica R\\$ 4 000,00 em um fundo que rende juros compostos de 5% ao semestre. Ao completar 1 semestre, ela deposita mais R\\$ 800,00 no mesmo fundo. Qual será o montante total ao final do 2º semestre?",
+      "extractedData": [
+        "Saldo em $t = 0$: R\\$ 4 000,00 · Taxa semestral: $5\\%$ (fator $1{,}05$)",
+        "Aporte em $t = 1$ semestre: $+$ R\\$ 800,00 · Meta: saldo em $t = 2$ semestres"
+      ],
+      "strategy": "Atualizar o saldo inicial por $1$ semestre, somar o aporte de R\\$ 800,00 e capitalizar o novo saldo por mais $1$ semestre.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o saldo ao final do 1º semestre e incorporamos o aporte:",
+          "expression": "$M_1 = 4\\,000 \\times 1{,}05 = \\text{R\\$ } 4\\,200{,}00 \\implies \\text{Novo saldo} = 4\\,200 + 800 = \\text{R\\$ } 5\\,000{,}00$"
+        },
+        {
+          "reasoning": "Capitalizamos o saldo de R\\$ 5 000,00 durante o 2º semestre:",
+          "expression": "$M_2 = 5\\,000 \\times 1{,}05 = \\text{R\\$ } 5\\,250{,}00$"
+        }
+      ],
+      "sanityCheck": "Equivalente a somar os dois depósitos capitalizados separadamente: $4\\,000(1{,}05)^2 + 800(1{,}05) = 4\\,410 + 840 = \\text{R\\$ } 5\\,250{,}00$.",
+      "conclusion": "O montante total ao final do 2º semestre será R\\$ 5 250,00."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t01-l02-tr01",
+      "title": "Achar a taxa mensal dividindo a taxa acumulada composta pelo número de meses",
+      "mistake": "Ver que um capital cresceu $21\\%$ em $2$ meses a juros compostos e dividir $21\\% / 2 = 10{,}5\\%$ ao mês (quando $\\sqrt{1{,}21} - 1 = 10\\%$ ao mês!).",
+      "fix": "Para descapitalizar $t$ períodos compostos, use **raiz $t$-ésima** do fator $(M/C)$, nunca divisão linear por $t$."
+    },
+    {
+      "id": "mat-n2-t01-l02-tr02",
+      "title": "Marcar o montante M quando o comando pede exclusivamente os juros J",
+      "mistake": "Calcular $M = 5\\,000 \\times 1{,}331 = \\text{R\\$ } 6\\,655{,}00$ e marcar R\\$ 6 655,00 quando a pergunta pede o rendimento/juros ($J = \\text{R\\$ } 1\\,655{,}00$).",
+      "fix": "Sublinhe no comando se a meta é **montante/saldo total ($M$)** ou **rendimento/juros ($J = M - C$)**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t01-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Um capital de R\\$ 2 000,00 é aplicado durante $2$ meses no regime de juros compostos à taxa de $10\\%$ ao mês. O montante acumulado ao final desse bimestre é:",
+      "options": {
+        "A": "R\\$ 2 200,00",
+        "B": "R\\$ 2 400,00",
+        "C": "R\\$ 2 440,00",
+        "D": "R\\$ 2 420,00",
+        "E": "R\\$ 2 662,00"
+      },
+      "answer": "D",
+      "resolution": "Aplicando $M = C(1 + i)^t$: $M = 2\\,000 \\times (1{,}10)^2 = 2\\,000 \\times 1{,}21 = \\text{R\\$ } 2\\,420{,}00$ (alternativa D; o distrator B calcula em juros simples)."
+    },
+    {
+      "id": "mat-n2-t01-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Qual é o valor exclusivamente dos **juros** gerados por uma aplicação de R\\$ 5 000,00 durante $3$ meses à taxa composta de $10\\%$ ao mês?",
+      "options": {
+        "A": "R\\$ 1 500,00",
+        "B": "R\\$ 6 655,00",
+        "C": "R\\$ 1 605,00",
+        "D": "R\\$ 1 655,00",
+        "E": "R\\$ 1 550,00"
+      },
+      "answer": "D",
+      "resolution": "O montante é $M = 5\\,000 \\times (1{,}10)^3 = 5\\,000 \\times 1{,}331 = \\text{R\\$ } 6\\,655{,}00$ (distrator B). Subtraindo o capital inicial, os juros puros valem $J = 6\\,655 - 5\\,000 = \\text{R\\$ } 1\\,655{,}00$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t01-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Um título financeiro capitalizado a juros compostos de $20\\%$ ao ano atingiu, ao final de $2$ anos, o montante de R\\$ 7 200,00. O capital inicial $C$ aplicado nesse título foi de:",
+      "options": {
+        "A": "R\\$ 5 142,86",
+        "B": "R\\$ 4 800,00",
+        "C": "R\\$ 5 200,00",
+        "D": "R\\$ 6 000,00",
+        "E": "R\\$ 5 000,00"
+      },
+      "answer": "E",
+      "resolution": "De $M = C(1{,}20)^2 = 1{,}44\\,C$, isolamos $C = \\frac{7\\,200}{1{,}44} = \\frac{720\\,000}{144} = \\text{R\\$ } 5\\,000{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t01-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Uma aplicação inicial de R\\$ 4 000,00 permaneceu investida durante $2$ meses no regime de juros compostos e produziu um montante final de R\\$ 4 840,00. A taxa mensal de juros compostos dessa aplicação foi de:",
+      "options": {
+        "A": "$10{,}0\\%$",
+        "B": "$10{,}5\\%$",
+        "C": "$21{,}0\\%$",
+        "D": "$9{,}5\\%$",
+        "E": "$11{,}0\\%$"
+      },
+      "answer": "A",
+      "resolution": "Substituindo em $M = C(1 + i)^2$: $(1 + i)^2 = \\frac{4\\,840}{4\\,000} = 1{,}21$. Extraindo a raiz quadrada positiva: $1 + i = 1{,}10 \\implies i = 0{,}10 = 10{,}0\\%$ ao mês (alternativa A; o distrator B divide erroneamente $21\\%$ por $2$)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t01-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Dois sócios investiram, na mesma data, a quantia de R\\$ 10 000,00 cada um pelo prazo de $3$ anos, ambos à taxa de $20\\%$ ao ano. O Sócio A escolheu uma aplicação sob regime de juros simples, enquanto o Sócio B optou por uma aplicação sob regime de juros compostos.",
+      "command": "Ao final dos $3$ anos, o montante resgatado pelo Sócio B superou o montante resgatado pelo Sócio A em:",
+      "options": {
+        "A": "R\\$ 640,00",
+        "B": "R\\$ 1 280,00",
+        "C": "R\\$ 1 600,00",
+        "D": "R\\$ 1 728,00",
+        "E": "R\\$ 800,00"
+      },
+      "answer": "B",
+      "resolution": "No regime simples, $M_A = 10\\,000(1 + 0{,}20 \\cdot 3) = \\text{R\\$ } 16\\,000{,}00$. No regime composto, $M_B = 10\\,000(1{,}20)^3 = 10\\,000 \\times 1{,}728 = \\text{R\\$ } 17\\,280{,}00$. A diferença a favor de B é $17\\,280 - 16\\,000 = \\text{R\\$ } 1\\,280{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t01-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um cliente deixou de quitar uma fatura de R\\$ 2 000,00 no vencimento e permaneceu inadimplente por $4$ meses completos no crédito rotativo, cujo contrato estipula capitalização mensal de juros compostos à taxa de $10\\%$ ao mês, sem cobrança de outras tarifas.",
+      "command": "Qual será o valor exato da dívida acumulada ao completar os $4$ meses de atraso?",
+      "options": {
+        "A": "R\\$ 2 800,00",
+        "B": "R\\$ 2 662,00",
+        "C": "R\\$ 2 928,20",
+        "D": "R\\$ 2 880,00",
+        "E": "R\\$ 3 000,00"
+      },
+      "answer": "C",
+      "resolution": "Calculando o fator composto para $4$ meses: $(1{,}1)^4 = (1{,}21)^2 = 1{,}4641$. Logo, a dívida acumulada atinge $M = 2\\,000 \\times 1{,}4641 = \\text{R\\$ } 2\\,928{,}20$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t01-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um produtor rural depositou R\\$ 10 000,00 em uma conta remunerada a juros compostos de $10\\%$ ao semestre. Exatamente ao completar $2$ semestres ($1$ ano), ele realizou um resgate parcial de R\\$ 4 100,00 para comprar insumos e manteve o saldo remanescente aplicado por mais $1$ semestre sob a mesma taxa de $10\\%$ ao semestre.",
+      "command": "Qual será o saldo disponível nessa conta ao término do terceiro semestre?",
+      "options": {
+        "A": "R\\$ 9 210,00",
+        "B": "R\\$ 8 690,00",
+        "C": "R\\$ 8 000,00",
+        "D": "R\\$ 8 800,00",
+        "E": "R\\$ 9 000,00"
+      },
+      "answer": "D",
+      "resolution": "Ao final do 2º semestre, o saldo é $10\\,000 \\times 1{,}1^2 = \\text{R\\$ } 12\\,100{,}00$. Após o saque de R\\$ 4 100,00, restam $12\\,100 - 4\\,100 = \\text{R\\$ } 8\\,000{,}00$ (distrator C). Aplicados no 3º semestre a $10\\%$, totalizam $8\\,000 \\times 1{,}1 = \\text{R\\$ } 8\\,800{,}00$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t01-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um plano de previdência privada promete rentabilidade fixa anual de $25\\%$ ao ano em regime de juros compostos. Um investidor deseja saber por quantos anos inteiros precisará manter seu capital intacto para que o montante acumulado **ultrapasse** o dobro do capital inicialmente aplicado ($M > 2C$).",
+      "command": "Qual é o menor número inteiro de anos necessário para que o montante supere o dobro do capital inicial?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$5$",
+        "D": "$6$",
+        "E": "$4$"
+      },
+      "answer": "E",
+      "resolution": "Calculando as potências sucessivas do fator $1{,}25$: para $t = 1$, $1{,}25$; para $t = 2$, $1{,}5625$; para $t = 3$, $1{,}25^3 = 1{,}953125 < 2$ (ainda não dobrou, distrator B); para $t = 4$, $1{,}25^4 \\approx 2{,}4414 > 2$. Logo, são necessários no mínimo $4$ anos inteiros (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t01-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um gestor financeiro dividiu um aporte em duas aplicações de mesmo valor inicial R\\$ 8 000,00 pelo prazo idêntico de $2$ anos: a primeira rende juros compostos a uma taxa anual constante $i$, e a segunda rende juros simples à taxa de $22\\%$ ao ano. Ao final dos $2$ anos, verificou-se que os dois montantes eram rigorosamente iguais.",
+      "command": "Qual foi a taxa anual $i$ da aplicação em juros compostos?",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$22\\%$",
+        "C": "$21\\%$",
+        "D": "$18\\%$",
+        "E": "$24\\%$"
+      },
+      "answer": "A",
+      "resolution": "Igualando os dois montantes para $t = 2$ anos (o capital $C = 8\\,000$ cancela-se): $C(1 + i)^2 = C(1 + 2 \\cdot 0{,}22) \\implies (1 + i)^2 = 1{,}44$. Extraindo a raiz positiva: $1 + i = 1{,}20 \\implies i = 0{,}20 = 20\\%$ ao ano (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t01-l02-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas do montante $M$ e dos juros puros $J$ no regime de **juros compostos**?",
+      "back": "$M = C \\cdot (1 + i)^t$ e $J = M - C = C[(1 + i)^t - 1]$ (sempre com $i$ e $t$ na mesma unidade de tempo)."
+    },
+    {
+      "id": "mat-n2-t01-l02-c02",
+      "kind": "relacao",
+      "front": "Qual a diferença gráfica e temporal entre juros simples e juros compostos para mesma taxa $i > 0$?",
+      "back": "Para $t = 1$ são **iguais**; para $t > 1$, juros compostos crescem em **curva exponencial** acima da reta dos juros simples."
+    },
+    {
+      "id": "mat-n2-t01-l02-c03",
+      "kind": "formula",
+      "front": "Quais são os fatores exatos mais úteis de cabeça em juros compostos: $1{,}1^2$, $1{,}1^3$, $1{,}1^4$ e $1{,}2^2$, $1{,}2^3$?",
+      "back": "$1{,}1^2 = 1{,}21$ · $1{,}1^3 = 1{,}331$ · $1{,}1^4 = 1{,}4641$ · $1{,}2^2 = 1{,}44$ · $1{,}2^3 = 1{,}728$."
+    },
+    {
+      "id": "mat-n2-t01-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: um capital cresceu $44\\%$ em $2$ anos a juros compostos. Qual é a taxa anual composta $i$?",
+      "back": "$20\\%$ ao ano, pois $1 + i = \\sqrt{1{,}44} = 1{,}20$ (nunca divida $44\\%$ por $2$ achando $22\\%$!)."
+    },
+    {
+      "id": "mat-n2-t01-l02-c05",
+      "kind": "relacao",
+      "front": "Como proceder em juros compostos quando ocorre um saque ou aporte no meio do prazo?",
+      "back": "Atualize o saldo até a data do evento, **subtraia o saque (ou some o aporte)** e capitalize o novo saldo pelo tempo restante."
+    },
+    {
+      "id": "mat-n2-t01-l02-c06",
+      "kind": "definicao",
+      "front": "Por que os juros compostos crescem mais rápido que os simples após o 1º período?",
+      "back": "Porque cada novo rendimento incide sobre o **montante acumulado anterior** (capital + juros já incorporados), e não apenas sobre o capital inicial."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Octaedro regular destacando vertices V=6, arestas A=12 e faces F=8, verificando a Relacao de Euler V - A + F = 2">
+  <title>Poliedro convexo e Relação de Euler</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 13px; font-weight: 700; }
+    .sub { font-size: 11px; opacity: 0.84; }
+    .acc { fill: var(--fig-accent, currentColor); }
+    .edge { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+    .back { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: 0.55; }
+    .face { fill: var(--fig-accent, currentColor); fill-opacity: 0.16; }
+    .vtx { fill: var(--fig-accent, currentColor); stroke: currentColor; stroke-width: 1.2; }
+  </style>
+
+  <!-- Octaedro regular -->
+  <!-- Face frontal direita destacada -->
+  <polygon points="105,30 105,118 168,104" class="face"/>
+  <!-- Arestas traseiras tracejadas -->
+  <line x1="105" y1="30" x2="105" y2="86" class="back"/>
+  <line x1="42" y1="104" x2="105" y2="86" class="back"/>
+  <line x1="168" y1="104" x2="105" y2="86" class="back"/>
+  <line x1="105" y1="186" x2="105" y2="86" class="back"/>
+  <!-- Arestas frontais -->
+  <polygon points="105,30 42,104 105,186 168,104" class="edge"/>
+  <line x1="105" y1="30" x2="105" y2="118" class="edge"/>
+  <line x1="105" y1="186" x2="105" y2="118" class="edge"/>
+  <line x1="42" y1="104" x2="105" y2="118" class="edge"/>
+  <line x1="168" y1="104" x2="105" y2="118" class="edge"/>
+
+  <!-- 6 Vertices -->
+  <circle cx="105" cy="30" r="4" class="vtx"/>
+  <circle cx="42" cy="104" r="4" class="vtx"/>
+  <circle cx="168" cy="104" r="4" class="vtx"/>
+  <circle cx="105" cy="118" r="4" class="vtx"/>
+  <circle cx="105" cy="86" r="3.5" class="vtx" opacity="0.65"/>
+  <circle cx="105" cy="186" r="4" class="vtx"/>
+
+  <text x="105" y="208" text-anchor="middle" class="sub">Octaedro regular (8 faces triangulares)</text>
+
+  <!-- Painel direito -->
+  <text x="215" y="46" class="lbl acc">Relação de Euler (convexos)</text>
+  <text x="215" y="72" class="lbl">V − A + F = 2</text>
+  <line x1="215" y1="84" x2="438" y2="84" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="215" y="106" class="sub">• Contagem de arestas: 2A = Σ (nᵢ · Fᵢ)</text>
+  <text x="215" y="126" class="sub">  Octaedro: 2A = 3 × 8 = 24 → A = 12</text>
+  <text x="215" y="146" class="sub">• Conferência: V = 6, A = 12, F = 8</text>
+  <text x="215" y="166" class="lbl">  6 − 12 + 8 = 2 ✓</text>
+  <text x="215" y="192" class="sub acc">Cada aresta é compartilhada por 2 faces!</text>
+</svg>

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t08-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Probabilidade da união (A ∪ B) e eventos mutuamente exclusivos",
+  "subtitle": "Regra da adição P(A ∪ B) = P(A) + P(B) − P(A ∩ B), eventos disjuntos, complementar e diagramas de Venn",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a regra da adição $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ para calcular probabilidades de eventos conectados pelo conectivo **'OU'**.",
+    "Distinguir eventos **mutuamente exclusivos** ($A \\cap B = \\emptyset$) de eventos compatíveis com sobreposição ($A \\cap B \\neq \\emptyset$).",
+    "Traduzir pesquisas populacionais com dois atributos em diagramas de Venn e usar o evento complementar ($P(\\bar{E}) = 1 - P(E)$) para ganhar velocidade."
+  ],
+  "prerequisites": ["mat-n2-t07-l04", "mat-n1-t08-l04"],
+  "theory": {
+    "hook": "Em uma pesquisa, $60\\%$ dos entrevistados leem o jornal A e $50\\%$ leem o jornal B. Qual é a chance de um entrevistado escolhido ao acaso ler o jornal A **ou** o jornal B? Se você apenas somasse $60\\% + 50\\% = 110\\%$, estouraria $100\\%$ — porque contou **duas vezes** quem lê os dois jornais! Subtrair a interseção resolve tudo em uma linha.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Probabilidade da União, Mutuamente Exclusivos e Complementar",
+        "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B), \\qquad P(\\overline{A \\cup B}) = 1 - P(A \\cup B)",
+        "variables": [
+          { "symbol": "P(A \\cup B)", "meaning": "Probabilidade de ocorrer A OU B (pelo menos um dos dois eventos)", "unitSI": "adimensional" },
+          { "symbol": "P(A \\cap B)", "meaning": "Probabilidade de ocorrerem A E B simultaneamente (interseção / sobreposição)", "unitSI": "adimensional" },
+          { "symbol": "P(\\overline{A \\cup B})", "meaning": "Probabilidade de NÃO ocorrer nenhum dos dois (nem A nem B)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Quando $A$ e $B$ são **mutuamente exclusivos (disjuntos)** — isto é, impossíveis de ocorrer juntos ($A \\cap B = \\emptyset \\implies P(A \\cap B) = 0$) — a fórmula reduz-se à soma direta $P(A \\cup B) = P(A) + P(B)$.",
+        "conditions": "No português cotidiano e no ENEM, o conectivo **'OU'** em probabilidade é sempre **inclusivo** ($A$ ou $B$ ou ambos), salvo quando o enunciado escreve explicitamente 'apenas um dos dois' (exclusivo: $P(A \\cup B) - P(A \\cap B)$)."
+      },
+      {
+        "type": "mechanism",
+        "title": "Protocolo do Diagrama de Venn para Pesquisas com 2 Grupos",
+        "steps": [
+          "**Comece sempre pelo miolo (interseção $A \\cap B$)** — ou chame-o de $x$ se o problema pedir exatamente a interseção.",
+          "Preencha as regiões exclusivas subtraindo o miolo: **só $A = n(A) - n(A \\cap B)$** e **só $B = n(B) - n(A \\cap B)$**.",
+          "Some as quatro regiões disjuntas ($\\text{só } A + \\text{ambos} + \\text{só } B + \\text{nenhum} = \\text{Total}$) para descobrir qualquer valor faltante e divida os casos favoráveis pelo total!"
+        ],
+        "summary": "O diagrama de Venn elimina $100\\%$ das confusões entre 'gosta de $A$' (círculo inteiro) e 'gosta **apenas** de $A$' (meia-lua exclusiva)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão sorteia 1 carta, 1 número ou 1 pessoa e pede a chance de cumprir a condição A OU a condição B.",
+        "rule": "Pergunte imediatamente: **'existe algum elemento que cumpre A e B ao mesmo tempo?'** Se sim, **subtraia $P(A \\cap B)$**; se não ($A \\cap B = \\emptyset$), apenas **some** $P(A) + P(B)$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t08-l01-ex01",
+      "title": "Sorteio numérico com interseção (múltiplo de 3 ou múltiplo de 4)",
+      "statement": "Uma urna contém 24 bolas idênticas numeradas de 1 a 24. Sorteando-se uma única bola ao acaso, qual é a probabilidade de seu número ser múltiplo de 3 OU múltiplo de 4?",
+      "extractedData": [
+        "Espaço amostral: $n(\\Omega) = 24$ · $A$: múltiplos de $3$ · $B$: múltiplos de $4$"
+      ],
+      "strategy": "Contar $n(A)$, $n(B)$ e a interseção $n(A \\cap B)$ (múltiplos do $\\text{MMC}(3,4) = 12$) para aplicar a regra da adição.",
+      "steps": [
+        {
+          "reasoning": "Contamos os elementos em cada conjunto dentro de $\\{1, \\dots, 24\\}$:",
+          "expression": "$n(A) = \\frac{24}{3} = 8; \\qquad n(B) = \\frac{24}{4} = 6; \\qquad n(A \\cap B) = \\frac{24}{12} = 2\\; (12\\text{ e }24)$"
+        },
+        {
+          "reasoning": "Aplicamos $P(A \\cup B) = \\frac{n(A) + n(B) - n(A \\cap B)}{24}$:",
+          "expression": "$P(A \\cup B) = \\frac{8 + 6 - 2}{24} = \\frac{12}{24} = \\frac{1}{2} = 50\\%$"
+        }
+      ],
+      "sanityCheck": "Listando explicitamente: $\\{3, 4, 6, 8, 9, 12, 15, 16, 18, 20, 21, 24\\}$ — exatamente $12$ números de $24$ ($50\\%$). Exato!",
+      "conclusion": "A probabilidade de sortear um múltiplo de 3 ou de 4 é 1/2 (50%)."
+    },
+    {
+      "id": "mat-n2-t08-l01-ex02",
+      "title": "Pesquisa de consumo com 'nenhum dos dois' (Diagrama de Venn)",
+      "statement": "Em uma clínica com 200 pacientes atendidos em uma semana, 110 fizeram exame de sangue, 80 fizeram exame de imagem e 40 não fizeram nenhum desses dois exames. Escolhendo-se um paciente ao acaso, qual é a probabilidade de ele ter feito **ambos** os exames?",
+      "extractedData": [
+        "Total $= 200$ · $n(S) = 110$ · $n(I) = 80$ · Nenhum $= 40$"
+      ],
+      "strategy": "Determinar primeiro quantos fizeram pelo menos um exame ($200 - 40 = 160$) e usar $n(S \\cup I) = n(S) + n(I) - n(S \\cap I)$ para isolar a interseção.",
+      "steps": [
+        {
+          "reasoning": "Os pacientes que fizeram pelo menos um dos dois exames somam $n(S \\cup I) = 200 - 40 = 160$:",
+          "expression": "$160 = 110 + 80 - n(S \\cap I) \\implies n(S \\cap I) = 190 - 160 = 30\\text{ pacientes}$"
+        },
+        {
+          "reasoning": "Dividimos a interseção pelo total de $200$ pacientes:",
+          "expression": "$P(S \\cap I) = \\frac{30}{200} = 0{,}15 = 15\\%$"
+        }
+      ],
+      "sanityCheck": "Só sangue $= 80$; ambos $= 30$; só imagem $= 50$; nenhum $= 40$. Soma: $80 + 30 + 50 + 40 = 200$. Perfeito!",
+      "conclusion": "A probabilidade de o paciente escolhido ter feito ambos os exames é 15% (3/20)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t08-l01-tr01",
+      "title": "Somar P(A) + P(B) esquecendo de subtrair a interseção P(A ∩ B)",
+      "mistake": "Ao sortear uma carta de um baralho de $52$ cartas, achar que a chance de sair 'copas OU rei' é $\\frac{13}{52} + \\frac{4}{52} = \\frac{17}{52}$, esquecendo que o **rei de copas** foi contado duas vezes (correto: $\\frac{16}{52} = \\frac{4}{13}$).",
+      "fix": "Verifique sempre se os dois eventos podem ocorrer juntos: se existe intersecção, subtraia-a uma vez!"
+    },
+    {
+      "id": "mat-n2-t08-l01-tr02",
+      "title": "Confundir 'eventos mutuamente exclusivos' com 'eventos independentes'",
+      "mistake": "Achar que se $A$ e $B$ são mutuamente exclusivos então $P(A \\cap B) = P(A) \\cdot P(B)$.",
+      "fix": "Mutuamente exclusivos significa **nunca ocorrem juntos** ($P(A \\cap B) = 0$); independência (próxima lição) significa que um não altera a chance do outro ($P(A \\cap B) = P(A)P(B)$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t08-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Dois eventos $A$ e $B$ de um espaço amostral satisfazem $P(A) = 0{,}45$, $P(B) = 0{,}35$ e $P(A \\cap B) = 0{,}15$. O valor de $P(A \\cup B)$ é:",
+      "options": {
+        "A": "$0{,}80$",
+        "B": "$0{,}95$",
+        "C": "$0{,}65$",
+        "D": "$0{,}50$",
+        "E": "$0{,}70$"
+      },
+      "answer": "C",
+      "resolution": "Aplicando a regra da adição: $P(A \\cup B) = 0{,}45 + 0{,}35 - 0{,}15 = 0{,}65$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t08-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Ao lançar um dado honesto de $6$ faces numeradas de $1$ a $6$, qual é a probabilidade de obter um número **par OU maior que $4$**?",
+      "options": {
+        "A": "$\\frac{2}{3}$",
+        "B": "$\\frac{5}{6}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{1}{3}$",
+        "E": "$\\frac{1}{6}$"
+      },
+      "answer": "A",
+      "resolution": "Pares: $\\{2, 4, 6\\}$ ($3/6$); maiores que $4$: $\\{5, 6\\}$ ($2/6$); interseção: $\\{6\\}$ ($1/6$). Logo $P = \\frac{3 + 2 - 1}{6} = \\frac{4}{6} = \\frac{2}{3}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t08-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Em uma urna há $5$ bolas azuis, $4$ verdes e $6$ amarelas. Retirando-se uma única bola ao acaso, qual é a probabilidade de ela ser **azul OU verde**?",
+      "options": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{3}{5}$",
+        "C": "$\\frac{2}{5}$",
+        "D": "$\\frac{4}{15}$",
+        "E": "$\\frac{2}{3}$"
+      },
+      "answer": "B",
+      "resolution": "Os eventos 'azul' e 'verde' são mutuamente exclusivos ($A \\cap V = \\emptyset$) no total de $15$ bolas. Logo $P = \\frac{5}{15} + \\frac{4}{15} = \\frac{9}{15} = \\frac{3}{5}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t08-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Em um grupo de pessoas, a probabilidade de um indivíduo falar inglês é $0{,}50$, de falar espanhol é $0{,}30$, e de falar ambos os idiomas é $0{,}10$. Qual é a probabilidade de uma pessoa escolhida ao acaso **não falar nenhum** desses dois idiomas?",
+      "options": {
+        "A": "$0{,}20$",
+        "B": "$0{,}10$",
+        "C": "$0{,}30$",
+        "D": "$0{,}40$",
+        "E": "$0{,}70$"
+      },
+      "answer": "C",
+      "resolution": "Primeiro achamos a união: $P(I \\cup E) = 0{,}50 + 0{,}30 - 0{,}10 = 0{,}70$. Pelo complementar: $P(\\text{nenhum}) = 1 - 0{,}70 = 0{,}30$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t08-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um baralho tradicional possui $52$ cartas divididas igualmente em $4$ naipes ($13$ de copas, $13$ de ouros, $13$ de espadas e $13$ de paus), havendo exatamente $1$ dama em cada naipe ($4$ damas ao todo).",
+      "command": "Ao retirar uma única carta ao acaso desse baralho, qual é a probabilidade de ela ser uma carta de **espadas OU uma dama**?",
+      "options": {
+        "A": "$\\frac{17}{52}$",
+        "B": "$\\frac{15}{52}$",
+        "C": "$\\frac{1}{4}$",
+        "D": "$\\frac{4}{13}$",
+        "E": "$\\frac{3}{13}$"
+      },
+      "answer": "D",
+      "resolution": "Há $13$ cartas de espadas, $4$ damas e $1$ dama de espadas na interseção: $P = \\frac{13 + 4 - 1}{52} = \\frac{16}{52} = \\frac{4}{13}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t08-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Em um sorteio de rifa com bilhetes numerados de $1$ a $30$, serão premiados todos os bilhetes cujos números sejam **múltiplos de $5$ OU múltiplos de $6$**.",
+      "command": "Qual é a probabilidade de um comprador que adquiriu $1$ único bilhete ser premiado?",
+      "options": {
+        "A": "$\\frac{11}{30}$",
+        "B": "$\\frac{3}{10}$",
+        "C": "$\\frac{2}{5}$",
+        "D": "$\\frac{1}{5}$",
+        "E": "$\\frac{1}{3}$"
+      },
+      "answer": "E",
+      "resolution": "Múltiplos de $5$: $30/5 = 6$. Múltiplos de $6$: $30/6 = 5$. Interseção (múltiplos de $\\text{MMC}(5,6) = 30$): $1$ (o próprio $30$). Total favorável: $6 + 5 - 1 = 10$. Probabilidade: $\\frac{10}{30} = \\frac{1}{3}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t08-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Uma plataforma de streaming entrevistou $100$ assinantes sobre dois serviços adicionais: esportes ao vivo ($E$) e filmes clássicos ($F$). Verificou-se que $55$ assinam $E$, $40$ assinam $F$ e $20$ assinam ambos os serviços.",
+      "command": "Escolhendo-se ao acaso um desses $100$ assinantes, qual é a probabilidade de ele assinar **exclusivamente um** desses dois serviços adicionais (ou só $E$, ou só $F$)?",
+      "options": {
+        "A": "$55\\%$",
+        "B": "$75\\%$",
+        "C": "$95\\%$",
+        "D": "$35\\%$",
+        "E": "$25\\%$"
+      },
+      "answer": "A",
+      "resolution": "Pelo diagrama de Venn: só $E = 55 - 20 = 35$; só $F = 40 - 20 = 20$. Logo quem assina exclusivamente um serviço soma $35 + 20 = 55$ assinantes em $100$, ou seja, $55\\%$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t08-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "No controle de qualidade de uma fábrica de placas eletrônicas, $8\\%$ das peças apresentam falha de solda, $5\\%$ apresentam falha de pintura e $2\\%$ apresentam ambas as falhas simultaneamente. Uma placa só é aprovada se **não apresentar nenhuma** dessas duas falhas.",
+      "command": "Ao selecionar uma placa ao acaso na linha de produção, qual é a probabilidade de ela ser **aprovada**?",
+      "options": {
+        "A": "$87\\%$",
+        "B": "$89\\%$",
+        "C": "$85\\%$",
+        "D": "$91\\%$",
+        "E": "$93\\%$"
+      },
+      "answer": "B",
+      "resolution": "Probabilidade de ter pelo menos uma falha: $P(S \\cup P) = 8\\% + 5\\% - 2\\% = 11\\%$. Probabilidade de aprovação (nenhuma falha): $100\\% - 11\\% = 89\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t08-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Em um evento técnico com $120$ participantes, todos escolheram pelo menos uma das duas oficinas ofertadas (Robótica ou IA), ou seja, ninguém ficou sem oficina. Sabe-se que $78$ inscreveram-se em Robótica e $66$ inscreveram-se em IA.",
+      "command": "Sorteando-se um participante desse evento, qual é a probabilidade de ele estar inscrito **nas duas oficinas simultaneamente**?",
+      "options": {
+        "A": "$15\\%$",
+        "B": "$25\\%$",
+        "C": "$20\\%$",
+        "D": "$30\\%$",
+        "E": "$12\\%$"
+      },
+      "answer": "C",
+      "resolution": "Como todos participam de pelo menos uma oficina, $n(R \\cup I) = 120$. Logo $120 = 78 + 66 - n(R \\cap I) \\implies n(R \\cap I) = 144 - 120 = 24$. A probabilidade é $\\frac{24}{120} = \\frac{1}{5} = 20\\%$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t08-l01-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula geral da probabilidade da união de dois eventos ($A$ **ou** $B$)?",
+      "back": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$."
+    },
+    {
+      "id": "mat-n2-t08-l01-c02",
+      "kind": "definicao",
+      "front": "O que são **eventos mutuamente exclusivos (disjuntos)** e como fica $P(A \\cup B)$ para eles?",
+      "back": "Eventos que não podem ocorrer simultaneamente ($A \\cap B = \\emptyset \\implies P(A \\cap B) = 0$), logo $P(A \\cup B) = P(A) + P(B)$."
+    },
+    {
+      "id": "mat-n2-t08-l01-c03",
+      "kind": "formula",
+      "front": "Como calcular a probabilidade de não ocorrer **nem $A$ nem $B$**?",
+      "back": "$P(\\overline{A \\cup B}) = 1 - P(A \\cup B) = 1 - [P(A) + P(B) - P(A \\cap B)]$."
+    },
+    {
+      "id": "mat-n2-t08-l01-c04",
+      "kind": "relacao",
+      "front": "No diagrama de Venn de dois eventos $A$ e $B$, qual fórmula dá a probabilidade de ocorrer **exclusivamente um** deles (ou só $A$, ou só $B$)?",
+      "back": "$P(\\text{só } A) + P(\\text{só } B) = P(A \\cup B) - P(A \\cap B) = P(A) + P(B) - 2P(A \\cap B)$."
+    },
+    {
+      "id": "mat-n2-t08-l01-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a regra de ouro ao preencher um diagrama de Venn com dois grupos?",
+      "back": "Comece **sempre pela interseção** ($A \\cap B$) e subtraia-a de $A$ e de $B$ para achar as regiões exclusivas ('só $A$' e 'só $B$')."
+    },
+    {
+      "id": "mat-n2-t08-l01-c06",
+      "kind": "relacao",
+      "front": "Ao contar múltiplos de $a$ OU múltiplos de $b$ de $1$ até $N$, qual é a interseção que deve ser subtraída?",
+      "back": "Os múltiplos do **$\\text{MMC}(a, b)$** até $N$ (pois foram contados nas duas listas!)."
+    }
+  ]
+}

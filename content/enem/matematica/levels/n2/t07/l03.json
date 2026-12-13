@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t07-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Arranjos vs. Combinações: o teste definitivo da ordem",
+  "subtitle": "Teste da troca de ordem, Arranjo via PFC, Combinação C(n,p), simetria complementar e divisão por p!",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o **teste da troca** ('se inverter a ordem de dois escolhidos, muda o resultado?') para distinguir Arranjo de Combinação em segundos.",
+    "Calcular Arranjos simples diretamente pelo PFC ($A_{n,p} = n(n-1)\\cdots(n-p+1)$) e Combinações simples por $C_{n,p} = \\frac{n!}{p!(n-p)!}$.",
+    "Utilizar a propriedade complementar $C_{n,p} = C_{n,n-p}$ e compreender por que a Combinação divide o Arranjo por $p!$."
+  ],
+  "prerequisites": ["mat-n2-t07-l02"],
+  "theory": {
+    "hook": "Escolher **presidente, vice e tesoureiro** entre $10$ candidatos gera $720$ chapas diferentes; escolher uma **comissão de $3$ membros** (todos com a mesma função) entre os mesmos $10$ candidatos gera apenas $120$ comissões! A única diferença entre os dois problemas é uma pergunta de $2$ segundos: **a ordem importa?**",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Arranjo Simples, Combinação Simples e Propriedade Complementar",
+        "latex": "A_{n,p} = \\frac{n!}{(n - p)!}, \\qquad C_{n,p} = \\binom{n}{p} = \\frac{n!}{p!\\,(n - p)!} = \\frac{A_{n,p}}{p!}, \\qquad C_{n,p} = C_{n,n-p}",
+        "variables": [
+          { "symbol": "n", "meaning": "Total de elementos distintos disponíveis no conjunto original", "unitSI": "adimensional" },
+          { "symbol": "p", "meaning": "Quantidade de elementos escolhidos para formar cada agrupamento (0 ≤ p ≤ n)", "unitSI": "adimensional" },
+          { "symbol": "C_{n,p}", "meaning": "Número de subconjuntos de p elementos (ordem NÃO importa; divide o arranjo por p! para eliminar repetições de ordem)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Atalho mental de cálculo para $C_{n,p}$: abra $p$ fatores decrescentes a partir de $n$ no numerador e divida por $p!$ no denominador — ex.: $C_{10,3} = \\frac{10 \\cdot 9 \\cdot 8}{3 \\cdot 2 \\cdot 1} = 120$! E se $p > n/2$, troque por $C_{n,n-p}$ (ex.: $C_{12,10} = C_{12,2} = \\frac{12 \\cdot 11}{2} = 66$).",
+        "conditions": "Casos extremos obrigatórios: $C_{n,0} = 1$, $C_{n,n} = 1$ e $C_{n,1} = n$."
+      },
+      {
+        "type": "concept",
+        "title": "O Teste Definitivo da Ordem (Árvore de Decisão)",
+        "intuition": "Pegue um exemplo concreto de resultado (ex.: `{Ana, Bruno}`) e inverta para `{Bruno, Ana}`. Se `{Bruno, Ana}` representa um **resultado diferente** (1º e 2º lugar no pódio, presidente e vice, senha), a ordem **importa** (Arranjo/PFC). Se representa o **mesmo resultado** (dupla de trabalho, salada de frutas, partida de futebol), a ordem **NÃO importa** (Combinação)!",
+        "formalDefinition": "Quando a ordem não importa, cada equipe de $p$ pessoas foi contada $p!$ vezes no PFC/Arranjo. Dividir por $p!$ elimina exatamente essa supercontagem de permutações internas.",
+        "figure": {
+          "src": "figures/n2-t07-arvore-decisao-combinatoria.svg",
+          "alt": "Fluxograma de decisão em Análise Combinatória partindo da pergunta se a ordem altera o agrupamento, separando Combinação (NÃO) de Permutação (SIM, usa todos) e Arranjo/PFC (SIM, usa parte)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Campeonato esportivo entre n times: diferenciar turno único de turno e returno (ida e volta).",
+        "rule": "**Turno único** (Flamengo × Palmeiras é o mesmo jogo que Palmeiras × Flamengo): ordem não importa $\\to C_{n,2} = \\frac{n(n-1)}{2}$! **Turno e returno** (mandante × visitante muda o jogo): ordem importa $\\to A_{n,2} = n(n - 1)$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t07-l03-ex01",
+      "title": "Contraste direto: pódio (Arranjo) vs. equipe de medalhistas (Combinação)",
+      "statement": "Uma final de natação reúne 8 atletas. Determine: (a) de quantas maneiras distintas pode ser formado o pódio (ouro, prata e bronze); (b) de quantas maneiras distintas podem ser escolhidos 3 atletas desse grupo para realizar um exame antidoping aleatório.",
+      "extractedData": [
+        "$n = 8$ atletas disponíveis · $p = 3$ escolhidos"
+      ],
+      "strategy": "Aplicar o teste da troca em cada item: no pódio, trocar ouro por prata muda o resultado (Arranjo/PFC); no exame, os $3$ têm a mesma condição (Combinação).",
+      "steps": [
+        {
+          "reasoning": "(a) **Ordem importa (pódio):** aplicamos PFC / Arranjo $A_{8,3}$:",
+          "expression": "$A_{8,3} = 8 \\cdot 7 \\cdot 6 = 336\\text{ pódios distintos}$"
+        },
+        {
+          "reasoning": "(b) **Ordem NÃO importa (grupo para exame):** dividimos por $3! = 6$ (Combinação $C_{8,3}$):",
+          "expression": "$C_{8,3} = \\frac{8 \\cdot 7 \\cdot 6}{3 \\cdot 2 \\cdot 1} = 56\\text{ grupos distintos}$"
+        }
+      ],
+      "sanityCheck": "Veja a razão exata: $336 / 56 = 6 = 3!$ — cada trio de atletas gera $6$ pódios diferentes!",
+      "conclusion": "Há 336 pódios possíveis e 56 grupos possíveis para o exame antidoping."
+    },
+    {
+      "id": "mat-n2-t07-l03-ex02",
+      "title": "Formação de comissão mista multiplicando duas Combinações",
+      "statement": "Em um departamento trabalham 6 médicos e 4 enfermeiros. Deve-se formar uma comissão de plantão composta por exatamente 3 médicos e 2 enfermeiros (todos com o mesmo nível de autoridade). Quantas comissões distintas podem ser formadas?",
+      "extractedData": [
+        "Médicos: escolher $3$ dentre $6$ · Enfermeiros: escolher $2$ dentre $4$"
+      ],
+      "strategy": "Dentro de cada categoria a ordem não importa (Combinação); entre as duas categorias há conectivo 'E' (Princípio Multiplicativo).",
+      "steps": [
+        {
+          "reasoning": "Calculamos separadamente as combinações de médicos e de enfermeiros:",
+          "expression": "$C_{6,3} = \\frac{6 \\cdot 5 \\cdot 4}{3 \\cdot 2 \\cdot 1} = 20; \\qquad C_{4,2} = \\frac{4 \\cdot 3}{2 \\cdot 1} = 6$"
+        },
+        {
+          "reasoning": "Multiplicamos pelo PFC (escolher médicos **E** enfermeiros):",
+          "expression": "$N = 20 \\cdot 6 = 120\\text{ comissões}$"
+        }
+      ],
+      "sanityCheck": "Se somássemos $20 + 6 = 26$, estaríamos errando 'E' por 'OU'; cada grupo de $3$ médicos combina-se com todos os $6$ pares de enfermeiros ($120$). Exato!",
+      "conclusion": "Podem ser formadas 120 comissões distintas."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t07-l03-tr01",
+      "title": "Usar Arranjo (PFC puro) quando a ordem não importa",
+      "mistake": "Contar o número de apertos de mão entre $10$ pessoas fazendo $10 \\cdot 9 = 90$ em vez de dividir por $2!$ ($45$), contando o aperto 'A com B' separado de 'B com A'.",
+      "fix": "Sempre que a relação for **mútua/simétrica** (apertos de mão, jogos em turno único, equipes sem cargos distintos), divida por $p!$ (use **Combinação**)."
+    },
+    {
+      "id": "mat-n2-t07-l03-tr02",
+      "title": "Fazer contas enormes em C(n, p) sem usar a propriedade complementar",
+      "mistake": "Tentar expandir $C_{15,13} = \\frac{15!}{13!\\,2!}$ escrevendo $13$ fatores no numerador e se perdendo nas simplificações.",
+      "fix": "Escolher $13$ para entrar é matematicamente idêntico a escolher $2$ para ficar de fora: $C_{15,13} = C_{15,2} = \\frac{15 \\cdot 14}{2} = 105$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t07-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "O valor da combinação simples $C_{9,2}$ é:",
+      "options": {
+        "A": "$18$",
+        "B": "$72$",
+        "C": "$36$",
+        "D": "$45$",
+        "E": "$81$"
+      },
+      "answer": "C",
+      "resolution": "Aplicando o atalho: $C_{9,2} = \\frac{9 \\cdot 8}{2 \\cdot 1} = 36$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t07-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Usando a propriedade complementar, o valor de $C_{10,8}$ é igual a:",
+      "options": {
+        "A": "$90$",
+        "B": "$80$",
+        "C": "$120$",
+        "D": "$45$",
+        "E": "$36$"
+      },
+      "answer": "D",
+      "resolution": "Pela simetria $C_{10,8} = C_{10,2} = \\frac{10 \\cdot 9}{2} = 45$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t07-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Entre $7$ candidatos, serão eleitos um **coordenador** e um **secretário** (uma mesma pessoa não pode acumular os dois cargos). Quantas chapas distintas podem ser formadas?",
+      "options": {
+        "A": "$21$",
+        "B": "$42$",
+        "C": "$49$",
+        "D": "$14$",
+        "E": "$35$"
+      },
+      "answer": "B",
+      "resolution": "Como os cargos são distintos, a ordem importa (Arranjo/PFC): $A_{7,2} = 7 \\cdot 6 = 42$ chapas (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t07-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Uma sorveteria dispõe de $8$ sabores distintos de sorvete. Quantos potes diferentes de $3$ bolas podem ser montados escolhendo-se $3$ sabores distintos (sem importar a ordem das bolas no pote)?",
+      "options": {
+        "A": "$336$",
+        "B": "$24$",
+        "C": "$56$",
+        "D": "$112$",
+        "E": "$72$"
+      },
+      "answer": "C",
+      "resolution": "Como a ordem das bolas não altera a mistura de sabores, usamos Combinação: $C_{8,3} = \\frac{8 \\cdot 7 \\cdot 6}{3 \\cdot 2 \\cdot 1} = 56$ potes (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t07-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Um torneio de basquete conta com $12$ equipes participantes. Na primeira fase, todas as equipes enfrentam todas as demais exatamente uma única vez (turno único).",
+      "command": "Quantas partidas serão disputadas ao todo nessa primeira fase?",
+      "options": {
+        "A": "$132$",
+        "B": "$144$",
+        "C": "$24$",
+        "D": "$66$",
+        "E": "$55$"
+      },
+      "answer": "D",
+      "resolution": "Em turno único, cada partida é uma dupla não ordenada de equipes: $C_{12,2} = \\frac{12 \\cdot 11}{2} = 66$ partidas (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t07-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma empresa selecionará uma equipe técnica de $4$ profissionais a partir de um cadastro contendo $5$ analistas de dados e $4$ programadores. O projeto exige exatamente $2$ analistas de dados e $2$ programadores.",
+      "command": "Quantas equipes distintas podem ser formadas atendendo a essa exigência?",
+      "options": {
+        "A": "$16$",
+        "B": "$120$",
+        "C": "$240$",
+        "D": "$30$",
+        "E": "$60$"
+      },
+      "answer": "E",
+      "resolution": "Escolhemos $2$ analistas dentre $5$ ($C_{5,2} = 10$) **E** $2$ programadores dentre $4$ ($C_{4,2} = 6$). Pelo PFC: $10 \\cdot 6 = 60$ equipes (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t07-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um campeonato de futebol no formato de pontos corridos em **turno e returno** (cada time enfrenta todos os outros duas vezes: uma em casa e outra fora), foram disputados exatamente $90$ jogos ao todo.",
+      "command": "Quantos times participaram desse campeonato?",
+      "options": {
+        "A": "$10$ times.",
+        "B": "$9$ times.",
+        "C": "$11$ times.",
+        "D": "$15$ times.",
+        "E": "$18$ times."
+      },
+      "answer": "A",
+      "resolution": "Em turno e returno, o total de jogos é $A_{n,2} = n(n - 1) = 90$. Como $10 \\cdot 9 = 90$, participaram $n = 10$ times (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t07-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um volante de loteria permite que o apostador escolha $6$ dezenas distintas entre $10$ dezenas pré-selecionadas por ele. O custo de uma aposta simples de $6$ dezenas é R\\$ $5{,}00$.",
+      "command": "Quantas apostas simples distintas de $6$ dezenas podem ser formadas utilizando apenas essas $10$ dezenas pré-selecionadas?",
+      "options": {
+        "A": "$120$",
+        "B": "$210$",
+        "C": "$252$",
+        "D": "$420$",
+        "E": "$5\\,040$"
+      },
+      "answer": "B",
+      "resolution": "A ordem das dezenas no volante não importa: $C_{10,6} = C_{10,4} = \\frac{10 \\cdot 9 \\cdot 8 \\cdot 7}{4 \\cdot 3 \\cdot 2 \\cdot 1} = 210$ apostas (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t07-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em um grupo de $9$ técnicos de laboratório, será escolhida uma equipe de $4$ pessoas para uma missão de campo, sendo $1$ deles designado como **chefe da missão** e os outros $3$ atuando como **auxiliares** (sem distinção de função entre os auxiliares).",
+      "command": "De quantas maneiras distintas essa equipe (chefe + 3 auxiliares) pode ser formada?",
+      "options": {
+        "A": "$126$",
+        "B": "$3\\,024$",
+        "C": "$504$",
+        "D": "$252$",
+        "E": "$336$"
+      },
+      "answer": "C",
+      "resolution": "Escolhemos primeiro o chefe ($9$ opções) e depois os $3$ auxiliares sem ordem dentre os $8$ técnicos restantes ($C_{8,3} = \\frac{8 \\cdot 7 \\cdot 6}{6} = 56$). Pelo PFC: $9 \\cdot 56 = 504$ maneiras (ou $C_{9,4} \\cdot 4 = 126 \\cdot 4 = 504$, alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t07-l03-c01",
+      "kind": "definicao",
+      "front": "Como funciona o **teste da troca** para decidir entre Arranjo e Combinação?",
+      "back": "Inverta dois elementos escolhidos (`A, B` $\\to$ `B, A`): se **muda** o resultado, é **Arranjo/PFC**; se é o **mesmo** resultado, é **Combinação**."
+    },
+    {
+      "id": "mat-n2-t07-l03-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula da Combinação simples $C_{n,p}$ e sua relação direta com o Arranjo $A_{n,p}$?",
+      "back": "$C_{n,p} = \\frac{n!}{p!(n - p)!} = \\frac{A_{n,p}}{p!}$ (divide por $p!$ para descontar a ordem)."
+    },
+    {
+      "id": "mat-n2-t07-l03-c03",
+      "kind": "relacao",
+      "front": "O que diz a propriedade complementar das combinações e quando ela economiza tempo?",
+      "back": "$C_{n,p} = C_{n,n-p}$ (use sempre que $p > n/2$, ex.: $C_{12,10} = C_{12,2} = 66$)."
+    },
+    {
+      "id": "mat-n2-t07-l03-c04",
+      "kind": "relacao",
+      "front": "Em um campeonato com $n$ times, qual fórmula dá o total de jogos em **turno único** e qual dá em **turno e returno**?",
+      "back": "Turno único: $C_{n,2} = \\frac{n(n - 1)}{2}$. Turno e returno: $A_{n,2} = n(n - 1)$."
+    },
+    {
+      "id": "mat-n2-t07-l03-c05",
+      "kind": "relacao",
+      "front": "Para formar uma comissão mista com $a$ médicos (dentre $M$) **E** $b$ enfermeiros (dentre $E$), somamos ou multiplicamos as combinações?",
+      "back": "**Multiplicamos**: $C_{M,a} \\cdot C_{E,b}$ (conectivo 'E' = Princípio Multiplicativo)."
+    },
+    {
+      "id": "mat-n2-t07-l03-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em uma equipe de $1$ chefe + $3$ auxiliares escolhida dentre $n$ pessoas, a ordem importa para todos ou só para o chefe?",
+      "back": "Só para o chefe! Escolha o chefe ($n$ opções) e depois os $3$ auxiliares por Combinação ($C_{n-1,3}$): $n \\cdot C_{n-1,3}$."
+    }
+  ]
+}

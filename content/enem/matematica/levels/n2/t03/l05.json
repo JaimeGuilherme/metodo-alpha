@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t03-l05",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Escalas logarítmicas (Richter, decibéis e pH) e equações exponenciais com log",
+  "subtitle": "Terremotos, nível sonoro em decibéis, acidez química (pH) e isolamento de tempo t em modelos exponenciais",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Resolver equações exponenciais de bases irredutíveis ($a^t = b$) aplicando $\\log$ nos dois membros e tombando o expoente $t$.",
+    "Comparar razões de grandezas físicas em escalas logarítmicas campeãs do ENEM: **escala Richter**, **decibéis (dB)** e **pH químico**.",
+    "Traduzir variações somadas na escala logarítmica ($+\\Delta$) em fatores multiplicativos na grandeza física ($\\times 10^k$)."
+  ],
+  "prerequisites": ["mat-n2-t03-l04"],
+  "theory": {
+    "hook": "Um terremoto de magnitude $7$ não é $40\\%$ mais forte que um de magnitude $5$ — ele libera **mil vezes mais energia**! Quando uma grandeza física varia em milhões ou bilhões de vezes (terremotos, som, acidez química), os cientistas comprimem o gráfico com logaritmos, e o ENEM cobra exatamente saber descompactar essa escala.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "As Três Escalas Logarítmicas Clássicas do ENEM",
+        "latex": "\\text{pH} = -\\log[\\text{H}^+], \\qquad \\beta = 10\\log\\left(\\frac{I}{I_0}\\right), \\qquad M = \\frac{2}{3}\\log\\left(\\frac{E}{E_0}\\right)",
+        "variables": [
+          { "symbol": "\\text{pH}, [\\text{H}^+]", "meaning": "Potencial hidrogeniônico e concentração molar de íons H⁺ (mol/L)", "unitSI": "adimensional / mol·L⁻¹" },
+          { "symbol": "\\beta, I", "meaning": "Nível sonoro em decibéis (dB) e intensidade sonora I (W/m²)", "unitSI": "dB / W·m⁻²" },
+          { "symbol": "M, E", "meaning": "Magnitude sísmica (Richter) e energia liberada E (ou amplitude A em M = log(A/A₀))", "unitSI": "adimensional / J" }
+        ],
+        "proportionality": "Em qualquer escala logarítmica, **subtrair duas leituras elimina a constante de referência** ($I_0$ ou $E_0$) e transforma a diferença em razão: $\\beta_2 - \\beta_1 = 10\\log(I_2 / I_1)$ e $M_2 - M_1 = \\frac{2}{3}\\log(E_2 / E_1)$.",
+        "conditions": "Não precisa decorar qual versão da escala Richter o INEP usará (energia com $\\frac{2}{3}$ ou amplitude sem $\\frac{2}{3}$): o enunciado sempre fornece a fórmula exata — sua tarefa é manipular o $\\log$ com precisão."
+      },
+      {
+        "type": "mechanism",
+        "title": "Isolando o Tempo t em Equações Exponenciais de Bases Diferentes",
+        "steps": [
+          "Isole primeiro a potência no primeiro membro: de $C(1 + i)^t = M$, escreva $(1 + i)^t = \\frac{M}{C}$.",
+          "Aplique $\\log$ (base $10$) em **ambos os membros** e tombe o expoente $t$: $t \\cdot \\log(1 + i) = \\log(M/C)$.",
+          "Divida pelo logaritmo da base ($t = \\frac{\\log(M/C)}{\\log(1 + i)}$) e use as propriedades de fatoração para substituir os valores fornecidos pelo enunciado."
+        ],
+        "summary": "Quando as bases não se reduzem a um mesmo primo (ex.: $1{,}2^t = 2$ ou $0{,}8^t = 0{,}25$), o logaritmo derruba a incógnita do expoente em um passo."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá duas magnitudes (M₁ e M₂) ou dois níveis sonoros (β₁ e β₂) e pede 'quantas vezes maior' é a energia ou intensidade.",
+        "rule": "**Subtraia imediatamente as duas equações** ($\text{Eq. } 2 - \text{Eq. } 1$): o termo de referência ($E_0$ ou $I_0$) desaparece automaticamente pela regra do quociente $\\log(X_2/X_0) - \\log(X_1/X_0) = \\log(X_2/X_1)$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t03-l05-ex01",
+      "title": "Tempo de juros compostos isolado por logaritmo",
+      "statement": "Um capital aplicado a juros compostos de 20% ao ano precisa triplicar de valor (M = 3C). Utilizando log 2 ≈ 0,30 e log 3 ≈ 0,48, determine o tempo t, em anos, necessário para isso.",
+      "extractedData": [
+        "Condição: $C(1{,}20)^t = 3C \\implies 1{,}2^t = 3$",
+        "Dados: $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$"
+      ],
+      "strategy": "Aplicar $\\log$ nos dois membros, calcular $\\log(1{,}2) = \\log(12/10)$ e dividir $\\log 3$ por $\\log(1{,}2)$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos $\\log$ em ambos os lados e tombamos $t$:",
+          "expression": "$t \\cdot \\log(1{,}2) = \\log 3 \\implies t = \\frac{\\log 3}{\\log(12/10)}$"
+        },
+        {
+          "reasoning": "Calculamos $\\log(12/10) = 2\\log 2 + \\log 3 - 1 = 0{,}60 + 0{,}48 - 1 = 0{,}08$ e dividimos:",
+          "expression": "$t = \\frac{0{,}48}{0{,}08} = 6\\text{ anos}$"
+        }
+      ],
+      "sanityCheck": "$1{,}2^6 = (1{,}728)^2 \\approx 2{,}986 \\approx 3$. Bate exatamente com a aproximação de 2 casas decimais!",
+      "conclusion": "O capital triplicará em aproximadamente 6 anos."
+    },
+    {
+      "id": "mat-n2-t03-l05-ex02",
+      "title": "Subtração de equações na escala de decibéis",
+      "statement": "O nível sonoro β (em dB) relaciona-se à intensidade I por β = 10 · log(I / I₀). Ao instalar um silenciador em uma turbina, o nível sonoro caiu de 95 dB para 65 dB. Por qual fator a intensidade sonora I foi reduzida?",
+      "extractedData": [
+        "$\\beta_1 = 95\\text{ dB}$ · $\\beta_2 = 65\\text{ dB}$ · Queda: $\\Delta\\beta = 30\\text{ dB}$"
+      ],
+      "strategy": "Subtrair as duas equações para eliminar $I_0$, dividir por $10$ e desfazer o logaritmo decimal.",
+      "steps": [
+        {
+          "reasoning": "Subtraímos $\\beta_1 - \\beta_2$ e condensamos a diferença em quociente:",
+          "expression": "$95 - 65 = 10\\log\\left(\\frac{I_1}{I_0}\\right) - 10\\log\\left(\\frac{I_2}{I_0}\\right) \\implies 30 = 10\\log\\left(\\frac{I_1}{I_2}\\right)$"
+        },
+        {
+          "reasoning": "Dividimos por $10$ e aplicamos a definição de logaritmo decimal:",
+          "expression": "$\\log\\left(\\frac{I_1}{I_2}\\right) = 3 \\implies \\frac{I_1}{I_2} = 10^3 = 1\\,000$"
+        }
+      ],
+      "sanityCheck": "Cada $10\\text{ dB}$ de queda divide a intensidade por $10$: $30\\text{ dB}$ de queda divide por $10^3 = 1\\,000$!",
+      "conclusion": "A intensidade sonora foi reduzida por um fator de 1 000 vezes."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t03-l05-tr01",
+      "title": "Multiplicar o nível em decibéis pelo número de fontes sonoras",
+      "mistake": "Se $1$ máquina gera $70\\text{ dB}$, achar que $4$ máquinas iguais juntas geram $4 \\times 70 = 280\\text{ dB}$ (quando $4\\times$ na intensidade soma apenas $10\\log 4 = +6\\text{ dB}$, dando $76\\text{ dB}$!).",
+      "fix": "Quem se soma linearmente é a **intensidade física $I$** ($I_{\\text{total}} = 4I$), nunca os decibéis $\\beta$! Sempre substitua $4I$ dentro do $\\log$."
+    },
+    {
+      "id": "mat-n2-t03-l05-tr02",
+      "title": "Errar o sinal ao calcular pH = −log(a · 10⁻ᵏ)",
+      "mistake": "Para $[\\text{H}^+] = 2 \\times 10^{-5}$ e $\\log 2 = 0{,}30$, fazer $5 + 0{,}30 = 5{,}30$ em vez de $5 - 0{,}30 = 4{,}70$.",
+      "fix": "Coloque o menos na frente de parênteses: $-\\log(2 \\cdot 10^{-5}) = -(0{,}30 - 5) = 5 - 0{,}30 = 4{,}70$ (note que $2 \\cdot 10^{-5} > 10^{-5}$ é mais ácido, logo o pH deve ser **menor** que $5$!)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t03-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Utilizando $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$, a solução aproximada da equação exponencial $2^x = 12$ é:",
+      "options": {
+        "A": "$3{,}0$",
+        "B": "$3{,}2$",
+        "C": "$4{,}0$",
+        "D": "$3{,}6$",
+        "E": "$2{,}6$"
+      },
+      "answer": "D",
+      "resolution": "Aplicando $\\log$ nos dois membros: $x\\log 2 = \\log 12 = \\log(2^2 \\cdot 3) = 2(0{,}30) + 0{,}48 = 1{,}08$. Logo, $x = \\frac{1{,}08}{0{,}30} = 3{,}6$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t03-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A acidez de uma solução aquosa é medida por $\\text{pH} = -\\log[\\text{H}^+]$. Comparando uma amostra de suco com $\\text{pH} = 4$ e água pura com $\\text{pH} = 7$, a concentração $[\\text{H}^+]$ do suco é quantas vezes maior que a da água pura?",
+      "options": {
+        "A": "$3$ vezes.",
+        "B": "$1\\,000$ vezes.",
+        "C": "$30$ vezes.",
+        "D": "$100$ vezes.",
+        "E": "$10\\,000$ vezes."
+      },
+      "answer": "B",
+      "resolution": "Para $\\text{pH} = 4$, $[\\text{H}^+]_1 = 10^{-4}$; para $\\text{pH} = 7$, $[\\text{H}^+]_2 = 10^{-7}$. A razão é $\\frac{10^{-4}}{10^{-7}} = 10^3 = 1\\,000$ vezes maior (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t03-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O nível de intensidade sonora em decibéis é dado por $\\beta = 10\\log\\left(\\frac{I}{I_0}\\right)$. Se o ruído em uma avenida sobe de $60\\text{ dB}$ para $80\\text{ dB}$, a intensidade sonora física $I$ ficou multiplicada por:",
+      "options": {
+        "A": "$20$",
+        "B": "$2$",
+        "C": "$1\\,000$",
+        "D": "$100$",
+        "E": "$10$"
+      },
+      "answer": "D",
+      "resolution": "Subtraindo os níveis sonoros: $80 - 60 = 10\\log\\left(\\frac{I_2}{I_1}\\right) \\implies 20 = 10\\log\\left(\\frac{I_2}{I_1}\\right) \\implies \\log\\left(\\frac{I_2}{I_1}\\right) = 2 \\implies \\frac{I_2}{I_1} = 10^2 = 100$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t03-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Na escala Richter de energia sísmica, a magnitude $M$ e a energia liberada $E$ satisfazem $M = \\frac{2}{3}\\log\\left(\\frac{E}{E_0}\\right)$. Um terremoto de magnitude $7$ libera quantas vezes mais energia do que um terremoto de magnitude $5$?",
+      "options": {
+        "A": "$2$ vezes.",
+        "B": "$100$ vezes.",
+        "C": "$300$ vezes.",
+        "D": "$10\\,000$ vezes.",
+        "E": "$1\\,000$ vezes."
+      },
+      "answer": "E",
+      "resolution": "Subtraindo as magnitudes: $7 - 5 = \\frac{2}{3}\\log\\left(\\frac{E_2}{E_1}\\right) \\implies 2 = \\frac{2}{3}\\log\\left(\\frac{E_2}{E_1}\\right) \\implies \\log\\left(\\frac{E_2}{E_1}\\right) = 3 \\implies \\frac{E_2}{E_1} = 10^3 = 1\\,000$ vezes (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t03-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um fundo de investimento oferece rentabilidade anual composta de $20\\%$ ao ano ($M = C \\cdot 1{,}2^t$). Um investidor deseja saber em quanto tempo $t$ (em anos) seu capital dobrará de valor, usando as aproximações $\\log 2 \\approx 0{,}30$ e $\\log 3 \\approx 0{,}48$.",
+      "command": "De acordo com essas aproximações, o capital dobrará de valor em:",
+      "options": {
+        "A": "$3{,}75$ anos.",
+        "B": "$5{,}00$ anos.",
+        "C": "$4{,}25$ anos.",
+        "D": "$2{,}50$ anos.",
+        "E": "$3{,}50$ anos."
+      },
+      "answer": "A",
+      "resolution": "De $1{,}2^t = 2$, aplicamos $\\log$: $t = \\frac{\\log 2}{\\log(12/10)} = \\frac{0{,}30}{2(0{,}30) + 0{,}48 - 1} = \\frac{0{,}30}{0{,}08} = 3{,}75$ anos (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t03-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um galpão fabril, uma única prensa hidráulica ligada produz um nível de ruído de $70\\text{ dB}$, calculado por $\\beta = 10\\log\\left(\\frac{I}{I_0}\\right)$. Durante o pico de produção, a fábrica aciona simultaneamente $4$ prensas idênticas (multiplicando a intensidade sonora física por $4$). Adote $\\log 2 \\approx 0{,}30$.",
+      "command": "Qual será o nível sonoro total, em decibéis, medido no galpão com as $4$ prensas operando juntas?",
+      "options": {
+        "A": "$280\\text{ dB}$",
+        "B": "$76\\text{ dB}$",
+        "C": "$74\\text{ dB}$",
+        "D": "$73\\text{ dB}$",
+        "E": "$110\\text{ dB}$"
+      },
+      "answer": "B",
+      "resolution": "Substituindo $4I$ na fórmula: $\\beta_{\\text{total}} = 10\\log\\left(\\frac{4I}{I_0}\\right) = 10\\log 4 + 10\\log\\left(\\frac{I}{I_0}\\right) = 10(2\\log 2) + 70 = 10(0{,}60) + 70 = 76\\text{ dB}$ (alternativa B; o distrator A multiplica $70 \\times 4$)."
+    },
+    {
+      "id": "mat-n2-t03-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A análise química de uma amostra de chuva ácida coletada em uma zona industrial detectou concentração de íons hidrônio igual a $[\\text{H}^+] = 2 \\times 10^{-5}\\text{ mol/L}$. Adote $\\text{pH} = -\\log[\\text{H}^+]$ e $\\log 2 \\approx 0{,}30$.",
+      "command": "Qual é o valor aproximado do $\\text{pH}$ dessa amostra de chuva ácida?",
+      "options": {
+        "A": "$5{,}30$",
+        "B": "$4{,}30$",
+        "C": "$4{,}70$",
+        "D": "$5{,}70$",
+        "E": "$3{,}70$"
+      },
+      "answer": "C",
+      "resolution": "Aplicando $\\text{pH} = -\\log(2 \\cdot 10^{-5}) = -(\\log 2 + \\log 10^{-5}) = -(0{,}30 - 5) = 5 - 0{,}30 = 4{,}70$ (alternativa C; o distrator A erra o sinal somando $5 + 0{,}30$)."
+    },
+    {
+      "id": "mat-n2-t03-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na formulação original de Richter baseada na amplitude máxima das ondas sísmicas, a magnitude é dada por $M = \\log\\left(\\frac{A}{A_0}\\right)$. Um sismógrafo registrou dois abalos: um tremor de magnitude $4{,}0$ e, meses depois, um terremoto de magnitude $6{,}3$. Adote $10^{0{,}3} \\approx 2$.",
+      "command": "A amplitude das ondas sísmicas do segundo terremoto foi aproximadamente quantas vezes maior que a do primeiro?",
+      "options": {
+        "A": "$23$ vezes.",
+        "B": "$102$ vezes.",
+        "C": "$230$ vezes.",
+        "D": "$200$ vezes.",
+        "E": "$2\\,000$ vezes."
+      },
+      "answer": "D",
+      "resolution": "Subtraindo as magnitudes: $6{,}3 - 4{,}0 = \\log\\left(\\frac{A_2}{A_1}\\right) \\implies \\log\\left(\\frac{A_2}{A_1}\\right) = 2{,}3 \\implies \\frac{A_2}{A_1} = 10^{2{,}3} = 10^2 \\cdot 10^{0{,}3} \\approx 100 \\times 2 = 200$ vezes (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t03-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Após ser administrado por via intravenosa, um medicamento é metabolizado de modo que sua concentração no plasma reduz-se em $20\\%$ a cada hora, seguindo $C(t) = C_0 \\cdot (0{,}8)^t$ (com $t$ em horas). Adote $\\log 2 \\approx 0{,}30$.",
+      "command": "Quantas horas após a administração a concentração plasmática desse medicamento cairá para $25\\%$ ($1/4$) do valor inicial $C_0$?",
+      "options": {
+        "A": "$3{,}75\\text{ h}$",
+        "B": "$4{,}0\\text{ h}$",
+        "C": "$5{,}0\\text{ h}$",
+        "D": "$7{,}5\\text{ h}$",
+        "E": "$6{,}0\\text{ h}$"
+      },
+      "answer": "E",
+      "resolution": "De $(0{,}8)^t = 0{,}25 = \\frac{1}{4}$, aplicamos $\\log$: $t \\cdot \\log(8/10) = -\\log 4 \\implies t(3\\log 2 - 1) = -2\\log 2$. Substituindo $\\log 2 = 0{,}30$: $t(0{,}90 - 1) = -0{,}60 \\implies -0{,}10\\,t = -0{,}60 \\implies t = 6{,}0\\text{ h}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t03-l05-c01",
+      "kind": "formula",
+      "front": "Como resolver uma equação exponencial de bases irredutíveis como $a^t = b$?",
+      "back": "Aplique $\\log$ nos dois membros e tombe o expoente: $t \\cdot \\log a = \\log b \\implies t = \\frac{\\log b}{\\log a}$."
+    },
+    {
+      "id": "mat-n2-t03-l05-c02",
+      "kind": "relacao",
+      "front": "Ao comparar dois eventos em escalas logarítmicas (Richter ou decibéis), como eliminar a constante de referência ($E_0$ ou $I_0$)?",
+      "back": "**Subtraia** as duas equações: $\\log(X_2/X_0) - \\log(X_1/X_0) = \\log(X_2/X_1)$."
+    },
+    {
+      "id": "mat-n2-t03-l05-c03",
+      "kind": "relacao",
+      "front": "Na escala de decibéis ($\\beta = 10\\log(I/I_0)$), aumentar o nível em $+10\\text{ dB}$, $+20\\text{ dB}$ ou $+30\\text{ dB}$ multiplica a intensidade $I$ por quanto?",
+      "back": "$+10\\text{ dB} \\to \\times 10$ · $+20\\text{ dB} \\to \\times 100$ · $+30\\text{ dB} \\to \\times 1\\,000$."
+    },
+    {
+      "id": "mat-n2-t03-l05-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se $1$ máquina gera $70\\text{ dB}$, quanto geram $2$ máquinas iguais operando juntas (com $\\log 2 \\approx 0{,}30$)?",
+      "back": "**$73\\text{ dB}$** (dobrar $I$ soma apenas $10\\log 2 = +3\\text{ dB}$; jamais faça $2 \\times 70 = 140\\text{ dB}$!)."
+    },
+    {
+      "id": "mat-n2-t03-l05-c05",
+      "kind": "pegadinha",
+      "front": "Na fórmula $\\text{pH} = -\\log[\\text{H}^+]$, quanto vale o pH para $[\\text{H}^+] = a \\cdot 10^{-k}$?",
+      "back": "$\\text{pH} = k - \\log a$ (sempre **menos** $\\log a$, nunca $k + \\log a$!)."
+    },
+    {
+      "id": "mat-n2-t03-l05-c06",
+      "kind": "relacao",
+      "front": "Na escala Richter de energia $M = \\frac{2}{3}\\log(E/E_0)$, subir $2$ pontos de magnitude multiplica a energia liberada $E$ por quanto?",
+      "back": "Por **$1\\,000$ vezes** ($10^3$), pois $2 = \\frac{2}{3}\\log(E_2/E_1) \\implies \\log(E_2/E_1) = 3$."
+    }
+  ]
+}

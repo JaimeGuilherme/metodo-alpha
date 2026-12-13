@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t02-l02",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Função quadrática: concavidade, coeficientes (a, b, c), forma fatorada e canônica",
+  "subtitle": "Leitura visual dos coeficientes na parábola, simetria e reconstrução ágil da lei sem sistema 3 × 3",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Interpretar geometricamente os sinais de $a$, $b$, $c$ e do discriminante $\\Delta$ diretamente no gráfico da parábola.",
+    "Reconstruir a lei de uma função quadrática em segundos usando a forma fatorada $a(x - x_1)(x - x_2)$ ou a forma canônica $a(x - x_v)^2 + y_v$.",
+    "Explorar o eixo de simetria da parábola para modelar arcos de pontes, túneis, jatos d'água e antenas parabólicas."
+  ],
+  "prerequisites": ["mat-n2-t02-l01", "mat-n1-t06-l01"],
+  "theory": {
+    "hook": "O ENEM adora mostrar o arco parabólico de uma ponte ou túnel com a largura da base e a altura central e pedir a altura a $2\\text{ m}$ do centro. Quem tenta montar um sistema $3 \\times 3$ com $ax^2 + bx + c$ perde $5$ minutos; quem usa a **forma fatorada** ou a **forma canônica** resolve em $40$ segundos.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "As Três Formas Equivalentes da Função Quadrática",
+        "latex": "f(x) = a x^2 + b x + c = a(x - x_1)(x - x_2) = a(x - x_v)^2 + y_v \\qquad (a \\neq 0)",
+        "variables": [
+          { "symbol": "a", "meaning": "Define a concavidade: a > 0 voltada para cima (∪); a < 0 voltada para baixo (∩)", "unitSI": "unidade de y / unidade de x²" },
+          { "symbol": "b, c", "meaning": "c = f(0) é o corte no eixo y; b indica a inclinação da curva exatamente ao cruzar o eixo y (b > 0 sobe; b < 0 desce; b = 0 vértice sobre o eixo y)", "unitSI": "conforme o modelo" },
+          { "symbol": "x_1, x_2, (x_v, y_v)", "meaning": "Raízes reais (cortes no eixo x) e coordenadas do vértice (eixo de simetria x = x_v)", "unitSI": "unidade de x e y" }
+        ],
+        "proportionality": "A parábola é perfeitamente **simétrica** em relação à reta vertical $x = x_v$: quaisquer dois pontos na mesma altura $y$ estão à mesma distância horizontal do vértice, de modo que $x_v = \\frac{x_A + x_B}{2}$.",
+        "conditions": "O discriminante $\\Delta = b^2 - 4ac$ governa o contato com o eixo $x$: $\\Delta > 0$ corta em $2$ pontos; $\\Delta = 0$ tangencia em $1$ ponto (o próprio vértice); $\\Delta < 0$ não toca o eixo $x$."
+      },
+      {
+        "type": "concept",
+        "title": "Leitura Visual Rápida de (a, b, c) no Gráfico",
+        "intuition": "Olhe primeiro a boca da parábola ($a$), depois onde ela fura o eixo vertical ($c$), e por último pergunte: 'exatamente no instante em que a curva cruza o eixo $y$, ela está subindo ($b > 0$), descendo ($b < 0$) ou horizontal ($b = 0$)?'",
+        "formalDefinition": "A escolha estratégica do sistema de eixos simplifica drasticamente problemas físicos: ao modelar um túnel simétrico de largura $8\\text{ m}$ e altura $6\\text{ m}$, posicionar a origem no centro da base fixa as raízes em $-4$ e $+4$ (tornando $b = 0$!) e reduz a lei a $h(x) = a(x^2 - 16)$, com apenas **uma** constante $a$ a determinar.",
+        "figure": {
+          "src": "figures/n2-t02-parabola-elementos.svg",
+          "alt": "Parábola com concavidade para cima mostrando o corte c no eixo y, as raízes x₁ e x₂, o vértice V(xᵥ, yᵥ) sobre o eixo de simetria e as três formas algébricas."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Determinar a lei algébrica f(x) de uma parábola a partir dos dados de um gráfico ou desenho geométrico.",
+        "rule": "Conhece as **duas raízes** ($x_1, x_2$) e mais $1$ ponto? Use a **forma fatorada** $a(x - x_1)(x - x_2)$. Conhece o **vértice** $(x_v, y_v)$ e mais $1$ ponto? Use a **forma canônica** $a(x - x_v)^2 + y_v$. Em ambos os casos, falta apenas achar $a$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t02-l02-ex01",
+      "title": "Reconstrução imediata da lei pela forma fatorada",
+      "statement": "O gráfico de uma função quadrática f(x) corta o eixo x nos pontos (−2, 0) e (4, 0) e corta o eixo y no ponto (0, 16). Determine a lei de f(x) e calcule f(3).",
+      "extractedData": [
+        "Raízes: $x_1 = -2$ e $x_2 = 4$ · Ponto extra: $(0, 16)$"
+      ],
+      "strategy": "Escrever $f(x) = a(x + 2)(x - 4)$ e substituir $x = 0, y = 16$ para descobrir $a$ em uma linha.",
+      "steps": [
+        {
+          "reasoning": "Montamos a forma fatorada e impomos $f(0) = 16$:",
+          "expression": "$f(x) = a(x + 2)(x - 4) \\implies 16 = a(2)(-4) = -8a \\implies a = -2$"
+        },
+        {
+          "reasoning": "Expandimos (se necessário) e avaliamos $f(3)$ direto na forma fatorada:",
+          "expression": "$f(x) = -2(x + 2)(x - 4) = -2x^2 + 4x + 16 \\implies f(3) = -2(5)(-1) = 10$"
+        }
+      ],
+      "sanityCheck": "Na forma expandida: $f(3) = -2(9) + 4(3) + 16 = -18 + 12 + 16 = 10$, e $a = -2 < 0$ condiz com $c = 16 > 0$ entre as raízes $-2$ e $4$.",
+      "conclusion": "A lei é f(x) = −2x² + 4x + 16 e f(3) = 10."
+    },
+    {
+      "id": "mat-n2-t02-l02-ex02",
+      "title": "Modelagem de arco parabólico pela forma canônica",
+      "statement": "O portal de entrada de um parque tem formato parabólico com 12 m de largura na base e 9 m de altura máxima no centro. Um sensor luminoso será instalado no arco a uma distância horizontal de 4 m do centro da base. A que altura do solo ficará esse sensor?",
+      "extractedData": [
+        "Posicionando o centro da base em $x = 0$: vértice $V(0, 9)$ e raízes em $(-6, 0)$ e $(6, 0)$",
+        "Posição do sensor: $x = 4\\text{ m}$"
+      ],
+      "strategy": "Usar a forma canônica $h(x) = a(x - 0)^2 + 9 = ax^2 + 9$, achar $a$ pela raiz $(6, 0)$ e avaliar $h(4)$.",
+      "steps": [
+        {
+          "reasoning": "Impusemos $h(6) = 0$ na forma canônica $h(x) = ax^2 + 9$:",
+          "expression": "$a(6)^2 + 9 = 0 \\implies 36a = -9 \\implies a = -\\frac{1}{4}$"
+        },
+        {
+          "reasoning": "Substituímos $x = 4\\text{ m}$ na lei $h(x) = -\\frac{1}{4}x^2 + 9$:",
+          "expression": "$h(4) = -\\frac{1}{4}(16) + 9 = -4 + 9 = 5\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Como $x = 4$ está entre o centro ($h = 9\\text{ m}$) e a borda ($h = 0$), a altura $5\\text{ m}$ é perfeitamente coerente.",
+      "conclusion": "O sensor luminoso ficará a 5 m de altura do solo."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t02-l02-tr01",
+      "title": "Achar que o sinal de b depende apenas de o vértice estar à direita ou esquerda do eixo y",
+      "mistake": "Ver o vértice no lado direito ($x_v > 0$) e concluir automaticamente que $b > 0$ — esquecendo que em $x_v = -b/(2a)$, quando $a > 0$, vértice à direita significa **$b < 0$**!",
+      "fix": "Use a regra visual infalível: olhe o ponto onde a curva cruza o **eixo $y$** caminhando da esquerda para a direita — se estiver subindo, $b > 0$; descendo, $b < 0$."
+    },
+    {
+      "id": "mat-n2-t02-l02-tr02",
+      "title": "Esquecer o fator multiplicador 'a' na forma fatorada (x − x₁)(x − x₂)",
+      "mistake": "Dadas as raízes $1$ e $5$, escrever diretamente $f(x) = (x - 1)(x - 5)$ ignorando o ponto extra $f(0) = 10$ (que exige $a = 2$).",
+      "fix": "Existem infinitas parábolas com as mesmas duas raízes! Sempre inclua o coeficiente $a$ na frente e use um 3º ponto para fixá-lo."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t02-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "O gráfico de uma função quadrática $f(x) = ax^2 + bx + c$ tem concavidade voltada para baixo, corta o eixo vertical $y$ acima da origem e, no ponto de corte com o eixo $y$, a curva encontra-se crescente (subindo da esquerda para a direita). Os sinais de $a$, $b$ e $c$ são, respectivamente:",
+      "options": {
+        "A": "$a < 0,\\; b < 0,\\; c > 0$",
+        "B": "$a < 0,\\; b > 0,\\; c > 0$",
+        "C": "$a > 0,\\; b > 0,\\; c > 0$",
+        "D": "$a < 0,\\; b > 0,\\; c < 0$",
+        "E": "$a > 0,\\; b < 0,\\; c > 0$"
+      },
+      "answer": "B",
+      "resolution": "Concavidade para baixo $\\implies a < 0$; corte acima da origem no eixo $y$ $\\implies c > 0$; curva subindo ao cruzar o eixo $y$ $\\implies b > 0$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t02-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Uma função quadrática possui raízes reais $x_1 = 1$ e $x_2 = 5$, e seu gráfico corta o eixo $y$ no ponto $(0, 10)$. A forma expandida dessa função é:",
+      "options": {
+        "A": "$f(x) = x^2 - 6x + 5$",
+        "B": "$f(x) = 2x^2 + 12x + 10$",
+        "C": "$f(x) = -2x^2 + 12x + 10$",
+        "D": "$f(x) = 2x^2 - 12x + 10$",
+        "E": "$f(x) = 2x^2 - 6x + 10$"
+      },
+      "answer": "D",
+      "resolution": "Pela forma fatorada $f(x) = a(x - 1)(x - 5)$, impomos $f(0) = 10 \\implies a(-1)(-5) = 10 \\implies 5a = 10 \\implies a = 2$. Expandindo: $f(x) = 2(x^2 - 6x + 5) = 2x^2 - 12x + 10$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t02-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Uma parábola tem vértice no ponto $V(3, -4)$ e passa pelo ponto $(5, 8)$. Usando a forma canônica $f(x) = a(x - x_v)^2 + y_v$, o valor de $f(0)$ é:",
+      "options": {
+        "A": "$14$",
+        "B": "$19$",
+        "C": "$23$",
+        "D": "$27$",
+        "E": "$5$"
+      },
+      "answer": "C",
+      "resolution": "Escrevendo $f(x) = a(x - 3)^2 - 4$ e substituindo $(5, 8)$: $8 = a(5 - 3)^2 - 4 \\implies 4a = 12 \\implies a = 3$. Logo, $f(0) = 3(0 - 3)^2 - 4 = 27 - 4 = 23$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t02-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para que a parábola definida por $f(x) = x^2 - 8x + m$ fique inteiramente acima do eixo $x$ (isto é, não intersecte o eixo horizontal em nenhum ponto), a constante real $m$ deve satisfazer:",
+      "options": {
+        "A": "$m < 16$",
+        "B": "$m = 16$",
+        "C": "$m > 8$",
+        "D": "$m > 16$",
+        "E": "$m \\ge 16$"
+      },
+      "answer": "D",
+      "resolution": "Para não tocar o eixo $x$, exige-se $\\Delta < 0$: $(-8)^2 - 4(1)(m) < 0 \\implies 64 - 4m < 0 \\implies 4m > 64 \\implies m > 16$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t02-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A estrutura de sustentação de uma passarela de pedestres descreve um arco parabólico apoiado em dois pilares distantes $20\\text{ m}$ entre si (em $x = 0$ e $x = 20$), atingindo altura máxima central de $5\\text{ m}$ acima do tabuleiro no ponto médio ($x = 10$).",
+      "command": "Qual é a altura desse arco parabólico em um ponto situado a $4\\text{ m}$ horizontais de um dos pilares ($x = 4$)?",
+      "options": {
+        "A": "$2{,}0\\text{ m}$",
+        "B": "$2{,}5\\text{ m}$",
+        "C": "$3{,}6\\text{ m}$",
+        "D": "$4{,}0\\text{ m}$",
+        "E": "$3{,}2\\text{ m}$"
+      },
+      "answer": "E",
+      "resolution": "Pela forma fatorada $h(x) = a \\cdot x(x - 20)$ com $h(10) = 5$: $a(10)(-10) = 5 \\implies -100a = 5 \\implies a = -0{,}05$. Avaliando em $x = 4$: $h(4) = -0{,}05(4)(4 - 20) = -0{,}20(-16) = 3{,}2\\text{ m}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t02-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Em um chafariz urbano, a trajetória parabólica de um jato d'água (com $x$ e $h$ em metros) obedece à lei canônica $h(x) = -\\frac{1}{4}(x - 2)^2 + 4$, onde $x = 0$ representa a posição do bico injetor elevado e $h = 0$ representa o espelho d'água do tanque.",
+      "command": "Qual é a altura do bico injetor em relação ao espelho d'água ($x = 0$) e a que distância horizontal ($x > 0$) o jato atinge o espelho d'água?",
+      "options": {
+        "A": "$3\\text{ m}$ e $6\\text{ m}$.",
+        "B": "$4\\text{ m}$ e $6\\text{ m}$.",
+        "C": "$3\\text{ m}$ e $4\\text{ m}$.",
+        "D": "$2\\text{ m}$ e $8\\text{ m}$.",
+        "E": "$3\\text{ m}$ e $8\\text{ m}$."
+      },
+      "answer": "A",
+      "resolution": "Em $x = 0$: $h(0) = -\\frac{1}{4}(-2)^2 + 4 = -1 + 4 = 3\\text{ m}$. No espelho d'água ($h = 0$): $\\frac{1}{4}(x - 2)^2 = 4 \\implies (x - 2)^2 = 16 \\implies x - 2 = \\pm 4$. Como $x > 0$, obtemos $x = 6\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t02-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A seção transversal de um túnel rodoviário tem formato parabólico com $8\\text{ m}$ de largura na pista plana ($x \\in [-4,\\; 4]$) e $6\\text{ m}$ de altura máxima no eixo central ($x = 0$). Um caminhão-baú de $4\\text{ m}$ de largura atravessa o túnel perfeitamente centralizado na pista (ocupando de $x = -2$ a $x = +2$).",
+      "command": "Qual é a altura máxima teórica permitida para esse caminhão-baú para que suas quinas superiores não toquem o teto do túnel?",
+      "options": {
+        "A": "$3{,}0\\text{ m}$",
+        "B": "$4{,}5\\text{ m}$",
+        "C": "$4{,}0\\text{ m}$",
+        "D": "$5{,}0\\text{ m}$",
+        "E": "$3{,}5\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "Com vértice $(0, 6)$ e raízes $\\pm 4$: $h(x) = a(x^2 - 16)$ e $h(0) = -16a = 6 \\implies a = -\\frac{3}{8}$. Nas bordas do caminhão ($x = \\pm 2$): $h(2) = -\\frac{3}{8}(4 - 16) = -\\frac{3}{8}(-12) = 4{,}5\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t02-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Durante um lançamento vertical registrado por câmera de alta velocidade, a altura de uma esfera descreve uma parábola em função do tempo $t$. Observou-se que a esfera passou exatamente pela marca de $15\\text{ m}$ de altura nos instantes $t = 2\\text{ s}$ (na subida) e $t = 8\\text{ s}$ (na descida).",
+      "command": "Pela propriedade de simetria da parábola, em qual instante $t$ a esfera atingiu o ponto mais alto de sua trajetória?",
+      "options": {
+        "A": "$t = 4{,}0\\text{ s}$",
+        "B": "$t = 6{,}0\\text{ s}$",
+        "C": "$t = 5{,}0\\text{ s}$",
+        "D": "$t = 4{,}5\\text{ s}$",
+        "E": "$t = 5{,}5\\text{ s}$"
+      },
+      "answer": "C",
+      "resolution": "Pela simetria em torno do eixo vertical do vértice, dois pontos de mesma altura são equidistantes de $t_v$: $t_v = \\frac{2 + 8}{2} = 5{,}0\\text{ s}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t02-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "O perfil transversal de uma antena parabólica de telecomunicações tem formato da parábola $y = a x^2$ (vértice na origem), com diâmetro total de abertura igual a $120\\text{ cm}$ (ou seja, $x$ varia de $-60\\text{ cm}$ a $+60\\text{ cm}$) e profundidade máxima nas bordas igual a $18\\text{ cm}$ (passando por $(60, 18)$).",
+      "command": "Qual é a altura $y$ do prato parabólico acima do vértice em um ponto situado a $20\\text{ cm}$ do eixo central ($x = 20\\text{ cm}$)?",
+      "options": {
+        "A": "$6\\text{ cm}$",
+        "B": "$3\\text{ cm}$",
+        "C": "$4{,}5\\text{ cm}$",
+        "D": "$2\\text{ cm}$",
+        "E": "$1{,}5\\text{ cm}$"
+      },
+      "answer": "D",
+      "resolution": "Substituindo $(60, 18)$ em $y = ax^2$: $18 = a(60)^2 = 3\\,600a \\implies a = \\frac{18}{3\\,600} = \\frac{1}{200}$. Para $x = 20\\text{ cm}$: $y(20) = \\frac{20^2}{200} = \\frac{400}{200} = 2\\text{ cm}$ (alternativa D; o distrator A faz proporção linear $18/3$)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t02-l02-c01",
+      "kind": "definicao",
+      "front": "Como ler visualmente os sinais dos coeficientes $a$, $b$ e $c$ no gráfico de $f(x) = ax^2 + bx + c$?",
+      "back": "**$a$:** concavidade ($>0$ cima, $<0$ baixo) · **$c$:** corte no eixo $y$ · **$b$:** inclinação da curva ao cruzar o eixo $y$ ($>0$ sobe, $<0$ desce)."
+    },
+    {
+      "id": "mat-n2-t02-l02-c02",
+      "kind": "formula",
+      "front": "Quais são a **forma fatorada** (com raízes $x_1, x_2$) e a **forma canônica** (com vértice $V(x_v, y_v)$) da função quadrática?",
+      "back": "**Fatorada:** $f(x) = a(x - x_1)(x - x_2)$ · **Canônica:** $f(x) = a(x - x_v)^2 + y_v$."
+    },
+    {
+      "id": "mat-n2-t02-l02-c03",
+      "kind": "relacao",
+      "front": "Como usar a simetria da parábola quando dois pontos distintos $(x_A, y_0)$ e $(x_B, y_0)$ têm a mesma altura?",
+      "back": "A abscissa do vértice é sempre o ponto médio exato entre eles: $x_v = \\frac{x_A + x_B}{2}$."
+    },
+    {
+      "id": "mat-n2-t02-l02-c04",
+      "kind": "definicao",
+      "front": "O que o sinal do discriminante $\\Delta$ indica sobre a interseção da parábola com o eixo horizontal $x$?",
+      "back": "$\\Delta > 0$: corta em $2$ pontos · $\\Delta = 0$: tangencia em $1$ ponto (vértice) · $\\Delta < 0$: não toca o eixo $x$."
+    },
+    {
+      "id": "mat-n2-t02-l02-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao reconstruir uma parábola conhecendo suas raízes $x_1$ e $x_2$, qual erro clássico ocorre na forma fatorada?",
+      "back": "Esquecer o coeficiente **$a$** multiplicando $(x - x_1)(x - x_2)$ — use sempre um 3º ponto do gráfico para determinar $a$."
+    },
+    {
+      "id": "mat-n2-t02-l02-c06",
+      "kind": "relacao",
+      "front": "Ao modelar um túnel ou arco parabólico simétrico de largura $L$ e altura $H$, qual posicionamento do eixo $y$ simplifica a fórmula?",
+      "back": "Coloque o eixo $y$ no **centro** do vão: raízes em $\\pm L/2$, vértice $(0, H)$ e lei imediata $h(x) = ax^2 + H$ (com $b = 0$)."
+    }
+  ]
+}

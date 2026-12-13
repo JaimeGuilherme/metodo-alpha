@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t03-l02",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Modelos exponenciais no ENEM: meia-vida, crescimento populacional e resfriamento",
+  "subtitle": "Leis parametrizadas por período de dobra e meia-vida, carbono-14, farmacocinética e lei de resfriamento",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Modelar e resolver problemas de **meia-vida** ($M(t) = M_0 \\cdot (1/2)^{t/T}$) em radioatividade, datação por carbono-14 e eliminação de fármacos.",
+    "Aplicar leis de crescimento por períodos de dobra ($N(t) = N_0 \\cdot 2^{t/T}$) sem cair na armadilha da proporcionalidade linear.",
+    "Resolver modelos de resfriamento térmico com assíntota deslocada ($T(t) = T_{\\text{amb}} + \\Delta T_0 \\cdot a^{-t/k}$)."
+  ],
+  "prerequisites": ["mat-n2-t03-l01"],
+  "theory": {
+    "hook": "Uma planta aquática dobra de área todo dia e cobre $100\\%$ de um lago exatamente no 20º dia. Em qual dia ela cobria $25\\%$ do lago? Quem divide $20$ por $4$ responde '5º dia' e erra feio: a resposta certa é o **18º dia**! Pensar em **número de períodos ($t / T$)** torna meia-vida e crescimento populacional triviais.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Modelos Exponenciais por Período Característico (Dobra e Meia-Vida)",
+        "latex": "N(t) = N_0 \\cdot 2^{t / T_{\\text{dobra}}} \\qquad \\text{e} \\qquad M(t) = M_0 \\cdot \\left(\\frac{1}{2}\\right)^{t / t_{1/2}}",
+        "variables": [
+          { "symbol": "N_0, M_0", "meaning": "População ou massa inicial no instante t = 0", "unitSI": "un. ou kg/g/mg" },
+          { "symbol": "T_{\\text{dobra}}, t_{1/2}", "meaning": "Tempo fixo necessário para dobrar (×2) ou cair pela metade (÷2)", "unitSI": "s, min, h, dias ou anos" },
+          { "symbol": "n = t / T", "meaning": "Número de ciclos completos (quantas dobras ou meias-vidas se passaram no tempo t)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "A fração remanescente $\\frac{M(t)}{M_0} = \\left(\\frac{1}{2}\\right)^n$ independe da massa inicial: $1$ meia-vida $\\to 50\\%$; $2 \\to 25\\%$; $3 \\to 12{,}5\\%$; $4 \\to 6{,}25\\%$; $5 \\to 3{,}125\\%$.",
+        "conditions": "Verifique sempre se $t$ e $T$ estão na **mesma unidade de tempo** (ex.: converter horas para minutos antes de dividir $t / T$)."
+      },
+      {
+        "type": "concept",
+        "title": "Lei de Resfriamento (Assíntota na Temperatura Ambiente)",
+        "intuition": "Um café quente a $92\\,^\\circ\\text{C}$ em uma sala a $20\\,^\\circ\\text{C}$ não esfria até $0\\,^\\circ\\text{C}$: quem decai exponencialmente até zero é apenas o **excesso de temperatura** acima do ambiente ($\\Delta T_0 = 92 - 20 = 72\\,^\\circ\\text{C}$).",
+        "formalDefinition": "Na lei de resfriamento $T(t) = T_{\\text{amb}} + (T_0 - T_{\\text{amb}}) \\cdot a^{-t/k}$ (com $a > 1$), para isolar o instante $t$ em que o corpo atinge uma temperatura-alvo $T^*$, subtraia primeiro $T_{\\text{amb}}$ dos dois membros, divida pelo excesso inicial $(T_0 - T_{\\text{amb}})$ e reduza ambos os lados à mesma base $a$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado pede quanto tempo leva para uma amostra cair de M₀ até M_f (ou de 100% até 12,5%) dada a meia-vida t₁/₂.",
+        "rule": "Não monte contas pesadas: calcule a fração $\\frac{M_f}{M_0}$, escreva-a como potência $\\left(\\frac{1}{2}\\right)^n$ (ex.: $\\frac{1}{8} = (1/2)^3 \\implies n = 3$ meias-vidas) e multiplique $t = n \\cdot t_{1/2}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t03-l02-ex01",
+      "title": "Meia-vida radioativa no sentido direto e inverso",
+      "statement": "O isótopo Iodo-131 usado em medicina nuclear tem meia-vida de 8 dias. Uma amostra inicial de 320 mg é armazenada. (a) Quanto resta após 24 dias? (b) Após quantos dias restarão apenas 10 mg?",
+      "extractedData": [
+        "$M_0 = 320\\text{ mg}$ · $t_{1/2} = 8\\text{ dias}$"
+      ],
+      "strategy": "Em (a), contar $n = 24 / 8 = 3$ meias-vidas; em (b), expressar $10 / 320 = 1/32$ como potência de $1/2$.",
+      "steps": [
+        {
+          "reasoning": "Item (a): em $24$ dias ocorrem $n = 24 / 8 = 3$ meias-vidas:",
+          "expression": "$M(24) = 320 \\cdot \\left(\\frac{1}{2}\\right)^3 = \\frac{320}{8} = 40\\text{ mg}$"
+        },
+        {
+          "reasoning": "Item (b): igualamos a fração remanescente a $(1/2)^n$:",
+          "expression": "$\\frac{10}{320} = \\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5 \\implies n = 5\\text{ meias-vidas} \\implies t = 5 \\times 8 = 40\\text{ dias}$"
+        }
+      ],
+      "sanityCheck": "Sequência a cada $8$ dias: $320 \\to 160 \\to 80 \\to 40\\;(24\\text{ d}) \\to 20 \\to 10\\;(40\\text{ d})$. Perfeito!",
+      "conclusion": "Após 24 dias restam 40 mg, e a massa cai para 10 mg após 40 dias."
+    },
+    {
+      "id": "mat-n2-t03-l02-ex02",
+      "title": "Crescimento populacional com conversão prévia de unidade de tempo",
+      "statement": "Uma cultura bacteriana inicia com 300 indivíduos e triplica a cada 30 minutos. Qual será o número de bactérias exatamente após 2 horas?",
+      "extractedData": [
+        "$N_0 = 300$ · Fator de ciclo: $\\times 3$ a cada $T = 30\\text{ min}$",
+        "Tempo total: $t = 2\\text{ h} = 120\\text{ min}$"
+      ],
+      "strategy": "Converter $2\\text{ h}$ para minutos, achar o número de ciclos $n = 120 / 30 = 4$ e calcular $300 \\cdot 3^4$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o número de ciclos de $30\\text{ min}$ contidos em $2\\text{ horas}$:",
+          "expression": "$n = \\frac{120\\text{ min}}{30\\text{ min}} = 4\\text{ ciclos}$"
+        },
+        {
+          "reasoning": "Aplicamos o fator $3^4 = 81$ sobre a população inicial:",
+          "expression": "$N = 300 \\cdot 3^4 = 300 \\times 81 = 24\\,300\\text{ bactérias}$"
+        }
+      ],
+      "sanityCheck": "$300 \\to 900 \\to 2\\,700 \\to 8\\,100 \\to 24\\,300$. Exato!",
+      "conclusion": "Após 2 horas, a cultura terá 24 300 bactérias."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t03-l02-tr01",
+      "title": "Tratar meia-vida ou dobras como regra de três linear",
+      "mistake": "Achar que, se $100\\%$ de um lago é coberto em $20$ dias dobrando diariamente, então $25\\%$ ($1/4$) foi coberto no $20 / 4 = 5^\\circ$ dia (quando basta voltar $2$ dias: $18^\\circ$ dia!).",
+      "fix": "Cada passo no tempo **multiplica ou divide** por $2$ — nunca divida o tempo pela fração de área ou massa!"
+    },
+    {
+      "id": "mat-n2-t03-l02-tr02",
+      "title": "Dividir t por T em unidades de tempo diferentes (horas vs. minutos)",
+      "mistake": "Em um ciclo de $20\\text{ min}$ durante $2\\text{ horas}$, calcular $2 / 20 = 0{,}1$ em vez de converter $2\\text{ h} = 120\\text{ min} \\implies 120 / 20 = 6$ ciclos.",
+      "fix": "Compatibilize $t$ e $T$ na **mesma unidade** antes de calcular o expoente $n = t / T$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t03-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Uma amostra radioativa de $640\\text{ g}$ possui meia-vida de $4\\text{ horas}$. Após exatamente $16\\text{ horas}$, a massa radioativa remanescente nessa amostra será de:",
+      "options": {
+        "A": "$160\\text{ g}$",
+        "B": "$40\\text{ g}$",
+        "C": "$80\\text{ g}$",
+        "D": "$20\\text{ g}$",
+        "E": "$32\\text{ g}$"
+      },
+      "answer": "B",
+      "resolution": "Em $16\\text{ h}$ ocorrem $n = \\frac{16}{4} = 4$ meias-vidas. A massa remanescente é $M = 640 \\cdot \\left(\\frac{1}{2}\\right)^4 = \\frac{640}{16} = 40\\text{ g}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t03-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Uma colônia de microrganismos inicia com $500$ indivíduos e dobra de quantidade a cada $20\\text{ minutos}$. Ao completar exatamente $2\\text{ horas}$ de incubação, a colônia contará com:",
+      "options": {
+        "A": "$3\\,000$ indivíduos.",
+        "B": "$6\\,000$ indivíduos.",
+        "C": "$16\\,000$ indivíduos.",
+        "D": "$32\\,000$ indivíduos.",
+        "E": "$64\\,000$ indivíduos."
+      },
+      "answer": "D",
+      "resolution": "Convertendo $2\\text{ h} = 120\\text{ min}$, ocorrem $n = \\frac{120}{20} = 6$ dobras. Logo, $N = 500 \\cdot 2^6 = 500 \\times 64 = 32\\,000$ indivíduos (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t03-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Um radioisótopo possui meia-vida igual a $6\\text{ dias}$. Quantos dias são necessários para que uma amostra de $160\\text{ mg}$ desse isótopo decaia até restarem exatamente $5\\text{ mg}$?",
+      "options": {
+        "A": "$18\\text{ dias}$",
+        "B": "$24\\text{ dias}$",
+        "C": "$30\\text{ dias}$",
+        "D": "$36\\text{ dias}$",
+        "E": "$32\\text{ dias}$"
+      },
+      "answer": "C",
+      "resolution": "A fração remanescente é $\\frac{5}{160} = \\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5$, indicando $5$ meias-vidas. Multiplicando pelo período de $6\\text{ dias}$: $t = 5 \\times 6 = 30\\text{ dias}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t03-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A temperatura $T(t)$ (em $^\\circ\\text{C}$) de um líquido aquecido em uma sala a $20\\,^\\circ\\text{C}$ segue o modelo $T(t) = 20 + 64 \\cdot 2^{-t/5}$, com $t$ em minutos. Exatamente $15\\text{ minutos}$ após o início do resfriamento, a temperatura do líquido será:",
+      "options": {
+        "A": "$24\\,^\\circ\\text{C}$",
+        "B": "$22\\,^\\circ\\text{C}$",
+        "C": "$36\\,^\\circ\\text{C}$",
+        "D": "$28\\,^\\circ\\text{C}$",
+        "E": "$26\\,^\\circ\\text{C}$"
+      },
+      "answer": "D",
+      "resolution": "Substituindo $t = 15$: $T(15) = 20 + 64 \\cdot 2^{-15/5} = 20 + 64 \\cdot 2^{-3} = 20 + \\frac{64}{8} = 20 + 8 = 28\\,^\\circ\\text{C}$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t03-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um paciente recebeu uma dose inicial de $400\\text{ mg}$ de um antibiótico cuja meia-vida plasmática no organismo é de $3\\text{ horas}$. O protocolo médico determina que a próxima dose seja administrada exatamente no instante em que a massa ativa do fármaco no organismo cair para $25\\text{ mg}$.",
+      "command": "De quantas em quantas horas esse paciente deve receber novas doses do antibiótico?",
+      "options": {
+        "A": "$6\\text{ h}$",
+        "B": "$8\\text{ h}$",
+        "C": "$9\\text{ h}$",
+        "D": "$15\\text{ h}$",
+        "E": "$12\\text{ h}$"
+      },
+      "answer": "E",
+      "resolution": "A razão entre a massa-limite e a dose inicial é $\\frac{25}{400} = \\frac{1}{16} = \\left(\\frac{1}{2}\\right)^4$, correspondendo a $4$ meias-vidas. Como cada meia-vida dura $3\\text{ h}$, o intervalo entre doses é $4 \\times 3 = 12\\text{ h}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t03-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na arqueologia, a datação por Carbono-14 baseia-se no decaimento exponencial desse isótopo, cuja meia-vida é de aproximadamente $5\\,730\\text{ anos}$. Ao analisar um fragmento orgânico fossilizado, um laboratório constatou que restavam apenas $12{,}5\\%$ da quantidade original de Carbono-14.",
+      "command": "Qual é a idade aproximada desse fragmento orgânico?",
+      "options": {
+        "A": "$17\\,190\\text{ anos}$",
+        "B": "$11\\,460\\text{ anos}$",
+        "C": "$22\\,920\\text{ anos}$",
+        "D": "$45\\,840\\text{ anos}$",
+        "E": "$14\\,325\\text{ anos}$"
+      },
+      "answer": "A",
+      "resolution": "Convertendo $12{,}5\\%$ em fração: $\\frac{12{,}5}{100} = \\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$, ou seja, transcorreram exatamente $3$ meias-vidas. Logo, a idade estimada é $3 \\times 5\\,730 = 17\\,190\\text{ anos}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t03-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Em um monitoramento ambiental de eutrofização, uma espécie de planta aquática dobra a área que cobre na superfície de uma lagoa a cada dia. Sabe-se que, mantendo esse ritmo exponencial, a superfície da lagoa ficou $100\\%$ coberta exatamente no 20º dia de observação.",
+      "command": "Em qual dia de observação a planta aquática cobria exatamente $25\\%$ da superfície da lagoa?",
+      "options": {
+        "A": "5º dia",
+        "B": "18º dia",
+        "C": "10º dia",
+        "D": "16º dia",
+        "E": "19º dia"
+      },
+      "answer": "B",
+      "resolution": "Retrocedendo dia a dia dividindo a área por $2$: no 20º dia cobria $100\\%$; no 19º dia cobria $50\\%$; no **18º dia** cobria $25\\%$ (alternativa B; o distrator A faz a divisão linear errada $20 / 4 = 5$)."
+    },
+    {
+      "id": "mat-n2-t03-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um contraste radioativo utilizado em exames de imagem possui meia-vida de $8\\text{ horas}$. Exatamente $24\\text{ horas}$ após a injeção em um paciente, uma medição indicou a presença de $30\\text{ mg}$ remanescentes do contraste.",
+      "command": "Qual foi a massa inicial $M_0$ desse contraste injetada no instante $t = 0$?",
+      "options": {
+        "A": "$90\\text{ mg}$",
+        "B": "$120\\text{ mg}$",
+        "C": "$240\\text{ mg}$",
+        "D": "$180\\text{ mg}$",
+        "E": "$480\\text{ mg}$"
+      },
+      "answer": "C",
+      "resolution": "Em $24\\text{ horas}$ passaram-se $n = \\frac{24}{8} = 3$ meias-vidas, restando $\\frac{1}{2^3} = \\frac{1}{8}$ da massa inicial. Logo, $\\frac{M_0}{8} = 30 \\implies M_0 = 8 \\times 30 = 240\\text{ mg}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t03-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma xícara de café recém-servida a $92\\,^\\circ\\text{C}$ em uma sala climatizada a $20\\,^\\circ\\text{C}$ resfria-se de acordo com a lei $T(t) = 20 + 72 \\cdot 3^{-t/10}$, em que $T$ é a temperatura em graus Celsius e $t$ é o tempo decorrido em minutos.",
+      "command": "Quantos minutos após ser servido o café atingirá a temperatura de $28\\,^\\circ\\text{C}$?",
+      "options": {
+        "A": "$10\\text{ min}$",
+        "B": "$15\\text{ min}$",
+        "C": "$30\\text{ min}$",
+        "D": "$20\\text{ min}$",
+        "E": "$25\\text{ min}$"
+      },
+      "answer": "D",
+      "resolution": "Igualando $T(t) = 28$: $20 + 72 \\cdot 3^{-t/10} = 28 \\implies 72 \\cdot 3^{-t/10} = 8 \\implies 3^{-t/10} = \\frac{8}{72} = \\frac{1}{9} = 3^{-2}$. Igualando os expoentes: $-\\frac{t}{10} = -2 \\implies t = 20\\text{ min}$ (alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t03-l02-c01",
+      "kind": "formula",
+      "front": "Qual fórmula modela o decaimento de uma massa $M_0$ com meia-vida $t_{1/2}$ após um tempo $t$?",
+      "back": "$M(t) = M_0 \\cdot \\left(\\frac{1}{2}\\right)^{t / t_{1/2}}$ (sempre com $t$ e $t_{1/2}$ na mesma unidade de tempo)."
+    },
+    {
+      "id": "mat-n2-t03-l02-c02",
+      "kind": "relacao",
+      "front": "Que porcentagem de uma amostra radioativa resta após $1, 2, 3$ e $4$ meias-vidas?",
+      "back": "$1 \\to 50\\%$ ($1/2$) · $2 \\to 25\\%$ ($1/4$) · $3 \\to 12{,}5\\%$ ($1/8$) · $4 \\to 6{,}25\\%$ ($1/16$)."
+    },
+    {
+      "id": "mat-n2-t03-l02-c03",
+      "kind": "formula",
+      "front": "Qual lei modela uma população inicial $N_0$ que dobra a cada período fixo $T_{\\text{dobra}}$?",
+      "back": "$N(t) = N_0 \\cdot 2^{t / T_{\\text{dobra}}}$."
+    },
+    {
+      "id": "mat-n2-t03-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se uma população dobra todo dia e enche $100\\%$ no 20º dia, em que dia estava em $25\\%$?",
+      "back": "No **18º dia** (volte $2$ dias: $100\\% \\to 50\\% \\to 25\\%$; nunca divida $20$ por $4$!)."
+    },
+    {
+      "id": "mat-n2-t03-l02-c05",
+      "kind": "formula",
+      "front": "Na lei de resfriamento $T(t) = T_{\\text{amb}} + (T_0 - T_{\\text{amb}}) \\cdot a^{-t/k}$, qual é o 1º passo para isolar $t$ dado $T(t) = T^*$?",
+      "back": "Subtraia $T_{\\text{amb}}$ dos dois membros e divida pelo excesso inicial $(T_0 - T_{\\text{amb}})$ antes de igualar as bases."
+    },
+    {
+      "id": "mat-n2-t03-l02-c06",
+      "kind": "relacao",
+      "front": "Se restou $1/32$ da massa inicial de um isótopo, quantas meias-vidas transcorreram?",
+      "back": "**$5$ meias-vidas**, pois $\\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5$."
+    }
+  ]
+}

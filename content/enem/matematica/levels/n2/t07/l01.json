@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t07-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Princípio Fundamental da Contagem (PFC), fatorial e restrições",
+  "subtitle": "Regra do 'E' vs. 'OU', notação n!, senhas, placas, cadeados e preenchimento pela casa mais restrita",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o Princípio Multiplicativo ('E' sequencial) e o Princípio Aditivo ('OU' em casos disjuntos) para contar configurações sem listar uma por uma.",
+    "Manipular a notação de fatorial ($n! = n(n-1)\\cdots 1$, com $0! = 1$) e simplificar quocientes de fatoriais sem expandir contas gigantes.",
+    "Resolver problemas de senhas, placas e números com algarismos distintos começando obrigatoriamente pela **posição mais restrita**."
+  ],
+  "prerequisites": ["mat-n2-t06-l04"],
+  "theory": {
+    "hook": "Quantas placas no padrão Mercosul (3 letras, 1 algarismo, 1 letra e 2 algarismos) podem ser emitidas? Em vez de decorar fórmulas prontas, basta desenhar **7 tracinhos** e multiplicar o número de opções de cada casa: $26^4 \\cdot 10^3 = 456\\,976\\,000$ placas! Quase toda Análise Combinatória nasce desse único raciocínio: o **Princípio Fundamental da Contagem (PFC)**.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Princípio Multiplicativo (PFC), Aditivo e Definição de Fatorial",
+        "latex": "N_{\\text{E}} = k_1 \\cdot k_2 \\cdots k_m, \\qquad N_{\\text{OU}} = k_1 + k_2, \\qquad n! = n(n-1)\\cdots 2 \\cdot 1 \\quad (0! = 1)",
+        "variables": [
+          { "symbol": "k_i", "meaning": "Quantidade de opções independentes para a i-ésima decisão sequencial", "unitSI": "adimensional" },
+          { "symbol": "n!", "meaning": "Fatorial de n (produto de todos os inteiros de n até 1; por definição 0! = 1 e 1! = 1)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Conectivo **'E'** (decisões sucessivas que ocorrem juntas: escolher prato **e** bebida) **multiplica**; conectivo **'OU'** (alternativas mutuamente exclusivas: ir de ônibus **ou** de metrô) **soma**!",
+        "conditions": "Guarde de cabeça os fatoriais mais cobrados: $0! = 1$, $1! = 1$, $2! = 2$, $3! = 6$, $4! = 24$, $5! = 120$, $6! = 720$, $7! = 5\\,040$."
+      },
+      {
+        "type": "mechanism",
+        "title": "Estratégia dos Tracinhos com Restrições (Algarismos Distintos e Paridade)",
+        "steps": [
+          "Desenhe um tracinho para cada posição a ser preenchida (ex.: $4$ tracinhos para um número de $4$ algarismos).",
+          "**Comece sempre pela posição mais restrita** (ex.: o último algarismo se o número precisa ser par/ímpar, ou o primeiro algarismo que não pode ser zero).",
+          "Se houver **restrição simultânea** na 1ª e na última casa com algarismos distintos (ex.: par de $3$ dígitos usando o algarismo $0$), **divida em 2 casos disjuntos** ('termina em $0$' **OU** 'termina em par não nulo') e some os resultados!"
+        ],
+        "summary": "Quando o algarismo $0$ disputa duas casas restritas ao mesmo tempo (início e fim), separar em 'termina em $0$' + 'não termina em $0$' elimina 100% do risco de erro."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado pede quantas senhas ou códigos podem ser formados sem dizer se os caracteres podem repetir.",
+        "rule": "Por padrão, se o texto **não escreve 'distintos' / 'sem repetição'**, a repetição é **permitida** (ex.: cadeado de $4$ dígitos: $10 \\cdot 10 \\cdot 10 \\cdot 10 = 10^4$). Se exigir **distintos**, decresça $1$ opção a cada casa preenchida ($10 \\cdot 9 \\cdot 8 \\cdot 7$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t07-l01-ex01",
+      "title": "Números pares de 3 algarismos distintos usando o zero",
+      "statement": "Quantos números naturais pares de 3 algarismos distintos podem ser formados usando os algarismos do conjunto {0, 1, 2, 3, 4, 5}?",
+      "extractedData": [
+        "Conjunto de $6$ algarismos: $\\{0, 1, 2, 3, 4, 5\\}$ (pares: $0, 2, 4$)",
+        "Restrições: $3$ casas, **distintos**, **par** e **1º algarismo ≠ 0**"
+      ],
+      "strategy": "Como o $0$ pode ir na última casa (par) mas é proibido na primeira casa, dividir em dois casos disjuntos: Caso 1 (termina em $0$) e Caso 2 (termina em $2$ ou $4$).",
+      "steps": [
+        {
+          "reasoning": "**Caso 1 (termina em $0$):** $1$ opção para a última casa ($0$); restam $5$ opções para a 1ª casa (nenhuma é $0$) e $4$ para a casa do meio:",
+          "expression": "$N_1 = 5 \\cdot 4 \\cdot 1 = 20$"
+        },
+        {
+          "reasoning": "**Caso 2 (termina em $2$ ou $4$):** $2$ opções para a última casa; para a 1ª casa não podemos usar nem o $0$ nem o dígito usado no fim ($6 - 2 = 4$ opções); para a casa do meio, o $0$ volta a valer ($4$ opções):",
+          "expression": "$N_2 = 4 \\cdot 4 \\cdot 2 = 32 \\implies N_{\\text{total}} = 20 + 32 = 52\\text{ números}$"
+        }
+      ],
+      "sanityCheck": "Total de números de $3$ dígitos distintos é $5 \\cdot 5 \\cdot 4 = 100$; ímpares (terminam em $1,3,5$) são $4 \\cdot 4 \\cdot 3 = 48$; $52 + 48 = 100$. Exato!",
+      "conclusion": "Podem ser formados exatamente 52 números pares de 3 algarismos distintos."
+    },
+    {
+      "id": "mat-n2-t07-l01-ex02",
+      "title": "Simplificação de quocientes de fatoriais",
+      "statement": "Simplifique e calcule o valor exato da expressão E = (9! − 8!) / 7!.",
+      "extractedData": [
+        "Fatoriais envolvidos: $9!$, $8!$ e $7!$"
+      ],
+      "strategy": "Desenvolver todos os fatoriais do numerador até parar em $7!$, colocar $7!$ em evidência e cancelar com o denominador.",
+      "steps": [
+        {
+          "reasoning": "Reescrevemos $9! = 9 \\cdot 8 \\cdot 7!$ e $8! = 8 \\cdot 7!$:",
+          "expression": "$E = \\frac{9 \\cdot 8 \\cdot 7! - 8 \\cdot 7!}{7!} = \\frac{7!(72 - 8)}{7!}$"
+        },
+        {
+          "reasoning": "Cancelamos $7!$ no numerador e denominador:",
+          "expression": "$E = 72 - 8 = 64$"
+        }
+      ],
+      "sanityCheck": "Fatorando $8!$ no numerador: $8!(9 - 1)/7! = 8 \\cdot 8 = 64$. Rápido e exato!",
+      "conclusion": "O valor exato da expressão é E = 64."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t07-l01-tr01",
+      "title": "Esquecer que um número de k algarismos não pode começar por zero",
+      "mistake": "Contar quantos números de $4$ algarismos distintos existem usando $0$ a $9$ como $10 \\cdot 9 \\cdot 8 \\cdot 7 = 5\\,040$ (incluindo $0123$, que só tem $3$ algarismos!).",
+      "fix": "Para **números** (diferente de senhas ou placas!), a 1ª casa nunca aceita o zero: comece com $9 \\cdot 9 \\cdot 8 \\cdot 7 = 4\\,536$."
+    },
+    {
+      "id": "mat-n2-t07-l01-tr02",
+      "title": "Somar quando deveria multiplicar (confundir 'E' com 'OU')",
+      "mistake": "Com $4$ camisas e $3$ calças, somar $4 + 3 = 7$ looks em vez de multiplicar $4 \\cdot 3 = 12$.",
+      "fix": "Pergunte: 'preciso escolher os dois juntos para completar a configuração?' Se **sim** ('E'), **multiplique**; se **um substitui o outro** ('OU'), **some**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t07-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Uma lanchonete oferece $4$ opções de sanduíche, $3$ opções de bebida e $2$ opções de sobremesa. De quantas maneiras distintas um cliente pode montar um combo escolhendo $1$ sanduíche, $1$ bebida e $1$ sobremesa?",
+      "options": {
+        "A": "$9$",
+        "B": "$12$",
+        "C": "$14$",
+        "D": "$18$",
+        "E": "$24$"
+      },
+      "answer": "E",
+      "resolution": "Pelo PFC (decisões sequenciais conectadas por 'E'): $4 \\cdot 3 \\cdot 2 = 24$ combos distintos (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t07-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O valor exato da expressão $\\frac{10!}{8! \\cdot 2!}$ é:",
+      "options": {
+        "A": "$45$",
+        "B": "$90$",
+        "C": "$10$",
+        "D": "$20$",
+        "E": "$36$"
+      },
+      "answer": "A",
+      "resolution": "Expandindo $10!$ até $8!$: $\\frac{10 \\cdot 9 \\cdot 8!}{8! \\cdot 2} = \\frac{90}{2} = 45$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t07-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Quantas senhas de $4$ dígitos (de $0$ a $9$) podem ser criadas em um cadeado sabendo que **todos os dígitos devem ser distintos**?",
+      "options": {
+        "A": "$10\\,000$",
+        "B": "$5\\,040$",
+        "C": "$4\\,536$",
+        "D": "$720$",
+        "E": "$3\\,024$"
+      },
+      "answer": "B",
+      "resolution": "Em senhas de cadeado o $0$ é permitido na 1ª posição. Como os $4$ dígitos são distintos: $10 \\cdot 9 \\cdot 8 \\cdot 7 = 5\\,040$ senhas (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t07-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Quantos números naturais ímpares de $3$ algarismos distintos podem ser formados utilizando apenas os algarismos $\\{1, 2, 3, 4, 5\\}$?",
+      "options": {
+        "A": "$60$",
+        "B": "$24$",
+        "C": "$36$",
+        "D": "$48$",
+        "E": "$30$"
+      },
+      "answer": "C",
+      "resolution": "Começamos pela casa mais restrita (último dígito ímpar: $1, 3$ ou $5 \\to 3$ opções). Restam $4$ opções para a 1ª casa e $3$ para a casa do meio: $4 \\cdot 3 \\cdot 3 = 36$ números (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t07-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Um viajante deseja ir da cidade $A$ até a cidade $C$, passando obrigatoriamente pela cidade $B$. Há $3$ rodovias ligando $A$ a $B$ e $4$ rodovias ligando $B$ a $C$. Para a viagem de volta ($C \\to B \\to A$), ele decide não repetir nenhuma das rodovias utilizadas na ida.",
+      "command": "De quantas maneiras distintas o viajante pode realizar o percurso completo de ida e volta?",
+      "options": {
+        "A": "$144$",
+        "B": "$24$",
+        "C": "$36$",
+        "D": "$72$",
+        "E": "$108$"
+      },
+      "answer": "D",
+      "resolution": "Na ida ($A \\to B \\to C$): $3 \\cdot 4 = 12$ trajetos. Na volta ($C \\to B \\to A$), sem repetir as estradas usadas: $3 \\cdot 2 = 6$ trajetos. Total: $12 \\cdot 6 = 72$ maneiras (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t07-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Um sistema de acesso gera códigos de $5$ caracteres compostos por $2$ vogais distintas (entre $A, E, I, O, U$) seguidas de $3$ algarismos que podem se repetir (de $0$ a $9$).",
+      "command": "Quantos códigos diferentes esse sistema é capaz de gerar?",
+      "options": {
+        "A": "$25\\,000$",
+        "B": "$14\\,400$",
+        "C": "$18\\,000$",
+        "D": "$12\\,000$",
+        "E": "$20\\,000$"
+      },
+      "answer": "E",
+      "resolution": "Duas vogais distintas: $5 \\cdot 4 = 20$. Três algarismos com repetição permitida: $10 \\cdot 10 \\cdot 10 = 1\\,000$. Total pelo PFC: $20 \\cdot 1\\,000 = 20\\,000$ códigos (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t07-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma prova de múltipla escolha possui $6$ questões, cada uma com $4$ alternativas (A, B, C ou D), das quais apenas uma é correta. Um candidato responde a todas as questões marcando exatamente uma alternativa por questão.",
+      "command": "De quantas maneiras distintas esse candidato pode preencher o cartão-resposta de forma que **não erre todas as questões** (isto é, acerte pelo menos uma)?",
+      "options": {
+        "A": "$4^6 - 3^6$",
+        "B": "$4^6 - 1$",
+        "C": "$3^6$",
+        "D": "$4^6 - 6 \\cdot 3$",
+        "E": "$6 \\cdot 4 - 6 \\cdot 3$"
+      },
+      "answer": "A",
+      "resolution": "Total de preenchimentos possíveis: $4^6$. Total de preenchimentos errando todas as $6$ questões ($3$ opções erradas em cada): $3^6$. Subtraindo: $4^6 - 3^6$ maneiras (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t07-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um torneio de robótica, os crachás das equipes recebem números naturais de $3$ algarismos distintos, obrigatoriamente **maiores que $500$**, formados apenas com os algarismos $\\{2, 4, 5, 7, 8\\}$.",
+      "command": "Quantos crachás diferentes podem ser confeccionados obedecendo a essas regras?",
+      "options": {
+        "A": "$24$",
+        "B": "$36$",
+        "C": "$48$",
+        "D": "$60$",
+        "E": "$18$"
+      },
+      "answer": "B",
+      "resolution": "Para ser maior que $500$, a 1ª casa (centenas) só aceita $\\{5, 7, 8\\}$ ($3$ opções). Como os algarismos são distintos, restam $4$ opções para a 2ª casa e $3$ para a 3ª: $3 \\cdot 4 \\cdot 3 = 36$ crachás (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t07-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Uma bandeira listrada possui $4$ faixas verticais consecutivas (1ª, 2ª, 3ª e 4ª) que devem ser pintadas usando até $5$ cores disponíveis, com a única restrição de que **duas faixas vizinhas nunca podem ter a mesma cor**.",
+      "command": "Quantas bandeiras distintas podem ser pintadas seguindo essa regra?",
+      "options": {
+        "A": "$120$",
+        "B": "$240$",
+        "C": "$320$",
+        "D": "$500$",
+        "E": "$625$"
+      },
+      "answer": "C",
+      "resolution": "A 1ª faixa tem $5$ opções de cor. A 2ª faixa não pode repetir a 1ª ($4$ opções). A 3ª não pode repetir a 2ª, mas pode voltar a usar a cor da 1ª ($4$ opções). A 4ª não pode repetir a 3ª ($4$ opções). Total: $5 \\cdot 4 \\cdot 4 \\cdot 4 = 320$ bandeiras (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t07-l01-c01",
+      "kind": "definicao",
+      "front": "Qual é a diferença operacional entre o Princípio Multiplicativo ('E') e o Princípio Aditivo ('OU')?",
+      "back": "**'E'** (decisões sequenciais conjuntas) **multiplica**; **'OU'** (casos disjuntos/alternativos) **soma**."
+    },
+    {
+      "id": "mat-n2-t07-l01-c02",
+      "kind": "formula",
+      "front": "Quais são os valores dos fatoriais de $0!$ até $6!$?",
+      "back": "$0!=1$, $1!=1$, $2!=2$, $3!=6$, $4!=24$, $5!=120$, $6!=720$."
+    },
+    {
+      "id": "mat-n2-t07-l01-c03",
+      "kind": "relacao",
+      "front": "Ao preencher tracinhos pelo PFC sob restrições (paridade, maior que $X$, sem zero na frente), por qual casa começar?",
+      "back": "Comece **sempre pela casa mais restrita** (e se o zero disputar início e fim, separe em 2 casos: 'termina em $0$' + 'não termina em $0$')."
+    },
+    {
+      "id": "mat-n2-t07-l01-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a diferença entre contar **senhas** de $4$ dígitos distintos e contar **números naturais** de $4$ algarismos distintos?",
+      "back": "Senhas aceitam $0$ na 1ª casa ($10 \\cdot 9 \\cdot 8 \\cdot 7$); números naturais **proíbem $0$ na 1ª casa** ($9 \\cdot 9 \\cdot 8 \\cdot 7$)."
+    },
+    {
+      "id": "mat-n2-t07-l01-c05",
+      "kind": "relacao",
+      "front": "Ao pintar $n$ faixas em sequência usando $c$ cores sem repetir cores em faixas **vizinhas**, qual é o total de bandeiras?",
+      "back": "$c \\cdot (c - 1)^{n-1}$ (a 1ª faixa tem $c$ opções e cada faixa seguinte tem $c - 1$, pois só não pode repetir a vizinha imediata!)."
+    },
+    {
+      "id": "mat-n2-t07-l01-c06",
+      "kind": "formula",
+      "front": "Como simplificar quocientes de fatoriais como $\\frac{n!}{(n-2)!}$ sem expandir tudo?",
+      "back": "Abra apenas o maior fatorial até alcançar o menor e cancele: $\\frac{n(n-1)(n-2)!}{(n-2)!} = n(n-1)$."
+    }
+  ]
+}

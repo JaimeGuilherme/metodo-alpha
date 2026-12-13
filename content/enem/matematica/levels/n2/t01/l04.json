@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t01-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Valor presente, equivalência de capitais e comparação de financiamentos",
+  "subtitle": "Desconto composto racional, data focal única, prestações em 2 meses (Price) e amortização constante (SAC)",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular o valor presente $VP = \\frac{VF}{(1 + i)^t}$ para antecipar dívidas ou avaliar o preço justo à vista de compras parceladas.",
+    "Comparar fluxos de caixa em datas diferentes (à vista vs. parcelado com aplicação financeira) alinhando todos os valores à mesma data focal.",
+    "Distinguir a mecânica do sistema SAC (amortização constante e parcelas decrescentes) da Tabela Price (parcelas fixas)."
+  ],
+  "prerequisites": ["mat-n2-t01-l03"],
+  "theory": {
+    "hook": "'Pague R\\$ 3 600,00 à vista ou em 2 vezes sem juros de R\\$ 2 000,00!' Você jamais pode somar R\\$ 2 000,00 hoje com R\\$ 2 000,00 daqui a um mês como se valessem a mesma coisa: dinheiro muda de valor no tempo, e a regra de ouro das finanças é trazer todos os pagamentos para a **mesma data focal**.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Valor Presente (Desconto Composto) e Equivalência na Data Zero",
+        "latex": "VP = \\frac{VF}{(1 + i)^t} \\qquad \\text{e} \\qquad V_{\\text{vista}} = P_0 + \\frac{P_1}{(1 + i)^1} + \\frac{P_2}{(1 + i)^2} + \\cdots + \\frac{P_n}{(1 + i)^n}",
+        "variables": [
+          { "symbol": "VP, VF", "meaning": "Valor presente em t = 0 e valor futuro na data t", "unitSI": "R$" },
+          { "symbol": "P_k", "meaning": "Pagamento (parcela) desembolsado na data k (P₀ é a entrada no ato da compra)", "unitSI": "R$" },
+          { "symbol": "i", "meaning": "Taxa composta de juros ou rendimento de oportunidade por período", "unitSI": "adimensional / período" }
+        ],
+        "proportionality": "Avançar um dinheiro $k$ períodos para o futuro **multiplica** por $(1 + i)^k$; recuar um dinheiro $k$ períodos para o presente **divide** por $(1 + i)^k$.",
+        "conditions": "Dois fluxos de pagamentos só são financeiramente equivalentes quando produzem o **mesmo valor total** trazidos à mesma data focal ($t = 0$ ou $t = n$)."
+      },
+      {
+        "type": "concept",
+        "title": "Financiamentos no Cotidiano: SAC versus Tabela Price",
+        "intuition": "Em qualquer financiamento, cada prestação paga duas coisas: uma parte abate a dívida (**amortização**) e a outra remunera o banco (**juros sobre o saldo devedor** do mês anterior).",
+        "formalDefinition": "No **SAC (Sistema de Amortização Constante)**, a amortização mensal é fixa ($A = \\frac{\\text{Dívida}}{n}$); como o saldo devedor cai linearmente todo mês, os juros diminuem em Progressão Aritmética e as **prestações são decrescentes** (começam mais altas, mas acumulam menos juros totais). Na **Tabela Price**, as **prestações $P$ são fixas** (obtidas pela equação de equivalência em $t = 0$): no início paga-se mais juros e menos amortização, invertendo-se gradualmente até a quitação."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Decidir no ENEM se compensa pagar à vista com desconto ou parcelar aplicando a sobra em um fundo que rende taxa $i$.",
+        "rule": "Simule o saldo no caixa passo a passo na data final (ou compare o $VP$ do parcelado com o preço à vista): se a sobra investida **não bastar** para quitar a última parcela, pagar à vista é mais vantajoso; se **sobrar dinheiro** após quitar a última parcela, parcelar e investir vence!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t01-l04-ex01",
+      "title": "Valor presente de fluxo com duas parcelas futuras",
+      "statement": "Um equipamento industrial é vendido sem entrada em duas parcelas: R\\$ 2 200,00 para 30 dias e R\\$ 2 420,00 para 60 dias. Considerando uma taxa composta de mercado de 10% ao mês, qual é o preço equivalente à vista (em t = 0) desse equipamento?",
+      "extractedData": [
+        "$P_1 = \\text{R\\$ } 2\\,200{,}00$ em $t = 1$ · $P_2 = \\text{R\\$ } 2\\,420{,}00$ em $t = 2$",
+        "Taxa composta de desconto: $i = 10\\%$ a.m. (fator $1{,}10$)"
+      ],
+      "strategy": "Recuar cada parcela individualmente para $t = 0$ dividindo por $(1{,}10)^1$ e $(1{,}10)^2$, e somar os valores presentes.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o valor presente de cada parcela separadamente:",
+          "expression": "$VP_1 = \\frac{2\\,200}{1{,}10} = \\text{R\\$ } 2\\,000{,}00 \\quad \\text{e} \\quad VP_2 = \\frac{2\\,420}{(1{,}10)^2} = \\frac{2\\,420}{1{,}21} = \\text{R\\$ } 2\\,000{,}00$"
+        },
+        {
+          "reasoning": "Somamos os valores já alinhados na data zero:",
+          "expression": "$V_{\\text{vista}} = 2\\,000{,}00 + 2\\,000{,}00 = \\text{R\\$ } 4\\,000{,}00$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos R\\$ 4 000,00 hoje a $10\\%$ a.m.: em 1 mês vira $4\\,400$; paga R\\$ 2 200,00, sobram R\\$ 2 200,00; no 2º mês vira $2\\,200 \\times 1{,}1 = \\text{R\\$ } 2\\,420{,}00$, quitando exatamente a 2ª parcela!",
+      "conclusion": "O preço equivalente à vista do equipamento é R\\$ 4 000,00."
+    },
+    {
+      "id": "mat-n2-t01-l04-ex02",
+      "title": "Evolução do saldo devedor e prestações no Sistema SAC",
+      "statement": "Um laboratório financia R\\$ 30 000,00 pelo Sistema de Amortização Constante (SAC) em 3 parcelas mensais, com juros de 4% ao mês sobre o saldo devedor. Calcule as 3 prestações mensais e o total de juros pagos.",
+      "extractedData": [
+        "Dívida inicial: R\\$ 30 000,00 · Prazo: $n = 3$ meses · Taxa: $4\\%$ a.m.",
+        "Amortização fixa mensal: $A = \\frac{30\\,000}{3} = \\text{R\\$ } 10\\,000{,}00$"
+      ],
+      "strategy": "Calcular a cada mês $J_k = 4\\% \\times \\text{Saldo anterior}$, somar à amortização fixa de R\\$ 10 000,00 e abater R\\$ 10 000,00 do saldo.",
+      "steps": [
+        {
+          "reasoning": "Calculamos os juros e prestações nos meses 1, 2 e 3 (saldos $30\\,000 \\to 20\\,000 \\to 10\\,000$):",
+          "expression": "$P_1 = 10\\,000 + 1\\,200 = 11\\,200; \\quad P_2 = 10\\,000 + 800 = 10\\,800; \\quad P_3 = 10\\,000 + 400 = 10\\,400$"
+        },
+        {
+          "reasoning": "Somamos os juros dos três meses:",
+          "expression": "$J_{\\text{total}} = 1\\,200 + 800 + 400 = \\text{R\\$ } 2\\,400{,}00$"
+        }
+      ],
+      "sanityCheck": "Note que as prestações caem linearmente de R\\$ 400,00 por mês ($4\\%$ da amortização fixa de R\\$ 10 000,00).",
+      "conclusion": "As prestações são R\\$ 11 200,00, R\\$ 10 800,00 e R\\$ 10 400,00, somando R\\$ 2 400,00 de juros."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t01-l04-tr01",
+      "title": "Somar diretamente parcelas em datas diferentes sem trazê-las à mesma data focal",
+      "mistake": "Achar que R\\$ 1 100,00 em 30 dias mais R\\$ 1 210,00 em 60 dias equivalem a R\\$ 2 310,00 hoje (ignorando os juros compostos embutidos).",
+      "fix": "Jamais some ou subtraia valores monetários de datas distintas antes de multiplicá-los ou dividi-los por $(1 + i)^t$ para alinhá-los na mesma data."
+    },
+    {
+      "id": "mat-n2-t01-l04-tr02",
+      "title": "No SAC, calcular os juros do 2º mês ainda sobre o valor financiado inicial",
+      "mistake": "Cobrar $2\\%$ sobre R\\$ 12 000,00 em todos os meses do SAC (o que transformaria o contrato em juros simples sobre o principal).",
+      "fix": "No SAC, a cada mês o saldo devedor **diminui** pelo valor da amortização fixa $A$; os juros incidem sempre sobre o **saldo remanescente**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t01-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Um título financeiro pagará exatamente R\\$ 1 210,00 no vencimento daqui a $2$ meses. Considerando taxa composta de desconto racional de $10\\%$ ao mês, o valor presente desse título hoje ($t = 0$) é:",
+      "options": {
+        "A": "R\\$ 968,00",
+        "B": "R\\$ 1 100,00",
+        "C": "R\\$ 1 000,00",
+        "D": "R\\$ 1 008,33",
+        "E": "R\\$ 990,00"
+      },
+      "answer": "C",
+      "resolution": "Dividindo o valor futuro pelo fator composto de $2$ meses: $VP = \\frac{1\\,210}{(1{,}10)^2} = \\frac{1\\,210}{1{,}21} = \\text{R\\$ } 1\\,000{,}00$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t01-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Comparando um financiamento contratado pelo Sistema de Amortização Constante (SAC) com um financiamento de mesmo valor, taxa e prazo contratado pela Tabela Price, afirma-se corretamente que no SAC:",
+      "options": {
+        "A": "a cota mensal de amortização é fixa e as prestações mensais diminuem ao longo do prazo.",
+        "B": "as prestações mensais são sempre iguais do primeiro ao último mês.",
+        "C": "os juros mensais crescem mês a mês até o encerramento do contrato.",
+        "D": "a amortização mensal começa pequena e cresce exponencialmente até o fim.",
+        "E": "o saldo devedor permanece constante até a quitação da última parcela."
+      },
+      "answer": "A",
+      "resolution": "No SAC, abate-se a mesma amortização fixa todo mês; com o saldo devedor em queda constante, os juros diminuem mensalmente e as prestações tornam-se decrescentes (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t01-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Uma máquina agrícola é oferecida sem entrada em duas parcelas: R\\$ 1 100,00 após $1$ mês e R\\$ 1 210,00 após $2$ meses. Se o custo do dinheiro no mercado é de $10\\%$ ao mês (juros compostos), o valor presente equivalente hoje ($t = 0$) desse plano parcelado é:",
+      "options": {
+        "A": "R\\$ 2 310,00",
+        "B": "R\\$ 2 100,00",
+        "C": "R\\$ 1 909,09",
+        "D": "R\\$ 2 000,00",
+        "E": "R\\$ 2 200,00"
+      },
+      "answer": "D",
+      "resolution": "Trazendo cada parcela para a data zero: $VP = \\frac{1\\,100}{1{,}1} + \\frac{1\\,210}{1{,}1^2} = 1\\,000 + 1\\,000 = \\text{R\\$ } 2\\,000{,}00$ (alternativa D; o distrator A soma nominalmente sem descontar)."
+    },
+    {
+      "id": "mat-n2-t01-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Um empréstimo de R\\$ 12 000,00 foi contratado pelo sistema SAC em $4$ parcelas mensais com juros de $2\\%$ ao mês sobre o saldo devedor. O valor da **segunda prestação** será de:",
+      "options": {
+        "A": "R\\$ 3 240,00",
+        "B": "R\\$ 3 060,00",
+        "C": "R\\$ 3 120,00",
+        "D": "R\\$ 3 000,00",
+        "E": "R\\$ 3 180,00"
+      },
+      "answer": "E",
+      "resolution": "A amortização fixa é $A = \\frac{12\\,000}{4} = \\text{R\\$ } 3\\,000{,}00$/mês. Após pagar a 1ª parcela, o saldo cai de R\\$ 12 000,00 para R\\$ 9 000,00. No 2º mês, os juros valem $2\\% \\times 9\\,000 = \\text{R\\$ } 180{,}00$, logo $P_2 = 3\\,000 + 180 = \\text{R\\$ } 3\\,180{,}00$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t01-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Um computador custa R\\$ 4 000,00 na etiqueta e pode ser adquirido de duas formas: à vista com $10\\%$ de desconto (R\\$ 3 600,00 hoje), ou em duas parcelas iguais de R\\$ 2 000,00 (uma paga no ato da compra e outra após $1$ mês). Uma compradora possui exatamente R\\$ 3 600,00 disponíveis hoje e tem acesso a uma aplicação financeira que rende $10\\%$ líquidos em $1$ mês.",
+      "command": "Comparando as duas opções na data de vencimento da segunda parcela ($t = 1$), a decisão financeiramente mais vantajosa para a compradora é:",
+      "options": {
+        "A": "pagar à vista, economizando R\\$ 240,00 na data final em comparação a parcelar e investir a sobra.",
+        "B": "parcelar, pois o investimento da sobra gera lucro líquido de R\\$ 160,00 após quitar a 2ª parcela.",
+        "C": "pagar à vista, economizando exatamente R\\$ 400,00 independentemente do rendimento da aplicação.",
+        "D": "parcelar, pois a soma das parcelas descontadas equivale exatamente a R\\$ 3 600,00.",
+        "E": "indiferente, pois o rendimento de $10\\%$ na aplicação anula o desconto de $10\\%$ à vista."
+      },
+      "answer": "A",
+      "resolution": "Se parcelar, ela paga R\\$ 2 000,00 hoje e aplica os R\\$ 1 600,00 restantes a $10\\%$, resgatando $1\\,600 \\times 1{,}10 = \\text{R\\$ } 1\\,760{,}00$ após $1$ mês. Como a 2ª parcela é R\\$ 2 000,00, ainda lhe faltariam $2\\,000 - 1\\,760 = \\text{R\\$ } 240{,}00$. Portanto, pagar à vista economiza R\\$ 240,00 em $t = 1$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t01-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Uma indústria possui uma duplicata única no valor nominal de R\\$ 6 655,00 com vencimento programado para daqui a $3$ meses. Ao propor o pagamento imediato hoje ($t = 0$), o fornecedor concordou em aplicar desconto racional composto à taxa de $10\\%$ ao mês.",
+      "command": "Qual valor a indústria desembolsará hoje para quitar integralmente essa duplicata?",
+      "options": {
+        "A": "R\\$ 4 658,50",
+        "B": "R\\$ 5 000,00",
+        "C": "R\\$ 5 119,23",
+        "D": "R\\$ 5 500,00",
+        "E": "R\\$ 4 850,00"
+      },
+      "answer": "B",
+      "resolution": "Recuando R\\$ 6 655,00 por $3$ meses a $10\\%$ a.m. ($1{,}10^3 = 1{,}331$): $VP = \\frac{6\\,655}{1{,}331} = \\text{R\\$ } 5\\,000{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t01-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um comerciante possui dois compromissos financeiros com um banco: R\\$ 2 000,00 com vencimento hoje ($t = 0$) e R\\$ 3 000,00 com vencimento em $1$ mês ($t = 1$). Para ganhar fôlego de caixa, ele renegocia a unificação das duas dívidas em um único pagamento com vencimento em $2$ meses ($t = 2$), sob capitalização composta de $10\\%$ ao mês.",
+      "command": "Qual será o valor desse pagamento único na data $t = 2$?",
+      "options": {
+        "A": "R\\$ 5 500,00",
+        "B": "R\\$ 6 050,00",
+        "C": "R\\$ 5 720,00",
+        "D": "R\\$ 5 600,00",
+        "E": "R\\$ 5 830,00"
+      },
+      "answer": "C",
+      "resolution": "Levando ambos os compromissos para a data focal $t = 2$: a dívida de $t = 0$ capitaliza por $2$ meses ($2\\,000 \\times 1{,}1^2 = 2\\,420$) e a de $t = 1$ capitaliza por $1$ mês ($3\\,000 \\times 1{,}1 = 3\\,300$). O pagamento único vale $2\\,420 + 3\\,300 = \\text{R\\$ } 5\\,720{,}00$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t01-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma oficina mecânica financiou um elevador hidráulico de R\\$ 20 000,00 pelo Sistema de Amortização Constante (SAC) em $5$ parcelas mensais consecutivas, sem entrada, com taxa de juros de $2\\%$ ao mês incidente sobre o saldo devedor.",
+      "command": "Qual será a soma total de **juros** pagos pela oficina ao longo das $5$ parcelas do financiamento?",
+      "options": {
+        "A": "R\\$ 2 000,00",
+        "B": "R\\$ 1 000,00",
+        "C": "R\\$ 1 600,00",
+        "D": "R\\$ 1 200,00",
+        "E": "R\\$ 1 400,00"
+      },
+      "answer": "D",
+      "resolution": "A amortização mensal fixa é $20\\,000 / 5 = \\text{R\\$ } 4\\,000{,}00$, gerando saldos devedores sucessivos de $20\\,000$, $16\\,000$, $12\\,000$, $8\\,000$ e $4\\,000$ (soma $= 60\\,000$). Aplicando $2\\%$ sobre cada saldo: $400 + 320 + 240 + 160 + 80 = \\text{R\\$ } 1\\,200{,}00$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t01-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma clínica odontológica adquire um equipamento cujo preço à vista é R\\$ 4 200,00 e decide financiá-lo integralmente (sem entrada) em **duas prestações mensais iguais** de valor $P$, vencendo em $30$ e $60$ dias (modelo da Tabela Price), à taxa composta de $10\\%$ ao mês.",
+      "command": "Qual deve ser o valor exato de cada prestação mensal $P$?",
+      "options": {
+        "A": "R\\$ 2 310,00",
+        "B": "R\\$ 2 541,00",
+        "C": "R\\$ 2 400,00",
+        "D": "R\\$ 2 380,00",
+        "E": "R\\$ 2 420,00"
+      },
+      "answer": "E",
+      "resolution": "Igualando o preço à vista à soma dos valores presentes em $t = 0$: $4\\,200 = \\frac{P}{1{,}1} + \\frac{P}{1{,}1^2} = P \\cdot \\frac{1{,}1 + 1}{1{,}21} = P \\cdot \\frac{2{,}1}{1{,}21}$. Isolando $P$: $P = 4\\,200 \\times \\frac{1{,}21}{2{,}1} = 2\\,000 \\times 1{,}21 = \\text{R\\$ } 2\\,420{,}00$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t01-l04-c01",
+      "kind": "formula",
+      "front": "Como trazer um pagamento futuro $VF$ na data $t$ para o **valor presente** ($t = 0$) sob taxa composta $i$?",
+      "back": "$VP = \\frac{VF}{(1 + i)^t}$ (recuar no tempo divide por $(1 + i)^t$; avançar multiplica por $(1 + i)^t$)."
+    },
+    {
+      "id": "mat-n2-t01-l04-c02",
+      "kind": "formula",
+      "front": "Qual equação garante a equivalência financeira entre o preço à vista $V$ e duas parcelas $P_1$ (mês 1) e $P_2$ (mês 2) à taxa $i$?",
+      "back": "$V = \\frac{P_1}{(1 + i)} + \\frac{P_2}{(1 + i)^2}$ (se houver entrada $P_0$, some $+P_0$ sem dividir)."
+    },
+    {
+      "id": "mat-n2-t01-l04-c03",
+      "kind": "relacao",
+      "front": "Qual é a diferença estrutural entre o **Sistema SAC** e a **Tabela Price** em um financiamento?",
+      "back": "**SAC:** amortização fixa ($D/n$) e **prestações decrescentes** · **Price:** **prestações fixas** (amortização começa pequena e cresce)."
+    },
+    {
+      "id": "mat-n2-t01-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: por que nunca se deve somar diretamente R\\$ 2 000,00 pagos hoje com R\\$ 2 000,00 pagos em 60 dias?",
+      "back": "Porque capitais em datas distintas têm valores diferentes no tempo: alinhe todos à **mesma data focal** antes de somar ou comparar."
+    },
+    {
+      "id": "mat-n2-t01-l04-c05",
+      "kind": "relacao",
+      "front": "No SAC, como se calcula a prestação $P_k$ do mês $k$?",
+      "back": "$P_k = A + i \\cdot \\text{Saldo}_{k-1}$, onde $A = \\text{Dívida}/n$ é constante e o saldo cai em $A$ a cada mês pago."
+    },
+    {
+      "id": "mat-n2-t01-l04-c06",
+      "kind": "relacao",
+      "front": "Como decidir objetivamente entre pagar à vista com desconto ou parcelar investindo a sobra no mercado?",
+      "back": "Compare o preço à vista com o **Valor Presente** das parcelas descontadas à taxa do investimento (ou simule se a sobra aplicada quita a última parcela)."
+    }
+  ]
+}

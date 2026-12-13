@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t08-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Medidas de dispersão: amplitude, variância e desvio-padrão",
+  "subtitle": "Regularidade para médias empatadas, cálculo de amplitude, variância (σ²), desvio-padrão (σ) e propriedades",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular com precisão a **amplitude** ($x_{\\max} - x_{\\min}$), a **variância** ($\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{n}$) e o **desvio-padrão** ($\\sigma = \\sqrt{\\sigma^2}$).",
+    "Interpretar o desvio-padrão como o indicador decisivo de **regularidade / consistência / estabilidade** quando dois ou mais conjuntos têm a mesma média.",
+    "Aplicar as propriedades de translação e escala: somar uma constante $k$ a todos os dados não altera $\\sigma$; multiplicar todos os dados por $k$ multiplica $\\sigma$ por $|k|$."
+  ],
+  "prerequisites": ["mat-n2-t08-l03", "mat-n1-t08-l02"],
+  "theory": {
+    "hook": "Dois atletas empatam com média exata de $7{,}0$ pontos em quatro saltos: o Atleta A tirou $(6, 7, 7, 8)$ e o Atleta B tirou $(3, 5, 9, 11)$. Qual técnico escolheria o Atleta A buscando **regularidade**? A média sozinha não enxerga essa diferença — quem mede o quão espalhados os dados estão em torno da média é o **desvio-padrão ($\\sigma$)**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Amplitude, Variância (σ²) e Desvio-Padrão (σ)",
+        "latex": "\\text{Amp} = x_{\\max} - x_{\\min}, \\qquad \\sigma^2 = \\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n}, \\qquad \\sigma = \\sqrt{\\sigma^2}",
+        "variables": [
+          { "symbol": "\\bar{x}", "meaning": "Média aritmética dos n valores observados", "unitSI": "mesma unidade de x" },
+          { "symbol": "\\sigma^2", "meaning": "Variância populacional: média aritmética dos quadrados dos desvios (xᵢ − x̄)²", "unitSI": "(unidade de x)²" },
+          { "symbol": "\\sigma", "meaning": "Desvio-padrão: raiz quadrada da variância (retorna à unidade original dos dados!)", "unitSI": "mesma unidade de x" }
+        ],
+        "proportionality": "**Menor desvio-padrão $\\iff$ maior regularidade / homogeneidade / consistência**. Se todos os valores do conjunto forem idênticos ($x_1 = x_2 = \\dots = x_n$), a variância e o desvio-padrão são exatamente **zero** ($\\sigma = 0$).",
+        "conditions": "No ENEM, adota-se a divisão por **$n$** (variância populacional). Como a soma simples dos desvios $\\sum (x_i - \\bar{x})$ dá sempre $0$, elevamos cada desvio ao quadrado para evitar cancelamento de sinais!"
+      },
+      {
+        "type": "concept",
+        "title": "Visualizando Regularidade e Propriedades de Transformação",
+        "intuition": "A variância e o desvio-padrão medem **distâncias internas** entre os dados e sua média. Por isso, se todos os funcionários ganharem um bônus fixo de +R\\$ $500{,}00$, o conjunto inteiro anda para a direita mantendo as mesmas distâncias: **a média sobe $+500$, mas o desvio-padrão não muda nada**!",
+        "formalDefinition": "Para um conjunto $X$ com média $\\bar{x}$ e desvio-padrão $\\sigma$: (1) **Translação** ($Y = X + c$): nova média $\\bar{x} + c$, **mesmo desvio-padrão $\\sigma$**; (2) **Escala** ($Y = k \\cdot X$): nova média $k\\bar{x}$, novo desvio-padrão **$|k|\\sigma$** e nova variância **$k^2\\sigma^2$**.",
+        "figure": {
+          "src": "figures/n2-t08-dispersao-regularidade.svg",
+          "alt": "Comparação visual de dois conjuntos de quatro valores com mesma média 7,0: Atleta A (6, 7, 7, 8) concentrado junto à média com σ ≈ 0,71 e Atleta B (3, 5, 9, 11) espalhado com σ ≈ 3,16."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão do ENEM compara 4 ou 5 candidatos/máquinas de mesma média e pede o 'mais regular' ou 'mais homogêneo' sem dar o valor pronto de σ.",
+        "rule": "Não precisa extrair a raiz quadrada de todos! Como $\\sqrt{\\cdot}$ é crescente, **quem tiver a menor soma dos quadrados dos desvios $\\sum (x_i - \\bar{x})^2$** terá automaticamente a menor variância e o menor desvio-padrão!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t08-l04-ex01",
+      "title": "Cálculo completo de amplitude, variância e desvio-padrão",
+      "statement": "As medições de tempo (em segundos) de uma máquina em 5 ciclos consecutivos foram: 10, 12, 14, 14 e 15. Determine a média, a amplitude, a variância e o desvio-padrão aproximado (ou exato na forma radical) desse conjunto.",
+      "extractedData": [
+        "Dados ($n = 5$): $\\{10, 12, 14, 14, 15\\}$"
+      ],
+      "strategy": "Calcular primeiro a média $\\bar{x}$, depois os desvios $(x_i - \\bar{x})$, somar seus quadrados, dividir por $5$ (variância) e extrair a raiz quadrada (desvio-padrão).",
+      "steps": [
+        {
+          "reasoning": "Calculamos a média aritmética e a amplitude:",
+          "expression": "$\\bar{x} = \\frac{10 + 12 + 14 + 14 + 15}{5} = \\frac{65}{5} = 13\\text{ s}; \\qquad \\text{Amp} = 15 - 10 = 5\\text{ s}$"
+        },
+        {
+          "reasoning": "Calculamos os quadrados dos desvios em relação a $13$, dividimos por $5$ e extraímos a raiz:",
+          "expression": "$\\sigma^2 = \\frac{(-3)^2 + (-1)^2 + 1^2 + 1^2 + 2^2}{5} = \\frac{9 + 1 + 1 + 1 + 4}{5} = \\frac{16}{5} = 3{,}2\\text{ s}^2 \\implies \\sigma = \\sqrt{3{,}2} \\approx 1{,}79\\text{ s}$"
+        }
+      ],
+      "sanityCheck": "Confira a soma dos desvios simples: $(-3) + (-1) + 1 + 1 + 2 = 0$ ✓ (essa verificação garante que a média foi calculada corretamente!).",
+      "conclusion": "Média = 13 s, amplitude = 5 s, variância = 3,2 s² e desvio-padrão = √3,2 s (≈ 1,79 s)."
+    },
+    {
+      "id": "mat-n2-t08-l04-ex02",
+      "title": "Comparação rápida de regularidade sem extrair raízes",
+      "statement": "Duas máquinas empacotadoras (M₁ e M₂) ajustadas para 500 g produziram as seguintes amostras de 4 pacotes (ambas com média exata de 500 g): M₁ = {496, 500, 500, 504} e M₂ = {497, 497, 503, 503}. Note que M₁ tem amplitude 8 g e M₂ tem amplitude 6 g. Qual máquina é efetivamente mais regular (menor desvio-padrão)?",
+      "extractedData": [
+        "Média comum: $\\bar{x} = 500\\text{ g}$ · $n = 4$ pacotes em cada máquina"
+      ],
+      "strategy": "Comparar diretamente a soma dos quadrados dos desvios $\\sum (x_i - 500)^2$ das duas máquinas.",
+      "steps": [
+        {
+          "reasoning": "Calculamos $\\sum (x_i - 500)^2$ e $\\sigma^2$ para $M_1$:",
+          "expression": "$\\sum d_1^2 = (-4)^2 + 0^2 + 0^2 + 4^2 = 32 \\implies \\sigma_1^2 = \\frac{32}{4} = 8 \\implies \\sigma_1 = \\sqrt{8} \\approx 2{,}83\\text{ g}$"
+        },
+        {
+          "reasoning": "Calculamos $\\sum (x_i - 500)^2$ e $\\sigma^2$ para $M_2$:",
+          "expression": "$\\sum d_2^2 = (-3)^2 + (-3)^2 + 3^2 + 3^2 = 36 \\implies \\sigma_2^2 = \\frac{36}{4} = 9 \\implies \\sigma_2 = \\sqrt{9} = 3{,}00\\text{ g}$"
+        }
+      ],
+      "sanityCheck": "Mesmo tendo amplitude menor ($6 < 8$), $M_2$ afastou **todos** os $4$ pacotes da média, resultando em desvio-padrão maior ($3{,}00 > 2{,}83$)! Logo $M_1$ é mais regular.",
+      "conclusion": "A máquina M₁ é mais regular, pois possui menor variância (8 < 9) e menor desvio-padrão."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t08-l04-tr01",
+      "title": "Achar que menor amplitude garante sempre menor desvio-padrão",
+      "mistake": "Olhar apenas o máximo e o mínimo de cada candidato e marcar o de menor amplitude sem conferir os valores intermediários.",
+      "fix": "A amplitude enxerga só os $2$ extremos! Quando dois conjuntos competem de perto, calcule a soma dos quadrados dos desvios $\\sum (x_i - \\bar{x})^2$ — é rápida e infalível."
+    },
+    {
+      "id": "mat-n2-t08-l04-tr02",
+      "title": "Esquecer de extrair a raiz quadrada ao passar de variância para desvio-padrão",
+      "mistake": "Calcular $\\sigma^2 = 4$ e marcar $4$ quando o comando pede o **desvio-padrão** ($\\sigma = \\sqrt{4} = 2$).",
+      "fix": "Confira a unidade e o nome pedido no final do enunciado: **variância** ($\\sigma^2$, sem raiz) vs. **desvio-padrão** ($\\sigma$, sempre com raiz quadrada!)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t08-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "A amplitude total do conjunto de notas $\\{4{,}5;\\; 7{,}0;\\; 8{,}5;\\; 6{,}0;\\; 9{,}0\\}$ é:",
+      "options": {
+        "A": "$4{,}0$",
+        "B": "$4{,}5$",
+        "C": "$5{,}0$",
+        "D": "$7{,}0$",
+        "E": "$2{,}5$"
+      },
+      "answer": "B",
+      "resolution": "Amplitude = maior valor menos menor valor: $9{,}0 - 4{,}5 = 4{,}5$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t08-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "O desvio-padrão do conjunto de números $\\{6, 8, 10, 12, 14\\}$ (cuja média é $10$) vale:",
+      "options": {
+        "A": "$8$",
+        "B": "$4$",
+        "C": "$2\\sqrt{2}$",
+        "D": "$\\sqrt{10}$",
+        "E": "$2$"
+      },
+      "answer": "C",
+      "resolution": "Desvios em relação à média $10$: $-4, -2, 0, +2, +4$. Variância: $\\sigma^2 = \\frac{16 + 4 + 0 + 4 + 16}{5} = \\frac{40}{5} = 8$. Desvio-padrão: $\\sigma = \\sqrt{8} = 2\\sqrt{2}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t08-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Qual é a variância e o desvio-padrão do conjunto $\\{5, 5, 5, 5, 5\\}$?",
+      "options": {
+        "A": "$5$ e $\\sqrt{5}$.",
+        "B": "$25$ e $5$.",
+        "C": "$1$ e $1$.",
+        "D": "$0$ e $0$.",
+        "E": "$0$ e $5$."
+      },
+      "answer": "D",
+      "resolution": "Como todos os elementos são iguais à média ($5$), todos os desvios valem $0$; portanto $\\sigma^2 = 0$ e $\\sigma = 0$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t08-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Um conjunto de salários tem média R\\$ $3\\,000{,}00$ e desvio-padrão R\\$ $400{,}00$. Se todos os funcionários receberem um abono fixo idêntico de +R\\$ $250{,}00$, os novos valores da média e do desvio-padrão serão, respectivamente:",
+      "options": {
+        "A": "R\\$ $3\\,250{,}00$ e R\\$ $650{,}00$.",
+        "B": "R\\$ $3\\,000{,}00$ e R\\$ $400{,}00$.",
+        "C": "R\\$ $3\\,250{,}00$ e R\\$ $150{,}00$.",
+        "D": "R\\$ $3\\,000{,}00$ e R\\$ $650{,}00$.",
+        "E": "R\\$ $3\\,250{,}00$ e R\\$ $400{,}00$."
+      },
+      "answer": "E",
+      "resolution": "Somar uma constante $c = 250$ a todos os elementos soma $250$ à média ($3\\,250{,}00$), mas **não altera nenhuma distância à média**, mantendo o desvio-padrão exatamente em R\\$ $400{,}00$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t08-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Um treinador analisa quatro atiradores empatados com média de $8$ pontos em $4$ disparos e escolherá o **mais regular** (menor desvio-padrão): Atirador I: $(7, 8, 8, 9)$; Atirador II: $(6, 8, 8, 10)$; Atirador III: $(5, 8, 9, 10)$; Atirador IV: $(6, 7, 9, 10)$; Atirador V: $(4, 8, 10, 10)$.",
+      "command": "Qual atirador deve ser escolhido pelo treinador?",
+      "options": {
+        "A": "Atirador I.",
+        "B": "Atirador II.",
+        "C": "Atirador III.",
+        "D": "Atirador IV.",
+        "E": "Atirador V."
+      },
+      "answer": "A",
+      "resolution": "Comparando a soma dos quadrados dos desvios em torno de $8$: Atirador I tem $(-1)^2 + 0 + 0 + 1^2 = 2$ (o menor de todos, com $\\sigma^2 = 0{,}5$). Logo o Atirador I é o mais regular (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t08-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Um laboratório registrou a massa (em gramas) de $4$ cápsulas de um mesmo lote: $18\\text{ g}$, $20\\text{ g}$, $20\\text{ g}$ e $22\\text{ g}$.",
+      "command": "Qual é o valor exato da **variância** (em $\\text{g}^2$) dessa amostra de $4$ cápsulas?",
+      "options": {
+        "A": "$1{,}0\\text{ g}^2$",
+        "B": "$2{,}0\\text{ g}^2$",
+        "C": "$4{,}0\\text{ g}^2$",
+        "D": "$8{,}0\\text{ g}^2$",
+        "E": "$1{,}4\\text{ g}^2$"
+      },
+      "answer": "B",
+      "resolution": "A média é $\\bar{x} = \\frac{18 + 20 + 20 + 22}{4} = 20\\text{ g}$. Desvios: $-2, 0, 0, +2$. Variância: $\\sigma^2 = \\frac{(-2)^2 + 0^2 + 0^2 + 2^2}{4} = \\frac{8}{4} = 2{,}0\\text{ g}^2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t08-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Um investidor avalia $5$ fundos de investimento que renderam exatamente a mesma média mensal de $1{,}2\\%$ no último ano, comparando seus desvios-padrão mensais: Fundo Alfa ($\\sigma = 0{,}8\\%$), Fundo Beta ($\\sigma = 0{,}3\\%$), Fundo Gama ($\\sigma = 0{,}15\\%$), Fundo Delta ($\\sigma = 0{,}45\\%$) e Fundo Ômega ($\\sigma = 1{,}1\\%$). Ele busca o fundo de **menor risco (maior estabilidade de retorno)**.",
+      "command": "Qual fundo atende ao critério de menor risco buscado pelo investidor?",
+      "options": {
+        "A": "Fundo Ômega.",
+        "B": "Fundo Beta.",
+        "C": "Fundo Gama.",
+        "D": "Fundo Alfa.",
+        "E": "Fundo Delta."
+      },
+      "answer": "C",
+      "resolution": "Para médias iguais, maior estabilidade (menor oscilação / menor risco) corresponde ao **menor desvio-padrão**: Fundo Gama com $\\sigma = 0{,}15\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t08-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H30",
+      "context": "As medições de comprimento de $10$ peças metálicas, registradas em centímetros, apresentaram média $25\\text{ cm}$ e desvio-padrão $0{,}4\\text{ cm}$. O relatório técnico precisou ser convertido integralmente de centímetros para **milímetros** (multiplicando cada medição por $10$).",
+      "command": "Após a conversão para milímetros, quais passam a ser a média, o desvio-padrão e a variância dessas medições, respectivamente?",
+      "options": {
+        "A": "$250\\text{ mm}$, $0{,}4\\text{ mm}$ e $0{,}16\\text{ mm}^2$.",
+        "B": "$250\\text{ mm}$, $4\\text{ mm}$ e $1{,}6\\text{ mm}^2$.",
+        "C": "$250\\text{ mm}$, $40\\text{ mm}$ e $16\\text{ mm}^2$.",
+        "D": "$250\\text{ mm}$, $4\\text{ mm}$ e $16\\text{ mm}^2$.",
+        "E": "$25\\text{ mm}$, $4\\text{ mm}$ e $16\\text{ mm}^2$."
+      },
+      "answer": "D",
+      "resolution": "Multiplicar todos os dados por $k = 10$ multiplica a média por $10$ ($250\\text{ mm}$), o desvio-padrão por $10$ ($4\\text{ mm}$) e a variância por $10^2 = 100$ ($0{,}16 \\cdot 100 = 16\\text{ mm}^2$, alternativa D)."
+    },
+    {
+      "id": "mat-n2-t08-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Um conjunto formado por $4$ números inteiros tem média igual a $10$, mediana igual a $10$, e três de seus elementos são $6$, $10$ e $10$. O quarto elemento fecha a média em $10$.",
+      "command": "Qual é o desvio-padrão exato desse conjunto de $4$ números?",
+      "options": {
+        "A": "$4$",
+        "B": "$2$",
+        "C": "$8$",
+        "D": "$\\sqrt{2}$",
+        "E": "$2\\sqrt{2}$"
+      },
+      "answer": "E",
+      "resolution": "Como a soma dos $4$ elementos é $4 \\cdot 10 = 40$, o quarto elemento vale $40 - (6 + 10 + 10) = 14$. Os desvios em torno de $10$ são $(-4, 0, 0, +4)$. Variância: $\\sigma^2 = \\frac{16 + 0 + 0 + 16}{4} = 8$. Desvio-padrão: $\\sigma = \\sqrt{8} = 2\\sqrt{2}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t08-l04-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da amplitude, da variância ($\\sigma^2$) e do desvio-padrão ($\\sigma$) de $n$ valores?",
+      "back": "$\\text{Amp} = x_{\\max} - x_{\\min}$ · $\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{n}$ · $\\sigma = \\sqrt{\\sigma^2}$."
+    },
+    {
+      "id": "mat-n2-t08-l04-c02",
+      "kind": "definicao",
+      "front": "Em questões do ENEM com médias empatadas, o que indica o **menor desvio-padrão ($\\sigma$)**?",
+      "back": "Dados mais concentrados próximos à média: **maior regularidade, consistência, homogeneidade ou estabilidade** (menor risco)."
+    },
+    {
+      "id": "mat-n2-t08-l04-c03",
+      "kind": "relacao",
+      "front": "O que acontece com o desvio-padrão ($\\sigma$) se **somarmos** uma constante $c$ a todos os elementos de um conjunto?",
+      "back": "**Não muda nada!** A média sobe $+c$, mas as distâncias à média permanecem intactas ($\\sigma_{\\text{novo}} = \\sigma$)."
+    },
+    {
+      "id": "mat-n2-t08-l04-c04",
+      "kind": "relacao",
+      "front": "O que acontece com o desvio-padrão ($\\sigma$) e a variância ($\\sigma^2$) se **multiplicarmos** todos os dados por uma constante $k$?",
+      "back": "Desvio-padrão multiplica por **$|k|$**; variância multiplica por **$k^2$**."
+    },
+    {
+      "id": "mat-n2-t08-l04-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: um conjunto com menor amplitude tem **sempre** menor desvio-padrão?",
+      "back": "**Não!** A amplitude só olha máximo e mínimo; verifique sempre a soma dos quadrados dos desvios $\\sum (x_i - \\bar{x})^2$!"
+    },
+    {
+      "id": "mat-n2-t08-l04-c06",
+      "kind": "relacao",
+      "front": "Qual é o atalho para comparar o desvio-padrão de vários conjuntos de mesmo tamanho $n$ sem extrair raízes?",
+      "back": "Compare diretamente a soma dos quadrados dos desvios $\\sum (x_i - \\bar{x})^2$: a menor soma garante automaticamente o menor $\\sigma$!"
+    }
+  ]
+}

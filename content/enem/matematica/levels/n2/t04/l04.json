@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t04-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Soma finita e soma dos infinitos termos de uma PG (|q| < 1)",
+  "subtitle": "Acumulação exponencial em n etapas, convergência geométrica para |q| < 1, fractais e rebotes",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular a soma dos $n$ primeiros termos de uma PG finita por $S_n = a_1 \\cdot \\frac{q^n - 1}{q - 1}$ ($q \\neq 1$).",
+    "Reconhecer a condição de convergência $|q| < 1$ e aplicar a soma dos infinitos termos de uma PG: $S_\\infty = \\frac{a_1}{1 - q}$.",
+    "Modelar problemas clássicos do ENEM envolvendo fractais geométricos, distância total de bola quicando e dosagens periódicas em regime estacionário."
+  ],
+  "prerequisites": ["mat-n2-t04-l03"],
+  "theory": {
+    "hook": "Como é possível somar **infinitos** pedaços de área e obter um número finito? Corte um quadrado de área $1$ ao meio ($1/2$), depois a metade do resto ($1/4$), depois $1/8$, $1/16$, $\\dots$: por mais cortes que você faça, a soma nunca ultrapassa $1$ — ela converge exatamente para $S_\\infty = 1$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Soma Finita (Sₙ) e Soma dos Infinitos Termos (S∞) de uma PG",
+        "latex": "S_n = a_1 \\cdot \\frac{q^n - 1}{q - 1} \\quad (q \\neq 1) \\qquad \\text{e} \\qquad S_\\infty = \\frac{a_1}{1 - q} \\quad (|q| < 1)",
+        "variables": [
+          { "symbol": "S_n", "meaning": "Soma acumulada dos n primeiros termos da PG finita", "unitSI": "adimensional" },
+          { "symbol": "S_\\infty", "meaning": "Limite da soma dos infinitos termos da PG convergente", "unitSI": "adimensional" },
+          { "symbol": "a_1", "meaning": "Primeiro termo incluído na soma", "unitSI": "adimensional" },
+          { "symbol": "q", "meaning": "Razão da PG; para S∞ existir, é obrigatório −1 < q < 1", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Quando $|q| < 1$, a potência $q^n$ tende a zero conforme $n \\to \\infty$, transformando $a_1\\frac{1 - q^n}{1 - q}$ diretamente em $\\frac{a_1}{1 - q}$.",
+        "conditions": "Se $q = 1$, todos os termos são iguais a $a_1$ e a soma finita é simplesmente $S_n = n \\cdot a_1$. Jamais aplique $S_\\infty$ quando $|q| \\ge 1$!"
+      },
+      {
+        "type": "concept",
+        "title": "Visualização da Convergência e Fractais no ENEM",
+        "intuition": "Em figuras auto-semelhantes (quadrados ou triângulos encaixados indefinidamente), os perímetros e áreas formam PGs decrescentes de razão $0 < q < 1$. Basta achar $a_1$ (1ª figura) e $q$ (fator de redução de uma figura para a próxima) para fechar a soma infinita em duas linhas!",
+        "formalDefinition": "Se uma construção geométrica reduz os lados por um fator $k$ ($0 < k < 1$) a cada etapa, os **comprimentos/perímetros** formam uma PG de razão $q = k$, enquanto as **áreas** formam uma PG de razão $q = k^2$ — ambas convergentes com soma $S_\\infty = \\frac{a_1}{1 - q}$.",
+        "figure": {
+          "src": "figures/n2-t04-pg-infinita-area.svg",
+          "alt": "Decomposição visual de um quadrado de área 1 nas parcelas 1/2, 1/4, 1/8, 1/16 e sucessivas, ilustrando a convergência da soma dos infinitos termos S∞ = a1/(1−q) = 1 para |q| < 1."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Problema da bola que cai de uma altura H e quica indefinidamente atingindo fração q da altura anterior a cada rebote.",
+        "rule": "Separe a **queda inicial ($H$)** dos **rebotes de subida + descida**: cada rebote é percorrido **duas vezes**! Logo $D_{\\text{total}} = H + 2 \\cdot \\frac{qH}{1 - q}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t04-l04-ex01",
+      "title": "Soma finita em uma árvore de divulgação por etapas",
+      "statement": "Em uma campanha de arrecadação por mensagens, na 1ª rodada 2 voluntários participam; na 2ª rodada são 6 novos voluntários; na 3ª rodada são 18 novos voluntários, triplicando a cada rodada. Quantos voluntários terão participado ao todo após 5 rodadas completas?",
+      "extractedData": [
+        "$a_1 = 2$, $q = 3$ e $n = 5$"
+      ],
+      "strategy": "Aplicar a fórmula da soma finita $S_5 = a_1 \\cdot \\frac{q^5 - 1}{q - 1}$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos $a_1 = 2$, $q = 3$ e $n = 5$ na fórmula da soma finita:",
+          "expression": "$S_5 = 2 \\cdot \\frac{3^5 - 1}{3 - 1}$"
+        },
+        {
+          "reasoning": "Calculamos $3^5 = 243$ e simplificamos o fator $2$:",
+          "expression": "$S_5 = 2 \\cdot \\frac{243 - 1}{2} = 242\\text{ voluntários}$"
+        }
+      ],
+      "sanityCheck": "Somando termo a termo: $2 + 6 + 18 + 54 + 162 = 242$. Exato!",
+      "conclusion": "Ao todo, 242 voluntários terão participado após 5 rodadas."
+    },
+    {
+      "id": "mat-n2-t04-l04-ex02",
+      "title": "Distância total percorrida por uma bola em rebotes infinitos",
+      "statement": "Uma bola de borracha é solta do repouso a partir de 12 m de altura. Cada vez que toca o solo, ela rebate verticalmente até atingir 3/4 da altura da queda anterior. Determine a distância vertical total percorrida pela bola até parar completamente.",
+      "extractedData": [
+        "Queda inicial: $H = 12\\text{ m}$ · Razão de rebote: $q = \\frac{3}{4}$"
+      ],
+      "strategy": "Somar a queda inicial ($12\\text{ m}$) com o dobro da soma dos infinitos termos da PG dos rebotes ($a_1 = \\frac{3}{4} \\cdot 12 = 9\\text{ m}$, $q = \\frac{3}{4}$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos a soma das alturas máximas dos rebotes (apenas subidas):",
+          "expression": "$S_{\\text{sub}} = \\frac{a_1}{1 - q} = \\frac{9}{1 - 3/4} = \\frac{9}{1/4} = 36\\text{ m}$"
+        },
+        {
+          "reasoning": "Cada rebote sobe e desce a mesma altura; somamos com a queda inicial:",
+          "expression": "$D_{\\text{total}} = 12 + 2 \\cdot 36 = 12 + 72 = 84\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Alternativamente, somando todas as descidas ($12 / (1 - 3/4) = 48\\text{ m}$) mais todas as subidas ($36\\text{ m}$): $48 + 36 = 84\\text{ m}$. Perfeito!",
+      "conclusion": "A bola percorre um total de 84 m até parar."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t04-l04-tr01",
+      "title": "Esquecer de dobrar os rebotes (ida e volta) no problema da bola quicando",
+      "mistake": "Calcular apenas $\\frac{12}{1 - 3/4} = 48\\text{ m}$ e marcar $48\\text{ m}$, somando somente as quedas e ignorando todas as subidas após cada quique.",
+      "fix": "Desenhe o zigue-zague vertical: a 1ª queda ocorre uma vez ($H$), mas todo rebote posterior tem **subida e descida** ($2 \\times$)."
+    },
+    {
+      "id": "mat-n2-t04-l04-tr02",
+      "title": "Usar qⁿ⁻¹ em vez de qⁿ na fórmula da soma finita Sₙ",
+      "mistake": "Confundir o expoente do termo geral ($n - 1$) com o da soma finita e escrever $a_1\\frac{q^{n-1} - 1}{q - 1}$.",
+      "fix": "Teste sempre com $n = 1$: na soma finita $S_1 = a_1\\frac{q^1 - 1}{q - 1} = a_1$, o que prova imediatamente que o expoente em $S_n$ é **$n$**, nunca $n - 1$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t04-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "A soma dos $6$ primeiros termos da PG $(3, 6, 12, \\dots)$ é:",
+      "options": {
+        "A": "$93$",
+        "B": "$186$",
+        "C": "$189$",
+        "D": "$192$",
+        "E": "$381$"
+      },
+      "answer": "C",
+      "resolution": "Com $a_1 = 3$, $q = 2$ e $n = 6$: $S_6 = 3 \\cdot \\frac{2^6 - 1}{2 - 1} = 3 \\cdot (64 - 1) = 3 \\cdot 63 = 189$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t04-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "O valor da soma dos infinitos termos da PG $\\left(10,\\; 5,\\; \\frac{5}{2},\\; \\frac{5}{4},\\; \\dots\\right)$ é:",
+      "options": {
+        "A": "$20$",
+        "B": "$15$",
+        "C": "$25$",
+        "D": "$30$",
+        "E": "$40$"
+      },
+      "answer": "A",
+      "resolution": "Temos $a_1 = 10$ e $q = 1/2$ ($|q| < 1$). Logo $S_\\infty = \\frac{10}{1 - 1/2} = \\frac{10}{1/2} = 20$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t04-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "A soma dos infinitos termos da PG $\\left(12,\\; 4,\\; \\frac{4}{3},\\; \\frac{4}{9},\\; \\dots\\right)$ vale:",
+      "options": {
+        "A": "$16$",
+        "B": "$24$",
+        "C": "$36$",
+        "D": "$18$",
+        "E": "$20$"
+      },
+      "answer": "D",
+      "resolution": "Com $a_1 = 12$ e $q = 1/3$: $S_\\infty = \\frac{12}{1 - 1/3} = \\frac{12}{2/3} = 12 \\cdot \\frac{3}{2} = 18$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t04-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A solução da equação $x + \\frac{x}{4} + \\frac{x}{16} + \\frac{x}{64} + \\dots = 24$ é:",
+      "options": {
+        "A": "$12$",
+        "B": "$16$",
+        "C": "$20$",
+        "D": "$32$",
+        "E": "$18$"
+      },
+      "answer": "E",
+      "resolution": "O primeiro membro é a soma infinita de uma PG com $a_1 = x$ e $q = 1/4$: $\\frac{x}{1 - 1/4} = 24 \\implies \\frac{x}{3/4} = 24 \\implies x = 24 \\cdot \\frac{3}{4} = 18$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t04-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um torneio eliminatório de tênis (mata-mata, sem repescagem) tem $1$ jogo na final, $2$ jogos nas semifinais, $4$ nas quartas de final e assim por diante, dobrando a cada fase anterior, até a 1ª fase com $32$ jogos (total de $6$ fases).",
+      "command": "Quantas partidas são disputadas ao todo nesse torneio?",
+      "options": {
+        "A": "$63$",
+        "B": "$64$",
+        "C": "$62$",
+        "D": "$31$",
+        "E": "$127$"
+      },
+      "answer": "A",
+      "resolution": "Somando as $6$ fases de trás para frente: $a_1 = 1$, $q = 2$, $n = 6$. Assim, $S_6 = 1 \\cdot \\frac{2^6 - 1}{2 - 1} = 64 - 1 = 63$ partidas (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t04-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "A fração geratriz de uma dízima periódica pode ser obtida pela soma dos infinitos termos de uma PG decrescente. Considere a dízima $0{,}272727\\dots$, escrita como $0{,}27 + 0{,}0027 + 0{,}000027 + \\dots$",
+      "command": "A fração irredutível equivalente a essa dízima periódica é:",
+      "options": {
+        "A": "$\\frac{27}{100}$",
+        "B": "$\\frac{3}{11}$",
+        "C": "$\\frac{9}{37}$",
+        "D": "$\\frac{27}{90}$",
+        "E": "$\\frac{3}{10}$"
+      },
+      "answer": "B",
+      "resolution": "Com $a_1 = 0{,}27 = \\frac{27}{100}$ e $q = \\frac{1}{100}$: $S_\\infty = \\frac{27/100}{1 - 1/100} = \\frac{27/100}{99/100} = \\frac{27}{99} = \\frac{3}{11}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t04-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um padrão fractal decorativo, desenha-se um triângulo equilátero de perímetro $48\\text{ cm}$. Unindo os pontos médios de seus lados, obtém-se um segundo triângulo de perímetro $24\\text{ cm}$; repetindo o processo indefinidamente, cada novo triângulo tem metade do perímetro do anterior.",
+      "command": "Se o processo continuar indefinidamente, qual será a soma dos perímetros de todos os triângulos desenhados?",
+      "options": {
+        "A": "$64\\text{ cm}$",
+        "B": "$72\\text{ cm}$",
+        "C": "$96\\text{ cm}$",
+        "D": "$120\\text{ cm}$",
+        "E": "$144\\text{ cm}$"
+      },
+      "answer": "C",
+      "resolution": "Os perímetros formam uma PG infinita com $a_1 = 48$ e $q = 1/2$. Logo $S_\\infty = \\frac{48}{1 - 1/2} = 48 \\cdot 2 = 96\\text{ cm}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t04-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma esfera elástica é abandonada de uma altura de $8\\text{ m}$ acima de um piso plano. Após cada choque com o piso, ela sobe exatamente até metade ($1/2$) da altura de onde caiu na etapa anterior.",
+      "command": "Qual é a distância vertical total percorrida pela esfera até atingir o repouso?",
+      "options": {
+        "A": "$16\\text{ m}$",
+        "B": "$20\\text{ m}$",
+        "C": "$32\\text{ m}$",
+        "D": "$24\\text{ m}$",
+        "E": "$28\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "A queda inicial mede $8\\text{ m}$. Os rebotes (subidas) formam uma PG com $a_1 = 4\\text{ m}$ e $q = 1/2$, cuja soma é $S_{\\text{sub}} = \\frac{4}{1 - 1/2} = 8\\text{ m}$. Como cada rebote sobe e desce: $D_{\\text{total}} = 8 + 2 \\cdot 8 = 24\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t04-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um paciente recebe uma dose fixa de $60\\text{ mg}$ de determinado fármaco a cada $24\\text{ h}$. Ao longo de cada intervalo de $24\\text{ h}$, o organismo elimina $75\\%$ da quantidade presente, restando exatamente $25\\%$ ($1/4$) no sangue imediatamente antes da dose seguinte. Após um longo período de uso regular, a quantidade logo após uma nova dose estabiliza-se na soma $60 + 60(1/4) + 60(1/4)^2 + \\dots$",
+      "command": "Qual é a quantidade máxima, em miligramas, desse fármaco no organismo em regime estacionário (logo após uma dose)?",
+      "options": {
+        "A": "$75\\text{ mg}$",
+        "B": "$90\\text{ mg}$",
+        "C": "$120\\text{ mg}$",
+        "D": "$240\\text{ mg}$",
+        "E": "$80\\text{ mg}$"
+      },
+      "answer": "E",
+      "resolution": "A soma dos infinitos termos da PG tem $a_1 = 60$ e $q = 1/4$: $S_\\infty = \\frac{60}{1 - 1/4} = \\frac{60}{3/4} = 60 \\cdot \\frac{4}{3} = 80\\text{ mg}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t04-l04-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula da soma dos $n$ primeiros termos de uma PG finita com $q \\neq 1$?",
+      "back": "$S_n = a_1 \\cdot \\frac{q^n - 1}{q - 1}$ (e se $q = 1$, vale $S_n = n \\cdot a_1$)."
+    },
+    {
+      "id": "mat-n2-t04-l04-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula e a condição obrigatória para a soma dos infinitos termos de uma PG ($S_\\infty$)?",
+      "back": "$S_\\infty = \\frac{a_1}{1 - q}$, válida **somente** quando $|q| < 1$ ($-1 < q < 1$)."
+    },
+    {
+      "id": "mat-n2-t04-l04-c03",
+      "kind": "relacao",
+      "front": "Se em um fractal os lados se reduzem por um fator $k$ ($0 < k < 1$) a cada etapa, qual é a razão $q$ da PG dos perímetros e da PG das áreas?",
+      "back": "Perímetros têm razão **$q = k$**; áreas têm razão **$q = k^2$**."
+    },
+    {
+      "id": "mat-n2-t04-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: na bola solta da altura $H$ que rebate a uma fração $q$ da altura anterior, qual é a distância total até parar?",
+      "back": "$D = H + 2 \\cdot \\frac{qH}{1 - q}$ (nunca esqueça de multiplicar os rebotes por $2$ para contar subida e descida!)."
+    },
+    {
+      "id": "mat-n2-t04-l04-c05",
+      "kind": "pegadinha",
+      "front": "Na fórmula da soma finita de uma PG, o expoente da razão $q$ é $n$ ou $(n - 1)$?",
+      "back": "É **$n$** ($S_n = a_1\\frac{q^n - 1}{q - 1}$); o expoente $(n - 1)$ pertence apenas ao termo geral $a_n$."
+    },
+    {
+      "id": "mat-n2-t04-l04-c06",
+      "kind": "definicao",
+      "front": "Por que uma dosagem fixa $D$ aplicada periodicamente com fração residual $q$ ($0 < q < 1$) não cresce ao infinito no organismo?",
+      "back": "Porque o acúmulo converge para o teto finito $S_\\infty = \\frac{D}{1 - q}$ (equilíbrio entre dose e eliminação)."
+    }
+  ]
+}

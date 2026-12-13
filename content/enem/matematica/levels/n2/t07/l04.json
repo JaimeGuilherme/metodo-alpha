@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t07-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Contagem estratégica no ENEM: método do complementar e partição em casos",
+  "subtitle": "Técnica 'Total − Proibidos' para 'pelo menos um', partição em casos disjuntos e contagem geométrica básica",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o **método do complementar** ('pelo menos um...' = Total − Nenhum) para evitar supercontagem e reduzir vários casos a uma única subtração.",
+    "Particionar problemas com cotas mínimas ou máximas ('exatamente 2 ou 3...', 'no máximo 1...') em casos mutuamente exclusivos somados pelo Princípio Aditivo.",
+    "Resolver contagens geométricas clássicas (número de retas, diagonais de polígonos e triângulos determinados por vértices ou pontos não colineares)."
+  ],
+  "prerequisites": ["mat-n2-t07-l03"],
+  "theory": {
+    "hook": "Quantas comissões de $4$ pessoas, escolhidas entre $5$ mulheres e $4$ homens, possuem **pelo menos uma mulher**? Em vez de calcular $4$ casos separados ($1, 2, 3$ ou $4$ mulheres), basta pegar **todas as comissões possíveis** ($C_{9,4} = 126$) e subtrair a única configuração proibida (**nenhuma mulher**, $C_{4,4} = 1$): $126 - 1 = 125$ em $5$ segundos!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Método do Complementar, Partição em Casos e Contagem Geométrica",
+        "latex": "N_{\\text{pelo menos } 1} = N_{\\text{total}} - N_{\\text{nenhum}}, \\qquad N_{\\text{retas}} = C_{n,2}, \\qquad N_{\\triangle} = C_{n,3}",
+        "variables": [
+          { "symbol": "N_{\\text{total}}", "meaning": "Total de agrupamentos sem nenhuma restrição", "unitSI": "adimensional" },
+          { "symbol": "N_{\\text{nenhum}}", "meaning": "Total de agrupamentos proibidos (ex.: zero mulheres, zero vogais ou zero defeituosos)", "unitSI": "adimensional" },
+          { "symbol": "n", "meaning": "Número de pontos no plano (sem 3 colineares) ou vértices de um polígono convexo", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em um polígono convexo de $n$ vértices, o número de diagonais nasce diretamente de combinações: $d = C_{n,2} - n = \\frac{n(n - 3)}{2}$ (todos os segmentos entre pares de vértices menos os $n$ lados!).",
+        "conditions": "Se $k$ pontos entre os $n$ estiverem **alinhados sobre uma mesma reta**, desconte as combinações degeneradas: triângulos válidos $= C_{n,3} - C_{k,3}$; retas distintas $= C_{n,2} - C_{k,2} + 1$ (soma $+1$ para manter a própria reta dos $k$ pontos!)."
+      },
+      {
+        "type": "mechanism",
+        "title": "Como Evitar a Armadilha da Supercontagem em Cotas Mínimas",
+        "steps": [
+          "**NUNCA** fixe um membro obrigatório ($C_{5,1}$) e multiplique pela escolha livre dos demais ($C_{8,3}$): isso conta a mesma comissão várias vezes (ex.: `{Ana}` fixa + `{Bia, ...}` é idêntica a `{Bia}` fixa + `{Ana, ...}`)!",
+          "Se a restrição for **'pelo menos 1'**, use o **Complementar** ($N_{\\text{total}} - N_{\\text{proibidos}}$).",
+          "Se a restrição for **'pelo menos 2'** ou **'no máximo 2'**, **particione em casos disjuntos exatos** (ex.: 'exatamente 2' + 'exatamente 3' + 'exatamente 4') e some os resultados!"
+        ],
+        "summary": "Particionar por quantidade **exata** garante que cada configuração seja contada uma única vez — zero sobreposição e zero supercontagem!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão usa expressões como 'pelo menos um', 'ao menos um', 'no mínimo um' ou 'não todos do mesmo tipo'.",
+        "rule": "Acione imediatamente o **Método do Complementar**: calcule o Total sem restrição e subtraia o caso extremo proibido ('nenhum' ou 'todos iguais')."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t07-l04-ex01",
+      "title": "Comissão com cota mínima: Complementar vs. Partição em Casos",
+      "statement": "De um grupo de 5 médicos e 4 enfermeiros, deseja-se formar uma equipe de 3 profissionais com **pelo menos 2 médicos**. Quantas equipes distintas podem ser formadas?",
+      "extractedData": [
+        "$5$ médicos e $4$ enfermeiros · Tamanho da equipe: $3$ · Cota: $\\ge 2$ médicos"
+      ],
+      "strategy": "Particionar em dois casos disjuntos exatos: Caso 1 (exatamente $2$ médicos e $1$ enfermeiro) OU Caso 2 (exatamente $3$ médicos e $0$ enfermeiros).",
+      "steps": [
+        {
+          "reasoning": "**Caso 1 (2 médicos E 1 enfermeiro):**",
+          "expression": "$N_1 = C_{5,2} \\cdot C_{4,1} = 10 \\cdot 4 = 40$"
+        },
+        {
+          "reasoning": "**Caso 2 (3 médicos E 0 enfermeiros):** somamos os casos disjuntos:",
+          "expression": "$N_2 = C_{5,3} \\cdot C_{4,0} = 10 \\cdot 1 = 10 \\implies N_{\\text{total}} = 40 + 10 = 50\\text{ equipes}$"
+        }
+      ],
+      "sanityCheck": "Conferindo pelo complementar: Total $C_{9,3} = 84$; proibidos ($0$ médicos: $C_{4,3} = 4$; $1$ médico: $C_{5,1} \\cdot C_{4,2} = 5 \\cdot 6 = 30$); $84 - (4 + 30) = 50$. Idêntico!",
+      "conclusion": "Podem ser formadas exatamente 50 equipes com pelo menos 2 médicos."
+    },
+    {
+      "id": "mat-n2-t07-l04-ex02",
+      "title": "Contagem de triângulos com pontos colineares em duas retas paralelas",
+      "statement": "Sobre uma reta r são marcados 5 pontos distintos e, sobre uma reta s paralela a r, são marcados 4 pontos distintos. Quantos triângulos distintos podem ser formados tendo vértices escolhidos entre esses 9 pontos?",
+      "extractedData": [
+        "$5$ pontos na reta $r$ e $4$ pontos na reta $s$ ($r \\parallel s$, total de $9$ pontos)"
+      ],
+      "strategy": "Aplicar o complementar: de todas as escolhas de $3$ pontos dentre os $9$ ($C_{9,3}$), subtrair os trios colineares que estão todos em $r$ ($C_{5,3}$) ou todos em $s$ ($C_{4,3}$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos o total de trios e os trios degenerados (colineares):",
+          "expression": "$C_{9,3} = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84; \\qquad C_{5,3} = 10; \\qquad C_{4,3} = 4$"
+        },
+        {
+          "reasoning": "Subtraímos os trios colineares do total:",
+          "expression": "$N_{\\triangle} = 84 - 10 - 4 = 70\\text{ triângulos}$"
+        }
+      ],
+      "sanityCheck": "Pela partição em casos: ($2$ pontos em $r$ e $1$ em $s$) + ($1$ em $r$ e $2$ em $s$) = $C_{5,2}\\cdot 4 + 5\\cdot C_{4,2} = 40 + 30 = 70$. Perfeito!",
+      "conclusion": "Podem ser formados exatamente 70 triângulos distintos."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t07-l04-tr01",
+      "title": "A armadilha da supercontagem ao 'fixar um obrigatório'",
+      "mistake": "Para formar um comitê de $3$ pessoas dentre $4$ mulheres e $3$ homens com 'pelo menos 1 mulher', fazer $C_{4,1} \\cdot C_{6,2} = 4 \\cdot 15 = 60$ (quando o total de comitês inteiros só é $C_{7,3} = 35$!).",
+      "fix": "Jamais fixe $1$ obrigatório e depois misture o restante do mesmo grupo na escolha livre! Use **Complementar** ($C_{7,3} - C_{3,3} = 35 - 1 = 34$) ou **Casos Exatos** ($1M+2H$, $2M+1H$, $3M$)."
+    },
+    {
+      "id": "mat-n2-t07-l04-tr02",
+      "title": "Esquecer o '+1' ao contar retas distintas com pontos colineares",
+      "mistake": "Tendo $8$ pontos no plano dos quais $4$ são colineares, calcular o número de retas apenas como $C_{8,2} - C_{4,2} = 28 - 6 = 22$ (apagando inclusive a reta que contém os $4$ pontos!).",
+      "fix": "Ao subtrair $C_{4,2}$, você remove todas as repetições daquela reta — portanto **some $+1$** no final ($28 - 6 + 1 = 23$ retas)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t07-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Entre $6$ pontos marcados sobre uma circunferência (logo, nenhum trio é colinear), quantos triângulos distintos podem ser formados usando esses pontos como vértices?",
+      "options": {
+        "A": "$20$",
+        "B": "$15$",
+        "C": "$30$",
+        "D": "$60$",
+        "E": "$120$"
+      },
+      "answer": "A",
+      "resolution": "Como não há $3$ pontos colineares sobre uma circunferência, qualquer trio define um triângulo: $C_{6,3} = \\frac{6 \\cdot 5 \\cdot 4}{6} = 20$ triângulos (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t07-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "De um grupo de $4$ engenheiros e $3$ arquitetos, serão escolhidas $3$ pessoas para uma vistoria. Quantas equipes têm **pelo menos $1$ engenheiro**?",
+      "options": {
+        "A": "$28$",
+        "B": "$31$",
+        "C": "$35$",
+        "D": "$32$",
+        "E": "$34$"
+      },
+      "answer": "E",
+      "resolution": "Pelo método do complementar: Total $C_{7,3} = 35$; nenhum engenheiro (todos os $3$ arquitetos) $= C_{3,3} = 1$. Logo $35 - 1 = 34$ equipes (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t07-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Quantas diagonais possui um decágono convexo ($10$ lados)?",
+      "options": {
+        "A": "$45$",
+        "B": "$30$",
+        "C": "$40$",
+        "D": "$35$",
+        "E": "$25$"
+      },
+      "answer": "D",
+      "resolution": "Todos os segmentos entre vértices menos os $10$ lados: $d = C_{10,2} - 10 = 45 - 10 = 35$ diagonais (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t07-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Uma urna contém $5$ bolas brancas e $4$ bolas pretas (todas numeradas e distinguíveis). De quantas maneiras podemos retirar $3$ bolas de modo que **não sejam todas da mesma cor**?",
+      "options": {
+        "A": "$84$",
+        "B": "$74$",
+        "C": "$60$",
+        "D": "$64$",
+        "E": "$70$"
+      },
+      "answer": "E",
+      "resolution": "Pelo complementar: Total $C_{9,3} = 84$; todas brancas $= C_{5,3} = 10$; todas pretas $= C_{4,3} = 4$. Logo $84 - 10 - 4 = 70$ maneiras (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t07-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um sistema de segurança exige senhas numéricas de $4$ dígitos (de $0$ a $9$, podendo haver repetição) com a regra de que a senha contenha **pelo menos um algarismo ímpar**.",
+      "command": "Quantas senhas válidas podem ser criadas nesse sistema?",
+      "options": {
+        "A": "$10^4 - 5^4$",
+        "B": "$5^4$",
+        "C": "$10^4 - 5 \\cdot 4$",
+        "D": "$5 \\cdot 10^3$",
+        "E": "$10^4 - 4^5$"
+      },
+      "answer": "A",
+      "resolution": "Total de senhas de $4$ dígitos: $10^4$. Senhas proibidas (nenhum ímpar, ou seja, todos os $4$ dígitos escolhidos entre os $5$ pares $\\{0,2,4,6,8\\}$): $5^4$. Pelo complementar: $10^4 - 5^4$ senhas (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t07-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um setor de qualidade precisa selecionar uma comissão de $4$ avaliadores dentre $6$ auditores seniores e $4$ auditores juniores, com a exigência de incluir **pelo menos $3$ auditores seniores**.",
+      "command": "Quantas comissões distintas atendem a essa norma?",
+      "options": {
+        "A": "$80$",
+        "B": "$95$",
+        "C": "$110$",
+        "D": "$60$",
+        "E": "$210$"
+      },
+      "answer": "B",
+      "resolution": "Particionamos em $2$ casos disjuntos: Caso 1 ($3$ seniores e $1$ júnior) $= C_{6,3} \\cdot C_{4,1} = 20 \\cdot 4 = 80$; Caso 2 ($4$ seniores e $0$ juniores) $= C_{6,4} = 15$. Total: $80 + 15 = 95$ comissões (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t07-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma prova de seleção apresenta $8$ questões discursivas, divididas em $4$ de Álgebra e $4$ de Geometria. O candidato deve escolher exatamente $5$ questões para responder, com a restrição de escolher **no máximo $3$ questões de Álgebra**.",
+      "command": "De quantas maneiras distintas o candidato pode selecionar as $5$ questões que irá responder?",
+      "options": {
+        "A": "$56$",
+        "B": "$48$",
+        "C": "$52$",
+        "D": "$32$",
+        "E": "$40$"
+      },
+      "answer": "C",
+      "resolution": "Pelo complementar: o total de escolhas de $5$ questões dentre $8$ é $C_{8,5} = C_{8,3} = 56$. O único caso proibido ($> 3$ de Álgebra) é escolher todas as $4$ de Álgebra e $1$ de Geometria: $C_{4,4} \\cdot C_{4,1} = 1 \\cdot 4 = 4$. Subtraindo: $56 - 4 = 52$ maneiras (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t07-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em um plano, foram marcados $8$ pontos distintos de tal forma que exatamente $4$ deles pertencem a uma mesma reta $r$, e nenhum outro trio de pontos é colinear.",
+      "command": "Quantas **retas distintas** ficam determinadas por pares escolhidos dentre esses $8$ pontos?",
+      "options": {
+        "A": "$28$",
+        "B": "$22$",
+        "C": "$24$",
+        "D": "$23$",
+        "E": "$21$"
+      },
+      "answer": "D",
+      "resolution": "Total de pares de pontos: $C_{8,2} = 28$. Os $4$ pontos colineares determinam $C_{4,2} = 6$ pares que geram todos a mesma reta $r$. Logo o total de retas distintas é $28 - 6 + 1 = 23$ retas (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t07-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um aplicativo de viagens permite que um passageiro escolha um pacote com **pelo menos $1$ passeio** de um catálogo contendo $6$ passeios turísticos distintos (podendo escolher $1, 2, 3, 4, 5$ ou todos os $6$ passeios).",
+      "command": "Quantos pacotes turísticos distintos (não vazios) podem ser montados a partir desse catálogo?",
+      "options": {
+        "A": "$36$",
+        "B": "$64$",
+        "C": "$120$",
+        "D": "$720$",
+        "E": "$63$"
+      },
+      "answer": "E",
+      "resolution": "Para cada um dos $6$ passeios há $2$ decisões (incluir ou não incluir), gerando $2^6 = 64$ subconjuntos ao todo. Subtraindo o único conjunto vazio (nenhum passeio escolhido): $2^6 - 1 = 63$ pacotes distintos (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t07-l04-c01",
+      "kind": "formula",
+      "front": "Como funciona o **método do complementar** para perguntas com 'pelo menos um'?",
+      "back": "$N_{\\text{pelo menos } 1} = N_{\\text{total}} - N_{\\text{nenhum}}$ (calcula tudo sem restrição e subtrai o único caso proibido)."
+    },
+    {
+      "id": "mat-n2-t07-l04-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: por que 'fixar 1 obrigatório e escolher o resto livremente' ($C_{m,1} \\cdot C_{n-1,p-1}$) está **ERRADO**?",
+      "back": "Gera **supercontagem** (conta a mesma equipe repetidas vezes). Use sempre o **Complementar** ou **Partição em Casos Exatos**!"
+    },
+    {
+      "id": "mat-n2-t07-l04-c03",
+      "kind": "formula",
+      "front": "Qual é o total de subconjuntos **não vazios** (escolher pelo menos $1$ item) de um conjunto com $n$ elementos distintos?",
+      "back": "$2^n - 1$ (cada item entra ou sai $\\to 2^n$, menos o conjunto vazio)."
+    },
+    {
+      "id": "mat-n2-t07-l04-c04",
+      "kind": "formula",
+      "front": "Com $n$ pontos no plano, dos quais exatamente $k$ são colineares, quantas **retas distintas** e quantos **triângulos** ficam determinados?",
+      "back": "Retas: $C_{n,2} - C_{k,2} + 1$ (não esqueça o $+1$!). Triângulos: $C_{n,3} - C_{k,3}$."
+    },
+    {
+      "id": "mat-n2-t07-l04-c05",
+      "kind": "relacao",
+      "front": "Como deduzir o número de diagonais de um polígono convexo de $n$ lados usando combinações?",
+      "back": "$d = C_{n,2} - n = \\frac{n(n - 3)}{2}$ (todos os segmentos entre pares de vértices menos os $n$ lados)."
+    },
+    {
+      "id": "mat-n2-t07-l04-c06",
+      "kind": "definicao",
+      "front": "Quando devemos preferir a **partição em casos disjuntos** em vez do método do complementar?",
+      "back": "Quando o evento desejado tiver poucos casos exatos (ex.: 'pelo menos $3$ de $4$' $\\to$ apenas casos $3$ e $4$), somando-os pelo Princípio Aditivo."
+    }
+  ]
+}

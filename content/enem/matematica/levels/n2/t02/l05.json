@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t02-l05",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Modelagem integrada: interseção reta–parábola e otimização discreta",
+  "subtitle": "Encontros entre modelos lineares e quadráticos, tangência (Δ = 0), segundas diferenças e máximos em domínios discretos/restritos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Determinar pontos de interseção e condição de tangência ($\\Delta = 0$) entre uma função afim e uma função quadrática.",
+    "Resolver otimizações quadráticas em **domínio inteiro discreto** (quando $x_v \\notin \\mathbb{Z}$) e em **domínio limitado** (quando $x_v$ cai fora da capacidade produtiva).",
+    "Reconhecer se uma tabela experimental segue modelo linear (1ª diferença constante) ou quadrático (2ª diferença constante)."
+  ],
+  "prerequisites": ["mat-n2-t02-l04"],
+  "theory": {
+    "hook": "Na vida real — e no ENEM — você não pode fabricar $3{,}75$ caminhões nem produzir $8$ lotes se a fábrica só comporta $6$! Quando o vértice $x_v$ não é inteiro ou cai fora do domínio permitido, a resposta certa **não é $x_v$** — e saber tratar essa fronteira separa os candidatos acima de 800 pontos.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Interseção Reta–Parábola e Condição de Tangência",
+        "latex": "a x^2 + b x + c = m x + n \\iff a x^2 + (b - m)x + (c - n) = 0",
+        "variables": [
+          { "symbol": "\\Delta_{\\text{dif}}", "meaning": "Discriminante da equação diferença: > 0 dá 2 cruzamentos (secante); = 0 dá 1 toque (tangente); < 0 não se cruzam", "unitSI": "adimensional" },
+          { "symbol": "L(x) = R(x) - C(x)", "meaning": "Distância vertical entre a parábola de receita e a reta de custo (seu vértice dá o lucro máximo)", "unitSI": "R$" }
+        ],
+        "proportionality": "Atenção geométrica: a maior distância vertical entre uma parábola $R(x)$ e uma reta inclinada $C(x)$ **não ocorre** no vértice da parábola $R(x)$, e sim no vértice da **função diferença** $L(x) = R(x) - C(x)$!",
+        "conditions": "Em tabelas de passos iguais em $x$: se $\\Delta y$ (1ª diferença) é constante $\\implies$ função afim; se $\\Delta(\\Delta y)$ (2ª diferença) é constante e não nula $\\implies$ função quadrática."
+      },
+      {
+        "type": "mechanism",
+        "title": "Otimização em Domínio Inteiro (x ∈ ℕ) ou Limitado ([p, q])",
+        "steps": [
+          "Calcule normalmente o vértice teórico $x_v = -\\frac{b}{2a}$ da parábola.",
+          "**Caso 1 — Domínio inteiro e $x_v \\notin \\mathbb{Z}$:** pela simetria perfeita da parábola, o ótimo inteiro ocorre no **inteiro mais próximo de $x_v$** (ex.: se $x_v = 3{,}75$, o ótimo é $4$; se $x_v = 4{,}5$, há empate exato entre $4$ e $5$!).",
+          "**Caso 2 — Domínio restrito $[p, q]$ e $x_v$ fora do intervalo:** como a parábola é estritamente crescente até $x_v$ (se $a < 0$) e decrescente após $x_v$, o ótimo real ocorre na **fronteira do intervalo mais próxima de $x_v$** (nunca no $x_v$ proibido!)."
+        ],
+        "summary": "A simetria da parábola garante: quanto mais perto de $x_v$ estiver o valor permitido de $x$, mais perto do valor ótimo $y_v$ estará $f(x)$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado dá uma tabela de 4 pontos com passos iguais em x e pergunta qual valor virá no 5º passo ou qual tipo de função modela os dados.",
+        "rule": "Calcule a linha das **1ªs diferenças** ($y_2 - y_1$, $y_3 - y_2$, ...): se forem iguais, é função **afim**; se variarem de um valor constante $k$ (**2ª diferença constante**), é função **quadrática** e o próximo passo soma $+k$ à última diferença!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t02-l05-ex01",
+      "title": "Interseção de receita quadrática com custo linear e lucro máximo",
+      "statement": "Uma gráfica tem receita semanal R(x) = −x² + 22x e custo semanal C(x) = 4x + 32 (ambos em centenas de reais), onde x é a quantidade de lotes. Em quais quantidades há empate (lucro zero) e qual é o lucro máximo semanal?",
+      "extractedData": [
+        "$R(x) = -x^2 + 22x$ · $C(x) = 4x + 32$",
+        "Função lucro: $L(x) = R(x) - C(x)$"
+      ],
+      "strategy": "Montar $L(x) = R(x) - C(x)$, achar suas raízes (pontos de interseção) e calcular o vértice de $L(x)$.",
+      "steps": [
+        {
+          "reasoning": "Subtraímos $C(x)$ de $R(x)$ e achamos as raízes de $L(x) = 0$:",
+          "expression": "$L(x) = (-x^2 + 22x) - (4x + 32) = -x^2 + 18x - 32 = 0 \\implies x_1 = 2 \\text{ e } x_2 = 16$"
+        },
+        {
+          "reasoning": "O lucro máximo ocorre no ponto médio das raízes de $L(x)$ ($x_v = 9$, e **não** no vértice de $R(x)$ que é $11$!):",
+          "expression": "$x_v = \\frac{2 + 16}{2} = 9 \\implies L_{\\max} = -(9)^2 + 18(9) - 32 = -81 + 162 - 32 = 49 \\;(\\text{R\\$ } 4\\,900{,}00)$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos usado $x = 11$ (vértice da receita): $L(11) = -121 + 198 - 32 = 45 < 49$ (perderíamos R\\$ 400,00 de lucro!).",
+      "conclusion": "Há empate em 2 e 16 lotes, e o lucro máximo semanal é R\\$ 4 900,00 (com 9 lotes)."
+    },
+    {
+      "id": "mat-n2-t02-l05-ex02",
+      "title": "Otimização em domínio inteiro quando x_v não é inteiro",
+      "statement": "O desempenho P(n) de uma equipe com n operadores (n ∈ ℕ) é modelado por P(n) = −2n² + 19n + 10. Qual número inteiro de operadores maximiza P(n) e qual é esse desempenho máximo?",
+      "extractedData": [
+        "$P(n) = -2n^2 + 19n + 10$, com $n \\in \\mathbb{N}$"
+      ],
+      "strategy": "Calcular $n_v = -b/(2a)$, identificar o inteiro mais próximo pela simetria da parábola e avaliar $P(n)$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o vértice teórico $n_v$:",
+          "expression": "$n_v = -\\frac{19}{2(-2)} = \\frac{19}{4} = 4{,}75$"
+        },
+        {
+          "reasoning": "Como $5$ está a distância $0{,}25$ de $4{,}75$ (mais próximo que $4$, a distância $0{,}75$), o ótimo inteiro é $n = 5$:",
+          "expression": "$P(5) = -2(25) + 19(5) + 10 = -50 + 95 + 10 = 55$"
+        }
+      ],
+      "sanityCheck": "Conferindo o outro vizinho ($n = 4$): $P(4) = -32 + 76 + 10 = 54 < 55$. Confirmado!",
+      "conclusion": "O desempenho máximo inteiro é 55, atingido com 5 operadores."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t02-l05-tr01",
+      "title": "Usar o vértice x_v quando ele está fora da restrição de domínio do enunciado",
+      "mistake": "Com capacidade máxima de $6$ lotes ($0 \\le x \\le 6$) e vértice em $x_v = 8$, substituir $x = 8$ na fórmula achando um lucro inalcançável.",
+      "fix": "Sempre confira se $x_v$ pertence ao intervalo permitido $[p, q]$; se cair fora, avalie a função na **extremidade** do intervalo mais próxima de $x_v$."
+    },
+    {
+      "id": "mat-n2-t02-l05-tr02",
+      "title": "Procurar o lucro máximo no vértice da receita R(x) sem subtrair o custo linear C(x)",
+      "mistake": "Achar o ponto mais alto de $R(x) = -2x^2 + 36x$ ($x = 9$) quando existe custo $C(x) = 8x + 40$ que desloca o ótimo real para $x = 7$.",
+      "fix": "Monte primeiro a função lucro $L(x) = R(x) - C(x)$ completa e só então calcule o vértice de $L(x)$."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t02-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "No plano cartesiano, a parábola $y = x^2 - 2x$ e a reta $y = x + 4$ intersectam-se em dois pontos cujas coordenadas são:",
+      "options": {
+        "A": "$(1, 5)$ e $(-4, 0)$",
+        "B": "$(-1, 3)$ e $(4, 12)$",
+        "C": "$(0, 4)$ e $(3, 7)$",
+        "D": "$(-1, 3)$ e $(4, 8)$",
+        "E": "$(1, -1)$ e $(4, 8)$"
+      },
+      "answer": "D",
+      "resolution": "Igualando as leis: $x^2 - 2x = x + 4 \\implies x^2 - 3x - 4 = 0 \\implies (x + 1)(x - 4) = 0 \\implies x = -1$ ou $x = 4$. Substituindo na reta $y = x + 4$: para $x = -1$, $y = 3$; para $x = 4$, $y = 8$. Os pontos são $(-1, 3)$ e $(4, 8)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t02-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "command": "Para um número inteiro $n \\in \\mathbb{N}$, o rendimento de um equipamento segue $L(n) = -n^2 + 9n + 10$. Como o vértice ocorre em $n_v = 4{,}5$, o valor **máximo** alcançado para $n$ inteiro ocorre em:",
+      "options": {
+        "A": "$n = 4$ apenas, valendo $30{,}25$.",
+        "B": "$n = 4$ ou $n = 5$ (empatados), valendo $30$.",
+        "C": "$n = 5$ apenas, valendo $32$.",
+        "D": "$n = 4$ apenas, valendo $28$.",
+        "E": "$n = 9$, valendo $10$."
+      },
+      "answer": "B",
+      "resolution": "Como $n_v = 4{,}5$ está exatamente à mesma distância ($0{,}5$) de $4$ e de $5$, pela simetria da parábola ambos dão o mesmo valor máximo inteiro: $L(4) = -16 + 36 + 10 = 30$ e $L(5) = -25 + 45 + 10 = 30$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t02-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para que a reta $y = 4x + k$ seja **tangente** à parábola $y = x^2 + 6x + 5$ (tocando-a em exatamente um único ponto), o valor da constante real $k$ deve ser:",
+      "options": {
+        "A": "$5$",
+        "B": "$3$",
+        "C": "$6$",
+        "D": "$4$",
+        "E": "$1$"
+      },
+      "answer": "D",
+      "resolution": "Igualando as leis: $x^2 + 6x + 5 = 4x + k \\implies x^2 + 2x + (5 - k) = 0$. Tangência exige raiz única ($\\Delta = 0$): $2^2 - 4(1)(5 - k) = 0 \\implies 4 - 20 + 4k = 0 \\implies 4k = 16 \\implies k = 4$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t02-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "command": "Um indicador de produtividade para $n$ técnicos ($n \\in \\mathbb{N}$) obedece a $P(n) = -2n^2 + 15n + 20$. O número **inteiro** de técnicos que maximiza $P(n)$ e o valor máximo obtido são, respectivamente:",
+      "options": {
+        "A": "$3$ técnicos e $47$.",
+        "B": "$4$ técnicos e $48{,}125$.",
+        "C": "$3$ técnicos e $48$.",
+        "D": "$5$ técnicos e $45$.",
+        "E": "$4$ técnicos e $48$."
+      },
+      "answer": "E",
+      "resolution": "O vértice teórico é $n_v = -\\frac{15}{2(-2)} = 3{,}75$. O inteiro mais próximo de $3{,}75$ é $n = 4$ (a distância $0{,}25$, contra $0{,}75$ de $n = 3$). Avaliando: $P(4) = -2(16) + 15(4) + 20 = -32 + 60 + 20 = 48$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t02-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma fábrica de componentes apresenta receita $R(x) = -x^2 + 20x$ e custo total $C(x) = 4x + 28$ (em reais) para a venda de $x$ unidades. O lucro líquido é dado por $L(x) = R(x) - C(x)$.",
+      "command": "Qual é o valor do **lucro líquido máximo** que essa fábrica pode obter?",
+      "options": {
+        "A": "R\\$ 36,00",
+        "B": "R\\$ 32,00",
+        "C": "R\\$ 64,00",
+        "D": "R\\$ 100,00",
+        "E": "R\\$ 40,00"
+      },
+      "answer": "A",
+      "resolution": "Montando $L(x) = (-x^2 + 20x) - (4x + 28) = -x^2 + 16x - 28$: o vértice ocorre em $x_v = -\\frac{16}{2(-1)} = 8$. Substituindo: $L_{\\max} = -(8)^2 + 16(8) - 28 = -64 + 128 - 28 = \\text{R\\$ } 36{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t02-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um exercício de rastreamento, a altitude $h_1(t)$ de um projétil parabólico e a altitude $h_2(t)$ de um drone em subida linear (ambas em metros, para $t > 0$ em segundos) são dadas por $h_1(t) = -t^2 + 10t$ e $h_2(t) = 2t + 12$.",
+      "command": "Em qual instante $t$ ocorre o **primeiro** cruzamento de altitudes entre o projétil e o drone, e a que altitude eles se cruzam?",
+      "options": {
+        "A": "$t = 6\\text{ s}$ e $24\\text{ m}$.",
+        "B": "$t = 2\\text{ s}$ e $16\\text{ m}$.",
+        "C": "$t = 2\\text{ s}$ e $24\\text{ m}$.",
+        "D": "$t = 4\\text{ s}$ e $20\\text{ m}$.",
+        "E": "$t = 3\\text{ s}$ e $18\\text{ m}$."
+      },
+      "answer": "B",
+      "resolution": "Igualando $h_1(t) = h_2(t)$: $-t^2 + 10t = 2t + 12 \\implies t^2 - 8t + 12 = 0 \\implies (t - 2)(t - 6) = 0$. O primeiro cruzamento ocorre em $t = 2\\text{ s}$, na altitude $h_2(2) = 2(2) + 12 = 16\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t02-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Um engenheiro registrou a quantidade total de energia consumida $E(n)$ em uma sequência de etapas de teste $n = 1, 2, 3, 4$, obtendo os valores: $E(1) = 5$, $E(2) = 11$, $E(3) = 19$ e $E(4) = 29$.",
+      "command": "Identificando a regularidade das diferenças consecutivas (modelo quadrático), qual valor é esperado para $E(5)$?",
+      "options": {
+        "A": "$39$",
+        "B": "$37$",
+        "C": "$41$",
+        "D": "$43$",
+        "E": "$45$"
+      },
+      "answer": "C",
+      "resolution": "As primeiras diferenças são $11 - 5 = 6$, $19 - 11 = 8$ e $29 - 19 = 10$ (crescendo de $+2$ em $+2$: 2ª diferença constante igual a $2$, característica de função quadrática). Assim, a próxima diferença será $10 + 2 = 12$, fornecendo $E(5) = 29 + 12 = 41$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t02-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma marcenaria modela seu lucro semanal (em milhares de reais) por $L(x) = -x^2 + 16x - 10$, onde $x$ é o número de lotes fabricados na semana. Por limitação física das máquinas, a marcenaria consegue fabricar **no máximo $6$ lotes por semana** ($0 \\le x \\le 6$).",
+      "command": "Respeitando a limitação máxima das máquinas, qual é o **maior lucro semanal** que a marcenaria consegue efetivamente alcançar?",
+      "options": {
+        "A": "R\\$ 54 000,00",
+        "B": "R\\$ 45 000,00",
+        "C": "R\\$ 48 000,00",
+        "D": "R\\$ 50 000,00",
+        "E": "R\\$ 60 000,00"
+      },
+      "answer": "D",
+      "resolution": "O vértice teórico está em $x_v = -\\frac{16}{2(-1)} = 8$ lotes, que está **fora** do domínio permitido $[0, 6]$ (distrator A calcula $L(8) = 54$). Como $L(x)$ é crescente até $x = 8$, o máximo viável ocorre na fronteira $x = 6$: $L(6) = -36 + 96 - 10 = 50$, ou seja, R\\$ 50 000,00 (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t02-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H22",
+      "context": "No balanço mensal de uma distribuidora, a receita $R(x) = -2x^2 + 36x$ e o custo $C(x) = 8x + 40$ são expressos em milhares de reais em função do volume $x$ comercializado. A diretoria deseja identificar o volume $x$ que gera a maior margem líquida $L(x) = R(x) - C(x)$ e o valor dessa margem máxima.",
+      "command": "O volume $x$ ótimo e o valor da margem líquida máxima são, respectivamente:",
+      "options": {
+        "A": "$x = 9$ e R\\$ 50 000,00.",
+        "B": "$x = 9$ e R\\$ 162 000,00.",
+        "C": "$x = 7$ e R\\$ 98 000,00.",
+        "D": "$x = 7$ e R\\$ 54 000,00.",
+        "E": "$x = 7$ e R\\$ 58 000,00."
+      },
+      "answer": "E",
+      "resolution": "A margem líquida é $L(x) = (-2x^2 + 36x) - (8x + 40) = -2x^2 + 28x - 40$. Seu vértice ocorre em $x_v = -\\frac{28}{2(-2)} = 7$ (e não em $x = 9$, que maximiza apenas a receita!). O valor máximo é $L(7) = -2(49) + 28(7) - 40 = -98 + 196 - 40 = 58$, isto é, R\\$ 58 000,00 (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t02-l05-c01",
+      "kind": "formula",
+      "front": "Como verificar se uma reta $y = mx + n$ é secante, tangente ou exterior a uma parábola $y = ax^2 + bx + c$?",
+      "back": "Iguale as leis formando $ax^2 + (b - m)x + (c - n) = 0$ e analise $\\Delta$: $> 0$ (2 cortes), $= 0$ (tangente) ou $< 0$ (não cruza)."
+    },
+    {
+      "id": "mat-n2-t02-l05-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quando a variável é inteira ($n \\in \\mathbb{N}$) e o vértice dá $n_v = 3{,}75$, como achar o ótimo inteiro?",
+      "back": "Pela simetria da parábola, escolha o **inteiro mais próximo** de $n_v$ ($n = 4$); se terminar em $,5$ (ex.: $4{,}5$), os dois inteiros vizinhos empatam no máximo."
+    },
+    {
+      "id": "mat-n2-t02-l05-c03",
+      "kind": "pegadinha",
+      "front": "O que fazer quando o vértice teórico $x_v$ cai **fora** do intervalo de produção permitido $[p, q]$?",
+      "back": "Avalie a função na **extremidade do intervalo** ($p$ ou $q$) mais próxima de $x_v$ — jamais aceite $x_v$ fora do domínio!"
+    },
+    {
+      "id": "mat-n2-t02-l05-c04",
+      "kind": "relacao",
+      "front": "Em uma tabela de passos iguais em $x$, qual assinatura nas diferenças identifica uma **função quadrática**?",
+      "back": "As **primeiras diferenças** crescem/decrescem linearmente e as **segundas diferenças** $\\Delta(\\Delta y)$ são constantes e não nulas."
+    },
+    {
+      "id": "mat-n2-t02-l05-c05",
+      "kind": "pegadinha",
+      "front": "A maior distância vertical entre uma parábola de receita $R(x)$ e uma reta de custo $C(x)$ ocorre no vértice de $R(x)$?",
+      "back": "**Não!** Ocorre no vértice da função diferença **$L(x) = R(x) - C(x)$**."
+    },
+    {
+      "id": "mat-n2-t02-l05-c06",
+      "kind": "relacao",
+      "front": "Como determinar o instante e a altura de encontro entre uma trajetória linear e uma parabólica?",
+      "back": "Iguale $h_1(t) = h_2(t)$, resolva a equação do 2º grau para $t > 0$ e substitua $t$ na lei linear (mais rápida) para achar $h$."
+    }
+  ]
+}

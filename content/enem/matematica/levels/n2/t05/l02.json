@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t05-l02",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Poliedros convexos e Relação de Euler (V − A + F = 2)",
+  "subtitle": "Contagem de arestas (2A = Σ nᵢFᵢ), Relação de Euler, soma dos ângulos das faces e poliedros de Platão",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a Relação de Euler ($V - A + F = 2$) para relacionar vértices, arestas e faces de qualquer poliedro convexo.",
+    "Calcular o número de arestas $A$ a partir dos polígonos das faces ($2A = \\sum n_i F_i$) ou dos graus dos vértices ($2A = \\sum d_j V_j$).",
+    "Determinar a soma de todos os ângulos internos das faces ($S = (V - 2) \\cdot 360^\\circ$) e reconhecer os cinco Poliedros de Platão."
+  ],
+  "prerequisites": ["mat-n2-t05-l01"],
+  "theory": {
+    "hook": "Uma bola de futebol clássica (icosaedro truncado) é costurada com $12$ pentágonos e $20$ hexágonos. Quantas costuras (arestas) e quantos encontros de costura (vértices) existem nela? Sem precisar contar um por um no objeto, duas linhas da **Relação de Euler** entregam o número exato: $90$ arestas e $60$ vértices!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Relação de Euler, Contagem de Arestas e Soma dos Ângulos das Faces",
+        "latex": "V - A + F = 2, \\qquad 2A = \\sum n_i F_i, \\qquad S_{\\text{faces}} = (V - 2) \\cdot 360^\\circ",
+        "variables": [
+          { "symbol": "V, A, F", "meaning": "Número total de vértices, arestas e faces do poliedro convexo", "unitSI": "adimensional" },
+          { "symbol": "n_i, F_i", "meaning": "Número de lados (nᵢ) de cada tipo de face poligonal e quantidade (Fᵢ) dessas faces", "unitSI": "adimensional" },
+          { "symbol": "S_{\\text{faces}}", "meaning": "Soma de todos os ângulos internos de todas as faces do poliedro", "unitSI": "graus (°)" }
+        ],
+        "proportionality": "Como cada aresta une **exatamente 2 faces** (e também conecta **exatamente 2 vértices**), a soma total de lados de todas as faces é sempre o **dobro** do número de arestas ($2A$).",
+        "conditions": "A Relação de Euler vale para **todo poliedro convexo** (e também para alguns não convexos sem furos, chamados eulerianos)."
+      },
+      {
+        "type": "concept",
+        "title": "Os Cinco Poliedros de Platão (Regulares)",
+        "intuition": "Só existem **cinco** formas perfeitamente simétricas no espaço 3D cujas faces são polígonos regulares congruentes com o mesmo número de arestas em cada vértice: tetraedro ($4$ triângulos), hexaedro/cubo ($6$ quadrados), octaedro ($8$ triângulos), dodecaedro ($12$ pentágonos) e icosaedro ($20$ triângulos).",
+        "formalDefinition": "Poliedros de Platão (tetraedro: $V=4, A=6, F=4$; cubo: $V=8, A=12, F=6$; octaedro: $V=6, A=12, F=8$; dodecaedro: $V=20, A=30, F=12$; icosaedro: $V=12, A=30, F=20$). Note a dualidade: cubo $\\leftrightarrow$ octaedro e dodecaedro $\\leftrightarrow$ icosaedro trocam $V$ por $F$ mantendo $A$ igual!",
+        "figure": {
+          "src": "figures/n2-t05-poliedro-euler.svg",
+          "alt": "Octaedro regular com 8 faces triangulares, 12 arestas e 6 vértices destacados, ilustrando 2A = 3 × 8 = 24 (A = 12) e a verificação da Relação de Euler 6 − 12 + 8 = 2."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão descreve quantas faces de cada polígono compõem um poliedro (ex.: 'x pentágonos e y hexágonos') e pede o número de vértices V.",
+        "rule": "Siga a ordem fixa em 3 linhas: (1) some as faces $F = F_1 + F_2 + \\dots$; (2) calcule as arestas $A = \\frac{n_1 F_1 + n_2 F_2 + \\dots}{2}$; (3) isole $V = A - F + 2$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t05-l02-ex01",
+      "title": "Vértices e arestas da bola de futebol clássica (icosaedro truncado)",
+      "statement": "Uma molécula de fulereno (C₆₀) e a bola de futebol tradicional têm o formato de um poliedro convexo composto por 12 faces pentagonais e 20 faces hexagonais. Determine o número de arestas e de vértices desse poliedro.",
+      "extractedData": [
+        "$F_5 = 12$ pentágonos ($5$ lados) · $F_6 = 20$ hexágonos ($6$ lados)"
+      ],
+      "strategy": "Somar $F$, calcular $A$ via $2A = 5F_5 + 6F_6$ e aplicar Euler $V - A + F = 2$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o total de faces $F$ e o total de arestas $A$:",
+          "expression": "$F = 12 + 20 = 32; \\qquad 2A = 5(12) + 6(20) = 60 + 120 = 180 \\implies A = 90$"
+        },
+        {
+          "reasoning": "Aplicamos a Relação de Euler para achar $V$:",
+          "expression": "$V - 90 + 32 = 2 \\implies V = 2 + 58 = 60\\text{ vértices}$"
+        }
+      ],
+      "sanityCheck": "É exatamente por isso que a molécula se chama $\\text{C}_{60}$: há $1$ átomo de carbono em cada um dos $60$ vértices! Exato.",
+      "conclusion": "O poliedro possui 90 arestas e 60 vértices."
+    },
+    {
+      "id": "mat-n2-t05-l02-ex02",
+      "title": "Usando a contagem de arestas pelos vértices",
+      "statement": "Um poliedro convexo possui 14 faces e todos os seus vértices são triédricos (ou seja, exatamente 3 arestas concorrem em cada vértice). Quantos vértices e quantas arestas possui esse poliedro?",
+      "extractedData": [
+        "$F = 14$ · Grau de cada vértice: $3$ arestas por vértice"
+      ],
+      "strategy": "Relacionar $A$ e $V$ pela contagem nos vértices ($2A = 3V$) e substituir na Relação de Euler.",
+      "steps": [
+        {
+          "reasoning": "Como cada aresta tem $2$ pontas (vértices), $2A = 3V \\implies A = \\frac{3V}{2}$. Substituímos em Euler:",
+          "expression": "$V - \\frac{3V}{2} + 14 = 2 \\implies -\\frac{V}{2} = -12 \\implies V = 24$"
+        },
+        {
+          "reasoning": "Obtemos $A$ a partir de $V = 24$:",
+          "expression": "$A = \\frac{3 \\cdot 24}{2} = 36\\text{ arestas}$"
+        }
+      ],
+      "sanityCheck": "$V - A + F = 24 - 36 + 14 = 2$. Conferido!",
+      "conclusion": "O poliedro possui 24 vértices e 36 arestas."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t05-l02-tr01",
+      "title": "Esquecer de dividir por 2 na contagem de arestas",
+      "mistake": "Para um poliedro com $4$ faces triangulares e $3$ quadrangulares, fazer $A = 4 \\cdot 3 + 3 \\cdot 4 = 24$ em vez de dividir por $2$ ($A = 12$).",
+      "fix": "Cada aresta é a fronteira comum de **duas** faces: ao somar os lados de todas as faces, toda aresta é contada duas vezes ($2A = \\sum n_i F_i$)."
+    },
+    {
+      "id": "mat-n2-t05-l02-tr02",
+      "title": "Inverter os sinais na Relação de Euler",
+      "mistake": "Escrever $V + A - F = 2$ ou $V - F + A = 2$ sob pressão na prova.",
+      "fix": "Use o mnemônico **'Vamos Fazer Amor a 2'** ($V + F = A + 2$, ou $V - A + F = 2$) e teste sempre no cubo ($8 + 6 = 12 + 2$ ✓)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t05-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Um poliedro convexo possui $10$ faces e $16$ arestas. De acordo com a Relação de Euler, o número de vértices desse poliedro é:",
+      "options": {
+        "A": "$6$",
+        "B": "$8$",
+        "C": "$10$",
+        "D": "$12$",
+        "E": "$14$"
+      },
+      "answer": "B",
+      "resolution": "De $V + F = A + 2$, temos $V + 10 = 16 + 2 \\implies V = 18 - 10 = 8$ vértices (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "O dodecaedro regular é um poliedro de Platão formado por $12$ faces pentagonais. O número total de arestas desse poliedro é:",
+      "options": {
+        "A": "$12$",
+        "B": "$20$",
+        "C": "$24$",
+        "D": "$30$",
+        "E": "$60$"
+      },
+      "answer": "D",
+      "resolution": "Usando $2A = 5 \\cdot 12 = 60$, dividimos por $2$ e obtemos $A = 30$ arestas (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Um poliedro convexo é formado exclusivamente por $6$ faces triangulares e $4$ faces quadrangulares. Quantos vértices possui esse poliedro?",
+      "options": {
+        "A": "$7$",
+        "B": "$8$",
+        "C": "$9$",
+        "D": "$10$",
+        "E": "$11$"
+      },
+      "answer": "C",
+      "resolution": "Temos $F = 6 + 4 = 10$ e $2A = 3(6) + 4(4) = 18 + 16 = 34 \\implies A = 17$. Por Euler: $V = A - F + 2 = 17 - 10 + 2 = 9$ vértices (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Em um poliedro convexo com $12$ vértices, qual é a soma de todos os ângulos internos de todas as suas faces?",
+      "options": {
+        "A": "$1\\,800^\\circ$",
+        "B": "$2\\,880^\\circ$",
+        "C": "$4\\,320^\\circ$",
+        "D": "$3\\,600^\\circ$",
+        "E": "$3\\,240^\\circ$"
+      },
+      "answer": "D",
+      "resolution": "Aplicando $S = (V - 2) \\cdot 360^\\circ = (12 - 2) \\cdot 360^\\circ = 10 \\cdot 360^\\circ = 3\\,600^\\circ$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t05-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um designer criou uma luminária em formato de poliedro convexo usando placas planas de vidro unidas por filetes metálicos nas arestas. A luminária tem $8$ faces triangulares e $6$ faces quadradas (cuboctaedro).",
+      "command": "Quantos pontos de solda (vértices) existem nessa luminária?",
+      "options": {
+        "A": "$10$",
+        "B": "$14$",
+        "C": "$16$",
+        "D": "$24$",
+        "E": "$12$"
+      },
+      "answer": "E",
+      "resolution": "Total de faces: $F = 8 + 6 = 14$. Total de arestas: $2A = 3(8) + 4(6) = 24 + 24 = 48 \\implies A = 24$. Por Euler: $V = 24 - 14 + 2 = 12$ vértices (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t05-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um prisma reto tem como base um polígono convexo de $n$ lados. Sabe-se que esse prisma possui exatamente $24$ arestas.",
+      "command": "Qual é o número total de vértices e de faces desse prisma, respectivamente?",
+      "options": {
+        "A": "$16$ vértices e $10$ faces.",
+        "B": "$12$ vértices e $14$ faces.",
+        "C": "$16$ vértices e $8$ faces.",
+        "D": "$8$ vértices e $10$ faces.",
+        "E": "$18$ vértices e $8$ faces."
+      },
+      "answer": "A",
+      "resolution": "Um prisma de base $n$-gonal tem $3n$ arestas, $2n$ vértices e $n + 2$ faces. De $3n = 24 \\implies n = 8$ (prisma octogonal). Logo $V = 2(8) = 16$ e $F = 8 + 2 = 10$ (confira Euler: $16 - 24 + 10 = 2$, alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma embalagem decorativa em forma de poliedro convexo foi montada com $20$ arestas e possui apenas faces triangulares e pentagonais. Sabe-se que a embalagem tem $10$ vértices.",
+      "command": "Quantas faces desse poliedro são triangulares?",
+      "options": {
+        "A": "$6$",
+        "B": "$10$",
+        "C": "$8$",
+        "D": "$4$",
+        "E": "$12$"
+      },
+      "answer": "B",
+      "resolution": "Por Euler: $10 - 20 + F = 2 \\implies F = 12$. Se $x$ são triângulos e $y$ são pentágonos: $x + y = 12$ e $3x + 5y = 2A = 40$. Subtraindo $3(x + y = 12)$ de $3x + 5y = 40$: $2y = 4 \\implies y = 2$ pentágonos e $x = 10$ triângulos (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t05-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Ao realizar o truncamento de um cubo (cortando uma pequena pirâmide triangular em cada um dos $8$ vértices originais, sem que os cortes se toquem), cada vértice original dá lugar a uma nova face triangular e cada face quadrada original passa a ser um octógono.",
+      "command": "Quantos vértices possui o cubo truncado obtido após esses $8$ cortes?",
+      "options": {
+        "A": "$16$",
+        "B": "$20$",
+        "C": "$24$",
+        "D": "$32$",
+        "E": "$36$"
+      },
+      "answer": "C",
+      "resolution": "Cada um dos $8$ vértices originais é substituído por um triângulo de $3$ novos vértices: $V = 8 \\cdot 3 = 24$ (conferência por Euler: $F = 6 + 8 = 14$, $2A = 6(8) + 8(3) = 72 \\implies A = 36$, $V = 36 - 14 + 2 = 24$, alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um engenheiro projeta uma cúpula fechada em formato de poliedro convexo cujas faces são todas triangulares. A soma dos ângulos internos de todas as faces desse poliedro mede $3\\,600^\\circ$.",
+      "command": "Quantas placas triangulares (faces) serão necessárias para construir essa cúpula?",
+      "options": {
+        "A": "$12$",
+        "B": "$16$",
+        "C": "$18$",
+        "D": "$20$",
+        "E": "$24$"
+      },
+      "answer": "D",
+      "resolution": "Como cada face é um triângulo de soma angular $180^\\circ$, o total de faces triangulares é diretamente $F = \\frac{3\\,600^\\circ}{180^\\circ} = 20$ faces (é o icosaedro, com $V = 12$ e $A = 30$, alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t05-l02-c01",
+      "kind": "formula",
+      "front": "Qual é a Relação de Euler para qualquer poliedro convexo?",
+      "back": "$V - A + F = 2$ (equivalente a $V + F = A + 2$)."
+    },
+    {
+      "id": "mat-n2-t05-l02-c02",
+      "kind": "formula",
+      "front": "Como calcular o número de arestas $A$ de um poliedro conhecendo a quantidade de cada tipo de face ($F_i$ faces de $n_i$ lados)?",
+      "back": "$2A = \\sum n_i F_i \\implies A = \\frac{\\sum n_i F_i}{2}$ (divide por $2$ porque cada aresta une $2$ faces)."
+    },
+    {
+      "id": "mat-n2-t05-l02-c03",
+      "kind": "formula",
+      "front": "Qual é a fórmula da soma de todos os ângulos internos de todas as faces de um poliedro convexo?",
+      "back": "$S = (V - 2) \\cdot 360^\\circ$ (depende apenas do número de vértices $V$!)."
+    },
+    {
+      "id": "mat-n2-t05-l02-c04",
+      "kind": "definicao",
+      "front": "Quais são os $5$ Poliedros de Platão e o número de faces de cada um?",
+      "back": "Tetraedro ($4$), Hexaedro/Cubo ($6$), Octaedro ($8$), Dodecaedro ($12$) e Icosaedro ($20$)."
+    },
+    {
+      "id": "mat-n2-t05-l02-c05",
+      "kind": "relacao",
+      "front": "Em um prisma cuja base é um polígono de $n$ lados, quanto valem $V$, $A$ e $F$?",
+      "back": "$V = 2n$, $A = 3n$ e $F = n + 2$."
+    },
+    {
+      "id": "mat-n2-t05-l02-c06",
+      "kind": "pegadinha",
+      "front": "Ao cortar (truncar) cada vértice de um cubo por um pequeno plano triangular, o que acontece com o número de vértices $V$?",
+      "back": "Cada vértice original (onde chegam $3$ arestas) é substituído por $3$ novos vértices: $V$ salta de $8$ para $8 \\times 3 = 24$."
+    }
+  ]
+}

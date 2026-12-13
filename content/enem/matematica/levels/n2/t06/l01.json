@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t06-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Radianos, comprimento de arco e ciclo trigonométrico (1ª volta)",
+  "subtitle": "Conversão graus–radianos (180° = π rad), fórmula do arco ℓ = θ·R e sinais de seno e cosseno nos 4 quadrantes",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Converter rapidamente ângulos entre graus e radianos usando a equivalência $180^\\circ = \\pi\\text{ rad}$ e os notáveis ($\\pi/6, \\pi/4, \\pi/3, \\pi/2$).",
+    "Calcular comprimentos de arco em pistas curvas, engrenagens, roldanas e relógios aplicando $\\ell = \\theta \\cdot R$ com $\\theta$ obrigatoriamente em radianos.",
+    "Localizar arcos da 1ª volta ($0$ a $2\\pi$) no ciclo trigonométrico unitário e determinar os sinais de $\\operatorname{sen}\\theta$ e $\\cos\\theta$ nos quatro quadrantes."
+  ],
+  "prerequisites": ["mat-n2-t05-l06", "mat-n1-t07-l05"],
+  "theory": {
+    "hook": "O grau ($360^\\circ$) foi uma escolha histórica arbitrária dos babilônios; já o **radiano** nasce da própria geometria do círculo: $1\\text{ rad}$ é o ângulo central cujo arco tem exatamente o mesmo comprimento do raio $R$. Por isso, em Física (movimento circular) e no ENEM, a fórmula do arco fica limpa em uma linha: $\\ell = \\theta \\cdot R$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Conversão Graus–Radianos e Comprimento de Arco",
+        "latex": "180^\\circ = \\pi\\text{ rad}, \\qquad \\ell = \\theta \\cdot R \\quad (\\theta\\text{ em rad}), \\qquad \\theta_{\\text{rad}} = \\frac{\\alpha^\\circ \\cdot \\pi}{180^\\circ}",
+        "variables": [
+          { "symbol": "\\ell", "meaning": "Comprimento linear do arco percorrido sobre a circunferência", "unitSI": "m" },
+          { "symbol": "\\theta", "meaning": "Ângulo central medido obrigatoriamente em radianos (adimensional: m/m)", "unitSI": "rad" },
+          { "symbol": "R", "meaning": "Raio da circunferência, polia, pista ou ponteiro", "unitSI": "m" }
+        ],
+        "proportionality": "Para um mesmo ângulo central $\\theta$, o comprimento do arco $\\ell$ é **diretamente proporcional ao raio $R$**: em uma pista circular de duas raias, quem corre na raia externa percorre maior distância no mesmo ângulo de curva.",
+        "conditions": "Uma volta completa equivale a $360^\\circ = 2\\pi\\text{ rad}$ (pois o perímetro inteiro vale $2\\pi R$, logo $\\theta = 2\\pi R / R = 2\\pi\\text{ rad}$)."
+      },
+      {
+        "type": "concept",
+        "title": "Ciclo Trigonométrico Unitário e Sinais nos Quatro Quadrantes",
+        "intuition": "No ciclo de raio $1$ centrado na origem, o ponto $P(\\theta)$ que gira no sentido anti-horário a partir de $(1, 0)$ tem coordenada horizontal igual a **$\\cos\\theta$** ('**c**osseno **c**om sono, deitado no eixo $x$') e coordenada vertical igual a **$\\operatorname{sen}\\theta$** ('**s**eno **s**em sono, em pé no eixo $y$').",
+        "formalDefinition": "Na 1ª volta ($0 \\le \\theta < 2\\pi$): **1Q** ($0^\\circ$ a $90^\\circ$): $\\cos > 0, \\operatorname{sen} > 0$; **2Q** ($90^\\circ$ a $180^\\circ$): $\\cos < 0, \\operatorname{sen} > 0$; **3Q** ($180^\\circ$ a $270^\\circ$): $\\cos < 0, \\operatorname{sen} < 0$; **4Q** ($270^\\circ$ a $360^\\circ$): $\\cos > 0, \\operatorname{sen} < 0$. Redução ao 1Q: $180^\\circ - x$ (2Q), $180^\\circ + x$ (3Q) e $360^\\circ - x$ (4Q) mantêm o mesmo valor absoluto de seno e cosseno!",
+        "figure": {
+          "src": "figures/n2-t06-ciclo-radianos.svg",
+          "alt": "Ciclo trigonométrico unitário com eixos cosseno (horizontal) e seno (vertical), sinais nos quatro quadrantes, notáveis em radianos e a fórmula de arco ℓ = θ·R."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá um ângulo em graus (ex.: 120° ou 72°) e o raio R de uma curva ou polia, pedindo o comprimento do arco ℓ.",
+        "rule": "Converta primeiro para radianos ($\\theta = \\frac{\\alpha\\pi}{180}$) e multiplique por $R$ — ou use direto a fração da volta completa: $\\ell = \\frac{\\alpha}{360^\\circ} \\cdot 2\\pi R$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t06-l01-ex01",
+      "title": "Distância percorrida pela ponta de um ponteiro de relógio",
+      "statement": "O ponteiro dos minutos de um relógio de torre mede 1,5 m de comprimento. Adotando π ≈ 3,14, que distância a extremidade desse ponteiro percorre em 20 minutos?",
+      "extractedData": [
+        "$R = 1{,}5\\text{ m}$ · Tempo: $20\\text{ min}$ (de $60\\text{ min}$ por volta completa) · $\\pi \\approx 3{,}14$"
+      ],
+      "strategy": "Obter o ângulo $\\theta$ em radianos correspondente a $\\frac{20}{60} = \\frac{1}{3}$ de volta e aplicar $\\ell = \\theta \\cdot R$.",
+      "steps": [
+        {
+          "reasoning": "Como $20\\text{ min}$ equivalem a $\\frac{1}{3}$ de uma volta completa ($2\\pi\\text{ rad}$):",
+          "expression": "$\\theta = \\frac{1}{3} \\cdot 2\\pi = \\frac{2\\pi}{3}\\text{ rad} \\quad (120^\\circ)$"
+        },
+        {
+          "reasoning": "Calculamos o comprimento do arco $\\ell = \\theta \\cdot R$:",
+          "expression": "$\\ell = \\frac{2\\pi}{3} \\cdot 1{,}5 = \\pi \\approx 3{,}14\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "O perímetro completo é $2\\pi(1{,}5) = 3\\pi$; um terço de $3\\pi$ é exatamente $\\pi \\approx 3{,}14\\text{ m}$!",
+      "conclusion": "A extremidade do ponteiro percorre aproximadamente 3,14 m."
+    },
+    {
+      "id": "mat-n2-t06-l01-ex02",
+      "title": "Redução ao 1º quadrante no ciclo trigonométrico",
+      "statement": "Determine os valores exatos de sen(5π/6), cos(4π/3) e sen(7π/4).",
+      "extractedData": [
+        "$\\frac{5\\pi}{6} = 150^\\circ$ (2Q) · $\\frac{4\\pi}{3} = 240^\\circ$ (3Q) · $\\frac{7\\pi}{4} = 315^\\circ$ (4Q)"
+      ],
+      "strategy": "Converter para graus (ou ler a distância ao eixo horizontal $0/\\pi/2\\pi$), identificar o ângulo agudo correspondente no 1Q e aplicar o sinal do quadrante.",
+      "steps": [
+        {
+          "reasoning": "Determinamos o quadrante e o arco agudo de referência em cada caso:",
+          "expression": "$150^\\circ = 180^\\circ - 30^\\circ\\text{ (2Q)}; \\quad 240^\\circ = 180^\\circ + 60^\\circ\\text{ (3Q)}; \\quad 315^\\circ = 360^\\circ - 45^\\circ\\text{ (4Q)}$"
+        },
+        {
+          "reasoning": "Aplicamos os sinais de cada quadrante (seno positivo em 1Q/2Q; cosseno positivo em 1Q/4Q):",
+          "expression": "$\\operatorname{sen}(150^\\circ) = +\\frac{1}{2}; \\quad \\cos(240^\\circ) = -\\frac{1}{2}; \\quad \\operatorname{sen}(315^\\circ) = -\\frac{\\sqrt{2}}{2}$"
+        }
+      ],
+      "sanityCheck": "Todos os valores estão entre $-1$ e $+1$ e respeitam o sinal do eixo vertical (sen) ou horizontal (cos) em cada quadrante.",
+      "conclusion": "sen(5π/6) = 1/2, cos(4π/3) = −1/2 e sen(7π/4) = −√2/2."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t06-l01-tr01",
+      "title": "Aplicar ℓ = θ · R com o ângulo θ em graus sem converter",
+      "mistake": "Para um arco de $60^\\circ$ em uma circunferência de raio $10\\text{ cm}$, fazer $\\ell = 60 \\cdot 10 = 600\\text{ cm}$ (quando o perímetro inteiro mal passa de $62{,}8\\text{ cm}$!).",
+      "fix": "Em $\\ell = \\theta \\cdot R$, o ângulo $\\theta$ precisa estar **em radianos** ($60^\\circ = \\pi/3 \\implies \\ell = \\frac{10\\pi}{3} \\approx 10{,}5\\text{ cm}$)."
+    },
+    {
+      "id": "mat-n2-t06-l01-tr02",
+      "title": "Reduzir um ângulo usando o eixo vertical (90°/270°) em vez do eixo horizontal (180°/360°)",
+      "mistake": "Achar que $\\operatorname{sen}(150^\\circ) = \\operatorname{sen}(60^\\circ)$ porque $150^\\circ = 90^\\circ + 60^\\circ$.",
+      "fix": "Para manter a mesma função trigonométrica sem trocar seno por cosseno, meça **sempre a distância até o eixo horizontal** ($180^\\circ$ ou $360^\\circ$): $180^\\circ - 150^\\circ = 30^\\circ$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t06-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A medida em radianos correspondente ao ângulo de $135^\\circ$ é:",
+      "options": {
+        "A": "$\\frac{3\\pi}{4}\\text{ rad}$",
+        "B": "$\\frac{2\\pi}{3}\\text{ rad}$",
+        "C": "$\\frac{5\\pi}{6}\\text{ rad}$",
+        "D": "$\\frac{3\\pi}{2}\\text{ rad}$",
+        "E": "$\\frac{5\\pi}{4}\\text{ rad}$"
+      },
+      "answer": "A",
+      "resolution": "Usando $180^\\circ = \\pi\\text{ rad}$: $\\theta = \\frac{135\\pi}{180} = \\frac{3\\pi}{4}\\text{ rad}$ (dividindo numerador e denominador por $45$, alternativa A)."
+    },
+    {
+      "id": "mat-n2-t06-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "O ângulo de $\\frac{5\\pi}{3}\\text{ rad}$ equivale, em graus, a:",
+      "options": {
+        "A": "$300^\\circ$",
+        "B": "$240^\\circ$",
+        "C": "$270^\\circ$",
+        "D": "$330^\\circ$",
+        "E": "$150^\\circ$"
+      },
+      "answer": "A",
+      "resolution": "Substituindo $\\pi = 180^\\circ$: $\\frac{5 \\cdot 180^\\circ}{3} = 5 \\cdot 60^\\circ = 300^\\circ$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t06-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um arco de circunferência mede $18\\text{ cm}$ e corresponde a um ângulo central de $1{,}5\\text{ rad}$. O raio $R$ dessa circunferência é:",
+      "options": {
+        "A": "$9\\text{ cm}$",
+        "B": "$12\\text{ cm}$",
+        "C": "$27\\text{ cm}$",
+        "D": "$6\\text{ cm}$",
+        "E": "$15\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "De $\\ell = \\theta \\cdot R \\implies 18 = 1{,}5 \\cdot R \\implies R = \\frac{18}{1{,}5} = 12\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t06-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "command": "No ciclo trigonométrico, o arco de $210^\\circ$ pertence ao 3º quadrante. Os valores exatos de $\\operatorname{sen}(210^\\circ)$ e $\\cos(210^\\circ)$ são, respectivamente:",
+      "options": {
+        "A": "$\\frac{1}{2}$ e $\\frac{\\sqrt{3}}{2}$.",
+        "B": "$-\\frac{\\sqrt{3}}{2}$ e $-\\frac{1}{2}$.",
+        "C": "$-\\frac{1}{2}$ e $-\\frac{\\sqrt{3}}{2}$.",
+        "D": "$-\\frac{1}{2}$ e $\\frac{\\sqrt{3}}{2}$.",
+        "E": "$\\frac{1}{2}$ e $-\\frac{\\sqrt{3}}{2}$."
+      },
+      "answer": "C",
+      "resolution": "Como $210^\\circ = 180^\\circ + 30^\\circ$ (3Q, onde ambos são negativos): $\\operatorname{sen}(210^\\circ) = -\\operatorname{sen}(30^\\circ) = -\\frac{1}{2}$ e $\\cos(210^\\circ) = -\\cos(30^\\circ) = -\\frac{\\sqrt{3}}{2}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t06-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Um pêndulo de comprimento $1{,}2\\text{ m}$ oscila descrevendo um arco circular correspondente a um ângulo central de $30^\\circ$ entre suas duas posições extremas. Adote $\\pi \\approx 3$.",
+      "command": "Qual é o comprimento aproximado do arco percorrido pela extremidade do pêndulo em uma oscilação de um extremo ao outro?",
+      "options": {
+        "A": "$0{,}3\\text{ m}$",
+        "B": "$0{,}4\\text{ m}$",
+        "C": "$1{,}2\\text{ m}$",
+        "D": "$0{,}6\\text{ m}$",
+        "E": "$0{,}9\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "Convertendo $30^\\circ = \\frac{\\pi}{6}\\text{ rad}$: $\\ell = \\theta \\cdot R = \\frac{3}{6} \\cdot 1{,}2 = 0{,}5 \\cdot 1{,}2 = 0{,}6\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t06-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em um mecanismo de elevação de carga, um cabo inextensível enrola-se em uma polia cilíndrica de raio $20\\text{ cm}$. Ao acionar o motor, a polia gira um ângulo de $\\frac{5\\pi}{2}\\text{ rad}$ (equivalente a $1{,}25$ volta). Adote $\\pi \\approx 3{,}14$.",
+      "command": "De quantos centímetros a carga suspensa pelo cabo é elevada durante esse giro?",
+      "options": {
+        "A": "$78{,}5\\text{ cm}$",
+        "B": "$125{,}6\\text{ cm}$",
+        "C": "$314{,}0\\text{ cm}$",
+        "D": "$100{,}0\\text{ cm}$",
+        "E": "$157{,}0\\text{ cm}$"
+      },
+      "answer": "E",
+      "resolution": "O deslocamento linear do cabo iguala o arco girado: $\\ell = \\theta \\cdot R = \\frac{5 \\cdot 3{,}14}{2} \\cdot 20 = 50 \\cdot 3{,}14 = 157{,}0\\text{ cm}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t06-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Duas polias de raios $R_1 = 30\\text{ cm}$ e $R_2 = 10\\text{ cm}$ estão acopladas por uma correia que não desliza, de modo que os comprimentos de arco percorridos pelas bordas das duas polias são sempre iguais ($\\ell_1 = \\ell_2$). Em determinado intervalo, a polia maior gira um ângulo de $40^\\circ$.",
+      "command": "Qual é o ângulo, em radianos, girado pela polia menor nesse mesmo intervalo?",
+      "options": {
+        "A": "$\\frac{2\\pi}{3}\\text{ rad}$",
+        "B": "$\\frac{\\pi}{3}\\text{ rad}$",
+        "C": "$\\frac{4\\pi}{3}\\text{ rad}$",
+        "D": "$\\frac{2\\pi}{9}\\text{ rad}$",
+        "E": "$\\pi\\text{ rad}$"
+      },
+      "answer": "A",
+      "resolution": "Como $\\theta_1 R_1 = \\theta_2 R_2$, temos $\\theta_2 = \\theta_1 \\cdot \\frac{30}{10} = 3\\theta_1 = 3 \\cdot 40^\\circ = 120^\\circ$. Em radianos: $120^\\circ = \\frac{120\\pi}{180} = \\frac{2\\pi}{3}\\text{ rad}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t06-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma curva semicircular de uma pista de atletismo tem raio interno de $36\\text{ m}$ na raia $1$ e raio de $40\\text{ m}$ na raia $5$. Dois corredores completam exatamente essa meia-volta ($\\pi\\text{ rad}$), cada um mantendo-se sobre sua raia. Adote $\\pi \\approx 3{,}14$.",
+      "command": "Quantos metros a mais percorre o corredor da raia $5$ em relação ao corredor da raia $1$ nessa curva?",
+      "options": {
+        "A": "$6{,}28\\text{ m}$",
+        "B": "$12{,}56\\text{ m}$",
+        "C": "$25{,}12\\text{ m}$",
+        "D": "$4{,}00\\text{ m}$",
+        "E": "$18{,}84\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "A diferença de percurso é $\\Delta \\ell = \\theta(R_5 - R_1) = \\pi(40 - 36) = 4\\pi \\approx 4 \\cdot 3{,}14 = 12{,}56\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t06-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um braço robótico articulado gira no plano cartesiano a partir do semieixo positivo $x$ no sentido anti-horário. Seu eixo de $2\\text{ m}$ estaciona exatamente no ângulo $\\theta = \\frac{5\\pi}{4}\\text{ rad}$.",
+      "command": "Quais são as coordenadas cartesianas $(x, y)$, em metros, da extremidade desse braço robótico?",
+      "options": {
+        "A": "$(\\sqrt{2},\\; \\sqrt{2})$",
+        "B": "$(-\\sqrt{2},\\; \\sqrt{2})$",
+        "C": "$(-\\sqrt{2},\\; -\\sqrt{2})$",
+        "D": "$(-1,\\; -1)$",
+        "E": "$(-\\frac{\\sqrt{2}}{2},\\; -\\frac{\\sqrt{2}}{2})$"
+      },
+      "answer": "C",
+      "resolution": "Como $\\frac{5\\pi}{4} = 225^\\circ$ (3Q, referência $45^\\circ$), temos $\\cos(225^\\circ) = -\\frac{\\sqrt{2}}{2}$ e $\\operatorname{sen}(225^\\circ) = -\\frac{\\sqrt{2}}{2}$. Multiplicando pelo raio $R = 2\\text{ m}$: $x = 2(-\\frac{\\sqrt{2}}{2}) = -\\sqrt{2}$ e $y = -\\sqrt{2}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t06-l01-c01",
+      "kind": "formula",
+      "front": "Qual é a equivalência base entre graus e radianos e a fórmula do comprimento de arco $\\ell$?",
+      "back": "$180^\\circ = \\pi\\text{ rad}$ e $\\ell = \\theta \\cdot R$ (com $\\theta$ **obrigatoriamente em radianos**)."
+    },
+    {
+      "id": "mat-n2-t06-l01-c02",
+      "kind": "definicao",
+      "front": "Quais são os valores em radianos dos ângulos notáveis $30^\\circ$, $45^\\circ$, $60^\\circ$ e $90^\\circ$?",
+      "back": "$30^\\circ = \\frac{\\pi}{6}$ · $45^\\circ = \\frac{\\pi}{4}$ · $60^\\circ = \\frac{\\pi}{3}$ · $90^\\circ = \\frac{\\pi}{2}$."
+    },
+    {
+      "id": "mat-n2-t06-l01-c03",
+      "kind": "relacao",
+      "front": "No ciclo trigonométrico unitário, qual eixo representa o cosseno e qual representa o seno? Quais os sinais nos $4$ quadrantes?",
+      "back": "$x = \\cos\\theta$ (positivo no 1Q e 4Q); $y = \\operatorname{sen}\\theta$ (positivo no 1Q e 2Q)."
+    },
+    {
+      "id": "mat-n2-t06-l01-c04",
+      "kind": "relacao",
+      "front": "Em duas polias acopladas por correia sem deslizamento ($\\ell_1 = \\ell_2$), qual relação liga seus raios e ângulos girados?",
+      "back": "$\\theta_1 R_1 = \\theta_2 R_2$ (a polia de menor raio gira um ângulo inversamente proporcionalmente maior)."
+    },
+    {
+      "id": "mat-n2-t06-l01-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: por que você nunca deve reduzir um arco ao 1º quadrante medindo a distância até $90^\\circ$ ou $270^\\circ$?",
+      "back": "Meça sempre a distância até o **eixo horizontal** ($180^\\circ$ ou $360^\\circ$) para preservar seno com seno e cosseno com cosseno!"
+    },
+    {
+      "id": "mat-n2-t06-l01-c06",
+      "kind": "formula",
+      "front": "Como obter as coordenadas cartesianas $(x, y)$ de um ponto a distância $R$ da origem no ângulo $\\theta$?",
+      "back": "$x = R\\cos\\theta$ e $y = R\\operatorname{sen}\\theta$."
+    }
+  ]
+}

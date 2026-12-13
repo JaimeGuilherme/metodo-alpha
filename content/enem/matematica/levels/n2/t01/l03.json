@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t01-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Taxas equivalentes, taxa nominal vs. efetiva e taxa real (inflação)",
+  "subtitle": "Equivalência exponencial entre prazos, conversão de taxa nominal e equação de Fisher para ganho real",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Converter taxas equivalentes no regime composto por potências e raízes: $(1 + i_{\\text{maior}}) = (1 + i_{\\text{menor}})^k$.",
+    "Distinguir taxa nominal (anunciada em prazo diferente da capitalização) de taxa efetiva realmente paga ou recebida.",
+    "Calcular a taxa real de rendimento ou reajuste salarial acima da inflação pela equação de Fisher: $(1 + r) = \\frac{1 + i}{1 + \\pi}$."
+  ],
+  "prerequisites": ["mat-n2-t01-l02"],
+  "theory": {
+    "hook": "Se um investimento rendeu $21\\%$ em um ano em que a inflação foi de $10\\%$, o ganho real de poder de compra foi de $11\\%$? **Não — foi de exatamente $10\\%$!** Tanto nas taxas equivalentes quanto no desconto da inflação, a regra dos juros compostos é sempre multiplicar ou dividir **fatores $(1 + i)$**, nunca somar ou subtrair taxas.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Taxas Compostas Equivalentes e Equação de Fisher (Taxa Real)",
+        "latex": "(1 + i_{\\text{maior}}) = (1 + i_{\\text{menor}})^k \\qquad \\text{e} \\qquad (1 + r) = \\frac{1 + i}{1 + \\pi}",
+        "variables": [
+          { "symbol": "i_{\\text{maior}}, i_{\\text{menor}}", "meaning": "Taxas equivalentes em períodos diferentes (ex.: anual e mensal, ou semestral e mensal)", "unitSI": "adimensional / período" },
+          { "symbol": "k", "meaning": "Quantas vezes o período menor cabe no período maior (ex.: 1 ano = 12 meses = 2 semestres)", "unitSI": "adimensional" },
+          { "symbol": "i, \\pi, r", "meaning": "Taxa nominal (ou aparente) i, taxa de inflação π e taxa real de poder de compra r", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Sempre que $i > 0$ e $k > 1$, a taxa equivalente acumulada no prazo maior é **estritamente maior** que $k \\cdot i_{\\text{menor}}$ (ex.: $10\\%$ ao mês equivale a $21\\%$ ao bimestre e $33{,}1\\%$ ao trimestre, nunca $20\\%$ ou $30\\%$).",
+        "conditions": "Na equação de Fisher, se $i < \\pi$ (rendimento menor que a inflação), obtém-se $1 + r < 1$, ou seja, $r < 0$ (**perda real** de poder de compra)."
+      },
+      {
+        "type": "concept",
+        "title": "Taxa Nominal versus Taxa Efetiva em Contratos",
+        "intuition": "Quando um contrato anuncia 'taxa nominal de $20\\%$ ao ano com capitalização semestral', os $20\\%$ são apenas um rótulo proporcional: divide-se $20\\%$ por $2$ semestres para achar a taxa do período de capitalização ($10\\%$ ao semestre) e depois capitaliza-se de forma composta para achar a taxa efetiva anual.",
+        "formalDefinition": "Dada uma **taxa nominal** $i_{\\text{nom}}$ para o prazo grande com $k$ capitalizações internas, a taxa efetiva por subperíodo é $i_{\\text{sub}} = \\frac{i_{\\text{nom}}}{k}$, e a **taxa efetiva anual** (a que realmente altera o dinheiro) vale $i_{\\text{ef}} = \\left(1 + \\frac{i_{\\text{nom}}}{k}\\right)^k - 1$. Para $20\\%$ a.a. capitalizado semestralmente: $(1 + 0{,}10)^2 - 1 = 21\\%$ a.a."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Comparar dois bancos ou investimentos que informam taxas compostas em prazos diferentes (ex.: 5% ao bimestre vs. 15% ao semestre).",
+        "rule": "Traga as duas taxas para o **mesmo prazo comum** usando $(1 + i)^k$: como $1$ semestre $= 3$ bimestres, calcule $(1{,}05)^3 - 1 = 15{,}7625\\%$ ao semestre e compare diretamente com $15{,}00\\%$ ao semestre."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t01-l03-ex01",
+      "title": "Taxa real acima da inflação (Equação de Fisher)",
+      "statement": "Um título público rendeu 26% ao longo de um período em que a inflação oficial (IPCA) acumulada foi de 5%. Qual foi a taxa real de rendimento obtida pelo investidor?",
+      "extractedData": [
+        "Taxa aparente (nominal) do título: $i = 26\\% \\implies 1 + i = 1{,}26$",
+        "Inflação do período: $\\pi = 5\\% \\implies 1 + \\pi = 1{,}05$"
+      ],
+      "strategy": "Dividir o fator de rendimento $(1 + i)$ pelo fator de inflação $(1 + \\pi)$ usando a equação de Fisher.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos $(1 + r) = \\frac{1 + i}{1 + \\pi}$:",
+          "expression": "$1 + r = \\frac{1{,}26}{1{,}05} = \\frac{126}{105} = \\frac{6}{5} = 1{,}20$"
+        },
+        {
+          "reasoning": "Subtraímos $1$ para ler a taxa real em porcentagem:",
+          "expression": "$r = 1{,}20 - 1 = 0{,}20 = 20\\%$"
+        }
+      ],
+      "sanityCheck": "Se um produto custava R\\$ 100,00 e subiu $5\\%$ para R\\$ 105,00, enquanto o capital subiu para R\\$ 126,00, agora compra-se $126 / 105 = 1{,}20$ produto ($+20\\%$ de ganho real, e não $26\\% - 5\\% = 21\\%$!).",
+      "conclusion": "A taxa real de rendimento foi exatamente de 20%."
+    },
+    {
+      "id": "mat-n2-t01-l03-ex02",
+      "title": "Conversão de taxa nominal com capitalização trimestral em taxa efetiva",
+      "statement": "Uma linha de crédito anuncia taxa nominal de 40% ao ano com capitalização trimestral. Qual é a taxa efetiva anual realmente cobrada nessa operação?",
+      "extractedData": [
+        "Taxa nominal: $40\\%$ a.a. · Capitalização trimestral ($k = 4$ trimestres por ano)"
+      ],
+      "strategy": "Dividir a taxa nominal por $4$ para obter a taxa trimestral efetiva e elevar o fator trimestral à 4ª potência.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a taxa efetiva por trimestre:",
+          "expression": "$i_{\\text{trim}} = \\frac{40\\%}{4} = 10\\%\\text{ ao trimestre} \\implies \\text{fator } 1{,}10$"
+        },
+        {
+          "reasoning": "Acumulamos os $4$ trimestres do ano de forma composta:",
+          "expression": "$1 + i_{\\text{ef}} = (1{,}10)^4 = 1{,}4641 \\implies i_{\\text{ef}} = 46{,}41\\%\\text{ ao ano}$"
+        }
+      ],
+      "sanityCheck": "Como há capitalização composta dentro do ano ($k = 4$), a taxa efetiva ($46{,}41\\%$) deve ser significativamente maior que a taxa nominal anunciada ($40\\%$).",
+      "conclusion": "A taxa efetiva anual é de 46,41% ao ano."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t01-l03-tr01",
+      "title": "Calcular taxa real subtraindo diretamente a inflação (r ≠ i − π)",
+      "mistake": "Com rendimento de $21\\%$ e inflação de $10\\%$, responder $21\\% - 10\\% = 11\\%$ em vez de $\\frac{1{,}21}{1{,}10} - 1 = 10\\%$.",
+      "fix": "A subtração $i - \\pi$ é apenas uma aproximação grosseira para taxas minúsculas; no ENEM, use sempre a razão exata dos fatores: $1 + r = \\frac{1 + i}{1 + \\pi}$."
+    },
+    {
+      "id": "mat-n2-t01-l03-tr02",
+      "title": "Multiplicar ou dividir taxas compostas proporcionalmente ao tempo",
+      "mistake": "Afirmar que $10\\%$ ao mês equivale a $30\\%$ ao trimestre em juros compostos (quando $(1{,}1)^3 - 1 = 33{,}1\\%$), ou que $44\\%$ ao bimestre equivale a $22\\%$ ao mês (quando $\\sqrt{1{,}44} - 1 = 20\\%$).",
+      "fix": "Proporção direta de taxas só vale em **juros simples**. Em juros compostos, use sempre **potência** para ampliar o prazo e **raiz** para reduzir o prazo."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t01-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "No regime de juros compostos, a taxa bimestral equivalente à taxa de $10\\%$ ao mês é igual a:",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$21\\%$",
+        "C": "$22\\%$",
+        "D": "$15\\%$",
+        "E": "$25\\%$"
+      },
+      "answer": "B",
+      "resolution": "Como $1$ bimestre equivale a $2$ meses: $1 + i_{\\text{bim}} = (1{,}10)^2 = 1{,}21 \\implies i_{\\text{bim}} = 21\\%$ ao bimestre (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t01-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Qual taxa mensal é equivalente, no regime de capitalização composta, a uma taxa bimestral de $44\\%$?",
+      "options": {
+        "A": "$22\\%$",
+        "B": "$18\\%$",
+        "C": "$21\\%$",
+        "D": "$24\\%$",
+        "E": "$20\\%$"
+      },
+      "answer": "E",
+      "resolution": "De $(1 + i_m)^2 = 1{,}44$, extraímos a raiz quadrada positiva: $1 + i_m = 1{,}20 \\implies i_m = 20\\%$ ao mês (alternativa E; o distrator A divide $44\\%$ por $2$)."
+    },
+    {
+      "id": "mat-n2-t01-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Um investimento financeiro acumulou rendimento aparente de $21\\%$ em um ano no qual a inflação oficial foi de $10\\%$. A taxa **real** de rendimento desse investimento foi de:",
+      "options": {
+        "A": "$11{,}0\\%$",
+        "B": "$10{,}0\\%$",
+        "C": "$10{,}5\\%$",
+        "D": "$12{,}1\\%$",
+        "E": "$9{,}1\\%$"
+      },
+      "answer": "B",
+      "resolution": "Pela equação de Fisher: $1 + r = \\frac{1 + i}{1 + \\pi} = \\frac{1{,}21}{1{,}10} = 1{,}10 \\implies r = 0{,}10 = 10{,}0\\%$ (alternativa B; o distrator A faz a subtração direta $21\\% - 10\\%$)."
+    },
+    {
+      "id": "mat-n2-t01-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "command": "Uma instituição financeira anuncia um contrato de empréstimo com taxa **nominal** de $20\\%$ ao ano com capitalização semestral. A taxa **efetiva** anual realmente cobrada nesse contrato é:",
+      "options": {
+        "A": "$20{,}0\\%$",
+        "B": "$22{,}0\\%$",
+        "C": "$21{,}0\\%$",
+        "D": "$44{,}0\\%$",
+        "E": "$19{,}5\\%$"
+      },
+      "answer": "C",
+      "resolution": "A taxa proporcional por semestre é $\\frac{20\\%}{2} = 10\\%$ ao semestre. Capitalizando os $2$ semestres do ano: $1 + i_{\\text{ef}} = (1{,}10)^2 = 1{,}21 \\implies i_{\\text{ef}} = 21{,}0\\%$ ao ano (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t01-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Durante uma negociação coletiva de categoria profissional, verificou-se que a inflação acumulada desde a última data-base foi de $20\\%$. O acordo final estabeleceu que os salários deverão receber um ganho **real** de poder de compra exatamente igual a $5\\%$ acima dessa inflação.",
+      "command": "Qual deve ser o percentual total de reajuste nominal aplicado sobre os salários para cumprir exatamente o acordo?",
+      "options": {
+        "A": "$25{,}0\\%$",
+        "B": "$15{,}0\\%$",
+        "C": "$24{,}0\\%$",
+        "D": "$26{,}0\\%$",
+        "E": "$27{,}5\\%$"
+      },
+      "answer": "D",
+      "resolution": "Pela equação de Fisher na forma multiplicativa: $1 + i = (1 + \\pi)(1 + r) = 1{,}20 \\times 1{,}05 = 1{,}26 \\implies i = 26{,}0\\%$ de reajuste nominal (alternativa D; o distrator A soma $20\\% + 5\\%$)."
+    },
+    {
+      "id": "mat-n2-t01-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Uma operadora de cartão de crédito cobra juros compostos de $10\\%$ ao mês no parcelamento automático de faturas. Para fins de transparência ao consumidor, o órgão regulador exige que conste no demonstrativo a taxa equivalente referente a um trimestre completo ($3$ meses).",
+      "command": "Qual taxa trimestral equivalente deve constar nesse demonstrativo?",
+      "options": {
+        "A": "$30{,}0\\%$",
+        "B": "$31{,}0\\%$",
+        "C": "$32{,}5\\%$",
+        "D": "$36{,}0\\%$",
+        "E": "$33{,}1\\%$"
+      },
+      "answer": "E",
+      "resolution": "Elevando o fator mensal ($1{,}10$) ao cubo ($3$ meses): $1 + i_{\\text{trim}} = (1{,}10)^3 = 1{,}331 \\implies i_{\\text{trim}} = 33{,}1\\%$ ao trimestre (alternativa E; o distrator A multiplica linearmente $3 \\times 10\\%$)."
+    },
+    {
+      "id": "mat-n2-t01-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em um cenário de forte alta de preços no qual a inflação anual acumulada atingiu $25\\%$, um poupador manteve seus recursos em uma caderneta que rendeu nominalmente $15\\%$ no mesmo ano.",
+      "command": "Em termos de poder de compra, a variação **real** acumulada por esse poupador ao final do ano foi uma:",
+      "options": {
+        "A": "perda real de $8{,}0\\%$.",
+        "B": "perda real de $10{,}0\\%$.",
+        "C": "perda real de $12{,}0\\%$.",
+        "D": "perda real de $6{,}5\\%$.",
+        "E": "alta real de $8{,}0\\%$."
+      },
+      "answer": "A",
+      "resolution": "Aplicando a equação de Fisher: $1 + r = \\frac{1{,}15}{1{,}25} = \\frac{23}{25} = 0{,}92$. Logo, $r = 0{,}92 - 1 = -0{,}08$, o que significa uma perda real de $8{,}0\\%$ do poder de compra (alternativa A; o distrator B faz $15\\% - 25\\%$)."
+    },
+    {
+      "id": "mat-n2-t01-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H22",
+      "context": "Uma microempresária precisa contratar um empréstimo de capital de giro por $6$ meses (um semestre) e recebeu duas propostas sob capitalização composta: o Banco X cobra $5\\%$ ao bimestre e o Banco Y cobra $15\\%$ ao semestre.",
+      "command": "Para pagar o **menor** valor total de juros ao final do semestre, a microempresária deve escolher o:",
+      "options": {
+        "A": "Banco X, pois $3 \\times 5\\%$ é menor que $15\\%$.",
+        "B": "Banco Y, pois sua taxa semestral ($15{,}00\\%$) é menor que a taxa efetiva semestral do Banco X ($15{,}7625\\%$).",
+        "C": "Banco X ou Banco Y indiferentemente, pois ambas as propostas geram exatamente $15\\%$ no semestre.",
+        "D": "Banco X, pois sua taxa efetiva semestral é de $14{,}25\\%$.",
+        "E": "Banco Y, pois sua taxa mensal equivalente é exatamente $2{,}0\\%$."
+      },
+      "answer": "B",
+      "resolution": "Como $1$ semestre contém $3$ bimestres, a taxa semestral efetiva do Banco X é $(1{,}05)^3 - 1 = 1{,}157625 - 1 = 15{,}7625\\%$, que supera os $15{,}00\\%$ do Banco Y. Logo, o Banco Y é mais barato (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t01-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um fundo de renda fixa divulgou para certo exercício uma taxa **nominal** de $40\\%$ ao ano com capitalização semestral. Sabe-se que, nesse mesmo ano, o índice oficial de inflação acumulada foi exatamente de $20\\%$.",
+      "command": "Considerando a taxa efetiva anual entregue pelo fundo e descontando a inflação do ano, a taxa **real** anual de ganho desse investidor foi de:",
+      "options": {
+        "A": "$16{,}7\\%$",
+        "B": "$24{,}0\\%$",
+        "C": "$20{,}0\\%$",
+        "D": "$22{,}0\\%$",
+        "E": "$18{,}5\\%$"
+      },
+      "answer": "C",
+      "resolution": "Primeiro convertemos a taxa nominal ($40\\%$ a.a. com capitalização semestral $\\to 20\\%$ ao semestre) em fator efetivo anual: $(1{,}20)^2 = 1{,}44$ ($44\\%$ a.a.). Depois descontamos a inflação de $20\\%$ via Fisher: $1 + r = \\frac{1{,}44}{1{,}20} = 1{,}20 \\implies r = 20{,}0\\%$ ao ano (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t01-l03-c01",
+      "kind": "formula",
+      "front": "Como relacionar duas **taxas compostas equivalentes** em prazos distintos (onde o prazo menor cabe $k$ vezes no maior)?",
+      "back": "$(1 + i_{\\text{maior}}) = (1 + i_{\\text{menor}})^k$ (potência para ir ao prazo maior; raiz $k$-ésima para ir ao prazo menor)."
+    },
+    {
+      "id": "mat-n2-t01-l03-c02",
+      "kind": "formula",
+      "front": "Qual é a **Equação de Fisher** que calcula a taxa real $r$ a partir da taxa aparente $i$ e da inflação $\\pi$?",
+      "back": "$(1 + r) = \\frac{1 + i}{1 + \\pi}$ (ou equivalentemente $1 + i = (1 + \\pi)(1 + r)$)."
+    },
+    {
+      "id": "mat-n2-t01-l03-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se um fundo rendeu $21\\%$ e a inflação foi de $10\\%$, por que o ganho real NÃO é $11\\%$?",
+      "back": "Porque o desconto da inflação divide os fatores: $1 + r = \\frac{1{,}21}{1{,}10} = 1{,}10 \\implies r = 10\\%$ (nunca faça apenas $i - \\pi$!)."
+    },
+    {
+      "id": "mat-n2-t01-l03-c04",
+      "kind": "definicao",
+      "front": "Como converter uma **taxa nominal** $i_{\\text{nom}}$ com $k$ capitalizações internas em **taxa efetiva** do período maior?",
+      "back": "Divida por $k$ para achar a taxa do subperíodo e capitalize: $i_{\\text{ef}} = \\left(1 + \\frac{i_{\\text{nom}}}{k}\\right)^k - 1$."
+    },
+    {
+      "id": "mat-n2-t01-l03-c05",
+      "kind": "relacao",
+      "front": "O que indica obter $1 + r < 1$ (ou seja, $r < 0$) na Equação de Fisher?",
+      "back": "Indica **perda real do poder de compra** (o rendimento nominal $i$ ficou abaixo da inflação $\\pi$)."
+    },
+    {
+      "id": "mat-n2-t01-l03-c06",
+      "kind": "pegadinha",
+      "front": "Em juros compostos, $5\\%$ ao bimestre equivale a $15\\%$ ao semestre?",
+      "back": "**Não!** Em $3$ bimestres (1 semestre), equivale a $(1{,}05)^3 - 1 = 15{,}7625\\%$ ao semestre (sempre maior que $3 \\times 5\\%$). "
+    }
+  ]
+}

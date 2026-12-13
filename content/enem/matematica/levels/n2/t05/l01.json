@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t05-l01",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Vistas, projeções ortogonais e planificações de sólidos",
+  "subtitle": "Vistas frontal, lateral e superior, sombras perpendiculares de trajetórias 3D e planificações válidas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Determinar com precisão as vistas frontal, lateral e superior (planta baixa) de sólidos compostos por blocos ou formas clássicas.",
+    "Projetar trajetórias tridimensionais (segmentos, arcos e percursos em cubos/cilindros) ortogonalmente sobre um plano de referência.",
+    "Validar ou descartar planificações de cubos, prismas, pirâmides, cilindros e cones identificando faces opostas e sobreposições."
+  ],
+  "prerequisites": ["mat-n2-t04-l04"],
+  "theory": {
+    "hook": "Quase todo ano o ENEM traz uma questão de **projeção ortogonal** ou **planificação** sem nenhuma conta longa — pura visão espacial! Imagine iluminar um objeto com raios paralelos caindo exatamente a $90^\\circ$ sobre o piso: a 'sombra' achatada no chão é a projeção ortogonal, e dominá-la garante pontos rápidos e valiosos na TRI.",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "As Três Vistas Ortogonais e o Princípio da Sombra Perpendicular",
+        "intuition": "Projetar ortogonalmente é **esmagar a dimensão perpendicular ao plano**: na vista superior (planta baixa), toda diferença de altura desaparece; um movimento estritamente vertical sobre uma parede vira apenas um **ponto** no chão!",
+        "formalDefinition": "A projeção ortogonal de um ponto $P$ sobre um plano $\\alpha$ é o pé da perpendicular baixada de $P$ até $\\alpha$. Logo: (1) segmentos **paralelos** a $\\alpha$ projetam-se em verdadeira grandeza; (2) segmentos **perpendiculares** a $\\alpha$ projetam-se em um único ponto; (3) segmentos **inclinados** projetam-se encurtados ($\\ell' = \\ell \\cos\\theta$), e hélices sobre cilindros verticais projetam-se no piso como arcos de circunferência.",
+        "figure": {
+          "src": "figures/n2-t05-projecao-ortogonal.svg",
+          "alt": "Sólido 3D em formato de L composto por três cubos ao lado de suas três projeções ortogonais: vista frontal em L, vista lateral esquerda em coluna 1 por 2 e vista superior em faixa 2 por 1."
+        }
+      },
+      {
+        "type": "mechanism",
+        "title": "Protocolo de 3 Passos para Planificações de Cubos e Sólidos",
+        "steps": [
+          "Escolha uma face central da planificação como **base fixa** no chão e dobre mentalmente as faces adjacentes a $90^\\circ$ para cima.",
+          "Identifique os **pares de faces opostas** pela regra do salto: em uma tira de $3$ quadrados alinhados, o 1º e o 3º são sempre opostos; em um 'Z' de $4$ quadrados, as duas pontas extremas são sempre opostas.",
+          "Descarte imediatamente qualquer planificação de cubo que contenha bloco $2 \\times 2$ de quadrados (gera sobreposição ao dobrar) ou que tenha duas faces ocupando a mesma posição."
+        ],
+        "summary": "Todo cubo possui exatamente $11$ planificações distintas com $6$ quadrados; se $3$ pares de faces opostas fecham sem sobreposição, a planificação é válida."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra um objeto ou drone percorrendo arestas/faces de um sólido 3D e pede a projeção ortogonal do trajeto no piso (plano da base).",
+        "rule": "**Zere a coordenada de altura ($z = 0$)** ponto a ponto: mantenha apenas $(x, y)$ de cada trecho! Trechos verticais (subir/descer) colapsam no mesmo ponto, enquanto rampas diagonais projetam-se como a sombra reta da sua base."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t05-l01-ex01",
+      "title": "Projeção ortogonal no piso de um percurso em um cubo",
+      "statement": "Uma formiga percorre o seguinte trajeto sobre as arestas de um cubo apoiado no chão (base quadrada ABCD e topo EFGH, com E acima de A, F acima de B, G acima de C e H acima de D): ela parte de A, sobe verticalmente até E, segue pela aresta superior até F, cruza a diagonal da face superior até H e desce verticalmente até D. Qual figura descreve a projeção ortogonal desse trajeto no plano da base ABCD?",
+      "extractedData": [
+        "Trajeto 3D: $A \\to E \\to F \\to H \\to D$",
+        "Projeções dos vértices superiores na base: $E' = A$, $F' = B$, $H' = D$"
+      ],
+      "strategy": "Substituir cada vértice superior pela sua projeção vertical na base e unir os pontos na ordem percorrida.",
+      "steps": [
+        {
+          "reasoning": "Projetamos cada trecho no plano da base $ABCD$:",
+          "expression": "$A \\to E \\implies \\text{ponto } A; \\quad E \\to F \\implies \\text{aresta } AB; \\quad F \\to H \\implies \\text{diagonal } BD; \\quad H \\to D \\implies \\text{ponto } D$"
+        },
+        {
+          "reasoning": "Unindo os segmentos não degenerados obtidos na base:",
+          "expression": "$\\text{Projeção final} = \\text{lado } AB \\text{ seguido pela diagonal } BD \\text{ (linha poligonal } A \\text{–} B \\text{–} D\\text{)}$"
+        }
+      ],
+      "sanityCheck": "Os dois trechos verticais ($AE$ e $HD$) viram apenas os extremos $A$ e $D$, sem gerar linhas extras fora de $ABCD$. Exato!",
+      "conclusion": "A projeção ortogonal no plano da base é a linha poligonal formada pelo lado AB e pela diagonal BD."
+    },
+    {
+      "id": "mat-n2-t05-l01-ex02",
+      "title": "Identificando faces opostas na planificação de um dado",
+      "statement": "Em um dado convencional, a soma dos pontos de duas faces opostas é sempre igual a 7. Uma planificação em formato de cruz tem uma linha horizontal com 4 quadrados (da esquerda para a direita: face 1, face 2, face 6 e face X) e dois quadrados acoplados acima e abaixo da face 2 (face 3 acima e face Y abaixo). Determine os valores de X e Y.",
+      "extractedData": [
+        "Linha horizontal: $[1, 2, 6, X]$ · Coluna vertical na face 2: $[3, 2, Y]$",
+        "Regra do dado: faces opostas somam $7$"
+      ],
+      "strategy": "Aplicar a regra do salto de uma casa em linhas/colunas retas para emparelhar faces opostas.",
+      "steps": [
+        {
+          "reasoning": "Na linha horizontal $[1, 2, 6, X]$, pulamos uma face: $1$ é oposta a $6$ ($1 + 6 = 7$) e $2$ é oposta a $X$:",
+          "expression": "$2 + X = 7 \\implies X = 5$"
+        },
+        {
+          "reasoning": "Na coluna vertical $[3, 2, Y]$, a face $3$ e a face $Y$ pulam a face $2$, logo são opostas:",
+          "expression": "$3 + Y = 7 \\implies Y = 4$"
+        }
+      ],
+      "sanityCheck": "Os seis números obtidos são $\\{1, 2, 3, 4, 5, 6\\}$ com pares opostos $(1,6)$, $(2,5)$ e $(3,4)$, todos somando $7$. Perfeito!",
+      "conclusion": "Os valores das faces desconhecidas são X = 5 e Y = 4."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t05-l01-tr01",
+      "title": "Desenhar perspectiva 3D no lugar de projeção ortogonal",
+      "mistake": "Ao projetar um cone reto ou uma escada em vista superior, desenhar linhas inclinadas de profundidade como se o observador estivesse olhando de lado.",
+      "fix": "Na vista superior de um cone reto vê-se apenas **um círculo com um ponto no centro** (o vértice projetado no centro da base), sem nenhuma aresta lateral inclinada!"
+    },
+    {
+      "id": "mat-n2-t05-l01-tr02",
+      "title": "Achar que qualquer arranjo de 6 quadrados monta um cubo",
+      "mistake": "Aceitar uma figura com $4$ quadrados formando um quadrado $2 \\times 2$ ou com as duas 'abas' laterais do mesmo lado da faixa central de $4$ quadrados.",
+      "fix": "Na faixa de $4$ quadrados (as $4$ paredes laterais), as duas tampas (fundo e topo) precisam ficar **uma de cada lado** da faixa — se ambas ficarem do mesmo lado, sobrepõem-se!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t05-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Qual é a projeção ortogonal no plano horizontal (vista superior) de um cilindro reto apoiado com sua base circular sobre o chão?",
+      "options": {
+        "A": "Um círculo de mesmo raio que a base do cilindro.",
+        "B": "Um retângulo de largura igual ao diâmetro e altura igual à do cilindro.",
+        "C": "Dois círculos tangentes.",
+        "D": "Um setor circular.",
+        "E": "Uma elipse achatada."
+      },
+      "answer": "A",
+      "resolution": "Olhando perpendicularmente de cima para baixo, a base superior coincide perfeitamente com a inferior e toda a superfície lateral vertical projeta-se na borda: vê-se apenas um círculo de mesmo raio (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Qual sólido geométrico tem sua superfície total planificada em exatamente **um círculo** e **um setor circular**?",
+      "options": {
+        "A": "Cilindro reto.",
+        "B": "Pirâmide hexagonal.",
+        "C": "Cone reto.",
+        "D": "Esfera.",
+        "E": "Prisma triangular."
+      },
+      "answer": "C",
+      "resolution": "Ao abrir um cone reto ao longo de uma geratriz, obtém-se o círculo da base e um setor circular referente à superfície lateral (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A vista frontal, a vista lateral e a vista superior de uma pirâmide quadrangular reta apoiada sobre o piso são, respectivamente:",
+      "options": {
+        "A": "Triângulo, triângulo e quadrado com suas duas diagonais marcadas.",
+        "B": "Quadrado, triângulo e quadrado vazio.",
+        "C": "Triângulo, quadrado e triângulo.",
+        "D": "Três triângulos congruentes.",
+        "E": "Triângulo, triângulo e círculo."
+      },
+      "answer": "A",
+      "resolution": "De frente e de lado vê-se um triângulo isósceles; de cima vê-se o quadrado da base com as quatro arestas laterais convergindo para o centro (as duas diagonais do quadrado, alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Um segmento de reta no espaço mede $10\\text{ cm}$ e é perpendicular ao plano horizontal do piso. Qual é o comprimento de sua projeção ortogonal sobre o piso?",
+      "options": {
+        "A": "$10\\text{ cm}$",
+        "B": "$0\\text{ cm}$ (um único ponto).",
+        "C": "$5\\text{ cm}$",
+        "D": "$5\\sqrt{2}\\text{ cm}$",
+        "E": "$10\\sqrt{2}\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Todo segmento perpendicular ao plano de projeção tem todos os seus pontos projetados no mesmo pé da perpendicular, resultando em um único ponto de comprimento $0\\text{ cm}$ (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t05-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um brinquedo educativo possui uma haste vertical fixa no centro de uma base circular no chão. Uma argola desce deslizando ao redor da haste seguindo uma trajetória em espiral (hélice cilíndrica) que dá exatamente uma volta completa mantendo distância constante $R$ do eixo central.",
+      "command": "A projeção ortogonal da trajetória dessa argola sobre o plano horizontal da base é:",
+      "options": {
+        "A": "Um segmento de reta de comprimento $2R$.",
+        "B": "Uma espiral que se fecha no centro.",
+        "C": "Uma circunferência de raio $R$.",
+        "D": "Uma curva senoidal.",
+        "E": "Um único ponto no centro da base."
+      },
+      "answer": "C",
+      "resolution": "Como a distância ao eixo vertical permanece constante igual a $R$ enquanto a altura cai, ao eliminar a coordenada vertical $z$ obtém-se exatamente uma circunferência de raio $R$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t05-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um empilhamento de cubos idênticos de aresta $1$ ocupa uma base retangular $2 \\times 2$ no chão: na coluna frontal esquerda há $2$ cubos empilhados; na coluna frontal direita há $1$ cubo; na coluna traseira esquerda há $3$ cubos; e na coluna traseira direita há $1$ cubo.",
+      "command": "Ao observar a **vista frontal** desse empilhamento (olhando de frente), quais são as alturas máximas visíveis nas colunas da esquerda e da direita, respectivamente?",
+      "options": {
+        "A": "$2$ e $1$.",
+        "B": "$3$ e $2$.",
+        "C": "$2$ e $3$.",
+        "D": "$3$ e $1$.",
+        "E": "$5$ e $2$."
+      },
+      "answer": "D",
+      "resolution": "Na vista frontal, cada coluna mostra a maior altura entre frente e fundo: na esquerda $\\max(2, 3) = 3$ cubos; na direita $\\max(1, 1) = 1$ cubo (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t05-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Uma fábrica produz caixas fechadas em formato de prisma pentagonal reto. Para cortar o papelão em uma única peça plana, a equipe desenha a planificação completa da embalagem.",
+      "command": "Qual conjunto exato de polígonos deve compor a planificação completa dessa caixa fechada?",
+      "options": {
+        "A": "$1$ pentágono e $5$ retângulos.",
+        "B": "$2$ pentágonos e $4$ retângulos.",
+        "C": "$2$ pentágonos e $5$ triângulos.",
+        "D": "$1$ pentágono e $5$ triângulos.",
+        "E": "$2$ pentágonos e $5$ retângulos."
+      },
+      "answer": "E",
+      "resolution": "Um prisma pentagonal reto fechado tem $2$ bases pentagonais congruentes e $5$ faces laterais retangulares (uma para cada lado do pentágono, alternativa E)."
+    },
+    {
+      "id": "mat-n2-t05-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um globo terrestre de raio $R$ está posicionado com seu eixo Norte-Sul na vertical. Um avião decola do Polo Norte ($N$) e voa ao longo de um único meridiano até atingir o Equador no ponto $P$; em seguida, percorre um quarto ($90^\\circ$) da linha do Equador até o ponto $Q$; por fim, retorna pelo meridiano de $Q$ até o Polo Norte ($N$).",
+      "command": "Qual figura representa a projeção ortogonal desse trajeto sobre o plano do Equador (visto de cima, pelo Polo Norte)?",
+      "options": {
+        "A": "Um setor circular de ângulo central $90^\\circ$ e raio $R$ (dois raios perpendiculares ligados por um arco de $90^\\circ$).",
+        "B": "Um triângulo retângulo isósceles de catetos $R$.",
+        "C": "Uma circunferência completa de raio $R$.",
+        "D": "Dois segmentos de reta colineares de comprimento $2R$.",
+        "E": "Um semicírculo de raio $R$."
+      },
+      "answer": "A",
+      "resolution": "Projetado no plano do Equador, o Polo Norte $N$ cai no centro $O$ do círculo; os meridianos $NP$ e $QN$ projetam-se nos raios $OP$ e $OQ$ perpendiculares entre si; o trecho no Equador projeta-se no próprio arco $PQ$ de $90^\\circ$. Forma-se um setor circular de $90^\\circ$ e raio $R$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t05-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um cubo tem suas seis faces pintadas com cores distintas. Em sua planificação em formato de 'T', há uma fileira horizontal no topo com $3$ quadrados (Azul, Verde e Amarelo, nessa ordem) e, acoplada abaixo do quadrado Verde, uma coluna vertical descendo com mais $3$ quadrados (Vermelho, Branco e Cinza, de cima para baixo).",
+      "command": "Ao montar esse cubo, quais são as cores das faces opostas às faces Azul e Verde, respectivamente?",
+      "options": {
+        "A": "Branco e Cinza.",
+        "B": "Amarelo e Branco.",
+        "C": "Amarelo e Cinza.",
+        "D": "Vermelho e Cinza.",
+        "E": "Cinza e Vermelho."
+      },
+      "answer": "B",
+      "resolution": "Na tira horizontal $[\\text{Azul}, \\text{Verde}, \\text{Amarelo}]$, pulando uma casa, **Azul é oposta a Amarelo**. Na coluna vertical $[\\text{Verde}, \\text{Vermelho}, \\text{Branco}, \\text{Cinza}]$, pulando uma casa a partir do Verde, **Verde é oposta a Branco** (e Vermelho a Cinza). Portanto: Amarelo e Branco (alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t05-l01-c01",
+      "kind": "definicao",
+      "front": "Em uma projeção ortogonal sobre um plano $\\alpha$, como se projeta um segmento perpendicular a $\\alpha$ e um segmento paralelo a $\\alpha$?",
+      "back": "Perpendicular $\\to$ **um único ponto** (comprimento $0$). Paralelo $\\to$ segmento de **mesmo comprimento real**."
+    },
+    {
+      "id": "mat-n2-t05-l01-c02",
+      "kind": "relacao",
+      "front": "Como se projeta ortogonalmente no chão (vista superior) uma trajetória em hélice cilíndrica vertical (ex.: escada caracol)?",
+      "back": "Como uma **circunferência** (ou arco de circunferência) de raio igual ao do cilindro, pois a altura $z$ é eliminada."
+    },
+    {
+      "id": "mat-n2-t05-l01-c03",
+      "kind": "definicao",
+      "front": "Quais figuras compõem a planificação completa de um cilindro reto e de um cone reto fechados?",
+      "back": "Cilindro: **$2$ círculos + $1$ retângulo**. Cone: **$1$ círculo + $1$ setor circular**."
+    },
+    {
+      "id": "mat-n2-t05-l01-c04",
+      "kind": "relacao",
+      "front": "Em uma planificação de cubo, qual é a regra rápida para achar faces opostas em uma tira reta de $3$ ou $4$ quadrados?",
+      "back": "Regra do salto de $1$ casa: o 1º quadrado é oposto ao 3º, e o 2º é oposto ao 4º."
+    },
+    {
+      "id": "mat-n2-t05-l01-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a vista superior (planta baixa) de uma pirâmide quadrangular reta apoiada no piso?",
+      "back": "Um **quadrado com suas duas diagonais** (as $4$ arestas laterais convergem para o vértice projetado no centro)."
+    },
+    {
+      "id": "mat-n2-t05-l01-c06",
+      "kind": "pegadinha",
+      "front": "Em um empilhamento de blocos em malha, como determinar a altura de cada coluna na vista frontal?",
+      "back": "Pegue o **máximo** (nunca a soma!) das alturas das pilhas alinhadas na profundidade daquela coluna."
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t04-l03",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Progressão Geométrica (PG): termo geral, classificação e aplicações",
+  "subtitle": "Razão multiplicativa q, termo geral aₙ = a₁ · q^(n−1), termo médio geométrico e reajustes sucessivos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Identificar uma Progressão Geométrica (PG) por sua razão multiplicativa constante $q = a_{n+1}/a_n$ e classificá-la (crescente, decrescente, alternada ou constante).",
+    "Aplicar o termo geral $a_n = a_1 \\cdot q^{n-1}$ e a forma relativa $a_n = a_k \\cdot q^{n-k}$ em problemas de crescimento, decaimento e árvores binárias.",
+    "Utilizar a propriedade do termo médio geométrico ($a_k^2 = a_{k-1} \\cdot a_{k+1}$) e a notação simétrica $(x/q,\\; x,\\; xq)$ para resolver sistemas em PG."
+  ],
+  "prerequisites": ["mat-n2-t04-l02"],
+  "theory": {
+    "hook": "Se uma colônia dobra de tamanho a cada hora ou se um equipamento perde $20\\%$ do valor a cada ano, não estamos mais somando uma parcela fixa — estamos **multiplicando por um fator constante $q$**. Essa é a **Progressão Geométrica (PG)**, a irmã discreta da função exponencial!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Termo Geral da PG e Forma Relativa",
+        "latex": "a_n = a_1 \\cdot q^{n-1} \\qquad \\text{e} \\qquad a_n = a_k \\cdot q^{n-k}",
+        "variables": [
+          { "symbol": "a_n", "meaning": "Termo que ocupa a n-ésima posição da PG", "unitSI": "adimensional" },
+          { "symbol": "a_1, a_k", "meaning": "Primeiro termo e um termo conhecido na posição k", "unitSI": "adimensional" },
+          { "symbol": "q", "meaning": "Razão multiplicativa constante (q = a_{n+1} / a_n, com a_n ≠ 0)", "unitSI": "adimensional" },
+          { "symbol": "n", "meaning": "Índice da posição (n ≥ 1); entre a₁ e aₙ há exatamente (n − 1) multiplicações por q", "unitSI": "adimensional" }
+        ],
+        "proportionality": "A razão entre dois termos de posições $n$ e $k$ vale diretamente $\\frac{a_n}{a_k} = q^{n-k}$, permitindo encontrar $q$ sem depender de $a_1$.",
+        "conditions": "Classificação para $a_1 > 0$: **crescente** se $q > 1$; **decrescente** se $0 < q < 1$; **constante** se $q = 1$; **alternada (oscilante)** se $q < 0$."
+      },
+      {
+        "type": "concept",
+        "title": "Termo Médio Geométrico e Notação Simétrica",
+        "intuition": "Enquanto na PA o termo do meio é a média aritmética dos vizinhos, na PG o quadrado do termo do meio é igual ao **produto** dos vizinhos! E quando a questão fornece o **produto** de $3$ termos em PG, escrever $(x/q,\\; x,\\; xq)$ cancela $q$ imediatamente.",
+        "formalDefinition": "Em toda PG: (1) $a_k^2 = a_{k-1} \\cdot a_{k+1}$ (para termos positivos, $a_k = \\sqrt{a_{k-1} \\cdot a_{k+1}}$); (2) o produto de termos equidistantes dos extremos é constante ($a_p \\cdot a_q = a_u \\cdot a_v$ sempre que $p + q = u + v$); (3) três termos em PG com produto $P$ escrevem-se $(x/q,\\; x,\\; xq) \\implies x^3 = P$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Diferenciar rapidamente se um problema contextualizado do ENEM modela uma PA ou uma PG.",
+        "rule": "Variação por **valor fixo** ('+$R\\$ 50$ por mês', '$-2\\text{ cm}$ por etapa') é **PA**; variação por **porcentagem constante ou fator** ('+$10\\%$ ao mês', 'cai à metade', 'triplica') é **PG** de razão $q = 1 \\pm i$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t04-l03-ex01",
+      "title": "Encontrando a razão e o termo geral via forma relativa",
+      "statement": "Em uma PG de termos positivos, o 3º termo vale 12 e o 6º termo vale 96. Determine a razão q e o 8º termo dessa PG.",
+      "extractedData": [
+        "$a_3 = 12$, $a_6 = 96$ e termos positivos ($q > 0$)"
+      ],
+      "strategy": "Dividir $a_6$ por $a_3$ usando $a_6 = a_3 \\cdot q^{6-3}$ para extrair $q$ e depois saltar de $a_6$ até $a_8$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos a forma relativa entre as posições $6$ e $3$:",
+          "expression": "$\\frac{a_6}{a_3} = q^{6-3} \\implies \\frac{96}{12} = q^3 \\implies q^3 = 8 \\implies q = 2$"
+        },
+        {
+          "reasoning": "Saltamos duas posições a partir de $a_6$:",
+          "expression": "$a_8 = a_6 \\cdot q^{8-6} = 96 \\cdot 2^2 = 96 \\cdot 4 = 384$"
+        }
+      ],
+      "sanityCheck": "Se $q = 2$, a PG é $(3, 6, 12, 24, 48, 96, 192, 384)$: $a_3 = 12$, $a_6 = 96$ e $a_8 = 384$. Exato!",
+      "conclusion": "A razão é q = 2 e o 8º termo vale 384."
+    },
+    {
+      "id": "mat-n2-t04-l03-ex02",
+      "title": "Árvore de compartilhamento digital em etapas",
+      "statement": "Em uma campanha de divulgação, 1 coordenador envia um aviso para 3 líderes (1ª etapa: 3 novos avisados). Na 2ª etapa, cada líder repassa o aviso para 3 novas pessoas, e o processo continua sem repetições: na n-ésima etapa, cada pessoa avisada na etapa anterior repassa para 3 novas pessoas. Quantas pessoas recebem o aviso exclusivamente na 6ª etapa?",
+      "extractedData": [
+        "1ª etapa: $a_1 = 3$; razão multiplicativa: $q = 3$; etapa pedida: $n = 6$"
+      ],
+      "strategy": "Identificar o termo geral $a_6 = a_1 \\cdot q^{6-1}$ sem confundir o expoente $(n - 1)$ com $n$.",
+      "steps": [
+        {
+          "reasoning": "Listamos as primeiras etapas para confirmar $a_1$ e $q$: $a_1 = 3$, $a_2 = 9$, $a_3 = 27$:",
+          "expression": "$a_n = 3 \\cdot 3^{n-1} = 3^n$"
+        },
+        {
+          "reasoning": "Calculamos o valor na 6ª etapa:",
+          "expression": "$a_6 = 3 \\cdot 3^5 = 3^6 = 729\\text{ pessoas}$"
+        }
+      ],
+      "sanityCheck": "Etapas: $3, 9, 27, 81, 243, 729$ (6ª etapa = $729$). Perfeito!",
+      "conclusion": "Na 6ª etapa, 729 novas pessoas recebem o aviso."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t04-l03-tr01",
+      "title": "Usar expoente n em vez de (n − 1) no termo geral da PG",
+      "mistake": "Em uma PG com $a_1 = 5$ e $q = 2$, calcular $a_4 = 5 \\cdot 2^4 = 80$ em vez de $5 \\cdot 2^3 = 40$ (erro que dobra a resposta!).",
+      "fix": "Conte os saltos: de $a_1$ até $a_4$ há apenas $3$ multiplicações ($5 \\to 10 \\to 20 \\to 40$). Sempre confira se $n = 1$ devolve $a_1 \\cdot q^0 = a_1$!"
+    },
+    {
+      "id": "mat-n2-t04-l03-tr02",
+      "title": "Esquecer a solução negativa quando q² = k em PG de sinais livres",
+      "mistake": "Ao resolver $a_5 / a_3 = q^2 = 9$, assumir automaticamente $q = 3$ sem verificar se o enunciado permite PG alternada ($q = -3$).",
+      "fix": "Se o expoente $(n - k)$ for par, há duas raízes reais ($\\pm\\sqrt{k}$); leia o enunciado para ver se há restrição ('termos positivos' ou 'crescente' $\\implies q > 0$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t04-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Em uma PG com primeiro termo $a_1 = 5$ e razão $q = 2$, o valor do 7º termo ($a_7$) é:",
+      "options": {
+        "A": "$160$",
+        "B": "$320$",
+        "C": "$640$",
+        "D": "$128$",
+        "E": "$240$"
+      },
+      "answer": "B",
+      "resolution": "Aplicando $a_7 = a_1 \\cdot q^6 = 5 \\cdot 2^6 = 5 \\cdot 64 = 320$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t04-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Em uma PG decrescente, o 1º termo é $a_1 = 243$ e a razão é $q = \\frac{1}{3}$. O 6º termo dessa PG vale:",
+      "options": {
+        "A": "$9$",
+        "B": "$3$",
+        "C": "$\\frac{1}{3}$",
+        "D": "$\\frac{1}{9}$",
+        "E": "$1$"
+      },
+      "answer": "E",
+      "resolution": "Como $243 = 3^5$, temos $a_6 = 243 \\cdot \\left(\\frac{1}{3}\\right)^5 = 3^5 \\cdot 3^{-5} = 1$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t04-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Os números positivos $(x - 2,\\; x + 2,\\; x + 10)$ formam, nessa ordem, uma Progressão Geométrica. O valor de $x$ é:",
+      "options": {
+        "A": "$4$",
+        "B": "$6$",
+        "C": "$8$",
+        "D": "$5$",
+        "E": "$10$"
+      },
+      "answer": "B",
+      "resolution": "Pelo termo médio geométrico: $(x + 2)^2 = (x - 2)(x + 10) \\implies x^2 + 4x + 4 = x^2 + 8x - 20 \\implies 4x = 24 \\implies x = 6$ (a PG é $4, 8, 16$, alternativa B)."
+    },
+    {
+      "id": "mat-n2-t04-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Em uma PG alternada, tem-se $a_2 = -6$ e $a_5 = 48$. O valor do primeiro termo $a_1$ é:",
+      "options": {
+        "A": "$-3$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$6$",
+        "E": "$-2$"
+      },
+      "answer": "C",
+      "resolution": "De $\\frac{a_5}{a_2} = q^3 \\implies \\frac{48}{-6} = -8 \\implies q = -2$. Logo $a_2 = a_1 \\cdot q \\implies -6 = a_1(-2) \\implies a_1 = 3$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t04-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "context": "Um laboratório realiza divisões sucessivas de uma folha de material filtrante: na 1ª etapa, a folha inteira tem área de $512\\text{ cm}^2$; a cada etapa seguinte, corta-se exatamente a metade da área da etapa anterior.",
+      "command": "Qual será a área da amostra obtida na 8ª etapa?",
+      "options": {
+        "A": "$16\\text{ cm}^2$",
+        "B": "$8\\text{ cm}^2$",
+        "C": "$2\\text{ cm}^2$",
+        "D": "$4\\text{ cm}^2$",
+        "E": "$1\\text{ cm}^2$"
+      },
+      "answer": "D",
+      "resolution": "É uma PG com $a_1 = 512 = 2^9$ e $q = 1/2$. Assim, $a_8 = 2^9 \\cdot (2^{-1})^7 = 2^2 = 4\\text{ cm}^2$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t04-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um equipamento industrial sofre depreciação anual de $10\\%$ sobre seu valor no início de cada exercício contábil. No primeiro balanço anual, seu valor registrado é de R\\$ $20\\,000{,}00$.",
+      "command": "Qual será o valor registrado desse equipamento no quarto balanço anual?",
+      "options": {
+        "A": "R\\$ $13\\,122{,}00$",
+        "B": "R\\$ $14\\,000{,}00$",
+        "C": "R\\$ $16\\,200{,}00$",
+        "D": "R\\$ $15\\,000{,}00$",
+        "E": "R\\$ $14\\,580{,}00$"
+      },
+      "answer": "E",
+      "resolution": "Com $a_1 = 20\\,000$ e $q = 0{,}9$, temos $a_4 = 20\\,000 \\cdot (0{,}9)^3 = 20\\,000 \\cdot 0{,}729 =$ R\\$ $14\\,580{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t04-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um sinal de áudio passa por uma cadeia de amplificadores idênticos ligados em cascata. A potência medida na saída do 2º estágio é $18\\text{ mW}$ e, na saída do 5º estágio, é $486\\text{ mW}$, crescendo em Progressão Geométrica.",
+      "command": "Qual era a potência do sinal na saída do 1º estágio?",
+      "options": {
+        "A": "$6\\text{ mW}$",
+        "B": "$9\\text{ mW}$",
+        "C": "$3\\text{ mW}$",
+        "D": "$2\\text{ mW}$",
+        "E": "$12\\text{ mW}$"
+      },
+      "answer": "A",
+      "resolution": "Da forma relativa, $q^3 = \\frac{a_5}{a_2} = \\frac{486}{18} = 27 \\implies q = 3$. Logo $a_1 = \\frac{a_2}{q} = \\frac{18}{3} = 6\\text{ mW}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t04-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "As medidas das três dimensões (comprimento, largura e altura) de uma caixa em formato de paralelepípedo reto formam, em ordem crescente, uma Progressão Geométrica. Sabe-se que o volume da caixa é $216\\text{ cm}^3$ e que a maior dimensão mede $12\\text{ cm}$.",
+      "command": "Qual é a medida da menor dimensão dessa caixa?",
+      "options": {
+        "A": "$2\\text{ cm}$",
+        "B": "$3\\text{ cm}$",
+        "C": "$4\\text{ cm}$",
+        "D": "$6\\text{ cm}$",
+        "E": "$1{,}5\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Usando a notação simétrica $(x/q,\\; x,\\; xq)$, o produto (volume) é $x^3 = 216 \\implies x = 6\\text{ cm}$. Como a maior dimensão é $xq = 12$, temos $q = 2$. Logo a menor dimensão é $x/q = 6/2 = 3\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t04-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um projeto gráfico de quadrados encaixados, o 1º quadrado tem lado $L_1 = 16\\text{ cm}$. Cada quadrado seguinte é construído unindo os pontos médios dos lados do quadrado anterior, de modo que a área de cada novo quadrado é sempre a metade da área do quadrado anterior.",
+      "command": "Qual é o comprimento do lado do 5º quadrado dessa sequência?",
+      "options": {
+        "A": "$2\\text{ cm}$",
+        "B": "$2\\sqrt{2}\\text{ cm}$",
+        "C": "$4\\text{ cm}$",
+        "D": "$4\\sqrt{2}\\text{ cm}$",
+        "E": "$8\\text{ cm}$"
+      },
+      "answer": "C",
+      "resolution": "A área do 1º quadrado é $A_1 = 16^2 = 256\\text{ cm}^2$, formando uma PG de razão $q = 1/2$. Assim, $A_5 = 256 \\cdot (1/2)^4 = 256 / 16 = 16\\text{ cm}^2$. Portanto, o lado do 5º quadrado vale $L_5 = \\sqrt{16} = 4\\text{ cm}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t04-l03-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do termo geral de uma Progressão Geométrica (PG) a partir de $a_1$ e a partir de $a_k$?",
+      "back": "$a_n = a_1 \\cdot q^{n-1}$ e $a_n = a_k \\cdot q^{n-k}$."
+    },
+    {
+      "id": "mat-n2-t04-l03-c02",
+      "kind": "relacao",
+      "front": "Como se classificam as PGs de termos positivos ($a_1 > 0$) conforme o valor da razão $q$?",
+      "back": "$q > 1$: crescente · $0 < q < 1$: decrescente · $q = 1$: constante · $q < 0$: alternada (oscilante)."
+    },
+    {
+      "id": "mat-n2-t04-l03-c03",
+      "kind": "formula",
+      "front": "Qual é a propriedade do termo médio em uma PG de três termos consecutivos $(a_{k-1}, a_k, a_{k+1})$?",
+      "back": "$a_k^2 = a_{k-1} \\cdot a_{k+1}$ (o quadrado do termo central é igual ao produto dos seus vizinhos)."
+    },
+    {
+      "id": "mat-n2-t04-l03-c04",
+      "kind": "relacao",
+      "front": "Qual notação simétrica simplifica imediatamente um problema que fornece o **produto** de $3$ termos em PG?",
+      "back": "$(x/q,\\; x,\\; xq)$, pois o produto cancela $q$ e entrega direto $x^3 = P$."
+    },
+    {
+      "id": "mat-n2-t04-l03-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em uma PG com $a_1 = 5$ e $q = 2$, qual é o erro clássico ao calcular $a_4$?",
+      "back": "Usar expoente $4$ ($5 \\cdot 2^4 = 80$) em vez de $(4 - 1) = 3$ ($5 \\cdot 2^3 = 40$)."
+    },
+    {
+      "id": "mat-n2-t04-l03-c06",
+      "kind": "definicao",
+      "front": "Como diferenciar rapidamente PA de PG em problemas contextualizados do ENEM?",
+      "back": "Acréscimo ou desconto por **valor fixo** é **PA**; acréscimo ou desconto por **percentual fixo** ($\\times (1 \\pm i)$) é **PG**."
+    }
+  ]
+}

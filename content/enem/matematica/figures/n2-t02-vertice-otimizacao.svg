@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" fill="none" role="img" aria-label="Parábola com concavidade para baixo (a negativo) destacando o ponto de máximo no vértice (xᵥ, yᵥ), onde xᵥ é o ponto médio das raízes e yᵥ é o valor máximo">
+  <!-- Eixos -->
+  <line x1="42" y1="152" x2="306" y2="152" stroke="currentColor" stroke-width="1.6" />
+  <line x1="68" y1="172" x2="68" y2="18" stroke="currentColor" stroke-width="1.6" />
+  <polygon points="306,152 298,148 298,156" fill="currentColor" />
+  <polygon points="68,18 64,26 72,26" fill="currentColor" />
+  <text x="312" y="156" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">x</text>
+  <text x="50" y="24" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">y</text>
+
+  <!-- Parábola a < 0: raízes (96, 152) e (264, 152), vértice (180, 46) -->
+  <path d="M 82 172 Q 180 -60 278 172" stroke="var(--fig-accent, currentColor)" stroke-width="2.7" stroke-linecap="round" />
+
+  <!-- Projeções do vértice (180, 56) -->
+  <line x1="180" y1="56" x2="180" y2="152" stroke="var(--fig-accent, currentColor)" stroke-opacity="0.65" stroke-dasharray="4 3" stroke-width="1.5" />
+  <line x1="68" y1="56" x2="180" y2="56" stroke="var(--fig-accent, currentColor)" stroke-opacity="0.65" stroke-dasharray="4 3" stroke-width="1.5" />
+
+  <circle cx="180" cy="56" r="4.5" fill="var(--fig-accent, currentColor)" />
+  <circle cx="96" cy="152" r="3.5" fill="currentColor" />
+  <circle cx="264" cy="152" r="3.5" fill="currentColor" />
+
+  <text x="180" y="42" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="system-ui, sans-serif" font-size="11" font-weight="700">MÁXIMO V(xᵥ, yᵥ)</text>
+  <text x="180" y="168" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">xᵥ</text>
+  <text x="58" y="60" text-anchor="end" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">yᵥ</text>
+  <text x="96" y="168" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="11">x₁</text>
+  <text x="264" y="168" text-anchor="middle" fill="currentColor" font-family="ui-monospace, monospace" font-size="11">x₂</text>
+
+  <!-- Quadro de decisão x_v vs y_v -->
+  <rect x="328" y="22" width="180" height="148" rx="8" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4" />
+  <text x="418" y="44" text-anchor="middle" fill="currentColor" font-family="system-ui, sans-serif" font-size="11" font-weight="700">OTIMIZAÇÃO NO ENEM</text>
+  <text x="340" y="70" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">xᵥ = −b/(2a) = (x₁+x₂)/2</text>
+  <text x="340" y="86" fill="currentColor" fill-opacity="0.82" font-family="system-ui, sans-serif" font-size="10">ONDE ocorre o ótimo (preço/tempo)</text>
+  <text x="340" y="114" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="12" font-weight="700">yᵥ = −Δ/(4a) = f(xᵥ)</text>
+  <text x="340" y="130" fill="currentColor" fill-opacity="0.82" font-family="system-ui, sans-serif" font-size="10">QUAL é o valor ótimo (receita/altura)</text>
+  <text x="340" y="156" fill="currentColor" font-family="ui-monospace, monospace" font-size="10">a &lt; 0 ⇒ Im = (−∞, yᵥ]</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Paralelepipedo reto de dimensoes a, b e c mostrando a diagonal da base df e a diagonal espacial d formando triangulo retangulo com a altura c">
+  <title>Diagonal da base e diagonal espacial do paralelepípedo</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 13px; font-weight: 700; }
+    .sub { font-size: 11px; opacity: 0.84; }
+    .acc { stroke: var(--fig-accent, currentColor); fill: var(--fig-accent, currentColor); }
+    .edge { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+    .back { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: 0.55; }
+  </style>
+
+  <!-- Paralelepipedo: frente (40,80)-(170,80)-(170,170)-(40,170), fundo +42,-34 -->
+  <!-- Arestas ocultas -->
+  <line x1="82" y1="46" x2="82" y2="136" class="back"/>
+  <line x1="40" y1="170" x2="82" y2="136" class="back"/>
+  <line x1="82" y1="136" x2="212" y2="136" class="back"/>
+
+  <!-- Triangulo retangulo interno (base df + altura c + diagonal d) -->
+  <polygon points="40,170 212,136 212,46" fill="var(--fig-accent, currentColor)" fill-opacity="0.14"/>
+  <!-- Diagonal da base df -->
+  <line x1="40" y1="170" x2="212" y2="136" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <!-- Diagonal espacial d -->
+  <line x1="40" y1="170" x2="212" y2="46" stroke="var(--fig-accent, currentColor)" stroke-width="2.4"/>
+
+  <!-- Arestas visiveis -->
+  <rect x="40" y="80" width="130" height="90" class="edge"/>
+  <polyline points="40,80 82,46 212,46 212,136 170,170" class="edge"/>
+  <line x1="170" y1="80" x2="212" y2="46" class="edge"/>
+
+  <!-- Angulo reto em (212,136) -->
+  <polyline points="200,138 200,126 212,124" fill="none" stroke="var(--fig-accent, currentColor)" stroke-width="1.4"/>
+
+  <!-- Cotas -->
+  <text x="105" y="188" text-anchor="middle" class="lbl">a</text>
+  <text x="198" y="164" class="lbl">b</text>
+  <text x="220" y="96" class="lbl">c</text>
+  <text x="135" y="160" class="sub">d_base</text>
+  <text x="112" y="106" class="lbl" fill="var(--fig-accent, currentColor)">d</text>
+
+  <!-- Painel de formulas -->
+  <text x="252" y="52" class="lbl" fill="var(--fig-accent, currentColor)">Pitágoras em 2 passos</text>
+  <text x="252" y="78" class="sub">1. Base: d_base² = a² + b²</text>
+  <text x="252" y="100" class="sub">2. Espaço: d² = d_base² + c²</text>
+  <line x1="252" y1="112" x2="442" y2="112" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="252" y="136" class="lbl">d = √(a² + b² + c²)</text>
+  <text x="252" y="162" class="sub">Caso especial — Cubo (a=b=c):</text>
+  <text x="252" y="182" class="lbl" fill="var(--fig-accent, currentColor)">d_face = a√2   ·   d_cubo = a√3</text>
+</svg>

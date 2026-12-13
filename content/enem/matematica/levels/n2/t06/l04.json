@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t06-l04",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Lei dos Cossenos e regra de decisão em triângulos quaisquer",
+  "subtitle": "Teorema de Pitágoras generalizado (a² = b² + c² − 2bc·cos A), distância sobre obstáculos e decisão Senos vs. Cossenos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a Lei dos Cossenos ($a^2 = b^2 + c^2 - 2bc\\cos\\hat{A}$) tanto para encontrar o 3º lado (caso LAL) quanto para determinar o cosseno de um ângulo (caso LLL).",
+    "Controlar com precisão o jogo de sinais quando $\\hat{A}$ é obtuso ($\\cos\\hat{A} < 0 \\implies -2bc\\cos\\hat{A}$ torna-se positivo) e na soma vetorial em Física.",
+    "Decidir em menos de $5$ segundos entre Pitágoras, Lei dos Senos e Lei dos Cossenos em qualquer triângulo da prova."
+  ],
+  "prerequisites": ["mat-n2-t06-l03"],
+  "theory": {
+    "hook": "A **Lei dos Cossenos** nada mais é do que o Teorema de Pitágoras turbinado para qualquer ângulo: quando $\\hat{A} = 90^\\circ$, $\\cos 90^\\circ = 0$ e o termo extra desaparece ($a^2 = b^2 + c^2$). Quando o ângulo não é reto, o termo $-2bc\\cos\\hat{A}$ ajusta exatamente o comprimento do lado oposto!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Lei dos Cossenos (Pitágoras Generalizado) e Isolamento do Cosseno",
+        "latex": "a^2 = b^2 + c^2 - 2bc\\cos\\hat{A} \\qquad \\iff \\qquad \\cos\\hat{A} = \\frac{b^2 + c^2 - a^2}{2bc}",
+        "variables": [
+          { "symbol": "a", "meaning": "Lado oposto ao ângulo Â (fica SEMPRE isolado no primeiro membro!)", "unitSI": "m" },
+          { "symbol": "b, c", "meaning": "Os dois lados adjacentes que formam o ângulo Â", "unitSI": "m" },
+          { "symbol": "\\hat{A}", "meaning": "Ângulo interno compreendido entre os lados b e c", "unitSI": "graus (°)" }
+        ],
+        "proportionality": "Em um triângulo de lados $a, b, c$ (sendo $a$ o maior lado): se $a^2 < b^2 + c^2$, é **acutângulo**; se $a^2 = b^2 + c^2$, é **retângulo**; se $a^2 > b^2 + c^2$, é **obtusângulo**!",
+        "conditions": "Na **soma de vetores** $\\vec{R} = \\vec{A} + \\vec{B}$ pela regra do paralelogramo em Física, o ângulo $\\theta$ entre os vetores é suplementar ao ângulo interno do triângulo, por isso o sinal vira **mais**: $R^2 = A^2 + B^2 + 2AB\\cos\\theta$!"
+      },
+      {
+        "type": "concept",
+        "title": "Regra de Decisão Definitiva em Triângulos Quaisquer",
+        "intuition": "Não adivinhe qual lei usar: conte quantos **lados** e quantos **ângulos** o enunciado deu. Muitos lados (**LAL** ou **LLL**) $\\to$ **Lei dos Cossenos**; muitos ângulos (**ALA**, **LAAo**) ou **raio circunscrito $R$** $\\to$ **Lei dos Senos**!",
+        "formalDefinition": "Protocolo de decisão: (1) Tem ângulo de $90^\\circ$? Use **Pitágoras / SOHCAHTOA**; (2) Caso **LAL** (2 lados + ângulo entre eles) ou **LLL** (3 lados, quer achar ângulo)? Use **Lei dos Cossenos**; (3) Caso **ALA / LAAo** (2 ângulos + 1 lado) ou **raio $R$**? Use **Lei dos Senos**.",
+        "figure": {
+          "src": "figures/n2-t06-lei-cossenos.svg",
+          "alt": "Triângulo obtusângulo com lados b e c formando o ângulo obtuso Â oposto ao lado a, apresentando a Lei dos Cossenos a² = b² + c² − 2bc·cos Â e o quadro de decisão rápida LAL/LLL vs ALA/LAAo."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Aplicar a Lei dos Cossenos com ângulo obtuso (120°, 135° ou 150°).",
+        "rule": "Escreva explicitamente os parênteses no cosseno negativo: $-2bc\\left(-\\frac{1}{2}\\right) = +bc$! Nunca faça o jogo de sinais de cabeça — um sinal trocado produz exatamente o distrator campeão do INEP."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t06-l04-ex01",
+      "title": "Distância entre dois pontos separados por um lago (caso LAL obtuso)",
+      "statement": "Para medir a distância entre duas margens A e B de um lago sem atravessá-lo, um agrimensor fixa um ponto C em terra firme tal que CA = 30 m, CB = 50 m e o ângulo AĈB = 120°. Determine a distância exata AB.",
+      "extractedData": [
+        "$b = 30\\text{ m}$, $c = 50\\text{ m}$ e ângulo compreendido $\\hat{C} = 120^\\circ$"
+      ],
+      "strategy": "Aplicar a Lei dos Cossenos no caso LAL cuidando do sinal duplo com $\\cos(120^\\circ) = -\\frac{1}{2}$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos os dados na Lei dos Cossenos:",
+          "expression": "$AB^2 = 30^2 + 50^2 - 2 \\cdot 30 \\cdot 50 \\cdot \\cos(120^\\circ)$"
+        },
+        {
+          "reasoning": "Como $\\cos(120^\\circ) = -\\frac{1}{2}$, o produto vira positivo ($+1\\,500$):",
+          "expression": "$AB^2 = 900 + 2\\,500 - 3\\,000\\left(-\\frac{1}{2}\\right) = 3\\,400 + 1\\,500 = 4\\,900 \\implies AB = 70\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "O triângulo $(3, 5, 7)$ com ângulo $120^\\circ$ é um clássico notável ($3^2 + 5^2 + 3\\cdot 5 = 49 = 7^2$)! Multiplicado por $10$, dá exatamente $70\\text{ m}$.",
+      "conclusion": "A distância entre as duas margens A e B é exatamente 70 m."
+    },
+    {
+      "id": "mat-n2-t06-l04-ex02",
+      "title": "Descobrindo um ângulo conhecendo os 3 lados (caso LLL)",
+      "statement": "Um triângulo tem lados medindo 5 cm, 7 cm e 8 cm. Determine a medida do ângulo interno oposto ao lado de 7 cm.",
+      "extractedData": [
+        "Lado oposto ao ângulo pedido: $a = 7\\text{ cm}$ · Lados adjacentes: $b = 5\\text{ cm}$, $c = 8\\text{ cm}$"
+      ],
+      "strategy": "Isolar o lado oposto ($7$) no primeiro membro da Lei dos Cossenos e resolver para $\\cos\\hat{A}$.",
+      "steps": [
+        {
+          "reasoning": "Montamos $7^2 = 5^2 + 8^2 - 2 \\cdot 5 \\cdot 8 \\cdot \\cos\\hat{A}$:",
+          "expression": "$49 = 25 + 64 - 80\\cos\\hat{A} \\implies 49 = 89 - 80\\cos\\hat{A}$"
+        },
+        {
+          "reasoning": "Isolamos $\\cos\\hat{A}$ e identificamos o ângulo notável:",
+          "expression": "$80\\cos\\hat{A} = 40 \\implies \\cos\\hat{A} = \\frac{1}{2} \\implies \\hat{A} = 60^\\circ$"
+        }
+      ],
+      "sanityCheck": "O triângulo $(5, 7, 8)$ com ângulo $60^\\circ$ oposto ao $7$ também é clássico: $5^2 + 8^2 - 5\\cdot 8 = 25 + 64 - 40 = 49 = 7^2$. Exato!",
+      "conclusion": "O ângulo interno oposto ao lado de 7 cm mede 60°."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t06-l04-tr01",
+      "title": "Errar o sinal duplo −2bc·(−cos θ) quando o ângulo é obtuso",
+      "mistake": "No triângulo de lados $3$ e $5$ com ângulo $120^\\circ$, calcular $a^2 = 9 + 25 - 15 = 19$ em vez de $9 + 25 + 15 = 49$ ($a = 7$).",
+      "fix": "Em ângulos **obtusos**, o lado oposto é **maior** que a hipotenusa de Pitágoras ($a^2 > b^2 + c^2$), portanto o termo $-2bc\\cos\\hat{A}$ precisa **somar**, nunca subtrair!"
+    },
+    {
+      "id": "mat-n2-t06-l04-tr02",
+      "title": "Isolar o lado errado no primeiro membro da Lei dos Cossenos",
+      "mistake": "Querer achar o ângulo $\\hat{A}$ e colocar o lado $b$ ou $c$ sozinho antes do sinal de igual.",
+      "fix": "A regra é rígida: **o lado isolado à esquerda é sempre o lado OPOSTO ao ângulo que aparece dentro do cosseno à direita**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t06-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Em um triângulo, dois lados medem $6\\text{ cm}$ e $10\\text{ cm}$ e formam entre si um ângulo de $60^\\circ$. O quadrado do terceiro lado ($x^2$) vale:",
+      "options": {
+        "A": "$136$",
+        "B": "$196$",
+        "C": "$76$",
+        "D": "$64$",
+        "E": "$100$"
+      },
+      "answer": "C",
+      "resolution": "Pela Lei dos Cossenos: $x^2 = 6^2 + 10^2 - 2 \\cdot 6 \\cdot 10 \\cdot \\frac{1}{2} = 36 + 100 - 60 = 76$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t06-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um triângulo possui lados de medidas $4\\text{ cm}$, $6\\text{ cm}$ e $8\\text{ cm}$. Qual é o valor de $\\cos\\alpha$, sendo $\\alpha$ o maior ângulo interno desse triângulo?",
+      "options": {
+        "A": "$-\\frac{1}{4}$",
+        "B": "$\\frac{1}{4}$",
+        "C": "$-\\frac{1}{2}$",
+        "D": "$-\\frac{3}{4}$",
+        "E": "$0$"
+      },
+      "answer": "A",
+      "resolution": "O maior ângulo opõe-se ao maior lado ($8$). Logo $8^2 = 4^2 + 6^2 - 2 \\cdot 4 \\cdot 6 \\cdot \\cos\\alpha \\implies 64 = 52 - 48\\cos\\alpha \\implies 48\\cos\\alpha = -12 \\implies \\cos\\alpha = -\\frac{1}{4}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t06-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Em um triângulo, dois lados medem $5\\text{ m}$ e $8\\text{ m}$ e o ângulo formado entre eles mede $60^\\circ$. O comprimento exato do terceiro lado é:",
+      "options": {
+        "A": "$6\\text{ m}$",
+        "B": "$9\\text{ m}$",
+        "C": "$\\sqrt{129}\\text{ m}$",
+        "D": "$7\\text{ m}$",
+        "E": "$10\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "$x^2 = 5^2 + 8^2 - 2 \\cdot 5 \\cdot 8 \\cdot \\frac{1}{2} = 25 + 64 - 40 = 49 \\implies x = 7\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t06-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um triângulo tem lados medindo $7\\text{ cm}$, $8\\text{ cm}$ e $13\\text{ cm}$. A medida do maior ângulo interno desse triângulo é:",
+      "options": {
+        "A": "$60^\\circ$",
+        "B": "$90^\\circ$",
+        "C": "$135^\\circ$",
+        "D": "$150^\\circ$",
+        "E": "$120^\\circ$"
+      },
+      "answer": "E",
+      "resolution": "Isolando o maior lado ($13$): $13^2 = 7^2 + 8^2 - 2 \\cdot 7 \\cdot 8 \\cdot \\cos\\theta \\implies 169 = 113 - 112\\cos\\theta \\implies 112\\cos\\theta = -56 \\implies \\cos\\theta = -\\frac{1}{2} \\implies \\theta = 120^\\circ$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t06-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Dois navios partem simultaneamente de um mesmo porto $O$ em trajetórias retilíneas que formam entre si um ângulo de $60^\\circ$. Após $2$ horas, o primeiro navio percorreu $30\\text{ km}$ e o segundo percorreu $80\\text{ km}$.",
+      "command": "Qual é a distância em linha reta entre os dois navios após essas $2$ horas?",
+      "options": {
+        "A": "$70\\text{ km}$",
+        "B": "$50\\text{ km}$",
+        "C": "$65\\text{ km}$",
+        "D": "$85\\text{ km}$",
+        "E": "$95\\text{ km}$"
+      },
+      "answer": "A",
+      "resolution": "Pela Lei dos Cossenos: $d^2 = 30^2 + 80^2 - 2 \\cdot 30 \\cdot 80 \\cdot \\frac{1}{2} = 900 + 6\\,400 - 2\\,400 = 4\\,900 \\implies d = 70\\text{ km}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n2-t06-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um relógio analógico possui ponteiro das horas medindo $3\\text{ cm}$ e ponteiro dos minutos medindo $5\\text{ cm}$. Exatamente às $4\\text{ h } 00\\text{ min}$, o ângulo formado entre os dois ponteiros é de $120^\\circ$.",
+      "command": "Qual é a distância exata entre as pontas desses dois ponteiros às $4\\text{ h } 00\\text{ min}$?",
+      "options": {
+        "A": "$\\sqrt{19}\\text{ cm}$",
+        "B": "$7\\text{ cm}$",
+        "C": "$8\\text{ cm}$",
+        "D": "$6\\text{ cm}$",
+        "E": "$\\sqrt{34}\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Com $b = 3$, $c = 5$ e $\\cos(120^\\circ) = -\\frac{1}{2}$: $d^2 = 3^2 + 5^2 - 2 \\cdot 3 \\cdot 5 \\cdot (-1/2) = 9 + 25 + 15 = 49 \\implies d = 7\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t06-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Dois rebocadores aplicam simultaneamente forças de módulos $F_1 = 6\\text{ kN}$ e $F_2 = 10\\text{ kN}$ sobre a proa de uma embarcação, formando entre si um ângulo de $60^\\circ$. Pela regra do paralelogramo, o módulo da força resultante satisfaz $F_R^2 = F_1^2 + F_2^2 + 2F_1F_2\\cos\\theta$.",
+      "command": "Qual é o módulo exato da força resultante aplicada sobre a embarcação?",
+      "options": {
+        "A": "$12\\text{ kN}$",
+        "B": "$16\\text{ kN}$",
+        "C": "$14\\text{ kN}$",
+        "D": "$2\\sqrt{19}\\text{ kN}$",
+        "E": "$8\\sqrt{3}\\text{ kN}$"
+      },
+      "answer": "C",
+      "resolution": "Substituindo $\\cos(60^\\circ) = \\frac{1}{2}$: $F_R^2 = 6^2 + 10^2 + 2 \\cdot 6 \\cdot 10 \\cdot \\frac{1}{2} = 36 + 100 + 60 = 196 \\implies F_R = 14\\text{ kN}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t06-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um drone decola do ponto $A$, voa $60\\text{ m}$ em linha reta até $B$, faz uma mudança de direção e voa mais $60\\text{ m}$ até $C$. Um sensor mede que a distância direta de retorno entre $C$ e $A$ é $60\\sqrt{3}\\text{ m}$.",
+      "command": "Qual é a medida do ângulo interno $\\widehat{ABC}$ no vértice $B$?",
+      "options": {
+        "A": "$60^\\circ$",
+        "B": "$90^\\circ$",
+        "C": "$135^\\circ$",
+        "D": "$120^\\circ$",
+        "E": "$150^\\circ$"
+      },
+      "answer": "D",
+      "resolution": "Dividindo todos os lados por $60$ (semelhança $1, 1, \\sqrt{3}$): $(\\sqrt{3})^2 = 1^2 + 1^2 - 2 \\cdot 1 \\cdot 1 \\cdot \\cos\\hat{B} \\implies 3 = 2 - 2\\cos\\hat{B} \\implies \\cos\\hat{B} = -\\frac{1}{2} \\implies \\hat{B} = 120^\\circ$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t06-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um paralelogramo tem lados de medidas $4\\text{ cm}$ e $6\\text{ cm}$, e seu menor ângulo interno mede $60^\\circ$.",
+      "command": "Qual é a soma dos quadrados das duas diagonais ($d_1^2 + d_2^2$) desse paralelogramo?",
+      "options": {
+        "A": "$52\\text{ cm}^2$",
+        "B": "$76\\text{ cm}^2$",
+        "C": "$96\\text{ cm}^2$",
+        "D": "$128\\text{ cm}^2$",
+        "E": "$104\\text{ cm}^2$"
+      },
+      "answer": "E",
+      "resolution": "A diagonal menor opõe-se a $60^\\circ$: $d_1^2 = 4^2 + 6^2 - 2(4)(6)\\cos 60^\\circ = 52 - 24 = 28$. A diagonal maior opõe-se a $120^\\circ$: $d_2^2 = 4^2 + 6^2 - 2(4)(6)\\cos 120^\\circ = 52 + 24 = 76$. Logo $d_1^2 + d_2^2 = 28 + 76 = 104\\text{ cm}^2$ (note que sempre vale $d_1^2 + d_2^2 = 2(a^2 + b^2) = 2(16 + 36) = 104$, alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t06-l04-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula da Lei dos Cossenos para o lado $a$ oposto ao ângulo $\\hat{A}$?",
+      "back": "$a^2 = b^2 + c^2 - 2bc\\cos\\hat{A}$ (e isolando: $\\cos\\hat{A} = \\frac{b^2 + c^2 - a^2}{2bc}$)."
+    },
+    {
+      "id": "mat-n2-t06-l04-c02",
+      "kind": "definicao",
+      "front": "Qual é a regra de decisão rápida entre Lei dos Cossenos e Lei dos Senos em um triângulo qualquer?",
+      "back": "**LAL ou LLL $\\to$ Lei dos Cossenos** · **ALA, LAAo ou raio circunscrito $R$ $\\to$ Lei dos Senos**."
+    },
+    {
+      "id": "mat-n2-t06-l04-c03",
+      "kind": "relacao",
+      "front": "Como classificar um triângulo de lados $a \\ge b \\ge c$ (acutângulo, retângulo ou obtusângulo) usando a Lei dos Cossenos?",
+      "back": "$a^2 < b^2 + c^2$: acutângulo · $a^2 = b^2 + c^2$: retângulo · $a^2 > b^2 + c^2$: obtusângulo."
+    },
+    {
+      "id": "mat-n2-t06-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a diferença de sinal entre a Lei dos Cossenos no triângulo e a regra do paralelogramo na soma de vetores?",
+      "back": "Triângulo (ângulo interno $\\hat{A}$): $a^2 = b^2 + c^2 - 2bc\\cos\\hat{A}$. Vetores (ângulo $\\theta$ entre eles): $R^2 = A^2 + B^2 + 2AB\\cos\\theta$!"
+    },
+    {
+      "id": "mat-n2-t06-l04-c05",
+      "kind": "relacao",
+      "front": "Qual atalho memorável resolve o triângulo $(3, 5, x)$ com ângulo $120^\\circ$ e o triângulo $(5, 8, x)$ com ângulo $60^\\circ$?",
+      "back": "Ambos fecham exatamente em **$x = 7$** ($3^2+5^2+3\\cdot 5 = 49$ e $5^2+8^2-5\\cdot 8 = 49$)."
+    },
+    {
+      "id": "mat-n2-t06-l04-c06",
+      "kind": "formula",
+      "front": "Qual é a identidade das diagonais de qualquer paralelogramo de lados $a$ e $b$ (obtida somando duas Leis dos Cossenos)?",
+      "back": "$d_1^2 + d_2^2 = 2(a^2 + b^2)$ (os termos de cosseno se cancelam porque os ângulos são suplementares!)."
+    }
+  ]
+}

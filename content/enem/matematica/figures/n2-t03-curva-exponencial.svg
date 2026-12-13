@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" fill="none" role="img" aria-label="Gráfico comparando função exponencial crescente (a maior que 1) e decrescente (a entre 0 e 1), ambas cruzando o ponto (0, 1) com assíntota horizontal no eixo x">
+  <!-- Eixos -->
+  <line x1="36" y1="146" x2="306" y2="146" stroke="currentColor" stroke-width="1.6" />
+  <line x1="170" y1="168" x2="170" y2="18" stroke="currentColor" stroke-width="1.6" />
+  <polygon points="306,146 298,142 298,150" fill="currentColor" />
+  <polygon points="170,18 166,26 174,26" fill="currentColor" />
+  <text x="312" y="150" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">x</text>
+  <text x="154" y="24" fill="currentColor" font-family="ui-monospace, monospace" font-size="12" font-weight="700">y</text>
+
+  <!-- Curva crescente a > 1 passando por (170, 114) -->
+  <path d="M 48 142 C 110 140 148 130 170 114 C 204 88 232 58 256 26" stroke="var(--fig-accent, currentColor)" stroke-width="2.6" stroke-linecap="round" />
+  <!-- Curva decrescente 0 < a < 1 passando por (170, 114) -->
+  <path d="M 292 142 C 230 140 192 130 170 114 C 136 88 108 58 84 26" stroke="currentColor" stroke-opacity="0.72" stroke-width="2.2" stroke-dasharray="5 3" stroke-linecap="round" />
+
+  <!-- Ponto (0, 1) -->
+  <circle cx="170" cy="114" r="4.2" fill="var(--fig-accent, currentColor)" />
+  <text x="186" y="118" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">(0, 1)</text>
+  <text x="260" y="34" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">a &gt; 1</text>
+  <text x="78" y="34" text-anchor="end" fill="currentColor" font-family="ui-monospace, monospace" font-size="11">0 &lt; a &lt; 1</text>
+  <text x="170" y="178" text-anchor="middle" fill="currentColor" fill-opacity="0.78" font-family="system-ui, sans-serif" font-size="10">Assíntota horizontal: y = 0 (nunca toca)</text>
+
+  <!-- Quadro resumo -->
+  <rect x="328" y="22" width="180" height="146" rx="8" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4" />
+  <text x="418" y="44" text-anchor="middle" fill="currentColor" font-family="system-ui, sans-serif" font-size="11" font-weight="700">FUNÇÃO EXPONENCIAL</text>
+  <text x="418" y="68" text-anchor="middle" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="13" font-weight="700">f(x) = k · aˣ</text>
+  <text x="340" y="94" fill="currentColor" font-family="ui-monospace, monospace" font-size="11">a &gt; 0 e a ≠ 1</text>
+  <text x="340" y="114" fill="var(--fig-accent, currentColor)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">aˣ &gt; 0 sempre!</text>
+  <text x="340" y="136" fill="currentColor" fill-opacity="0.84" font-family="system-ui, sans-serif" font-size="10">Corte no eixo y: (0, k)</text>
+  <text x="340" y="154" fill="currentColor" fill-opacity="0.84" font-family="system-ui, sans-serif" font-size="10">Im = (0, +∞) para k &gt; 0</text>
+</svg>

@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n2-t06-l02",
+  "subjectId": "matematica",
+  "levelId": "n2",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Relação fundamental e trigonometria de ângulos obtusos",
+  "subtitle": "Identidade sen²θ + cos²θ = 1, tangente e valores exatos de ângulos suplementares (120°, 135°, 150°)",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a relação fundamental $\\operatorname{sen}^2\\theta + \\cos^2\\theta = 1$ e $\\operatorname{tg}\\theta = \\frac{\\operatorname{sen}\\theta}{\\cos\\theta}$ respeitando o sinal do quadrante.",
+    "Calcular instantaneamente seno, cosseno e tangente de ângulos obtusos ($90^\\circ < \\theta < 180^\\circ$) pela simetria dos suplementares ($180^\\circ - \\theta$).",
+    "Dominar os valores exatos de $120^\\circ$, $135^\\circ$ e $150^\\circ$, essenciais para a Lei dos Senos, Lei dos Cossenos e soma de vetores em Física."
+  ],
+  "prerequisites": ["mat-n2-t06-l01"],
+  "theory": {
+    "hook": "Na geometria de triângulos quaisquer e na resultante de forças em Física, os ângulos **obtusos** ($120^\\circ$, $135^\\circ$, $150^\\circ$) aparecem o tempo todo. O segredo para nunca errar um sinal está em uma única frase: ângulos suplementares têm **senos iguais**, mas **cossenos opostos**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Relação Fundamental da Trigonometria e Razão Tangente",
+        "latex": "\\operatorname{sen}^2\\theta + \\cos^2\\theta = 1, \\qquad \\operatorname{tg}\\theta = \\frac{\\operatorname{sen}\\theta}{\\cos\\theta} \\quad (\\cos\\theta \\neq 0)",
+        "variables": [
+          { "symbol": "\\operatorname{sen}\\theta, \\cos\\theta", "meaning": "Coordenadas vertical e horizontal do ponto no ciclo unitário (ambas sempre em [−1, 1])", "unitSI": "adimensional" },
+          { "symbol": "\\operatorname{tg}\\theta", "meaning": "Tangente de θ (positiva no 1Q e 3Q; negativa no 2Q e 4Q; indefinida em 90° e 270°)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "A relação $\\operatorname{sen}^2\\theta + \\cos^2\\theta = 1$ é simplesmente o **Teorema de Pitágoras** no triângulo retângulo de hipotenusa $1$ dentro do ciclo trigonométrico!",
+        "conditions": "Ao extrair a raiz quadrada ($\\cos\\theta = \\pm\\sqrt{1 - \\operatorname{sen}^2\\theta}$), você **precisa olhar o quadrante** de $\\theta$ para escolher entre o sinal $+$ e o sinal $-$!"
+      },
+      {
+        "type": "equation",
+        "title": "Simetria de Ângulos Suplementares (2º Quadrante / Obtusos)",
+        "latex": "\\operatorname{sen}(180^\\circ - \\theta) = +\\operatorname{sen}\\theta, \\qquad \\cos(180^\\circ - \\theta) = -\\cos\\theta, \\qquad \\operatorname{tg}(180^\\circ - \\theta) = -\\operatorname{tg}\\theta",
+        "variables": [
+          { "symbol": "180^\\circ - \\theta", "meaning": "Ângulo suplementar de θ (se θ é agudo no 1Q, 180° − θ é obtuso no 2Q)", "unitSI": "graus (°)" }
+        ],
+        "proportionality": "Tabela obrigatória de obtusos notáveis: **$120^\\circ$** ($\\operatorname{sen} = \\frac{\\sqrt{3}}{2}$, $\\cos = -\\frac{1}{2}$); **$135^\\circ$** ($\\operatorname{sen} = \\frac{\\sqrt{2}}{2}$, $\\cos = -\\frac{\\sqrt{2}}{2}$, $\\operatorname{tg} = -1$); **$150^\\circ$** ($\\operatorname{sen} = \\frac{1}{2}$, $\\cos = -\\frac{\\sqrt{3}}{2}$).",
+        "conditions": "Em qualquer triângulo, todo ângulo interno está entre $0^\\circ$ e $180^\\circ$: portanto, o **seno é sempre positivo**, enquanto o **cosseno denuncia o tipo do ângulo** ($\\cos > 0 \\implies$ agudo; $\\cos = 0 \\implies$ reto; $\\cos < 0 \\implies$ obtuso!)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá sen θ (ou cos θ) e informa o quadrante de θ (ex.: 'θ é obtuso' ou 'π/2 < θ < π'), pedindo cos θ ou tg θ.",
+        "rule": "Use o atalho do triângulo pitagórico (ou $\\operatorname{sen}^2\\theta + \\cos^2\\theta = 1$) para achar o **módulo** e, por último, carimbe o **sinal do quadrante** (no 2Q: $\\operatorname{sen} > 0$, $\\cos < 0$, $\\operatorname{tg} < 0$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n2-t06-l02-ex01",
+      "title": "Calculando cosseno e tangente de um ângulo obtuso dado o seno",
+      "statement": "Sabendo que θ é um ângulo obtuso (90° < θ < 180°) e que sen θ = 3/5, determine os valores exatos de cos θ e tg θ.",
+      "extractedData": [
+        "$\\operatorname{sen}\\theta = \\frac{3}{5}$ · Quadrante: 2Q ($\\cos\\theta < 0$ e $\\operatorname{tg}\\theta < 0$)"
+      ],
+      "strategy": "Aplicar $\\operatorname{sen}^2\\theta + \\cos^2\\theta = 1$, selecionar a raiz negativa para $\\cos\\theta$ e dividir $\\operatorname{sen}\\theta / \\cos\\theta$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos $\\operatorname{sen}\\theta = 3/5$ na relação fundamental:",
+          "expression": "$\\left(\\frac{3}{5}\\right)^2 + \\cos^2\\theta = 1 \\implies \\cos^2\\theta = 1 - \\frac{9}{25} = \\frac{16}{25} \\implies \\cos\\theta = -\\frac{4}{5}\\text{ (pois } \\theta \\in \\text{2Q)}$"
+        },
+        {
+          "reasoning": "Calculamos a tangente pela razão seno sobre cosseno:",
+          "expression": "$\\operatorname{tg}\\theta = \\frac{3/5}{-4/5} = -\\frac{3}{4}$"
+        }
+      ],
+      "sanityCheck": "Confira: $(3/5)^2 + (-4/5)^2 = 9/25 + 16/25 = 1$, e no 2Q o cosseno e a tangente são negativos. Exato!",
+      "conclusion": "cos θ = −4/5 e tg θ = −3/4."
+    },
+    {
+      "id": "mat-n2-t06-l02-ex02",
+      "title": "Expressão trigonométrica com ângulos obtusos notáveis",
+      "statement": "Calcule o valor exato da expressão E = 4 · sen(150°) − 6 · cos(120°) + 2 · tg(135°).",
+      "extractedData": [
+        "$150^\\circ = 180^\\circ - 30^\\circ$ · $120^\\circ = 180^\\circ - 60^\\circ$ · $135^\\circ = 180^\\circ - 45^\\circ$"
+      ],
+      "strategy": "Substituir cada razão pelo valor suplementar com seu sinal correto do 2º quadrante.",
+      "steps": [
+        {
+          "reasoning": "Determinamos os três valores exatos no 2Q:",
+          "expression": "$\\operatorname{sen}(150^\\circ) = +\\frac{1}{2}; \\qquad \\cos(120^\\circ) = -\\frac{1}{2}; \\qquad \\operatorname{tg}(135^\\circ) = -1$"
+        },
+        {
+          "reasoning": "Substituímos na expressão $E$ cuidando do jogo de sinais:",
+          "expression": "$E = 4\\left(\\frac{1}{2}\\right) - 6\\left(-\\frac{1}{2}\\right) + 2(-1) = 2 + 3 - 2 = 3$"
+        }
+      ],
+      "sanityCheck": "Atenção ao termo $-6(-1/2) = +3$: se esquecesse o menos do $\\cos(120^\\circ)$, daria $2 - 3 - 2 = -3$. Conferido!",
+      "conclusion": "O valor exato da expressão é E = 3."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n2-t06-l02-tr01",
+      "title": "Usar cos(120°) = +1/2 no lugar de −1/2",
+      "mistake": "Lembrar que $120^\\circ$ é suplementar de $60^\\circ$ e copiar $\\cos(60^\\circ) = +1/2$ sem inverter o sinal.",
+      "fix": "Qualquer ângulo **obtuso** ($90^\\circ < \\theta < 180^\\circ$) está à esquerda da origem no eixo $x$: seu cosseno é **sempre negativo** ($\\cos 120^\\circ = -1/2$)!"
+    },
+    {
+      "id": "mat-n2-t06-l02-tr02",
+      "title": "Esquecer o sinal negativo ao extrair a raiz em sen²θ + cos²θ = 1",
+      "mistake": "Dado $\\operatorname{sen}\\theta = 5/13$ no 2º quadrante, responder $\\cos\\theta = +12/13$.",
+      "fix": "A equação $\\cos^2\\theta = 144/169$ tem **duas raízes** ($\\pm 12/13$): o quadrante informado no enunciado decide o sinal!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n2-t06-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "O valor exato da soma $\\operatorname{sen}(120^\\circ) + \\cos(150^\\circ)$ é:",
+      "options": {
+        "A": "$\\sqrt{3}$",
+        "B": "$1$",
+        "C": "$-1$",
+        "D": "$0$",
+        "E": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      "answer": "D",
+      "resolution": "Temos $\\operatorname{sen}(120^\\circ) = +\\frac{\\sqrt{3}}{2}$ e $\\cos(150^\\circ) = -\\frac{\\sqrt{3}}{2}$. Somando: $\\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{3}}{2} = 0$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t06-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Sabendo que $\\theta$ pertence ao 2º quadrante e que $\\operatorname{sen}\\theta = \\frac{5}{13}$, o valor de $\\cos\\theta$ é:",
+      "options": {
+        "A": "$\\frac{12}{13}$",
+        "B": "$-\\frac{8}{13}$",
+        "C": "$-\\frac{5}{12}$",
+        "D": "$-\\frac{12}{13}$",
+        "E": "$\\frac{8}{13}$"
+      },
+      "answer": "D",
+      "resolution": "Por $\\operatorname{sen}^2\\theta + \\cos^2\\theta = 1$: $\\cos^2\\theta = 1 - \\frac{25}{169} = \\frac{144}{169}$. Como $\\theta \\in \\text{2Q}$ ($\\cos\\theta < 0$), temos $\\cos\\theta = -\\frac{12}{13}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t06-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Se $\\cos\\alpha = -\\frac{3}{5}$ e $\\alpha$ é um ângulo obtuso ($90^\\circ < \\alpha < 180^\\circ$), o valor de $\\operatorname{tg}\\alpha$ é:",
+      "options": {
+        "A": "$\\frac{4}{3}$",
+        "B": "$-\\frac{3}{4}$",
+        "C": "$\\frac{3}{4}$",
+        "D": "$\\frac{4}{5}$",
+        "E": "$-\\frac{4}{3}$"
+      },
+      "answer": "E",
+      "resolution": "No 2Q, $\\operatorname{sen}\\alpha > 0$: $\\operatorname{sen}\\alpha = \\sqrt{1 - (-3/5)^2} = \\frac{4}{5}$. Logo $\\operatorname{tg}\\alpha = \\frac{4/5}{-3/5} = -\\frac{4}{3}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t06-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Para qualquer ângulo $\\theta$ no qual $\\cos\\theta \\neq 0$, a expressão $\\frac{1 - \\operatorname{sen}^2\\theta}{\\cos\\theta}$ simplifica-se para:",
+      "options": {
+        "A": "$\\cos\\theta$",
+        "B": "$\\operatorname{sen}\\theta$",
+        "C": "$\\operatorname{tg}\\theta$",
+        "D": "$1$",
+        "E": "$\\cos^2\\theta$"
+      },
+      "answer": "A",
+      "resolution": "Pela relação fundamental, $1 - \\operatorname{sen}^2\\theta = \\cos^2\\theta$. Dividindo por $\\cos\\theta$: $\\frac{\\cos^2\\theta}{\\cos\\theta} = \\cos\\theta$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n2-t06-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um suporte de painel solar articulado forma um ângulo obtuso $\\theta = 135^\\circ$ com a base horizontal de sustentação. Para o cálculo da componente horizontal da força do vento sobre o painel, o engenheiro precisa do produto $F_x = F \\cdot \\cos(135^\\circ)$, com $F = 200\\text{ N}$ e $\\sqrt{2} \\approx 1{,}4$.",
+      "command": "Qual é o valor de $F_x$ (incluindo o sinal algébrico que indica o sentido)?",
+      "options": {
+        "A": "$+140\\text{ N}$",
+        "B": "$-140\\text{ N}$",
+        "C": "$-100\\text{ N}$",
+        "D": "$-200\\text{ N}$",
+        "E": "$+100\\text{ N}$"
+      },
+      "answer": "B",
+      "resolution": "Como $\\cos(135^\\circ) = -\\frac{\\sqrt{2}}{2} \\approx -0{,}7$: $F_x = 200 \\cdot (-0{,}7) = -140\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n2-t06-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Em um triângulo $ABC$, dois ângulos internos são suplementares a dois ângulos externos. Sabe-se que o ângulo interno $\\hat{B}$ é obtuso e que $\\cos\\hat{B} = -\\frac{1}{2}$.",
+      "command": "Qual é a medida do ângulo interno $\\hat{B}$ e o valor exato de $\\operatorname{sen}\\hat{B}$, respectivamente?",
+      "options": {
+        "A": "$150^\\circ$ e $\\frac{1}{2}$.",
+        "B": "$135^\\circ$ e $\\frac{\\sqrt{2}}{2}$.",
+        "C": "$120^\\circ$ e $\\frac{\\sqrt{3}}{2}$.",
+        "D": "$120^\\circ$ e $-\\frac{\\sqrt{3}}{2}$.",
+        "E": "$60^\\circ$ e $\\frac{\\sqrt{3}}{2}$."
+      },
+      "answer": "C",
+      "resolution": "Como $\\cos(60^\\circ) = 1/2$, o ângulo obtuso com $\\cos\\hat{B} = -1/2$ é o suplementar $180^\\circ - 60^\\circ = 120^\\circ$, cujo seno vale $\\operatorname{sen}(120^\\circ) = \\operatorname{sen}(60^\\circ) = \\frac{\\sqrt{3}}{2}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n2-t06-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Na calibração de um sensor de inclinação, a leitura de saída é modelada pela expressão $S(\\theta) = 10 \\cdot \\operatorname{sen}^2\\theta + 10 \\cdot \\cos^2\\theta + 4 \\cdot \\cos(120^\\circ)$, independente da inclinação $\\theta$ do sensor.",
+      "command": "Qual é o valor constante produzido pela leitura $S(\\theta)$?",
+      "options": {
+        "A": "$12$",
+        "B": "$10$",
+        "C": "$6$",
+        "D": "$8$",
+        "E": "$14$"
+      },
+      "answer": "D",
+      "resolution": "Colocando $10$ em evidência: $10(\\operatorname{sen}^2\\theta + \\cos^2\\theta) = 10 \\cdot 1 = 10$. Como $\\cos(120^\\circ) = -1/2$, temos $S = 10 + 4(-1/2) = 10 - 2 = 8$ (alternativa D)."
+    },
+    {
+      "id": "mat-n2-t06-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um topógrafo registra o ângulo obtuso $\\beta$ formado por duas divisas de um terreno e mede $\\operatorname{tg}\\beta = -\\frac{3}{4}$ (pois $\\beta$ está no 2º quadrante).",
+      "command": "Qual é o valor exato de $\\operatorname{sen}\\beta$?",
+      "options": {
+        "A": "$-\\frac{3}{5}$",
+        "B": "$\\frac{4}{5}$",
+        "C": "$-\\frac{4}{5}$",
+        "D": "$\\frac{3}{4}$",
+        "E": "$\\frac{3}{5}$"
+      },
+      "answer": "E",
+      "resolution": "No triângulo pitagórico $(3, 4, 5)$, $\\frac{|\\operatorname{sen}\\beta|}{|\\cos\\beta|} = \\frac{3}{4} \\implies |\\operatorname{sen}\\beta| = \\frac{3}{5}$ e $|\\cos\\beta| = \\frac{4}{5}$. Como $\\beta$ é obtuso (2Q), o seno é positivo: $\\operatorname{sen}\\beta = \\frac{3}{5}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n2-t06-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em um problema de decomposição de forças coplanares, sabe-se que $\\operatorname{sen}\\theta + \\cos\\theta = \\frac{7}{5}$ para um ângulo agudo $\\theta$.",
+      "command": "Qual é o valor do produto $\\operatorname{sen}\\theta \\cdot \\cos\\theta$?",
+      "options": {
+        "A": "$\\frac{12}{25}$",
+        "B": "$\\frac{24}{25}$",
+        "C": "$\\frac{7}{25}$",
+        "D": "$\\frac{49}{50}$",
+        "E": "$\\frac{6}{25}$"
+      },
+      "answer": "A",
+      "resolution": "Elevando ambos os membros ao quadrado: $(\\operatorname{sen}\\theta + \\cos\\theta)^2 = \\frac{49}{25} \\implies \\underbrace{\\operatorname{sen}^2\\theta + \\cos^2\\theta}_{1} + 2\\operatorname{sen}\\theta\\cos\\theta = \\frac{49}{25} \\implies 2\\operatorname{sen}\\theta\\cos\\theta = \\frac{24}{25} \\implies \\operatorname{sen}\\theta\\cos\\theta = \\frac{12}{25}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n2-t06-l02-c01",
+      "kind": "formula",
+      "front": "Qual é a Relação Fundamental da Trigonometria e a definição de tangente?",
+      "back": "$\\operatorname{sen}^2\\theta + \\cos^2\\theta = 1$ e $\\operatorname{tg}\\theta = \\frac{\\operatorname{sen}\\theta}{\\cos\\theta}$ ($\\cos\\theta \\neq 0$)."
+    },
+    {
+      "id": "mat-n2-t06-l02-c02",
+      "kind": "relacao",
+      "front": "Qual é a regra de ouro dos ângulos suplementares ($180^\\circ - \\theta$) para seno, cosseno e tangente?",
+      "back": "$\\operatorname{sen}(180^\\circ - \\theta) = +\\operatorname{sen}\\theta$ · $\\cos(180^\\circ - \\theta) = -\\cos\\theta$ · $\\operatorname{tg}(180^\\circ - \\theta) = -\\operatorname{tg}\\theta$."
+    },
+    {
+      "id": "mat-n2-t06-l02-c03",
+      "kind": "definicao",
+      "front": "Quanto valem $\\cos(120^\\circ)$, $\\cos(135^\\circ)$ e $\\cos(150^\\circ)$?",
+      "back": "$\\cos(120^\\circ) = -\\frac{1}{2}$ · $\\cos(135^\\circ) = -\\frac{\\sqrt{2}}{2}$ · $\\cos(150^\\circ) = -\\frac{\\sqrt{3}}{2}$."
+    },
+    {
+      "id": "mat-n2-t06-l02-c04",
+      "kind": "definicao",
+      "front": "Quanto valem $\\operatorname{sen}(120^\\circ)$, $\\operatorname{sen}(135^\\circ)$ e $\\operatorname{sen}(150^\\circ)$?",
+      "back": "$\\operatorname{sen}(120^\\circ) = \\frac{\\sqrt{3}}{2}$ · $\\operatorname{sen}(135^\\circ) = \\frac{\\sqrt{2}}{2}$ · $\\operatorname{sen}(150^\\circ) = \\frac{1}{2}$ (todos positivos!)."
+    },
+    {
+      "id": "mat-n2-t06-l02-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em um triângulo qualquer, o sinal do cosseno de um ângulo interno informa o quê?",
+      "back": "$\\cos > 0 \\implies$ ângulo **agudo**; $\\cos = 0 \\implies$ **reto** ($90^\\circ$); $\\cos < 0 \\implies$ **obtuso** ($> 90^\\circ$)."
+    },
+    {
+      "id": "mat-n2-t06-l02-c06",
+      "kind": "relacao",
+      "front": "Como encontrar o produto $\\operatorname{sen}\\theta \\cdot \\cos\\theta$ conhecendo apenas a soma $\\operatorname{sen}\\theta + \\cos\\theta = k$?",
+      "back": "Eleve ao quadrado: $(\\operatorname{sen}\\theta + \\cos\\theta)^2 = 1 + 2\\operatorname{sen}\\theta\\cos\\theta = k^2 \\implies \\operatorname{sen}\\theta\\cos\\theta = \\frac{k^2 - 1}{2}$."
+    }
+  ]
+}

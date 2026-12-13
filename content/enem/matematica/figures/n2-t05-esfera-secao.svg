@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Esfera de centro O e raio R cortada por um plano a distancia d do centro formando uma secao circular de raio r com R^2 = d^2 + r^2">
+  <title>Esfera e secção plana (R² = d² + r²)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 13px; font-weight: 700; }
+    .sub { font-size: 11px; opacity: 0.84; }
+    .edge { fill: none; stroke: currentColor; stroke-width: 1.7; }
+    .back { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: 0.5; }
+    .tri { fill: var(--fig-accent, currentColor); fill-opacity: 0.18; stroke: var(--fig-accent, currentColor); stroke-width: 1.8; }
+  </style>
+
+  <!-- Esfera de centro (114, 114) e raio 82 -->
+  <circle cx="114" cy="114" r="82" class="edge"/>
+  <!-- Equador -->
+  <path d="M 32,114 A 82,20 0 0,0 196,114" class="edge" stroke-opacity="0.45"/>
+  <path d="M 32,114 A 82,20 0 0,1 196,114" class="back"/>
+
+  <!-- Secao plana a distancia d = 46 acima do centro -> r = sqrt(82^2 - 46^2) ≈ 67.9 -->
+  <ellipse cx="114" cy="68" rx="68" ry="15" fill="var(--fig-accent, currentColor)" fill-opacity="0.16" stroke="var(--fig-accent, currentColor)" stroke-width="1.6"/>
+
+  <!-- Triangulo retangulo O (114,114), C (114,68), P (182,68) -->
+  <polygon points="114,114 114,68 182,68" class="tri"/>
+  <polyline points="114,78 124,78 124,68" fill="none" stroke="var(--fig-accent, currentColor)" stroke-width="1.4"/>
+  <circle cx="114" cy="114" r="3" fill="currentColor"/>
+
+  <!-- Rotulos na esfera -->
+  <text x="104" y="122" text-anchor="end" class="sub">O</text>
+  <text x="106" y="95" text-anchor="end" class="lbl">d</text>
+  <text x="148" y="61" text-anchor="middle" class="lbl" fill="var(--fig-accent, currentColor)">r</text>
+  <text x="158" y="102" class="lbl" fill="var(--fig-accent, currentColor)">R</text>
+
+  <!-- Painel de formulas -->
+  <text x="234" y="48" class="lbl" fill="var(--fig-accent, currentColor)">Esfera e Secção Plana</text>
+  <text x="234" y="76" class="lbl">A = 4πR²</text>
+  <text x="234" y="100" class="lbl">V = (4/3)·πR³</text>
+  <line x1="234" y1="114" x2="438" y2="114" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="234" y="138" class="sub">Corte plano a distância d do centro:</text>
+  <text x="234" y="160" class="lbl" fill="var(--fig-accent, currentColor)">R² = d² + r²</text>
+  <text x="234" y="186" class="sub">Área da secção circular = πr²</text>
+</svg>
