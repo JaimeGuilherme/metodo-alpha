@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n3-t07-l02",
+  "subjectId": "portugues",
+  "levelId": "n3",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Coordenar agentes, atribuições e recursos",
+  "subtitle": "Atribua tarefas concretas a quem tem meios e autoridade para executá-las.",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Distinguir coordenação, execução e apoio na proposta.",
+    "Ordenar entregas, recursos e prazos de forma plausível."
+  ],
+  "prerequisites": [
+    "por-n3-t07-l01"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Uma rede municipal quer levar uma oficina itinerante a vários bairros. A coordenação decide a agenda e reserva o veículo; as associações conhecem os espaços disponíveis; a equipe técnica valida a montagem. Cada tarefa precisa de responsável e de informação que chegue no momento certo.",
+    "enemAngle": "Se uma ação depende da entrega de outro agente, torne a relação explícita. Uma lista de instituições, sem atribuições e sequência, deixa a execução indeterminada.",
+    "concepts": [
+      {
+        "title": "Atribuição delimitada",
+        "explanation": "Escolha um agente compatível com cada decisão, tarefa ou verificação. Distinga quem autoriza, quem executa e quem apoia.",
+        "keyTerms": [
+          {
+            "term": "Responsabilidade operacional",
+            "definition": "Tarefa identificável cuja entrega pode ser conferida."
+          }
+        ]
+      },
+      {
+        "title": "Dependência entre tarefas",
+        "explanation": "Algumas etapas só podem começar depois da confirmação de outra. Faça o teste de ordem vivenciando a ação como se fosse executá-la.",
+        "keyTerms": [
+          {
+            "term": "Dependência",
+            "definition": "Relação em que uma entrega torna outra tarefa possível."
+          }
+        ]
+      },
+      {
+        "title": "Recurso e prazo",
+        "explanation": "Inclua o recurso que a ação consome, o momento de confirmação e a regra para impedimentos. O cronograma deve caber nas condições descritas.",
+        "keyTerms": [
+          {
+            "term": "Prazo plausível",
+            "definition": "Janela compatível com a sequência e com a capacidade dos agentes."
+          }
+        ]
+      }
+    ]
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Coordenação da oficina móvel",
+    "items": [
+      "Responsável",
+      "Entrega"
+    ],
+    "rows": [
+      {
+        "criterion": "Agenda",
+        "values": [
+          "Coordenação da rede.",
+          "Reservar veículo e divulgar datas confirmadas."
+        ]
+      },
+      {
+        "criterion": "Instalação",
+        "values": [
+          "Equipe técnica.",
+          "Vistoriar e confirmar montagem antes do anúncio."
+        ]
+      },
+      {
+        "criterion": "Articulação",
+        "values": [
+          "Associação local.",
+          "Informar espaços e necessidades dos participantes."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n3-t07-l02-s01",
+      "title": "Fluxo de confirmação de uma oficina",
+      "sourceText": "A associação envia dois locais possíveis até terça. Na quarta, a equipe técnica confirma em qual deles a oficina pode ser montada. Na quinta, a coordenação reserva o veículo e anuncia o local confirmado.",
+      "citation": "Método Alpha. Texto didático autoral.",
+      "contextClues": [
+        "Indique o que a coordenação precisa receber.",
+        "Observe por que o anúncio fica por último."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Fluxo autoral para uma ação itinerante fictícia.",
+        "centralThesis": "O anúncio depende da validação de local e da confirmação de transporte.",
+        "conceptLink": "O texto indica entregas e encadeamento de responsabilidades."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n3-t07-l02-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C7-H23",
+      "context": "A coordenação controla a agenda e os voluntários recebem inscrições no dia do encontro.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Quem deve confirmar a disponibilidade da data?",
+      "options": {
+        "A": "Os voluntários, apenas por receberem inscrições.",
+        "B": "A coordenação, que administra a agenda do encontro.",
+        "C": "Quem fabrica os materiais de inscrição.",
+        "D": "Todo inscrito, mesmo sem consultar a agenda.",
+        "E": "Ninguém, já que a agenda não existe."
+      },
+      "answer": "B",
+      "resolutionSummary": "A atribuição corresponde ao recurso necessário para autorizar a data: acesso à agenda.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Receber inscrições não lhes dá controle sobre a agenda."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "A atribuição corresponde ao recurso necessário para autorizar a data: acesso à agenda."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O fornecedor não organiza a data do encontro."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Participantes não podem confirmar disponibilidade da equipe."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O enunciado informa expressamente quem controla a agenda."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l02-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H18",
+      "context": "Uma oficina só pode ser anunciada após liberar a sala e confirmar o transporte. O plano divulga a data antes dessas decisões.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que ordem reduz a chance de retrabalho?",
+      "options": {
+        "A": "Publicar a data e depois ver se existem sala e transporte.",
+        "B": "Garantir que nenhuma oficina sofrerá qualquer mudança.",
+        "C": "Confirmar só a sala e tratar o transporte como automático.",
+        "D": "Escolher primeiro a cor do cartaz.",
+        "E": "Confirmar sala e transporte e então publicar data e endereço."
+      },
+      "answer": "E",
+      "resolutionSummary": "A publicação passa a depender das confirmações que sustentam a informação entregue ao público.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Essa ordem reproduz o risco de anunciar uma oferta que não existe."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Confirmação prévia reduz risco, sem controlar todos os imprevistos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A execução depende dos dois recursos descritos."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A escolha gráfica não libera sala nem transporte."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A publicação passa a depender das confirmações que sustentam a informação entregue ao público."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l02-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C7-H22",
+      "context": "A rede deve produzir um formulário comum e cada unidade precisa conferir seus próprios pedidos.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual divisão aproveita as atribuições descritas?",
+      "options": {
+        "A": "A coordenação elabora o modelo; as unidades aplicam e conferem seus registros.",
+        "B": "Pedir que todos colaborem sem definir tarefas.",
+        "C": "Proibir as unidades de conferir seus próprios pedidos.",
+        "D": "Prever que o modelo sozinho corrige todos os registros.",
+        "E": "Substituir o formulário por um logotipo novo."
+      },
+      "answer": "A",
+      "resolutionSummary": "A divisão separa padronização central de verificação local, mantendo responsáveis identificáveis.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A divisão separa padronização central de verificação local, mantendo responsáveis identificáveis."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A formulação deixa produção e conferência sem responsável."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A decisão contraria a necessidade de conferência local."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Criar modelo não equivale a revisar os pedidos."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O logotipo não coleta informações que possam ser conferidas."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l02-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H23",
+      "context": "O setor de comunicação pode publicar avisos, mas recebe horários incompletos da produção. O atendimento responde às dúvidas do público.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual articulação melhora a qualidade do aviso?",
+      "options": {
+        "A": "A produção confirma horários; a comunicação publica a versão consolidada; o atendimento encaminha divergências à produção.",
+        "B": "Pedir à comunicação que invente os horários que faltam.",
+        "C": "Transferir ao público a decisão sobre quais horários são válidos.",
+        "D": "Excluir os horários do aviso como padrão.",
+        "E": "Fixar somente um padrão de fonte tipográfica."
+      },
+      "answer": "A",
+      "resolutionSummary": "A proposta explicita a fonte do dado, o canal de saída e o retorno de correções ao agente capaz de verificá-las.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A proposta explicita a fonte do dado, o canal de saída e o retorno de correções ao agente capaz de verificá-las."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Publicar estimativas sem confirmação cria risco de informação falsa."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Consultar usuários não substitui a confirmação pela equipe responsável."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Essa escolha retira informação necessária para a finalidade do anúncio."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A estética não completa os dados de horário."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l02-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Um parceiro oferece espaço apenas após vistoria e outro fornece material somente depois de receber a lista de participantes. A coordenação tem cinco dias para confirmar o encontro.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual plano administra as dependências?",
+      "options": {
+        "A": "Solicitar o material antes de existir a lista exigida.",
+        "B": "Confirmar o espaço pela oferta inicial e ignorar a vistoria.",
+        "C": "Prometer material suficiente para número ilimitado de participantes.",
+        "D": "Iniciar a vistoria e a inscrição provisória em paralelo, condicionar a confirmação à vistoria e fechar a lista a tempo de pedir material.",
+        "E": "Resolver a agenda pela escolha de um nome para o encontro."
+      },
+      "answer": "D",
+      "resolutionSummary": "As tarefas iniciais podem avançar juntas sem confundir lista provisória e compromisso de realização; o material tem prazo próprio.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O fornecimento está condicionado à lista de participantes."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A disponibilidade depende de verificação ainda pendente."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O plano precisa dimensionar o pedido a partir da lista."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "As tarefas iniciais podem avançar juntas sem confundir lista provisória e compromisso de realização; o material tem prazo próprio."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A nomenclatura não satisfaz as duas dependências."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l02-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H18",
+      "context": "Uma campanha atribui à prefeitura o acompanhamento de resultados e às equipes de bairro a coleta de registros. O texto não diz quando as informações serão enviadas.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que complemento permite coordenar as duas tarefas?",
+      "options": {
+        "A": "Repetir os nomes de todos os agentes no fim do texto.",
+        "B": "Solicitar que os resultados nunca sejam compartilhados entre as equipes.",
+        "C": "Definir prazo periódico de envio, com registro comum e devolução de pendências às equipes locais.",
+        "D": "Mudar o título da campanha para uma frase curta.",
+        "E": "Garantir que não haverá pendências antes de definir o envio."
+      },
+      "answer": "C",
+      "resolutionSummary": "A coleta passa a abastecer o acompanhamento em tempo definido e com dados comparáveis.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A repetição não informa como os dados circulam."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Isso impediria a coordenação descrita."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A coleta passa a abastecer o acompanhamento em tempo definido e com dados comparáveis."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O título não estabelece integração entre tarefas."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O recebimento periódico permite identificar erros, sem garantir sua ausência."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l02-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H22",
+      "context": "A biblioteca opera o catálogo, a transportadora conhece seus roteiros e nenhuma das duas pode decidir sozinha qual ponto receberá uma unidade móvel. A proposta atual atribui a decisão só à transportadora.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual redistribuição preserva as competências de cada agente?",
+      "options": {
+        "A": "Deixar a biblioteca definir todo roteiro sem consultar a transportadora.",
+        "B": "Entregar toda decisão ao primeiro motorista que chegar.",
+        "C": "A rede define os pontos após cruzar demanda do catálogo e viabilidade das rotas; a transportadora executa o roteiro pactuado.",
+        "D": "Considerar a escolha de ponto uma tarefa idêntica à condução do veículo.",
+        "E": "Trocar a identidade visual do veículo antes de definir os pontos."
+      },
+      "answer": "C",
+      "resolutionSummary": "Decisão, informação e execução ficam articuladas sem atribuir à transportadora uma decisão que exige dados e autoridade da rede.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A resposta ignora capacidade de deslocamento e planejamento de rota."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O procedimento não cruza demanda e viabilidade e ignora responsabilidades."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "Decisão, informação e execução ficam articuladas sem atribuir à transportadora uma decisão que exige dados e autoridade da rede."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Decidir onde atender e executar o trajeto são atividades diferentes."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A medida não resolve o problema de coordenação."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n3-t07-l02-c01",
+      "kind": "definicao",
+      "front": "Que pergunta confere se um agente combina com a tarefa atribuída a ele?",
+      "back": "Verifique se tem autoridade para a decisão e acesso aos recursos ou informações necessários à entrega."
+    },
+    {
+      "id": "por-n3-t07-l02-c02",
+      "kind": "relacao",
+      "front": "Quando iniciar duas tarefas em paralelo sem comprometer o projeto?",
+      "back": "Quando nenhuma depende da entrega final da outra; as condições de confirmação devem continuar explícitas."
+    },
+    {
+      "id": "por-n3-t07-l02-c03",
+      "kind": "pegadinha",
+      "front": "Que detalhe liga uma equipe que coleta registros àquela que avalia resultados?",
+      "back": "Defina formato comum, prazo de envio e caminho para corrigir pendências."
+    },
+    {
+      "id": "por-n3-t07-l02-c04",
+      "kind": "relacao",
+      "front": "Como diferenciar agente de apoio e responsável pela decisão sobre uma rota?",
+      "back": "O apoio fornece conhecimento ou recurso; o responsável integra as informações e tem autoridade para pactuar o atendimento."
+    }
+  ]
+}

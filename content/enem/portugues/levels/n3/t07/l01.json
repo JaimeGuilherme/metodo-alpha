@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n3-t07-l01",
+  "subjectId": "portugues",
+  "levelId": "n3",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Priorizar barreiras em diagnósticos com múltiplas causas",
+  "subtitle": "Escolha a barreira prioritária pela evidência e pelo efeito que a medida consegue produzir.",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Distinguir causas sustentadas, hipóteses e sintomas no diagnóstico.",
+    "Justificar uma prioridade e delimitar a etapa seguinte."
+  ],
+  "prerequisites": [
+    "por-n3-t06-l05"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Um serviço de empréstimo de ferramentas recebe menos pedidos de manhã. Há dois obstáculos documentados: horários incompatíveis com o trabalho e interrupções na entrega quando falta conferência técnica. O diagnóstico deve localizar quem é afetado, em que etapa e o que se pode alterar.",
+    "enemAngle": "Escolha a ação com correspondência explícita à barreira demonstrada. Quando duas causas atuam em fases diferentes, indique qual será enfrentada primeiro e como a outra será acompanhada.",
+    "concepts": [
+      {
+        "title": "Barreira demonstrada",
+        "explanation": "Associe a restrição a um dado ou relato situado e indique a etapa em que ela impede o acesso.",
+        "keyTerms": [
+          {
+            "term": "Mecanismo do problema",
+            "definition": "Sequência que explica como uma condição produz ou agrava um obstáculo."
+          }
+        ]
+      },
+      {
+        "title": "Prioridade de intervenção",
+        "explanation": "Compare gravidade, população afetada, condições de execução e urgência. O dado mais chamativo pode ser apenas um sintoma.",
+        "keyTerms": [
+          {
+            "term": "Prioridade",
+            "definition": "Escolha justificada da barreira que receberá a primeira medida."
+          }
+        ]
+      },
+      {
+        "title": "Escopo da primeira etapa",
+        "explanation": "Delimite ação, público e prazo. Registre as causas que ainda precisariam de diagnóstico ou recursos em outra fase.",
+        "keyTerms": [
+          {
+            "term": "Etapa posterior",
+            "definition": "Parte prevista do trabalho com condição explícita para começar."
+          }
+        ]
+      }
+    ]
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Diagnóstico que orienta a ação",
+    "items": [
+      "Evidência",
+      "Resposta inicial"
+    ],
+    "rows": [
+      {
+        "criterion": "Incompatibilidade de horário",
+        "values": [
+          "Relatos de trabalhadores excluídos pela abertura matinal.",
+          "Testar turno alternativo e conferir quem passa a utilizar o serviço."
+        ]
+      },
+      {
+        "criterion": "Entrega interrompida",
+        "values": [
+          "Registro de retiradas canceladas por falta de conferência.",
+          "Separar preparação técnica e retirada."
+        ]
+      },
+      {
+        "criterion": "Baixa procura",
+        "values": [
+          "Contagem de pedidos sem informação de quem desistiu.",
+          "Investigar tentativas e desistências antes de atribuir causa."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n3-t07-l01-s01",
+      "title": "Ata de priorização",
+      "sourceText": "O balcão anotou que trabalhadores em turno diurno procuraram o mesmo equipamento depois do fechamento. Também registrou retirada cancelada por falta de conferência. Para a primeira semana há equipe para um turno alternativo, mas ainda falta técnico para uma mudança permanente.",
+      "citation": "Método Alpha. Texto didático autoral.",
+      "contextClues": [
+        "Separe a evidência de cada barreira.",
+        "Identifique o que depende de outro recurso."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Ata fictícia de uma equipe de empréstimo.",
+        "centralThesis": "Uma intervenção inicial pode testar o horário sem afirmar que corrige a operação técnica.",
+        "conceptLink": "O recorte da ação acompanha a barreira demonstrada e a capacidade presente."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n3-t07-l01-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C6-H18",
+      "context": "Um serviço fecha às 16h; pessoas ouvidas relatam que chegam depois do fim do expediente. Um relatório também lista móveis antigos.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que medida responde à barreira demonstrada?",
+      "options": {
+        "A": "Testar a abertura em horário posterior ao expediente do público ouvido.",
+        "B": "Substituir primeiro o mobiliário antigo.",
+        "C": "Antecipar o fechamento para as 15h.",
+        "D": "Garantir acesso a toda a cidade com um único turno.",
+        "E": "Tratar a baixa presença como preferência comprovada por ficar em casa."
+      },
+      "answer": "A",
+      "resolutionSummary": "A medida enfrenta a incompatibilidade temporal indicada nos relatos; a idade dos móveis não explica essa dificuldade.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A medida enfrenta a incompatibilidade temporal indicada nos relatos; a idade dos móveis não explica essa dificuldade."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O relatório não liga os móveis ao horário de chegada."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A ação encurta a janela disponível e agrava o obstáculo."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Um teste localizado não garante cobertura universal."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A contagem de presença não revela preferência sem investigar a barreira."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l01-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H22",
+      "context": "Uma contagem registra desistências crescentes. Só uma observação de campo mostra que pedidos incompletos precisam voltar à mesma fila.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Como usar as fontes para decidir a primeira ação?",
+      "options": {
+        "A": "Usar o total de desistências como prova de que ninguém sabe ler.",
+        "B": "Fechar a fila para eliminar todos os retornos.",
+        "C": "Atualizar o modelo das cadeiras do saguão.",
+        "D": "Testar apoio para completar o pedido antes da fila e acompanhar se o retorno diminui.",
+        "E": "Aplicar o mesmo teste a qualquer serviço sem examinar a fila local."
+      },
+      "answer": "D",
+      "resolutionSummary": "A observação indica uma etapa que a equipe pode mudar; a contagem ajuda a avaliar o efeito sem presumir causa única.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A contagem é um resultado e não informa essa característica."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Excluir atendimento não enfrenta a dificuldade de completar pedidos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A proposta não altera a etapa identificada na observação."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A observação indica uma etapa que a equipe pode mudar; a contagem ajuda a avaliar o efeito sem presumir causa única."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O mecanismo foi observado neste processo e deve ser conferido em outros contextos."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l01-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C7-H23",
+      "context": "O centro recebeu reclamações de saguão quente e falta de comprovante após inscrição. O projeto deseja priorizar a confirmação de vagas.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual ação corresponde ao objetivo?",
+      "options": {
+        "A": "Resfriar o saguão e considerar resolvida a confirmação.",
+        "B": "Emitir confirmação consultável quando a inscrição for processada.",
+        "C": "Suspender a confirmação para reduzir dúvidas.",
+        "D": "Prometer que todo inscrito sempre terá vaga.",
+        "E": "Mudar o nome da iniciativa de inscrição."
+      },
+      "answer": "B",
+      "resolutionSummary": "O comprovante informa a situação da inscrição e incide diretamente sobre a dificuldade priorizada.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A medida responde a outra queixa e não comprova a inscrição."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "O comprovante informa a situação da inscrição e incide diretamente sobre a dificuldade priorizada."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A retirada aumenta a incerteza do público inscrito."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Confirmar a situação não garante aprovação de todo pedido."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A alteração não informa o desfecho de cada pedido."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l01-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Há falta de pessoal e um sistema que perde os horários selecionados. A manutenção do sistema pode começar hoje; a contratação exige um novo orçamento.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual proposta delimita duas etapas viáveis?",
+      "options": {
+        "A": "Aguardar novas contratações e manter a perda de horários sem ação.",
+        "B": "Corrigir a perda de horários, registrar casos remanescentes e dimensionar a equipe para o orçamento seguinte.",
+        "C": "Suprimir toda referência ao quadro reduzido.",
+        "D": "Afirmar que a manutenção aumentará automaticamente a equipe.",
+        "E": "Estudar apenas o modelo do computador usado pelo público."
+      },
+      "answer": "B",
+      "resolutionSummary": "A sequência enfrenta uma falha já corrigível e deixa a ampliação de pessoal ligada a prazo e evidência.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A manutenção disponível permite agir sobre uma barreira imediata."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "A sequência enfrenta uma falha já corrigível e deixa a ampliação de pessoal ligada a prazo e evidência."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Priorizar a correção técnica não elimina a outra causa."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A intervenção técnica não cria postos de trabalho."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O modelo isolado não organiza solução técnica e reforço de pessoal."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l01-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H22",
+      "context": "Em duas unidades houve queda de frequência. Só a primeira cortou o turno noturno; nas duas, a ponte de acesso foi interditada. O texto atribui toda a queda ao corte do turno.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que revisão da prioridade é mais justificada?",
+      "options": {
+        "A": "Presumir corte noturno nas duas unidades.",
+        "B": "Garantir que reabrir a ponte explicará toda variação.",
+        "C": "Contar as quedas juntas e manter a mesma atribuição causal.",
+        "D": "Ajustar o nome da unidade que fecha à noite.",
+        "E": "Investigar a barreira de deslocamento comum e testar o efeito dos horários especificamente na primeira unidade."
+      },
+      "answer": "E",
+      "resolutionSummary": "A queda na segunda sem corte de turno impede tratar a redução do horário como explicação única para as duas unidades.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O enunciado identifica o corte em apenas uma delas."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A comparação sugere a hipótese, mas não isola todos os fatores."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A soma apaga a diferença relevante entre as condições."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A nomenclatura não distingue os mecanismos possíveis."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A queda na segunda sem corte de turno impede tratar a redução do horário como explicação única para as duas unidades."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l01-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H18",
+      "context": "O desenvolvimento mostra dificuldade na leitura de avisos e falha de equipamento. Na conclusão, o texto propõe revisar os avisos primeiro.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que frase mantém a outra causa no projeto?",
+      "options": {
+        "A": "Revisar avisos provará que os equipamentos funcionam.",
+        "B": "Deixar de observar falhas técnicas definitivamente.",
+        "C": "Garantir substituição imediata de todo equipamento da rede.",
+        "D": "A equipe registrará falhas de equipamento e usará os registros para decidir a manutenção na etapa seguinte.",
+        "E": "Acrescentar mais exemplos de estilo de aviso."
+      },
+      "answer": "D",
+      "resolutionSummary": "A frase delimita uma tarefa posterior e indica como ela será orientada, sem prometer que o aviso reparará equipamentos.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A comunicação não verifica a integridade técnica dos aparelhos."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A causa permanece no desenvolvimento e requer acompanhamento."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Não houve demonstração de capacidade nem de necessidade universal."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A frase delimita uma tarefa posterior e indica como ela será orientada, sem prometer que o aviso reparará equipamentos."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Isso não organiza o tratamento do problema técnico."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l01-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Um mapa mostra trajeto longo até um posto. Uma observação indica que quem chega desiste quando não encontra a fila correta. Há recursos para instalar sinalização no posto, mas não para mudar sua localização.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual prioridade respeita alcance e diagnóstico?",
+      "options": {
+        "A": "Declarar resolvido também o trajeto distante pela instalação de placas internas.",
+        "B": "Trocar o posto de lugar imediatamente apesar da restrição descrita.",
+        "C": "Sinalizar as filas para reduzir desistências após a chegada e manter o deslocamento como barreira a investigar noutra etapa.",
+        "D": "Contar placas instaladas e chamar o total de pessoas atendidas.",
+        "E": "Tomar o mapa como prova de que absolutamente ninguém chega."
+      },
+      "answer": "C",
+      "resolutionSummary": "A ação incide no problema que pode ser enfrentado com os recursos atuais; sua avaliação precisa refletir essa etapa.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "As placas não alteram o deslocamento anterior à chegada."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A mudança local não tem recurso disponível neste momento."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A ação incide no problema que pode ser enfrentado com os recursos atuais; sua avaliação precisa refletir essa etapa."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Quantidade de placas não mede desistência nem atendimento."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A observação registra pessoas que chegaram ao posto."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n3-t07-l01-c01",
+      "kind": "definicao",
+      "front": "Como separar uma baixa contagem de presença da causa que uma intervenção pode enfrentar?",
+      "back": "Use a contagem como resultado e procure evidência de uma etapa que impeça chegar, solicitar ou concluir o atendimento."
+    },
+    {
+      "id": "por-n3-t07-l01-c02",
+      "kind": "relacao",
+      "front": "Que critérios justificam tratar uma barreira antes de outra?",
+      "back": "Considere o dano, o público afetado, a evidência do mecanismo e as condições reais de agir agora."
+    },
+    {
+      "id": "por-n3-t07-l01-c03",
+      "kind": "pegadinha",
+      "front": "Que frase pode registrar uma causa ainda não enfrentada sem prometer solução imediata?",
+      "back": "Nomeie a barreira, diga qual dado ou recurso falta e indique quando a revisão poderá ocorrer."
+    },
+    {
+      "id": "por-n3-t07-l01-c04",
+      "kind": "relacao",
+      "front": "Como interpretar quedas semelhantes em dois locais com condições diferentes?",
+      "back": "Procure fatores comuns e teste os fatores exclusivos no local em que ocorrem antes de generalizar a explicação."
+    }
+  ]
+}

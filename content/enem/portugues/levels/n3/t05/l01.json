@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n3-t05-l01",
+  "subjectId": "portugues",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Mapear locutor, destinatário e posição de fala",
+  "subtitle": "Atribua posições e responsabilidades às vozes de um texto em circulação.",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Distinguir locutor, vozes citadas e público projetado.",
+    "Inferir de que posição social ou institucional se fala e quais responsabilidades ficam visíveis."
+  ],
+  "prerequisites": [
+    "por-n3-t04-l05"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Um conselho publica uma nota com depoimentos de comerciantes. Seu técnico explica a regra, os comerciantes avaliam os efeitos e o editor escolhe um título. O texto reúne posições que não podem ser atribuídas a uma voz única.",
+    "enemAngle": "Registre quem fala, a quem se dirige, de onde fala e o que a situação permite afirmar. Use verbos de elocução, pronomes e assinaturas como evidência.",
+    "concepts": [
+      {
+        "title": "Locutor e voz citada",
+        "explanation": "O locutor organiza o texto; a fala citada pode defender posição própria. Observe sinais de atribuição para identificar a passagem entre vozes.",
+        "keyTerms": [
+          {
+            "term": "Voz citada",
+            "definition": "Posição introduzida por citação direta, indireta ou marca de fonte."
+          }
+        ]
+      },
+      {
+        "title": "Destinatário projetado",
+        "explanation": "Imperativos, conhecimentos pressupostos e escolhas lexicais indicam o tipo de interlocutor previsto pelo texto.",
+        "keyTerms": [
+          {
+            "term": "Destinatário projetado",
+            "definition": "Público configurado pelas instruções, referências e escolhas de linguagem."
+          }
+        ]
+      },
+      {
+        "title": "Posição de fala",
+        "explanation": "A condição em que alguém enuncia ajuda a explicar a finalidade e o alcance de sua fala. Atribuir posição exige evidências do texto, além da identidade nominal.",
+        "keyTerms": [
+          {
+            "term": "Posição enunciativa",
+            "definition": "Lugar institucional ou social a partir do qual se produz um enunciado."
+          }
+        ]
+      }
+    ]
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Mapa de vozes",
+    "items": [
+      "Marcação",
+      "Pergunta"
+    ],
+    "rows": [
+      {
+        "criterion": "Locutor",
+        "values": [
+          "Assinatura e trechos de ligação.",
+          "Quem apresenta as demais vozes?"
+        ]
+      },
+      {
+        "criterion": "Fonte citada",
+        "values": [
+          "Aspas, verbo de dizer e nome.",
+          "Quem assume essa afirmação específica?"
+        ]
+      },
+      {
+        "criterion": "Público",
+        "values": [
+          "Imperativos, termos e informações dadas por conhecidas.",
+          "Que leitor é chamado a agir ou compreender?"
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n3-t05-l01-s01",
+      "title": "Nota sobre a feira",
+      "sourceText": "A nota da administração diz: “Renove sua inscrição no mesmo guichê”. A associação de feirantes, ouvida no boletim comunitário, afirma que o guichê abre durante as vendas. O boletim explica como verificar os horários e indica ao poder público que reavalie o turno.",
+      "citation": "Método Alpha. Texto didático autoral.",
+      "contextClues": [
+        "Atribua cada instrução a sua fonte.",
+        "Identifique o público chamado a renovar a inscrição."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Conjunto autoral de nota e boletim ficcionais.",
+        "centralThesis": "O mesmo processo recebe instruções, críticas e encaminhamentos de vozes distintas.",
+        "conceptLink": "A atribuição impede confundir ordem da administração com avaliação da associação."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n3-t05-l01-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C6-H19",
+      "context": "“Segundo a associação, o plantão precisa de outra data. A secretaria informa que avaliará o pedido.”",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Quem defende mudar a data?",
+      "options": {
+        "A": "A associação citada na primeira frase.",
+        "B": "A secretaria, porque a mudança já foi aprovada.",
+        "C": "O autor do informe, como opinião pessoal indicada no trecho.",
+        "D": "Todos os usuários do balcão.",
+        "E": "A equipe que imprimiu o documento."
+      },
+      "answer": "A",
+      "resolutionSummary": "A locução “segundo a associação” atribui a reivindicação; a secretaria é responsável pela resposta posterior.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A locução “segundo a associação” atribui a reivindicação; a secretaria é responsável pela resposta posterior."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Avaliar o pedido não equivale a aprovar a mudança."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A reivindicação é explicitamente apresentada como fala atribuída."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O informe menciona uma associação, sem atestar consenso universal."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A impressão não define autoria da posição."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l01-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H22",
+      "context": "Um folheto começa “Você que já tem a carteirinha, confira a validade antes de ir”. A nota na fachada anuncia abertura para o público geral.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que diferença de destinação se observa?",
+      "options": {
+        "A": "Os dois textos se dirigem exclusivamente a quem tem carteirinha.",
+        "B": "O folheto proíbe toda entrada de pessoas cadastradas.",
+        "C": "Ambos orientam o público de todas as unidades do país.",
+        "D": "O folheto recorta quem já possui carteirinha; o aviso público tem abrangência maior.",
+        "E": "A diferença principal está no valor cobrado por entrada."
+      },
+      "answer": "D",
+      "resolutionSummary": "A primeira abertura explicita uma condição do destinatário, que não existe na nota geral.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A nota anuncia abertura para o público geral."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A fala pede conferência de validade, sem apresentar proibição geral."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Não há indicação de circulação nacional."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A primeira abertura explicita uma condição do destinatário, que não existe na nota geral."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "As fontes não mencionam cobrança."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l01-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C7-H23",
+      "context": "Um cartaz diz “Colabore com os outros motoristas: desligue o motor na fila”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que interlocutor o comando projeta?",
+      "options": {
+        "A": "Quem observa o estacionamento sem conduzir veículo.",
+        "B": "Quem dirige um veículo enquanto aguarda na fila.",
+        "C": "Quem já deixou a fila a pé.",
+        "D": "Quem fabrica as peças do motor.",
+        "E": "Toda pessoa que passa no local, em qualquer circunstância."
+      },
+      "answer": "B",
+      "resolutionSummary": "O imperativo supõe que o destinatário possa desligar o motor e se reconheça como parte do grupo.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A ação pedida depende de controlar o motor."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "O imperativo supõe que o destinatário possa desligar o motor e se reconheça como parte do grupo."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O comando se dirige ao condutor durante a espera."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A ação diz respeito ao seu uso imediato."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A expressão “outros motoristas” recorta o interlocutor."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l01-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H19",
+      "context": "A direção anuncia que o intervalo entre dois atendimentos cairá. Uma funcionária relata que o novo procedimento reduz o tempo no balcão, mas aumenta a preparação interna.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual leitura preserva os lugares de fala?",
+      "options": {
+        "A": "A trabalhadora anunciou a meta oficial em nome da direção.",
+        "B": "A direção comunica a meta de atendimento; a trabalhadora descreve o efeito observado no próprio processo de trabalho.",
+        "C": "As duas falas medem exclusivamente a preparação interna.",
+        "D": "A fala da funcionária mede toda unidade da rede.",
+        "E": "O tema das falas é o custo das caixas de arquivo."
+      },
+      "answer": "B",
+      "resolutionSummary": "As informações respondem a perguntas distintas e partem de posições diferentes na organização.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Ela descreveu preparação e tempo no balcão, sem formular anúncio oficial."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "As informações respondem a perguntas distintas e partem de posições diferentes na organização."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A primeira trata do intervalo entre atendimentos."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A observação se refere ao processo de trabalho relatado."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O material de arquivo não aparece no trecho."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l01-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Uma notícia intitula “Bairro adere ao novo ponto”. A reportagem reúne três falas de usuários acolhidos no primeiro dia e um comentário de moradora que não conseguia chegar ao local.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual avaliação considera voz, recorte e persuasão?",
+      "options": {
+        "A": "A moradora confirmou que o acesso era simples para ela.",
+        "B": "O título reproduz literalmente um enunciado coletivo documentado.",
+        "C": "O recorte é apenas um problema de tamanho do título.",
+        "D": "A reportagem investiga o material de construção do ponto.",
+        "E": "O título atribui adesão a todo o bairro, apoiando-se em vozes que não cobrem o universo e deixando em segundo plano a objeção de acesso."
+      },
+      "answer": "E",
+      "resolutionSummary": "A escolha editorial transforma adesões localizadas em uma posição coletiva e reduz a visibilidade da dificuldade registrada.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O comentário relata justamente a dificuldade de chegar."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "As fontes registram experiências individuais e não uma deliberação do bairro."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A generalização de autoria e representatividade muda o sentido do informe."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O foco é adesão e possibilidade de acesso."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A escolha editorial transforma adesões localizadas em uma posição coletiva e reduz a visibilidade da dificuldade registrada."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l01-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C8-H25",
+      "context": "Um editorial afirma “Sabemos que nossos associados entendem o procedimento”. Em seguida, usa siglas sem explicar seu sentido.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que escolha evidencia o destinatário provável?",
+      "options": {
+        "A": "O texto se dirige especialmente a quem desconhece todo o procedimento.",
+        "B": "Cada associado necessariamente conhece todas as siglas.",
+        "C": "O principal destinatário é quem vende papel de impressão.",
+        "D": "O possessivo “nossos associados” e o uso de termos presumidos como conhecidos.",
+        "E": "O possessivo não tem função no endereçamento do editorial."
+      },
+      "answer": "D",
+      "resolutionSummary": "O texto projeta leitores vinculados ao grupo e familiarizados com sua linguagem de trabalho.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "As siglas não explicadas pressupõem conhecimento prévio."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Projeção de público não comprova conhecimento de cada pessoa."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Nenhuma expressão identifica fornecedores como leitores."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "O texto projeta leitores vinculados ao grupo e familiarizados com sua linguagem de trabalho."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A expressão indica uma relação de pertencimento com o público."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l01-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H22",
+      "context": "Uma secretaria intitula “Moradores pedem fiscalização”, reproduzindo uma única fala em audiência. A ata completa mostra que a mesma pessoa também condicionou a fiscalização à publicação dos critérios.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Como reescrever com precisão enunciativa?",
+      "options": {
+        "A": "Todos os moradores aprovaram fiscalização sem condições.",
+        "B": "Falou-se de critérios.",
+        "C": "Uma participante pediu fiscalização, desde que os critérios fossem publicados.",
+        "D": "A participante recusou fiscalização em qualquer circunstância.",
+        "E": "Os critérios têm o mesmo tamanho que a ata."
+      },
+      "answer": "C",
+      "resolutionSummary": "A reformulação conserva a condição da voz efetivamente ouvida e deixa de atribuir a demanda ao conjunto dos moradores.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A informação reúne uma fala individual e inclui condição explícita."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A redução perde autoria, proposta e relação entre as duas informações."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A reformulação conserva a condição da voz efetivamente ouvida e deixa de atribuir a demanda ao conjunto dos moradores."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A fala admite fiscalização sob condição."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A extensão dos documentos não corrige a atribuição."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n3-t05-l01-c01",
+      "kind": "definicao",
+      "front": "Como diferenciar a voz que organiza uma matéria da fonte que aparece entre aspas?",
+      "back": "Observe quem assina e enquadra o texto e quem é identificado como autor da afirmação citada."
+    },
+    {
+      "id": "por-n3-t05-l01-c02",
+      "kind": "relacao",
+      "front": "Que marcas permitem reconhecer o destinatário projetado por um comunicado?",
+      "back": "Formas de tratamento, comandos, pressupostos de conhecimento e referências a vínculos com o grupo."
+    },
+    {
+      "id": "por-n3-t05-l01-c03",
+      "kind": "pegadinha",
+      "front": "Por que uma fala de audiência não autoriza automaticamente um título que atribui posição a todo o bairro?",
+      "back": "Uma fala documenta a posição de uma pessoa ou entidade identificada; a identificação coletiva depende de outra evidência."
+    },
+    {
+      "id": "por-n3-t05-l01-c04",
+      "kind": "relacao",
+      "front": "Como registrar no mapa de vozes uma discordância que aparece em uma fala atribuída?",
+      "back": "Nomeie o locutor, explicite o ponto de divergência e preserve condições ou ressalvas que limitam sua posição."
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n3-t05-l02",
+  "subjectId": "portugues",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Reconstruir implícitos, pressupostos e implicaturas",
+  "subtitle": "Separe o que se afirma, o que se toma por dado e o que precisa ser inferido.",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Testar pressupostos com transformação do enunciado.",
+    "Interpretar implicaturas sustentadas pelo contexto e pelo gênero."
+  ],
+  "prerequisites": [
+    "por-n3-t05-l01"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Em uma reunião, dizer “A recepção voltou a funcionar” apresenta a reabertura e pressupõe funcionamento anterior. Já “O expediente termina às cinco”, em resposta a um pedido às quatro e cinquenta, pode convidar à pressa sem ordená-la diretamente.",
+    "enemAngle": "Antes de chamar um sentido de implícito, teste se ele deriva de uma marca convencional ou se depende da situação de interlocução.",
+    "concepts": [
+      {
+        "title": "Afirmação e pressuposto",
+        "explanation": "A afirmação é a informação colocada em discussão. Expressões como “voltar a” podem tratar uma situação anterior como conhecida.",
+        "keyTerms": [
+          {
+            "term": "Pressuposto",
+            "definition": "Informação apresentada como pano de fundo por uma escolha linguística."
+          }
+        ]
+      },
+      {
+        "title": "Teste de persistência",
+        "explanation": "Questione ou negue o conteúdo principal e observe o que tende a permanecer. O contexto pode negar explicitamente a existência do pano de fundo.",
+        "keyTerms": [
+          {
+            "term": "Projeção",
+            "definition": "Persistência de um pressuposto em construções como pergunta ou negação."
+          }
+        ]
+      },
+      {
+        "title": "Implicatura contextual",
+        "explanation": "Um interlocutor pode sugerir recusa, urgência ou ressalva sem dizer cada uma dessas coisas. Teste se a interpretação mudaria em outro contexto e se pode ser cancelada sem contradição.",
+        "keyTerms": [
+          {
+            "term": "Implicatura",
+            "definition": "Sentido inferido a partir do uso situado do enunciado."
+          }
+        ]
+      }
+    ]
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Como testar o implícito",
+    "items": [
+      "Exemplo",
+      "Operação"
+    ],
+    "rows": [
+      {
+        "criterion": "Afirmação",
+        "values": [
+          "O posto retornou às atividades.",
+          "Identificar o que se afirma ter ocorrido."
+        ]
+      },
+      {
+        "criterion": "Pressuposto",
+        "values": [
+          "Já havia funcionado anteriormente.",
+          "Colocar esse retorno em pergunta e conferir o pano de fundo."
+        ]
+      },
+      {
+        "criterion": "Implicatura",
+        "values": [
+          "O prazo termina em dez minutos.",
+          "Testar se sugere pressa naquela conversa."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n3-t05-l02-s01",
+      "title": "Na mesa de inscrição",
+      "sourceText": "“O guichê voltou a aceitar requerimentos”, disse a funcionária. “Posso enviar o meu amanhã?”, perguntou o visitante. Ela respondeu: “O prazo vence hoje, às cinco”. Depois, acrescentou que pedidos já abertos no portal poderiam ser finalizados amanhã.",
+      "citation": "Método Alpha. Texto didático autoral.",
+      "contextClues": [
+        "Separe retorno do prazo.",
+        "Observe o efeito da informação adicional sobre a interpretação da resposta."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Diálogo autoral em um atendimento fictício.",
+        "centralThesis": "Uma marca verbal e uma resposta indireta acionam inferências de naturezas diferentes.",
+        "conceptLink": "A ressalva posterior limita a conclusão de que todo pedido precisaria ser apresentado naquele dia."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n3-t05-l02-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C6-H19",
+      "context": "“A equipe voltou a aceitar pedidos de visitação no período da tarde.”",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que informação é pressuposta por “voltou a”?",
+      "options": {
+        "A": "A equipe nunca aceitou pedidos de visitação à tarde.",
+        "B": "Em um momento anterior, a equipe aceitava esses pedidos à tarde.",
+        "C": "Todos os pedidos apresentados serão atendidos.",
+        "D": "A visitação acontece somente à tarde.",
+        "E": "O aviso especifica a localização das visitas."
+      },
+      "answer": "B",
+      "resolutionSummary": "A construção apresenta uma retomada e toma como antecedente que a atividade já ocorrera.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A ideia de retorno requer uma ocorrência anterior."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "A construção apresenta uma retomada e toma como antecedente que a atividade já ocorrera."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A frase descreve aceitação de pedidos, não garantia de resultado."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O horário qualifica os pedidos aceitos, sem cobrir toda visitação."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A localização não é fornecida."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l02-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H19",
+      "context": "Perguntada se poderia acompanhar uma inspeção às 17h, uma pessoa responde “Meu ônibus sai às 17h10”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que leitura o contexto favorece?",
+      "options": {
+        "A": "Ela afirma expressamente que não acompanhará a inspeção.",
+        "B": "Ela diz que não usa transporte por ônibus.",
+        "C": "Ela jamais poderá acompanhar inspeções.",
+        "D": "Ela propõe que todos viajem pelo mesmo itinerário.",
+        "E": "Ela sugere que não tem tempo para acompanhar uma inspeção que a faria perder o ônibus."
+      },
+      "answer": "E",
+      "resolutionSummary": "A relação entre pergunta e horário permite inferir uma restrição prática, sem que a frase diga literalmente “não”.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O horário é explícito; a indisponibilidade é inferida no contexto."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A resposta descreve o horário do ônibus que pretende usar."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O horário se refere à ocasião apresentada."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A resposta não convida outras pessoas a viajar."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A relação entre pergunta e horário permite inferir uma restrição prática, sem que a frase diga literalmente “não”."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l02-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C7-H22",
+      "context": "“A oficina deixou de abrir aos domingos?”",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual informação tende a permanecer mesmo em forma de pergunta?",
+      "options": {
+        "A": "A oficina abria aos domingos em algum momento anterior.",
+        "B": "A oficina atualmente abre todo domingo.",
+        "C": "A oficina abria também aos sábados e feriados.",
+        "D": "A abertura aos domingos já cessou definitivamente.",
+        "E": "O endereço da oficina foi alterado."
+      },
+      "answer": "A",
+      "resolutionSummary": "Pergunta-se se a prática cessou; seu estado anterior é apresentado como pano de fundo.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "Pergunta-se se a prática cessou; seu estado anterior é apresentado como pano de fundo."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Isso é justamente o que está em questão."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A construção não informa outros dias."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A oração é interrogativa e não afirma cessação."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O endereço está fora da questão."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l02-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H23",
+      "context": "Alguém pergunta se ainda é possível emitir uma via impressa. O atendente diz “O toner só chega amanhã”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que função a resposta desempenha no contexto?",
+      "options": {
+        "A": "Sugere a impossibilidade de imprimir naquele dia, dadas as condições do equipamento.",
+        "B": "Informa apenas a marca do toner.",
+        "C": "Garante a impressão imediata naquele momento.",
+        "D": "Exclui para sempre a possibilidade de impressão em papel.",
+        "E": "Convida o usuário a comprar outra impressora."
+      },
+      "answer": "A",
+      "resolutionSummary": "A informação sobre a reposição tem pertinência como razão implícita para adiar a impressão.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A informação sobre a reposição tem pertinência como razão implícita para adiar a impressão."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A fala fornece o prazo de chegada, não a marca."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A condição mencionada aponta falta do insumo naquele dia."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A reposição está prevista para o dia seguinte."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O atendimento não dá essa instrução."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l02-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Em uma chamada, “Até Ana conseguiu enviar o formulário”. A comissão usa a frase para dizer que o procedimento foi fácil.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que sentido a escolha de “até” introduz?",
+      "options": {
+        "A": "Confirma que Ana não enviou o formulário.",
+        "B": "Comprova incapacidade permanente de Ana para preencher formulários.",
+        "C": "Mostra que a comissão mediu todas as taxas de sucesso.",
+        "D": "Coloca Ana numa posição em que o sucesso parecia menos esperado, embora não informe por quê.",
+        "E": "É totalmente equivalente a dizer que Ana enviou, sem acrescentar perspectiva."
+      },
+      "answer": "D",
+      "resolutionSummary": "A partícula organiza uma escala de expectativas. A causa da expectativa precisa de evidência adicional.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O enunciado afirma explicitamente que ela conseguiu."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A posição na escala não fornece esse diagnóstico."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Uma expressão escalar não constitui medida de frequência."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A partícula organiza uma escala de expectativas. A causa da expectativa precisa de evidência adicional."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "“Até” acrescenta a avaliação de que o caso parece extremo."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l02-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H19",
+      "context": "Uma proposta de compra recebe a resposta “O comitê só aprova itens com justificativa técnica”. A equipe ainda não apresentou essa justificativa.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual conclusão é razoável naquele contexto?",
+      "options": {
+        "A": "A justificativa garante aprovação por si só.",
+        "B": "O comitê aprovou o item mesmo reconhecendo a falta.",
+        "C": "A proposta provavelmente não será aprovada até receber a justificativa exigida.",
+        "D": "A resposta informa apenas que existe um comitê.",
+        "E": "O comitê ordenou mudança de endereço do projeto."
+      },
+      "answer": "C",
+      "resolutionSummary": "A regra e a situação atual sustentam a inferência de impedimento, sem definir se a justificativa será suficiente.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A frase estabelece requisito, não garantia."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Nenhuma aprovação foi informada."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A regra e a situação atual sustentam a inferência de impedimento, sem definir se a justificativa será suficiente."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A condição de aprovação é a parte relevante do enunciado."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A resposta não trata de localização."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l02-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H22",
+      "context": "“Há moradores que aceitam a mudança”, diz a mediadora em resposta a “Todos concordaram?”. Depois ela acrescenta “Na verdade, só consultei dois”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que leitura distingue a afirmação da inferência inicial?",
+      "options": {
+        "A": "A primeira frase comprova que a maioria é contrária à mudança.",
+        "B": "A mediadora disse literalmente que ninguém aceitou.",
+        "C": "A primeira frase afirma alguma aceitação e sugere ausência de consenso naquele contexto; a ressalva revela que o alcance da consulta não permite estimar a posição geral.",
+        "D": "As duas consultas são suficientes para identificar toda posição do bairro.",
+        "E": "A ressalva só muda quando ocorreram as conversas."
+      },
+      "answer": "C",
+      "resolutionSummary": "Responder com uma afirmação mais fraca pode implicar que não se sustenta consenso; a nota posterior limita também a base empírica.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A afirmação existencial e as duas consultas não determinam maioria."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A frase inicial afirma a existência de aceitação."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "Responder com uma afirmação mais fraca pode implicar que não se sustenta consenso; a nota posterior limita também a base empírica."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A limitação da consulta impede essa extrapolação."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A nota muda o alcance da evidência, não apenas a cronologia."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n3-t05-l02-c01",
+      "kind": "definicao",
+      "front": "Que interpretação de “voltou a fazer” costuma persistir quando o enunciado vira pergunta?",
+      "back": "Que a atividade ocorreu anteriormente, ainda que se pergunte se ocorreu novamente."
+    },
+    {
+      "id": "por-n3-t05-l02-c02",
+      "kind": "relacao",
+      "front": "Como testar se um sentido inferido é uma implicatura contextual?",
+      "back": "Imagine a frase em outro diálogo ou acrescente uma ressalva que cancele a leitura sem negar a informação literal."
+    },
+    {
+      "id": "por-n3-t05-l02-c03",
+      "kind": "pegadinha",
+      "front": "O que “até” acrescenta em “até Ana conseguiu” sem explicar a causa dessa expectativa?",
+      "back": "Apresenta o sucesso de Ana como menos esperado numa escala implícita, mas deixa em aberto o motivo."
+    },
+    {
+      "id": "por-n3-t05-l02-c04",
+      "kind": "relacao",
+      "front": "O que uma resposta mais fraca que a pergunta pode sugerir em uma conversa pública?",
+      "back": "Pode sinalizar que o locutor não assume a versão mais forte; isso não autoriza determinar a magnitude do desacordo."
+    }
+  ]
+}

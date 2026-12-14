@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n3-t05-l03",
+  "subjectId": "portugues",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Distinguir relato, avaliação e modalização",
+  "subtitle": "Identifique o que o texto registra, o que avalia e quanto assume sobre cada afirmação.",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Separar registro verificável, avaliação e hipótese.",
+    "Comparar marcas de certeza, obrigação, atribuição e ocultação de agente."
+  ],
+  "prerequisites": [
+    "por-n3-t05-l02"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Um informativo pode registrar que houve três adiamentos e chamá-los de “desnecessários”. Outro pode escrever que novos adiamentos “poderão ocorrer”. Leia cada expressão pelo que o produtor assume e pelo que deixa em aberto.",
+    "enemAngle": "Na comparação de versões, circule verbos modais, qualificadores e verbos de elocução. Teste se a reformulação altera a responsabilidade ou o compromisso com o conteúdo.",
+    "concepts": [
+      {
+        "title": "Relato e avaliação",
+        "explanation": "Uma contagem ou data pode ser conferida dentro do recorte da fonte. Um qualificativo indica como o locutor julga o fato e precisa de sustentação se for contestado.",
+        "keyTerms": [
+          {
+            "term": "Avaliação",
+            "definition": "Atribuição de valor ou qualidade a um fato ou situação."
+          }
+        ]
+      },
+      {
+        "title": "Modalização",
+        "explanation": "Expressões indicam possibilidade, certeza ou obrigação. O contexto diferencia “deve” como previsão de “deve” como determinação.",
+        "keyTerms": [
+          {
+            "term": "Modalidade",
+            "definition": "Grau de compromisso ou tipo de relação que o locutor estabelece com o que diz."
+          }
+        ]
+      },
+      {
+        "title": "Agente e atribuição",
+        "explanation": "A voz passiva sem agente apaga quem toma uma decisão. Já “segundo” marca de quem é uma avaliação, sem fazer da própria redação sua autora.",
+        "keyTerms": [
+          {
+            "term": "Responsabilização",
+            "definition": "Possibilidade de identificar a fonte de uma afirmação ou quem realiza uma ação."
+          }
+        ]
+      }
+    ]
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Três tarefas na leitura",
+    "items": [
+      "Sinal",
+      "Efeito"
+    ],
+    "rows": [
+      {
+        "criterion": "Registro",
+        "values": [
+          "Foram três adiamentos.",
+          "Apresenta dado que pode ser conferido."
+        ]
+      },
+      {
+        "criterion": "Avaliação",
+        "values": [
+          "Três adiamentos desnecessários.",
+          "Acrescenta um juízo sobre a decisão."
+        ]
+      },
+      {
+        "criterion": "Possibilidade",
+        "values": [
+          "Novos adiamentos podem ocorrer.",
+          "Abre uma hipótese, sem confirmar seu desfecho."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n3-t05-l03-s01",
+      "title": "Três formulações do mesmo aviso",
+      "sourceText": "O registro do centro informa: “Duas sessões foram adiadas”. A associação qualifica os adiamentos como “evitáveis”. Em sua resposta, a coordenação escreve: “As próximas sessões poderão mudar caso a vistoria não termine”. Nenhuma das notas diz quem tomou as duas decisões anteriores.",
+      "citation": "Método Alpha. Texto didático autoral.",
+      "contextClues": [
+        "Separe o dado e o julgamento.",
+        "Localize a condição que mantém a decisão futura em aberto."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Sequência autoral de três comunicações fictícias.",
+        "centralThesis": "As vozes assumem graus diferentes de compromisso e não identificam a autoria da decisão inicial.",
+        "conceptLink": "Dado, avaliação atribuída e previsão condicional realizam operações diferentes."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n3-t05-l03-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C6-H19",
+      "context": "“A vistoria terminou às 17h, num atraso injustificável”, diz o boletim de um sindicato.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual expressão formula a avaliação?",
+      "options": {
+        "A": "“Às 17h”, porque todo horário contém juízo explícito.",
+        "B": "“Terminou”, que informa apenas um possível início.",
+        "C": "“Num atraso injustificável”.",
+        "D": "“Diz o boletim”, que identifica quem fabricou o relógio.",
+        "E": "Toda a frase prova que a administração sempre age mal."
+      },
+      "answer": "C",
+      "resolutionSummary": "O horário é um dado, enquanto a segunda expressão avalia se havia justificativa para o atraso.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A hora localiza o acontecimento sem avaliá-lo por si só."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O verbo registra o fim da vistoria e não traz por si o juízo destacado."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "O horário é um dado, enquanto a segunda expressão avalia se havia justificativa para o atraso."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A marca atribui a fala ao boletim e não discute fabricação."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A avaliação se refere a uma ocorrência."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l03-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H22",
+      "context": "A nota original diz “A rota poderá mudar”. A manchete anuncia “Trajeto vai mudar amanhã”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual diferença de compromisso aparece?",
+      "options": {
+        "A": "A nota original é mais categórica que a manchete.",
+        "B": "A única mudança é a escolha entre “rota” e “trajeto”.",
+        "C": "A manchete comprova que toda rota da cidade mudará.",
+        "D": "A manchete apresenta como certa e datada uma alteração que a nota deixava em aberto.",
+        "E": "O contraste se deve ao tipo de veículo que circula."
+      },
+      "answer": "D",
+      "resolutionSummary": "A nota contém uma possibilidade; a manchete elimina a incerteza e acrescenta informação temporal não dada.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "“Poderá” expressa possibilidade, enquanto a manchete afirma o fato."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A alteração de certeza e prazo é decisiva para a leitura."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "“Trajeto” remete ao trecho em discussão, sem amplitude universal."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A nota contém uma possibilidade; a manchete elimina a incerteza e acrescenta informação temporal não dada."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O veículo não foi especificado."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l03-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C7-H23",
+      "context": "Num aviso ao público: “Quem quiser registrar a ocorrência deve apresentar comprovante no balcão”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual função “deve” desempenha na frase?",
+      "options": {
+        "A": "Marca uma hipótese da equipe sobre o clima.",
+        "B": "Informa que o comprovante já foi apresentado.",
+        "C": "Determina a aceitação universal de qualquer documento.",
+        "D": "Indica uma exigência do procedimento.",
+        "E": "Cita uma fala pessoal de quem já usou o serviço."
+      },
+      "answer": "D",
+      "resolutionSummary": "Na instrução ao público, a apresentação do comprovante aparece como requisito de registro.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O trecho regula um procedimento e não prevê condições climáticas."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O verbo orienta uma ação que o usuário precisa realizar."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A frase exige um comprovante, sem ampliar os tipos aceitos."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "Na instrução ao público, a apresentação do comprovante aparece como requisito de registro."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O aviso apresenta uma regra, sem citação de experiência individual."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l03-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H19",
+      "context": "“Dois grupos foram retirados da lista”, registra uma circular. A ata diz que a secretaria retirou os grupos por duplicidade de inscrição.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "O que a ata permite recuperar que a circular deixa implícito?",
+      "options": {
+        "A": "Quem tomou a decisão e qual foi sua justificativa.",
+        "B": "Que os grupos se retiraram por decisão própria.",
+        "C": "Que o número de grupos deixou de ser dois.",
+        "D": "Que a passiva torna impossível identificar o agente em qualquer contexto.",
+        "E": "Que a lista trata de categorias diferentes de transporte."
+      },
+      "answer": "A",
+      "resolutionSummary": "A passiva da circular dá foco aos grupos; a ata explicita o agente e a causa da retirada.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A passiva da circular dá foco aos grupos; a ata explicita o agente e a causa da retirada."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A ata atribui a retirada à secretaria."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A distinção envolve agência e motivo, não a contagem."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O agente pode estar expresso ou ser recuperado por outra fonte."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O assunto da inscrição não identifica transporte."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l03-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Uma redação transforma “Moradores consideraram brusca a mudança de horários” em “A mudança ocorreu brusca e injustamente”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual diagnóstico conserva a distinção entre vozes?",
+      "options": {
+        "A": "A nova frase mantém atribuição explícita aos moradores.",
+        "B": "A reescrita assume uma avaliação antes atribuída a moradores e acrescenta um juízo de injustiça.",
+        "C": "A troca afeta só a posição do adjetivo.",
+        "D": "O primeiro período prova que todo morador rejeitou a mudança.",
+        "E": "A reescrita serve para registrar o tamanho dos grupos ouvidos."
+      },
+      "answer": "B",
+      "resolutionSummary": "A mudança desloca o responsável pela avaliação e intensifica o conteúdo que a fonte efetivamente sustentava.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A indicação da fonte desaparece na reescrita."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "A mudança desloca o responsável pela avaliação e intensifica o conteúdo que a fonte efetivamente sustentava."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A versão introduz “injustamente” e transforma fala atribuída em juízo do redator."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Uma referência genérica a moradores não implica unanimidade."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Nenhuma versão fornece essa quantidade."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l03-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H22",
+      "context": "“O material deve chegar amanhã”, diz a equipe, em resposta a pedido de previsão. O mesmo verbo aparece no regulamento: “O transportador deve entregar nota fiscal”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que distinção o contexto autoriza?",
+      "options": {
+        "A": "Nas duas frases “deve” é sempre previsão.",
+        "B": "O regulamento só informa uma entrega já realizada.",
+        "C": "As duas frases descrevem o mesmo tipo de compromisso apenas por usar o mesmo verbo.",
+        "D": "O contraste depende do modelo de transporte adotado.",
+        "E": "No primeiro uso há previsão; no segundo, obrigação do transportador."
+      },
+      "answer": "E",
+      "resolutionSummary": "A situação de cada enunciado permite distinguir expectativa sobre um evento de exigência normativa.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O regulamento determina uma ação, sem estimar se ocorrerá."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A norma estabelece o que precisa ser feito."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A construção e o gênero alteram a modalidade."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Não houve indicação de veículo."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A situação de cada enunciado permite distinguir expectativa sobre um evento de exigência normativa."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t05-l03-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C6-H19",
+      "context": "O vice-presidente diz “Uma alteração poderia reduzir filas, se a equipe tivesse mais turnos”. Uma publicação reescreve: “Vice-presidente promete reduzir filas ampliando turnos”.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que edição preserva atribuição, condição e compromisso?",
+      "options": {
+        "A": "O vice-presidente confirmou novos turnos e garantiu o fim das filas.",
+        "B": "O vice-presidente falou sobre filas.",
+        "C": "A equipe já ampliou turnos porque a fila diminuiu.",
+        "D": "O vice-presidente contestou o preço do transporte.",
+        "E": "O vice-presidente avaliou que uma alteração poderia reduzir filas caso a equipe tivesse mais turnos."
+      },
+      "answer": "E",
+      "resolutionSummary": "A formulação conserva hipótese condicionada e evita atribuir ao locutor uma promessa que não foi feita.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A fala não confirma novos turnos nem afirma resultado certo."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A redução perde a condição e o estatuto hipotético da afirmação."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A alternativa inverte a relação e apresenta ações ainda não informadas."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O preço do transporte não é objeto da declaração."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A formulação conserva hipótese condicionada e evita atribuir ao locutor uma promessa que não foi feita."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n3-t05-l03-c01",
+      "kind": "definicao",
+      "front": "Que distinção fazer entre o horário registrado e a expressão “atraso injustificável”?",
+      "back": "O horário situa o fato; a expressão formula uma avaliação que exige justificativa se for questionada."
+    },
+    {
+      "id": "por-n3-t05-l03-c02",
+      "kind": "relacao",
+      "front": "Quando “deve” indica obrigação e quando indica possibilidade provável?",
+      "back": "Use o gênero e a situação: um regulamento pode impor uma tarefa, enquanto uma resposta sobre chegada pode estimar o que ocorrerá."
+    },
+    {
+      "id": "por-n3-t05-l03-c03",
+      "kind": "pegadinha",
+      "front": "O que se perde ao trocar “a secretaria retirou os grupos” por “os grupos foram retirados”?",
+      "back": "A ação se mantém, mas o agente que responde pela retirada deixa de aparecer."
+    },
+    {
+      "id": "por-n3-t05-l03-c04",
+      "kind": "relacao",
+      "front": "Por que “avaliou que poderia” não deve ser reescrito como “prometeu que vai”?",
+      "back": "A primeira forma relata uma possibilidade avaliada; a segunda atribui certeza e compromisso de execução ao locutor."
+    }
+  ]
+}

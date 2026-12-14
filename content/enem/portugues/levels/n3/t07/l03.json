@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n3-t07-l03",
+  "subjectId": "portugues",
+  "levelId": "n3",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Detalhar implementação e acompanhamento",
+  "subtitle": "Defina o que será feito, o que será entregue e como o efeito será observado.",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Distinguir insumo, ação, produto e resultado em uma intervenção.",
+    "Escolher indicadores com unidade, base e período coerentes com a finalidade."
+  ],
+  "prerequisites": [
+    "por-n3-t07-l02"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Um ponto de triagem quer reduzir devoluções de formulários incompletos. Comprar tablets é um insumo; orientar o público é uma ação. Atendimentos orientados são produto intermediário e a redução das devoluções é um resultado a avaliar.",
+    "enemAngle": "Compare o indicador com a finalidade. Se o indicador poderia crescer enquanto a barreira continua igual, ele provavelmente não mede sozinho o resultado.",
+    "concepts": [
+      {
+        "title": "Cadeia de implementação",
+        "explanation": "Organize recurso, tarefa, entrega e mudança esperada. Cada etapa responde a uma pergunta diferente.",
+        "keyTerms": [
+          {
+            "term": "Produto",
+            "definition": "Entrega gerada diretamente pela execução da ação."
+          }
+        ]
+      },
+      {
+        "title": "Indicador e base",
+        "explanation": "Defina o que se conta, entre quais casos e em que janela. Uma proporção pode informar melhor que uma contagem quando muda o volume de solicitações.",
+        "keyTerms": [
+          {
+            "term": "Denominador",
+            "definition": "Total de casos elegíveis para compor a proporção."
+          }
+        ]
+      },
+      {
+        "title": "Acompanhamento interpretável",
+        "explanation": "Registre a situação anterior e medidas comparáveis depois da intervenção. Anote mudanças simultâneas que dificultem atribuir causalidade.",
+        "keyTerms": [
+          {
+            "term": "Linha de base",
+            "definition": "Medida anterior à intervenção usada como referência de comparação."
+          }
+        ]
+      }
+    ]
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "O que acompanhar na triagem",
+    "items": [
+      "Etapa",
+      "Exemplo"
+    ],
+    "rows": [
+      {
+        "criterion": "Insumo",
+        "values": [
+          "Recurso mobilizado.",
+          "Tablets e horas de equipe."
+        ]
+      },
+      {
+        "criterion": "Produto",
+        "values": [
+          "Entrega da ação.",
+          "Pessoas orientadas antes do envio."
+        ]
+      },
+      {
+        "criterion": "Resultado",
+        "values": [
+          "Mudança na barreira.",
+          "Proporção de envios devolvidos por campo incompleto."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n3-t07-l03-s01",
+      "title": "Boletim de acompanhamento",
+      "sourceText": "Primeira semana: 120 formulários recebidos, 24 devolvidos por preenchimento incompleto. Após a orientação: 180 recebidos, 27 devolvidos pelo mesmo motivo. O boletim também registra um novo formulário implantado na semana da orientação.",
+      "citation": "Método Alpha. Texto didático autoral.",
+      "contextClues": [
+        "Compare contagem e proporção.",
+        "Localize a mudança ocorrida no mesmo período."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Registro didático fictício de um posto de triagem.",
+        "centralThesis": "As devoluções aumentaram em número e diminuíram proporcionalmente; houve outra mudança no mesmo período.",
+        "conceptLink": "Medir a barreira exige denominador e cuidado ao explicar a diferença."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n3-t07-l03-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C6-H18",
+      "context": "Um projeto compra tablets e usa os aparelhos em sessões de orientação. O relatório repete apenas o número de tablets comprados.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "O que esse número mede diretamente?",
+      "options": {
+        "A": "O número de pessoas orientadas.",
+        "B": "A redução comprovada de erros no cadastro.",
+        "C": "O insumo adquirido para a intervenção.",
+        "D": "A qualidade da orientação medida pela equipe.",
+        "E": "As dúvidas mais comuns dos usuários."
+      },
+      "answer": "C",
+      "resolutionSummary": "A contagem registra um recurso mobilizado; ainda seria preciso observar sua utilização e os efeitos sobre a barreira.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Comprar um aparelho não informa quantas pessoas receberam orientação."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Nenhum resultado de preenchimento foi apresentado."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A contagem registra um recurso mobilizado; ainda seria preciso observar sua utilização e os efeitos sobre a barreira."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Quantidade comprada não avalia a qualidade do atendimento."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "As notas de compra não descrevem dúvidas."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l03-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H22",
+      "context": "Uma ação pretende reduzir faltas em consultas agendadas por meio de lembretes. O serviço realiza mais agendamentos após a mudança.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual indicador compara melhor os períodos?",
+      "options": {
+        "A": "Contar apenas o total de mensagens enviadas.",
+        "B": "Dividir o total de consultas pelo total de aparelhos comprados.",
+        "C": "Chamar toda consulta agendada de consulta realizada.",
+        "D": "Proporção de faltas entre as consultas agendadas em cada período.",
+        "E": "Comparar a extensão textual dos lembretes."
+      },
+      "answer": "D",
+      "resolutionSummary": "Usar a base de agendamentos torna a ausência interpretável mesmo quando muda o tamanho do grupo atendido.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O indicador mede atividade, sem observar se alguém faltou."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Essa razão não mede ausência nas consultas marcadas."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Agendamento e comparecimento são etapas distintas."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "Usar a base de agendamentos torna a ausência interpretável mesmo quando muda o tamanho do grupo atendido."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O comprimento não indica o cumprimento dos agendamentos."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l03-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "LCT-C7-H23",
+      "context": "Uma equipe monta quatro espaços de leitura e mede a presença de participantes nos dois primeiros meses.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual dado é produto direto da montagem?",
+      "options": {
+        "A": "A mudança na presença de leitores.",
+        "B": "O valor gasto em materiais.",
+        "C": "A preferência do público por espaços fechados.",
+        "D": "Os quatro espaços disponibilizados.",
+        "E": "A data em que um autor lançou seu livro."
+      },
+      "answer": "D",
+      "resolutionSummary": "A disponibilização resulta imediatamente da montagem; a participação descreve o uso posterior.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A presença é um resultado de uso, e não uma entrega direta da montagem."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O custo registra insumo, sem indicar espaços concluídos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Não houve pesquisa de preferência na situação apresentada."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A disponibilização resulta imediatamente da montagem; a participação descreve o uso posterior."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Essa informação não integra a cadeia da intervenção."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l03-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Um plano usa um calendário online para reduzir viagens desnecessárias ao balcão. A coordenação relata apenas visualizações da página.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Que medida acrescenta informação sobre o efeito pretendido?",
+      "options": {
+        "A": "Contar deslocamentos sem atendimento, com motivo e período comparável antes e depois do calendário.",
+        "B": "Somar acessos à página e tratá-los como viagens evitadas.",
+        "C": "Inferir que ninguém perdeu viagem porque a página recebeu visitas.",
+        "D": "Apagar os motivos de deslocamentos improdutivos.",
+        "E": "Listar as fontes usadas na página por ordem alfabética."
+      },
+      "answer": "A",
+      "resolutionSummary": "O indicador observa diretamente a barreira evitada, enquanto visualizações informam somente alcance do canal.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "O indicador observa diretamente a barreira evitada, enquanto visualizações informam somente alcance do canal."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Uma visualização não comprova que um deslocamento deixou de ocorrer."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A conclusão exige observar o desfecho das tentativas de atendimento."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A classificação ajuda a distinguir causas que o calendário pode alcançar."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A organização textual não mede a mudança no atendimento."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l03-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H22",
+      "context": "Um posto mede erros em 200 protocolos de agosto. Em setembro recebe 300, alguns corrigidos antes do protocolo por uma nova triagem. A redação quer saber se o processo inteiro ficou mais fácil.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual ajuste torna a avaliação adequada?",
+      "options": {
+        "A": "Medir apenas a contagem de erros protocolados.",
+        "B": "Acompanhar tentativas desde a chegada, separando correção prévia, protocolo e desistência, com bases comparáveis.",
+        "C": "Contar toda correção prévia como protocolo concluído.",
+        "D": "Tratar agosto e setembro como bases idênticas em qualquer etapa.",
+        "E": "Comparar o tamanho físico dos formulários."
+      },
+      "answer": "B",
+      "resolutionSummary": "A taxa em protocolos pode omitir pessoas filtradas antes deles; a pergunta abrange toda a trajetória de quem tenta usar o serviço.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O dado não inclui o que aconteceu antes de o protocolo ser criado."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "A taxa em protocolos pode omitir pessoas filtradas antes deles; a pergunta abrange toda a trajetória de quem tenta usar o serviço."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Corrigir um campo não garante conclusão nem geração do protocolo."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O volume e o procedimento de entrada se alteraram."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Essa comparação não acompanha resultados do processo completo."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l03-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "LCT-C6-H18",
+      "context": "Após divulgar um novo guia, uma equipe registra aumento de chegadas no horário certo. Na mesma semana, também mudou o trajeto do ônibus.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual interpretação é sustentada?",
+      "options": {
+        "A": "Afirmar que apenas o guia causou o aumento.",
+        "B": "Dizer que o aumento não aconteceu.",
+        "C": "Tratar a mudança de trajeto como consequência da contagem de chegadas.",
+        "D": "Usar o resultado para definir o tipo de combustível do ônibus.",
+        "E": "Houve melhora no período, mas o guia e a mudança de trajeto não foram isolados."
+      },
+      "answer": "E",
+      "resolutionSummary": "A coincidência permite formular hipóteses e buscar comparação melhor, sem atribuir todo o efeito a uma única mudança.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "As duas mudanças ocorreram juntas na janela de observação."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O aumento foi registrado, embora sua causa siga em discussão."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A observação não estabelece essa direção de causalidade."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O estudo não envolve essa característica."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A coincidência permite formular hipóteses e buscar comparação melhor, sem atribuir todo o efeito a uma única mudança."
+        }
+      }
+    },
+    {
+      "id": "por-n3-t07-l03-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "LCT-C7-H24",
+      "context": "Uma proposta quer encurtar esperas sem piorar o atendimento de pessoas prioritárias. O relatório planeja medir apenas a média geral.",
+      "sourceCitation": "Método Alpha. Situação didática autoral.",
+      "command": "Qual conjunto de indicadores testa o objetivo inteiro?",
+      "options": {
+        "A": "Medir somente o número de lugares na sala de espera.",
+        "B": "Retirar todos os atendimentos prioritários da avaliação.",
+        "C": "Presumir que uma média menor equivale a melhora em cada grupo.",
+        "D": "Avaliar apenas quanto custou pintar a sala.",
+        "E": "Acompanhar espera por grupo e proporção de atendimentos concluídos, com recortes comparáveis."
+      },
+      "answer": "E",
+      "resolutionSummary": "A média sozinha pode ocultar piora num grupo; a conclusão dos atendimentos ajuda a identificar melhorias obtidas à custa de desistências.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Esse insumo não informa duração ou conclusão dos atendimentos."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Isso impede justamente verificar a condição de proteção proposta."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Médias agregadas podem esconder distribuições diferentes."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O gasto não mede espera nem proteção dos grupos."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A média sozinha pode ocultar piora num grupo; a conclusão dos atendimentos ajuda a identificar melhorias obtidas à custa de desistências."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n3-t07-l03-c01",
+      "kind": "definicao",
+      "front": "Que pergunta distingue produto imediato de resultado em um projeto de orientação ao público?",
+      "back": "Pergunte se o dado conta uma entrega da equipe ou uma mudança na barreira que motivou a intervenção."
+    },
+    {
+      "id": "por-n3-t07-l03-c02",
+      "kind": "relacao",
+      "front": "Quando comparar uma proporção é mais informativo que comparar a contagem de erros?",
+      "back": "Quando o número de tentativas muda entre períodos e os erros precisam ser interpretados em relação à base de cada janela."
+    },
+    {
+      "id": "por-n3-t07-l03-c03",
+      "kind": "pegadinha",
+      "front": "Que registro evita omitir quem desiste antes da formalização de um pedido?",
+      "back": "Acompanhe tentativas desde o primeiro contato e diferencie as que geraram protocolo das que pararam antes."
+    },
+    {
+      "id": "por-n3-t07-l03-c04",
+      "kind": "relacao",
+      "front": "Por que avaliar o tempo de espera por grupo, além da média geral?",
+      "back": "A média agregada pode diminuir mesmo que os tempos de um grupo prioritário piorem."
+    }
+  ]
+}
