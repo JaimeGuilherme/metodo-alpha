@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SEO_TITULO}}</title>
+<meta name="description" content="{{SEO_DESCRICAO}}">
+<meta name="theme-color" content="{{COR_PRIMARIA}}">
+<link rel="canonical" href="{{URL_CANONICA}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{SEO_TITULO}}">
+<meta property="og:description" content="{{SEO_DESCRICAO}}">
+<meta property="og:image" content="{{OG_IMAGEM}}">
+<meta property="og:url" content="{{URL_CANONICA}}">
+<link rel="preconnect" href="https://pay.hotmart.com">
+<style>:root{--primaria:{{COR_PRIMARIA}};--destaque:{{COR_DESTAQUE}}}</style>
+<link rel="stylesheet" href="assets/styles.css">
+<script>window.LP_CONFIG={{CONFIG_JSON}};</script>
+{{ANALYTICS_HEAD}}
+</head>
+<body>
+<header class="topo">
+  <div class="wrap topo__in">
+    <span class="marca">Método Alpha</span>
+    <a class="btn btn--sm js-checkout" href="{{CHECKOUT_URL}}" data-local="topo">{{CTA_TEXTO_TOPO}}</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <p class="selo">{{HERO_SELO}}</p>
+      <h1>{{HERO_HEADLINE}}</h1>
+      <p class="hero__sub">{{HERO_SUBHEADLINE}}</p>
+      <a class="btn btn--lg js-checkout" href="{{CHECKOUT_URL}}" data-local="hero">{{CTA_TEXTO}}</a>
+      <p class="microcopy">{{CTA_MICROCOPY}}</p>
+    </div>
+  </section>
+
+  <!--SE:dor-->
+  <!-- DOR (condicional: copy.dor.itens) -->
+  <section class="secao" id="dor">
+    <div class="wrap">
+      <h2>{{DOR_TITULO}}</h2>
+      <ul class="lista-x">{{DOR_HTML}}</ul>
+      <!--SE:dor_fechamento--><p class="lead destaque-texto">{{DOR_FECHAMENTO}}</p><!--FIM:dor_fechamento-->
+    </div>
+  </section>
+  <!--FIM:dor-->
+
+  <!-- PROMESSA -->
+  <section class="secao" id="promessa">
+    <div class="wrap">
+      <h2>{{PROMESSA_TITULO}}</h2>
+      <p class="lead">{{PROMESSA_TEXTO}}</p>
+      <ul class="beneficios">{{BENEFICIOS_HTML}}</ul>
+    </div>
+  </section>
+
+  <!-- MÓDULOS -->
+  <section class="secao" id="modulos">
+    <div class="wrap">
+      <h2>{{MODULOS_TITULO}}</h2>
+      <ol class="modulos">{{MODULOS_HTML}}</ol>
+    </div>
+  </section>
+
+  <!-- PARA QUEM É / NÃO É -->
+  <section class="secao" id="para-quem">
+    <div class="wrap">
+      <div class="colunas">
+        <div>
+          <h2>{{PUBLICO_TITULO}}</h2>
+          <ul class="lista-check">{{PUBLICO_HTML}}</ul>
+        </div>
+        <!--SE:nao_e_para-->
+        <div>
+          <h2>{{NAO_E_PARA_TITULO}}</h2>
+          <ul class="lista-x">{{NAO_E_PARA_HTML}}</ul>
+        </div>
+        <!--FIM:nao_e_para-->
+      </div>
+    </div>
+  </section>
+
+  <!--SE:como_funciona-->
+  <!-- COMO FUNCIONA (condicional: copy.como_funciona.passos) -->
+  <section class="secao" id="como-funciona">
+    <div class="wrap">
+      <h2>{{COMO_FUNCIONA_TITULO}}</h2>
+      <ol class="passos">{{COMO_FUNCIONA_HTML}}</ol>
+      <!--SE:como_checklist-->
+      <div class="caixa">
+        <h3>{{COMO_CHECKLIST_TITULO}}</h3>
+        <ul class="lista-check">{{COMO_CHECKLIST_HTML}}</ul>
+      </div>
+      <!--FIM:como_checklist-->
+    </div>
+  </section>
+  <!--FIM:como_funciona-->
+
+  <!--SE:prova_social-->
+  <!-- PROVA SOCIAL (condicional: copy.prova_social.depoimentos ou amostra_url) -->
+  <section class="secao" id="prova-social">
+    <div class="wrap">
+      <h2>{{PROVA_SOCIAL_TITULO}}</h2>
+      <!--SE:depoimentos--><div class="depoimentos">{{DEPOIMENTOS_HTML}}</div><!--FIM:depoimentos-->
+      <!--SE:amostra-->
+      <!--SE:ps_chamada--><p class="lead">{{PROVA_SOCIAL_CHAMADA}}</p><!--FIM:ps_chamada-->
+      <h3>{{AMOSTRA_TITULO}}</h3>
+      <div class="video"><iframe src="{{AMOSTRA_URL}}" title="{{AMOSTRA_TITULO}}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <!--FIM:amostra-->
+    </div>
+  </section>
+  <!--FIM:prova_social-->
+
+  <!--SE:sobre-->
+  <!-- SOBRE (condicional: copy.sobre.texto) -->
+  <section class="secao" id="sobre">
+    <div class="wrap">
+      <h2>{{SOBRE_TITULO}}</h2>
+      <p>{{SOBRE_TEXTO}}</p>
+      <!--SE:sobre_link--><p><a href="{{SOBRE_LINK_URL}}">{{SOBRE_LINK_TEXTO}}</a></p><!--FIM:sobre_link-->
+    </div>
+  </section>
+  <!--FIM:sobre-->
+
+  <!-- OFERTA -->
+  <section class="secao secao--oferta" id="oferta">
+    <div class="wrap oferta">
+      <h2>{{OFERTA_TITULO}}</h2>
+      <ul class="lista-check">{{OFERTA_INCLUI_HTML}}</ul>
+      <p class="preco"><s>{{PRECO_DE}}</s> <strong>{{PRECO_POR}}</strong></p>
+      <p class="parcelas">{{PRECO_PARCELAS}}</p>
+      <a class="btn btn--lg js-checkout" href="{{CHECKOUT_URL}}" data-local="oferta">{{CTA_TEXTO}}</a>
+      <p class="garantia">{{GARANTIA_TEXTO}}</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="secao" id="faq">
+    <div class="wrap">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">{{FAQ_HTML}}</div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="secao cta-final">
+    <div class="wrap">
+      <h2>{{CTA_FINAL_TITULO}}</h2>
+      <p class="lead">{{CTA_FINAL_TEXTO}}</p>
+      <a class="btn btn--lg js-checkout" href="{{CHECKOUT_URL}}" data-local="final">{{CTA_TEXTO}}</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p>Método Alpha · {{PRODUTO_NOME}}</p>
+    <nav class="rodape__links" aria-label="Documentos legais">
+      <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a>
+    </nav>
+    <p class="rodape__legal">Pagamento e entrega do acesso processados pela Hotmart. Seus dados de compra são tratados conforme a política de privacidade da Hotmart e a nossa.</p>
+    <p class="rodape__legal">{{RODAPE_LEGAL}}</p>
+  </div>
+</footer>
+
+<a class="btn cta-fixo js-checkout" href="{{CHECKOUT_URL}}" data-local="fixo" aria-hidden="true" tabindex="-1">{{CTA_TEXTO}}</a>
+
+<script src="assets/main.js" defer></script>
+{{ANALYTICS_BODY}}
+</body>
+</html>

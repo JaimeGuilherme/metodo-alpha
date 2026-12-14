@@ -1,0 +1,64 @@
+{
+  "_comentario": "Configuração da apuração Hotmart no CPF. Revise anualmente a tabela de IR e confirme as colunas do seu CSV exportado.",
+
+  "tabela_irpf_mensal": {
+    "_fonte": "Receita Federal / Lei 15.270/2025 - tabela progressiva mensal vigente em 2026 (conferida em 14/12/2026). Atualize quando mudar.",
+    "faixas": [
+      {"ate": 2428.80, "aliquota": 0.0,   "deducao": 0.0},
+      {"ate": 2826.65, "aliquota": 0.075, "deducao": 182.16},
+      {"ate": 3751.05, "aliquota": 0.15,  "deducao": 394.16},
+      {"ate": 4664.68, "aliquota": 0.225, "deducao": 675.49},
+      {"ate": null,    "aliquota": 0.275, "deducao": 908.73}
+    ],
+    "redutor": {
+      "_comentario": "Redução mensal (Lei 15.270/2025). Base <= limite_isencao: zera o imposto (até reducao_maxima). Entre limite_isencao e limite_final: reducao = constante - coeficiente * base. Acima: sem redução. Use \"ativo\": false para desligar.",
+      "ativo": true,
+      "limite_isencao": 5000.00,
+      "reducao_maxima": 312.89,
+      "limite_final": 7350.00,
+      "constante": 978.62,
+      "coeficiente": 0.133145
+    },
+    "desconto_simplificado_mensal": 607.20
+  },
+
+  "imposto": {
+    "_comentario_base": "base_tributavel: 'receita_menos_reembolsos' (conservador, padrão) ou 'liquido_recebido' (desconta taxas e comissões). Confirme com um contador qual usar.",
+    "base_tributavel": "receita_menos_reembolsos",
+    "usar_desconto_simplificado": true,
+    "_comentario_deducoes": "Deduções legais mensais fixas (dependentes, INSS/previdência oficial, pensão, livro-caixa). Só são usadas se usar_desconto_simplificado = false. Valores em R$ por mês.",
+    "deducoes_mensais": {
+      "dependentes": 0.0,
+      "previdencia_oficial": 0.0,
+      "pensao_alimenticia": 0.0,
+      "livro_caixa": 0.0
+    },
+    "_comentario_outros": "Outros rendimentos tributáveis do mesmo mês já sujeitos ao carnê-leão (ex.: aulas particulares). Entram na base para achar a faixa correta; o imposto é rateado só sobre a parte Hotmart.",
+    "outros_rendimentos_mensais": 0.0
+  },
+
+  "ajuste_anual": {
+    "_comentario": "Reserva extra para a Declaração de Ajuste Anual. Quem já tem outra renda tributável (ex.: salário) acima da faixa de isenção paga a alíquota marginal sobre a renda Hotmart no ajuste, mesmo com carnê-leão mensal isento. Reserva adicional = base Hotmart x aliquota_marginal_ajuste_anual - IR carnê-leão já calculado (nunca negativa). Use \"ativo\": false para desligar.",
+    "ativo": true,
+    "aliquota_marginal_ajuste_anual": 0.275
+  },
+
+  "csv": {
+    "_comentario": "SUPOSIÇÃO: nomes de colunas do relatório de vendas da Hotmart variam conforme versão/idioma da exportação. O script tenta cada apelido em ordem (sem diferenciar maiúsculas/acentos). Ajuste aqui se o seu CSV usar outro nome.",
+    "separador": "auto",
+    "decimal": "auto",
+    "colunas": {
+      "produto":   ["Produto", "Nome do Produto", "Nome do produto", "Product"],
+      "transacao": ["Transação", "Código da transação", "Codigo da transacao", "Transaction"],
+      "status":    ["Status", "Status da transação", "Status da Transação", "Transaction Status"],
+      "data":      ["Data de Confirmação", "Data de aprovação", "Data da Transação", "Data da transação", "Data", "Date"],
+      "valor":     ["Valor de compra sem impostos", "Preço Total", "Preço do produto", "Valor da compra", "Valor", "Price"],
+      "taxa":      ["Taxa Hotmart", "Taxa de processamento", "Taxas", "Tarifa", "Fee"],
+      "comissao":  ["Comissão do afiliado", "Comissão afiliado", "Comissão de coprodutor", "Comissões", "Affiliate Commission"],
+      "moeda":     ["Moeda", "Currency"]
+    },
+    "status_venda_efetiva": ["aprovado", "aprovada", "completo", "completa", "approved", "complete"],
+    "status_reembolso":     ["reembolsado", "reembolsada", "chargeback", "estornado", "estornada", "refunded", "protesto"],
+    "_comentario_status": "Qualquer outro status (cancelado, aguardando pagamento, expirado, em disputa, boleto impresso...) é ignorado e listado no aviso final."
+  }
+}
