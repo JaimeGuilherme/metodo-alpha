@@ -1,0 +1,877 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t3-l2",
+  "topicId": "intermediario-t3",
+  "title": "Querem que eu…",
+  "summary": "Pedir e esperar que alguém faça algo (want, ask, tell, expect + objeto + to), make e let sem to, e o phrasal verb hand in.",
+  "objectives": [
+    "Dizer o que você quer, pede e espera que alguém faça",
+    "Usar make e let sem to",
+    "Falar de tarefas e responsabilidades no trabalho",
+    "Usar hand in para entregar trabalhos e documentos"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-hand-in",
+      "term": "hand in",
+      "meaning": "entregar (trabalho, documento, formulário)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌhænd ˈɪn/",
+      "exampleSentenceIds": [
+        "t3l2-s9"
+      ],
+      "note": "Entregar a quem vai receber, conferir ou corrigir: *hand in the report*, *hand in your homework*. *Hand in your notice* = pedir demissão.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-expect",
+      "term": "expect",
+      "meaning": "esperar (que aconteça), contar com",
+      "pos": "verbo",
+      "transliteration": "/ɪkˈspekt/",
+      "exampleSentenceIds": [
+        "t3l2-s5"
+      ],
+      "note": "*Expect* é esperar que algo aconteça. Esperar alguém chegar é *wait for* (A2). *Expect someone to* + verbo."
+    },
+    {
+      "id": "v3-allow",
+      "term": "allow",
+      "meaning": "permitir",
+      "pos": "verbo",
+      "transliteration": "/əˈlaʊ/",
+      "exampleSentenceIds": [
+        "t3l2-s11"
+      ],
+      "note": "*Allow someone to* + verbo. Pronúncia: rima com *how*."
+    },
+    {
+      "id": "v3-remind",
+      "term": "remind",
+      "meaning": "lembrar (alguém de algo)",
+      "pos": "verbo",
+      "transliteration": "/rɪˈmaɪnd/",
+      "exampleSentenceIds": [
+        "t3l2-s12"
+      ],
+      "note": "*Remind* = fazer **outra pessoa** lembrar: *Remind me to call*. Lembrar sozinho é *remember* (A1)."
+    },
+    {
+      "id": "v3-encourage",
+      "term": "encourage",
+      "meaning": "incentivar, encorajar",
+      "pos": "verbo",
+      "transliteration": "/ɪnˈkɝːɪdʒ/",
+      "exampleSentenceIds": [
+        "t3l2-s14"
+      ]
+    },
+    {
+      "id": "v3-lead",
+      "term": "lead",
+      "meaning": "liderar, conduzir",
+      "pos": "verbo",
+      "transliteration": "/liːd/",
+      "exampleSentenceIds": [
+        "t3l2-s1"
+      ],
+      "note": "Passado: *led*. *Leader* = líder."
+    },
+    {
+      "id": "v3-report",
+      "term": "report",
+      "meaning": "relatório",
+      "pos": "substantivo",
+      "transliteration": "/rɪˈpɔːrt/",
+      "exampleSentenceIds": [
+        "t3l2-s4"
+      ],
+      "note": "Também é verbo: *report a problem* = relatar um problema."
+    },
+    {
+      "id": "v3-employee",
+      "term": "employee",
+      "meaning": "funcionário, empregado",
+      "pos": "substantivo",
+      "transliteration": "/ɪmˈplɔɪiː/",
+      "exampleSentenceIds": [
+        "t3l2-s11"
+      ],
+      "note": "A força está no fim: em-ploy-EE. Quem contrata é o *employer*."
+    },
+    {
+      "id": "v3-responsible",
+      "term": "responsible (for)",
+      "meaning": "responsável (por)",
+      "pos": "adjetivo",
+      "transliteration": "/rɪˈspɑːnsəbəl/",
+      "exampleSentenceIds": [
+        "t3l2-s13"
+      ],
+      "note": "Com **for**: *responsible for the app*."
+    },
+    {
+      "id": "v3-in-charge",
+      "term": "in charge (of)",
+      "meaning": "à frente (de), no comando (de)",
+      "pos": "expressão",
+      "transliteration": "/ɪn ˈtʃɑːrdʒ/",
+      "exampleSentenceIds": [
+        "t3l2-s16"
+      ],
+      "note": "*Who's in charge here?* = Quem é o responsável aqui?"
+    },
+    {
+      "id": "v3-decision",
+      "term": "decision",
+      "meaning": "decisão",
+      "pos": "substantivo",
+      "transliteration": "/dɪˈsɪʒən/",
+      "exampleSentenceIds": [
+        "t3l2-s15"
+      ],
+      "note": "*Make a decision* = tomar uma decisão (com *make*)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-obj-to",
+      "title": "Querer que alguém faça: verbo + objeto + to",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em português, dizemos \"quero **que você** venha\". Em inglês, não existe esse *that*: use **verbo + objeto + to + verbo**."
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "want / ask / tell / expect",
+              "fixed": true
+            },
+            {
+              "text": "pessoa",
+              "fixed": false
+            },
+            {
+              "text": "to",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo",
+            "Exemplo",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "want",
+              "I want you to come with me.",
+              "Quero que você venha comigo."
+            ],
+            [
+              "ask",
+              "The client asked us to change the colors.",
+              "O cliente pediu para a gente mudar as cores."
+            ],
+            [
+              "tell",
+              "My boss told me to hand in the report.",
+              "O meu chefe me mandou entregar o relatório."
+            ],
+            [
+              "expect",
+              "They expect us to finish by June.",
+              "Eles esperam que a gente termine até junho."
+            ],
+            [
+              "remind / allow / encourage",
+              "Can you remind me to call him?",
+              "Você pode me lembrar de ligar para ele?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "O objeto pode ser um nome (*Tom wants Bia to lead…*) ou um pronome **objeto**: *me, you, him, her, us, them*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I want that you come with me.* → ✓ *I want you to come with me.*\n\n✗ *She wants I help her.* → ✓ *She wants me to help her.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-make-let",
+      "title": "Make e let + objeto + verbo (sem to)",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dois verbos fogem da regra e usam o verbo **sem to**:\n\n- **make** + pessoa + verbo = obrigar, fazer alguém fazer algo: *Rafa's boss made him work late.*\n- **let** + pessoa + verbo = deixar, permitir: *My parents didn't let me play video games.*\n\n*Let* não muda no passado (*let, let, let*). Com *allow*, volta o **to**: *They allow us to work from home.*"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo",
+            "Sentido",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "make + pessoa + verbo",
+              "obrigar, fazer",
+              "The teacher made us repeat the sentence."
+            ],
+            [
+              "let + pessoa + verbo",
+              "deixar",
+              "Can you let me think about it?"
+            ],
+            [
+              "allow + pessoa + to + verbo",
+              "permitir",
+              "The company allows its employees to work from home."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l2-s11"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *She made me to wait.* → ✓ *She made me wait.*\n\n✗ *My parents didn't let me to go.* → ✓ *My parents didn't let me go.*"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t3l2-s1",
+      "target": "Tom wants Bia to lead the new project.",
+      "translation": "O Tom quer que a Bia lidere o projeto novo.",
+      "highlight": [
+        "wants Bia to lead"
+      ]
+    },
+    {
+      "id": "t3l2-s2",
+      "target": "I want you to come with me.",
+      "translation": "Eu quero que você venha comigo.",
+      "highlight": [
+        "want you to"
+      ]
+    },
+    {
+      "id": "t3l2-s3",
+      "target": "The client asked us to change the colors.",
+      "translation": "O cliente pediu para a gente mudar as cores.",
+      "highlight": [
+        "asked us to"
+      ]
+    },
+    {
+      "id": "t3l2-s4",
+      "target": "My boss told me to hand in the report by Friday.",
+      "translation": "O meu chefe me mandou entregar o relatório até sexta.",
+      "highlight": [
+        "told me to"
+      ]
+    },
+    {
+      "id": "t3l2-s5",
+      "target": "They expect us to finish the app by June.",
+      "translation": "Eles esperam que a gente termine o app até junho.",
+      "highlight": [
+        "expect us to"
+      ]
+    },
+    {
+      "id": "t3l2-s6",
+      "target": "Rafa's boss made him work late again.",
+      "translation": "O chefe do Rafa fez ele trabalhar até tarde de novo.",
+      "highlight": [
+        "made him work"
+      ]
+    },
+    {
+      "id": "t3l2-s7",
+      "target": "My parents didn't let me play video games on weekdays.",
+      "translation": "Os meus pais não me deixavam jogar videogame durante a semana.",
+      "highlight": [
+        "let me play"
+      ]
+    },
+    {
+      "id": "t3l2-s8",
+      "target": "The teacher made us read the text three times.",
+      "translation": "A professora fez a gente ler o texto três vezes."
+    },
+    {
+      "id": "t3l2-s9",
+      "target": "Please hand in your forms at the front desk.",
+      "translation": "Por favor, entreguem os formulários na recepção.",
+      "highlight": [
+        "hand in"
+      ]
+    },
+    {
+      "id": "t3l2-s10",
+      "target": "Rafa handed in his report two days early.",
+      "translation": "O Rafa entregou o relatório dois dias antes."
+    },
+    {
+      "id": "t3l2-s11",
+      "target": "The company allows its employees to work from home on Fridays.",
+      "translation": "A empresa permite que os funcionários trabalhem de casa às sextas."
+    },
+    {
+      "id": "t3l2-s12",
+      "target": "Can you remind me to call the client?",
+      "translation": "Você pode me lembrar de ligar para o cliente?",
+      "highlight": [
+        "remind me to"
+      ]
+    },
+    {
+      "id": "t3l2-s13",
+      "target": "Who is responsible for the new app?",
+      "translation": "Quem é o responsável pelo app novo?"
+    },
+    {
+      "id": "t3l2-s14",
+      "target": "Emma encouraged me to try again.",
+      "translation": "A Emma me incentivou a tentar de novo."
+    },
+    {
+      "id": "t3l2-s15",
+      "target": "It was a hard decision.",
+      "translation": "Foi uma decisão difícil."
+    },
+    {
+      "id": "t3l2-s16",
+      "target": "Bia is in charge of the team.",
+      "translation": "A Bia está à frente da equipe."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t3l2-d1",
+      "title": "Uma conversa com o Tom",
+      "context": "Segunda-feira, 6 de março. O Tom chama a Bia para conversar na sala dele.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l2-d1-1",
+          "target": "Bia, do you have a minute? I want to talk to you about the app.",
+          "translation": "Bia, você tem um minuto? Eu quero falar com você sobre o app.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t3l2-d1-2",
+          "target": "Sure. Is there a problem?",
+          "translation": "Claro. Tem algum problema?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d1-3",
+          "target": "No problem at all! The client wants a bigger app, and I want you to lead the project.",
+          "translation": "Problema nenhum! O cliente quer um app maior, e eu quero que você lidere o projeto.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t3l2-d1-4",
+          "target": "Me? Really?",
+          "translation": "Eu? Sério?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d1-5",
+          "target": "Yes. You'll be in charge of the team: Emma and two more designers.",
+          "translation": "Sim. Você vai ficar à frente da equipe: a Emma e mais dois designers.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t3l2-d1-6",
+          "target": "That's a lot of work.",
+          "translation": "É muito trabalho.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d1-7",
+          "target": "I know. They expect us to hand in the first part of the app by April 28.",
+          "translation": "Eu sei. Eles esperam que a gente entregue a primeira parte do app até 28 de abril.",
+          "audio": {
+            "ttsText": "I know. They expect us to hand in the first part of the app by April twenty-eighth."
+          },
+          "speaker": "tom"
+        },
+        {
+          "id": "t3l2-d1-8",
+          "target": "Can you let me think about it until tomorrow?",
+          "translation": "Você me deixa pensar até amanhã?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d1-9",
+          "target": "Of course. Take your time.",
+          "translation": "Claro. Pense com calma.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t3l2-d1-10",
+          "target": "Thank you, Tom. I won't make you wait long!",
+          "translation": "Obrigada, Tom. Não vou te fazer esperar muito!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t3l2-d2",
+      "title": "Uma segunda entrevista",
+      "context": "Terça-feira, 7 de março, à noite. A Bia chamou o Rafa para jantar no apartamento dela, e ele chega atrasado.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l2-d2-1",
+          "target": "You're late again! Did your boss make you stay at the office?",
+          "translation": "Atrasado de novo! O seu chefe te fez ficar no escritório?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d2-2",
+          "target": "Yes. He asked me to fix a problem at six o'clock!",
+          "translation": "Sim. Ele me pediu para resolver um problema às seis horas!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l2-d2-3",
+          "target": "That's not OK!",
+          "translation": "Isso não está certo!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d2-4",
+          "target": "But guess what? The company from the interview called. They want me to come back for a second interview.",
+          "translation": "Mas adivinha? A empresa da entrevista ligou. Eles querem que eu volte para uma segunda entrevista.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l2-d2-5",
+          "target": "No way! When?",
+          "translation": "Não acredito! Quando?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d2-6",
+          "target": "Tomorrow at ten. They asked me to hand in a short project before the interview.",
+          "translation": "Amanhã às dez. Eles me pediram para entregar um projeto curto antes da entrevista.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l2-d2-7",
+          "target": "And did you finish it?",
+          "translation": "E você terminou?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d2-8",
+          "target": "Yes, I handed in the project this morning.",
+          "translation": "Sim, eu entreguei o projeto hoje de manhã.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l2-d2-9",
+          "target": "Great! And I have news too. Tom wants me to lead the new project!",
+          "translation": "Ótimo! E eu também tenho novidade. O Tom quer que eu lidere o projeto novo!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d2-10",
+          "target": "That's amazing! Did you say yes?",
+          "translation": "Que incrível! Você disse sim?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l2-d2-11",
+          "target": "Not yet. It's a big decision.",
+          "translation": "Ainda não. É uma decisão grande.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l2-d2-12",
+          "target": "Say yes! You're the best designer in that office.",
+          "translation": "Diz sim! Você é a melhor designer daquele escritório.",
+          "speaker": "rafa"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I want ___ with me.",
+      "options": [
+        "you to come",
+        "that you come",
+        "you come"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Want* + pessoa + *to* + verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "The client asked ___ the colors.",
+      "options": [
+        "us to change",
+        "that we change",
+        "us change"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Ask* + pessoa + *to* + verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eles esperam que a gente termine até junho.\"",
+      "text": "They expect [[1]] to finish by June.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "us"
+          ]
+        }
+      ],
+      "explanation": "Pronome objeto: *us*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Tom wants Bia to lead the project.",
+        "Tom wants that Bia leads the project.",
+        "Tom wants Bia lead the project."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Want* + pessoa + *to* + verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Rafa's boss made him ___ late again.",
+      "options": [
+        "work",
+        "to work",
+        "working"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Make* + pessoa + verbo **sem** *to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "My parents didn't let me ___ video games on weekdays.",
+      "options": [
+        "play",
+        "to play",
+        "playing"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Let* + pessoa + verbo **sem** *to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *hand in* nesta frase?",
+      "question": "Please hand in your forms at the front desk.",
+      "options": [
+        "entregar",
+        "preencher",
+        "jogar fora"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Hand in* = entregar (para quem vai receber ou conferir).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "Can you ___ me to call the client?",
+      "options": [
+        "remind",
+        "remember",
+        "expect"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Fazer **outra pessoa** lembrar: *remind someone to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"O chefe do Rafa fez ele trabalhar até tarde de novo.\"",
+      "sentenceId": "t3l2-s6",
+      "distractors": [
+        "to"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t3l2-s10",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Rafa handed in his report two days early.",
+        "Rafa handed in his report two days late.",
+        "Rafa hands in his report two days early."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t3l2-s16",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "A Bia está à frente da equipe.",
+        "A Bia saiu da equipe.",
+        "A Bia está procurando uma equipe."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t3l2-s15",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "It was a hard decision."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t3l2-s1",
+        "t3l2-s2",
+        "t3l2-s3",
+        "t3l2-s4",
+        "t3l2-s5",
+        "t3l2-s6",
+        "t3l2-s7",
+        "t3l2-s8",
+        "t3l2-s9",
+        "t3l2-s10",
+        "t3l2-s11",
+        "t3l2-s12",
+        "t3l2-s13",
+        "t3l2-s14",
+        "t3l2-s15",
+        "t3l2-s16",
+        "t3l2-d1-1",
+        "t3l2-d1-2",
+        "t3l2-d1-3",
+        "t3l2-d1-5",
+        "t3l2-d1-6",
+        "t3l2-d1-7",
+        "t3l2-d1-8",
+        "t3l2-d1-9",
+        "t3l2-d1-10",
+        "t3l2-d2-1",
+        "t3l2-d2-2",
+        "t3l2-d2-3",
+        "t3l2-d2-4",
+        "t3l2-d2-5",
+        "t3l2-d2-6",
+        "t3l2-d2-7",
+        "t3l2-d2-8",
+        "t3l2-d2-9",
+        "t3l2-d2-10",
+        "t3l2-d2-11",
+        "t3l2-d2-12"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

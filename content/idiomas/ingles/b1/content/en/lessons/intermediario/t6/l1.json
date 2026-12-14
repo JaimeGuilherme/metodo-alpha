@@ -1,0 +1,801 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t6-l1",
+  "topicId": "intermediario-t6",
+  "title": "Se eu ganhasse na loteria",
+  "summary": "O 2º condicional (If + passado, would/could + verbo) para situações imaginárias, What would you do if…?, o vocabulário de dinheiro e sonhos, e o phrasal verb save up.",
+  "objectives": [
+    "Falar de situações imaginárias com o 2º condicional",
+    "Perguntar What would you do if…?",
+    "Usar o vocabulário de dinheiro: afford, savings, debt, charity",
+    "Usar save up para juntar dinheiro"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-save-up",
+      "term": "save up",
+      "meaning": "juntar dinheiro, economizar (para algo)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌseɪv ˈʌp/",
+      "exampleSentenceIds": [
+        "t6l1-s6"
+      ],
+      "note": "*Save up for something*: *I'm saving up for a trip.* *Save* (A2) sozinho também serve, mas *save up* dá a ideia de juntar aos poucos.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-lottery",
+      "term": "lottery",
+      "meaning": "loteria",
+      "pos": "substantivo",
+      "transliteration": "/ˈlɑːtɚi/",
+      "exampleSentenceIds": [
+        "t6l1-s1"
+      ],
+      "note": "*Win the lottery* = ganhar na loteria (sem *in*)."
+    },
+    {
+      "id": "v3-millionaire",
+      "term": "millionaire",
+      "meaning": "milionário",
+      "pos": "substantivo",
+      "transliteration": "/ˌmɪljəˈner/",
+      "exampleSentenceIds": [
+        "t6l1-s3"
+      ]
+    },
+    {
+      "id": "v3-poor",
+      "term": "poor",
+      "meaning": "pobre",
+      "pos": "adjetivo",
+      "transliteration": "/pʊr/",
+      "exampleSentenceIds": [
+        "t6l1-s13"
+      ],
+      "note": "O contrário de *rich* (A2)."
+    },
+    {
+      "id": "v3-charity",
+      "term": "charity",
+      "meaning": "caridade; instituição beneficente",
+      "pos": "substantivo",
+      "transliteration": "/ˈtʃerəti/",
+      "exampleSentenceIds": [
+        "t6l1-s8"
+      ]
+    },
+    {
+      "id": "v3-donate",
+      "term": "donate",
+      "meaning": "doar",
+      "pos": "verbo",
+      "transliteration": "/ˈdoʊneɪt/",
+      "exampleSentenceIds": [
+        "t6l1-s9"
+      ]
+    },
+    {
+      "id": "v3-afford",
+      "term": "afford",
+      "meaning": "ter condições de pagar",
+      "pos": "verbo",
+      "transliteration": "/əˈfɔːrd/",
+      "exampleSentenceIds": [
+        "t6l1-s7"
+      ],
+      "note": "Quase sempre com *can/can't*: *I can't afford it* = não tenho dinheiro para isso."
+    },
+    {
+      "id": "v3-luxury",
+      "term": "luxury",
+      "meaning": "luxo; de luxo",
+      "pos": "substantivo",
+      "transliteration": "/ˈlʌkʃɚi/",
+      "exampleSentenceIds": [
+        "t6l1-s12"
+      ],
+      "note": "Antes de substantivo: *a luxury hotel*."
+    },
+    {
+      "id": "v3-invest",
+      "term": "invest",
+      "meaning": "investir",
+      "pos": "verbo",
+      "transliteration": "/ɪnˈvest/",
+      "exampleSentenceIds": [
+        "t6l1-s10"
+      ]
+    },
+    {
+      "id": "v3-savings",
+      "term": "savings",
+      "meaning": "economias, poupança",
+      "pos": "substantivo",
+      "transliteration": "/ˈseɪvɪŋz/",
+      "exampleSentenceIds": [
+        "t6l1-s10"
+      ],
+      "note": "Sempre no plural nesse sentido."
+    },
+    {
+      "id": "v3-debt",
+      "term": "debt",
+      "meaning": "dívida",
+      "pos": "substantivo",
+      "transliteration": "/det/",
+      "exampleSentenceIds": [
+        "t6l1-s11"
+      ],
+      "note": "O *b* é mudo: \"DÉT\". *Pay off a debt* = quitar."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-segundo-condicional",
+      "title": "O 2º condicional: situações imaginárias",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para falar de uma situação **imaginária ou improvável** no presente ou no futuro, use o **2º condicional**:\n\n- na parte do *if*: o **passado** (*won, had, didn't live*)\n- na outra parte: ***would* + verbo** (ou *could* + verbo)\n\nO passado aqui **não** fala do passado: ele mostra que a situação é imaginária. *If I won the lottery* = se eu ganhasse (mas é pouco provável)."
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "If",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "passado",
+              "fixed": false
+            },
+            {
+              "text": ",",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "would / could",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parte do if",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "If I won the lottery,",
+              "I would buy a house."
+            ],
+            [
+              "If I had more money,",
+              "I'd travel around the world."
+            ],
+            [
+              "If she didn't live so far away,",
+              "she could visit us more."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Contração: *I would* → *I'd*; negativa: *wouldn't*. A ordem pode inverter, e aí não vai vírgula: *I'd travel around the world if I had more money.*\n\nPassado irregular novo: *win → won*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *If I would win the lottery, I would buy a house.* → ✓ *If I won the lottery, I would buy a house.* (nunca *would* na parte do *if*)\n\n✗ *If I will win, I will buy a house.* → para algo imaginário, ✓ *If I won, I would buy a house.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-perguntas-condicional",
+      "title": "Perguntas e o phrasal verb save up",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para perguntar sobre situações imaginárias: ***What would you do if…?*** e ***Would you…?***\n\n- *What would you do if you were a millionaire?*\n- *Would you quit your job?* — *No, I wouldn't.*\n\nE para os planos reais com dinheiro, *save up (for)*: *I'm saving up for a trip to Brazil.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s15"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l1-s16"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, os prêmios das loterias Powerball e Mega Millions às vezes passam de um bilhão de dólares, e as filas para comprar bilhetes crescem. A chance de ganhar é de mais ou menos uma em 300 milhões."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l1-s1",
+      "target": "If I won the lottery, I would buy a house.",
+      "translation": "Se eu ganhasse na loteria, eu compraria uma casa.",
+      "highlight": [
+        "If I won",
+        "would buy"
+      ]
+    },
+    {
+      "id": "t6l1-s2",
+      "target": "If I had more money, I'd travel around the world.",
+      "translation": "Se eu tivesse mais dinheiro, eu viajaria pelo mundo.",
+      "highlight": [
+        "If I had",
+        "I'd travel"
+      ]
+    },
+    {
+      "id": "t6l1-s3",
+      "target": "What would you do if you were a millionaire?",
+      "translation": "O que você faria se fosse milionário?",
+      "highlight": [
+        "would you do"
+      ]
+    },
+    {
+      "id": "t6l1-s4",
+      "target": "I wouldn't leave my job.",
+      "translation": "Eu não largaria o meu emprego.",
+      "highlight": [
+        "wouldn't leave"
+      ]
+    },
+    {
+      "id": "t6l1-s5",
+      "target": "If she didn't live so far away, she could visit us more.",
+      "translation": "Se ela não morasse tão longe, poderia nos visitar mais.",
+      "highlight": [
+        "could visit"
+      ]
+    },
+    {
+      "id": "t6l1-s6",
+      "target": "I'm saving up for a trip to Brazil.",
+      "translation": "Estou juntando dinheiro para uma viagem ao Brasil.",
+      "highlight": [
+        "saving up"
+      ]
+    },
+    {
+      "id": "t6l1-s7",
+      "target": "We can't afford a new car right now.",
+      "translation": "Não temos condições de comprar um carro novo agora."
+    },
+    {
+      "id": "t6l1-s8",
+      "target": "I'd give half of the money to charity.",
+      "translation": "Eu daria metade do dinheiro para a caridade."
+    },
+    {
+      "id": "t6l1-s9",
+      "target": "My grandmother donated her old clothes.",
+      "translation": "A minha avó doou as roupas antigas dela."
+    },
+    {
+      "id": "t6l1-s10",
+      "target": "He invested all his savings in the restaurant.",
+      "translation": "Ele investiu todas as economias dele no restaurante."
+    },
+    {
+      "id": "t6l1-s11",
+      "target": "They want to pay off their debt first.",
+      "translation": "Eles querem quitar a dívida primeiro.",
+      "literal": "Eles querem pagar a dívida primeiro."
+    },
+    {
+      "id": "t6l1-s12",
+      "target": "A luxury hotel costs too much for me.",
+      "translation": "Um hotel de luxo custa caro demais para mim."
+    },
+    {
+      "id": "t6l1-s13",
+      "target": "Nobody in my family is poor, but nobody is rich either.",
+      "translation": "Ninguém na minha família é pobre, mas ninguém é rico também."
+    },
+    {
+      "id": "t6l1-s14",
+      "target": "If I won, I would buy my parents a house.",
+      "translation": "Se eu ganhasse, eu compraria uma casa para os meus pais."
+    },
+    {
+      "id": "t6l1-s15",
+      "target": "Would you quit your job?",
+      "translation": "Você largaria o seu emprego?"
+    },
+    {
+      "id": "t6l1-s16",
+      "target": "Rafa has saved up enough for a new bike.",
+      "translation": "O Rafa juntou dinheiro suficiente para uma bicicleta nova."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l1-d1",
+      "title": "E se a gente ganhasse?",
+      "context": "Quinta-feira, 13 de abril. O prêmio da loteria está enorme, e o Rafa e o Sam sonham acordados no Rivera's.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l1-d1-1",
+          "target": "Did you see the news? Nobody won the lottery again.",
+          "translation": "Você viu a notícia? Ninguém ganhou na loteria de novo.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-2",
+          "target": "I know. What would you do if you won?",
+          "translation": "Eu sei. O que você faria se ganhasse?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l1-d1-3",
+          "target": "If I won, I would buy my parents a house in Brazil.",
+          "translation": "Se eu ganhasse, eu compraria uma casa para os meus pais no Brasil.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-4",
+          "target": "That's nice. Would you quit your job?",
+          "translation": "Que legal. Você largaria o seu emprego?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l1-d1-5",
+          "target": "No, I wouldn't leave my job. I just started! What about you?",
+          "translation": "Não, eu não largaria o emprego. Acabei de começar! E você?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-6",
+          "target": "I'd pay off the restaurant's debt and buy two more food trucks.",
+          "translation": "Eu quitaria a dívida do restaurante e compraria mais dois food trucks.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l1-d1-7",
+          "target": "Only work? You wouldn't travel?",
+          "translation": "Só trabalho? Você não viajaria?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l1-d1-8",
+          "target": "OK, I'd take my family to a luxury hotel in Mexico. And I'd give some money to charity.",
+          "translation": "Tá bom, eu levaria a minha família para um hotel de luxo no México. E daria um pouco de dinheiro para a caridade.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l1-d1-9",
+          "target": "But first, we need to buy a ticket.",
+          "translation": "Mas antes a gente precisa comprar um bilhete.",
+          "speaker": "rafa"
+        }
+      ]
+    },
+    {
+      "id": "t6l1-d2",
+      "title": "Juntando dinheiro",
+      "context": "Sábado, 15 de abril. A Bia e a Emma tomam café, e a Bia conta o plano dela.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l1-d2-1",
+          "target": "You aren't eating out much these days. Is everything OK?",
+          "translation": "Você não está comendo fora quase nunca. Está tudo bem?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-2",
+          "target": "Everything's fine. I'm saving up for a trip to Brazil.",
+          "translation": "Está tudo ótimo. Estou juntando dinheiro para uma viagem ao Brasil.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d2-3",
+          "target": "Great! When are you going?",
+          "translation": "Que ótimo! Quando você vai?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-4",
+          "target": "In December, I hope. Tickets are very expensive, and I can't afford them now.",
+          "translation": "Em dezembro, espero. As passagens estão muito caras, e eu não tenho como pagar agora.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d2-5",
+          "target": "If I had more vacation, I'd go with you!",
+          "translation": "Se eu tivesse mais férias, eu ia com você!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-6",
+          "target": "If you came, my mother would cook for you every day.",
+          "translation": "Se você viesse, a minha mãe cozinharia para você todo dia.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l1-d2-7",
+          "target": "Don't say that. Now I really want to go!",
+          "translation": "Não fala isso. Agora eu quero muito ir!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l1-d2-8",
+          "target": "Then start saving up too!",
+          "translation": "Então começa a juntar dinheiro também!",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "If I ___ the lottery, I would buy a house.",
+      "options": [
+        "won",
+        "would win",
+        "will win"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Na parte do *if*: passado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "If I had more money, I ___ around the world.",
+      "options": [
+        "would travel",
+        "will travel",
+        "traveled"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "No resultado: *would* + verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Eu não largaria o meu emprego.\"",
+      "text": "I [[1]] leave my job.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "wouldn't",
+            "would not"
+          ]
+        }
+      ],
+      "explanation": "Negativa: *wouldn't*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "If she didn't live so far away, she could visit us more.",
+        "If she wouldn't live so far away, she could visit us more.",
+        "If she doesn't live so far away, she could visit us more."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Parte do *if* no passado, sem *would*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "What ___ you do if you were a millionaire?",
+      "options": [
+        "would",
+        "will",
+        "did"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*What would you do if…?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "We can't ___ a new car right now.",
+      "options": [
+        "afford",
+        "donate",
+        "invest"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Can't afford* = não ter condições de pagar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *debt*?",
+      "question": "They want to pay off their debt first.",
+      "options": [
+        "dívida",
+        "poupança",
+        "caridade"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Debt* = dívida.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete a frase.",
+      "question": "I'm ___ for a trip to Brazil.",
+      "options": [
+        "saving up",
+        "spending",
+        "affording"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Juntar dinheiro para algo: *save up for*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Se eu tivesse mais dinheiro, eu viajaria pelo mundo.\"",
+      "sentenceId": "t6l1-s2",
+      "distractors": [
+        "will"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t6l1-s8",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "I'd give half of the money to charity.",
+        "I gave half of the money to charity.",
+        "I'll give half of the money to charity."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t6l1-s10",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Ele investiu todas as economias dele no restaurante.",
+        "Ele perdeu todas as economias dele no restaurante.",
+        "Ele vai investir no restaurante."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l1-s15",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Would you quit your job?"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l1-s1",
+        "t6l1-s2",
+        "t6l1-s3",
+        "t6l1-s4",
+        "t6l1-s5",
+        "t6l1-s6",
+        "t6l1-s7",
+        "t6l1-s8",
+        "t6l1-s9",
+        "t6l1-s10",
+        "t6l1-s11",
+        "t6l1-s12",
+        "t6l1-s13",
+        "t6l1-s14",
+        "t6l1-s15",
+        "t6l1-s16",
+        "t6l1-d1-1",
+        "t6l1-d1-2",
+        "t6l1-d1-3",
+        "t6l1-d1-4",
+        "t6l1-d1-5",
+        "t6l1-d1-6",
+        "t6l1-d1-7",
+        "t6l1-d1-8",
+        "t6l1-d1-9",
+        "t6l1-d2-1",
+        "t6l1-d2-2",
+        "t6l1-d2-3",
+        "t6l1-d2-4",
+        "t6l1-d2-5",
+        "t6l1-d2-6",
+        "t6l1-d2-7",
+        "t6l1-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

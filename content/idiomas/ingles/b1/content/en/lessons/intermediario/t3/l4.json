@@ -1,0 +1,817 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t3-l4",
+  "topicId": "intermediario-t3",
+  "title": "E-mail formal",
+  "summary": "O roteiro do e-mail formal (Dear…, I am writing to…, I look forward to hearing from you, Best regards), look forward to + -ing e um modelo para o Writing Parte 1.",
+  "objectives": [
+    "Abrir e fechar um e-mail formal",
+    "Explicar o motivo do e-mail com I am writing to…",
+    "Usar look forward to com substantivo ou -ing",
+    "Escrever um e-mail de ~100 palavras no formato do B1 Preliminary"
+  ],
+  "estimatedMinutes": 26,
+  "xp": 45,
+  "vocabulary": [
+    {
+      "id": "v3-look-forward-to",
+      "term": "look forward to",
+      "meaning": "aguardar com expectativa, estar ansioso por",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌlʊk ˈfɔːrwɚd tə/",
+      "exampleSentenceIds": [
+        "t3l4-s3"
+      ],
+      "note": "O *to* é preposição: depois vem substantivo ou verbo com **-ing** (*look forward to seeing you*). No e-mail formal: *I look forward to hearing from you.*",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-apply",
+      "term": "apply (for)",
+      "meaning": "candidatar-se (a)",
+      "pos": "verbo",
+      "transliteration": "/əˈplaɪ/",
+      "exampleSentenceIds": [
+        "t3l4-s5"
+      ],
+      "note": "*Apply for a job / a position*. Passado: *applied*."
+    },
+    {
+      "id": "v3-position",
+      "term": "position",
+      "meaning": "vaga, cargo",
+      "pos": "substantivo",
+      "transliteration": "/pəˈzɪʃən/",
+      "exampleSentenceIds": [
+        "t3l4-s5"
+      ],
+      "note": "Mais formal que *job*: *the position of senior designer*."
+    },
+    {
+      "id": "v3-application",
+      "term": "application",
+      "meaning": "candidatura, inscrição",
+      "pos": "substantivo",
+      "transliteration": "/ˌæplɪˈkeɪʃən/",
+      "exampleSentenceIds": [
+        "t3l4-s7"
+      ],
+      "note": "*App* (A2) vem de *application* (programa). No contexto de vaga, é a candidatura."
+    },
+    {
+      "id": "v3-attach",
+      "term": "attach",
+      "meaning": "anexar",
+      "pos": "verbo",
+      "transliteration": "/əˈtætʃ/",
+      "exampleSentenceIds": [
+        "t3l4-s6"
+      ],
+      "note": "*I have attached…* = Segue em anexo… *An attachment* = um anexo."
+    },
+    {
+      "id": "v3-experience",
+      "term": "experience",
+      "meaning": "experiência",
+      "pos": "substantivo",
+      "transliteration": "/ɪkˈspɪriəns/",
+      "exampleSentenceIds": [
+        "t3l4-s8"
+      ],
+      "note": "No trabalho, é incontável: *five years of experience*. Uma vivência marcante é contável: *an amazing experience*."
+    },
+    {
+      "id": "v3-contact",
+      "term": "contact",
+      "meaning": "entrar em contato com",
+      "pos": "verbo",
+      "transliteration": "/ˈkɑːntækt/",
+      "exampleSentenceIds": [
+        "t3l4-s9"
+      ],
+      "note": "Sem preposição: *contact me* (✗ *contact with me*)."
+    },
+    {
+      "id": "v3-confirm",
+      "term": "confirm",
+      "meaning": "confirmar",
+      "pos": "verbo",
+      "transliteration": "/kənˈfɝːm/",
+      "exampleSentenceIds": [
+        "t3l4-s10"
+      ]
+    },
+    {
+      "id": "v3-best-regards",
+      "term": "Best regards",
+      "meaning": "Atenciosamente, Abraços (fecho de e-mail)",
+      "pos": "expressão",
+      "transliteration": "/ˌbest rɪˈɡɑːrdz/",
+      "exampleSentenceIds": [
+        "t3l4-s11"
+      ],
+      "note": "O fecho mais comum em e-mails de trabalho. Mais formal: *Sincerely*. Informal: *Best* ou *Thanks*."
+    },
+    {
+      "id": "v3-sincerely",
+      "term": "Sincerely",
+      "meaning": "Atenciosamente (fecho formal)",
+      "pos": "advérbio",
+      "transliteration": "/sɪnˈsɪrli/",
+      "exampleSentenceIds": [
+        "t3l4-s16"
+      ],
+      "note": "Nos EUA, *Sincerely* fecha cartas e e-mails formais, sempre seguido de vírgula e do nome completo."
+    },
+    {
+      "id": "v3-formal",
+      "term": "formal",
+      "meaning": "formal",
+      "pos": "adjetivo",
+      "transliteration": "/ˈfɔːrməl/",
+      "exampleSentenceIds": [
+        "t3l4-s13"
+      ],
+      "note": "O contrário é *informal*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-email-formal",
+      "title": "O e-mail formal",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Um e-mail formal (para uma empresa, um cliente ou alguém que você não conhece) segue um roteiro fixo. Nada de contrações (*I'm*, *don't*): use **I am**, **do not**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parte",
+            "Formal",
+            "Informal"
+          ],
+          "rows": [
+            [
+              "abertura",
+              "Dear Ms. Reed, / Dear Mr. Clark,",
+              "Hi Emma, / Hey Sam,"
+            ],
+            [
+              "motivo",
+              "I am writing to thank you for… / to confirm…",
+              "Just a quick message to…"
+            ],
+            [
+              "pedido",
+              "Could you confirm…, please?",
+              "Can you…?"
+            ],
+            [
+              "fechamento",
+              "I look forward to hearing from you.",
+              "See you soon! / Talk soon!"
+            ],
+            [
+              "assinatura",
+              "Sincerely, / Best regards, + nome completo",
+              "Thanks, / Love, + primeiro nome"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "*Mr.* (senhor) e *Ms.* (senhora, sem indicar estado civil) vão com o **sobrenome**: *Dear Ms. Reed*, nunca *Dear Ms. Grace*."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e7"
+      ]
+    },
+    {
+      "id": "g-look-forward",
+      "title": "Look forward to + -ing",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Em **look forward to**, o *to* é **preposição**, não parte do infinitivo. Depois dele vem um **substantivo** ou um verbo com **-ing**:\n\n- *I'm really looking forward to the weekend.* (substantivo)\n- *We're looking forward to seeing you in June.* (verbo + -ing)\n- *I look forward to hearing from you.* (fecho formal)"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t3l4-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I look forward to hear from you.* → ✓ *I look forward to hearing from you.*\n\n✗ *We're looking forward to see you.* → ✓ *We're looking forward to seeing you.*"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e4",
+        "e9"
+      ]
+    },
+    {
+      "id": "g-escrita-email",
+      "title": "Modelo de escrita: e-mail (~100 palavras)",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na Parte 1 de Writing do B1 Preliminary, você responde a um e-mail em cerca de **100 palavras**, cobrindo **quatro pontos** indicados na prova. Modelo: o e-mail que o Rafa mandou depois da entrevista.\n\n> *Dear Ms. Reed,*\n>\n> *I am writing to thank you for the interview this morning. I really enjoyed meeting you and your team, and I learned a lot about the company.*\n>\n> *I am very interested in the position. I have five years of experience on big projects, and I believe I can help your team with the new projects.*\n>\n> *As you asked, I have attached a copy of my short project. If you have any questions, please contact me at any time.*\n>\n> *I look forward to hearing from you.*\n>\n> *Best regards,*\n> *Rafael Costa*"
+        },
+        {
+          "type": "text",
+          "md": "**Checklist do seu e-mail:** (1) abertura certa (*Dear* + sobrenome, ou *Hi* + nome, conforme o e-mail recebido); (2) o motivo logo na primeira frase (*I am writing to…*); (3) os quatro pontos pedidos, um por parágrafo ou frase; (4) fecho e assinatura no mesmo registro; (5) entre 90 e 110 palavras. O app não corrige a escrita: releia em voz alta e confira o checklist."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, mandar um e-mail curto de agradecimento (*thank-you email*) no mesmo dia da entrevista é quase uma regra. Quem não manda pode parecer desinteressado."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t3l4-s1",
+      "target": "I am writing to thank you for the interview.",
+      "translation": "Escrevo para agradecer a entrevista.",
+      "highlight": [
+        "I am writing to"
+      ]
+    },
+    {
+      "id": "t3l4-s2",
+      "target": "I look forward to hearing from you.",
+      "translation": "Aguardo o seu retorno.",
+      "literal": "Eu espero ansiosamente ouvir de você.",
+      "highlight": [
+        "look forward to hearing"
+      ]
+    },
+    {
+      "id": "t3l4-s3",
+      "target": "We're looking forward to seeing you in June.",
+      "translation": "A gente está ansioso para ver você em junho.",
+      "highlight": [
+        "looking forward to seeing"
+      ]
+    },
+    {
+      "id": "t3l4-s4",
+      "target": "I'm really looking forward to the weekend.",
+      "translation": "Eu estou muito ansioso pelo fim de semana."
+    },
+    {
+      "id": "t3l4-s5",
+      "target": "Rafa applied for a position at a big company.",
+      "translation": "O Rafa se candidatou a uma vaga numa empresa grande.",
+      "highlight": [
+        "applied for"
+      ]
+    },
+    {
+      "id": "t3l4-s6",
+      "target": "I have attached my résumé to this email.",
+      "translation": "Anexei o meu currículo a este e-mail.",
+      "highlight": [
+        "attached"
+      ]
+    },
+    {
+      "id": "t3l4-s7",
+      "target": "I sent my application on Monday.",
+      "translation": "Eu enviei a minha candidatura na segunda."
+    },
+    {
+      "id": "t3l4-s8",
+      "target": "I have five years of experience on big projects.",
+      "translation": "Eu tenho cinco anos de experiência em projetos grandes."
+    },
+    {
+      "id": "t3l4-s9",
+      "target": "If you have any questions, please contact me.",
+      "translation": "Se tiver alguma dúvida, por favor entre em contato comigo."
+    },
+    {
+      "id": "t3l4-s10",
+      "target": "Could you confirm the time of the meeting, please?",
+      "translation": "Você poderia confirmar o horário da reunião, por favor?"
+    },
+    {
+      "id": "t3l4-s11",
+      "target": "I usually end my emails with Best regards.",
+      "translation": "Eu costumo terminar os meus e-mails com Best regards."
+    },
+    {
+      "id": "t3l4-s12",
+      "target": "Dear Ms. Reed, thank you for your email.",
+      "translation": "Prezada Sra. Reed, obrigado pelo seu e-mail."
+    },
+    {
+      "id": "t3l4-s13",
+      "target": "Is this email formal or informal?",
+      "translation": "Este e-mail é formal ou informal?"
+    },
+    {
+      "id": "t3l4-s14",
+      "target": "I am available for a call on Thursday.",
+      "translation": "Estou disponível para uma ligação na quinta."
+    },
+    {
+      "id": "t3l4-s15",
+      "target": "I'm sorry for the delay in my reply.",
+      "translation": "Peço desculpas pela demora na resposta."
+    },
+    {
+      "id": "t3l4-s16",
+      "target": "Formal emails often end with Sincerely.",
+      "translation": "E-mails formais costumam terminar com Sincerely."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t3l4-d1",
+      "title": "Um e-mail de agradecimento",
+      "context": "Quarta-feira, 8 de março, à noite. Depois da segunda entrevista, o Rafa quer mandar um e-mail para a gerente, a Sra. Reed. A Bia ajuda.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l4-d1-1",
+          "target": "Bia, can you help me? I want to send Ms. Reed a short email to say thank you.",
+          "translation": "Bia, você me ajuda? Eu quero mandar um e-mail curto para a Sra. Reed para agradecer.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-2",
+          "target": "Good idea. In the US, people often do that after an interview.",
+          "translation": "Boa ideia. Nos EUA, as pessoas fazem muito isso depois de uma entrevista.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-3",
+          "target": "How do I start? \"Hi, Ms. Reed\"?",
+          "translation": "Como eu começo? \"Oi, Sra. Reed\"?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-4",
+          "target": "No, it's a formal email. Start with \"Dear Ms. Reed\".",
+          "translation": "Não, é um e-mail formal. Comece com \"Dear Ms. Reed\".",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-5",
+          "target": "OK. \"Dear Ms. Reed, I'm writing to say thanks…\"",
+          "translation": "Tá. \"Prezada Sra. Reed, estou escrevendo para dizer valeu…\"",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-6",
+          "target": "Better: \"I am writing to thank you for the interview.\" It's more formal.",
+          "translation": "Melhor: \"Escrevo para agradecer a entrevista.\" É mais formal.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-7",
+          "target": "And at the end? \"See you soon\"?",
+          "translation": "E no final? \"Até logo\"?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-8",
+          "target": "No! \"I look forward to hearing from you.\"",
+          "translation": "Não! \"Aguardo o seu retorno.\"",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-9",
+          "target": "And then \"Big hug, Rafa\"?",
+          "translation": "E aí \"Grande abraço, Rafa\"?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t3l4-d1-10",
+          "target": "Rafa! \"Best regards, Rafael Costa.\"",
+          "translation": "Rafa! \"Atenciosamente, Rafael Costa.\"",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d1-11",
+          "target": "OK, OK. Sent! Now I'm looking forward to her answer.",
+          "translation": "Tá bom, tá bom. Enviado! Agora estou ansioso pela resposta dela.",
+          "speaker": "rafa"
+        }
+      ]
+    },
+    {
+      "id": "t3l4-d2",
+      "title": "Confirmando a reunião",
+      "context": "Quinta-feira, 9 de março. A Bia aceitou liderar o projeto novo e escreve para o cliente. A Emma lê por cima do ombro dela.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t3l4-d2-1",
+          "target": "What are you writing?",
+          "translation": "O que você está escrevendo?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-2",
+          "target": "An email to the client. I need to confirm our meeting on Monday.",
+          "translation": "Um e-mail para o cliente. Eu preciso confirmar a nossa reunião de segunda.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-3",
+          "target": "Is it formal?",
+          "translation": "É formal?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-4",
+          "target": "Yes. \"Dear Mr. Clark, I am writing to confirm our meeting on Monday, March 13, at 10 a.m.\"",
+          "translation": "Sim. \"Prezado Sr. Clark, escrevo para confirmar a nossa reunião na segunda-feira, 13 de março, às 10h.\"",
+          "audio": {
+            "ttsText": "Yes. Dear Mister Clark, I am writing to confirm our meeting on Monday, March thirteenth, at ten a.m."
+          },
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-5",
+          "target": "Good. And don't forget: \"I look forward to seeing you.\"",
+          "translation": "Bom. E não esqueça: \"Aguardo o nosso encontro.\"",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-6",
+          "target": "Done! And I have attached the first pages of the app.",
+          "translation": "Pronto! E eu anexei as primeiras telas do app.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-7",
+          "target": "So, you said yes to Tom. Are you nervous?",
+          "translation": "Então você disse sim para o Tom. Está nervosa?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t3l4-d2-8",
+          "target": "A little. But I'm really looking forward to this project.",
+          "translation": "Um pouco. Mas eu estou muito animada com este projeto.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t3l4-d2-9",
+          "target": "Me too. We're a great team!",
+          "translation": "Eu também. A gente forma uma ótima equipe!",
+          "speaker": "emma"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Como começar um e-mail formal para a gerente Grace Reed?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Dear Ms. Reed,",
+        "Hi Grace!",
+        "Dear Ms. Grace,"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Formal: *Dear* + *Ms.* + sobrenome.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual é a frase mais formal para explicar o motivo do e-mail?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "I am writing to confirm our meeting.",
+        "Just a quick message about our meeting.",
+        "Hey, what about our meeting?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*I am writing to…* abre o e-mail formal.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I look forward to ___ from you.",
+      "options": [
+        "hearing",
+        "hear",
+        "heard"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Look forward to* + **-ing**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"A gente está ansioso para ver você em junho.\"",
+      "text": "We're looking forward to [[1]] you in June.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "seeing"
+          ]
+        }
+      ],
+      "explanation": "*To* é preposição: *seeing*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "writing",
+      "prompt": "No Writing Parte 1 do B1 Preliminary, quantas palavras deve ter o e-mail?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Cerca de 100.",
+        "Cerca de 30.",
+        "Mais de 250."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "A Parte 1 pede cerca de 100 palavras.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "Leia o modelo de e-mail do Rafa. O que ele mandou em anexo?",
+      "question": "As you asked, I have attached a copy of my short project.",
+      "options": [
+        "Uma cópia do projeto curto.",
+        "O currículo.",
+        "Uma foto."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*I have attached a copy of my short project.*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual fecho é o mais formal?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Sincerely,",
+        "Love,",
+        "See you!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Sincerely* é o fecho mais formal.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "Rafa ___ for a position at a big company.",
+      "options": [
+        "applied",
+        "attached",
+        "confirmed"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Apply for* = candidatar-se a.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Aguardo o seu retorno.\"",
+      "sentenceId": "t3l4-s2",
+      "distractors": [
+        "hear"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t3l4-s15",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "I'm sorry for the delay in my reply.",
+        "I'm sorry for the mistake in my reply.",
+        "I'm sorry for the delay in my report."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t3l4-s9",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Se tiver alguma dúvida, por favor entre em contato comigo.",
+        "Se tiver alguma dúvida, pergunte ao seu chefe.",
+        "Por favor, não entre em contato comigo."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t3l4-s10",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Could you confirm the time of the meeting, please?"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t3l4-s1",
+        "t3l4-s2",
+        "t3l4-s3",
+        "t3l4-s4",
+        "t3l4-s5",
+        "t3l4-s6",
+        "t3l4-s7",
+        "t3l4-s8",
+        "t3l4-s9",
+        "t3l4-s10",
+        "t3l4-s11",
+        "t3l4-s12",
+        "t3l4-s13",
+        "t3l4-s14",
+        "t3l4-s15",
+        "t3l4-s16",
+        "t3l4-d1-1",
+        "t3l4-d1-2",
+        "t3l4-d1-3",
+        "t3l4-d1-4",
+        "t3l4-d1-5",
+        "t3l4-d1-6",
+        "t3l4-d1-7",
+        "t3l4-d1-8",
+        "t3l4-d1-9",
+        "t3l4-d1-10",
+        "t3l4-d1-11",
+        "t3l4-d2-1",
+        "t3l4-d2-2",
+        "t3l4-d2-3",
+        "t3l4-d2-4",
+        "t3l4-d2-5",
+        "t3l4-d2-6",
+        "t3l4-d2-7",
+        "t3l4-d2-8",
+        "t3l4-d2-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

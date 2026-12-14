@@ -1,0 +1,759 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t9-l4",
+  "topicId": "intermediario-t9",
+  "title": "Mandei consertar",
+  "summary": "have/get something done para serviços feitos por outra pessoa (cabelo, carro, consertos), a diferença entre I cut my hair e I had my hair cut e o vocabulário de serviços.",
+  "objectives": [
+    "Usar have/get + objeto + particípio",
+    "Diferenciar I cut my hair e I had my hair cut",
+    "Falar de consertos, cabelo e carro",
+    "Pedir e contratar serviços"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-haircut",
+      "term": "haircut",
+      "meaning": "corte de cabelo",
+      "pos": "substantivo",
+      "transliteration": "/ˈherkʌt/",
+      "exampleSentenceIds": [
+        "t9l4-s7"
+      ]
+    },
+    {
+      "id": "v3-hairdresser",
+      "term": "hairdresser",
+      "meaning": "cabeleireiro(a)",
+      "pos": "substantivo",
+      "transliteration": "/ˈherdresɚ/",
+      "exampleSentenceIds": [
+        "t9l4-s8"
+      ],
+      "note": "Barbeiro: *barber*."
+    },
+    {
+      "id": "v3-repair",
+      "term": "repair",
+      "meaning": "consertar; conserto",
+      "pos": "verbo",
+      "transliteration": "/rɪˈper/",
+      "exampleSentenceIds": [
+        "t9l4-s14"
+      ],
+      "note": "Mais formal que *fix*."
+    },
+    {
+      "id": "v3-install",
+      "term": "install",
+      "meaning": "instalar",
+      "pos": "verbo",
+      "transliteration": "/ɪnˈstɔːl/",
+      "exampleSentenceIds": [
+        "t9l4-s15"
+      ]
+    },
+    {
+      "id": "v3-brakes",
+      "term": "brakes",
+      "meaning": "freios",
+      "pos": "substantivo",
+      "transliteration": "/breɪks/",
+      "exampleSentenceIds": [
+        "t9l4-s9"
+      ]
+    },
+    {
+      "id": "v3-tire",
+      "term": "tire",
+      "meaning": "pneu",
+      "pos": "substantivo",
+      "transliteration": "/taɪɚ/",
+      "exampleSentenceIds": [
+        "t9l4-s10"
+      ],
+      "note": "*A flat tire* = um pneu furado. No inglês britânico: *tyre*."
+    },
+    {
+      "id": "v3-leak",
+      "term": "leak",
+      "meaning": "vazamento; vazar",
+      "pos": "substantivo",
+      "transliteration": "/liːk/",
+      "exampleSentenceIds": [
+        "t9l4-s11"
+      ]
+    },
+    {
+      "id": "v3-sink",
+      "term": "sink",
+      "meaning": "pia",
+      "pos": "substantivo",
+      "transliteration": "/sɪŋk/",
+      "exampleSentenceIds": [
+        "t9l4-s11"
+      ]
+    },
+    {
+      "id": "v3-plumber",
+      "term": "plumber",
+      "meaning": "encanador",
+      "pos": "substantivo",
+      "transliteration": "/ˈplʌmɚ/",
+      "exampleSentenceIds": [
+        "t9l4-s12"
+      ],
+      "note": "O *b* é mudo: \"PLÂ-mer\"."
+    },
+    {
+      "id": "v3-dry-cleaner",
+      "term": "dry cleaner",
+      "meaning": "lavanderia (a seco)",
+      "pos": "substantivo",
+      "transliteration": "/ˌdraɪ ˈkliːnɚ/",
+      "exampleSentenceIds": [
+        "t9l4-s13"
+      ],
+      "note": "Lavanderia de autoatendimento: *laundromat*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-have-done",
+      "title": "have / get something done",
+      "estimatedMinutes": 9,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Quando **outra pessoa** faz o serviço para você (e normalmente você paga), use:\n\n**have / get** + objeto + **particípio**\n\n- *I had my hair cut.* (o cabeleireiro cortou)\n- *She gets her car checked every year.*\n- *We're having the kitchen painted.*\n\n*Get* é um pouco mais informal. O verbo *have/get* muda de tempo; o particípio fica igual. Particípios comuns: *cut, fixed, repaired, installed, painted, checked, done*."
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "have / get",
+              "fixed": true
+            },
+            {
+              "text": "objeto",
+              "fixed": false
+            },
+            {
+              "text": "particípio",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tempo",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "presente",
+              "She gets her car checked every year."
+            ],
+            [
+              "passado",
+              "I had my hair cut yesterday."
+            ],
+            [
+              "contínuo (plano)",
+              "We're having the kitchen painted next week."
+            ],
+            [
+              "com need to",
+              "I need to have my laptop repaired."
+            ],
+            [
+              "pergunta",
+              "Where did you get your bike fixed?"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I cut my hair yesterday.* (no salão) → ✓ *I had my hair cut yesterday.* (*I cut my hair* = eu mesmo cortei)\n\n✗ *I had cut my hair.* → ✓ *I had my hair cut.* (o objeto vem antes do particípio)"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-consertos",
+      "title": "Consertos, cabelo e carro",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Serviços do dia a dia: *hairdresser* (cabelo), *mechanic* (carro, *brakes*, *tire*), *plumber* (*leak*), *dry cleaner* (roupa)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t9l4-s16"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, quem aluga apartamento chama o *landlord* (ou o síndico do prédio, *super*) para vazamentos e consertos. Em geral, o inquilino não paga o encanador."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t9l4-s1",
+      "target": "I had my hair cut yesterday.",
+      "translation": "Cortei o cabelo ontem (no salão).",
+      "literal": "Eu tive o meu cabelo cortado ontem.",
+      "highlight": [
+        "had my hair cut"
+      ]
+    },
+    {
+      "id": "t9l4-s2",
+      "target": "We're having the kitchen painted next week.",
+      "translation": "Vamos mandar pintar a cozinha semana que vem.",
+      "highlight": [
+        "having the kitchen painted"
+      ]
+    },
+    {
+      "id": "t9l4-s3",
+      "target": "She gets her car checked every year.",
+      "translation": "Ela leva o carro para revisão todo ano.",
+      "highlight": [
+        "gets her car checked"
+      ]
+    },
+    {
+      "id": "t9l4-s4",
+      "target": "Where did you get your bike fixed?",
+      "translation": "Onde você mandou consertar a bicicleta?",
+      "highlight": [
+        "get your bike fixed"
+      ]
+    },
+    {
+      "id": "t9l4-s5",
+      "target": "I need to have my laptop repaired.",
+      "translation": "Preciso mandar consertar o meu notebook.",
+      "highlight": [
+        "have my laptop repaired"
+      ]
+    },
+    {
+      "id": "t9l4-s6",
+      "target": "They had a new door installed.",
+      "translation": "Eles mandaram instalar uma porta nova.",
+      "highlight": [
+        "had a new door installed"
+      ]
+    },
+    {
+      "id": "t9l4-s7",
+      "target": "I love your haircut!",
+      "translation": "Adorei o seu corte de cabelo!"
+    },
+    {
+      "id": "t9l4-s8",
+      "target": "My hairdresser is on vacation.",
+      "translation": "O meu cabeleireiro está de férias."
+    },
+    {
+      "id": "t9l4-s9",
+      "target": "The mechanic says the brakes are old.",
+      "translation": "O mecânico diz que os freios estão velhos."
+    },
+    {
+      "id": "t9l4-s10",
+      "target": "We have a flat tire.",
+      "translation": "Estamos com um pneu furado."
+    },
+    {
+      "id": "t9l4-s11",
+      "target": "There's a leak under the sink.",
+      "translation": "Tem um vazamento embaixo da pia."
+    },
+    {
+      "id": "t9l4-s12",
+      "target": "Call a plumber!",
+      "translation": "Chama um encanador!"
+    },
+    {
+      "id": "t9l4-s13",
+      "target": "I took my suit to the dry cleaner.",
+      "translation": "Levei o meu terno à lavanderia."
+    },
+    {
+      "id": "t9l4-s14",
+      "target": "How much does it cost to repair it?",
+      "translation": "Quanto custa para consertar?"
+    },
+    {
+      "id": "t9l4-s15",
+      "target": "Can you install the app for me?",
+      "translation": "Você pode instalar o aplicativo para mim?"
+    },
+    {
+      "id": "t9l4-s16",
+      "target": "I cut my hair myself last year. Never again!",
+      "translation": "Eu mesmo cortei o meu cabelo no ano passado. Nunca mais!"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t9l4-d1",
+      "title": "Cabelo novo",
+      "context": "Segunda-feira, 7 de agosto. A Bia chega ao café com um corte de cabelo novo.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t9l4-d1-1",
+          "target": "Bia! I love your haircut!",
+          "translation": "Bia! Adorei o seu corte de cabelo!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t9l4-d1-2",
+          "target": "Thanks! I had my hair cut on Saturday. It's much shorter, isn't it?",
+          "translation": "Valeu! Cortei o cabelo no sábado. Está bem mais curto, né?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l4-d1-3",
+          "target": "Yes, and it looks great. Where did you have it done?",
+          "translation": "Sim, e ficou ótimo. Onde você fez?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t9l4-d1-4",
+          "target": "At a small place in Pilsen. My hairdresser is on vacation.",
+          "translation": "Num lugar pequeno em Pilsen. O meu cabeleireiro está de férias.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l4-d1-5",
+          "target": "I need to get my hair cut too. Last year I cut my hair myself. Never again!",
+          "translation": "Também preciso cortar o cabelo. No ano passado eu mesma cortei o meu. Nunca mais!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t9l4-d1-6",
+          "target": "Ha! And what about your bike? Did you get it fixed after the race?",
+          "translation": "Rá! E a sua bicicleta? Você mandou consertar depois da prova?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t9l4-d1-7",
+          "target": "Yes, I had the brakes changed. The mechanic said they were very old.",
+          "translation": "Sim, mandei trocar os freios. O mecânico disse que estavam muito velhos.",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t9l4-d2",
+      "title": "Vazamento no studio",
+      "context": "Quinta-feira, 10 de agosto, à noite. O Rafa encontra água no chão do banheiro e liga para o Tom.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t9l4-d2-1",
+          "target": "Tom, there's water on the bathroom floor. I think there's a leak under the sink.",
+          "translation": "Tom, tem água no chão do banheiro. Acho que tem um vazamento embaixo da pia.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l4-d2-2",
+          "target": "Did you call your landlord?",
+          "translation": "Você ligou para o seu senhorio?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t9l4-d2-3",
+          "target": "Yes, but he didn't answer. Should I call a plumber?",
+          "translation": "Liguei, mas ele não atendeu. Devo chamar um encanador?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l4-d2-4",
+          "target": "First, close the water under the sink. Then call a plumber. The landlord has to pay for it.",
+          "translation": "Primeiro, fecha o registro embaixo da pia. Depois chama um encanador. O senhorio tem que pagar.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t9l4-d2-5",
+          "target": "OK. We had the kitchen painted in May, and now this!",
+          "translation": "Tá. A gente mandou pintar a cozinha em maio, e agora isso!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l4-d2-6",
+          "target": "Last year we had a new door installed, and it was so bad that we had it repaired twice.",
+          "translation": "No ano passado a gente mandou instalar uma porta nova, e ficou tão ruim que mandamos consertar duas vezes.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t9l4-d2-7",
+          "target": "That's not helping, Tom!",
+          "translation": "Isso não está ajudando, Tom!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t9l4-d2-8",
+          "target": "Sorry! Calm down. Send me the plumber's number, and I'll come over.",
+          "translation": "Desculpa! Calma. Me manda o número do encanador, que eu vou aí.",
+          "speaker": "tom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você foi ao salão. O que diz?",
+      "question": "Escolha a frase certa.",
+      "options": [
+        "I had my hair cut.",
+        "I cut my hair.",
+        "I had cut my hair."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Outra pessoa cortou: *have + objeto + particípio*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "She gets her car ___ every year.",
+      "options": [
+        "checked",
+        "check",
+        "checking"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Particípio: *checked*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "We're having the kitchen ___ next week.",
+      "options": [
+        "painted",
+        "paint",
+        "to paint"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Particípio: *painted*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Preciso mandar consertar o meu notebook.\"",
+      "text": "I need to have my laptop [[1]].",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "repaired",
+            "fixed"
+          ]
+        }
+      ],
+      "explanation": "*have* + objeto + particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pergunta está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Where did you get your bike fixed?",
+        "Where did you get fixed your bike?",
+        "Where did you fixed your bike?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Objeto antes do particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Quem você chama para um vazamento?",
+      "question": "There's a leak under the sink.",
+      "options": [
+        "a plumber",
+        "a hairdresser",
+        "a mechanic"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Plumber* = encanador.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é *a flat tire*?",
+      "question": "We have a flat tire.",
+      "options": [
+        "um pneu furado",
+        "um freio velho",
+        "um carro parado"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Flat tire* = pneu furado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "I love your ___!",
+      "options": [
+        "haircut",
+        "hairdresser",
+        "brakes"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Haircut* = corte de cabelo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Cortei o cabelo ontem (no salão).\"",
+      "sentenceId": "t9l4-s1",
+      "distractors": [
+        "have"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t9l4-s6",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "They had a new door installed.",
+        "They installed a new door.",
+        "They had a new window installed."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t9l4-s13",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Levei o meu terno à lavanderia.",
+        "Lavei o meu terno em casa.",
+        "Comprei um terno novo."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t9l4-s12",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Call a plumber!",
+        "Call a plumber."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t9l4-s1",
+        "t9l4-s2",
+        "t9l4-s3",
+        "t9l4-s4",
+        "t9l4-s5",
+        "t9l4-s6",
+        "t9l4-s7",
+        "t9l4-s8",
+        "t9l4-s9",
+        "t9l4-s10",
+        "t9l4-s11",
+        "t9l4-s12",
+        "t9l4-s13",
+        "t9l4-s14",
+        "t9l4-s15",
+        "t9l4-s16",
+        "t9l4-d1-1",
+        "t9l4-d1-2",
+        "t9l4-d1-3",
+        "t9l4-d1-4",
+        "t9l4-d1-5",
+        "t9l4-d1-6",
+        "t9l4-d1-7",
+        "t9l4-d2-1",
+        "t9l4-d2-2",
+        "t9l4-d2-3",
+        "t9l4-d2-4",
+        "t9l4-d2-5",
+        "t9l4-d2-6",
+        "t9l4-d2-7",
+        "t9l4-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

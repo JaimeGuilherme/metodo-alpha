@@ -1,0 +1,793 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t6-l2",
+  "topicId": "intermediario-t6",
+  "title": "Se eu fosse você",
+  "summary": "Dar e pedir conselhos com If I were you, I'd…, o were para todas as pessoas, a nota sobre o coloquial If I was, e o vocabulário de problemas pessoais.",
+  "objectives": [
+    "Dar conselhos com If I were you, I'd…",
+    "Pedir conselho (Can I ask you for some advice?)",
+    "Descrever problemas pessoais (stressed, upset, an argument)",
+    "Usar advice como incontável"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-advice",
+      "term": "advice",
+      "meaning": "conselho(s)",
+      "pos": "substantivo",
+      "transliteration": "/ədˈvaɪs/",
+      "exampleSentenceIds": [
+        "t6l2-s4"
+      ],
+      "note": "Incontável: *some advice*, *a piece of advice*. ✗ *an advice*, ✗ *advices*. O verbo é *advise* (com som de z)."
+    },
+    {
+      "id": "v3-stressed",
+      "term": "stressed",
+      "meaning": "estressado",
+      "pos": "adjetivo",
+      "transliteration": "/strest/",
+      "exampleSentenceIds": [
+        "t6l2-s6"
+      ]
+    },
+    {
+      "id": "v3-argument",
+      "term": "argument",
+      "meaning": "discussão, briga (de palavras)",
+      "pos": "substantivo",
+      "transliteration": "/ˈɑːrɡjəmənt/",
+      "exampleSentenceIds": [
+        "t6l2-s7"
+      ],
+      "note": "Falso amigo: argumento de debate também é *argument*, mas no dia a dia é discussão."
+    },
+    {
+      "id": "v3-apologize",
+      "term": "apologize",
+      "meaning": "pedir desculpas",
+      "pos": "verbo",
+      "transliteration": "/əˈpɑːlədʒaɪz/",
+      "exampleSentenceIds": [
+        "t6l2-s3"
+      ],
+      "note": "*Apologize to someone for something*."
+    },
+    {
+      "id": "v3-upset",
+      "term": "upset",
+      "meaning": "chateado",
+      "pos": "adjetivo",
+      "transliteration": "/ʌpˈset/",
+      "exampleSentenceIds": [
+        "t6l2-s8"
+      ]
+    },
+    {
+      "id": "v3-ignore",
+      "term": "ignore",
+      "meaning": "ignorar, não dar atenção",
+      "pos": "verbo",
+      "transliteration": "/ɪɡˈnɔːr/",
+      "exampleSentenceIds": [
+        "t6l2-s9"
+      ],
+      "note": "Falso amigo: não é \"não saber\"; é fingir que não vê."
+    },
+    {
+      "id": "v3-solution",
+      "term": "solution",
+      "meaning": "solução",
+      "pos": "substantivo",
+      "transliteration": "/səˈluːʃən/",
+      "exampleSentenceIds": [
+        "t6l2-s10"
+      ]
+    },
+    {
+      "id": "v3-solve",
+      "term": "solve",
+      "meaning": "resolver (um problema)",
+      "pos": "verbo",
+      "transliteration": "/sɑːlv/",
+      "exampleSentenceIds": [
+        "t6l2-s11"
+      ]
+    },
+    {
+      "id": "v3-complain",
+      "term": "complain",
+      "meaning": "reclamar",
+      "pos": "verbo",
+      "transliteration": "/kəmˈpleɪn/",
+      "exampleSentenceIds": [
+        "t6l2-s12"
+      ],
+      "note": "*Complain about something*."
+    },
+    {
+      "id": "v3-confused",
+      "term": "confused",
+      "meaning": "confuso",
+      "pos": "adjetivo",
+      "transliteration": "/kənˈfjuːzd/",
+      "exampleSentenceIds": [
+        "t6l2-s13"
+      ]
+    },
+    {
+      "id": "v3-jealous",
+      "term": "jealous",
+      "meaning": "com ciúme; com inveja",
+      "pos": "adjetivo",
+      "transliteration": "/ˈdʒeləs/",
+      "exampleSentenceIds": [
+        "t6l2-s14"
+      ],
+      "note": "*Jealous of someone*. Pronúncia: \"DJÉ-los\"."
+    },
+    {
+      "id": "v3-worry",
+      "term": "worry",
+      "meaning": "preocupar-se",
+      "pos": "verbo",
+      "transliteration": "/ˈwɝːi/",
+      "exampleSentenceIds": [
+        "t6l2-s2"
+      ],
+      "note": "*Worry about something*. *Don't worry!* = Não se preocupe!"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-if-i-were-you",
+      "title": "If I were you: dando conselhos",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Um jeito muito comum de dar conselho em inglês é se imaginar no lugar da pessoa: ***If I were you, I'd…*** (Se eu fosse você, eu…).\n\nÉ o 2º condicional da lição anterior, com uma particularidade: com o verbo *be*, usa-se **were** para todas as pessoas: *If I were*, *if he were*, *if she were*."
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "If I were you,",
+              "fixed": true
+            },
+            {
+              "text": "I'd / I wouldn't",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Conselho",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "If I were you, I'd talk to your manager.",
+              "fale com a sua gerente"
+            ],
+            [
+              "If I were you, I wouldn't worry so much.",
+              "não se preocupe tanto"
+            ],
+            [
+              "If I were in your place, I'd ask for help.",
+              "peça ajuda"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "No inglês do dia a dia, muita gente diz *If I was you*. É coloquial e aparece em conversas e músicas; na prova e na escrita, prefira *If I were you*."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *If I would be you, I'd talk to her.* → ✓ *If I were you, I'd talk to her.*\n\n✗ *She gave me an advice.* → ✓ *She gave me some advice.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-pedir-conselho",
+      "title": "Pedindo conselho",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para pedir ajuda:\n\n- *Can I ask you for some advice?*\n- *What would you do if you were me?*\n- *What should I do?*\n\nPara descrever o problema, o vocabulário da lição: *I'm stressed / upset / confused*, *We had an argument*, *He always complains*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s16"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l2-s13"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l2-s1",
+      "target": "If I were you, I'd talk to your manager.",
+      "translation": "Se eu fosse você, eu falaria com a sua gerente.",
+      "highlight": [
+        "If I were you",
+        "I'd talk"
+      ]
+    },
+    {
+      "id": "t6l2-s2",
+      "target": "If I were you, I wouldn't worry so much.",
+      "translation": "Se eu fosse você, não me preocuparia tanto.",
+      "highlight": [
+        "wouldn't worry"
+      ]
+    },
+    {
+      "id": "t6l2-s3",
+      "target": "If I were you, I'd apologize to him.",
+      "translation": "Se eu fosse você, eu pediria desculpas a ele.",
+      "highlight": [
+        "apologize"
+      ]
+    },
+    {
+      "id": "t6l2-s4",
+      "target": "Can I ask you for some advice?",
+      "translation": "Posso te pedir um conselho?",
+      "highlight": [
+        "advice"
+      ]
+    },
+    {
+      "id": "t6l2-s5",
+      "target": "She gave me some good advice.",
+      "translation": "Ela me deu um bom conselho."
+    },
+    {
+      "id": "t6l2-s6",
+      "target": "I've been really stressed at work lately.",
+      "translation": "Eu ando muito estressado no trabalho."
+    },
+    {
+      "id": "t6l2-s7",
+      "target": "We had an argument about money.",
+      "translation": "A gente teve uma discussão por causa de dinheiro."
+    },
+    {
+      "id": "t6l2-s8",
+      "target": "He's upset because nobody called him.",
+      "translation": "Ele está chateado porque ninguém ligou para ele."
+    },
+    {
+      "id": "t6l2-s9",
+      "target": "Don't ignore the problem. Talk to her.",
+      "translation": "Não ignore o problema. Fale com ela."
+    },
+    {
+      "id": "t6l2-s10",
+      "target": "There's always a solution.",
+      "translation": "Sempre há uma solução."
+    },
+    {
+      "id": "t6l2-s11",
+      "target": "We need to solve this problem together.",
+      "translation": "Precisamos resolver este problema juntos."
+    },
+    {
+      "id": "t6l2-s12",
+      "target": "My neighbor always complains about the noise.",
+      "translation": "O meu vizinho sempre reclama do barulho."
+    },
+    {
+      "id": "t6l2-s13",
+      "target": "I'm confused. I don't know what to do.",
+      "translation": "Estou confuso. Não sei o que fazer."
+    },
+    {
+      "id": "t6l2-s14",
+      "target": "Are you jealous of your cousin?",
+      "translation": "Você está com ciúme do seu primo?"
+    },
+    {
+      "id": "t6l2-s15",
+      "target": "If I were in your place, I'd ask for help.",
+      "translation": "Se eu estivesse no seu lugar, eu pediria ajuda."
+    },
+    {
+      "id": "t6l2-s16",
+      "target": "What would you do if you were me?",
+      "translation": "O que você faria se fosse eu?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l2-d1",
+      "title": "Um conselho do Tom",
+      "context": "Terça-feira, 18 de abril. O Rafa está no emprego novo há duas semanas e encontra o Tom para um café depois do trabalho.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l2-d1-1",
+          "target": "Tom, can I ask you for some advice?",
+          "translation": "Tom, posso te pedir um conselho?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d1-2",
+          "target": "Of course. What's wrong?",
+          "translation": "Claro. O que houve?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t6l2-d1-3",
+          "target": "I've been really stressed at work lately. I have too many projects.",
+          "translation": "Eu ando muito estressado no trabalho. Tenho projetos demais.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d1-4",
+          "target": "Does Ms. Reed know?",
+          "translation": "A Ms. Reed sabe?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t6l2-d1-5",
+          "target": "No. I don't want her to think I can't do my job.",
+          "translation": "Não. Eu não quero que ela ache que eu não dou conta do trabalho.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d1-6",
+          "target": "If I were you, I'd talk to her. Managers like honest people.",
+          "translation": "Se eu fosse você, eu falaria com ela. Gerentes gostam de gente honesta.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t6l2-d1-7",
+          "target": "What would you say if you were me?",
+          "translation": "O que você diria se fosse eu?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d1-8",
+          "target": "I'd say: \"I want to do a good job. Which project is the most important?\"",
+          "translation": "Eu diria: \"Quero fazer um bom trabalho. Qual projeto é o mais importante?\"",
+          "speaker": "tom"
+        },
+        {
+          "id": "t6l2-d1-9",
+          "target": "That sounds good. Thanks, Tom. I feel better already.",
+          "translation": "Parece bom. Obrigado, Tom. Já me sinto melhor.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l2-d1-10",
+          "target": "And if I were you, I wouldn't worry so much. You're doing great.",
+          "translation": "E se eu fosse você, não me preocuparia tanto. Você está indo muito bem.",
+          "speaker": "tom"
+        }
+      ]
+    },
+    {
+      "id": "t6l2-d2",
+      "title": "A discussão com o primo",
+      "context": "Quinta-feira, 20 de abril. O Sam passa na casa da Linda para ajudar com o livro, mas está chateado.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l2-d2-1",
+          "target": "You're very quiet today, Sam. Are you upset?",
+          "translation": "Você está muito quieto hoje, Sam. Está chateado?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t6l2-d2-2",
+          "target": "A little. I had an argument with my cousin about the food truck.",
+          "translation": "Um pouco. Tive uma discussão com o meu primo por causa do food truck.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d2-3",
+          "target": "What happened?",
+          "translation": "O que aconteceu?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t6l2-d2-4",
+          "target": "He wants to drive it too. I said no, and I was a bit rude.",
+          "translation": "Ele quer dirigir também. Eu disse que não e fui um pouco grosso.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d2-5",
+          "target": "Well, if I were you, I'd apologize to him.",
+          "translation": "Bom, se eu fosse você, eu pediria desculpas a ele.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t6l2-d2-6",
+          "target": "But the truck was my idea!",
+          "translation": "Mas o caminhão foi ideia minha!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d2-7",
+          "target": "I know, dear. But don't ignore the problem. There's always a solution.",
+          "translation": "Eu sei, querido. Mas não ignore o problema. Sempre há uma solução.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t6l2-d2-8",
+          "target": "Maybe he could drive it on weekends.",
+          "translation": "Talvez ele pudesse dirigir nos fins de semana.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l2-d2-9",
+          "target": "See? You can solve it together.",
+          "translation": "Viu? Vocês podem resolver juntos.",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o conselho.",
+      "question": "If I ___ you, I'd talk to your manager.",
+      "options": [
+        "were",
+        "would be",
+        "am"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*If I were you* (sempre *were*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o conselho.",
+      "question": "If I were you, I ___ worry so much.",
+      "options": [
+        "wouldn't",
+        "won't",
+        "didn't"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Conselho negativo: *I wouldn't*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Se eu fosse você, eu pediria desculpas a ele.\"",
+      "text": "If I were you, I'd [[1]] to him.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "apologize"
+          ]
+        }
+      ],
+      "explanation": "Pedir desculpas: *apologize*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "She gave me some good advice.",
+        "She gave me a good advice.",
+        "She gave me some good advices."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Advice* é incontável.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "What would you do if you ___ me?",
+      "options": [
+        "were",
+        "are",
+        "will be"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Situação imaginária: *were*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "We had an ___ about money.",
+      "options": [
+        "argument",
+        "advice",
+        "solution"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Argument* = discussão.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *upset*?",
+      "question": "He's upset because nobody called him.",
+      "options": [
+        "chateado",
+        "confuso",
+        "ocupado"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Upset* = chateado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *ignore* nesta frase?",
+      "question": "Don't ignore the problem.",
+      "options": [
+        "finja que não vê",
+        "esqueça",
+        "não saiba"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Ignore* é não dar atenção, não \"não saber\".",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Se eu fosse você, eu falaria com a sua gerente.\"",
+      "sentenceId": "t6l2-s1",
+      "distractors": [
+        "was"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t6l2-s12",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "My neighbor always complains about the noise.",
+        "My neighbor never complains about the noise.",
+        "My neighbor always explains the noise."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t6l2-s6",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Eu ando muito estressado no trabalho.",
+        "Eu ando muito cansado em casa.",
+        "Eu estava muito estressado no trabalho ontem."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l2-s10",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "There's always a solution.",
+        "There is always a solution."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l2-s1",
+        "t6l2-s2",
+        "t6l2-s3",
+        "t6l2-s4",
+        "t6l2-s5",
+        "t6l2-s6",
+        "t6l2-s7",
+        "t6l2-s8",
+        "t6l2-s9",
+        "t6l2-s10",
+        "t6l2-s11",
+        "t6l2-s12",
+        "t6l2-s13",
+        "t6l2-s14",
+        "t6l2-s15",
+        "t6l2-s16",
+        "t6l2-d1-1",
+        "t6l2-d1-2",
+        "t6l2-d1-3",
+        "t6l2-d1-4",
+        "t6l2-d1-5",
+        "t6l2-d1-6",
+        "t6l2-d1-7",
+        "t6l2-d1-8",
+        "t6l2-d1-9",
+        "t6l2-d1-10",
+        "t6l2-d2-1",
+        "t6l2-d2-2",
+        "t6l2-d2-4",
+        "t6l2-d2-5",
+        "t6l2-d2-6",
+        "t6l2-d2-7",
+        "t6l2-d2-8",
+        "t6l2-d2-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,804 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t8-l1",
+  "topicId": "intermediario-t8",
+  "title": "Deve estar cansado",
+  "summary": "Dedução no presente com must, might, could e can't, o vocabulário de esporte e treino e o phrasal verb warm up.",
+  "objectives": [
+    "Deduzir com must (quase certeza) e can't (quase certeza de que não)",
+    "Falar de possibilidade com might e could",
+    "Usar o vocabulário do treino e do corpo",
+    "Usar warm up"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-warm-up",
+      "term": "warm up",
+      "meaning": "aquecer (antes do exercício)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌwɔːrm ˈʌp/",
+      "exampleSentenceIds": [
+        "t8l1-s5"
+      ],
+      "note": "Também é substantivo: *a warm-up* = um aquecimento.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-athlete",
+      "term": "athlete",
+      "meaning": "atleta",
+      "pos": "substantivo",
+      "transliteration": "/ˈæθliːt/",
+      "exampleSentenceIds": [
+        "t8l1-s7"
+      ],
+      "note": "Duas sílabas: \"ÉTH-lit\". ✗ \"a-the-lete\"."
+    },
+    {
+      "id": "v3-training",
+      "term": "training",
+      "meaning": "treino, treinamento",
+      "pos": "substantivo",
+      "transliteration": "/ˈtreɪnɪŋ/",
+      "exampleSentenceIds": [
+        "t8l1-s8"
+      ],
+      "note": "Incontável: *my training*, não ✗ *a training*."
+    },
+    {
+      "id": "v3-coach",
+      "term": "coach",
+      "meaning": "treinador, técnico",
+      "pos": "substantivo",
+      "transliteration": "/koʊtʃ/",
+      "exampleSentenceIds": [
+        "t8l1-s3"
+      ]
+    },
+    {
+      "id": "v3-sore",
+      "term": "sore",
+      "meaning": "dolorido",
+      "pos": "adjetivo",
+      "transliteration": "/sɔːr/",
+      "exampleSentenceIds": [
+        "t8l1-s9"
+      ],
+      "note": "*A sore throat* = dor de garganta."
+    },
+    {
+      "id": "v3-stretch",
+      "term": "stretch",
+      "meaning": "alongar(-se), esticar",
+      "pos": "verbo",
+      "transliteration": "/stretʃ/",
+      "exampleSentenceIds": [
+        "t8l1-s10"
+      ]
+    },
+    {
+      "id": "v3-muscle",
+      "term": "muscle",
+      "meaning": "músculo",
+      "pos": "substantivo",
+      "transliteration": "/ˈmʌsəl/",
+      "exampleSentenceIds": [
+        "t8l1-s10"
+      ],
+      "note": "O *c* é mudo: \"MÂ-sol\"."
+    },
+    {
+      "id": "v3-energy",
+      "term": "energy",
+      "meaning": "energia",
+      "pos": "substantivo",
+      "transliteration": "/ˈenɚdʒi/",
+      "exampleSentenceIds": [
+        "t8l1-s11"
+      ]
+    },
+    {
+      "id": "v3-sweat",
+      "term": "sweat",
+      "meaning": "suor; suar",
+      "pos": "substantivo",
+      "transliteration": "/swet/",
+      "exampleSentenceIds": [
+        "t8l1-s12"
+      ],
+      "note": "Pronúncia: \"SUÉT\", rima com *wet*."
+    },
+    {
+      "id": "v3-cycling",
+      "term": "cycling",
+      "meaning": "ciclismo",
+      "pos": "substantivo",
+      "transliteration": "/ˈsaɪklɪŋ/",
+      "exampleSentenceIds": [
+        "t8l1-s13"
+      ]
+    },
+    {
+      "id": "v3-thirsty",
+      "term": "thirsty",
+      "meaning": "com sede",
+      "pos": "adjetivo",
+      "transliteration": "/ˈθɝːsti/",
+      "exampleSentenceIds": [
+        "t8l1-s2"
+      ]
+    },
+    {
+      "id": "v3-knee",
+      "term": "knee",
+      "meaning": "joelho",
+      "pos": "substantivo",
+      "transliteration": "/niː/",
+      "exampleSentenceIds": [
+        "t8l1-s14"
+      ],
+      "note": "O *k* é mudo: \"NÍ\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-deducao-presente",
+      "title": "Dedução no presente: must, might, could, can't",
+      "estimatedMinutes": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para **deduzir** algo sobre o presente a partir do que você vê ou sabe, use um modal + **be** (ou outro verbo):\n\n- **must** = tenho quase certeza de que **é** → *You must be tired.*\n- **might / could** = talvez seja → *That man might be her coach.*\n- **can't** = tenho quase certeza de que **não é** → *He can't be thirsty.*"
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "must / might / could / can't",
+              "fixed": true
+            },
+            {
+              "text": "be / <verbo>",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Certeza",
+            "Modal",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "~100% sim",
+              "must",
+              "You must be hungry."
+            ],
+            [
+              "talvez",
+              "might / could",
+              "She could be at the pool."
+            ],
+            [
+              "~100% não",
+              "can't",
+              "That can't be Tom. He's at work."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s16"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *He mustn't be tired. He slept ten hours.* → ✓ *He can't be tired.* (o contrário de *must* na dedução é *can't*)\n\n✗ *She must to be at the pool.* → ✓ *She must be at the pool.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "g-warm-up",
+      "title": "Warm up e o vocabulário do treino",
+      "estimatedMinutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "*Warm up* é aquecer antes do exercício; depois, você alonga (*stretch*). No treino, fale do corpo com *sore*, *muscle*, *knee* e *sweat*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s10"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t8l1-s9"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "O lago Michigan tem uma ciclovia de quase 30 quilômetros, a Lakefront Trail, cheia de corredores e ciclistas no verão. Muitos clubes de corrida treinam lá à noite."
+        }
+      ],
+      "practice": [
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t8l1-s1",
+      "target": "You must be tired after that run.",
+      "translation": "Você deve estar cansado depois dessa corrida.",
+      "highlight": [
+        "must be"
+      ]
+    },
+    {
+      "id": "t8l1-s2",
+      "target": "He can't be thirsty. He just drank a big bottle of water.",
+      "translation": "Ele não pode estar com sede. Acabou de beber uma garrafa grande de água.",
+      "highlight": [
+        "can't be"
+      ]
+    },
+    {
+      "id": "t8l1-s3",
+      "target": "That man might be her coach.",
+      "translation": "Aquele homem pode ser o treinador dela.",
+      "highlight": [
+        "might be"
+      ]
+    },
+    {
+      "id": "t8l1-s4",
+      "target": "She could be at the pool. She swims on Tuesdays.",
+      "translation": "Ela pode estar na piscina. Ela nada às terças.",
+      "highlight": [
+        "could be"
+      ]
+    },
+    {
+      "id": "t8l1-s5",
+      "target": "Always warm up before you run.",
+      "translation": "Sempre aqueça antes de correr.",
+      "highlight": [
+        "warm up"
+      ]
+    },
+    {
+      "id": "t8l1-s6",
+      "target": "We warmed up for ten minutes.",
+      "translation": "A gente aqueceu por dez minutos."
+    },
+    {
+      "id": "t8l1-s7",
+      "target": "Emma is a true athlete.",
+      "translation": "A Emma é uma atleta de verdade."
+    },
+    {
+      "id": "t8l1-s8",
+      "target": "Her training starts at six in the morning.",
+      "translation": "O treino dela começa às seis da manhã."
+    },
+    {
+      "id": "t8l1-s9",
+      "target": "My legs are sore after the gym.",
+      "translation": "As minhas pernas estão doloridas depois da academia."
+    },
+    {
+      "id": "t8l1-s10",
+      "target": "Stretch your muscles after you run.",
+      "translation": "Alongue os músculos depois de correr."
+    },
+    {
+      "id": "t8l1-s11",
+      "target": "I don't have any energy today.",
+      "translation": "Estou sem energia hoje."
+    },
+    {
+      "id": "t8l1-s12",
+      "target": "His shirt is wet with sweat.",
+      "translation": "A camiseta dele está molhada de suor."
+    },
+    {
+      "id": "t8l1-s13",
+      "target": "Cycling is the hardest part for her.",
+      "translation": "O ciclismo é a parte mais difícil para ela."
+    },
+    {
+      "id": "t8l1-s14",
+      "target": "I hurt my knee last year.",
+      "translation": "Machuquei o joelho no ano passado."
+    },
+    {
+      "id": "t8l1-s15",
+      "target": "You must be hungry. Let's eat something.",
+      "translation": "Você deve estar com fome. Vamos comer alguma coisa."
+    },
+    {
+      "id": "t8l1-s16",
+      "target": "That can't be Tom. He's at work.",
+      "translation": "Aquele não pode ser o Tom. Ele está no trabalho."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t8l1-d1",
+      "title": "Depois do treino",
+      "context": "Terça-feira, 13 de junho, à noite. A Emma termina o treino no clube de corrida do lago, e o Sam vai encontrá-la.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t8l1-d1-1",
+          "target": "Wow, your shirt is wet with sweat. You must be tired.",
+          "translation": "Nossa, a sua camiseta está molhada de suor. Deve estar cansada.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l1-d1-2",
+          "target": "A little. We ran ten kilometers today.",
+          "translation": "Um pouco. Corremos dez quilômetros hoje.",
+          "audio": {
+            "ttsText": "A little. We ran ten kilometers today."
+          },
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d1-3",
+          "target": "Ten? You must be thirsty too. Here's some water.",
+          "translation": "Dez? Deve estar com sede também. Toma uma água.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l1-d1-4",
+          "target": "Thanks! Look, who's that man with the red cap?",
+          "translation": "Valeu! Olha, quem é aquele homem de boné vermelho?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d1-5",
+          "target": "He might be a new coach. He's talking to all the runners.",
+          "translation": "Pode ser um treinador novo. Ele está falando com todos os corredores.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l1-d1-6",
+          "target": "He can't be a coach. He didn't warm up or stretch!",
+          "translation": "Ele não pode ser treinador. Ele não aqueceu nem alongou!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d1-7",
+          "target": "Maybe he's just very friendly.",
+          "translation": "Talvez ele seja só muito simpático.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l1-d1-8",
+          "target": "Or he could be selling running shoes.",
+          "translation": "Ou ele pode estar vendendo tênis de corrida.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d1-9",
+          "target": "You must be hungry after all that. Tacos?",
+          "translation": "Você deve estar com fome depois disso tudo. Tacos?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t8l1-d1-10",
+          "target": "Always. But my legs are so sore. Walk slowly!",
+          "translation": "Sempre. Mas as minhas pernas estão tão doloridas. Anda devagar!",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t8l1-d2",
+      "title": "Quem é aquela?",
+      "context": "Sábado, 17 de junho, de manhã. A Bia e o Rafa andam de bicicleta perto do lago e veem um grupo de ciclistas.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t8l1-d2-1",
+          "target": "Look at that woman on the blue bike. That must be Emma!",
+          "translation": "Olha aquela mulher de bicicleta azul. Deve ser a Emma!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l1-d2-2",
+          "target": "It can't be Emma. She's at the pool on Saturday mornings.",
+          "translation": "Não pode ser a Emma. Ela fica na piscina nas manhãs de sábado.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l1-d2-3",
+          "target": "She might be cycling today. Her race is in August.",
+          "translation": "Pode ser que hoje ela esteja pedalando. A prova dela é em agosto.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l1-d2-4",
+          "target": "Well, you could be right. It's her helmet!",
+          "translation": "Bom, você pode ter razão. É o capacete dela!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l1-d2-5",
+          "target": "Emma! Over here!",
+          "translation": "Emma! Aqui!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t8l1-d2-6",
+          "target": "Hi! I can't stop. This is my training for today.",
+          "translation": "Oi! Não posso parar. Este é o meu treino de hoje.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t8l1-d2-7",
+          "target": "She has so much energy. I'm tired just watching her.",
+          "translation": "Ela tem tanta energia. Eu fico cansado só de olhar.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t8l1-d2-8",
+          "target": "Cycling is the hardest part for her, she says.",
+          "translation": "Ela diz que o ciclismo é a parte mais difícil para ela.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você vê alguém suado depois de correr. O que diz?",
+      "question": "You ___ be tired.",
+      "options": [
+        "must",
+        "can't",
+        "mustn't"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Quase certeza de que sim: *must*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Ele acabou de beber um litro de água. Complete.",
+      "question": "He ___ be thirsty.",
+      "options": [
+        "can't",
+        "must",
+        "mustn't"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Quase certeza de que não: *can't*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Você não tem certeza. Complete.",
+      "question": "That man ___ be her coach.",
+      "options": [
+        "might",
+        "must",
+        "can't"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Talvez: *might* ou *could*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "He can't be tired. He slept ten hours.",
+        "He mustn't be tired. He slept ten hours.",
+        "He must to be tired."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Dedução negativa: *can't*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Ela pode estar na piscina.\"",
+      "text": "She [[1]] be at the pool.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "could",
+            "might"
+          ]
+        }
+      ],
+      "explanation": "Possibilidade: *could* ou *might*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *warm up*?",
+      "question": "Always warm up before you run.",
+      "options": [
+        "aquecer",
+        "esfriar",
+        "alongar"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Warm up* = aquecer.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "My legs are ___ after the gym.",
+      "options": [
+        "sore",
+        "thirsty",
+        "fit"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Sore* = dolorido.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual letra é muda em *knee*?",
+      "question": "I hurt my knee last year.",
+      "options": [
+        "k",
+        "n",
+        "e"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O *k* não se pronuncia.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Você deve estar com fome.\"",
+      "sentenceId": "t8l1-s15",
+      "distractors": [
+        "mustn't"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t8l1-s13",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Cycling is the hardest part for her.",
+        "Cycling is the easiest part for her.",
+        "Swimming is the hardest part for her."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t8l1-s11",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Estou sem energia hoje.",
+        "Tenho muita energia hoje.",
+        "Gastei muita energia hoje."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t8l1-s7",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Emma is a true athlete."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t8l1-s1",
+        "t8l1-s2",
+        "t8l1-s3",
+        "t8l1-s4",
+        "t8l1-s5",
+        "t8l1-s6",
+        "t8l1-s7",
+        "t8l1-s8",
+        "t8l1-s9",
+        "t8l1-s10",
+        "t8l1-s11",
+        "t8l1-s12",
+        "t8l1-s13",
+        "t8l1-s14",
+        "t8l1-s15",
+        "t8l1-s16",
+        "t8l1-d1-1",
+        "t8l1-d1-2",
+        "t8l1-d1-3",
+        "t8l1-d1-4",
+        "t8l1-d1-5",
+        "t8l1-d1-6",
+        "t8l1-d1-7",
+        "t8l1-d1-8",
+        "t8l1-d1-9",
+        "t8l1-d1-10",
+        "t8l1-d2-1",
+        "t8l1-d2-2",
+        "t8l1-d2-3",
+        "t8l1-d2-4",
+        "t8l1-d2-5",
+        "t8l1-d2-6",
+        "t8l1-d2-7",
+        "t8l1-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t5-l1",
+  "topicId": "intermediario-t5",
+  "title": "É feito de…",
+  "summary": "A voz passiva no presente (is made, are sold), o by de quem faz, made of × made from, o vocabulário de produção e o phrasal verb fill up.",
+  "objectives": [
+    "Usar a passiva no presente para falar de produtos e processos",
+    "Dizer quem faz com by",
+    "Escolher entre made of e made from",
+    "Usar fill up para encher e lotar"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-fill-up",
+      "term": "fill up",
+      "meaning": "encher (por completo); lotar",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌfɪl ˈʌp/",
+      "exampleSentenceIds": [
+        "t5l1-s9"
+      ],
+      "note": "*Fill up a bottle / the tank* (encher). Sem objeto: *The café fills up fast* (lota).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-made-of",
+      "term": "made of",
+      "meaning": "feito de (material que se vê)",
+      "pos": "expressão",
+      "transliteration": "/ˈmeɪd əv/",
+      "exampleSentenceIds": [
+        "t5l1-s4"
+      ],
+      "note": "*Made of*: o material continua visível (*made of wood*). *Made from*: o material se transforma (*cheese is made from milk*)."
+    },
+    {
+      "id": "v3-bean",
+      "term": "bean",
+      "meaning": "grão (de café); feijão",
+      "pos": "substantivo",
+      "transliteration": "/biːn/",
+      "exampleSentenceIds": [
+        "t5l1-s3"
+      ],
+      "note": "*Coffee beans* = grãos de café. *Black beans* = feijão-preto."
+    },
+    {
+      "id": "v3-roast",
+      "term": "roast",
+      "meaning": "torrar, assar",
+      "pos": "verbo",
+      "transliteration": "/roʊst/",
+      "exampleSentenceIds": [
+        "t5l1-s3"
+      ]
+    },
+    {
+      "id": "v3-produce",
+      "term": "produce",
+      "meaning": "produzir",
+      "pos": "verbo",
+      "transliteration": "/prəˈduːs/",
+      "exampleSentenceIds": [
+        "t5l1-s7"
+      ]
+    },
+    {
+      "id": "v3-product",
+      "term": "product",
+      "meaning": "produto",
+      "pos": "substantivo",
+      "transliteration": "/ˈprɑːdʌkt/",
+      "exampleSentenceIds": [
+        "t5l1-s11"
+      ]
+    },
+    {
+      "id": "v3-farm",
+      "term": "farm",
+      "meaning": "fazenda, sítio",
+      "pos": "substantivo",
+      "transliteration": "/fɑːrm/",
+      "exampleSentenceIds": [
+        "t5l1-s12"
+      ]
+    },
+    {
+      "id": "v3-farmer",
+      "term": "farmer",
+      "meaning": "produtor rural, agricultor",
+      "pos": "substantivo",
+      "transliteration": "/ˈfɑːrmɚ/",
+      "exampleSentenceIds": [
+        "t5l1-s13"
+      ]
+    },
+    {
+      "id": "v3-export",
+      "term": "export",
+      "meaning": "exportar",
+      "pos": "verbo",
+      "transliteration": "/ɪkˈspɔːrt/",
+      "exampleSentenceIds": [
+        "t5l1-s8"
+      ],
+      "note": "O contrário é *import*. Como substantivo, a força vai para o início: *an EXport*."
+    },
+    {
+      "id": "v3-wood",
+      "term": "wood",
+      "meaning": "madeira",
+      "pos": "substantivo",
+      "transliteration": "/wʊd/",
+      "exampleSentenceIds": [
+        "t5l1-s6"
+      ],
+      "note": "Adjetivo: *wooden* (T2-l4)."
+    },
+    {
+      "id": "v3-cardboard",
+      "term": "cardboard",
+      "meaning": "papelão",
+      "pos": "substantivo",
+      "transliteration": "/ˈkɑːrdbɔːrd/",
+      "exampleSentenceIds": [
+        "t5l1-s4"
+      ]
+    },
+    {
+      "id": "v3-label",
+      "term": "label",
+      "meaning": "rótulo, etiqueta",
+      "pos": "substantivo",
+      "transliteration": "/ˈleɪbəl/",
+      "exampleSentenceIds": [
+        "t5l1-s14"
+      ],
+      "note": "Pronúncia: \"LÊI-bol\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-passiva-presente",
+      "title": "A voz passiva no presente",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na **voz passiva**, o foco está no que **acontece com** a coisa, não em quem faz. Use quando quem faz não importa, é óbvio ou é desconhecido:\n\n- ativa: *Farmers grow coffee in Brazil.*\n- passiva: *Coffee **is grown** in Brazil.*"
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "am / is / are",
+              "fixed": true
+            },
+            {
+              "text": "particípio",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmativa",
+            "Negativa",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "Coffee is grown in Brazil.",
+              "This product isn't sold in stores.",
+              "Is coffee produced in Mexico?"
+            ],
+            [
+              "The beans are roasted here.",
+              "The cups aren't made of plastic.",
+              "Where are the beans roasted?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Para dizer **quem** faz, use **by**: *The coffee is made **by** a small company in Pilsen.* Só use *by* quando a informação é importante."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Coffee is grow in Brazil.* → ✓ *Coffee is grown in Brazil.*\n\n✗ *The cups is made of cardboard.* → ✓ *The cups are made of cardboard.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-made-of-from",
+      "title": "Made of × made from",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "As duas são \"feito de\", mas com uma diferença:\n\n- **made of**: o material **continua visível** → *This table is made of wood.*\n- **made from**: o material **se transforma** → *Cheese is made from milk.*\n\nAlguns particípios irregulares que aparecem muito na passiva: *grow → grown*, *make → made*, *sell → sold*, *speak → spoken*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l1-s16"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Minas Gerais é o maior estado produtor de café do Brasil, e o Brasil é o maior exportador de café do mundo. Em Chicago, muitas cafeterias trabalham com torrefações locais e dizem no rótulo de que fazenda vem o grão."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l1-s1",
+      "target": "Coffee is grown in more than fifty countries.",
+      "translation": "O café é cultivado em mais de cinquenta países.",
+      "highlight": [
+        "is grown"
+      ]
+    },
+    {
+      "id": "t5l1-s2",
+      "target": "Most of the coffee in this café is grown in Brazil.",
+      "translation": "A maior parte do café desta cafeteria é cultivada no Brasil."
+    },
+    {
+      "id": "t5l1-s3",
+      "target": "The beans are roasted here in Chicago.",
+      "translation": "Os grãos são torrados aqui em Chicago.",
+      "highlight": [
+        "are roasted"
+      ]
+    },
+    {
+      "id": "t5l1-s4",
+      "target": "These cups are made of cardboard.",
+      "translation": "Estes copos são feitos de papelão.",
+      "highlight": [
+        "are made of"
+      ]
+    },
+    {
+      "id": "t5l1-s5",
+      "target": "Cheese is made from milk.",
+      "translation": "O queijo é feito de leite.",
+      "highlight": [
+        "is made from"
+      ]
+    },
+    {
+      "id": "t5l1-s6",
+      "target": "This table is made of wood.",
+      "translation": "Esta mesa é feita de madeira."
+    },
+    {
+      "id": "t5l1-s7",
+      "target": "Is coffee produced in Mexico too?",
+      "translation": "O café também é produzido no México?"
+    },
+    {
+      "id": "t5l1-s8",
+      "target": "Brazil exports a lot of coffee.",
+      "translation": "O Brasil exporta muito café."
+    },
+    {
+      "id": "t5l1-s9",
+      "target": "The café fills up fast on Saturday mornings.",
+      "translation": "A cafeteria enche rápido nas manhãs de sábado.",
+      "highlight": [
+        "fills up"
+      ]
+    },
+    {
+      "id": "t5l1-s10",
+      "target": "Can you fill up my water bottle, please?",
+      "translation": "Você pode encher a minha garrafa de água, por favor?"
+    },
+    {
+      "id": "t5l1-s11",
+      "target": "This product isn't sold in stores.",
+      "translation": "Este produto não é vendido em lojas.",
+      "highlight": [
+        "isn't sold"
+      ]
+    },
+    {
+      "id": "t5l1-s12",
+      "target": "My uncle has a small coffee farm in Minas Gerais.",
+      "translation": "O meu tio tem uma fazendinha de café em Minas Gerais."
+    },
+    {
+      "id": "t5l1-s13",
+      "target": "The farmers pick the coffee by hand.",
+      "translation": "Os produtores colhem o café à mão."
+    },
+    {
+      "id": "t5l1-s14",
+      "target": "What does the label say?",
+      "translation": "O que diz o rótulo?"
+    },
+    {
+      "id": "t5l1-s15",
+      "target": "The coffee is made by a small company in Pilsen.",
+      "translation": "O café é feito por uma pequena empresa de Pilsen.",
+      "highlight": [
+        "by"
+      ]
+    },
+    {
+      "id": "t5l1-s16",
+      "target": "English is spoken in many countries.",
+      "translation": "O inglês é falado em muitos países."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l1-d1",
+      "title": "De onde vem este café?",
+      "context": "Sábado, 1º de abril. A Bia e a Emma tomam café na cafeteria de sempre e leem o rótulo do pacote no balcão.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l1-d1-1",
+          "target": "This coffee is amazing. Where is it from?",
+          "translation": "Este café é incrível. De onde ele é?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l1-d1-2",
+          "target": "Let me read the label. The beans are grown in Minas Gerais, in Brazil.",
+          "translation": "Deixa eu ler o rótulo. Os grãos são cultivados em Minas Gerais, no Brasil.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-3",
+          "target": "Minas Gerais? That's your part of Brazil!",
+          "translation": "Minas Gerais? É a sua região do Brasil!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l1-d1-4",
+          "target": "Yes! My uncle has a small coffee farm there.",
+          "translation": "É! O meu tio tem uma fazendinha de café lá.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-5",
+          "target": "And where are the beans roasted?",
+          "translation": "E onde os grãos são torrados?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l1-d1-6",
+          "target": "Here in Chicago. They're roasted by a small company in Pilsen.",
+          "translation": "Aqui em Chicago. São torrados por uma pequena empresa de Pilsen.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-7",
+          "target": "And the cups? Are they made of plastic?",
+          "translation": "E os copos? São de plástico?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l1-d1-8",
+          "target": "No, they're made of cardboard.",
+          "translation": "Não, são de papelão.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l1-d1-9",
+          "target": "Look, the café is filling up. Let's take our coffee to the park.",
+          "translation": "Olha, a cafeteria está enchendo. Vamos levar o café para o parque.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l1-d1-10",
+          "target": "Good idea. But first, let me fill up my water bottle.",
+          "translation": "Boa ideia. Mas antes deixa eu encher a minha garrafa de água.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t5l1-d2",
+      "title": "Tudo feito em casa",
+      "context": "Domingo, 2 de abril. O Rafa almoça no Rivera's, e o Sam mostra a cozinha.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l1-d2-1",
+          "target": "Sam, are the tacos made here every day?",
+          "translation": "Sam, os tacos são feitos aqui todo dia?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d2-2",
+          "target": "Yes. Everything is made in our kitchen.",
+          "translation": "São. Tudo é feito na nossa cozinha.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d2-3",
+          "target": "And the chicken?",
+          "translation": "E o frango?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d2-4",
+          "target": "It's produced on a farm near Chicago.",
+          "translation": "É produzido numa fazenda perto de Chicago.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d2-5",
+          "target": "What about the cheese?",
+          "translation": "E o queijo?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d2-6",
+          "target": "It's made from milk from Wisconsin. My father loves Wisconsin cheese.",
+          "translation": "É feito com leite de Wisconsin. O meu pai adora queijo de Wisconsin.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d2-7",
+          "target": "Will the food truck sell the same tacos?",
+          "translation": "O food truck vai vender os mesmos tacos?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l1-d2-8",
+          "target": "Of course. The kitchen in the truck is small, but the recipes are the same.",
+          "translation": "Claro. A cozinha do caminhão é pequena, mas as receitas são as mesmas.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l1-d2-9",
+          "target": "Then I'll be your first customer!",
+          "translation": "Então eu vou ser o seu primeiro cliente!",
+          "speaker": "rafa"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Coffee ___ in more than fifty countries.",
+      "options": [
+        "is grown",
+        "grows",
+        "is grow"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Passiva: *is* + particípio (*grown*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "The beans ___ here in Chicago.",
+      "options": [
+        "are roasted",
+        "is roasted",
+        "roasted"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Plural: *are* + particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Este produto não é vendido em lojas.\"",
+      "text": "This product isn't [[1]] in stores.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "sold"
+          ]
+        }
+      ],
+      "explanation": "Particípio de *sell*: *sold*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "The coffee is made ___ a small company in Pilsen.",
+      "options": [
+        "by",
+        "of",
+        "from"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Quem faz: *by*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Cheese is made ___ milk.",
+      "options": [
+        "from",
+        "of",
+        "by"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O leite se transforma: *made from*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "This table is made ___ wood.",
+      "options": [
+        "of",
+        "from",
+        "by"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "A madeira continua visível: *made of*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *fill up* nesta frase?",
+      "question": "The café fills up fast on Saturday mornings.",
+      "options": [
+        "lota",
+        "esvazia",
+        "fecha"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Sem objeto, *fill up* = lotar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "These cups are made of ___.",
+      "options": [
+        "cardboard",
+        "beans",
+        "labels"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Cardboard* = papelão.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Estes copos são feitos de papelão.\"",
+      "sentenceId": "t5l1-s4",
+      "distractors": [
+        "from"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l1-s16",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "English is spoken in many countries.",
+        "English is speaking in many countries.",
+        "English was spoken in many countries."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l1-s12",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O meu tio tem uma fazendinha de café em Minas Gerais.",
+        "O meu tio trabalha numa cafeteria em Minas Gerais.",
+        "O meu tio comprou café de Minas Gerais."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l1-s8",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Brazil exports a lot of coffee."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l1-s1",
+        "t5l1-s2",
+        "t5l1-s3",
+        "t5l1-s4",
+        "t5l1-s5",
+        "t5l1-s6",
+        "t5l1-s7",
+        "t5l1-s8",
+        "t5l1-s9",
+        "t5l1-s10",
+        "t5l1-s11",
+        "t5l1-s12",
+        "t5l1-s13",
+        "t5l1-s14",
+        "t5l1-s15",
+        "t5l1-s16",
+        "t5l1-d1-1",
+        "t5l1-d1-2",
+        "t5l1-d1-3",
+        "t5l1-d1-4",
+        "t5l1-d1-5",
+        "t5l1-d1-6",
+        "t5l1-d1-7",
+        "t5l1-d1-8",
+        "t5l1-d1-9",
+        "t5l1-d1-10",
+        "t5l1-d2-1",
+        "t5l1-d2-2",
+        "t5l1-d2-3",
+        "t5l1-d2-4",
+        "t5l1-d2-5",
+        "t5l1-d2-6",
+        "t5l1-d2-7",
+        "t5l1-d2-8",
+        "t5l1-d2-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,900 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t1-l1",
+  "topicId": "intermediario-t1",
+  "title": "Eu costumava…",
+  "summary": "Used to para hábitos e estados do passado: afirmativa, negativa, perguntas, used to × usually e there used to be.",
+  "objectives": [
+    "Falar de hábitos do passado com used to",
+    "Fazer perguntas e negar com did e use to",
+    "Diferenciar used to (passado) de usually (hoje)",
+    "Contar a sua infância e as suas resoluções de Ano-Novo"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-used-to",
+      "term": "used to",
+      "meaning": "costumava (hábito ou estado do passado)",
+      "pos": "expressão",
+      "transliteration": "/ˈjuːst tə/",
+      "exampleSentenceIds": [
+        "t1l1-s2"
+      ],
+      "note": "Pronúncia: /ˈjuːst tə/, com som de **s**, nunca \"iuzed\". Só existe no passado: para hoje, use *usually*."
+    },
+    {
+      "id": "v3-get-together",
+      "term": "get together",
+      "meaning": "reunir-se, encontrar-se (amigos, família)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡet təˈɡeðɚ/",
+      "exampleSentenceIds": [
+        "t1l1-s6"
+      ],
+      "note": "Intransitivo: *We get together on Sundays*. Também vira substantivo: *a get-together* (um encontro informal).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-childhood",
+      "term": "childhood",
+      "meaning": "infância",
+      "pos": "substantivo",
+      "transliteration": "/ˈtʃaɪldhʊd/",
+      "exampleSentenceIds": [
+        "t1l1-s11"
+      ],
+      "note": "*In my childhood* existe, mas o natural é *when I was a kid* ou *when I was a child*."
+    },
+    {
+      "id": "v3-habit",
+      "term": "habit",
+      "meaning": "hábito",
+      "pos": "substantivo",
+      "transliteration": "/ˈhæbɪt/",
+      "exampleSentenceIds": [
+        "t1l1-s9"
+      ],
+      "note": "*A good habit*, *a bad habit*. Não confunda com *usually* (advérbio)."
+    },
+    {
+      "id": "v3-resolution",
+      "term": "resolution",
+      "meaning": "resolução (promessa de Ano-Novo)",
+      "pos": "substantivo",
+      "transliteration": "/ˌrezəˈluːʃən/",
+      "exampleSentenceIds": [
+        "t1l1-s8"
+      ],
+      "note": "*A New Year's resolution*: a promessa que muita gente faz em 1º de janeiro."
+    },
+    {
+      "id": "v3-toy",
+      "term": "toy",
+      "meaning": "brinquedo",
+      "pos": "substantivo",
+      "transliteration": "/tɔɪ/",
+      "exampleSentenceIds": [
+        "t1l1-s14"
+      ]
+    },
+    {
+      "id": "v3-candy",
+      "term": "candy",
+      "meaning": "doce, bala (de pacote)",
+      "pos": "substantivo",
+      "transliteration": "/ˈkændi/",
+      "exampleSentenceIds": [
+        "t1l1-s9"
+      ],
+      "note": "Americano. Bala, chiclete e chocolate de pacote são *candy*. Sobremesa é *dessert*."
+    },
+    {
+      "id": "v3-neighborhood",
+      "term": "neighborhood",
+      "meaning": "bairro, vizinhança",
+      "pos": "substantivo",
+      "transliteration": "/ˈneɪbɚhʊd/",
+      "exampleSentenceIds": [
+        "t1l1-s13"
+      ],
+      "note": "Grafia americana; no britânico, *neighbourhood*."
+    },
+    {
+      "id": "v3-playground",
+      "term": "playground",
+      "meaning": "parquinho, pátio de brincar",
+      "pos": "substantivo",
+      "transliteration": "/ˈpleɪɡraʊnd/",
+      "exampleSentenceIds": [
+        "t1l1-s10"
+      ]
+    },
+    {
+      "id": "v3-hide-and-seek",
+      "term": "hide-and-seek",
+      "meaning": "esconde-esconde",
+      "pos": "substantivo",
+      "transliteration": "/ˌhaɪd ən ˈsiːk/",
+      "exampleSentenceIds": [
+        "t1l1-s5"
+      ],
+      "note": "Com *play* e sem artigo: *play hide-and-seek*."
+    },
+    {
+      "id": "v3-skateboard",
+      "term": "skateboard",
+      "meaning": "skate (a prancha)",
+      "pos": "substantivo",
+      "transliteration": "/ˈskeɪtbɔːrd/",
+      "exampleSentenceIds": [
+        "t1l1-s12"
+      ],
+      "note": "*On my skateboard* = de skate. O esporte é *skateboarding*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-used-to",
+      "title": "Used to: o que era e não é mais",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "*Used to* + verbo na forma básica fala de **hábitos e estados do passado que não existem mais**. Em português, quase sempre vira o imperfeito: *I used to play* = eu jogava, eu costumava jogar.\n\nA forma é a mesma para todas as pessoas, e a negativa e a pergunta usam *did*, como o past simple."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma",
+            "Exemplo",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "afirmativa",
+              "I used to play soccer.",
+              "Eu jogava futebol."
+            ],
+            [
+              "negativa",
+              "He didn't use to cook.",
+              "Ele não cozinhava."
+            ],
+            [
+              "pergunta",
+              "Did you use to play outside?",
+              "Você brincava na rua?"
+            ],
+            [
+              "resposta curta",
+              "Yes, I did. / No, I didn't.",
+              "Sim. / Não."
+            ]
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Afirmativa",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "used to",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Negativa e pergunta",
+          "slots": [
+            {
+              "text": "didn't / Did",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "use to",
+              "fixed": true
+            },
+            {
+              "text": "verbo",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s16"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *He didn't used to cook.* → ✓ *He didn't use to cook.*\n\n✗ *Did you used to play?* → ✓ *Did you use to play?*\n\nDepois de *did* e *didn't*, o verbo volta para a forma básica: **use to**, sem -d."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Pronúncia:** *used to* e *use to* soam iguais: /ˈjuːst tə/, com **s**. O *d* some, e o *to* fica fraco."
+        }
+      ],
+      "variations": [
+        {
+          "id": "var-used-to",
+          "title": "Used to em todas as formas",
+          "dimensions": [
+            {
+              "key": "d",
+              "label": "Forma",
+              "values": [
+                {
+                  "key": "k0",
+                  "label": "afirmativa"
+                },
+                {
+                  "key": "k1",
+                  "label": "negativa"
+                },
+                {
+                  "key": "k2",
+                  "label": "pergunta"
+                },
+                {
+                  "key": "k3",
+                  "label": "resposta curta"
+                }
+              ]
+            }
+          ],
+          "variants": [
+            {
+              "coords": {
+                "d": "k0"
+              },
+              "sentenceId": "t1l1-s1"
+            },
+            {
+              "coords": {
+                "d": "k1"
+              },
+              "sentenceId": "t1l1-s3"
+            },
+            {
+              "coords": {
+                "d": "k2"
+              },
+              "sentenceId": "t1l1-s4"
+            },
+            {
+              "coords": {
+                "d": "k3"
+              },
+              "sentenceId": "t1l1-s16"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e9"
+      ]
+    },
+    {
+      "id": "g-used-to-usually",
+      "title": "Used to × usually e There used to be",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dois hábitos, dois tempos:\n\n- hábito de **hoje**: *usually* + presente (*I usually drink coffee*);\n- hábito do **passado**, que acabou: *used to* (*I used to drink tea*).\n\n*Used to* também serve para **estados** do passado: *This neighborhood used to be quiet*, *Linda used to live in Brooklyn*. E *there used to be* é o \"tinha\" de algo que existia e não existe mais."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quando",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "hoje",
+              "usually + presente",
+              "I usually drink coffee."
+            ],
+            [
+              "passado (acabou)",
+              "used to + verbo",
+              "I used to drink tea."
+            ],
+            [
+              "existia e não existe mais",
+              "there used to be",
+              "There used to be a playground here."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s13"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t1l1-s10"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I use to drink coffee every morning.* (hoje) → ✓ *I usually drink coffee every morning.*\n\nEm inglês, *use to* não existe no presente afirmativo. É o erro mais comum de brasileiro com essa estrutura."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "*New Year's resolutions* (as resoluções de Ano-Novo) são assunto obrigatório em janeiro nos EUA: comer melhor, ir à academia, ler mais. A piada é que quase ninguém chega a fevereiro com todas elas."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t1l1-s1",
+      "target": "I used to play soccer every day when I was a kid.",
+      "translation": "Eu jogava futebol todo dia quando era criança.",
+      "literal": "Eu costumava jogar futebol todo dia quando eu era criança.",
+      "highlight": [
+        "used to"
+      ]
+    },
+    {
+      "id": "t1l1-s2",
+      "target": "Linda used to live in Brooklyn.",
+      "translation": "A Linda morava no Brooklyn.",
+      "literal": "A Linda costumava morar no Brooklyn.",
+      "note": "*Used to* mostra que era assim e **não é mais**: hoje a Linda mora em Chicago."
+    },
+    {
+      "id": "t1l1-s3",
+      "target": "Rafa didn't use to cook. Now he cooks every weekend.",
+      "translation": "O Rafa não cozinhava. Agora ele cozinha todo fim de semana.",
+      "highlight": [
+        "didn't use to"
+      ]
+    },
+    {
+      "id": "t1l1-s4",
+      "target": "Did you use to play outside?",
+      "translation": "Você brincava na rua?",
+      "literal": "Você costumava brincar do lado de fora?",
+      "highlight": [
+        "Did",
+        "use to"
+      ]
+    },
+    {
+      "id": "t1l1-s5",
+      "target": "Yes, we used to play hide-and-seek in the street.",
+      "translation": "Sim, a gente brincava de esconde-esconde na rua."
+    },
+    {
+      "id": "t1l1-s6",
+      "target": "We used to get together every Sunday at my grandmother's house.",
+      "translation": "A gente se reunia todo domingo na casa da minha avó.",
+      "highlight": [
+        "get together"
+      ]
+    },
+    {
+      "id": "t1l1-s7",
+      "target": "I usually drink coffee in the morning.",
+      "translation": "Eu normalmente tomo café de manhã.",
+      "note": "Hábito de **hoje** é *usually* + presente. *Used to* é só para o passado.",
+      "highlight": [
+        "usually"
+      ]
+    },
+    {
+      "id": "t1l1-s8",
+      "target": "My New Year's resolution is to read more books.",
+      "translation": "A minha resolução de Ano-Novo é ler mais livros."
+    },
+    {
+      "id": "t1l1-s9",
+      "target": "Eating candy every night is a bad habit.",
+      "translation": "Comer doce toda noite é um mau hábito."
+    },
+    {
+      "id": "t1l1-s10",
+      "target": "There used to be a playground near my house.",
+      "translation": "Tinha um parquinho perto da minha casa.",
+      "literal": "Costumava haver um parquinho perto da minha casa.",
+      "highlight": [
+        "There used to be"
+      ]
+    },
+    {
+      "id": "t1l1-s11",
+      "target": "I had a very happy childhood.",
+      "translation": "Eu tive uma infância muito feliz."
+    },
+    {
+      "id": "t1l1-s12",
+      "target": "Sam used to go to school on his skateboard.",
+      "translation": "O Sam ia para a escola de skate."
+    },
+    {
+      "id": "t1l1-s13",
+      "target": "This neighborhood used to be very quiet.",
+      "translation": "Este bairro era muito tranquilo.",
+      "literal": "Este bairro costumava ser muito tranquilo."
+    },
+    {
+      "id": "t1l1-s14",
+      "target": "My favorite toy was a red truck.",
+      "translation": "O meu brinquedo favorito era um caminhãozinho vermelho."
+    },
+    {
+      "id": "t1l1-s15",
+      "target": "Did Emma use to run when she was a teenager?",
+      "translation": "A Emma corria quando era adolescente?"
+    },
+    {
+      "id": "t1l1-s16",
+      "target": "No, she didn't. She used to swim.",
+      "translation": "Não. Ela nadava.",
+      "note": "Resposta curta com *did/didn't*, como no past simple."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t1l1-d1",
+      "title": "Resoluções de Ano-Novo",
+      "context": "Domingo, 2 de janeiro de 2028. A Bia e o Rafa tomam café da manhã e falam das resoluções para o ano novo.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l1-d1-1",
+          "target": "So, Rafa, what are your New Year's resolutions?",
+          "translation": "E aí, Rafa, quais são as suas resoluções de Ano-Novo?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-2",
+          "target": "First, I want to eat less candy. It's a terrible habit.",
+          "translation": "Primeiro, eu quero comer menos doce. É um hábito horrível.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l1-d1-3",
+          "target": "You didn't use to eat a lot of candy.",
+          "translation": "Você não comia tanto doce.",
+          "note": "*Didn't use to*, sem -d: depois de *didn't*, o verbo fica na forma básica.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-4",
+          "target": "I know! When I was a kid, I used to eat fruit after lunch.",
+          "translation": "Eu sei! Quando eu era criança, eu comia fruta depois do almoço.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l1-d1-5",
+          "target": "And now you eat candy after every meal!",
+          "translation": "E agora você come doce depois de toda refeição!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-6",
+          "target": "Right. And my second resolution is to call my family more.",
+          "translation": "Isso. E a minha segunda resolução é ligar mais para a minha família.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l1-d1-7",
+          "target": "We used to get together every Sunday in Belo Horizonte. I miss that.",
+          "translation": "A gente se reunia todo domingo em Belo Horizonte. Eu sinto falta disso.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t1l1-d1-8",
+          "target": "Me too. And what about you? What's your resolution?",
+          "translation": "Eu também. E você? Qual é a sua resolução?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t1l1-d1-9",
+          "target": "I want to read more books. I used to read every night.",
+          "translation": "Eu quero ler mais livros. Eu lia toda noite.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t1l1-d2",
+      "title": "O Brooklyn da Linda",
+      "context": "Sábado, 8 de janeiro. A Linda mostra ao Sam fotos antigas da rua onde ela cresceu, no Brooklyn.",
+      "estimatedMinutes": 2,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t1l1-d2-1",
+          "target": "Is this your street, Ms. Park?",
+          "translation": "Esta é a sua rua, Ms. Park?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l1-d2-2",
+          "target": "Yes! There used to be a small playground on the corner.",
+          "translation": "É! Tinha um parquinho pequeno na esquina.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l1-d2-3",
+          "target": "Did you use to play there?",
+          "translation": "A senhora brincava lá?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l1-d2-4",
+          "target": "Every day. We used to play hide-and-seek until it got dark.",
+          "translation": "Todo dia. A gente brincava de esconde-esconde até escurecer.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l1-d2-5",
+          "target": "Was the neighborhood quiet?",
+          "translation": "O bairro era tranquilo?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l1-d2-6",
+          "target": "No, it used to be very noisy! But I had a happy childhood.",
+          "translation": "Não, era muito barulhento! Mas eu tive uma infância feliz.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t1l1-d2-7",
+          "target": "I used to go everywhere on my skateboard in Guadalajara.",
+          "translation": "Eu ia para todo lugar de skate em Guadalajara.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t1l1-d2-8",
+          "target": "And now you go everywhere by bus!",
+          "translation": "E agora você vai para todo lugar de ônibus!",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete com a forma certa.",
+      "question": "Linda ___ in Brooklyn. Now she lives in Chicago.",
+      "options": [
+        "used to live",
+        "use to live",
+        "is used to live"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Estado do passado que acabou: *used to* + verbo na forma básica.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"O Rafa não cozinhava.\"",
+      "text": "Rafa didn't [[1]] to cook.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "use"
+          ]
+        }
+      ],
+      "explanation": "Depois de *didn't*, a forma é **use to**, sem -d.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual pergunta está correta?",
+      "question": "Escolha a pergunta certa.",
+      "options": [
+        "Did you use to play outside?",
+        "Did you used to play outside?",
+        "Used you to play outside?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "A pergunta usa *Did* + sujeito + **use to**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Hábito de hoje ou do passado? Complete.",
+      "question": "I ___ drink coffee in the morning. It's a habit.",
+      "options": [
+        "usually",
+        "used to",
+        "use to"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "É uma rotina de **hoje**: *usually* + presente.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "___ a playground near my house, but now it's a parking lot.",
+      "options": [
+        "There used to be",
+        "There use to be",
+        "It used to have"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Algo que existia e não existe mais: **There used to be**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *get together*?",
+      "question": "We used to get together every Sunday.",
+      "options": [
+        "reunir-se",
+        "levantar-se",
+        "voltar para casa"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Get together* = encontrar-se com amigos ou família.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "Eating candy every night is a bad ___.",
+      "options": [
+        "habit",
+        "toy",
+        "childhood"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*A bad habit* = um mau hábito.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"A gente se reunia todo domingo na casa da minha avó.\"",
+      "sentenceId": "t1l1-s6",
+      "distractors": [
+        "use"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a pergunta: \"A Emma corria quando era adolescente?\"",
+      "sentenceId": "t1l1-s15",
+      "distractors": [
+        "used"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t1l1-s3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Rafa didn't use to cook. Now he cooks every weekend.",
+        "Rafa used to cook. Now he doesn't cook on weekends.",
+        "Rafa doesn't cook. He used to cook every weekend."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t1l1-s13",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Este bairro era muito tranquilo.",
+        "Este bairro é muito tranquilo.",
+        "Este bairro vai ficar muito tranquilo."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t1l1-s2",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Linda used to live in Brooklyn."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t1l1-s1",
+        "t1l1-s2",
+        "t1l1-s3",
+        "t1l1-s4",
+        "t1l1-s5",
+        "t1l1-s6",
+        "t1l1-s7",
+        "t1l1-s8",
+        "t1l1-s9",
+        "t1l1-s10",
+        "t1l1-s11",
+        "t1l1-s12",
+        "t1l1-s13",
+        "t1l1-s14",
+        "t1l1-s15",
+        "t1l1-s16",
+        "t1l1-d1-1",
+        "t1l1-d1-2",
+        "t1l1-d1-3",
+        "t1l1-d1-4",
+        "t1l1-d1-5",
+        "t1l1-d1-6",
+        "t1l1-d1-7",
+        "t1l1-d1-8",
+        "t1l1-d1-9",
+        "t1l1-d2-1",
+        "t1l1-d2-2",
+        "t1l1-d2-3",
+        "t1l1-d2-4",
+        "t1l1-d2-5",
+        "t1l1-d2-6",
+        "t1l1-d2-7",
+        "t1l1-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

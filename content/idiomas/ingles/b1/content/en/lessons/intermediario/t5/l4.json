@@ -1,0 +1,809 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t5-l4",
+  "topicId": "intermediario-t5",
+  "title": "Passo a passo",
+  "summary": "Descrever processos e receitas com a passiva no presente e os sequenciadores (first, then, next, after that, finally), a reciclagem e o phrasal verb turn into.",
+  "objectives": [
+    "Descrever uma receita ou um processo na passiva",
+    "Organizar os passos com sequenciadores",
+    "Falar de reciclagem e de cozinha",
+    "Usar turn into na ativa e na passiva"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-turn-into",
+      "term": "turn into",
+      "meaning": "transformar(-se) em, virar",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌtɝːn ˈɪntuː/",
+      "exampleSentenceIds": [
+        "t5l4-s8"
+      ],
+      "note": "*Water turns into ice* (vira). Na passiva: *The bottles are turned into shirts* (são transformadas).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-boil",
+      "term": "boil",
+      "meaning": "ferver",
+      "pos": "verbo",
+      "transliteration": "/bɔɪl/",
+      "exampleSentenceIds": [
+        "t5l4-s2"
+      ]
+    },
+    {
+      "id": "v3-pour",
+      "term": "pour",
+      "meaning": "despejar, servir (líquido)",
+      "pos": "verbo",
+      "transliteration": "/pɔːr/",
+      "exampleSentenceIds": [
+        "t5l4-s4"
+      ],
+      "note": "Pronúncia: rima com *more*."
+    },
+    {
+      "id": "v3-fry",
+      "term": "fry",
+      "meaning": "fritar",
+      "pos": "verbo",
+      "transliteration": "/fraɪ/",
+      "exampleSentenceIds": [
+        "t5l4-s11"
+      ],
+      "note": "Passado e particípio: *fried*. *French fries* = batata frita."
+    },
+    {
+      "id": "v3-bake",
+      "term": "bake",
+      "meaning": "assar (no forno)",
+      "pos": "verbo",
+      "transliteration": "/beɪk/",
+      "exampleSentenceIds": [
+        "t5l4-s12"
+      ],
+      "note": "Para pão e bolo. Carne no forno: *roast* (T5-l1)."
+    },
+    {
+      "id": "v3-recycle",
+      "term": "recycle",
+      "meaning": "reciclar",
+      "pos": "verbo",
+      "transliteration": "/riːˈsaɪkəl/",
+      "exampleSentenceIds": [
+        "t5l4-s10"
+      ]
+    },
+    {
+      "id": "v3-collect",
+      "term": "collect",
+      "meaning": "recolher, coletar; colecionar",
+      "pos": "verbo",
+      "transliteration": "/kəˈlekt/",
+      "exampleSentenceIds": [
+        "t5l4-s6"
+      ]
+    },
+    {
+      "id": "v3-sort",
+      "term": "sort",
+      "meaning": "separar, classificar",
+      "pos": "verbo",
+      "transliteration": "/sɔːrt/",
+      "exampleSentenceIds": [
+        "t5l4-s10"
+      ]
+    },
+    {
+      "id": "v3-bin",
+      "term": "bin",
+      "meaning": "lixeira",
+      "pos": "substantivo",
+      "transliteration": "/bɪn/",
+      "exampleSentenceIds": [
+        "t5l4-s9"
+      ],
+      "note": "Nos EUA também se diz *trash can*."
+    },
+    {
+      "id": "v3-salsa",
+      "term": "salsa",
+      "meaning": "molho (mexicano, de tomate e pimenta)",
+      "pos": "substantivo",
+      "transliteration": "/ˈsɑːlsə/",
+      "exampleSentenceIds": [
+        "t5l4-s4"
+      ],
+      "note": "Nos EUA, *salsa* é o molho mexicano. Molho em geral: *sauce*."
+    },
+    {
+      "id": "v3-process",
+      "term": "process",
+      "meaning": "processo",
+      "pos": "substantivo",
+      "transliteration": "/ˈprɑːses/",
+      "exampleSentenceIds": [
+        "t5l4-s14"
+      ]
+    },
+    {
+      "id": "v3-flour",
+      "term": "flour",
+      "meaning": "farinha",
+      "pos": "substantivo",
+      "transliteration": "/flaʊɚ/",
+      "exampleSentenceIds": [
+        "t5l4-s16"
+      ],
+      "note": "Pronuncia-se igual a *flower* (flor)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-processos-passiva",
+      "title": "Processos na passiva",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para descrever um **processo** (uma receita, uma fábrica, a reciclagem), o inglês usa a **passiva no presente**: o que importa é o que acontece com o material, não quem faz.\n\nOs **sequenciadores** organizam os passos: *First, … Then, … Next, … After that, … Finally, …*"
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "First / Then / Next / After that / Finally",
+              "fixed": true
+            },
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "is / are",
+              "fixed": true
+            },
+            {
+              "text": "particípio",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Passo",
+            "Frase"
+          ],
+          "rows": [
+            [
+              "First,",
+              "the tomatoes are washed and cut."
+            ],
+            [
+              "Then",
+              "they are boiled for ten minutes."
+            ],
+            [
+              "Next,",
+              "salt and onions are added."
+            ],
+            [
+              "After that,",
+              "the salsa is poured into a bowl."
+            ],
+            [
+              "Finally,",
+              "it is served with tacos."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *First, the tomatoes wash.* → ✓ *First, the tomatoes are washed.* (o tomate não se lava sozinho)\n\n✗ *First, the beans roast.* → ✓ *First, the beans are roasted.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-turn-into",
+      "title": "Turn into",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "*Turn into* é virar, transformar(-se) em:\n\n- sem objeto: *Water **turns into** ice.* (vira)\n- na passiva: *The bottles **are turned into** new shirts.* (são transformadas)\n- no passado: *This small café **turned into** a big business.*\n\nParticípios novos nesta lição: *fry → fried* e *serve → served*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l4-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Chicago separa o lixo reciclável em lixeiras azuis. Garrafas PET recicladas viram fibra para roupas esportivas, e muitas marcas dizem no rótulo quantas garrafas foram usadas em cada peça."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l4-s1",
+      "target": "First, the tomatoes are washed and cut.",
+      "translation": "Primeiro, os tomates são lavados e cortados.",
+      "highlight": [
+        "First",
+        "are washed and cut"
+      ]
+    },
+    {
+      "id": "t5l4-s2",
+      "target": "Then they are boiled for ten minutes.",
+      "translation": "Depois eles são fervidos por dez minutos.",
+      "highlight": [
+        "Then",
+        "are boiled"
+      ]
+    },
+    {
+      "id": "t5l4-s3",
+      "target": "Next, salt and onions are added.",
+      "translation": "Em seguida, acrescentam-se sal e cebola.",
+      "literal": "Em seguida, sal e cebolas são adicionados.",
+      "highlight": [
+        "Next"
+      ]
+    },
+    {
+      "id": "t5l4-s4",
+      "target": "After that, the salsa is poured into a bowl.",
+      "translation": "Depois disso, o molho é despejado numa tigela.",
+      "highlight": [
+        "After that",
+        "is poured"
+      ]
+    },
+    {
+      "id": "t5l4-s5",
+      "target": "Finally, it is served with tacos.",
+      "translation": "Por fim, é servido com tacos.",
+      "highlight": [
+        "Finally"
+      ]
+    },
+    {
+      "id": "t5l4-s6",
+      "target": "The plastic bottles are collected every Tuesday.",
+      "translation": "As garrafas de plástico são recolhidas toda terça."
+    },
+    {
+      "id": "t5l4-s7",
+      "target": "The bottles are turned into new shirts.",
+      "translation": "As garrafas são transformadas em camisetas novas.",
+      "highlight": [
+        "turned into"
+      ]
+    },
+    {
+      "id": "t5l4-s8",
+      "target": "Water turns into ice when it's very cold.",
+      "translation": "A água vira gelo quando faz muito frio.",
+      "highlight": [
+        "turns into"
+      ]
+    },
+    {
+      "id": "t5l4-s9",
+      "target": "Glass and metal are put in the blue bin.",
+      "translation": "Vidro e metal vão para a lixeira azul.",
+      "literal": "Vidro e metal são colocados na lixeira azul."
+    },
+    {
+      "id": "t5l4-s10",
+      "target": "The trash is sorted before it is recycled.",
+      "translation": "O lixo é separado antes de ser reciclado."
+    },
+    {
+      "id": "t5l4-s11",
+      "target": "The chicken is fried in a little oil.",
+      "translation": "O frango é frito num pouco de óleo."
+    },
+    {
+      "id": "t5l4-s12",
+      "target": "The bread is baked every morning.",
+      "translation": "O pão é assado toda manhã."
+    },
+    {
+      "id": "t5l4-s13",
+      "target": "How is the bread made?",
+      "translation": "Como se faz o pão?",
+      "literal": "Como o pão é feito?"
+    },
+    {
+      "id": "t5l4-s14",
+      "target": "The process takes about two hours.",
+      "translation": "O processo leva umas duas horas."
+    },
+    {
+      "id": "t5l4-s15",
+      "target": "In a few years, this small café turned into a big company.",
+      "translation": "Em poucos anos, esta cafeteria pequena virou uma grande empresa."
+    },
+    {
+      "id": "t5l4-s16",
+      "target": "Can you add a little flour?",
+      "translation": "Você pode pôr um pouco de farinha?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l4-d1",
+      "title": "O molho do food truck",
+      "context": "Quinta-feira, 6 de abril. O Sam ensina ao Rafa como é feito o molho de tomate que vai no food truck.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l4-d1-1",
+          "target": "So how is the salsa made? It's the best part of the tacos.",
+          "translation": "Então, como o molho é feito? É a melhor parte dos tacos.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l4-d1-2",
+          "target": "It's easy. First, the tomatoes are washed and cut.",
+          "translation": "É fácil. Primeiro, os tomates são lavados e cortados.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l4-d1-3",
+          "target": "And then?",
+          "translation": "E depois?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l4-d1-4",
+          "target": "Then they are boiled for ten minutes. Next, salt and onions are added.",
+          "translation": "Depois eles são fervidos por dez minutos. Em seguida, acrescentam-se sal e cebola.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l4-d1-5",
+          "target": "Is anything fried?",
+          "translation": "Alguma coisa é frita?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l4-d1-6",
+          "target": "Only the onions, in a little oil. After that, the salsa is poured into a bowl.",
+          "translation": "Só a cebola, num pouco de óleo. Depois disso, o molho é despejado numa tigela.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l4-d1-7",
+          "target": "How long does the process take?",
+          "translation": "Quanto tempo leva o processo?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l4-d1-8",
+          "target": "About an hour. Finally, it is served with the tacos.",
+          "translation": "Mais ou menos uma hora. Por fim, é servido com os tacos.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l4-d1-9",
+          "target": "That's not a recipe. That's a secret!",
+          "translation": "Isso não é receita. É segredo!",
+          "speaker": "rafa"
+        }
+      ]
+    },
+    {
+      "id": "t5l4-d2",
+      "title": "As lixeiras novas",
+      "context": "Sexta-feira, 7 de abril. O prédio da Linda ganhou lixeiras de reciclagem, e a Emma, que entende do assunto, explica como funcionam.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l4-d2-1",
+          "target": "Emma, which bin is for glass?",
+          "translation": "Emma, qual lixeira é a do vidro?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l4-d2-2",
+          "target": "The blue one. Glass and metal are put in the blue bin.",
+          "translation": "A azul. Vidro e metal vão para a lixeira azul.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l4-d2-3",
+          "target": "And the plastic bottles?",
+          "translation": "E as garrafas de plástico?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l4-d2-4",
+          "target": "In the green one. They're collected every Tuesday.",
+          "translation": "Na verde. Elas são recolhidas toda terça.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l4-d2-5",
+          "target": "What happens to them?",
+          "translation": "O que acontece com elas?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l4-d2-6",
+          "target": "First, the trash is sorted. Then the bottles are washed and turned into new things.",
+          "translation": "Primeiro, o lixo é separado. Depois as garrafas são lavadas e transformadas em coisas novas.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l4-d2-7",
+          "target": "Like what?",
+          "translation": "Tipo o quê?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l4-d2-8",
+          "target": "Shirts, bags… My running shirt was made from old bottles!",
+          "translation": "Camisetas, bolsas… A minha camiseta de corrida foi feita de garrafas velhas!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l4-d2-9",
+          "target": "Well, I'll recycle everything from now on.",
+          "translation": "Bom, de agora em diante eu vou reciclar tudo.",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a receita.",
+      "question": "First, the tomatoes ___.",
+      "options": [
+        "are washed",
+        "wash",
+        "are wash"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Passiva: *are* + particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a receita.",
+      "question": "Then they ___ for ten minutes.",
+      "options": [
+        "are boiled",
+        "boil",
+        "is boiled"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*They* = plural: *are boiled*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Depois disso, o molho é despejado numa tigela.\"",
+      "text": "After that, the salsa is [[1]] into a bowl.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "poured"
+          ]
+        }
+      ],
+      "explanation": "Particípio de *pour*: *poured*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual palavra fecha a sequência?",
+      "question": "___, it is served with tacos.",
+      "options": [
+        "Finally",
+        "First",
+        "Next"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "O último passo: *Finally*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "The bottles are ___ new shirts.",
+      "options": [
+        "turned into",
+        "turned",
+        "turn into"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Passiva de *turn into*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "The bread is ___ every morning.",
+      "options": [
+        "baked",
+        "boiled",
+        "poured"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Pão vai ao forno: *bake*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *sort* nesta frase?",
+      "question": "The trash is sorted before it is recycled.",
+      "options": [
+        "separado",
+        "queimado",
+        "vendido"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Sort* = separar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Qual palavra soa igual a *flower*?",
+      "question": "Can you add a little flour?",
+      "options": [
+        "flour",
+        "floor",
+        "four"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Flour* e *flower* têm a mesma pronúncia.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"A água vira gelo quando faz muito frio.\"",
+      "sentenceId": "t5l4-s8",
+      "distractors": [
+        "is"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l4-s6",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "The plastic bottles are collected every Tuesday.",
+        "The plastic bottles were collected on Tuesday.",
+        "The plastic bottles collect every Tuesday."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l4-s15",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Em poucos anos, esta cafeteria pequena virou uma grande empresa.",
+        "Em poucos anos, esta cafeteria pequena vai fechar.",
+        "Esta cafeteria grande virou um negócio pequeno."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l4-s13",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "How is the bread made?"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l4-s1",
+        "t5l4-s2",
+        "t5l4-s3",
+        "t5l4-s4",
+        "t5l4-s5",
+        "t5l4-s6",
+        "t5l4-s7",
+        "t5l4-s8",
+        "t5l4-s9",
+        "t5l4-s10",
+        "t5l4-s11",
+        "t5l4-s12",
+        "t5l4-s13",
+        "t5l4-s14",
+        "t5l4-s15",
+        "t5l4-s16",
+        "t5l4-d1-1",
+        "t5l4-d1-2",
+        "t5l4-d1-4",
+        "t5l4-d1-5",
+        "t5l4-d1-6",
+        "t5l4-d1-7",
+        "t5l4-d1-8",
+        "t5l4-d1-9",
+        "t5l4-d2-1",
+        "t5l4-d2-2",
+        "t5l4-d2-3",
+        "t5l4-d2-4",
+        "t5l4-d2-5",
+        "t5l4-d2-6",
+        "t5l4-d2-8",
+        "t5l4-d2-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

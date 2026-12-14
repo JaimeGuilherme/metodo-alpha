@@ -1,0 +1,806 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t2-l5",
+  "topicId": "intermediario-t2",
+  "title": "Contando uma anedota",
+  "summary": "Começar e reagir a histórias (Guess what!, No way!, What happened next?), a entonação de surpresa, so e such para ênfase e os adjetivos de sentimentos fortes.",
+  "objectives": [
+    "Começar uma história com Guess what!",
+    "Reagir com No way!, You're kidding! e What happened next?",
+    "Dar ênfase com so e such",
+    "Contar uma situação constrangedora ou engraçada"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-no-way",
+      "term": "No way!",
+      "meaning": "Não acredito! / De jeito nenhum!",
+      "pos": "expressão",
+      "transliteration": "/ˌnoʊ ˈweɪ/",
+      "exampleSentenceIds": [
+        "t2l5-s2"
+      ],
+      "note": "Reação de surpresa a uma história. Também é recusa: *Lend you my car? No way!*"
+    },
+    {
+      "id": "v3-youre-kidding",
+      "term": "You're kidding!",
+      "meaning": "Você está brincando!",
+      "pos": "expressão",
+      "transliteration": "/jʊr ˈkɪdɪŋ/",
+      "exampleSentenceIds": [
+        "t2l5-s3"
+      ],
+      "note": "Também: *Are you kidding?* e *You're joking!*"
+    },
+    {
+      "id": "v3-guess-what",
+      "term": "Guess what!",
+      "meaning": "Adivinha!",
+      "pos": "expressão",
+      "transliteration": "/ˈɡes ˌwʌt/",
+      "exampleSentenceIds": [
+        "t2l5-s1"
+      ],
+      "note": "Abre uma novidade: *Guess what happened to me!*"
+    },
+    {
+      "id": "v3-awkward",
+      "term": "awkward",
+      "meaning": "constrangedor, sem graça",
+      "pos": "adjetivo",
+      "transliteration": "/ˈɔːkwɚd/",
+      "exampleSentenceIds": [
+        "t2l5-s6"
+      ],
+      "note": "*An awkward silence* = um silêncio constrangedor."
+    },
+    {
+      "id": "v3-hilarious",
+      "term": "hilarious",
+      "meaning": "hilário, muito engraçado",
+      "pos": "adjetivo",
+      "transliteration": "/hɪˈleriəs/",
+      "exampleSentenceIds": [
+        "t2l5-s7"
+      ],
+      "note": "Adjetivo extremo: *absolutely hilarious*, não *very hilarious*."
+    },
+    {
+      "id": "v3-unbelievable",
+      "term": "unbelievable",
+      "meaning": "inacreditável",
+      "pos": "adjetivo",
+      "transliteration": "/ˌʌnbɪˈliːvəbəl/",
+      "exampleSentenceIds": [
+        "t2l5-s8"
+      ]
+    },
+    {
+      "id": "v3-terrified",
+      "term": "terrified",
+      "meaning": "apavorado",
+      "pos": "adjetivo",
+      "transliteration": "/ˈterəfaɪd/",
+      "exampleSentenceIds": [
+        "t2l5-s9"
+      ],
+      "note": "Mais forte que *scared* (A2). Com *of*: *terrified of elevators*."
+    },
+    {
+      "id": "v3-shocked",
+      "term": "shocked",
+      "meaning": "chocado",
+      "pos": "adjetivo",
+      "transliteration": "/ʃɑːkt/",
+      "exampleSentenceIds": [
+        "t2l5-s10"
+      ]
+    },
+    {
+      "id": "v3-embarrassed",
+      "term": "embarrassed",
+      "meaning": "envergonhado, sem graça",
+      "pos": "adjetivo",
+      "transliteration": "/ɪmˈberəst/",
+      "exampleSentenceIds": [
+        "t2l5-s5"
+      ],
+      "note": "Falso amigo! \"Embaraçada\" no sentido de grávida é *pregnant*."
+    },
+    {
+      "id": "v3-anecdote",
+      "term": "anecdote",
+      "meaning": "história curta (real e engraçada)",
+      "pos": "substantivo",
+      "transliteration": "/ˈænɪkdoʊt/",
+      "exampleSentenceIds": [
+        "t2l5-s13"
+      ],
+      "note": "No dia a dia, também se diz só *a story*. Não é \"piada\" (*joke*, A2)."
+    },
+    {
+      "id": "v3-silence",
+      "term": "silence",
+      "meaning": "silêncio",
+      "pos": "substantivo",
+      "transliteration": "/ˈsaɪləns/",
+      "exampleSentenceIds": [
+        "t2l5-s6"
+      ],
+      "note": "*In silence* = em silêncio. Adjetivo: *quiet*."
+    },
+    {
+      "id": "v3-by-mistake",
+      "term": "by mistake",
+      "meaning": "sem querer, por engano",
+      "pos": "expressão",
+      "transliteration": "/baɪ mɪˈsteɪk/",
+      "exampleSentenceIds": [
+        "t2l5-s4"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-reagir-historias",
+      "title": "Reagir a uma história",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Quem ouve uma história em inglês **reage o tempo todo**. Isso mostra interesse e faz a pessoa continuar:\n\n- surpresa: **No way!**, **You're kidding!**, **Are you serious?**, **Really?**\n- pedir mais: **What happened next?**, **And then what happened?**, **Go on!**\n- comentar: **That's hilarious!**, **How embarrassing!**, **Oh, no!**\n\nPara **começar** uma história: **Guess what!**, **You won't believe this.**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Momento",
+            "Expressões"
+          ],
+          "rows": [
+            [
+              "abrir a história",
+              "Guess what! / You won't believe this."
+            ],
+            [
+              "surpresa",
+              "No way! / You're kidding! / Are you serious?"
+            ],
+            [
+              "pedir mais",
+              "What happened next? / And then what happened? / Go on!"
+            ],
+            [
+              "comentar",
+              "That's hilarious! / Oh, no!"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s14"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Anedotas quase sempre usam o passado simples. Repare em **send → sent** (irregular): *I sent a message to the team by mistake.*"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "**Entonação:** nas reações de surpresa, a voz sobe bastante: *No WAY!*, *You're KIDding!* Dita em tom baixo e reto, a mesma frase soa irônica ou desinteressada."
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "g-so-such",
+      "title": "So e such para dar ênfase",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para intensificar numa história:\n\n- **so** + adjetivo (sem substantivo): *I was so embarrassed!*, *It was so funny!*\n- **such** + **a/an** + adjetivo + substantivo: *It was such a funny night!*, *She's such a nice person.*\n\nCom substantivo no plural ou incontável, *such* vem sem artigo: *such nice people*, *such good weather*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "so + adjetivo",
+              "I was so embarrassed!"
+            ],
+            [
+              "such a/an + adjetivo + substantivo",
+              "It was such a funny night!"
+            ],
+            [
+              "such + adjetivo + plural",
+              "They're such nice people."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s11"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s12"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t2l5-s16"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *It was so a funny night.* → ✓ *It was such a funny night.*\n\n✗ *She's such nice person.* → ✓ *She's such a nice person.*\n\n✗ *It was so much funny.* → ✓ *It was so funny.*"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "Nos EUA, contar uma história engraçada sobre si mesmo (*a funny story about yourself*) é um jeito comum de quebrar o gelo, até no trabalho. Rir dos próprios erros é bem visto."
+        }
+      ],
+      "practice": [
+        "e4",
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t2l5-s1",
+      "target": "Guess what happened to me today!",
+      "translation": "Adivinha o que aconteceu comigo hoje!"
+    },
+    {
+      "id": "t2l5-s2",
+      "target": "No way! Are you serious?",
+      "translation": "Não acredito! Você está falando sério?",
+      "highlight": [
+        "No way!"
+      ]
+    },
+    {
+      "id": "t2l5-s3",
+      "target": "You're kidding! What happened next?",
+      "translation": "Você está brincando! E o que aconteceu depois?",
+      "highlight": [
+        "What happened next?"
+      ]
+    },
+    {
+      "id": "t2l5-s4",
+      "target": "I sent a funny message to the team by mistake.",
+      "translation": "Eu mandei uma mensagem engraçada para a equipe sem querer."
+    },
+    {
+      "id": "t2l5-s5",
+      "target": "I was so embarrassed!",
+      "translation": "Eu fiquei com tanta vergonha!",
+      "note": "*Embarrassed* é \"envergonhado, sem graça\". Falso amigo: \"embaraçada\" (grávida) é *pregnant*!",
+      "highlight": [
+        "so"
+      ]
+    },
+    {
+      "id": "t2l5-s6",
+      "target": "There was an awkward silence in the meeting.",
+      "translation": "Houve um silêncio constrangedor na reunião."
+    },
+    {
+      "id": "t2l5-s7",
+      "target": "Sam told us a hilarious story.",
+      "translation": "O Sam contou para a gente uma história hilária."
+    },
+    {
+      "id": "t2l5-s8",
+      "target": "It's an unbelievable story, but it's true.",
+      "translation": "É uma história inacreditável, mas é verdade."
+    },
+    {
+      "id": "t2l5-s9",
+      "target": "I was terrified when the elevator stopped between two floors.",
+      "translation": "Eu fiquei apavorada quando o elevador parou entre dois andares."
+    },
+    {
+      "id": "t2l5-s10",
+      "target": "Everybody was shocked.",
+      "translation": "Todo mundo ficou chocado."
+    },
+    {
+      "id": "t2l5-s11",
+      "target": "It was such a funny night!",
+      "translation": "Foi uma noite tão divertida!",
+      "highlight": [
+        "such a"
+      ]
+    },
+    {
+      "id": "t2l5-s12",
+      "target": "She's such a nice person.",
+      "translation": "Ela é uma pessoa tão legal."
+    },
+    {
+      "id": "t2l5-s13",
+      "target": "That's a great anecdote.",
+      "translation": "Essa é uma ótima história."
+    },
+    {
+      "id": "t2l5-s14",
+      "target": "And then what happened?",
+      "translation": "E aí, o que aconteceu?"
+    },
+    {
+      "id": "t2l5-s15",
+      "target": "Luckily, nobody saw it.",
+      "translation": "Por sorte, ninguém viu."
+    },
+    {
+      "id": "t2l5-s16",
+      "target": "The guest was so famous, and Sam had no idea!",
+      "translation": "O hóspede era tão famoso, e o Sam não fazia ideia!"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t2l5-d1",
+      "title": "A mensagem errada",
+      "context": "Sexta-feira, 25 de fevereiro. Depois do trabalho, a Bia conta ao Rafa e à Emma o que aconteceu de manhã.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l5-d1-1",
+          "target": "Guess what happened to me today!",
+          "translation": "Adivinha o que aconteceu comigo hoje!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-2",
+          "target": "What? Tell us!",
+          "translation": "O quê? Conta!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t2l5-d1-3",
+          "target": "I wanted to send a funny photo of Tom to Emma. But I sent it to all the team by mistake!",
+          "translation": "Eu queria mandar uma foto engraçada do Tom para a Emma. Mas mandei para a equipe toda sem querer!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-4",
+          "target": "No way! You're kidding!",
+          "translation": "Não acredito! Você está brincando!",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t2l5-d1-5",
+          "target": "It's true. I was there. There was an awkward silence.",
+          "translation": "É verdade. Eu estava lá. Houve um silêncio constrangedor.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t2l5-d1-6",
+          "target": "And what happened next?",
+          "translation": "E o que aconteceu depois?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t2l5-d1-7",
+          "target": "Tom looked at his phone and laughed. He thought it was hilarious!",
+          "translation": "O Tom olhou o celular e riu. Ele achou hilário!",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d1-8",
+          "target": "Luckily! But were you embarrassed?",
+          "translation": "Ainda bem! Mas você ficou com vergonha?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t2l5-d1-9",
+          "target": "I was so embarrassed! It was such a long day.",
+          "translation": "Fiquei com tanta vergonha! Foi um dia tão longo.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t2l5-d2",
+      "title": "O hóspede famoso",
+      "context": "Sábado, 26 de fevereiro. No café, o Sam conta uma história do hotel para a Linda e a Bia.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t2l5-d2-1",
+          "target": "I have an unbelievable story for you.",
+          "translation": "Eu tenho uma história inacreditável para vocês.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t2l5-d2-2",
+          "target": "Go on, dear!",
+          "translation": "Conta, querido!",
+          "speaker": "linda"
+        },
+        {
+          "id": "t2l5-d2-3",
+          "target": "Last night, a man came to the front desk. He didn't have his passport, so I didn't give him a room.",
+          "translation": "Ontem à noite, um homem chegou à recepção. Ele não estava com o passaporte, então eu não dei um quarto para ele.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t2l5-d2-4",
+          "target": "And then what happened?",
+          "translation": "E aí, o que aconteceu?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t2l5-d2-5",
+          "target": "My manager ran to the desk. The man was a famous singer! I had no idea.",
+          "translation": "O meu gerente correu até a recepção. O homem era um cantor famoso! Eu não fazia ideia.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t2l5-d2-6",
+          "target": "Oh, no! Was he angry?",
+          "translation": "Ah, não! Ele ficou bravo?",
+          "speaker": "linda"
+        },
+        {
+          "id": "t2l5-d2-7",
+          "target": "No! He laughed. He said, \"You're such a good receptionist!\"",
+          "translation": "Não! Ele riu. Ele disse: \"Você é um ótimo recepcionista!\"",
+          "speaker": "sam"
+        },
+        {
+          "id": "t2l5-d2-8",
+          "target": "That's a great anecdote, Sam.",
+          "translation": "Essa é uma ótima história, Sam.",
+          "speaker": "bia"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Seu amigo conta algo surpreendente. Qual é a melhor reação?",
+      "question": "I sent a funny message to the team by mistake.",
+      "options": [
+        "No way!",
+        "Guess what!",
+        "By mistake!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Surpresa: *No way!* (Não acredito!).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Você quer que a pessoa continue a história. O que você diz?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "What happened next?",
+        "Guess what?",
+        "Such a night!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Pedir mais: *What happened next?*",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Como começar a contar uma novidade?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Guess what happened to me today!",
+        "No way happened to me today!",
+        "You're kidding happened to me today!"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Guess what…!* abre a história.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "It was ___ funny night!",
+      "options": [
+        "such a",
+        "so a",
+        "so"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Adjetivo + substantivo singular: **such a**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I was ___ embarrassed!",
+      "options": [
+        "so",
+        "such",
+        "such a"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Adjetivo sozinho: **so**.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Ela é uma pessoa tão legal.\"",
+      "text": "She's [[1]] a nice person.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "such"
+          ]
+        }
+      ],
+      "explanation": "*Such a* + adjetivo + substantivo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "There was an ___ silence in the meeting.",
+      "options": [
+        "awkward",
+        "hilarious",
+        "unbelievable"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Awkward* = constrangedor.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *embarrassed*?",
+      "question": "I was so embarrassed!",
+      "options": [
+        "com vergonha",
+        "grávida",
+        "chateada"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso amigo: *embarrassed* = envergonhado, sem graça.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Foi uma noite tão divertida!\"",
+      "sentenceId": "t2l5-s11",
+      "distractors": [
+        "so"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t2l5-s3",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "You're kidding! What happened next?",
+        "You're kidding! What happens next?",
+        "You're kind! What happened next?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t2l5-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "É uma história inacreditável, mas é verdade.",
+        "É uma história engraçada, mas é mentira.",
+        "É uma história triste, mas é verdade."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t2l5-s10",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Everybody was shocked."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t2l5-s1",
+        "t2l5-s2",
+        "t2l5-s3",
+        "t2l5-s4",
+        "t2l5-s5",
+        "t2l5-s6",
+        "t2l5-s7",
+        "t2l5-s8",
+        "t2l5-s9",
+        "t2l5-s10",
+        "t2l5-s11",
+        "t2l5-s12",
+        "t2l5-s13",
+        "t2l5-s14",
+        "t2l5-s15",
+        "t2l5-s16",
+        "t2l5-d1-2",
+        "t2l5-d1-3",
+        "t2l5-d1-4",
+        "t2l5-d1-5",
+        "t2l5-d1-6",
+        "t2l5-d1-7",
+        "t2l5-d1-8",
+        "t2l5-d1-9",
+        "t2l5-d2-1",
+        "t2l5-d2-2",
+        "t2l5-d2-3",
+        "t2l5-d2-5",
+        "t2l5-d2-6",
+        "t2l5-d2-7",
+        "t2l5-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t5-l2",
+  "topicId": "intermediario-t5",
+  "title": "Foi construído em…",
+  "summary": "A voz passiva no passado (was built, were invented), perguntas na passiva, a arquitetura de Chicago e o phrasal verb pull down.",
+  "objectives": [
+    "Contar a história de prédios e invenções com a passiva no passado",
+    "Fazer perguntas na passiva (When was it built?)",
+    "Falar de materiais de construção e estilos",
+    "Usar pull down para demolições"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-pull-down",
+      "term": "pull down",
+      "meaning": "demolir, derrubar (um prédio)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌpʊl ˈdaʊn/",
+      "exampleSentenceIds": [
+        "t5l2-s10"
+      ],
+      "note": "*Pull down a building* = demolir. Mais formal: *demolish*. Na passiva: *It was pulled down in 1931.*",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-skyscraper",
+      "term": "skyscraper",
+      "meaning": "arranha-céu",
+      "pos": "substantivo",
+      "transliteration": "/ˈskaɪˌskreɪpɚ/",
+      "exampleSentenceIds": [
+        "t5l2-s2"
+      ]
+    },
+    {
+      "id": "v3-steel",
+      "term": "steel",
+      "meaning": "aço",
+      "pos": "substantivo",
+      "transliteration": "/stiːl/",
+      "exampleSentenceIds": [
+        "t5l2-s8"
+      ]
+    },
+    {
+      "id": "v3-brick",
+      "term": "brick",
+      "meaning": "tijolo",
+      "pos": "substantivo",
+      "transliteration": "/brɪk/",
+      "exampleSentenceIds": [
+        "t5l2-s7"
+      ],
+      "note": "Como material, antes do substantivo: *a brick house*."
+    },
+    {
+      "id": "v3-concrete",
+      "term": "concrete",
+      "meaning": "concreto",
+      "pos": "substantivo",
+      "transliteration": "/ˈkɑːnkriːt/",
+      "exampleSentenceIds": [
+        "t5l2-s9"
+      ]
+    },
+    {
+      "id": "v3-design",
+      "term": "design",
+      "meaning": "projetar, desenhar",
+      "pos": "verbo",
+      "transliteration": "/dɪˈzaɪn/",
+      "exampleSentenceIds": [
+        "t5l2-s5"
+      ],
+      "note": "Também é substantivo: *the design of the app*. Quem faz: *designer* (A1)."
+    },
+    {
+      "id": "v3-complete",
+      "term": "complete",
+      "meaning": "concluir, terminar (uma obra)",
+      "pos": "verbo",
+      "transliteration": "/kəmˈpliːt/",
+      "exampleSentenceIds": [
+        "t5l2-s6"
+      ],
+      "note": "Mais formal que *finish*. Também é adjetivo: *complete* = completo."
+    },
+    {
+      "id": "v3-invent",
+      "term": "invent",
+      "meaning": "inventar (criar algo novo)",
+      "pos": "verbo",
+      "transliteration": "/ɪnˈvent/",
+      "exampleSentenceIds": [
+        "t5l2-s4"
+      ],
+      "note": "Inventar uma história ou desculpa é *make up* (T4-l4)."
+    },
+    {
+      "id": "v3-style",
+      "term": "style",
+      "meaning": "estilo",
+      "pos": "substantivo",
+      "transliteration": "/staɪl/",
+      "exampleSentenceIds": [
+        "t5l2-s11"
+      ]
+    },
+    {
+      "id": "v3-replace",
+      "term": "replace",
+      "meaning": "substituir",
+      "pos": "verbo",
+      "transliteration": "/rɪˈpleɪs/",
+      "exampleSentenceIds": [
+        "t5l2-s12"
+      ],
+      "note": "*Replace A with B* / *A was replaced by B*."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-passiva-passado",
+      "title": "A voz passiva no passado",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para contar a história de um prédio, de uma invenção ou de uma cidade, use a passiva no passado: **was / were + particípio**."
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "was / were",
+              "fixed": true
+            },
+            {
+              "text": "particípio",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Afirmativa",
+            "Negativa",
+            "Pergunta"
+          ],
+          "rows": [
+            [
+              "This building was built in 1929.",
+              "The old houses weren't made of brick.",
+              "When was the tower completed?"
+            ],
+            [
+              "These houses were designed by a famous architect.",
+              "It wasn't pulled down.",
+              "Who was this building designed by?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Com phrasal verb, a partícula fica junto do particípio: *It was **pulled down** in 1931.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s6"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *The house was build in 1929.* → ✓ *The house was built in 1929.*\n\n✗ *It was happened in 1871.* → ✓ *It happened in 1871.* (*happen* não tem passiva)"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-materiais-obra",
+      "title": "Materiais e obras",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para falar do que um prédio é feito, junte a passiva da lição anterior com os materiais:\n\n- *Modern skyscrapers are made of steel and glass.*\n- *The bridge is made of concrete.*\n- *The wooden houses were replaced by brick houses.*\n\nParticípios irregulares comuns em obras: *build → built*, *make → made*, *pull down → pulled down* (regular)."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s8"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l2-s12"
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "md": "O primeiro arranha-céu do mundo, o Home Insurance Building, ficou pronto em Chicago em 1885, com estrutura de aço. Foi demolido em 1931. Depois do incêndio de 1871, a cidade virou um laboratório de arquitetura."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l2-s1",
+      "target": "This building was built in 1929.",
+      "translation": "Este prédio foi construído em 1929.",
+      "audio": {
+        "ttsText": "This building was built in nineteen twenty-nine."
+      },
+      "highlight": [
+        "was built"
+      ]
+    },
+    {
+      "id": "t5l2-s2",
+      "target": "The first skyscraper was built in Chicago.",
+      "translation": "O primeiro arranha-céu foi construído em Chicago."
+    },
+    {
+      "id": "t5l2-s3",
+      "target": "It was pulled down in 1931.",
+      "translation": "Ele foi demolido em 1931.",
+      "audio": {
+        "ttsText": "It was pulled down in nineteen thirty-one."
+      },
+      "highlight": [
+        "was pulled down"
+      ]
+    },
+    {
+      "id": "t5l2-s4",
+      "target": "The elevator was invented in the 1850s.",
+      "translation": "O elevador foi inventado na década de 1850.",
+      "audio": {
+        "ttsText": "The elevator was invented in the eighteen fifties."
+      }
+    },
+    {
+      "id": "t5l2-s5",
+      "target": "These houses were designed by a famous architect.",
+      "translation": "Estas casas foram projetadas por um arquiteto famoso.",
+      "highlight": [
+        "were designed by"
+      ]
+    },
+    {
+      "id": "t5l2-s6",
+      "target": "When was the tower completed?",
+      "translation": "Quando a torre foi concluída?",
+      "highlight": [
+        "was the tower completed"
+      ]
+    },
+    {
+      "id": "t5l2-s7",
+      "target": "The old houses weren't made of brick.",
+      "translation": "As casas antigas não eram de tijolo."
+    },
+    {
+      "id": "t5l2-s8",
+      "target": "Modern skyscrapers are made of steel and glass.",
+      "translation": "Os arranha-céus modernos são feitos de aço e vidro."
+    },
+    {
+      "id": "t5l2-s9",
+      "target": "The bridge is made of concrete.",
+      "translation": "A ponte é de concreto."
+    },
+    {
+      "id": "t5l2-s10",
+      "target": "They pulled down the old theater and built a hotel.",
+      "translation": "Eles demoliram o teatro antigo e construíram um hotel.",
+      "highlight": [
+        "pulled down"
+      ]
+    },
+    {
+      "id": "t5l2-s11",
+      "target": "I love the style of these old buildings.",
+      "translation": "Eu adoro o estilo destes prédios antigos."
+    },
+    {
+      "id": "t5l2-s12",
+      "target": "The wooden houses were replaced by brick houses.",
+      "translation": "As casas de madeira foram substituídas por casas de tijolo."
+    },
+    {
+      "id": "t5l2-s13",
+      "target": "Who was this building designed by?",
+      "translation": "Quem projetou este prédio?",
+      "literal": "Por quem este prédio foi projetado?"
+    },
+    {
+      "id": "t5l2-s14",
+      "target": "Rafa's new office is on the ninth floor.",
+      "translation": "O escritório novo do Rafa fica no nono andar."
+    },
+    {
+      "id": "t5l2-s15",
+      "target": "Many buildings were destroyed in the fire.",
+      "translation": "Muitos prédios foram destruídos no incêndio."
+    },
+    {
+      "id": "t5l2-s16",
+      "target": "Was your house built a long time ago?",
+      "translation": "A sua casa foi construída há muito tempo?"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l2-d1",
+      "title": "O prédio do escritório novo",
+      "context": "Quarta-feira, 5 de abril. O Rafa começou no emprego novo na segunda. Na hora do almoço, a Emma vai encontrá-lo no centro.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l2-d1-1",
+          "target": "So this is your new office! What a beautiful building.",
+          "translation": "Então este é o seu escritório novo! Que prédio lindo.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l2-d1-2",
+          "target": "It was built in 1929. My office is on the ninth floor.",
+          "translation": "Foi construído em 1929. O meu escritório fica no nono andar.",
+          "audio": {
+            "ttsText": "It was built in nineteen twenty-nine. My office is on the ninth floor."
+          },
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-3",
+          "target": "Who was it designed by?",
+          "translation": "Quem projetou?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l2-d1-4",
+          "target": "I don't know. I'll look up the architect's name.",
+          "translation": "Não sei. Vou procurar o nome do arquiteto.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-5",
+          "target": "Did you know the first skyscraper was built here in Chicago?",
+          "translation": "Você sabia que o primeiro arranha-céu foi construído aqui em Chicago?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l2-d1-6",
+          "target": "Really? Where is it?",
+          "translation": "Sério? Onde ele fica?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-7",
+          "target": "It isn't there anymore. It was pulled down in 1931.",
+          "translation": "Ele não existe mais. Foi demolido em 1931.",
+          "audio": {
+            "ttsText": "It isn't there anymore. It was pulled down in nineteen thirty-one."
+          },
+          "speaker": "emma"
+        },
+        {
+          "id": "t5l2-d1-8",
+          "target": "That's too bad. I love old buildings with style.",
+          "translation": "Que pena. Eu adoro prédios antigos com estilo.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l2-d1-9",
+          "target": "Me too. The new ones are all made of steel and glass.",
+          "translation": "Eu também. Os novos são todos de aço e vidro.",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t5l2-d2",
+      "title": "A loja que sumiu",
+      "context": "Sábado, 8 de abril. O Sam ajuda a Linda a escanear fotos antigas para o livro de memórias dela.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l2-d2-1",
+          "target": "Is this the record store from your street?",
+          "translation": "Esta é a loja de discos da sua rua?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l2-d2-2",
+          "target": "Yes. The building was pulled down in 1999.",
+          "translation": "É. O prédio foi demolido em 1999.",
+          "audio": {
+            "ttsText": "Yes. The building was pulled down in nineteen ninety-nine."
+          },
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l2-d2-3",
+          "target": "Why? Was it too old?",
+          "translation": "Por quê? Estava velho demais?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l2-d2-4",
+          "target": "No. A big company bought the building, and they built apartments.",
+          "translation": "Não. Uma empresa grande comprou o prédio e construiu apartamentos.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l2-d2-5",
+          "target": "Were the apartments expensive?",
+          "translation": "Os apartamentos eram caros?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l2-d2-6",
+          "target": "Very! And the old wooden houses were replaced by tall buildings.",
+          "translation": "Muito! E as casas antigas de madeira foram substituídas por prédios altos.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t5l2-d2-7",
+          "target": "That happened in Pilsen, too.",
+          "translation": "Isso aconteceu em Pilsen também.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l2-d2-8",
+          "target": "Cities change, dear. That's why I'm writing this book.",
+          "translation": "As cidades mudam, querido. É por isso que eu estou escrevendo este livro.",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "This building ___ in 1929.",
+      "options": [
+        "was built",
+        "was build",
+        "built"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Passiva no passado: *was* + particípio (*built*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "These houses ___ by a famous architect.",
+      "options": [
+        "were designed",
+        "was designed",
+        "designed"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Plural: *were* + particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Ele foi demolido em 1931.\"",
+      "text": "It was [[1]] down in 1931.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "pulled"
+          ]
+        }
+      ],
+      "explanation": "*Pull down* na passiva: *was pulled down*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "The fire happened in 1871.",
+        "The fire was happened in 1871.",
+        "The fire was happen in 1871."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Happen* não tem passiva.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a pergunta.",
+      "question": "When ___ the tower completed?",
+      "options": [
+        "was",
+        "did",
+        "were"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Passiva no passado, singular: *was*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "Modern skyscrapers are made of ___ and glass.",
+      "options": [
+        "steel",
+        "cardboard",
+        "wool"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Steel* = aço.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *pull down* nesta frase?",
+      "question": "They pulled down the old theater and built a hotel.",
+      "options": [
+        "demoliram",
+        "pintaram",
+        "fecharam"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Pull down* = demolir.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que é um *skyscraper*?",
+      "question": "The first skyscraper was built in Chicago.",
+      "options": [
+        "arranha-céu",
+        "ponte",
+        "estação"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Skyscraper* = arranha-céu.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Estas casas foram projetadas por um arquiteto famoso.\"",
+      "sentenceId": "t5l2-s5",
+      "distractors": [
+        "was"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l2-s15",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Many buildings were destroyed in the fire.",
+        "Many buildings are destroyed in the fire.",
+        "Many buildings weren't destroyed in the fire."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l2-s12",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "As casas de madeira foram substituídas por casas de tijolo.",
+        "As casas de tijolo foram substituídas por casas de madeira.",
+        "As casas de madeira foram pintadas."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l2-s14",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Rafa's new office is on the ninth floor."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l2-s1",
+        "t5l2-s2",
+        "t5l2-s3",
+        "t5l2-s4",
+        "t5l2-s5",
+        "t5l2-s6",
+        "t5l2-s7",
+        "t5l2-s8",
+        "t5l2-s9",
+        "t5l2-s10",
+        "t5l2-s11",
+        "t5l2-s12",
+        "t5l2-s13",
+        "t5l2-s14",
+        "t5l2-s15",
+        "t5l2-s16",
+        "t5l2-d1-1",
+        "t5l2-d1-2",
+        "t5l2-d1-3",
+        "t5l2-d1-4",
+        "t5l2-d1-5",
+        "t5l2-d1-7",
+        "t5l2-d1-8",
+        "t5l2-d1-9",
+        "t5l2-d2-1",
+        "t5l2-d2-2",
+        "t5l2-d2-3",
+        "t5l2-d2-4",
+        "t5l2-d2-5",
+        "t5l2-d2-6",
+        "t5l2-d2-7",
+        "t5l2-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

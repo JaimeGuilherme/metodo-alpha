@@ -1,0 +1,811 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t4-l1",
+  "topicId": "intermediario-t4",
+  "title": "A pessoa que…",
+  "summary": "Orações relativas com who e that para pessoas, definir alguém com someone who…, vocabulário de relações e profissões e o phrasal verb get along (with).",
+  "objectives": [
+    "Dizer de qual pessoa você fala com who e that",
+    "Definir profissões e pessoas com someone who…",
+    "Falar de colegas, vizinhos e relações",
+    "Usar get along (with) para relações"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-get-along",
+      "term": "get along (with)",
+      "meaning": "dar-se bem (com)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡet əˈlɔːŋ/",
+      "exampleSentenceIds": [
+        "t4l1-s6"
+      ],
+      "note": "*Get along with someone* = ter uma boa relação. Sem objeto: *Bia and Emma get along really well.* No Reino Unido: *get on (with)*.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-colleague",
+      "term": "colleague",
+      "meaning": "colega de trabalho",
+      "pos": "substantivo",
+      "transliteration": "/ˈkɑːliːɡ/",
+      "exampleSentenceIds": [
+        "t4l1-s1"
+      ],
+      "note": "Mais informal e comum nos EUA: *coworker*."
+    },
+    {
+      "id": "v3-roommate",
+      "term": "roommate",
+      "meaning": "colega de apartamento",
+      "pos": "substantivo",
+      "transliteration": "/ˈruːmmeɪt/",
+      "exampleSentenceIds": [
+        "t4l1-s8"
+      ]
+    },
+    {
+      "id": "v3-landlord",
+      "term": "landlord",
+      "meaning": "senhorio, proprietário (do imóvel alugado)",
+      "pos": "substantivo",
+      "transliteration": "/ˈlændlɔːrd/",
+      "exampleSentenceIds": [
+        "t4l1-s7"
+      ],
+      "note": "Se for mulher: *landlady*."
+    },
+    {
+      "id": "v3-stranger",
+      "term": "stranger",
+      "meaning": "estranho, desconhecido",
+      "pos": "substantivo",
+      "transliteration": "/ˈstreɪndʒɚ/",
+      "exampleSentenceIds": [
+        "t4l1-s9"
+      ],
+      "note": "Falso amigo! *Stranger* é pessoa desconhecida. Estrangeiro é *foreigner*."
+    },
+    {
+      "id": "v3-owner",
+      "term": "owner",
+      "meaning": "dono, proprietário",
+      "pos": "substantivo",
+      "transliteration": "/ˈoʊnɚ/",
+      "exampleSentenceIds": [
+        "t4l1-s10"
+      ],
+      "note": "Vem de *own* (A2): *own a store* = ser dono de uma loja."
+    },
+    {
+      "id": "v3-journalist",
+      "term": "journalist",
+      "meaning": "jornalista",
+      "pos": "substantivo",
+      "transliteration": "/ˈdʒɝːnəlɪst/",
+      "exampleSentenceIds": [
+        "t4l1-s5"
+      ]
+    },
+    {
+      "id": "v3-architect",
+      "term": "architect",
+      "meaning": "arquiteto",
+      "pos": "substantivo",
+      "transliteration": "/ˈɑːrkɪtekt/",
+      "exampleSentenceIds": [
+        "t4l1-s15"
+      ],
+      "note": "O **ch** soa como **k**: \"ÁR-ki-tect\"."
+    },
+    {
+      "id": "v3-lawyer",
+      "term": "lawyer",
+      "meaning": "advogado",
+      "pos": "substantivo",
+      "transliteration": "/ˈlɔːjɚ/",
+      "exampleSentenceIds": [
+        "t4l1-s16"
+      ]
+    },
+    {
+      "id": "v3-trust",
+      "term": "trust",
+      "meaning": "confiar (em)",
+      "pos": "verbo",
+      "transliteration": "/trʌst/",
+      "exampleSentenceIds": [
+        "t4l1-s11"
+      ],
+      "note": "Sem preposição: *I trust you* (✗ *trust in you* no dia a dia)."
+    },
+    {
+      "id": "v3-argue",
+      "term": "argue",
+      "meaning": "discutir, brigar (com palavras)",
+      "pos": "verbo",
+      "transliteration": "/ˈɑːrɡjuː/",
+      "exampleSentenceIds": [
+        "t4l1-s12"
+      ],
+      "note": "*Argue about something* / *argue with someone*. O substantivo é *argument* (discussão, não \"argumento\" só)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-rel-who",
+      "title": "A pessoa que…: who / that",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Para dizer **qual pessoa** é, use uma oração relativa com **who** ou **that** logo depois do substantivo. Sem vírgulas: a informação é essencial para saber de quem se fala."
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "pessoa",
+              "fixed": false
+            },
+            {
+              "text": "who / that",
+              "fixed": true
+            },
+            {
+              "text": "verbo…",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Frase",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Emma is the colleague who sits next to me.",
+              "A Emma é a colega que senta do meu lado."
+            ],
+            [
+              "The man that owned the record store was kind.",
+              "O homem que era dono da loja de discos era gentil."
+            ],
+            [
+              "I trust the people who work with me.",
+              "Confio nas pessoas que trabalham comigo."
+            ],
+            [
+              "You're the boss that everybody likes.",
+              "Você é o chefe de quem todo mundo gosta."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Para pessoas, **who** é o mais comum; **that** também é correto e um pouco mais informal. Para coisas, você vai ver *which* e *that* na próxima lição."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "Verbo irregular útil nas histórias: **teach → taught** (ensinar). *The woman who lived next door taught me to cook.*"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *The man which owned the store…* → ✓ *The man who owned the store…*\n\n✗ *I have a friend who he lives in Brooklyn.* → ✓ *I have a friend who lives in Brooklyn.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-definir-pessoas",
+      "title": "Definir pessoas: someone who / a person who",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Quando você não sabe uma palavra (ou quer explicar uma profissão), descreva a pessoa com **someone who…** ou **a person who…**:\n\n- *A journalist is someone who writes news stories.*\n- *An architect is a person who plans buildings.*\n- *I need someone who speaks Japanese.*\n\nEssa estratégia vale ouro no Speaking do B1 Preliminary e volta na lição 5 do Tópico."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t4l1-s15"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "*Get along with* é ótimo para falar de relações: *I get along with my landlord* (me dou bem), *We don't get along* (a gente não se dá bem)."
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t4l1-s1",
+      "target": "Emma is the colleague who sits next to me.",
+      "translation": "A Emma é a colega que senta do meu lado.",
+      "highlight": [
+        "who sits"
+      ]
+    },
+    {
+      "id": "t4l1-s2",
+      "target": "I have a friend who lives in Brooklyn.",
+      "translation": "Eu tenho uma amiga que mora no Brooklyn.",
+      "highlight": [
+        "who lives"
+      ]
+    },
+    {
+      "id": "t4l1-s3",
+      "target": "The man that owned the record store was very kind.",
+      "translation": "O homem que era dono da loja de discos era muito gentil.",
+      "highlight": [
+        "that owned"
+      ]
+    },
+    {
+      "id": "t4l1-s4",
+      "target": "I need someone who speaks Japanese.",
+      "translation": "Eu preciso de alguém que fale japonês.",
+      "highlight": [
+        "someone who speaks"
+      ]
+    },
+    {
+      "id": "t4l1-s5",
+      "target": "A journalist is someone who writes news stories.",
+      "translation": "Um jornalista é alguém que escreve notícias."
+    },
+    {
+      "id": "t4l1-s6",
+      "target": "Rafa gets along with everybody at work.",
+      "translation": "O Rafa se dá bem com todo mundo no trabalho.",
+      "highlight": [
+        "gets along with"
+      ]
+    },
+    {
+      "id": "t4l1-s7",
+      "target": "I don't get along with my landlord.",
+      "translation": "Eu não me dou bem com o meu senhorio."
+    },
+    {
+      "id": "t4l1-s8",
+      "target": "My roommate is a student who plays the guitar at night.",
+      "translation": "O meu colega de apartamento é um estudante que toca violão à noite."
+    },
+    {
+      "id": "t4l1-s9",
+      "target": "Never open the door to a stranger.",
+      "translation": "Nunca abra a porta para um estranho."
+    },
+    {
+      "id": "t4l1-s10",
+      "target": "The owner of the restaurant is Sam's father.",
+      "translation": "O dono do restaurante é o pai do Sam."
+    },
+    {
+      "id": "t4l1-s11",
+      "target": "I trust the people who work with me.",
+      "translation": "Eu confio nas pessoas que trabalham comigo."
+    },
+    {
+      "id": "t4l1-s12",
+      "target": "Ben and Lily argue about everything.",
+      "translation": "O Ben e a Lily discutem por tudo."
+    },
+    {
+      "id": "t4l1-s13",
+      "target": "The woman who lived next door taught me to cook.",
+      "translation": "A mulher que morava ao lado me ensinou a cozinhar."
+    },
+    {
+      "id": "t4l1-s14",
+      "target": "Bia and Emma get along really well.",
+      "translation": "A Bia e a Emma se dão muito bem."
+    },
+    {
+      "id": "t4l1-s15",
+      "target": "An architect is a person who plans buildings.",
+      "translation": "Um arquiteto é uma pessoa que projeta prédios."
+    },
+    {
+      "id": "t4l1-s16",
+      "target": "My cousin is a lawyer in Miami.",
+      "translation": "O meu primo é advogado em Miami."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t4l1-d1",
+      "title": "A equipe nova",
+      "context": "Segunda-feira, 13 de março. Na hora do almoço, a Emma e o Tom perguntam à Bia como foi a primeira reunião com a equipe nova.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l1-d1-1",
+          "target": "So, how was your first meeting with the new team?",
+          "translation": "E aí, como foi a sua primeira reunião com a equipe nova?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l1-d1-2",
+          "target": "Good! The two designers who started last week are really nice.",
+          "translation": "Boa! Os dois designers que começaram semana passada são muito legais.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-3",
+          "target": "I like the designer who sits next to the window. He's very funny.",
+          "translation": "Eu gosto do designer que senta perto da janela. Ele é muito engraçado.",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l1-d1-4",
+          "target": "And the woman that came from New York is very creative.",
+          "translation": "E a mulher que veio de Nova York é muito criativa.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-5",
+          "target": "Do you get along with everyone, Bia?",
+          "translation": "Você se dá bem com todo mundo, Bia?",
+          "speaker": "tom"
+        },
+        {
+          "id": "t4l1-d1-6",
+          "target": "Yes, I think so. I trust the people who work with me.",
+          "translation": "Sim, acho que sim. Eu confio nas pessoas que trabalham comigo.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t4l1-d1-7",
+          "target": "That's important. A good boss is someone who listens.",
+          "translation": "Isso é importante. Um bom chefe é alguém que escuta.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t4l1-d1-8",
+          "target": "And a bad boss is someone who makes everybody work late!",
+          "translation": "E um chefe ruim é alguém que faz todo mundo trabalhar até tarde!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t4l1-d1-9",
+          "target": "Wait! That isn't me!",
+          "translation": "Espera! Esse não sou eu!",
+          "speaker": "tom"
+        },
+        {
+          "id": "t4l1-d1-10",
+          "target": "No, Tom. You're the boss that everybody likes.",
+          "translation": "Não, Tom. Você é o chefe de quem todo mundo gosta.",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t4l1-d2",
+      "title": "As fotos da Linda",
+      "context": "Domingo, 12 de março. A Linda mostra ao Sam fotos antigas do Brooklyn que vão entrar no livro de memórias dela.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "linda",
+          "name": "Linda",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t4l1-d2-1",
+          "target": "Who's this, Linda?",
+          "translation": "Quem é esse, Linda?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-2",
+          "target": "That's Mr. Rossi. He's the man who owned the record store on our street.",
+          "translation": "Esse é o Sr. Rossi. É o homem que era dono da loja de discos da nossa rua.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l1-d2-3",
+          "target": "And the woman who's next to him?",
+          "translation": "E a mulher que está do lado dele?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-4",
+          "target": "That's his wife, Maria. She's the woman who taught me to cook.",
+          "translation": "Essa é a esposa dele, Maria. É a mulher que me ensinou a cozinhar.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l1-d2-5",
+          "target": "Did you get along with them?",
+          "translation": "Vocês se davam bem com eles?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-6",
+          "target": "Very well. They were the neighbors that everybody loved.",
+          "translation": "Muito bem. Eram os vizinhos que todo mundo adorava.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l1-d2-7",
+          "target": "And who's the kid with the guitar?",
+          "translation": "E quem é a criança com o violão?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-8",
+          "target": "That's me! I was a kid who wanted to be a singer.",
+          "translation": "Sou eu! Eu era uma criança que queria ser cantora.",
+          "speaker": "linda"
+        },
+        {
+          "id": "t4l1-d2-9",
+          "target": "No way! I had no idea.",
+          "translation": "Não acredito! Eu não fazia ideia.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t4l1-d2-10",
+          "target": "And this is my brother Joe. We argued about everything, but we get along really well now.",
+          "translation": "E esse é o meu irmão Joe. A gente discutia por tudo, mas hoje a gente se dá muito bem.",
+          "speaker": "linda"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Emma is the colleague ___ sits next to me.",
+      "options": [
+        "who",
+        "which",
+        "she"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Para pessoas: *who* (ou *that*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "I have a friend who lives in Brooklyn.",
+        "I have a friend who she lives in Brooklyn.",
+        "I have a friend which lives in Brooklyn."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Who* já é o sujeito: não repita *she*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"A mulher que morava ao lado me ensinou a cozinhar.\"",
+      "text": "The woman [[1]] lived next door taught me to cook.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "who",
+            "that"
+          ]
+        }
+      ],
+      "explanation": "Para pessoas: *who* ou *that*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "The man ___ owned the record store was very kind.",
+      "options": [
+        "that",
+        "which",
+        "he"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*That* também serve para pessoas.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete a definição.",
+      "question": "A journalist is someone ___ writes news stories.",
+      "options": [
+        "who",
+        "what",
+        "where"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Someone who* + verbo.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *stranger*?",
+      "question": "Never open the door to a stranger.",
+      "options": [
+        "desconhecido",
+        "estrangeiro",
+        "vizinho"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Falso amigo: *stranger* = desconhecido. Estrangeiro é *foreigner*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "Rafa gets ___ with everybody at work.",
+      "options": [
+        "along",
+        "up",
+        "out"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Get along with* = dar-se bem com.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Quem é o *landlord*?",
+      "question": "I don't get along with my landlord.",
+      "options": [
+        "o dono do imóvel alugado",
+        "o vizinho de cima",
+        "o colega de apartamento"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Landlord* = senhorio, dono do imóvel alugado.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Eu confio nas pessoas que trabalham comigo.\"",
+      "sentenceId": "t4l1-s11",
+      "distractors": [
+        "which"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t4l1-s14",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Bia and Emma get along really well.",
+        "Bia and Emma don't get along very well.",
+        "Bia and Emma go along really well."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t4l1-s8",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "O meu colega de apartamento é um estudante que toca violão à noite.",
+        "O meu vizinho é um estudante que toca violão à noite.",
+        "O meu colega de trabalho toca violão à noite."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t4l1-s10",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "The owner of the restaurant is Sam's father."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t4l1-s1",
+        "t4l1-s2",
+        "t4l1-s3",
+        "t4l1-s4",
+        "t4l1-s5",
+        "t4l1-s6",
+        "t4l1-s7",
+        "t4l1-s8",
+        "t4l1-s9",
+        "t4l1-s10",
+        "t4l1-s11",
+        "t4l1-s12",
+        "t4l1-s13",
+        "t4l1-s14",
+        "t4l1-s15",
+        "t4l1-s16",
+        "t4l1-d1-1",
+        "t4l1-d1-2",
+        "t4l1-d1-3",
+        "t4l1-d1-4",
+        "t4l1-d1-5",
+        "t4l1-d1-6",
+        "t4l1-d1-7",
+        "t4l1-d1-8",
+        "t4l1-d1-9",
+        "t4l1-d1-10",
+        "t4l1-d2-1",
+        "t4l1-d2-2",
+        "t4l1-d2-3",
+        "t4l1-d2-4",
+        "t4l1-d2-5",
+        "t4l1-d2-6",
+        "t4l1-d2-7",
+        "t4l1-d2-8",
+        "t4l1-d2-9",
+        "t4l1-d2-10"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

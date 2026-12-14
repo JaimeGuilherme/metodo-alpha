@@ -1,0 +1,773 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t6-l4",
+  "topicId": "intermediario-t6",
+  "title": "Você se importaria…?",
+  "summary": "Pedidos e permissões educados com Would you mind + -ing? e Do you mind if I…?, preferências com I'd rather, instead of, e o phrasal verb go ahead.",
+  "objectives": [
+    "Pedir favores com Would you mind + -ing?",
+    "Pedir permissão com Do you mind if I…?",
+    "Responder corretamente (Not at all / Go ahead)",
+    "Falar de preferências com I'd rather e instead of"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-go-ahead",
+      "term": "go ahead",
+      "meaning": "pode (fazer), vá em frente",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌɡoʊ əˈhed/",
+      "exampleSentenceIds": [
+        "t6l4-s4"
+      ],
+      "note": "Resposta para quem pede permissão: *Do you mind if I…? — Go ahead.* Também: *The project will go ahead* (vai seguir adiante).",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-mind",
+      "term": "mind",
+      "meaning": "importar-se, incomodar-se",
+      "pos": "verbo",
+      "transliteration": "/maɪnd/",
+      "exampleSentenceIds": [
+        "t6l4-s14"
+      ],
+      "note": "*Would you mind + -ing?* e *Do you mind if I…?* Respondendo \"pode\": *Not at all* / *No, go ahead*."
+    },
+    {
+      "id": "v3-rather",
+      "term": "rather",
+      "meaning": "preferivelmente (em I'd rather)",
+      "pos": "advérbio",
+      "transliteration": "/ˈræðɚ/",
+      "exampleSentenceIds": [
+        "t6l4-s5"
+      ],
+      "note": "*I'd rather* + verbo sem *to* = prefiro."
+    },
+    {
+      "id": "v3-instead-of",
+      "term": "instead of",
+      "meaning": "em vez de",
+      "pos": "expressão",
+      "transliteration": "/ɪnˈsted əv/",
+      "exampleSentenceIds": [
+        "t6l4-s8"
+      ]
+    },
+    {
+      "id": "v3-bother",
+      "term": "bother",
+      "meaning": "incomodar",
+      "pos": "verbo",
+      "transliteration": "/ˈbɑːðɚ/",
+      "exampleSentenceIds": [
+        "t6l4-s9"
+      ],
+      "note": "*Sorry to bother you* = desculpe incomodar."
+    },
+    {
+      "id": "v3-request",
+      "term": "request",
+      "meaning": "pedido, solicitação",
+      "pos": "substantivo",
+      "transliteration": "/rɪˈkwest/",
+      "exampleSentenceIds": [
+        "t6l4-s10"
+      ]
+    },
+    {
+      "id": "v3-spare",
+      "term": "spare",
+      "meaning": "reserva, extra",
+      "pos": "adjetivo",
+      "transliteration": "/sper/",
+      "exampleSentenceIds": [
+        "t6l4-s11"
+      ],
+      "note": "*A spare key* = chave reserva. *Spare time* = tempo livre."
+    },
+    {
+      "id": "v3-swap",
+      "term": "swap",
+      "meaning": "trocar",
+      "pos": "verbo",
+      "transliteration": "/swɑːp/",
+      "exampleSentenceIds": [
+        "t6l4-s12"
+      ],
+      "note": "Informal: *swap seats*, *swap phone numbers*."
+    },
+    {
+      "id": "v3-volume",
+      "term": "volume",
+      "meaning": "volume (de som)",
+      "pos": "substantivo",
+      "transliteration": "/ˈvɑːljuːm/",
+      "exampleSentenceIds": [
+        "t6l4-s13"
+      ]
+    },
+    {
+      "id": "v3-not-at-all",
+      "term": "not at all",
+      "meaning": "de jeito nenhum; nem um pouco",
+      "pos": "expressão",
+      "transliteration": "/ˌnɑːt ət ˈɔːl/",
+      "exampleSentenceIds": [
+        "t6l4-s4"
+      ],
+      "note": "Resposta educada a *Would you mind…?*: significa \"não me importo\"."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-would-you-mind",
+      "title": "Would you mind…? e Do you mind if…?",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dois jeitos bem educados de pedir algo:\n\n- pedir que **a outra pessoa** faça algo: ***Would you mind* + -ing?** → *Would you mind closing the window?*\n- pedir **permissão** para você fazer algo: ***Do you mind if I* + presente?** → *Do you mind if I open the window?*\n\nAtenção à resposta: *mind* = importar-se. Para dizer **sim, pode**, responda **não**: *Not at all.* / *No, go ahead.* / *Of course I don't mind.*"
+        },
+        {
+          "type": "pattern",
+          "label": "Pedido",
+          "slots": [
+            {
+              "text": "Would you mind",
+              "fixed": true
+            },
+            {
+              "text": "verbo + -ing",
+              "fixed": false
+            },
+            {
+              "text": "?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "label": "Permissão",
+          "slots": [
+            {
+              "text": "Do you mind if",
+              "fixed": true
+            },
+            {
+              "text": "I",
+              "fixed": true
+            },
+            {
+              "text": "presente",
+              "fixed": false
+            },
+            {
+              "text": "?",
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s4"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Would you mind to open the window?* → ✓ *Would you mind opening the window?*\n\n✗ *Would you mind? — Yes, of course!* → isso significa \"sim, me importo\". ✓ *Not at all.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-id-rather",
+      "title": "I'd rather: preferências",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "***I'd rather*** (*I would rather*) = prefiro. Depois dele, verbo **sem *to***:\n\n- *I'd rather stay home tonight.*\n- negativa: *I'd rather **not** talk about it.*\n- pergunta: *Would you rather have chicken or fish?*\n\nCompare: *I prefer **to** stay* × *I'd rather stay*. Para trocar uma coisa por outra: ***instead of***: *rice instead of beans*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s5"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t6l4-s8"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *I'd rather to stay home.* → ✓ *I'd rather stay home.*"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t6l4-s1",
+      "target": "Would you mind watering my plants?",
+      "translation": "Você se importaria de regar as minhas plantas?",
+      "highlight": [
+        "Would you mind watering"
+      ]
+    },
+    {
+      "id": "t6l4-s2",
+      "target": "Would you mind closing the window?",
+      "translation": "Você se importaria de fechar a janela?",
+      "highlight": [
+        "closing"
+      ]
+    },
+    {
+      "id": "t6l4-s3",
+      "target": "Do you mind if I open the window?",
+      "translation": "Você se importa se eu abrir a janela?",
+      "highlight": [
+        "Do you mind if I open"
+      ]
+    },
+    {
+      "id": "t6l4-s4",
+      "target": "Not at all. Go ahead.",
+      "translation": "De jeito nenhum. Pode abrir.",
+      "literal": "Nem um pouco. Vá em frente.",
+      "highlight": [
+        "Go ahead"
+      ]
+    },
+    {
+      "id": "t6l4-s5",
+      "target": "I'd rather stay home tonight.",
+      "translation": "Prefiro ficar em casa hoje à noite.",
+      "highlight": [
+        "I'd rather stay"
+      ]
+    },
+    {
+      "id": "t6l4-s6",
+      "target": "I'd rather not talk about it.",
+      "translation": "Prefiro não falar disso.",
+      "highlight": [
+        "I'd rather not"
+      ]
+    },
+    {
+      "id": "t6l4-s7",
+      "target": "Would you rather have chicken or fish?",
+      "translation": "Você prefere frango ou peixe?",
+      "highlight": [
+        "Would you rather"
+      ]
+    },
+    {
+      "id": "t6l4-s8",
+      "target": "Can we have rice instead of beans?",
+      "translation": "A gente pode pegar arroz em vez de feijão?",
+      "highlight": [
+        "instead of"
+      ]
+    },
+    {
+      "id": "t6l4-s9",
+      "target": "Sorry to bother you, but can I ask you something?",
+      "translation": "Desculpe incomodar, mas posso te perguntar uma coisa?"
+    },
+    {
+      "id": "t6l4-s10",
+      "target": "I have a small request.",
+      "translation": "Tenho um pequeno pedido."
+    },
+    {
+      "id": "t6l4-s11",
+      "target": "There's a spare key in the kitchen drawer.",
+      "translation": "Tem uma chave reserva na gaveta da cozinha."
+    },
+    {
+      "id": "t6l4-s12",
+      "target": "Do you want to swap seats?",
+      "translation": "Quer trocar de lugar?"
+    },
+    {
+      "id": "t6l4-s13",
+      "target": "Could you turn the volume down a little?",
+      "translation": "Você poderia abaixar um pouco o volume?"
+    },
+    {
+      "id": "t6l4-s14",
+      "target": "Of course I don't mind.",
+      "translation": "Claro que não me importo."
+    },
+    {
+      "id": "t6l4-s15",
+      "target": "Can I start? — Sure, go ahead.",
+      "translation": "Posso começar? — Claro, pode começar."
+    },
+    {
+      "id": "t6l4-s16",
+      "target": "If you don't mind, I'd rather sit near the door.",
+      "translation": "Se você não se importar, prefiro sentar perto da porta."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t6l4-d1",
+      "title": "Um favor para a Bia",
+      "context": "Sexta-feira, 28 de abril. O cliente aprovou o design, e a Bia vai a Nova York em maio. Ela liga para o Rafa.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l4-d1-1",
+          "target": "Rafa, sorry to bother you. I have a small request.",
+          "translation": "Rafa, desculpa incomodar. Tenho um pequeno pedido.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-2",
+          "target": "Sure. What is it?",
+          "translation": "Claro. O que é?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l4-d1-3",
+          "target": "The client loved the design, so I'm going to New York! Would you mind watering my plants while I'm away?",
+          "translation": "O cliente adorou o design, então eu vou para Nova York! Você se importaria de regar as minhas plantas enquanto eu estiver fora?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-4",
+          "target": "Congratulations! Not at all. When are you going?",
+          "translation": "Parabéns! De jeito nenhum. Quando você vai?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l4-d1-5",
+          "target": "In the second week of May, for three days. There's a spare key in the kitchen drawer.",
+          "translation": "Na segunda semana de maio, por três dias. Tem uma chave reserva na gaveta da cozinha.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-6",
+          "target": "Do you mind if I use your TV? Mine isn't working.",
+          "translation": "Você se importa se eu usar a sua TV? A minha não está funcionando.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t6l4-d1-7",
+          "target": "Go ahead. But please don't eat my cookies.",
+          "translation": "Pode usar. Mas, por favor, não come os meus biscoitos.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t6l4-d1-8",
+          "target": "I can't promise that.",
+          "translation": "Isso eu não posso prometer.",
+          "speaker": "rafa"
+        }
+      ]
+    },
+    {
+      "id": "t6l4-d2",
+      "title": "Teste de cardápio",
+      "context": "Domingo, 30 de abril. O Sam testa o cardápio do food truck, e o Tom e a Emma são os primeiros a provar.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t6l4-d2-1",
+          "target": "OK, my first customers! Would you rather have chicken or fish?",
+          "translation": "Pronto, os meus primeiros clientes! Vocês preferem frango ou peixe?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l4-d2-2",
+          "target": "I'd rather have fish, please.",
+          "translation": "Prefiro peixe, por favor.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t6l4-d2-3",
+          "target": "Chicken for me. Can I have rice instead of beans?",
+          "translation": "Frango para mim. Posso pegar arroz em vez de feijão?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l4-d2-4",
+          "target": "Sure. Do you mind if I take some photos? They're for our website.",
+          "translation": "Claro. Vocês se importam se eu tirar algumas fotos? São para o nosso site.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l4-d2-5",
+          "target": "Go ahead. But I'd rather not be in them. My hair looks terrible!",
+          "translation": "Pode tirar. Mas prefiro não aparecer. O meu cabelo está horrível!",
+          "speaker": "emma"
+        },
+        {
+          "id": "t6l4-d2-6",
+          "target": "Sam, would you mind turning the music down a little? It's very loud.",
+          "translation": "Sam, você se importaria de abaixar um pouco a música? Está muito alta.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t6l4-d2-7",
+          "target": "Of course I don't mind. Sorry!",
+          "translation": "Claro que não me importo. Desculpa!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t6l4-d2-8",
+          "target": "These tacos are amazing. Everybody will love your truck.",
+          "translation": "Estes tacos estão incríveis. Todo mundo vai adorar o seu caminhão.",
+          "speaker": "tom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o pedido.",
+      "question": "Would you mind ___ the window?",
+      "options": [
+        "closing",
+        "to close",
+        "close"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Would you mind* + -ing.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o pedido de permissão.",
+      "question": "Do you mind if I ___ the window?",
+      "options": [
+        "open",
+        "opening",
+        "will open"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Do you mind if I* + presente.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Alguém pergunta \"Would you mind watering my plants?\" e você topa. O que você responde?",
+      "question": "Would you mind watering my plants?",
+      "options": [
+        "Not at all.",
+        "Yes, I would.",
+        "Yes, I mind."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Para dizer \"pode\", responda que não se importa.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Would you mind opening the door?",
+        "Would you mind to open the door?",
+        "Would you mind open the door?"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Mind* + -ing.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "I'd rather ___ home tonight.",
+      "options": [
+        "stay",
+        "to stay",
+        "staying"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*I'd rather* + verbo sem *to*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Prefiro não falar disso.\"",
+      "text": "I'd rather [[1]] talk about it.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "not"
+          ]
+        }
+      ],
+      "explanation": "Negativa: *I'd rather not*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "There's a ___ key in the kitchen drawer.",
+      "options": [
+        "spare",
+        "swap",
+        "request"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Spare key* = chave reserva.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *Go ahead* nesta conversa?",
+      "question": "Do you mind if I take some photos? — Go ahead.",
+      "options": [
+        "Pode tirar.",
+        "Vá embora.",
+        "Siga reto."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Go ahead* = pode, fique à vontade.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Você prefere frango ou peixe?\"",
+      "sentenceId": "t6l4-s7",
+      "distractors": [
+        "to"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t6l4-s9",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Sorry to bother you, but can I ask you something?",
+        "Sorry to bother you, but can you ask me something?",
+        "Sorry, but can I borrow something?"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t6l4-s16",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Se você não se importar, prefiro sentar perto da porta.",
+        "Se você quiser, pode sentar perto da porta.",
+        "Prefiro que você sente perto da porta."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t6l4-s12",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "Do you want to swap seats?"
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t6l4-s1",
+        "t6l4-s2",
+        "t6l4-s3",
+        "t6l4-s4",
+        "t6l4-s5",
+        "t6l4-s6",
+        "t6l4-s7",
+        "t6l4-s8",
+        "t6l4-s9",
+        "t6l4-s10",
+        "t6l4-s11",
+        "t6l4-s12",
+        "t6l4-s13",
+        "t6l4-s14",
+        "t6l4-s15",
+        "t6l4-s16",
+        "t6l4-d1-1",
+        "t6l4-d1-2",
+        "t6l4-d1-3",
+        "t6l4-d1-4",
+        "t6l4-d1-5",
+        "t6l4-d1-6",
+        "t6l4-d1-7",
+        "t6l4-d1-8",
+        "t6l4-d2-1",
+        "t6l4-d2-2",
+        "t6l4-d2-3",
+        "t6l4-d2-4",
+        "t6l4-d2-5",
+        "t6l4-d2-6",
+        "t6l4-d2-7",
+        "t6l4-d2-8"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

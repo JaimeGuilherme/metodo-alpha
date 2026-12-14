@@ -1,0 +1,819 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t5-l3",
+  "topicId": "intermediario-t5",
+  "title": "Deve ser feito",
+  "summary": "A passiva com modais (must/can/should be + particípio), be allowed to, e a leitura de avisos e placas no formato da Reading Parte 1.",
+  "objectives": [
+    "Entender e escrever regras com a passiva com modais",
+    "Pedir permissão com Am I allowed to…?",
+    "Ler avisos curtos e achar a frase de mesmo sentido",
+    "Usar o vocabulário de regras, taxas e placas"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-notice",
+      "term": "notice",
+      "meaning": "aviso (escrito), placa",
+      "pos": "substantivo",
+      "transliteration": "/ˈnoʊtɪs/",
+      "exampleSentenceIds": [
+        "t5l3-s14"
+      ],
+      "note": "Em placas e murais. *Sign* (A1) é a placa em si; *notice* é o aviso escrito."
+    },
+    {
+      "id": "v3-staff",
+      "term": "staff",
+      "meaning": "funcionários, equipe",
+      "pos": "substantivo",
+      "transliteration": "/stæf/",
+      "exampleSentenceIds": [
+        "t5l3-s7"
+      ],
+      "note": "Coletivo: *a member of staff* = um funcionário. *Staff only* = só funcionários."
+    },
+    {
+      "id": "v3-allowed",
+      "term": "allowed",
+      "meaning": "permitido",
+      "pos": "adjetivo",
+      "transliteration": "/əˈlaʊd/",
+      "exampleSentenceIds": [
+        "t5l3-s6"
+      ],
+      "note": "*be allowed to* + verbo = ter permissão para: *Am I allowed to park here?*"
+    },
+    {
+      "id": "v3-member",
+      "term": "member",
+      "meaning": "membro, sócio",
+      "pos": "substantivo",
+      "transliteration": "/ˈmembɚ/",
+      "exampleSentenceIds": [
+        "t5l3-s1"
+      ],
+      "note": "*A member of staff* = um funcionário. *Members* de uma academia = sócios."
+    },
+    {
+      "id": "v3-lock",
+      "term": "lock",
+      "meaning": "trancar; fechadura",
+      "pos": "verbo",
+      "transliteration": "/lɑːk/",
+      "exampleSentenceIds": [
+        "t5l3-s8"
+      ],
+      "note": "Destrancar: *unlock*."
+    },
+    {
+      "id": "v3-return",
+      "term": "return",
+      "meaning": "devolver; voltar",
+      "pos": "verbo",
+      "transliteration": "/rɪˈtɝːn/",
+      "exampleSentenceIds": [
+        "t5l3-s5"
+      ],
+      "note": "*Return a book* = devolver. ✗ *return back*: o *back* sobra."
+    },
+    {
+      "id": "v3-permission",
+      "term": "permission",
+      "meaning": "permissão, autorização",
+      "pos": "substantivo",
+      "transliteration": "/pɚˈmɪʃən/",
+      "exampleSentenceIds": [
+        "t5l3-s17"
+      ]
+    },
+    {
+      "id": "v3-damage",
+      "term": "damage",
+      "meaning": "dano, estrago",
+      "pos": "substantivo",
+      "transliteration": "/ˈdæmɪdʒ/",
+      "exampleSentenceIds": [
+        "t5l3-s11"
+      ],
+      "note": "Incontável: *any damage*, nunca ✗ *a damage*."
+    },
+    {
+      "id": "v3-in-advance",
+      "term": "in advance",
+      "meaning": "com antecedência",
+      "pos": "expressão",
+      "transliteration": "/ɪn ədˈvæns/",
+      "exampleSentenceIds": [
+        "t5l3-s9"
+      ]
+    },
+    {
+      "id": "v3-extra",
+      "term": "extra",
+      "meaning": "extra, adicional",
+      "pos": "adjetivo",
+      "transliteration": "/ˈekstrə/",
+      "exampleSentenceIds": [
+        "t5l3-s10"
+      ]
+    },
+    {
+      "id": "v3-fee",
+      "term": "fee",
+      "meaning": "taxa, tarifa",
+      "pos": "substantivo",
+      "transliteration": "/fiː/",
+      "exampleSentenceIds": [
+        "t5l3-s10"
+      ],
+      "note": "Valor cobrado por um serviço: *an extra fee*, *a booking fee*."
+    },
+    {
+      "id": "v3-helmet",
+      "term": "helmet",
+      "meaning": "capacete",
+      "pos": "substantivo",
+      "transliteration": "/ˈhelmɪt/",
+      "exampleSentenceIds": [
+        "t5l3-s12"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-passiva-modais",
+      "title": "A passiva com modais",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Avisos, regras e placas usam muito a passiva com modais, porque o importante é a regra, não quem a cumpre:\n\n- *must be* + particípio → obrigação\n- *can be / can't be* + particípio → possibilidade ou proibição\n- *should be* + particípio → recomendação"
+        },
+        {
+          "type": "pattern",
+          "label": "Estrutura",
+          "slots": [
+            {
+              "text": "sujeito",
+              "fixed": false
+            },
+            {
+              "text": "must / can / should",
+              "fixed": true
+            },
+            {
+              "text": "be",
+              "fixed": true
+            },
+            {
+              "text": "particípio",
+              "fixed": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Modal",
+            "Exemplo",
+            "Sentido"
+          ],
+          "rows": [
+            [
+              "must be",
+              "This door must be kept closed.",
+              "obrigação"
+            ],
+            [
+              "can be",
+              "Tickets can be paid online.",
+              "possibilidade"
+            ],
+            [
+              "can't be",
+              "Food can't be eaten inside the library.",
+              "proibição"
+            ],
+            [
+              "should be",
+              "Books should be returned before Friday.",
+              "recomendação"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Dois particípios irregulares novos: *keep → kept*, *pay → paid*, *wear → worn*. E o *be* nunca some depois do modal."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s4"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *Tickets can paid online.* → ✓ *Tickets can be paid online.*\n\n✗ *This door must be keep closed.* → ✓ *This door must be kept closed.*"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-avisos-reading",
+      "title": "Lendo avisos e placas",
+      "estimatedMinutes": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Na Reading Parte 1 do B1 Preliminary, você lê um aviso curto e escolhe a frase que diz a mesma coisa. Os avisos costumam usar:\n\n- **passiva com modais**: *The pool must be booked in advance.*\n- **allowed**: *Pets are not allowed.* = Você não pode trazer animais.\n- **frases sem verbo**: *Staff only.* = Só funcionários podem entrar.\n\nDica: procure a ideia (obrigação, proibição, possibilidade), não as mesmas palavras."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s9"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t5l3-s13"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "md": "*Am I allowed to…?* é um jeito educado de pedir permissão em lugares com regras: *Am I allowed to take photos?*"
+        }
+      ],
+      "practice": [
+        "e5",
+        "e6",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t5l3-s1",
+      "target": "Visitors must be met by a member of staff.",
+      "translation": "Os visitantes precisam ser recebidos por um funcionário.",
+      "highlight": [
+        "must be met"
+      ]
+    },
+    {
+      "id": "t5l3-s2",
+      "target": "This door must be kept closed.",
+      "translation": "Esta porta deve ser mantida fechada.",
+      "highlight": [
+        "must be kept"
+      ]
+    },
+    {
+      "id": "t5l3-s3",
+      "target": "Tickets can be paid online.",
+      "translation": "Os ingressos podem ser pagos pela internet.",
+      "highlight": [
+        "can be paid"
+      ]
+    },
+    {
+      "id": "t5l3-s4",
+      "target": "Food can't be eaten inside the library.",
+      "translation": "Não se pode comer dentro da biblioteca.",
+      "literal": "Comida não pode ser comida dentro da biblioteca.",
+      "highlight": [
+        "can't be eaten"
+      ]
+    },
+    {
+      "id": "t5l3-s5",
+      "target": "Books should be returned before Friday.",
+      "translation": "Os livros devem ser devolvidos até sexta-feira.",
+      "highlight": [
+        "should be returned"
+      ]
+    },
+    {
+      "id": "t5l3-s6",
+      "target": "Pets are not allowed in the building.",
+      "translation": "Não são permitidos animais de estimação no prédio.",
+      "highlight": [
+        "are not allowed"
+      ]
+    },
+    {
+      "id": "t5l3-s7",
+      "target": "Staff only.",
+      "translation": "Somente funcionários."
+    },
+    {
+      "id": "t5l3-s8",
+      "target": "The door must be locked at night.",
+      "translation": "A porta deve ser trancada à noite."
+    },
+    {
+      "id": "t5l3-s17",
+      "target": "You need permission to take photos here.",
+      "translation": "Você precisa de autorização para tirar fotos aqui."
+    },
+    {
+      "id": "t5l3-s9",
+      "target": "The pool must be booked in advance.",
+      "translation": "A piscina precisa ser reservada com antecedência.",
+      "highlight": [
+        "in advance"
+      ]
+    },
+    {
+      "id": "t5l3-s10",
+      "target": "There's an extra fee for towels.",
+      "translation": "Há uma taxa extra para as toalhas."
+    },
+    {
+      "id": "t5l3-s11",
+      "target": "Any damage must be paid for.",
+      "translation": "Qualquer dano precisa ser pago."
+    },
+    {
+      "id": "t5l3-s12",
+      "target": "Helmets must be worn at all times.",
+      "translation": "O capacete deve ser usado o tempo todo."
+    },
+    {
+      "id": "t5l3-s13",
+      "target": "Am I allowed to park here?",
+      "translation": "Eu posso estacionar aqui?",
+      "literal": "Eu tenho permissão para estacionar aqui?",
+      "highlight": [
+        "allowed to"
+      ]
+    },
+    {
+      "id": "t5l3-s14",
+      "target": "The notice says the pool is closed on Mondays.",
+      "translation": "O aviso diz que a piscina fecha às segundas."
+    },
+    {
+      "id": "t5l3-s15",
+      "target": "Your card should be kept with you.",
+      "translation": "O seu crachá deve ficar sempre com você."
+    },
+    {
+      "id": "t5l3-s16",
+      "target": "The tickets can't be returned.",
+      "translation": "Os ingressos não podem ser devolvidos."
+    }
+  ],
+  "situations": [
+    {
+      "id": "t5l3-d1",
+      "title": "O primeiro dia no escritório novo",
+      "context": "Segunda-feira, 3 de abril. Primeiro dia do Rafa no emprego novo. A Ms. Reed mostra o prédio, e ele liga para a Bia na hora do almoço.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        },
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l3-d1-1",
+          "target": "So? How's your first day?",
+          "translation": "E aí? Como está o primeiro dia?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d1-2",
+          "target": "Good, but there are so many rules! There's a notice on every door.",
+          "translation": "Bom, mas tem tanta regra! Tem um aviso em cada porta.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l3-d1-3",
+          "target": "Like what?",
+          "translation": "Tipo o quê?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d1-4",
+          "target": "\"Visitors must be met by a member of staff.\" \"This door must be kept closed.\"",
+          "translation": "\"Os visitantes precisam ser recebidos por um funcionário.\" \"Esta porta deve ser mantida fechada.\"",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l3-d1-5",
+          "target": "That happens in every big office.",
+          "translation": "Isso acontece em todo escritório grande.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d1-6",
+          "target": "And my card should be kept with me all the time.",
+          "translation": "E o meu crachá tem que ficar comigo o tempo todo.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l3-d1-7",
+          "target": "Are you allowed to eat at your desk?",
+          "translation": "Você pode comer na sua mesa?",
+          "speaker": "bia"
+        },
+        {
+          "id": "t5l3-d1-8",
+          "target": "No. Food can't be eaten in the office. There's a kitchen on the ninth floor.",
+          "translation": "Não. Não se pode comer no escritório. Tem uma cozinha no nono andar.",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t5l3-d1-9",
+          "target": "Well, it sounds like a good place to work. Enjoy it!",
+          "translation": "Bom, parece um bom lugar para trabalhar. Aproveita!",
+          "speaker": "bia"
+        }
+      ]
+    },
+    {
+      "id": "t5l3-d2",
+      "title": "As regras da academia",
+      "context": "Terça-feira, 4 de abril. O Tom quer voltar a nadar e vai com o Sam conhecer uma academia nova.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "voice": "male"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t5l3-d2-1",
+          "target": "Look at this notice. \"The pool must be booked in advance.\"",
+          "translation": "Olha este aviso. \"A piscina precisa ser reservada com antecedência.\"",
+          "speaker": "tom"
+        },
+        {
+          "id": "t5l3-d2-2",
+          "target": "Can they be booked online?",
+          "translation": "Dá para reservar pela internet?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l3-d2-3",
+          "target": "Yes, and they can be paid online too.",
+          "translation": "Dá, e dá para pagar pela internet também.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t5l3-d2-4",
+          "target": "What about the pool? Is it open every day?",
+          "translation": "E a piscina? Abre todo dia?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l3-d2-5",
+          "target": "The notice says the pool is closed on Mondays.",
+          "translation": "O aviso diz que a piscina fecha às segundas.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t5l3-d2-6",
+          "target": "And towels? Should I bring one?",
+          "translation": "E as toalhas? Eu devo trazer uma?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l3-d2-7",
+          "target": "There's an extra fee for towels. Bring your own.",
+          "translation": "Tem uma taxa extra para as toalhas. Traga a sua.",
+          "speaker": "tom"
+        },
+        {
+          "id": "t5l3-d2-8",
+          "target": "Am I allowed to park here?",
+          "translation": "Eu posso estacionar aqui?",
+          "speaker": "sam"
+        },
+        {
+          "id": "t5l3-d2-9",
+          "target": "No, it's staff only. Use the parking lot near the back door.",
+          "translation": "Não, é só para funcionários. Use o estacionamento perto da porta dos fundos.",
+          "speaker": "tom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o aviso.",
+      "question": "Tickets can ___ online.",
+      "options": [
+        "be paid",
+        "paid",
+        "be pay"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Modal + *be* + particípio.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete o aviso.",
+      "question": "This door must be ___ closed.",
+      "options": [
+        "kept",
+        "keep",
+        "keeping"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Particípio de *keep*: *kept*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Complete: \"Os livros devem ser devolvidos até sexta-feira.\"",
+      "text": "Books should [[1]] returned before Friday.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "be"
+          ]
+        }
+      ],
+      "explanation": "Depois do modal vem *be*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "Food can't be eaten inside the library.",
+        "Food can't eaten inside the library.",
+        "Food can't be eat inside the library."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*can't be* + particípio (*eaten*).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "O aviso diz: \"Pets are not allowed in the building.\" O que ele quer dizer?",
+      "question": "Pets are not allowed in the building.",
+      "options": [
+        "You can't bring animals into the building.",
+        "Animals must stay near the entrance.",
+        "You must ask before you bring a pet."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Not allowed* = proibido.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "reading",
+      "prompt": "O aviso diz: \"The pool must be booked in advance.\" O que ele quer dizer?",
+      "question": "The pool must be booked in advance.",
+      "options": [
+        "You need to book the pool before the day.",
+        "You can book the pool when you arrive.",
+        "The pool is free for new members."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*In advance* = antes, com antecedência.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "There's an extra ___ for towels.",
+      "options": [
+        "fee",
+        "staff",
+        "notice"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Fee* = taxa.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *Staff only*?",
+      "question": "Staff only.",
+      "options": [
+        "Somente funcionários.",
+        "Funcionários na entrada.",
+        "Equipe pequena."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Staff* = funcionários.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Os ingressos podem ser pagos pela internet.\"",
+      "sentenceId": "t5l3-s3",
+      "distractors": [
+        "must"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t5l3-s12",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Helmets must be worn at all times.",
+        "Helmets can be worn at all times.",
+        "Helmets must wear at all times."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t5l3-s16",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Os ingressos não podem ser devolvidos.",
+        "Os ingressos devem ser devolvidos.",
+        "Os ingressos não podem ser pagos."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t5l3-s8",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "The door must be locked at night."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t5l3-s1",
+        "t5l3-s2",
+        "t5l3-s3",
+        "t5l3-s4",
+        "t5l3-s5",
+        "t5l3-s6",
+        "t5l3-s8",
+        "t5l3-s17",
+        "t5l3-s9",
+        "t5l3-s10",
+        "t5l3-s11",
+        "t5l3-s12",
+        "t5l3-s13",
+        "t5l3-s14",
+        "t5l3-s15",
+        "t5l3-s16",
+        "t5l3-d1-1",
+        "t5l3-d1-2",
+        "t5l3-d1-4",
+        "t5l3-d1-5",
+        "t5l3-d1-6",
+        "t5l3-d1-7",
+        "t5l3-d1-8",
+        "t5l3-d1-9",
+        "t5l3-d2-1",
+        "t5l3-d2-2",
+        "t5l3-d2-3",
+        "t5l3-d2-4",
+        "t5l3-d2-6",
+        "t5l3-d2-7",
+        "t5l3-d2-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}

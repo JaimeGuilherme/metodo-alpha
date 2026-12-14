@@ -1,0 +1,768 @@
+{
+  "$schema": "../../../../_schema/lesson.schema.json",
+  "schemaVersion": 3,
+  "id": "intermediario-t7-l1",
+  "topicId": "intermediario-t7",
+  "title": "Say ou tell?",
+  "summary": "O discurso indireto com say e tell, o recuo básico dos tempos (is → was, will → would, can → could), o vocabulário de notícias e fofocas leves, e o phrasal verb hang up.",
+  "objectives": [
+    "Escolher entre say e tell",
+    "Contar o que alguém disse com o recuo dos tempos",
+    "Ajustar os pronomes no discurso indireto",
+    "Usar hang up e o vocabulário de notícias"
+  ],
+  "estimatedMinutes": 24,
+  "xp": 40,
+  "vocabulary": [
+    {
+      "id": "v3-hang-up",
+      "term": "hang up",
+      "meaning": "desligar (o telefone)",
+      "pos": "phrasal verb",
+      "transliteration": "/ˌhæŋ ˈʌp/",
+      "exampleSentenceIds": [
+        "t7l1-s9"
+      ],
+      "note": "Passado: *hung up*. *She hung up on me* = ela desligou na minha cara.",
+      "tags": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "v3-retire",
+      "term": "retire",
+      "meaning": "aposentar-se",
+      "pos": "verbo",
+      "transliteration": "/rɪˈtaɪɚ/",
+      "exampleSentenceIds": [
+        "t7l1-s1"
+      ]
+    },
+    {
+      "id": "v3-rumor",
+      "term": "rumor",
+      "meaning": "boato",
+      "pos": "substantivo",
+      "transliteration": "/ˈruːmɚ/",
+      "exampleSentenceIds": [
+        "t7l1-s11"
+      ],
+      "note": "No inglês britânico: *rumour*."
+    },
+    {
+      "id": "v3-gossip",
+      "term": "gossip",
+      "meaning": "fofoca; fofocar",
+      "pos": "substantivo",
+      "transliteration": "/ˈɡɑːsɪp/",
+      "exampleSentenceIds": [
+        "t7l1-s12"
+      ],
+      "note": "Incontável: *some gossip*, não ✗ *a gossip* nesse sentido."
+    },
+    {
+      "id": "v3-announce",
+      "term": "announce",
+      "meaning": "anunciar",
+      "pos": "verbo",
+      "transliteration": "/əˈnaʊns/",
+      "exampleSentenceIds": [
+        "t7l1-s13"
+      ]
+    },
+    {
+      "id": "v3-mention",
+      "term": "mention",
+      "meaning": "mencionar, falar de",
+      "pos": "verbo",
+      "transliteration": "/ˈmenʃən/",
+      "exampleSentenceIds": [
+        "t7l1-s14"
+      ]
+    },
+    {
+      "id": "v3-whisper",
+      "term": "whisper",
+      "meaning": "cochichar, sussurrar",
+      "pos": "verbo",
+      "transliteration": "/ˈwɪspɚ/",
+      "exampleSentenceIds": [
+        "t7l1-s15"
+      ]
+    },
+    {
+      "id": "v3-engaged",
+      "term": "engaged",
+      "meaning": "noivo(a)",
+      "pos": "adjetivo",
+      "transliteration": "/ɪnˈɡeɪdʒd/",
+      "exampleSentenceIds": [
+        "t7l1-s8"
+      ],
+      "note": "*Get engaged* = ficar noivo."
+    },
+    {
+      "id": "v3-launch",
+      "term": "launch",
+      "meaning": "lançar (um produto)",
+      "pos": "verbo",
+      "transliteration": "/lɔːntʃ/",
+      "exampleSentenceIds": [
+        "t7l1-s4"
+      ]
+    },
+    {
+      "id": "v3-pregnant",
+      "term": "pregnant",
+      "meaning": "grávida",
+      "pos": "adjetivo",
+      "transliteration": "/ˈpreɡnənt/",
+      "exampleSentenceIds": [
+        "t7l1-s16"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-say-tell",
+      "title": "Say ou tell?",
+      "estimatedMinutes": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Os dois verbos significam \"dizer\", mas funcionam diferente:\n\n- **say** + o que foi dito: *She **said** (that) she was tired.*\n- **tell** + **a pessoa** + o que foi dito: *She **told me** (that) she was tired.*\n\nO *that* é opcional. Passados irregulares: *say → said*, *tell → told*, e o do phrasal verb da lição: *hang up → hung up*."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Say",
+            "Tell"
+          ],
+          "rows": [
+            [
+              "Linda said she was going to retire.",
+              "Linda told me she was going to retire."
+            ],
+            [
+              "Mr. Clark said the app was beautiful.",
+              "Mr. Clark told Bia the app was beautiful."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s1"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s2"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s5"
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "md": "✗ *He said me that he was tired.* → ✓ *He told me that he was tired.* / ✓ *He said that he was tired.*\n\n✗ *She told that she was happy.* → ✓ *She said that she was happy.* (*tell* precisa da pessoa)"
+        }
+      ],
+      "practice": [
+        "e1",
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "g-recuo-basico",
+      "title": "Discurso indireto: o recuo dos tempos",
+      "estimatedMinutes": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Quando você conta o que alguém **disse**, o verbo normalmente \"volta\" um tempo no passado:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "A pessoa disse",
+            "Você conta"
+          ],
+          "rows": [
+            [
+              "\"I'm tired.\" (am / is)",
+              "She said she was tired."
+            ],
+            [
+              "\"I'm going to retire.\"",
+              "She said she was going to retire."
+            ],
+            [
+              "\"We will launch it in September.\"",
+              "He said they would launch it in September."
+            ],
+            [
+              "\"You can stay until Saturday.\"",
+              "He told me I could stay until Saturday."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Os pronomes também mudam: o *I* de quem falou vira *she/he*, e o *you* pode virar *me*."
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s6"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s7"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s3"
+        },
+        {
+          "type": "example",
+          "sentenceId": "t7l1-s4"
+        }
+      ],
+      "practice": [
+        "e3",
+        "e5",
+        "e9"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "t7l1-s1",
+      "target": "Linda said she was going to retire in June.",
+      "translation": "A Linda disse que ia se aposentar em junho.",
+      "highlight": [
+        "said",
+        "was going to"
+      ]
+    },
+    {
+      "id": "t7l1-s2",
+      "target": "She told me she was very happy.",
+      "translation": "Ela me disse que estava muito feliz.",
+      "highlight": [
+        "told me",
+        "was"
+      ]
+    },
+    {
+      "id": "t7l1-s3",
+      "target": "Mr. Clark said the app was beautiful.",
+      "translation": "O Mr. Clark disse que o app estava lindo.",
+      "highlight": [
+        "said",
+        "was"
+      ]
+    },
+    {
+      "id": "t7l1-s4",
+      "target": "He said they would launch it in September.",
+      "translation": "Ele disse que iam lançar o app em setembro.",
+      "highlight": [
+        "would"
+      ]
+    },
+    {
+      "id": "t7l1-s5",
+      "target": "Bia told Rafa she could come back on Thursday.",
+      "translation": "A Bia disse ao Rafa que podia voltar na quinta.",
+      "highlight": [
+        "told Rafa",
+        "could"
+      ]
+    },
+    {
+      "id": "t7l1-s6",
+      "target": "\"I'm tired,\" she said.",
+      "translation": "\"Estou cansada\", ela disse."
+    },
+    {
+      "id": "t7l1-s7",
+      "target": "She said she was tired.",
+      "translation": "Ela disse que estava cansada."
+    },
+    {
+      "id": "t7l1-s8",
+      "target": "Tom said that his sister was engaged.",
+      "translation": "O Tom disse que a irmã dele estava noiva."
+    },
+    {
+      "id": "t7l1-s9",
+      "target": "Don't hang up! I have more news.",
+      "translation": "Não desliga! Tenho mais novidades.",
+      "highlight": [
+        "hang up"
+      ]
+    },
+    {
+      "id": "t7l1-s10",
+      "target": "She hung up before I could say goodbye.",
+      "translation": "Ela desligou antes que eu pudesse me despedir."
+    },
+    {
+      "id": "t7l1-s11",
+      "target": "Is it true, or is it just a rumor?",
+      "translation": "É verdade ou é só boato?"
+    },
+    {
+      "id": "t7l1-s12",
+      "target": "I don't like gossip.",
+      "translation": "Eu não gosto de fofoca."
+    },
+    {
+      "id": "t7l1-s13",
+      "target": "The company announced a new app.",
+      "translation": "A empresa anunciou um app novo."
+    },
+    {
+      "id": "t7l1-s14",
+      "target": "She didn't mention her plans.",
+      "translation": "Ela não mencionou os planos dela."
+    },
+    {
+      "id": "t7l1-s15",
+      "target": "Why are you whispering?",
+      "translation": "Por que você está cochichando?"
+    },
+    {
+      "id": "t7l1-s16",
+      "target": "My cousin is pregnant!",
+      "translation": "A minha prima está grávida!"
+    }
+  ],
+  "situations": [
+    {
+      "id": "t7l1-d1",
+      "title": "A grande notícia da Linda",
+      "context": "Segunda-feira, 15 de maio. O Sam encontra a Emma no clube de corrida, cheio de novidades.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "sam",
+          "name": "Sam",
+          "voice": "male"
+        },
+        {
+          "id": "emma",
+          "name": "Emma",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l1-d1-1",
+          "target": "Emma, did you hear the news? Linda said she was going to retire in June!",
+          "translation": "Emma, você ouviu a notícia? A Linda disse que ia se aposentar em junho!",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l1-d1-2",
+          "target": "Really? Is it true, or is it just a rumor?",
+          "translation": "Sério? É verdade ou é só boato?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l1-d1-3",
+          "target": "It's true. She told me on Saturday.",
+          "translation": "É verdade. Ela me contou no sábado.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l1-d1-4",
+          "target": "What did she say?",
+          "translation": "O que ela disse?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l1-d1-5",
+          "target": "She said she was very happy, but she would miss her students.",
+          "translation": "Ela disse que estava muito feliz, mas que ia sentir falta dos alunos.",
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l1-d1-6",
+          "target": "That's so nice. Did she mention a party?",
+          "translation": "Que legal. Ela falou de alguma festa?",
+          "speaker": "emma"
+        },
+        {
+          "id": "t7l1-d1-7",
+          "target": "Yes! She said the school was planning a party for her on June 9.",
+          "translation": "Falou! Ela disse que a escola estava organizando uma festa para ela no dia 9 de junho.",
+          "audio": {
+            "ttsText": "Yes! She said the school was planning a party for her on June ninth."
+          },
+          "speaker": "sam"
+        },
+        {
+          "id": "t7l1-d1-8",
+          "target": "Then we have to go. But don't tell everybody. No gossip!",
+          "translation": "Então a gente tem que ir. Mas não conta para todo mundo. Nada de fofoca!",
+          "speaker": "emma"
+        }
+      ]
+    },
+    {
+      "id": "t7l1-d2",
+      "title": "Notícias de Nova York",
+      "context": "Quinta-feira, 11 de maio. A Bia está em Nova York com o cliente do app e liga para o Rafa.",
+      "estimatedMinutes": 3,
+      "speakers": [
+        {
+          "id": "rafa",
+          "name": "Rafa",
+          "voice": "male"
+        },
+        {
+          "id": "bia",
+          "name": "Bia",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "t7l1-d2-1",
+          "target": "Bia! How was the meeting with Mr. Clark?",
+          "translation": "Bia! Como foi a reunião com o Mr. Clark?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l1-d2-2",
+          "target": "Amazing! He said the app was beautiful.",
+          "translation": "Incrível! Ele disse que o app estava lindo.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l1-d2-3",
+          "target": "That's great! Did he say anything more?",
+          "translation": "Que ótimo! Ele disse mais alguma coisa?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l1-d2-4",
+          "target": "He said they would launch it in September. They're going to announce it next week.",
+          "translation": "Ele disse que iam lançar em setembro. Vão anunciar semana que vem.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l1-d2-5",
+          "target": "Congratulations! Are you still coming back on Friday?",
+          "translation": "Parabéns! Você ainda volta na sexta?",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l1-d2-6",
+          "target": "No. Mr. Clark told me I could stay until Saturday.",
+          "translation": "Não. O Mr. Clark me disse que eu podia ficar até sábado.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l1-d2-7",
+          "target": "Lucky you! Oh, my phone is dying…",
+          "translation": "Que sorte! Ai, o meu celular está acabando a bateria…",
+          "speaker": "rafa"
+        },
+        {
+          "id": "t7l1-d2-8",
+          "target": "Don't hang up! I have more news.",
+          "translation": "Não desliga! Tenho mais novidades.",
+          "speaker": "bia"
+        },
+        {
+          "id": "t7l1-d2-9",
+          "target": "Sorry, Bia. Call me tonight!",
+          "translation": "Desculpa, Bia. Me liga à noite!",
+          "speaker": "rafa"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "She ___ me she was very happy.",
+      "options": [
+        "told",
+        "said",
+        "say"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Com a pessoa (*me*): *told*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Complete a frase.",
+      "question": "Linda ___ she was going to retire in June.",
+      "options": [
+        "said",
+        "told",
+        "tell"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "Sem a pessoa: *said*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Ele disse: \"We will launch it in September.\" Como você conta?",
+      "question": "He said they ___ it in September.",
+      "options": [
+        "would launch",
+        "will launch",
+        "launch"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Will* vira *would*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "prompt": "Qual frase está correta?",
+      "question": "Escolha a opção certa.",
+      "options": [
+        "He told me that he was tired.",
+        "He said me that he was tired.",
+        "He told that he was tired."
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Tell* + pessoa; *say* sem pessoa.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "prompt": "Ela disse: \"I'm tired.\" Complete.",
+      "text": "She said she [[1]] tired.",
+      "blanks": [
+        {
+          "id": "1",
+          "accept": [
+            "was"
+          ]
+        }
+      ],
+      "explanation": "*Am* vira *was*.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *hang up*?",
+      "question": "Don't hang up! I have more news.",
+      "options": [
+        "desligar o telefone",
+        "pendurar a roupa",
+        "esperar na linha"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Hang up* = desligar.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete com a palavra certa.",
+      "question": "Is it true, or is it just a ___?",
+      "options": [
+        "rumor",
+        "launch",
+        "whisper"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Rumor* = boato.",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "O que significa *engaged* nesta frase?",
+      "question": "Tom said that his sister was engaged.",
+      "options": [
+        "noiva",
+        "casada",
+        "grávida"
+      ],
+      "correct": [
+        0
+      ],
+      "shuffle": true,
+      "explanation": "*Engaged* = noivo(a).",
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "ordering",
+      "skill": "grammar",
+      "prompt": "Monte a frase: \"Ela me disse que estava muito feliz.\"",
+      "sentenceId": "t7l1-s2",
+      "distractors": [
+        "said"
+      ],
+      "use": [
+        "practice",
+        "quiz"
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Qual frase você ouviu?",
+      "sentenceId": "t7l1-s10",
+      "mode": "choose_text",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "She hung up before I could say goodbye.",
+        "She hung up after I said goodbye.",
+        "She called before I could say goodbye."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e11",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "O que significa a frase que você ouviu?",
+      "sentenceId": "t7l1-s14",
+      "mode": "choose_translation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "options": [
+        "Ela não mencionou os planos dela.",
+        "Ela não mudou os planos dela.",
+        "Ela mencionou os planos dela."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "e12",
+      "type": "listening",
+      "skill": "listening",
+      "prompt": "Escreva a frase que você ouviu.",
+      "sentenceId": "t7l1-s12",
+      "mode": "dictation",
+      "use": [
+        "practice"
+      ],
+      "accept": [
+        "I don't like gossip.",
+        "I do not like gossip."
+      ]
+    }
+  ],
+  "flashcards": {
+    "auto": {
+      "sentences": [
+        "t7l1-s1",
+        "t7l1-s2",
+        "t7l1-s3",
+        "t7l1-s4",
+        "t7l1-s5",
+        "t7l1-s6",
+        "t7l1-s7",
+        "t7l1-s8",
+        "t7l1-s9",
+        "t7l1-s10",
+        "t7l1-s11",
+        "t7l1-s12",
+        "t7l1-s13",
+        "t7l1-s14",
+        "t7l1-s15",
+        "t7l1-s16",
+        "t7l1-d1-1",
+        "t7l1-d1-2",
+        "t7l1-d1-3",
+        "t7l1-d1-4",
+        "t7l1-d1-5",
+        "t7l1-d1-6",
+        "t7l1-d1-7",
+        "t7l1-d1-8",
+        "t7l1-d2-1",
+        "t7l1-d2-2",
+        "t7l1-d2-3",
+        "t7l1-d2-4",
+        "t7l1-d2-5",
+        "t7l1-d2-6",
+        "t7l1-d2-7",
+        "t7l1-d2-9"
+      ],
+      "situations": false,
+      "vocabulary": true,
+      "characters": false
+    }
+  }
+}
