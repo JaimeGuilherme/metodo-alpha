@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n2-t01-l04",
+  "subjectId": "portugues",
+  "levelId": "n2",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Ler dados, legendas e enquadramentos",
+  "subtitle": "Cruze medidas e recursos visuais antes de aceitar a interpretação sugerida",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Relacionar legenda, unidade, escala e contexto à leitura de dados.",
+    "Distinguir evidência visual de escolhas de enquadramento.",
+    "Reformular em papel uma legenda que preserve base e alcance do registro."
+  ],
+  "prerequisites": [
+    "por-n2-t01-l03"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Um gráfico com eixo recortado pode destacar uma diferença pequena. Uma fotografia fechada pode omitir equipamentos ao redor. O recorte é parte do que o leitor precisa interpretar.",
+    "concepts": [
+      {
+        "title": "Escala e apresentação",
+        "explanation": "Verifique de onde começa o eixo e leia os valores antes de estimar a diferença visual. Uma barra que parece duas vezes maior pode mostrar uma variação bem menor se a base do eixo estiver recortada.",
+        "keyTerms": [
+          {
+            "term": "Eixo recortado",
+            "definition": "Eixo que começa acima de zero ou omite parte da escala, alterando a aparência das distâncias visuais."
+          }
+        ]
+      },
+      {
+        "title": "Legenda, universo e cobertura",
+        "explanation": "Uma legenda define a leitura de uma cor, categoria ou unidade. Em mapas e fotografias, confira o território mostrado e o que ficou fora do enquadramento.",
+        "keyTerms": [
+          {
+            "term": "Enquadramento",
+            "definition": "Escolha dos limites e do que ganha destaque na representação."
+          }
+        ]
+      },
+      {
+        "title": "Prática em papel",
+        "explanation": "Leia o painel descrito na análise e escreva duas frases: uma com o resultado medido e outra com o que a imagem não permite concluir. Faça uma legenda curta que nomeie unidade, recorte e limite. Checklist: preservei os valores? Nomeei a base? Evitei tomar a aparência visual por medida?",
+        "keyTerms": [
+          {
+            "term": "Legenda informativa",
+            "definition": "Texto que identifica o que uma representação mostra e ajuda a delimitar seu alcance."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "Separe o que o elemento visual torna saliente do que as medidas permitem afirmar. Use título, legenda, unidade e escala para conferir a comparação."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Do visual ao dado",
+    "items": [
+      "Gráfico",
+      "Fotografia"
+    ],
+    "rows": [
+      {
+        "criterion": "O que conferir",
+        "values": [
+          "Escala, unidade e categorias.",
+          "Enquadramento, momento e área visível."
+        ]
+      },
+      {
+        "criterion": "Limite",
+        "values": [
+          "O tamanho aparente depende da escala.",
+          "O que está fora do quadro não pode ser descrito só pela imagem."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n2-t01-l04-s01",
+      "title": "Um painel de atendimento em palavras e números",
+      "sourceText": "Descrição do gráfico: duas barras mostram 92% de formulários concluídos em maio e 94% em junho, entre os envios iniciados no portal. O eixo começa em 90%, e a barra de junho aparenta ter o dobro da altura da de maio. Descrição da fotografia ao lado: o enquadramento mostra três mesas da recepção num intervalo. A legenda do painel diz «Resultados do portal e cena da recepção da unidade central».",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "O gráfico mede proporções entre envios iniciados.",
+        "O eixo recortado torna a diferença visualmente maior.",
+        "A fotografia registra só três mesas em certo momento."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Um painel autoral reúne um indicador digital e uma cena presencial.",
+        "centralThesis": "Há aumento de dois pontos percentuais no indicador. A fotografia ilustra um espaço e não mede frequência de atendimento.",
+        "conceptLink": "Para interpretar o resultado, use valores e denominador, não a altura aparente das barras ou o número de pessoas na fotografia."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n2-t01-l04-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "Um gráfico mostra 92% em maio e 94% em junho. O eixo começa em 90%, e as barras têm alturas visuais muito diferentes.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que diferença os valores indicam?",
+      "options": {
+        "A": "Quatro pontos percentuais porque a barra maior termina quatro unidades acima de 90.",
+        "B": "Uma duplicação da taxa de conclusão de um mês para o outro.",
+        "C": "Uma queda de dois pontos percentuais entre maio e junho.",
+        "D": "Dois pontos percentuais.",
+        "E": "Noventa inscrições adicionais concluídas em junho."
+      },
+      "answer": "D",
+      "resolutionSummary": "Subtrair 92 de 94 dá uma diferença de dois pontos percentuais, quaisquer que sejam as alturas no desenho.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Quatro é a distância da barra maior até a base recortada, não a diferença entre os valores."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Dobrar a altura visual num eixo recortado não equivale a dobrar a proporção medida."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O percentual de junho é maior que o de maio, então houve aumento."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "Subtrair 92 de 94 dá uma diferença de dois pontos percentuais, quaisquer que sejam as alturas no desenho."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A diferença percentual não determina um total de inscrições sem conhecer as bases."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l04-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "Uma legenda de mapa diz «círculos azuis representam postos abertos aos sábados; a área exibida corresponde a três bairros».",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual leitura respeita a legenda e o recorte?",
+      "options": {
+        "A": "Os círculos azuis indicam postos fechados aos sábados.",
+        "B": "É possível localizar os postos de sábado entre os bairros mostrados.",
+        "C": "Não existem postos abertos aos sábados fora do mapa.",
+        "D": "O tamanho de cada círculo informa quantas pessoas visitaram o posto.",
+        "E": "O mapa permite calcular a duração de todas as viagens de acesso."
+      },
+      "answer": "B",
+      "resolutionSummary": "A cor representa abertura aos sábados, e a área exibida limita onde o leitor pode localizar postos.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A categoria é definida exatamente pela abertura no sábado."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "A cor representa abertura aos sábados, e a área exibida limita onde o leitor pode localizar postos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A legenda não descreve as regiões que ficaram fora da área exibida."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A legenda define a cor, mas não atribui ao tamanho qualquer medida de público."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O elemento descrito localiza postos, sem informar tempos de viagem."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l04-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "Uma foto mostra a porta principal de um teatro e uma escadaria. Uma nota afirma que há uma entrada lateral acessível em outro lado do prédio.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que interpretação usa os dois elementos sem extrapolar?",
+      "options": {
+        "A": "A foto mostra degraus na entrada principal; a existência da alternativa lateral é uma informação da nota.",
+        "B": "A foto mostra a entrada lateral descrita pela nota.",
+        "C": "Todos os caminhos do edifício são acessíveis porque existe uma entrada lateral.",
+        "D": "A nota perde validade porque a entrada lateral não aparece no quadro.",
+        "E": "A comparação determina o custo de adaptar a escadaria."
+      },
+      "answer": "A",
+      "resolutionSummary": "O registro visual não abrange a lateral, e é possível atribuir corretamente cada informação à sua fonte.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "O registro visual não abrange a lateral, e é possível atribuir corretamente cada informação à sua fonte."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O enunciado identifica a fotografia como registro da porta principal."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Uma entrada acessível não comprova as condições de circulação em todos os caminhos internos."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O enquadramento não cobre a lateral e por isso não permite confirmar ou negar a nota."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Os elementos tratam de localização e acesso, sem informação de custo."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l04-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "Uma tabela registra 12 retornos em 60 atendimentos no setor A e 15 retornos em 100 atendimentos no setor B. Um cartaz afirma que o setor B teve a maior proporção de retornos.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual leitura corrige o cartaz?",
+      "options": {
+        "A": "O setor A teve mais retornos tanto em número absoluto quanto em proporção.",
+        "B": "A proporção é maior no B porque o numerador é maior.",
+        "C": "As proporções só poderiam ser comparadas se os dois setores tivessem 100 atendimentos.",
+        "D": "O cartaz demonstra por que ocorreram todos os retornos nos dois setores.",
+        "E": "O setor B teve mais retornos em número absoluto, mas o A teve maior proporção."
+      },
+      "answer": "E",
+      "resolutionSummary": "No A, 12 de 60 equivalem a 20%. No B, 15 de 100 equivalem a 15%, apesar da contagem maior.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O número absoluto do A é 12, menor que os 15 do B."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A comparação de proporções precisa considerar também os denominadores."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Os denominadores distintos são justamente considerados ao calcular as proporções."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A tabela permite comparar frequência e não informa causas de retorno."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "No A, 12 de 60 equivalem a 20%. No B, 15 de 100 equivalem a 15%, apesar da contagem maior."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l04-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "Uma foto de uma reunião mostra a primeira fileira vazia. O relatório informa que a sala tem outras três fileiras fora do enquadramento e não apresenta lista de presença.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual legenda preserva o que a imagem sustenta?",
+      "options": {
+        "A": "Nenhum morador compareceu à reunião.",
+        "B": "A primeira fileira estava vazia durante toda a reunião.",
+        "C": "O quadro mostra todas as quatro fileiras do local.",
+        "D": "Primeira fileira vazia no momento do registro; as demais fileiras não aparecem na foto.",
+        "E": "O relatório identifica quem escolheu sentar na parte de trás."
+      },
+      "answer": "D",
+      "resolutionSummary": "A legenda descreve o campo visível e evita transformar um recorte numa medida de presença total.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O quadro não mostra as outras fileiras e o relatório não traz presença total."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Uma foto isolada registra um instante e não uma condição contínua."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O enunciado delimita a imagem à primeira fileira."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A legenda descreve o campo visível e evita transformar um recorte numa medida de presença total."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Não há lista de presença nem identificação dos ocupantes."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l04-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "Um gráfico indica a proporção de formulários concluídos entre os iniciados pelo celular. A legenda abreviada diz «Conclusão por usuário».",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual reescrita recupera a unidade e o universo medidos?",
+      "options": {
+        "A": "Percentual de usuários do serviço que concluíram todos os formulários.",
+        "B": "Formulários concluídos na plataforma.",
+        "C": "Percentual de todos os cidadãos que concluíram formulários digitais.",
+        "D": "Número de mensagens recebidas por cada usuário de celular.",
+        "E": "Percentual de formulários concluídos entre os formulários iniciados por celular."
+      },
+      "answer": "E",
+      "resolutionSummary": "A legenda identifica o formulário como unidade e mantém o universo recortado pelo meio de acesso.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A formulação troca a unidade para pessoas e faz uma afirmação sobre todos os seus envios."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A frase perde tanto o denominador quanto o recorte de início por celular."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O conjunto observado é muito mais restrito que a população geral."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O indicador trata de conclusão de formulários e não do volume de mensagens."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "A legenda identifica o formulário como unidade e mantém o universo recortado pelo meio de acesso."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l04-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "Um painel destaca aumento de 18 para 24 registros de participação. O rodapé diz que, no primeiro mês, contou apenas manifestações presenciais; no segundo, reuniu presenciais e digitais.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual síntese deve acompanhar o gráfico antes de usar os dados numa tese?",
+      "options": {
+        "A": "A participação presencial cresceu exatamente seis manifestações.",
+        "B": "A cobertura foi idêntica nos dois meses porque ambos têm registros de participação.",
+        "C": "O total publicado cresceu, mas a mudança nos canais incluídos impede atribuir a diferença a um aumento da participação presencial.",
+        "D": "A diferença decorre exclusivamente da escolha da escala visual do gráfico.",
+        "E": "Os dois meses provam que a participação digital é maior que a presencial."
+      },
+      "answer": "C",
+      "resolutionSummary": "A comparação nominal dos totais permanece válida, mas a ampliação da cobertura altera o indicador entre os meses.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O total posterior inclui manifestações digitais e não informa isoladamente a variação presencial."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O rodapé informa explicitamente a inclusão de canais diferentes."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A comparação nominal dos totais permanece válida, mas a ampliação da cobertura altera o indicador entre os meses."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A mudança de cobertura afeta a composição dos totais, independentemente do desenho."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Não foram fornecidos os totais separados por canal para comparar suas frequências."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n2-t01-l04-c01",
+      "kind": "definicao",
+      "front": "Por que conferir o valor numérico num gráfico com eixo recortado?",
+      "back": "Porque a diferença de altura pode parecer muito maior que a diferença entre os valores."
+    },
+    {
+      "id": "por-n2-t01-l04-c02",
+      "kind": "relacao",
+      "front": "O que distingue dois pontos percentuais de dobrar uma taxa?",
+      "back": "Pontos percentuais expressam a subtração entre percentuais. Dobrar exige que a segunda taxa seja duas vezes a primeira."
+    },
+    {
+      "id": "por-n2-t01-l04-c03",
+      "kind": "pegadinha",
+      "front": "Uma cena fora do enquadramento pode ser excluída como inexistente só pela foto?",
+      "back": "Não. A foto não permite descrever nem negar o que ficou fora do quadro."
+    },
+    {
+      "id": "por-n2-t01-l04-c04",
+      "kind": "definicao",
+      "front": "Que três informações ajudam a corrigir a legenda de uma proporção?",
+      "back": "A unidade registrada, a base sobre a qual a proporção foi calculada e o recorte relevante."
+    }
+  ]
+}

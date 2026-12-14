@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n2-t06-l02",
+  "subjectId": "portugues",
+  "levelId": "n2",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Associação, comparação e inferência causal",
+  "subtitle": "Diga o que foi medido e o que ainda é hipótese sobre o mecanismo",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Distinguir associação observada de efeito causal isolado.",
+    "Propor uma comparação que examine um mecanismo plausível."
+  ],
+  "prerequisites": [
+    "por-n2-t06-l01"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Dois resultados podem variar juntos por causas diferentes. Para argumentar, explique a hipótese causal e indique o que a comparação atual consegue sustentar.",
+    "concepts": [
+      {
+        "title": "Descrição e hipótese",
+        "explanation": "Comece pelo padrão observado. Atribua causa somente na medida em que o desenho permita separar o efeito de outros fatores.",
+        "keyTerms": [
+          {
+            "term": "Associação",
+            "definition": "Variação conjunta observada entre dois fatores ou indicadores."
+          }
+        ]
+      },
+      {
+        "title": "Comparação comparável",
+        "explanation": "Examine diferenças de público, período e procedimentos. Uma comparação em condições semelhantes pode reduzir explicações concorrentes, sem garantir resultado.",
+        "keyTerms": [
+          {
+            "term": "Fator concorrente",
+            "definition": "Condição que também pode explicar a diferença observada."
+          }
+        ]
+      },
+      {
+        "title": "Prática em papel",
+        "explanation": "Na análise, escreva uma descrição, uma hipótese e um dado que ajudaria a testá-la. Na revisão, use verbos que indiquem a certeza que cada frase comporta.",
+        "keyTerms": [
+          {
+            "term": "Inferência causal",
+            "definition": "Interpretação de que uma alteração contribui para produzir um efeito, apoiada por evidência proporcional à alegação."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "Observe o que mudou junto, se os grupos são comparáveis e quais explicações alternativas permanecem."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Três níveis de afirmação",
+    "items": [
+      "Observação",
+      "Hipótese",
+      "Teste"
+    ],
+    "rows": [
+      {
+        "criterion": "No exemplo",
+        "values": [
+          "Mais cadastros após a mudança.",
+          "Instruções podem ter facilitado o envio.",
+          "Comparar páginas sob as mesmas condições."
+        ]
+      },
+      {
+        "criterion": "Limite",
+        "values": [
+          "Registra uma sequência.",
+          "Expõe um mecanismo possível.",
+          "Busca separar fatores concorrentes."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n2-t06-l02-s01",
+      "title": "Dois fatores, um resultado",
+      "sourceText": "Depois de simplificar o formulário, um serviço registrou mais cadastros concluídos. Na mesma semana, ampliou o atendimento presencial. O boletim não separa os cadastros por canal nem registra o tipo de ajuda recebida.",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "Os fatores mudaram juntos.",
+        "O desfecho é de conclusão, não de compreensão.",
+        "A falta de separação por canal limita a comparação."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Um boletim didático combina duas alterações e um indicador.",
+        "centralThesis": "A simplificação é uma hipótese plausível, mas o apoio presencial também pode ter contribuído.",
+        "conceptLink": "Uma análise causal mais forte precisaria separar as condições ou observar a contribuição da orientação e da página."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n2-t06-l02-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "Um centro começou a divulgar horários em dois canais e a oferecer mais vagas na mesma semana. A procura subiu.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "O que a observação sustenta diretamente?",
+      "options": {
+        "A": "A divulgação causou sozinha todo o aumento de procura.",
+        "B": "A procura aumentou após duas mudanças, sem identificar a contribuição de cada uma.",
+        "C": "A procura caiu na semana seguinte à mudança.",
+        "D": "As novas vagas não podem ter contribuído para o resultado.",
+        "E": "O informe identifica a preferência de cor de cada usuário."
+      },
+      "answer": "B",
+      "resolutionSummary": "O momento do aumento é conhecido, mas os efeitos das duas medidas não foram separados.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O aumento de vagas oferece outra explicação possível."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "O momento do aumento é conhecido, mas os efeitos das duas medidas não foram separados."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O enunciado descreve aumento, não diminuição."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O registro não exclui a participação desse fator."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A observação se refere à procura, sem pesquisa estética."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t06-l02-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "Em dois bairros, a presença é maior onde há ônibus no fim da reunião. Um deles também tem local de encontro mais próximo das casas.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que obstáculo há em atribuir toda a diferença ao ônibus?",
+      "options": {
+        "A": "O comparecimento foi registrado como igual nos dois bairros.",
+        "B": "Como os dois são bairros, as condições de deslocamento são equivalentes.",
+        "C": "Apenas o nome de um bairro falta para concluir.",
+        "D": "A distância deve ser descartada como fator em qualquer cidade.",
+        "E": "A distância do local também pode interferir no comparecimento."
+      },
+      "answer": "E",
+      "resolutionSummary": "Os bairros diferem em mais de uma condição relevante para a presença.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O texto apresenta presença maior em um deles."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Compartilhar uma categoria não torna as distâncias equivalentes."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O nome não separa os efeitos de transporte e proximidade."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "Uma comparação localizada não exclui o fator em outros contextos."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "Os bairros diferem em mais de uma condição relevante para a presença."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t06-l02-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "Um rascunho diz «Uma instrução vaga pode causar devolução». A evidência mostra que pessoas confundiram dois campos.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual frase explicita o mecanismo?",
+      "options": {
+        "A": "A confusão entre campos pode levar ao envio de um dado no lugar do outro, deixando o pedido incompleto.",
+        "B": "A instrução era vaga e existiam dois campos.",
+        "C": "Toda devolução decorre exclusivamente de confusão entre campos.",
+        "D": "Nenhuma pessoa confundiu os campos do formulário.",
+        "E": "A equipe decidiu trocar a cor da entrada do prédio."
+      },
+      "answer": "A",
+      "resolutionSummary": "A passagem articula interpretação da instrução, ação do usuário e efeito no envio.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A passagem articula interpretação da instrução, ação do usuário e efeito no envio."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A nova frase repete o cenário sem explicar o elo com a devolução."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O caso não isola uma causa de todas as devoluções."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A afirmação contradiz a evidência disponível."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A medida não esclarece o processo entre instrução e erro."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t06-l02-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "Quer-se testar se uma legenda mais clara reduz erros de orientação. Há dois pilotos com o mesmo percurso e públicos selecionados pelo mesmo critério.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que comparação atende melhor à hipótese?",
+      "options": {
+        "A": "Mudar ao mesmo tempo percurso, horário e legenda.",
+        "B": "Variar a legenda e comparar os erros mantendo as demais condições de percurso.",
+        "C": "Contar quantas letras contém cada legenda, sem observar usuários.",
+        "D": "Supor que a legenda mais curta sempre produz melhor orientação.",
+        "E": "Comparar só o preço de impressão das duas versões."
+      },
+      "answer": "B",
+      "resolutionSummary": "Isolar a mudança de legenda torna mais interpretável a diferença observada entre os pilotos.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A comparação perderia a capacidade de separar a contribuição das mudanças."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "Isolar a mudança de legenda torna mais interpretável a diferença observada entre os pilotos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A contagem de caracteres não mede os erros de orientação."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A preferência pressupõe um efeito que deveria ser testado."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O preço não mede a capacidade de localizar o percurso."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t06-l02-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "Um registro mostra que notas de orientação foram mais acessadas onde a inscrição aumentou. O registro não informa se quem leu também se inscreveu.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que conclusão respeita o dado?",
+      "options": {
+        "A": "Acesso às notas e inscrições variaram juntos, mas não se sabe se a leitura explica a decisão individual.",
+        "B": "Cada pessoa inscrita leu a nota antes de decidir.",
+        "C": "A leitura foi comprovada como causa única do aumento.",
+        "D": "Onde as notas foram mais acessadas, houve menos inscrições.",
+        "E": "O relatório só analisa a existência de notas escritas."
+      },
+      "answer": "A",
+      "resolutionSummary": "A observação é agregada e não acompanha o vínculo entre leitura e inscrição para cada pessoa.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A observação é agregada e não acompanha o vínculo entre leitura e inscrição para cada pessoa."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A associação agregada não identifica o percurso de cada inscrito."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Não há identificação individual nem controle de outras condições."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A frase inverte o padrão informado pelo registro."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O material associa indicadores de acesso e inscrição."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t06-l02-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "Um serviço oferece apoio nos horários de maior movimento. Nesses horários, há mais registros de erro em números absolutos.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que análise deve anteceder uma inferência causal?",
+      "options": {
+        "A": "Concluir que o apoio já comprovadamente aumenta erros.",
+        "B": "Comparar somente o total bruto em cada horário.",
+        "C": "Comparar a proporção de erros por atendimento e examinar as diferenças entre públicos e horários.",
+        "D": "Deduzir que o período mais cheio não registrou nenhum erro.",
+        "E": "Contar quantos avisos impressos existem na unidade."
+      },
+      "answer": "C",
+      "resolutionSummary": "Mais atendimentos podem gerar mais erros absolutos, e as condições dos períodos são diferentes.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A contagem absoluta não isola a relação entre ajuda e erro."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O volume de atendimentos precisa entrar na interpretação do indicador."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "Mais atendimentos podem gerar mais erros absolutos, e as condições dos períodos são diferentes."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O texto registra mais erros absolutos nesse período."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O número de avisos não resolve a comparação pelo volume atendido."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t06-l02-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "Num teste, páginas A e B têm textos diferentes. A recebe acesso no início da semana; B, no fim, quando a demanda cai. B tem menos devoluções em número absoluto.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual próximo passo separa melhor linguagem, dia e volume?",
+      "options": {
+        "A": "Afirmar que B sempre reduz devoluções porque seu total foi menor.",
+        "B": "Alterar só a legenda do relatório para dar a B um resultado causal.",
+        "C": "Comparar o total somado de devoluções sem separar versões.",
+        "D": "Distribuir as duas páginas em dias comparáveis e confrontar as taxas de devolução sobre os envios de cada versão.",
+        "E": "Declarar que as duas páginas já foram usadas nos mesmos dias."
+      },
+      "answer": "D",
+      "resolutionSummary": "A comparação proposta controla diferenças de período e considera o denominador do indicador.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O menor volume no fim da semana pode influenciar o número bruto."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Uma mudança de redação não corrige o desenho da comparação."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A soma não examina o efeito das diferenças entre os textos."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A comparação proposta controla diferenças de período e considera o denominador do indicador."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O registro informa períodos distintos."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n2-t06-l02-c01",
+      "kind": "definicao",
+      "front": "Que pergunta distingue associação observada de efeito causal isolado?",
+      "back": "Que outros fatores poderiam explicar a diferença e como o estudo permite separá-los?"
+    },
+    {
+      "id": "por-n2-t06-l02-c02",
+      "kind": "relacao",
+      "front": "Por que uma comparação de erros absolutos pode confundir efeito e volume de atendimento?",
+      "back": "Onde há mais atendimentos, pode haver mais erros totais mesmo com menor proporção de erro."
+    },
+    {
+      "id": "por-n2-t06-l02-c03",
+      "kind": "pegadinha",
+      "front": "Uma associação entre totais de uma região prova que as mesmas pessoas tiveram os dois comportamentos?",
+      "back": "Não. Seriam necessários registros que ligassem os comportamentos no nível individual."
+    },
+    {
+      "id": "por-n2-t06-l02-c04",
+      "kind": "definicao",
+      "front": "Que papel um mecanismo plausível tem quando ainda faltam controles?",
+      "back": "Explica uma hipótese a testar, sem substituir a evidência necessária para confirmar seu efeito."
+    }
+  ]
+}

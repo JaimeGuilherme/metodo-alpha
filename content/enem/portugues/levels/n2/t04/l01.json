@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n2-t04-l01",
+  "subjectId": "portugues",
+  "levelId": "n2",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Retomadas nominais e cadeias de referência",
+  "subtitle": "Rastreie como um referente é mantido e recategorizado no texto",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Reconstruir cadeias de referência entre parágrafos.",
+    "Revisar retomadas ambíguas preservando referente e ponto de vista."
+  ],
+  "prerequisites": [
+    "por-n2-t03-l05"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Uma expressão pode recuperar um objeto ou resumir um fato. A escolha de como nomeá-lo também pode introduzir uma avaliação.",
+    "concepts": [
+      {
+        "title": "Cadeia referencial",
+        "explanation": "Marque a primeira menção e ligue a ela as expressões que a retomam. Compare gênero, número e sentido com a ação descrita.",
+        "keyTerms": [
+          {
+            "term": "Cadeia referencial",
+            "definition": "Conjunto de menções relacionadas ao mesmo referente ao longo do texto."
+          }
+        ]
+      },
+      {
+        "title": "Encapsulamento",
+        "explanation": "Expressões como «essa mudança» podem condensar uma ação inteira. Ao escrever «essa conquista», a voz reelabora o fato com uma avaliação favorável.",
+        "keyTerms": [
+          {
+            "term": "Encapsulamento",
+            "definition": "Retomada que resume uma proposição, ação ou conjunto de informações."
+          }
+        ]
+      },
+      {
+        "title": "Prática em papel",
+        "explanation": "Substitua «essa medida» do exemplo por um nome que indique qual ação está em discussão. Confira se a troca mantém o sentido e evita atribuir a mesma função a ações distintas.",
+        "keyTerms": [
+          {
+            "term": "Recategorização",
+            "definition": "Nova nomeação que pode alterar a perspectiva sobre o referente."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "Teste a compatibilidade com o contexto, não apenas com o nome mais próximo."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Duas formas de retomar",
+    "items": [
+      "Objeto",
+      "Ação ou fato"
+    ],
+    "rows": [
+      {
+        "criterion": "Exemplo",
+        "values": [
+          "«O painel» retoma a tela instalada.",
+          "«A mudança» recupera a instalação da tela."
+        ]
+      },
+      {
+        "criterion": "Teste",
+        "values": [
+          "Qual objeto continua em questão?",
+          "Que acontecimento a expressão resume?"
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n2-t04-l01-s01",
+      "title": "Duas decisões em sequência",
+      "sourceText": "O setor instalou um painel e deslocou o balcão para o corredor. Essa medida gerou dúvidas sobre onde esperar. A equipe esclareceu que a dificuldade ocorreu após a mudança do balcão, antes de o painel entrar em funcionamento.",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "Duas ações antecedem «essa medida».",
+        "A frase final resolve a ambiguidade pelo momento da dificuldade.",
+        "«Mudança do balcão» nomeia o referente."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "O redator esclarece depois qual decisão gerou a dúvida.",
+        "centralThesis": "A transferência do balcão, e não a operação do painel, motivou o relato.",
+        "conceptLink": "Nomear a transferência no segundo período evita depender do esclarecimento posterior."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n2-t04-l01-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "O arquivo foi transferido para outro prédio. Essa mudança exigiu novos horários de consulta.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "O que a retomada resume?",
+      "options": {
+        "A": "A transferência do arquivo para outro prédio.",
+        "B": "A existência do arquivo.",
+        "C": "A data da criação do arquivo.",
+        "D": "O encerramento definitivo das consultas.",
+        "E": "A definição dos novos horários."
+      },
+      "answer": "A",
+      "resolutionSummary": "O substantivo «mudança» condensa a ação de transferir, em vez de nomear apenas o arquivo.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "O substantivo «mudança» condensa a ação de transferir, em vez de nomear apenas o arquivo."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A expressão recupera um acontecimento, e não somente o objeto envolvido."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O texto não fornece data de criação."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Foram anunciados novos horários, sem encerramento definitivo."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Os horários são consequência da mudança retomada."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t04-l01-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "«A comissão consultou a supervisora antes de publicar seu relatório». O relatório é da supervisora.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual revisão resolve a posse sem trocar o fato?",
+      "options": {
+        "A": "A comissão consultou a supervisora antes de publicar o relatório da comissão.",
+        "B": "A comissão consultou a supervisora e publicou o relatório.",
+        "C": "A supervisora consultou a comissão antes de publicar o relatório.",
+        "D": "A comissão consultou a supervisora antes de publicar o relatório da supervisora.",
+        "E": "A comissão publicou os relatórios das duas partes."
+      },
+      "answer": "D",
+      "resolutionSummary": "A expressão de posse explícita retira a concorrência entre os dois antecedentes.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A revisão atribui o documento ao grupo errado."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A posse deixa de ficar explicitada no novo trecho."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A inversão altera quem realizou a consulta."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "A expressão de posse explícita retira a concorrência entre os dois antecedentes."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O enunciado indica um relatório com titular definido."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t04-l01-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "O jornal registra a retomada do atendimento e, no período seguinte, chama o fato de «essa vitória».",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que efeito produz a nova nomeação?",
+      "options": {
+        "A": "Nega que o atendimento tenha voltado.",
+        "B": "Enquadra favoravelmente a retomada já apresentada.",
+        "C": "Apenas repete a data de reabertura.",
+        "D": "Identifica o órgão que financiou a medida.",
+        "E": "Comprova que todos os usuários aprovaram a medida."
+      },
+      "answer": "B",
+      "resolutionSummary": "O nome «vitória» recupera o fato e acrescenta uma avaliação positiva.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O termo avalia a retomada, sem negar sua ocorrência."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "O nome «vitória» recupera o fato e acrescenta uma avaliação positiva."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A expressão não dá data e introduz um juízo."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A expressão não apresenta agente financiador."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A avaliação textual não demonstra concordância de todo o público."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t04-l01-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "Uma notícia apresenta um ônibus e um abrigo recém-instalado. Depois diz que «o equipamento será pintado no local». O objeto da pintura é o abrigo.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que ajuste conserva a cadeia com menor ambiguidade?",
+      "options": {
+        "A": "Substituir «o equipamento» por «o abrigo».",
+        "B": "Trocar «o equipamento» por «ele».",
+        "C": "Escrever «o ônibus será pintado no local».",
+        "D": "Suprimir a pintura e informar que houve uma instalação.",
+        "E": "Afirmar que os dois objetos serão pintados."
+      },
+      "answer": "A",
+      "resolutionSummary": "A troca explicita qual dos objetos será pintado e mantém a informação de localização.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "A troca explicita qual dos objetos será pintado e mantém a informação de localização."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O pronome masculino continua compatível com os dois objetos."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A forma é clara, mas indica o objeto errado."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A supressão elimina o fato que a revisão deveria esclarecer."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O enunciado determina somente o abrigo."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t04-l01-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "«O conselho adiou a votação e publicou as justificativas. Esse adiamento não encerrou o debate».",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que pista seleciona o antecedente?",
+      "options": {
+        "A": "A posição próxima de «justificativas» determina a retomada.",
+        "B": "«Adiamento» reúne todas as ações do primeiro período.",
+        "C": "A expressão retoma uma votação realizada no mesmo momento.",
+        "D": "A passagem identifica quando termina o debate.",
+        "E": "«Adiamento» recupera a decisão de postergar a votação."
+      },
+      "answer": "E",
+      "resolutionSummary": "O valor nominal retoma a ação de adiar, sem incluir a publicação das justificativas.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Proximidade por si só não supera a compatibilidade semântica."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O substantivo corresponde de maneira específica à votação postergada."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O texto informa que a votação foi adiada."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A afirmação trata de sua continuidade, sem indicar data final."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "O valor nominal retoma a ação de adiar, sem incluir a publicação das justificativas."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t04-l01-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "Uma associação chama o fechamento temporário de «interrupção necessária». Um coletivo chama o mesmo fato de «restrição evitável».",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "O que muda entre as retomadas?",
+      "options": {
+        "A": "Cada expressão necessariamente descreve um fato distinto.",
+        "B": "As duas vozes consideram o fechamento inevitável.",
+        "C": "O texto explica quanto custou fechar o local.",
+        "D": "A avaliação do fechamento muda, embora o fato retomado permaneça o mesmo.",
+        "E": "O contraste revela a opinião de todos os usuários."
+      },
+      "answer": "D",
+      "resolutionSummary": "As expressões atribuem sentidos diferentes à necessidade da medida.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "O enunciado informa que as duas nomeiam o mesmo fechamento."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "«Evitável» manifesta uma avaliação diferente."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A recategorização não fornece dados de custo."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "As expressões atribuem sentidos diferentes à necessidade da medida."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "As duas formulações representam apenas as vozes citadas."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t04-l01-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "«A equipe transferiu o balcão e trocou as placas. A mudança reduziu os erros. A melhora só foi medida com as placas novas». O estudo avaliou apenas a sinalização.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Como revisar para manter referente e alcance?",
+      "options": {
+        "A": "Atribuir a melhora às duas medidas, pois ocorreram juntas.",
+        "B": "Repetir «a mudança» nos dois períodos.",
+        "C": "Nomear a troca das placas e limitar a associação ao período observado com a nova sinalização.",
+        "D": "Dizer que o estudo mediu somente a transferência do balcão.",
+        "E": "Explicar como o balcão foi transportado."
+      },
+      "answer": "C",
+      "resolutionSummary": "A redação evita associar o resultado à transferência, que ficou fora do estudo.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A coincidência não torna a transferência um fator avaliado."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A repetição conserva a ambiguidade entre as medidas."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "A redação evita associar o resultado à transferência, que ficou fora do estudo."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O recorte informado diz respeito às placas novas."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O procedimento de transporte não resolve a atribuição do resultado."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n2-t04-l01-c01",
+      "kind": "definicao",
+      "front": "O que uma cadeia referencial agrupa num texto?",
+      "back": "Menções relacionadas que mantêm identificável o mesmo referente ao longo da leitura."
+    },
+    {
+      "id": "por-n2-t04-l01-c02",
+      "kind": "relacao",
+      "front": "O que muda de «essa decisão» para «essa conquista» na mesma retomada?",
+      "back": "O referente pode permanecer, mas a segunda expressão acrescenta uma avaliação favorável."
+    },
+    {
+      "id": "por-n2-t04-l01-c03",
+      "kind": "pegadinha",
+      "front": "O nome mais próximo do pronome é sempre seu antecedente?",
+      "back": "Não. Confira a compatibilidade com o sentido, as ações e o contexto."
+    },
+    {
+      "id": "por-n2-t04-l01-c04",
+      "kind": "definicao",
+      "front": "O que o encapsulamento pode retomar além de um substantivo?",
+      "back": "Uma ação, uma proposição ou um conjunto de informações já apresentado."
+    }
+  ]
+}

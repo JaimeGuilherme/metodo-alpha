@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n2-t01-l01",
+  "subjectId": "portugues",
+  "levelId": "n2",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Comparar fontes por uma pergunta comum",
+  "subtitle": "Alinhe recorte, unidade e universo antes de aproximar resultados",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Formular uma pergunta comum para duas fontes.",
+    "Distinguir diferença de medida de incompatibilidade entre resultados.",
+    "Escrever uma comparação que respeite os dois recortes."
+  ],
+  "prerequisites": [
+    "por-n2-t00-l01"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Dois registros podem tratar do mesmo serviço e responder a perguntas diferentes. Uma comparação válida explicita a unidade observada, a população, o intervalo e o indicador de cada fonte.",
+    "concepts": [
+      {
+        "title": "Condições de comparação",
+        "explanation": "Escreva uma pergunta e registre quem foi observado, o que se contou e quando. Uma pessoa pode fazer várias visitas; por isso, pessoas e visitas não são medidas equivalentes.",
+        "keyTerms": [
+          {
+            "term": "Unidade de observação",
+            "definition": "Entidade sobre a qual o registro é feito, como pessoa, inscrição ou atendimento."
+          }
+        ]
+      },
+      {
+        "title": "Bases diferentes",
+        "explanation": "Um percentual só é interpretável com seu denominador. Se uma fonte descreve apenas inscritos e a outra todos os convidados, não compare diretamente as proporções como se tivessem a mesma base.",
+        "keyTerms": [
+          {
+            "term": "Denominador",
+            "definition": "Total de casos que serve de base para uma proporção."
+          }
+        ]
+      },
+      {
+        "title": "Prática em papel",
+        "explanation": "Na fonte da lição, marque a expressão que define cada grupo e a unidade contada. Escreva uma frase sobre cada fonte e uma terceira indicando por que as contagens não se somam. Checklist: nomeei grupo, unidade e período? Evitei transformar visitas em pessoas?",
+        "keyTerms": [
+          {
+            "term": "Comparabilidade",
+            "definition": "Grau em que dois registros podem ser confrontados porque seus critérios e recortes são compatíveis."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "Antes de declarar convergência ou divergência, confira se as fontes medem a mesma coisa. Se não medirem, formule como suas contribuições podem se complementar."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Antes de interpretar o número",
+    "items": [
+      "Registro de visitas",
+      "Registro de pessoas"
+    ],
+    "rows": [
+      {
+        "criterion": "Unidade",
+        "values": [
+          "Cada entrada na sala.",
+          "Cada pessoa identificada uma vez."
+        ]
+      },
+      {
+        "criterion": "Pergunta respondida",
+        "values": [
+          "Quantas entradas ocorreram?",
+          "Quantas pessoas diferentes vieram?"
+        ]
+      },
+      {
+        "criterion": "Cuidado",
+        "values": [
+          "A mesma pessoa pode voltar.",
+          "O total não descreve a frequência de retorno."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n2-t01-l01-s01",
+      "title": "Uma sala de consulta e dois indicadores",
+      "sourceText": "Texto A — O caderno da recepção registrou 180 entradas numa sala de consulta durante a primeira quinzena de abril. Uma pessoa que voltasse em dias diferentes gerava uma nova entrada a cada visita. Texto B — No mesmo período, a equipe de cadastro registrou 112 pessoas diferentes que usaram a sala pelo menos uma vez. As duas contagens cobrem a mesma unidade de atendimento.",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "A unidade e o período coincidem.",
+        "«Uma nova entrada a cada visita» define o indicador do Texto A.",
+        "«Pessoas diferentes» define o que o Texto B deduplica."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Dois relatórios didáticos registram o mesmo serviço por procedimentos diferentes.",
+        "centralThesis": "O total de entradas descreve volume de circulação. O total de pessoas descreve o alcance individual do serviço.",
+        "conceptLink": "O resultado maior não contradiz o menor. Os indicadores respondem a perguntas diferentes e somá-los produziria um total sem unidade definida."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n2-t01-l01-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "Uma biblioteca contabiliza 86 empréstimos feitos por 50 leitores ao longo da manhã. Um boletim usa o primeiro número para descrever a circulação de livros.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual unidade o boletim está usando?",
+      "options": {
+        "A": "Cada empréstimo registrado.",
+        "B": "Cada leitor identificado uma vez.",
+        "C": "Cada livro disponível para consulta na biblioteca.",
+        "D": "Cada família que mora perto da biblioteca.",
+        "E": "Cada dia de funcionamento da unidade."
+      },
+      "answer": "A",
+      "resolutionSummary": "O número 86 corresponde às operações de empréstimo, enquanto 50 corresponde a pessoas.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "O número 86 corresponde às operações de empréstimo, enquanto 50 corresponde a pessoas."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A unidade pessoa é usada na contagem de 50, não no indicador divulgado."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O número informa operações realizadas, sem indicar o tamanho do acervo."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O boletim não contabiliza famílias nem recorta os leitores por residência."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Os dois números se referem à mesma manhã, sem contagem de diferentes dias."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l01-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "O estudo A registrou 60% de respostas favoráveis entre integrantes de uma associação. O estudo B obteve 52% entre moradores entrevistados na região inteira.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que passo antecede uma conclusão sobre a diferença?",
+      "options": {
+        "A": "Somar os percentuais para encontrar o apoio total na região.",
+        "B": "Tomar a diferença como a taxa exata de novos associados.",
+        "C": "Tratar as duas bases como idênticas por incluírem moradores da região.",
+        "D": "Conferir quem compõe cada base e se a seleção permite comparar as proporções.",
+        "E": "Comparar apenas a ordem alfabética dos nomes dos estudos."
+      },
+      "answer": "D",
+      "resolutionSummary": "Os percentuais descrevem dois grupos distintos. A comparação precisa considerar sua composição e seleção.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "As proporções usam denominadores diferentes e não podem ser somadas para obter o total."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A informação compara respostas e não informa ingresso na associação."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O estudo A restringe a observação a integrantes de uma associação."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "Os percentuais descrevem dois grupos distintos. A comparação precisa considerar sua composição e seleção."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A identificação dos estudos não substitui a análise do público observado."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l01-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "Um relatório de atendimento descreve quantas pessoas receberam orientação. Outro mede o tempo médio que o atendimento levou.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Por que os indicadores podem ser complementares?",
+      "options": {
+        "A": "O volume de atendimentos permite calcular sozinho todos os tempos individuais.",
+        "B": "Um dimensiona o público alcançado e o outro descreve uma característica do atendimento.",
+        "C": "O tempo médio equivale ao número de pessoas orientadas.",
+        "D": "Nenhum indicador pode informar algo sobre o atendimento.",
+        "E": "Somar as medidas produz um índice completo da qualidade do serviço."
+      },
+      "answer": "B",
+      "resolutionSummary": "O número de pessoas e o tempo respondem a perguntas distintas sobre o mesmo serviço.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A quantidade de pessoas não informa a duração de cada atendimento."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "O número de pessoas e o tempo respondem a perguntas distintas sobre o mesmo serviço."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Tempo e contagem são unidades diferentes e descrevem dimensões distintas."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "Os dois registros são pertinentes ao serviço, ainda que não respondam à mesma pergunta."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A soma de unidades distintas não foi definida como medida de qualidade."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l01-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "No primeiro semestre, um posto registrou 42 pedidos de revisão. Um relatório sobre maio registrou 19 pedidos no mesmo posto. Os períodos se sobrepõem.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual comparação evita uma contagem duplicada?",
+      "options": {
+        "A": "Apresentar maio como parte do total semestral e verificar a distribuição nos demais meses.",
+        "B": "Somar os 19 aos 42 para reconstruir o total do semestre.",
+        "C": "Afirmar que maio está fora do período analisado no primeiro relatório.",
+        "D": "Concluir que maio superou todos os outros meses individualmente.",
+        "E": "Interpretar 42 como uma média mensal para comparar diretamente com 19."
+      },
+      "answer": "A",
+      "resolutionSummary": "O total semestral já abrange maio, por isso o recorte mensal deve ser interpretado como componente.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "O total semestral já abrange maio, por isso o recorte mensal deve ser interpretado como componente."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A soma contaria novamente os pedidos do mês incluído no semestre."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "Maio faz parte do primeiro semestre."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O total semestral não informa a quantidade de cada um dos demais meses."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "O número foi apresentado como total de seis meses, sem divisão mensal."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l01-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "O boletim de uma praça registra 75% de avaliação positiva entre quem concluiu a pesquisa no aplicativo. Uma entrevista com quem desistiu do preenchimento menciona dificuldades de navegação.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual síntese preserva os recortes?",
+      "options": {
+        "A": "Três quartos de todos os frequentadores aprovaram o aplicativo.",
+        "B": "Nenhuma pessoa entrevistada teve dificuldade de navegação.",
+        "C": "As fontes se contradizem por descreverem o mesmo grupo com opiniões opostas.",
+        "D": "O percentual deve ser descartado porque não explica por que houve desistência.",
+        "E": "A avaliação dos respondentes foi majoritariamente positiva, enquanto a entrevista identifica uma barreira entre pessoas que desistiram."
+      },
+      "answer": "E",
+      "resolutionSummary": "Os registros iluminam grupos selecionados de modos diferentes e podem coexistir sem representar todos os usuários.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O percentual se refere somente às pessoas que concluíram a pesquisa."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A segunda fonte relata justamente dificuldades entre desistentes."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Uma fonte acompanha respondentes, enquanto a outra ouve pessoas que não terminaram."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "Ele responde a uma pergunta sobre respondentes, embora não explique a experiência de quem desistiu."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "Os registros iluminam grupos selecionados de modos diferentes e podem coexistir sem representar todos os usuários."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l01-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "Uma comissão quer verificar se a presença de jovens nas reuniões cresceu. Um relatório apresenta o total de participantes de qualquer idade, e outro indica apenas quantos avisos foram encaminhados a jovens.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que dado adicional responde mais diretamente à pergunta?",
+      "options": {
+        "A": "A quantidade de avisos enviados a pessoas de todas as idades.",
+        "B": "O número de cadeiras disponíveis antes de cada reunião.",
+        "C": "O total geral de participantes dividido igualmente por faixas etárias.",
+        "D": "Contagens de participantes jovens em períodos comparáveis.",
+        "E": "O número de reuniões realizadas no último período."
+      },
+      "answer": "D",
+      "resolutionSummary": "O dado deve medir a participação do público indicado ao longo do tempo, não apenas o alcance potencial do convite.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A circulação do aviso não mede comparecimento às reuniões."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A capacidade da sala não informa quantos jovens participaram."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "A divisão presumiria uma distribuição que os documentos não fornecem."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "O dado deve medir a participação do público indicado ao longo do tempo, não apenas o alcance potencial do convite."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A quantidade de reuniões não identifica quem esteve presente nem permite a comparação solicitada."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t01-l01-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "Uma pesquisa compara o uso de uma sala antes e depois de ampliar seu horário. Antes contou usuários distintos em quatro semanas; depois contou entradas em cinco semanas. O período posterior tem o maior número.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual conclusão é defensável sem informação adicional?",
+      "options": {
+        "A": "A ampliação atraiu exatamente a diferença do total em novos usuários.",
+        "B": "A diferença de duração é irrelevante quando as entradas são do mesmo endereço.",
+        "C": "O número posterior é maior, mas duração e unidade diferentes impedem atribuir a diferença à ampliação do horário.",
+        "D": "O resultado demonstra que menos pessoas usaram a sala depois da mudança.",
+        "E": "Basta transformar ambos os números em médias semanais para equiparar as medidas."
+      },
+      "answer": "C",
+      "resolutionSummary": "Mudaram critérios que afetam a contagem: cinco semanas oferecem mais tempo de observação e entradas podem incluir retornos.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O valor posterior inclui possíveis visitas repetidas e cobre um intervalo maior."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Manter o endereço não torna idêntico o período de observação."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "Mudaram critérios que afetam a contagem: cinco semanas oferecem mais tempo de observação e entradas podem incluir retornos."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A quantidade de usuários distintos no período posterior não foi informada."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A divisão pode ajustar o tempo de observação, mas não resolve a diferença entre entradas e pessoas."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n2-t01-l01-c01",
+      "kind": "definicao",
+      "front": "O que deve coincidir para comparar diretamente dois totais de pessoas atendidas?",
+      "back": "A definição de pessoa atendida e recortes comparáveis de população e período."
+    },
+    {
+      "id": "por-n2-t01-l01-c02",
+      "kind": "pegadinha",
+      "front": "Por que entradas registradas e visitantes distintos não são a mesma medida?",
+      "back": "Uma pessoa pode gerar várias entradas, mas entra só uma vez na contagem de visitantes distintos."
+    },
+    {
+      "id": "por-n2-t01-l01-c03",
+      "kind": "relacao",
+      "front": "Dividir dois totais por suas durações basta para corrigir unidades diferentes?",
+      "back": "Não. O ajuste de tempo não converte uma unidade, como visita, em outra, como pessoa."
+    },
+    {
+      "id": "por-n2-t01-l01-c04",
+      "kind": "definicao",
+      "front": "Qual dado é indispensável para interpretar uma proporção em uma fonte?",
+      "back": "O denominador, ou seja, o conjunto ao qual o percentual se refere."
+    }
+  ]
+}

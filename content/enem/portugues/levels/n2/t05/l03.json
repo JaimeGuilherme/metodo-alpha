@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "por-n2-t05-l03",
+  "subjectId": "portugues",
+  "levelId": "n2",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "linguagens_humanas",
+  "title": "Concordância em períodos complexos",
+  "subtitle": "Localize o núcleo de cada sujeito antes de ajustar formas verbais e nominais",
+  "estimatedMinutes": 25,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Identificar núcleos apesar de intercalações e inversões.",
+    "Revisar concordância sem trocar o agente ou a informação."
+  ],
+  "prerequisites": [
+    "por-n2-t05-l02"
+  ],
+  "coreConcepts": {
+    "contextFrame": "Um nome plural próximo do verbo pode estar dentro de um complemento ou de outra oração. Localize primeiro a estrutura, só então confira a flexão.",
+    "concepts": [
+      {
+        "title": "Núcleo e intercalação",
+        "explanation": "Retire provisoriamente as expansões e encontre o núcleo que governa a flexão. «A lista de pedidos urgentes chegou» continua «a lista chegou».",
+        "keyTerms": [
+          {
+            "term": "Núcleo do sujeito",
+            "definition": "Nome ou termo central com que o verbo normalmente concorda."
+          }
+        ]
+      },
+      {
+        "title": "Posição e impessoalidade",
+        "explanation": "Um sujeito pode vir depois do verbo, como em «Restam duas vagas». O verbo haver com sentido de existir é impessoal e fica no singular: «Há duas vagas».",
+        "keyTerms": [
+          {
+            "term": "Verbo impessoal",
+            "definition": "Verbo usado sem sujeito em determinada construção."
+          }
+        ]
+      },
+      {
+        "title": "Prática em papel",
+        "explanation": "Separe as orações da análise. Circule os sujeitos, marque o complemento de haver e restaure as intercalações depois de ajustar as formas.",
+        "keyTerms": [
+          {
+            "term": "Intercalação",
+            "definition": "Trecho inserido entre partes de uma construção sem mudar seu vínculo principal."
+          }
+        ]
+      }
+    ],
+    "enemAngle": "Reconstrua a ordem direta como teste e separe as orações. Em construções impessoais, não invente um sujeito."
+  },
+  "relationMap": {
+    "mode": "comparison",
+    "title": "Reconstrução da frase",
+    "items": [
+      "Sujeito com expansão",
+      "Haver existencial"
+    ],
+    "rows": [
+      {
+        "criterion": "Exemplo",
+        "values": [
+          "«A lista de pedidos chegou».",
+          "«Havia pedidos pendentes»."
+        ]
+      },
+      {
+        "criterion": "Teste",
+        "values": [
+          "Sem a expansão, «a lista chegou».",
+          "O elemento plural não funciona como sujeito."
+        ]
+      }
+    ]
+  },
+  "sourceAnalyses": [
+    {
+      "id": "por-n2-t05-l03-s01",
+      "title": "Dois verbos, duas análises",
+      "sourceText": "Rascunho: «A relação dos pedidos recebidos, segundo o setor, chegaram ontem. Haviam ainda dois pedidos sem registro». Revisão: «A relação dos pedidos recebidos, segundo o setor, chegou ontem. Havia ainda dois pedidos sem registro».",
+      "citation": "Método Alpha. Texto didático autoral para esta lição.",
+      "contextClues": [
+        "«Relação» é o núcleo do primeiro sujeito.",
+        "«Segundo o setor» é uma intercalação.",
+        "Haver tem valor de existir no segundo período."
+      ],
+      "guidedReading": {
+        "voiceAndContext": "Um rascunho autoral apresenta dois gatilhos de plural aparente.",
+        "centralThesis": "A concordância depende da função do nome e da construção verbal.",
+        "conceptLink": "O primeiro verbo tem sujeito singular. O segundo é impessoal apesar do complemento plural."
+      }
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "por-n2-t05-l03-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "«A lista de participantes das últimas reuniões foram enviadas». O texto precisa informar o envio de uma lista.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual correção preserva o núcleo e o fato?",
+      "options": {
+        "A": "«A lista de participantes das últimas reuniões foram enviadas».",
+        "B": "«Os participantes das últimas reuniões foram enviados».",
+        "C": "«A lista de participantes das últimas reuniões foi enviada».",
+        "D": "«As listas de participantes foram enviadas».",
+        "E": "«O envio das listas foi cancelado»."
+      },
+      "answer": "C",
+      "resolutionSummary": "O auxiliar e o particípio concordam com «lista», núcleo feminino singular.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A flexão plural continua atraída por nomes de dentro da expansão."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A frase passa a informar envio de pessoas, não de uma lista."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "O auxiliar e o particípio concordam com «lista», núcleo feminino singular."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A troca altera o número de listas informado."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A redação introduz cancelamento, sem preservar o fato."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t05-l03-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "context": "«Após a revisão, restou duas pendências». A palavra «pendências» é o sujeito posposto.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Que forma corrige o verbo?",
+      "options": {
+        "A": "«Após a revisão, restaram duas pendências».",
+        "B": "«Após a revisão, restou duas pendências».",
+        "C": "«Após a revisão, restou uma pendência».",
+        "D": "«Após a revisão, houve outra revisão».",
+        "E": "«Antes da revisão, nada foi conferido»."
+      },
+      "answer": "A",
+      "resolutionSummary": "O verbo concorda com o sujeito plural, mesmo depois do verbo.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": true,
+          "explanation": "O verbo concorda com o sujeito plural, mesmo depois do verbo."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A posição pós-verbal não dispensa a concordância plural."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A frase altera para um o total de pendências."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A reformulação deixa de informar as pendências."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "O texto passa a registrar outro momento e outra ação."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t05-l03-q03",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "context": "«Haviam três inscrições pendentes». A intenção é registrar a existência delas.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual versão atende à convenção formal?",
+      "options": {
+        "A": "«Existia três inscrições pendentes».",
+        "B": "«Havia uma inscrição pendente».",
+        "C": "«As inscrições já foram resolvidas».",
+        "D": "«As inscrições eram gratuitas».",
+        "E": "«Havia três inscrições pendentes»."
+      },
+      "answer": "E",
+      "resolutionSummary": "Haver existencial é impessoal e mantém a forma singular.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Com existir, «três inscrições» é sujeito e pede plural."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A reescrita corrige o verbo, mas muda a quantidade."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A versão elimina a informação de pendência."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A afirmação muda o assunto para custo."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "Haver existencial é impessoal e mantém a forma singular."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t05-l03-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "«Os pareceres que a comissão recebeu na terça foi arquivados». A comissão recebeu os pareceres, e o texto informa seu arquivamento.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual correção preserva as duas funções?",
+      "options": {
+        "A": "«Os pareceres que a comissão receberam na terça foram arquivados».",
+        "B": "«A comissão que recebeu os pareceres foi arquivada».",
+        "C": "«Os pareceres foram recebidos na terça».",
+        "D": "«Todos os pareceres futuros serão arquivados».",
+        "E": "«Os pareceres que a comissão recebeu na terça foram arquivados»."
+      },
+      "answer": "E",
+      "resolutionSummary": "O verbo principal concorda com «pareceres». «Recebeu» se refere a «a comissão» na oração interna.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A oração interna tem sujeito singular, «a comissão»."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A reescrita transforma a comissão no objeto arquivado."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A versão elimina a informação de arquivamento."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O fragmento informa um caso passado, sem essa previsão."
+        },
+        "E": {
+          "isCorrect": true,
+          "explanation": "O verbo principal concorda com «pareceres». «Recebeu» se refere a «a comissão» na oração interna."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t05-l03-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "context": "«Concluídas as avaliações, a equipe encaminhou o parecer».",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Por que «concluídas» fica no feminino plural?",
+      "options": {
+        "A": "Concorda com «a equipe», que atua no período seguinte.",
+        "B": "Concorda com «o parecer» no masculino singular.",
+        "C": "Concorda com «as avaliações», o termo a que se refere a forma participial.",
+        "D": "É flexão plural por qualquer nome que apareça depois da vírgula.",
+        "E": "A forma indica quando os pareceres chegarão ao público."
+      },
+      "answer": "C",
+      "resolutionSummary": "O particípio descreve o estado das avaliações, não o gênero ou número da equipe.",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "«Equipe» é o sujeito de «encaminhou», não a referência de «concluídas»."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "O parecer é objeto do encaminhamento, não do trecho inicial."
+        },
+        "C": {
+          "isCorrect": true,
+          "explanation": "O particípio descreve o estado das avaliações, não o gênero ou número da equipe."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A relação depende da função do termo e não da posição de uma palavra qualquer."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A flexão marca concordância; não informa a data de publicação."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t05-l03-q06",
+      "stage": "enem",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "medio",
+      "context": "«Fazem dois meses que os avisos foram alterados». A frase informa tempo decorrido.",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual revisão respeita a construção?",
+      "options": {
+        "A": "«Fazem dois meses que os avisos foi alterado».",
+        "B": "«Faz três meses que os avisos foram alterados».",
+        "C": "«Os avisos mudaram recentemente».",
+        "D": "«Faz dois meses que os avisos foram alterados».",
+        "E": "«Os avisos serão alterados amanhã»."
+      },
+      "answer": "D",
+      "resolutionSummary": "Fazer indicando tempo decorrido é impessoal, enquanto «foram» concorda com «os avisos».",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "A forma impessoal continua indevida e a outra oração também perde concordância."
+        },
+        "B": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A concordância melhora, mas o tempo decorrido foi mudado."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A versão perde a informação precisa de dois meses."
+        },
+        "D": {
+          "isCorrect": true,
+          "explanation": "Fazer indicando tempo decorrido é impessoal, enquanto «foram» concorda com «os avisos»."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "fuga_ao_comando",
+          "explanation": "A reescrita troca o fato passado por previsão."
+        }
+      }
+    },
+    {
+      "id": "por-n2-t05-l03-q07",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "context": "«A confirmação dos horários, depois das duas verificações, chegaram. Haviam vagas para os usuários que a equipe cadastrou».",
+      "sourceCitation": "Método Alpha. Situação didática autoral para esta questão.",
+      "command": "Qual versão corrige as construções sem alterar agentes, quantidade ou ordem?",
+      "options": {
+        "A": "«A confirmação dos horários chegaram. Haviam vagas para os usuários que a equipe cadastrou».",
+        "B": "«A confirmação dos horários, depois das duas verificações, chegou. Havia vagas para os usuários que a equipe cadastrou».",
+        "C": "«As confirmações chegaram antes das verificações. Não havia vagas».",
+        "D": "«Os horários chegaram, e os usuários tinham vagas».",
+        "E": "«Havia vagas para todas as pessoas, mesmo sem cadastro»."
+      },
+      "answer": "B",
+      "resolutionSummary": "O núcleo «confirmação» é singular, haver existencial é impessoal e «a equipe» continua sujeito de «cadastrou».",
+      "distractorAnalysis": {
+        "A": {
+          "isCorrect": false,
+          "trapKind": "erro_conceitual",
+          "explanation": "Os dois plurais continuam sem apoio nas estruturas originais."
+        },
+        "B": {
+          "isCorrect": true,
+          "explanation": "O núcleo «confirmação» é singular, haver existencial é impessoal e «a equipe» continua sujeito de «cadastrou»."
+        },
+        "C": {
+          "isCorrect": false,
+          "trapKind": "contradicao",
+          "explanation": "A versão muda cardinalidade, relação temporal e disponibilidade."
+        },
+        "D": {
+          "isCorrect": false,
+          "trapKind": "reducionismo",
+          "explanation": "A reconstrução elimina o referente «confirmação» e a ação de cadastrar pela equipe."
+        },
+        "E": {
+          "isCorrect": false,
+          "trapKind": "extrapolacao",
+          "explanation": "O alcance foi ampliado em relação aos usuários cadastrados."
+        }
+      }
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "por-n2-t05-l03-c01",
+      "kind": "definicao",
+      "front": "Como testar o núcleo de «a confirmação dos horários atualizados»?",
+      "back": "Retire provisoriamente a expansão «dos horários atualizados». O núcleo é «confirmação»."
+    },
+    {
+      "id": "por-n2-t05-l03-c02",
+      "kind": "relacao",
+      "front": "Por que «restam duas vagas» difere de «há duas vagas» quanto à concordância?",
+      "back": "Em «restam», «duas vagas» é sujeito. Haver com sentido de existir é impessoal."
+    },
+    {
+      "id": "por-n2-t05-l03-c03",
+      "kind": "definicao",
+      "front": "Qual forma usar em «faz dois meses» para expressar tempo decorrido?",
+      "back": "«Faz», no singular, porque fazer com esse valor é impessoal."
+    },
+    {
+      "id": "por-n2-t05-l03-c04",
+      "kind": "pegadinha",
+      "front": "O verbo de uma oração encaixada precisa concordar com o sujeito da oração principal?",
+      "back": "Não. Identifique de qual oração cada verbo faz parte e localize seu próprio sujeito."
+    }
+  ]
+}
