@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t02-l02",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Velocidade escalar média, velocidade relativa e ultrapassagens",
+  "subtitle": "Definição v_m = Δs/Δt, média harmônica em trechos iguais, velocidade relativa (v_A ± v_B) e travessia/ultrapassagem de corpos extensos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular a **velocidade escalar média ($v_m = \\Delta s / \\Delta t$)** em viagens com múltiplas etapas e paradas (incluindo o tempo parado no denominador $\\Delta t_{\\text{total}}$!).",
+    "Reconhecer quando a velocidade média é **média harmônica** ($v_m = \\frac{2v_1 v_2}{v_1 + v_2}$, para distâncias iguais) versus **média aritmética** ($v_m = \\frac{v_1 + v_2}{2}$, para tempos iguais).",
+    "Resolver problemas de **velocidade relativa** (mesmo sentido: $|v_A - v_B|$; sentidos opostos: $v_A + v_B$) e de **ultrapassagem/travessia de corpos extensos** (distância efetiva $= L_1 + L_2$)."
+  ],
+  "prerequisites": ["fis-n1-t02-l01"],
+  "theory": {
+    "hook": "Você dirige de uma cidade a outra a $60\\text{ km/h}$ e volta pelo mesmo caminho a $40\\text{ km/h}$. Qual foi sua velocidade média na viagem inteira? A armadilha número 1 da Cinemática no ENEM é responder $50\\text{ km/h}$! Como você passou **mais tempo** na volta mais lenta, a velocidade média real é **menor que $50$**: exatamente **$48\\text{ km/h}$**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Velocidade Média, Trechos Iguais e Velocidade Relativa",
+        "latex": "v_m = \\frac{\\Delta s_{\\text{total}}}{\\Delta t_{\\text{total}}}, \\qquad d_1 = d_2 \\implies v_m = \\frac{2v_1 v_2}{v_1 + v_2}, \\qquad v_{\\text{rel}} = \\begin{cases} |v_A - v_B| & \\text{(mesmo sentido)} \\\\ v_A + v_B & \\text{(sentidos opostos)} \\end{cases}",
+        "variables": [
+          { "symbol": "\\Delta t_{\\text{total}}", "meaning": "Tempo total decorrido da partida à chegada (INCLUI paradas para almoço, pedágio ou abastecimento!)", "unitSI": "s" },
+          { "symbol": "v_{\\text{rel}}", "meaning": "Velocidade de aproximação ou afastamento de um móvel em relação ao outro", "unitSI": "m/s" },
+          { "symbol": "L_1 + L_2", "meaning": "Distância total que deve ser percorrida para um corpo extenso de tamanho L₁ atravessar ou ultrapassar completamente outro de tamanho L₂", "unitSI": "m" }
+        ],
+        "proportionality": "Em **ultrapassagem total** de dois corpos extensos (ex.: caminhão de $20\\text{ m}$ ultrapassando ônibus de $15\\text{ m}$, ou trem de $180\\text{ m}$ cruzando ponte de $120\\text{ m}$), a frente entra no início e a traseira só sai no fim: portanto **$d_{\\text{efetiva}} = L_1 + L_2$** e **$t = \\frac{L_1 + L_2}{v_{\\text{rel}}}$**!",
+        "conditions": "Atenção ao contraste clássico: $v_m = \\frac{v_1 + v_2}{2}$ (média aritmética) **só vale** quando os dois trechos duram o **mesmo tempo** ($\\Delta t_1 = \\Delta t_2$). Para a **mesma distância** ($d_1 = d_2$), vale sempre a média harmônica $\\frac{2v_1 v_2}{v_1 + v_2}$ (sempre menor que a média aritmética!)."
+      },
+      {
+        "type": "concept",
+        "title": "Por Que Paradas e Trechos Lentos Puxam a Velocidade Média Para Baixo",
+        "intuition": "Imagine andar $100\\text{ km}$ em $1\\text{ h}$ ($100\\text{ km/h}$) e depois ficar $1\\text{ h}$ parado no restaurante ($0\\text{ km/h}$). Seu tempo total virou $2\\text{ h}$ para os mesmos $100\\text{ km}$, derrubando sua velocidade média para $50\\text{ km/h}$! O tempo parado nunca desaparece do denominador $\\Delta t_{\\text{total}}$.",
+        "formalDefinition": "Em radares de **velocidade média** (comuns em rodovias e questões do ENEM), o sistema registra apenas os instantes de passagem pelos pórticos $A$ e $B$ (distantes $D$) e aplica $v_m = D / (t_B - t_A)$ — por isso, mesmo reduzindo a velocidade no segundo pórtico, um motorista que correu demais no trecho anterior pode exceder o limite médio."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve duas velocidades v₁ e v₂ em uma viagem, ou um trem/caminhão atravessando uma ponte ou ultrapassando outro veículo.",
+        "rule": "1) Em viagens com etapas, calcule sempre **$\\Delta s_{\\text{total}}$** e **$\\Delta t_{\\text{total}}$** (somando paradas!) — nunca chute média aritmética sem confirmar $\\Delta t_1 = \\Delta t_2$! 2) Em ultrapassagem/travessia de corpos extensos, aplique direto **$t = \\frac{L_1 + L_2}{v_{\\text{rel}}}$** (lembrando de converter $\\text{km/h} \\to \\text{m/s}$!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t02-l02-ex01",
+      "title": "Velocidade média em viagem com dois trechos e parada intermediária",
+      "statement": "Um ônibus viaja de A até B percorrendo 120 km a 60 km/h, faz uma parada de 30 minutos em um posto e percorre os 180 km finais a 90 km/h. Qual foi a velocidade escalar média do ônibus na viagem completa?",
+      "extractedData": [
+        "Trecho 1: $d_1 = 120\\text{ km}$, $v_1 = 60\\text{ km/h} \\implies \\Delta t_1 = 2\\text{ h}$",
+        "Parada: $d_2 = 0$, $\\Delta t_2 = 30\\text{ min} = 0{,}5\\text{ h}$",
+        "Trecho 3: $d_3 = 180\\text{ km}$, $v_3 = 90\\text{ km/h} \\implies \\Delta t_3 = 2\\text{ h}$"
+      ],
+      "strategy": "Somar todas as distâncias ($\\Delta s_{\\text{total}}$) e todos os tempos incluindo a parada ($\\Delta t_{\\text{total}}$), e dividir um pelo outro.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a distância total e o tempo total (sem esquecer a parada de $0{,}5\\text{ h}$):",
+          "expression": "$\\Delta s_{\\text{total}} = 120 + 0 + 180 = 300\\text{ km}; \\qquad \\Delta t_{\\text{total}} = 2 + 0{,}5 + 2 = 4{,}5\\text{ h}$"
+        },
+        {
+          "reasoning": "Dividimos $\\Delta s_{\\text{total}}$ por $\\Delta t_{\\text{total}}$:",
+          "expression": "$v_m = \\frac{300}{4{,}5} = \\frac{600}{9} = \\frac{200}{3} \\approx 66{,}7\\text{ km/h}$"
+        }
+      ],
+      "sanityCheck": "Sem a parada seria $300 / 4 = 75\\text{ km/h}$; a parada de meia hora derruba a média para $66{,}7\\text{ km/h}$ ✓!",
+      "conclusion": "A velocidade escalar média da viagem completa foi aproximadamente 66,7 km/h."
+    },
+    {
+      "id": "fis-n1-t02-l02-ex02",
+      "title": "Tempo de ultrapassagem completa entre dois veículos na rodovia",
+      "statement": "Um carro de 5 m de comprimento trafega a 108 km/h e inicia a ultrapassagem de um caminhão de 15 m que trafega no mesmo sentido a 72 km/h. Quanto tempo dura a ultrapassagem completa (desde o instante em que a frente do carro alcança a traseira do caminhão até a traseira do carro superar a frente do caminhão)?",
+      "extractedData": [
+        "$L_{\\text{carro}} = 5\\text{ m}$, $L_{\\text{cam}} = 15\\text{ m} \\implies d_{\\text{ef}} = 5 + 15 = 20\\text{ m}$",
+        "$v_{\\text{carro}} = 108\\text{ km/h} = 30\\text{ m/s}$, $v_{\\text{cam}} = 72\\text{ km/h} = 20\\text{ m/s}$"
+      ],
+      "strategy": "Usar a velocidade relativa no mesmo sentido ($v_{\\text{rel}} = v_{\\text{carro}} - v_{\\text{cam}}$) e a distância efetiva $L_1 + L_2$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a velocidade relativa no SI (mesmo sentido = subtrai):",
+          "expression": "$v_{\\text{rel}} = 30 - 20 = 10\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Dividimos a soma dos comprimentos ($L_1 + L_2 = 20\\text{ m}$) por $v_{\\text{rel}}$:",
+          "expression": "$\\Delta t = \\frac{L_1 + L_2}{v_{\\text{rel}}} = \\frac{5 + 15}{10} = 2{,}0\\text{ s}$"
+        }
+      ],
+      "sanityCheck": "Em $2\\text{ s}$, o carro anda $60\\text{ m}$ e o caminhão anda $40\\text{ m}$; a vantagem ganha pelo carro é $60 - 40 = 20\\text{ m} = 5 + 15\\text{ m}$ ✓!",
+      "conclusion": "A ultrapassagem completa dura exatamente 2,0 segundos."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t02-l02-tr01",
+      "title": "Calcular média aritmética (v₁ + v₂)/2 quando as DISTÂNCIAS são iguais",
+      "mistake": "Em um trajeto de ida a $60\\text{ km/h}$ e volta a $40\\text{ km/h}$, responder $(60 + 40)/2 = 50\\text{ km/h}$ em vez da média harmônica $\\frac{2\\cdot 60\\cdot 40}{60 + 40} = 48\\text{ km/h}$.",
+      "fix": "Média aritmética só serve para **tempos iguais**! Para **distâncias iguais**, use **$v_m = \\frac{2v_1 v_2}{v_1 + v_2}$** (ou invente uma distância conveniente como o MMC de $v_1$ e $v_2$!)."
+    },
+    {
+      "id": "fis-n1-t02-l02-tr02",
+      "title": "Esquecer o comprimento do próprio trem ao atravessar uma ponte ou túnel",
+      "mistake": "Para um trem de $150\\text{ m}$ atravessando completamente uma ponte de $250\\text{ m}$, usar $\\Delta s = 250\\text{ m}$ em vez de $250 + 150 = 400\\text{ m}$.",
+      "fix": "A travessia só termina quando o **último vagão** sai da ponte: some sempre **$L_{\\text{trem}} + L_{\\text{ponte}}$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t02-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um automóvel percorre $180\\text{ km}$ em $2\\text{ h} 15\\text{ min}$. Sua velocidade escalar média nesse percurso é:",
+      "options": {
+        "A": "$75\\text{ km/h}$.",
+        "B": "$80\\text{ km/h}$.",
+        "C": "$83{,}7\\text{ km/h}$.",
+        "D": "$90\\text{ km/h}$.",
+        "E": "$72\\text{ km/h}$."
+      },
+      "answer": "B",
+      "resolution": "Convertemos $2\\text{ h} 15\\text{ min} = 2{,}25\\text{ h}$ (atenção: $15\\text{ min} = 1/4\\text{ h} = 0{,}25\\text{ h}$, nunca $2{,}15\\text{ h}$!). Logo $v_m = \\frac{180}{2{,}25} = 80\\text{ km/h}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um ciclista sobe uma ladeira a $10\\text{ km/h}$ e desce pelo **mesmo trajeto** a $30\\text{ km/h}$. Qual foi sua velocidade escalar média no percurso completo de ida e volta?",
+      "options": {
+        "A": "$20\\text{ km/h}$.",
+        "B": "$18\\text{ km/h}$.",
+        "C": "$12\\text{ km/h}$.",
+        "D": "$15\\text{ km/h}$.",
+        "E": "$25\\text{ km/h}$."
+      },
+      "answer": "D",
+      "resolution": "Como as distâncias de ida e volta são iguais, aplicamos a média harmônica: $v_m = \\frac{2 \\cdot 10 \\cdot 30}{10 + 30} = \\frac{600}{40} = 15\\text{ km/h}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t02-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Dois trens trafegam em trilhos paralelos e em **sentidos opostos**, com velocidades de $70\\text{ km/h}$ e $50\\text{ km/h}$ em relação ao solo. O módulo da velocidade relativa de aproximação entre eles é:",
+      "options": {
+        "A": "$20\\text{ km/h}$.",
+        "B": "$60\\text{ km/h}$.",
+        "C": "$100\\text{ km/h}$.",
+        "D": "$35\\text{ km/h}$.",
+        "E": "$120\\text{ km/h}$."
+      },
+      "answer": "E",
+      "resolution": "Para móveis em sentidos opostos, a velocidade relativa de aproximação é a soma dos módulos: $v_{\\text{rel}} = 70 + 50 = 120\\text{ km/h}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t02-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um trem de $180\\text{ m}$ de comprimento viaja a $72\\text{ km/h}$ ($20\\text{ m/s}$). Quanto tempo ele leva para atravessar **completamente** uma ponte de $220\\text{ m}$ de extensão?",
+      "options": {
+        "A": "$20\\text{ s}$.",
+        "B": "$11\\text{ s}$.",
+        "C": "$9\\text{ s}$.",
+        "D": "$5{,}5\\text{ s}$.",
+        "E": "$18\\text{ s}$."
+      },
+      "answer": "A",
+      "resolution": "A distância efetiva para travessia total é a soma dos comprimentos: $d = L_{\\text{trem}} + L_{\\text{ponte}} = 180 + 220 = 400\\text{ m}$. Logo $\\Delta t = \\frac{400}{20} = 20\\text{ s}$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t02-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em uma rodovia equipada com radar de velocidade média, dois pórticos estão separados por $30\\text{ km}$ e o limite permitido é $100\\text{ km/h}$. Um motorista percorre os primeiros $15\\text{ km}$ a $120\\text{ km/h}$ e, ao perceber o segundo pórtico, reduz para $75\\text{ km/h}$ nos $15\\text{ km}$ finais.",
+      "command": "A velocidade média registrada pelo sistema nesse trecho de $30\\text{ km}$ é mais próxima de:",
+      "options": {
+        "A": "$97{,}5\\text{ km/h}$ (dentro do limite).",
+        "B": "$92{,}3\\text{ km/h}$ (dentro do limite).",
+        "C": "$102{,}0\\text{ km/h}$ (acima do limite).",
+        "D": "$85{,}0\\text{ km/h}$ (dentro do limite).",
+        "E": "$100{,}0\\text{ km/h}$ (no limite exato)."
+      },
+      "answer": "B",
+      "resolution": "Como os dois trechos têm a mesma distância ($15\\text{ km}$ cada), aplicamos a média harmônica: $v_m = \\frac{2 \\cdot 120 \\cdot 75}{120 + 75} = \\frac{18\\,000}{195} \\approx 92{,}3\\text{ km/h}$, ficando abaixo do limite de $100\\text{ km/h}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma composição ferroviária de carga com $240\\text{ m}$ de comprimento percorre um trecho retilíneo com velocidade constante de $54\\text{ km/h}$ e atravessa completamente um túnel em exatamente $40\\text{ s}$.",
+      "command": "Qual é o comprimento desse túnel?",
+      "options": {
+        "A": "$600\\text{ m}$.",
+        "B": "$840\\text{ m}$.",
+        "C": "$360\\text{ m}$.",
+        "D": "$480\\text{ m}$.",
+        "E": "$240\\text{ m}$."
+      },
+      "answer": "C",
+      "resolution": "Convertemos a velocidade: $54\\text{ km/h} \\div 3{,}6 = 15\\text{ m/s}$. A distância total percorrida na travessia completa é $d = v \\cdot t = 15 \\times 40 = 600\\text{ m} = L_{\\text{trem}} + L_{\\text{túnel}}$. Logo $L_{\\text{túnel}} = 600 - 240 = 360\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t02-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um motorista precisa percorrer $240\\text{ km}$ em exatamente $3$ horas para chegar no horário a um compromisso. Na primeira metade do tempo ($1{,}5\\text{ h}$), devido ao trânsito intenso, ele conseguiu manter velocidade média de apenas $60\\text{ km/h}$.",
+      "command": "Qual velocidade média mínima ele precisará manter na segunda metade do tempo ($1{,}5\\text{ h}$ restantes) para chegar exatamente no horário?",
+      "options": {
+        "A": "$80\\text{ km/h}$.",
+        "B": "$90\\text{ km/h}$.",
+        "C": "$120\\text{ km/h}$.",
+        "D": "$100\\text{ km/h}$.",
+        "E": "$110\\text{ km/h}$."
+      },
+      "answer": "D",
+      "resolution": "Na primeira $1{,}5\\text{ h}$ ele percorreu $60 \\times 1{,}5 = 90\\text{ km}$, restando $240 - 90 = 150\\text{ km}$ para cumprir em $1{,}5\\text{ h}$: $v_2 = \\frac{150}{1{,}5} = 100\\text{ km/h}$ (também direto pela média aritmética pois os tempos são iguais: $(60 + v_2)/2 = 80 \\implies v_2 = 100\\text{ km/h}$, alternativa D)."
+    },
+    {
+      "id": "fis-n1-t02-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em uma rodovia de pista simples, um carro de $4\\text{ m}$ a $90\\text{ km/h}$ ($25\\text{ m/s}$) inicia a ultrapassagem de uma carreta bitrem de $26\\text{ m}$ que trafega no mesmo sentido a $72\\text{ km/h}$ ($20\\text{ m/s}$). O carro inicia a manobra encostado atrás da carreta e retorna à faixa assim que sua traseira supera a frente da carreta.",
+      "command": "Qual é a distância percorrida pelo **carro em relação ao asfalto** durante essa ultrapassagem completa?",
+      "options": {
+        "A": "$30\\text{ m}$.",
+        "B": "$120\\text{ m}$.",
+        "C": "$180\\text{ m}$.",
+        "D": "$90\\text{ m}$.",
+        "E": "$150\\text{ m}$."
+      },
+      "answer": "E",
+      "resolution": "Primeiro achamos o tempo da ultrapassagem: $v_{\\text{rel}} = 25 - 20 = 5\\text{ m/s}$ e $d_{\\text{ef}} = 4 + 26 = 30\\text{ m} \\implies \\Delta t = \\frac{30}{5} = 6\\text{ s}$. Em relação ao asfalto, o carro roda a $25\\text{ m/s}$ durante $6\\text{ s}$: $d_{\\text{asfalto}} = 25 \\times 6 = 150\\text{ m}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t02-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma escada rolante de um aeroporto transporta uma pessoa parada sobre ela de uma ponta à outra em $30\\text{ s}$. Quando a escada está desligada, a mesma pessoa caminha sobre os degraus de uma ponta à outra em $60\\text{ s}$.",
+      "command": "Se a pessoa caminhar no mesmo ritmo **enquanto a escada rolante estiver ligada** no mesmo sentido, em quanto tempo ela atravessará de uma ponta à outra?",
+      "options": {
+        "A": "$20\\text{ s}$.",
+        "B": "$45\\text{ s}$.",
+        "C": "$15\\text{ s}$.",
+        "D": "$30\\text{ s}$.",
+        "E": "$25\\text{ s}$."
+      },
+      "answer": "A",
+      "resolution": "As velocidades no mesmo sentido se somam! Sendo $L$ o comprimento da escada: $v_{\\text{total}} = v_{\\text{esc}} + v_{\\text{pess}} = \\frac{L}{30} + \\frac{L}{60} = \\frac{3L}{60} = \\frac{L}{20}$. Logo o tempo de travessia é $t = \\frac{L}{v_{\\text{total}}} = 20\\text{ s}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t02-l02-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula da velocidade escalar média para dois trechos de **mesma distância** ($d_1 = d_2$) com velocidades $v_1$ e $v_2$?",
+      "back": "Média harmônica: $v_m = \\frac{2v_1 v_2}{v_1 + v_2}$ (sempre **menor** que a média aritmética $(v_1 + v_2)/2$!)."
+    },
+    {
+      "id": "fis-n1-t02-l02-ak02",
+      "kind": "relacao",
+      "front": "Quando podemos usar a média aritmética $v_m = \\frac{v_1 + v_2}{2}$ para a velocidade média de dois trechos?",
+      "back": "Apenas quando os dois trechos têm a **mesma duração de tempo** ($\\Delta t_1 = \\Delta t_2$) — nunca quando têm a mesma distância!"
+    },
+    {
+      "id": "fis-n1-t02-l02-ak03",
+      "kind": "formula",
+      "front": "Como calcular a velocidade relativa $v_{\\text{rel}}$ entre dois móveis $A$ e $B$ em mesma direção?",
+      "back": "**Mesmo sentido:** $v_{\\text{rel}} = |v_A - v_B|$ (subtrai). **Sentidos opostos:** $v_{\\text{rel}} = v_A + v_B$ (soma)."
+    },
+    {
+      "id": "fis-n1-t02-l02-ak04",
+      "kind": "formula",
+      "front": "Como calcular o tempo de ultrapassagem (ou travessia completa) de dois corpos extensos de comprimentos $L_1$ e $L_2$?",
+      "back": "$\\Delta t = \\frac{L_1 + L_2}{v_{\\text{rel}}}$ — sempre **some** os dois comprimentos (ou $L_{\\text{trem}} + L_{\\text{ponte}}$)!"
+    },
+    {
+      "id": "fis-n1-t02-l02-ak05",
+      "kind": "pegadinha",
+      "front": "Ao calcular a velocidade média de uma viagem que teve uma parada de $30\\text{ min}$, o tempo parado entra na conta?",
+      "back": "**Sim!** O denominador é sempre o **tempo total decorrido** ($\\Delta t_{\\text{total}}$), incluindo todas as paradas — e lembre que $15\\text{ min} = 0{,}25\\text{ h}$, não $0{,}15\\text{ h}$!"
+    },
+    {
+      "id": "fis-n1-t02-l02-ak06",
+      "kind": "relacao",
+      "front": "Como descobrir a distância percorrida por um carro **em relação ao asfalto** durante uma ultrapassagem?",
+      "back": "1º ache o tempo $\\Delta t = \\frac{L_1 + L_2}{v_{\\text{rel}}}$; 2º multiplique esse tempo pela velocidade do **carro em relação ao solo**: $d_{\\text{solo}} = v_{\\text{carro}} \\cdot \\Delta t$."
+    }
+  ]
+}

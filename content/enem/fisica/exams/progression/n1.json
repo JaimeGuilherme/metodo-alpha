@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-exame",
+  "kind": "progression",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "profile": "exatas_natureza",
+  "title": "Exame de Progressão — Física Nível 1 (Mecânica Completa)",
+  "instructions": "Resolva 24 questões sorteadas deste banco interdisciplinar de 30 questões cobrindo integralmente a Mecânica do ENEM (T00 a T08) em até 72 minutos. Aprovação exige pelo menos 70% de acerto global e no mínimo 80% de acerto nas questões fáceis (coerência TRI).",
+  "drawCount": 24,
+  "timeLimitMinutes": 72,
+  "scoring": {
+    "passPercent": 70,
+    "minEasyPercent": 80,
+    "strataMix": {
+      "facil": 0.4,
+      "medio": 0.4,
+      "dificil": 0.2
+    }
+  },
+  "questionPool": [
+    {
+      "id": "fis-n1-exame-q01",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um drone de monitoramento ambiental sobrevoa uma reserva florestal com velocidade de cruzeiro constante de $54\\text{ km/h}$ durante $20\\text{ minutos}$ de inspeção contínua em linha reta.",
+      "command": "Em unidades do Sistema Internacional (SI), a velocidade do drone e a distância total percorrida nesse trecho correspondem, respectivamente, a:",
+      "options": {
+        "A": "$15\\text{ m/s}$ e $18\\,000\\text{ m}$.",
+        "B": "$15\\text{ m/s}$ e $300\\text{ m}$.",
+        "C": "$54\\text{ m/s}$ e $18\\,000\\text{ m}$.",
+        "D": "$194{,}4\\text{ m/s}$ e $64\\,800\\text{ m}$.",
+        "E": "$12\\text{ m/s}$ e $14\\,400\\text{ m}$."
+      },
+      "answer": "A",
+      "resolution": "Convertendo para o SI: $v = 54 / 3{,}6 = 15\\text{ m/s}$ e $\\Delta t = 20 \\cdot 60 = 1\\,200\\text{ s}$. No MU, $\\Delta s = v \\cdot \\Delta t = 15 \\cdot 1\\,200 = 18\\,000\\text{ m}$ ($18\\text{ km}$)."
+    },
+    {
+      "id": "fis-n1-exame-q02",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um relatório de saneamento estima que o vazamento anual em tubulações antigas de uma metrópole desperdice cerca de $4{,}2 \\times 10^7\\text{ m}^3$ de água tratada por ano ($1\\text{ m}^3 = 1\\,000\\text{ L}$).",
+      "command": "Utilizando o critério científico de corte $\\sqrt{10} \\approx 3{,}16$, a ordem de grandeza do volume anual desperdiçado, expresso em **litros**, é:",
+      "options": {
+        "A": "$10^9\\text{ L}$",
+        "B": "$10^{11}\\text{ L}$",
+        "C": "$10^{10}\\text{ L}$",
+        "D": "$10^7\\text{ L}$",
+        "E": "$10^8\\text{ L}$"
+      },
+      "answer": "B",
+      "resolution": "Convertendo para litros: $V = 4{,}2 \\times 10^7 \\cdot 10^3 = 4{,}2 \\times 10^{10}\\text{ L}$. Como a mantissa $4{,}2 > 3{,}16$, soma-se $1$ ao expoente, resultando em ordem de grandeza $10^{11}\\text{ L}$."
+    },
+    {
+      "id": "fis-n1-exame-q03",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um barco de travessia aponta seu motor perpendicularmente às margens paralelas de um rio, desenvolvendo velocidade própria de $4{,}0\\text{ m/s}$ em relação à água, enquanto a correnteza arrasta a água paralelamente às margens a $3{,}0\\text{ m/s}$.",
+      "command": "O módulo da velocidade resultante do barco em relação a um observador parado na margem terrestre é:",
+      "options": {
+        "A": "$1{,}0\\text{ m/s}$",
+        "B": "$3{,}5\\text{ m/s}$",
+        "C": "$5{,}0\\text{ m/s}$",
+        "D": "$7{,}0\\text{ m/s}$",
+        "E": "$12\\text{ m/s}$"
+      },
+      "answer": "C",
+      "resolution": "Como a velocidade própria do barco ($4{,}0\\text{ m/s}$) e a velocidade da correnteza ($3{,}0\\text{ m/s}$) são perpendiculares entre si, aplica-se Pitágoras: $v_R = \\sqrt{4{,}0^2 + 3{,}0^2} = \\sqrt{25} = 5{,}0\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-exame-q04",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma composição ferroviária de $120\\text{ m}$ de comprimento mantém velocidade escalar constante de $20\\text{ m/s}$ ao atravessar completamente um viaduto retilíneo de $280\\text{ m}$ de extensão.",
+      "command": "O intervalo de tempo decorrido desde a entrada da frente da locomotiva no viaduto até a saída completa do último vagão é de:",
+      "options": {
+        "A": "$6{,}0\\text{ s}$",
+        "B": "$8{,}0\\text{ s}$",
+        "C": "$14\\text{ s}$",
+        "D": "$20\\text{ s}$",
+        "E": "$40\\text{ s}$"
+      },
+      "answer": "D",
+      "resolution": "Para a travessia completa de um corpo extenso, a frente do trem deve percorrer a soma dos comprimentos: $\\Delta s = L_{\\text{trem}} + L_{\\text{viaduto}} = 120 + 280 = 400\\text{ m}$. Assim, $\\Delta t = 400 / 20 = 20\\text{ s}$."
+    },
+    {
+      "id": "fis-n1-exame-q05",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Durante um experimento em câmara de vácuo, uma esfera de chumbo de $200\\text{ g}$ e uma pena de ave de $2\\text{ g}$ são abandonadas simultaneamente do repouso de uma mesma altura de $5{,}0\\text{ m}$ ($g = 10\\text{ m/s}^2$).",
+      "command": "No interior da câmara evacuada (sem resistência do ar), observa-se que:",
+      "options": {
+        "A": "a esfera atinge o fundo em $0{,}1\\text{ s}$ e a pena leva $10\\text{ s}$.",
+        "B": "a esfera chega com velocidade $10$ vezes maior que a pena.",
+        "C": "ambas flutuam sem cair devido à ausência de pressão atmosférica.",
+        "D": "a pena cai primeiro por sofrer menor atração inercial.",
+        "E": "ambas atingem o fundo juntas após $1{,}0\\text{ s}$, com velocidade de $10\\text{ m/s}$."
+      },
+      "answer": "E",
+      "resolution": "Na queda livre no vácuo, todos os corpos caem com a mesma aceleração $g = 10\\text{ m/s}^2$, independentemente da massa. De $H = \\frac{1}{2}gt^2 \\implies 5{,}0 = 5t^2 \\implies t = 1{,}0\\text{ s}$, e $v = gt = 10\\text{ m/s}$ para ambas."
+    },
+    {
+      "id": "fis-n1-exame-q06",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Nos bancos automotivos, o apoio de cabeça ajustado na altura correta dos olhos é um item obrigatório de segurança passiva para evitar a lesão cervical conhecida como 'efeito chicote' em acidentes urbanos.",
+      "command": "Pela 1ª Lei de Newton (Inércia), o apoio de cabeça protege o pescoço especificamente quando o automóvel:",
+      "options": {
+        "A": "sofre uma colisão traseira, sendo bruscamente empurrado para frente enquanto a cabeça tende a permanecer em repouso relativo ao solo.",
+        "B": "freia bruscamente em um semáforo, projetando o tronco para trás contra o encosto.",
+        "C": "mantém velocidade constante de $100\\text{ km/h}$ em rodovia reta.",
+        "D": "realiza uma curva fechada para a esquerda em baixa velocidade.",
+        "E": "desce uma ladeira em ponto morto com aceleração constante."
+      },
+      "answer": "A",
+      "resolution": "Na colisão traseira, o banco empurra o tronco repentinamente para frente, mas a cabeça tende por inércia a permanecer onde estava (inclinando-se violentamente para trás em relação ao tronco caso não haja o apoio de cabeça)."
+    },
+    {
+      "id": "fis-n1-exame-q07",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Um livro de Física permanece em repouso sobre o tampo horizontal de uma escrivaninha, sujeito à força Peso $\\vec{P}$ (exercida pela Terra) e à força Normal $\\vec{N}$ (exercida pela mesa).",
+      "command": "De acordo com a 3ª Lei de Newton, a reação ao Peso $\\vec{P}$ do livro está aplicada:",
+      "options": {
+        "A": "no próprio livro, sendo exatamente a força Normal $\\vec{N}$.",
+        "B": "no centro de massa da Terra, sendo a força gravitacional com que o livro atrai a Terra para cima.",
+        "C": "na superfície da escrivaninha, comprimindo a madeira para baixo.",
+        "D": "nos pés da escrivaninha em contato com o piso da sala.",
+        "E": "no ar acima do livro, equilibrando a pressão atmosférica."
+      },
+      "answer": "B",
+      "resolution": "Pares de ação e reação têm sempre a mesma natureza e atuam nos dois corpos que interagem: se o Peso é a Terra puxando o livro para baixo, a reação é o livro puxando a Terra gravitacionalmente para cima."
+    },
+    {
+      "id": "fis-n1-exame-q08",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Em pistas molhadas, motoristas sem experiência costumam pisar até o fim no pedal de freio de carros antigos, travando completamente as rodas. Nos veículos modernos, o sistema eletrônico ABS modula a pressão hidráulica para impedir esse travamento.",
+      "command": "Impedir o travamento das rodas reduz a distância de frenagem principalmente porque:",
+      "options": {
+        "A": "anula a inércia do veículo durante a desaceleração.",
+        "B": "converte o atrito estático em atrito cinético, que é sempre maior.",
+        "C": "mantém o contato pneu–asfalto sob regime de atrito estático máximo, superior ao atrito cinético de derrapagem.",
+        "D": "aumenta a força peso do automóvel sobre o eixo dianteiro.",
+        "E": "elimina o tempo de reação humana antes de acionar os freios."
+      },
+      "answer": "C",
+      "resolution": "Sem escorregamento no ponto instantâneo de contato da roda que gira, atua o atrito estático ($\\mu_e > \\mu_c$), garantindo maior desaceleração máxima ($|a| = \\mu_e g$) e manutenção do controle direcional."
+    },
+    {
+      "id": "fis-n1-exame-q09",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um ciclista seleciona em sua bicicleta uma coroa dianteira de $42$ dentes ligada pela corrente a uma catraca traseira de $14$ dentes, solidária (coaxial) à roda traseira.",
+      "command": "A cada $1$ volta completa dada pelo ciclista nos pedais, o número de voltas completadas pela roda traseira é:",
+      "options": {
+        "A": "$1/3$ de volta.",
+        "B": "$1$ volta.",
+        "C": "$2$ voltas.",
+        "D": "$3$ voltas.",
+        "E": "$6$ voltas."
+      },
+      "answer": "D",
+      "resolution": "Pela transmissão por corrente, $f_{\\text{catraca}} = f_{\\text{coroa}} \\cdot (42 / 14) = 3 f_{\\text{coroa}}$. Como a roda traseira compartilha o mesmo eixo da catraca, ela também completa $3$ voltas por pedalada."
+    },
+    {
+      "id": "fis-n1-exame-q10",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C3-H10",
+      "context": "Um aparelho de ar-condicionado eficiente possui potência elétrica média de operação igual a $1\\,200\\text{ W}$ ($1{,}2\\text{ kW}$) e permanece ligado $5\\text{ horas}$ por noite ao longo de $30\\text{ noites}$ no mês.",
+      "command": "Se a tarifa de energia elétrica local custa $\\text{R\\$ }0{,}80$ por $\\text{kWh}$, o custo mensal desse aparelho na fatura é de:",
+      "options": {
+        "A": "$\\text{R\\$ }36{,}00$",
+        "B": "$\\text{R\\$ }48{,}00$",
+        "C": "$\\text{R\\$ }96{,}00$",
+        "D": "$\\text{R\\$ }180{,}00$",
+        "E": "$\\text{R\\$ }144{,}00$"
+      },
+      "answer": "E",
+      "resolution": "O tempo mensal é $5 \\cdot 30 = 150\\text{ h}$. A energia consumida é $E = 1{,}2\\text{ kW} \\cdot 150\\text{ h} = 180\\text{ kWh}$. Multiplicando pela tarifa: $180 \\cdot 0{,}80 = \\text{R\\$ }144{,}00$."
+    },
+    {
+      "id": "fis-n1-exame-q11",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "No salto em altura com queda sobre espesso colchão de espuma, o atleta atinge o colchão com velocidade vertical $v$ e desacelera suavemente até o repouso, sem sofrer lesões.",
+      "command": "Comparado à queda da mesma altura diretamente sobre piso rígido de concreto, o colchão de espuma protege o atleta porque:",
+      "options": {
+        "A": "prolonga o tempo de desaceleração $\\Delta t$, diminuindo a força média de impacto para a mesma variação de quantidade de movimento.",
+        "B": "reduz a zero a quantidade de movimento que o atleta possuía imediatamente antes do toque.",
+        "C": "diminui o impulso total necessário para parar o corpo do atleta.",
+        "D": "anula o trabalho realizado pela força peso durante o voo.",
+        "E": "aumenta a energia cinética final do atleta após o repouso."
+      },
+      "answer": "A",
+      "resolution": "Em ambos os casos o atleta vai de $v$ até $0$, logo $\\Delta Q = I$ é idêntico. A deformação do colchão aumenta $\\Delta t$ e, como $F_m = I / \\Delta t$, reduz drasticamente a força média sobre o corpo."
+    },
+    {
+      "id": "fis-n1-exame-q12",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Para abrir uma lata de tinta cuja tampa está presa por pressão, um pintor encaixa a ponta chata de uma chave de fenda sob a borda da tampa ($F_r$), apoia a haste da chave na beirada metálica da lata ($A$) e empurra o cabo da chave para baixo ($F_p$).",
+      "command": "Nessa operação, a chave de fenda atua como uma alavanca:",
+      "options": {
+        "A": "interpotente, pois a mão fica entre a lata e a tampa.",
+        "B": "interfixa, pois o ponto de apoio na beirada da lata fica entre a ponta na tampa e a mão no cabo.",
+        "C": "inter-resistente, com braço potente menor que o resistente.",
+        "D": "interpotente, multiplicando o deslocamento da ponta sob a tampa.",
+        "E": "sem vantagem mecânica, pois o cabo é mais longo que a ponta."
+      },
+      "answer": "B",
+      "resolution": "A beirada da lata funciona como fulcro/apoio ($A$) situado entre a ponta que ergue a tampa ($F_r$, braço curto) e a mão no cabo ($F_p$, braço longo): trata-se de uma alavanca **interfixa** com alta vantagem mecânica."
+    },
+    {
+      "id": "fis-n1-exame-q13",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H18",
+      "context": "Um motorista trafega a $72\\text{ km/h}$ ($20\\text{ m/s}$) quando avista uma árvore caída na pista. Seu tempo de reação psicotécnica antes de pisar no freio é de $0{,}80\\text{ s}$ (trecho em MU), e em seguida os freios imprimem desaceleração constante de $5{,}0\\text{ m/s}^2$ até parar.",
+      "command": "A distância total percorrida pelo automóvel desde o instante em que o motorista avista a árvore até a parada completa é de:",
+      "options": {
+        "A": "$40\\text{ m}$",
+        "B": "$48\\text{ m}$",
+        "C": "$56\\text{ m}$",
+        "D": "$64\\text{ m}$",
+        "E": "$96\\text{ m}$"
+      },
+      "answer": "C",
+      "resolution": "Durante a reação (MU): $d_1 = v_0 \\cdot t_r = 20 \\cdot 0{,}80 = 16\\text{ m}$. Durante a frenagem (Torricelli, $0 = 20^2 - 2 \\cdot 5{,}0 \\cdot d_2$): $d_2 = 400 / 10 = 40\\text{ m}$. Distância total: $d = 16 + 40 = 56\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-exame-q14",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um armazém logístico, um trator elétrico puxa dois carrinhos acoplados em linha sobre piso horizontal sem atrito: o carrinho dianteiro $A$ ($300\\text{ kg}$) e o carrinho traseiro $B$ ($200\\text{ kg}$), unidos entre si por uma barra rígida horizontal. O trator aplica ao carrinho $A$ uma força horizontal de $1\\,500\\text{ N}$.",
+      "command": "A aceleração do conjunto e a força de tração na barra que puxa o carrinho traseiro $B$ valem, respectivamente:",
+      "options": {
+        "A": "$5{,}0\\text{ m/s}^2$ e $1\\,000\\text{ N}$.",
+        "B": "$3{,}0\\text{ m/s}^2$ e $900\\text{ N}$.",
+        "C": "$3{,}0\\text{ m/s}^2$ e $750\\text{ N}$.",
+        "D": "$3{,}0\\text{ m/s}^2$ e $600\\text{ N}$.",
+        "E": "$2{,}0\\text{ m/s}^2$ e $400\\text{ N}$."
+      },
+      "answer": "D",
+      "resolution": "Visão sistêmica ($m_{\\text{total}} = 300 + 200 = 500\\text{ kg}$): $a = 1\\,500 / 500 = 3{,}0\\text{ m/s}^2$. Isolando apenas o carrinho traseiro $B$, a única força horizontal que o acelera é a tração da barra: $T = m_B \\cdot a = 200 \\cdot 3{,}0 = 600\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-exame-q15",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um passageiro de massa $75\\text{ kg}$ sobe sobre uma balança graduada em newtons no piso de um elevador ($g = 10\\text{ m/s}^2$). Quando o elevador está subindo e freando (retardando) perto do andar de destino com desaceleração de módulo $2{,}0\\text{ m/s}^2$, o passageiro observa o visor.",
+      "command": "Qual é a leitura indicada pela balança (peso aparente / força Normal) durante essa frenagem na subida?",
+      "options": {
+        "A": "$750\\text{ N}$",
+        "B": "$900\\text{ N}$",
+        "C": "$450\\text{ N}$",
+        "D": "$150\\text{ N}$",
+        "E": "$600\\text{ N}$"
+      },
+      "answer": "E",
+      "resolution": "Subindo e freando, o vetor aceleração $\\vec{a}$ aponta **para baixo**! Logo, pela 2ª Lei para baixo: $P - N = ma \\implies N = m(g - a) = 75 \\cdot (10 - 2{,}0) = 75 \\cdot 8{,}0 = 600\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-exame-q16",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um caixote de $25\\text{ kg}$ desce uma rampa retilínea inclinada de $37^\\circ$ com a horizontal ($\\operatorname{sen} 37^\\circ = 0{,}60$; $\\cos 37^\\circ = 0{,}80$; $g = 10\\text{ m/s}^2$), apresentando coeficiente de atrito cinético $\\mu_c = 0{,}25$ com o piso da rampa.",
+      "command": "A aceleração escalar de descida do caixote ao longo da rampa vale:",
+      "options": {
+        "A": "$4{,}0\\text{ m/s}^2$",
+        "B": "$6{,}0\\text{ m/s}^2$",
+        "C": "$2{,}0\\text{ m/s}^2$",
+        "D": "$3{,}5\\text{ m/s}^2$",
+        "E": "$8{,}0\\text{ m/s}^2$"
+      },
+      "answer": "A",
+      "resolution": "No plano inclinado com atrito cinético: $a = g(\\operatorname{sen} 37^\\circ - \\mu_c \\cos 37^\\circ) = 10 \\cdot (0{,}60 - 0{,}25 \\cdot 0{,}80) = 10 \\cdot (0{,}60 - 0{,}20) = 4{,}0\\text{ m/s}^2$."
+    },
+    {
+      "id": "fis-n1-exame-q17",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma alça viária plana horizontal possui raio de curvatura $R = 45\\text{ m}$ ($g = 10\\text{ m/s}^2$). Em dias chuvosos, uma película de água reduz o coeficiente de atrito estático lateral entre os pneus e o pavimento para $\\mu_e = 0{,}50$.",
+      "command": "A máxima velocidade escalar, em $\\text{km/h}$, com que um veículo pode contornar essa alça sob chuva sem derrapar é:",
+      "options": {
+        "A": "$15\\text{ km/h}$",
+        "B": "$54\\text{ km/h}$",
+        "C": "$45\\text{ km/h}$",
+        "D": "$72\\text{ km/h}$",
+        "E": "$81\\text{ km/h}$"
+      },
+      "answer": "B",
+      "resolution": "Em curva plana: $v_{\\text{máx}} = \\sqrt{\\mu_e g R} = \\sqrt{0{,}50 \\cdot 10 \\cdot 45} = \\sqrt{225} = 15\\text{ m/s}$. Convertendo para $\\text{km/h}$: $15 \\cdot 3{,}6 = 54\\text{ km/h}$."
+    },
+    {
+      "id": "fis-n1-exame-q18",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um automóvel de $1\\,000\\text{ kg}$ passa a $12\\text{ m/s}$ pelo ponto mais alto de uma ponte convexa (lombada circular) cujo raio de curvatura vertical é $R = 36\\text{ m}$ ($g = 10\\text{ m/s}^2$).",
+      "command": "A intensidade da força Normal exercida pelo pavimento da ponte sobre o automóvel no ponto mais alto é:",
+      "options": {
+        "A": "$10\\,000\\text{ N}$",
+        "B": "$14\\,000\\text{ N}$",
+        "C": "$6\\,000\\text{ N}$",
+        "D": "$4\\,000\\text{ N}$",
+        "E": "$8\\,000\\text{ N}$"
+      },
+      "answer": "C",
+      "resolution": "No topo da ponte convexa, o centro de curvatura está abaixo do veículo: $P - N = mv^2/R$. Com $P = 10\\,000\\text{ N}$ e $F_{cp} = 1\\,000 \\cdot 12^2 / 36 = 144\\,000 / 36 = 4\\,000\\text{ N}$, temos $N = 10\\,000 - 4\\,000 = 6\\,000\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-exame-q19",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma criança de $30\\text{ kg}$ parte do repouso no alto de um escorregador de $4{,}0\\text{ m}$ de altura ($g = 10\\text{ m/s}^2$) e chega à base horizontal ($h = 0$) com velocidade escalar de $6{,}0\\text{ m/s}$.",
+      "command": "Qual foi a quantidade de energia mecânica dissipada pelo atrito ao longo da descida?",
+      "options": {
+        "A": "$360\\text{ J}$",
+        "B": "$540\\text{ J}$",
+        "C": "$1\\,200\\text{ J}$",
+        "D": "$660\\text{ J}$",
+        "E": "$840\\text{ J}$"
+      },
+      "answer": "D",
+      "resolution": "No topo: $E_{m,i} = mgh = 30 \\cdot 10 \\cdot 4{,}0 = 1\\,200\\text{ J}$. Na base: $E_{m,f} = \\frac{1}{2}mv^2 = \\frac{1}{2} \\cdot 30 \\cdot 6{,}0^2 = 15 \\cdot 36 = 540\\text{ J}$. Energia dissipada: $1\\,200 - 540 = 660\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-exame-q20",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H23",
+      "context": "Uma estação elevatória de irrigação utiliza uma motobomba elétrica de rendimento global $\\eta = 60\\%$ para recalcar $300\\text{ litros de água por minuto}$ ($300\\text{ kg}$ a cada $60\\text{ s}$) até um tanque situado $24\\text{ m}$ acima do nível do rio ($g = 10\\text{ m/s}^2$).",
+      "command": "A potência elétrica total consumida pela motobomba da rede de alimentação é:",
+      "options": {
+        "A": "$720\\text{ W}$",
+        "B": "$1\\,200\\text{ W}$",
+        "C": "$1\\,500\\text{ W}$",
+        "D": "$3\\,000\\text{ W}$",
+        "E": "$2\\,000\\text{ W}$"
+      },
+      "answer": "E",
+      "resolution": "A vazão mássica é $300\\text{ kg} / 60\\text{ s} = 5{,}0\\text{ kg/s}$. A potência útil é $P_u = 5{,}0 \\cdot 10 \\cdot 24 = 1\\,200\\text{ W}$. Dividindo pelo rendimento ($0{,}60$): $P_t = 1\\,200 / 0{,}60 = 2\\,000\\text{ W}$."
+    },
+    {
+      "id": "fis-n1-exame-q21",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um cruzamento urbano com piso escorregadio, uma caminhonete de $2\\,000\\text{ kg}$ a $9{,}0\\text{ m/s}$ colide na traseira de um automóvel de $1\\,000\\text{ kg}$ que se movia no mesmo sentido a $3{,}0\\text{ m/s}$. Após a batida, os para-choques ficam presos e os dois veículos deslizam unidos.",
+      "command": "Imediatamente após a colisão inelástica, a velocidade comum dos dois veículos acoplados é de:",
+      "options": {
+        "A": "$7{,}0\\text{ m/s}$",
+        "B": "$5{,}0\\text{ m/s}$",
+        "C": "$6{,}0\\text{ m/s}$",
+        "D": "$4{,}5\\text{ m/s}$",
+        "E": "$8{,}0\\text{ m/s}$"
+      },
+      "answer": "A",
+      "resolution": "Pela conservação da quantidade de movimento: $m_1 v_1 + m_2 v_2 = (m_1 + m_2) v_f \\implies 2\\,000 \\cdot 9{,}0 + 1\\,000 \\cdot 3{,}0 = 3\\,000 v_f \\implies 18\\,000 + 3\\,000 = 3\\,000 v_f \\implies v_f = 21\\,000 / 3\\,000 = 7{,}0\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-exame-q22",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma passarela metálica homogênea de comprimento $10\\text{ m}$ e peso $4\\,000\\text{ N}$ está simplesmente apoiada em suas extremidades $A$ (esquerda) e $B$ (direita). Uma máquina de limpeza de peso $2\\,000\\text{ N}$ estaciona a $2{,}0\\text{ m}$ do apoio $A$.",
+      "command": "As forças verticais de reação $N_A$ e $N_B$ exercidas pelos apoios sobre a passarela valem, respectivamente:",
+      "options": {
+        "A": "$3\\,000\\text{ N}$ e $3\\,000\\text{ N}$.",
+        "B": "$3\\,600\\text{ N}$ e $2\\,400\\text{ N}$.",
+        "C": "$4\\,000\\text{ N}$ e $2\\,000\\text{ N}$.",
+        "D": "$2\\,400\\text{ N}$ e $3\\,600\\text{ N}$.",
+        "E": "$4\\,400\\text{ N}$ e $1\\,600\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Tomando o pivô em $A$ (peso da passarela de $4\\,000\\text{ N}$ no centro a $5{,}0\\text{ m}$ de $A$): $N_B \\cdot 10 = 2\\,000 \\cdot 2{,}0 + 4\\,000 \\cdot 5{,}0 = 4\\,000 + 20\\,000 = 24\\,000 \\implies N_B = 2\\,400\\text{ N}$. Como $N_A + N_B = 6\\,000\\text{ N}$, temos $N_A = 6\\,000 - 2\\,400 = 3\\,600\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-exame-q23",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um jardineiro utiliza um carrinho de mão cujo eixo da roda dianteira (apoio $A$) dista $0{,}50\\text{ m}$ do centro de massa de uma carga de terra de $750\\text{ N}$, segurando as manoplas a $1{,}50\\text{ m}$ do eixo da roda.",
+      "command": "Desprezando o peso próprio do carrinho, a força vertical total que as mãos do jardineiro exercem para sustentar o carrinho e a reação normal exercida pelo solo sobre a roda valem, respectivamente:",
+      "options": {
+        "A": "$375\\text{ N}$ e $375\\text{ N}$.",
+        "B": "$500\\text{ N}$ e $250\\text{ N}$.",
+        "C": "$250\\text{ N}$ e $500\\text{ N}$.",
+        "D": "$150\\text{ N}$ e $600\\text{ N}$.",
+        "E": "$250\\text{ N}$ e $750\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Em torno do eixo da roda ($A$): $F_p \\cdot 1{,}50 = 750 \\cdot 0{,}50 = 375 \\implies F_p = 250\\text{ N}$. Pelo equilíbrio vertical ($N_{\\text{roda}} + F_p = 750\\text{ N}$), a roda apoia os restantes $N_{\\text{roda}} = 750 - 250 = 500\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-exame-q24",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em uma oficina náutica, um motor de popa de $1\\,280\\text{ N}$ é içado lentamente até $0{,}75\\text{ m}$ de altura por uma talha exponencial ideal constituída por $1$ polia fixa superior e $3$ polias móveis.",
+      "command": "A força aplicada na extremidade livre da corda e o comprimento total de corda puxado pelo mecânico são, respectivamente:",
+      "options": {
+        "A": "$80\\text{ N}$ e $12\\text{ m}$.",
+        "B": "$320\\text{ N}$ e $3{,}0\\text{ m}$.",
+        "C": "$160\\text{ N}$ e $3{,}0\\text{ m}$.",
+        "D": "$160\\text{ N}$ e $6{,}0\\text{ m}$.",
+        "E": "$213\\text{ N}$ e $4{,}5\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "Com $n = 3$ polias móveis ($2^3 = 8$): $F = 1\\,280 / 8 = 160\\text{ N}$. Pela conservação do trabalho, o comprimento de corda puxado é $d_F = 8 \\cdot 0{,}75 = 6{,}0\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-exame-q25",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C5-H18",
+      "context": "No instante $t = 0$ em que um semáforo abre, uma motocicleta parte do repouso com aceleração constante $a = 4{,}0\\text{ m/s}^2$. Nesse exato instante, um automóvel passa por ela na faixa vizinha em movimento uniforme com velocidade constante $v = 16\\text{ m/s}$.",
+      "command": "Em qual instante a motocicleta alcança novamente o automóvel e qual é a velocidade da motocicleta nesse momento?",
+      "options": {
+        "A": "$4{,}0\\text{ s}$ e $16\\text{ m/s}$.",
+        "B": "$6{,}0\\text{ s}$ e $24\\text{ m/s}$.",
+        "C": "$8{,}0\\text{ s}$ e $16\\text{ m/s}$.",
+        "D": "$10\\text{ s}$ e $40\\text{ m/s}$.",
+        "E": "$8{,}0\\text{ s}$ e $32\\text{ m/s}$."
+      },
+      "answer": "E",
+      "resolution": "Igualando as posições a partir do semáforo ($s_0 = 0$): $\\frac{1}{2} a t^2 = v t \\implies \\frac{1}{2} \\cdot 4{,}0 \\cdot t^2 = 16 t \\implies 2 t^2 = 16 t \\implies t = 8{,}0\\text{ s}$ (para $t > 0$). A velocidade da moto no encontro é $v_{\\text{moto}} = a t = 4{,}0 \\cdot 8{,}0 = 32\\text{ m/s}$ (sempre o dobro da velocidade do carro em MU!)."
+    },
+    {
+      "id": "fis-n1-exame-q26",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma pequena esfera é abandonada do repouso do alto de uma rampa sem atrito de altura $H$ e entra tangencialmente na base de um looping circular vertical liso de raio $R = 2{,}0\\text{ m}$ ($g = 10\\text{ m/s}^2$).",
+      "command": "Qual deve ser a altura mínima $H$ de largada para que a esfera complete a volta no ponto mais alto do looping (a uma altura $2R = 4{,}0\\text{ m}$ da base) sem perder contato com o trilho?",
+      "options": {
+        "A": "$5{,}0\\text{ m}$",
+        "B": "$4{,}0\\text{ m}$",
+        "C": "$4{,}5\\text{ m}$",
+        "D": "$6{,}0\\text{ m}$",
+        "E": "$8{,}0\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "No topo do looping (altura $2R$), a velocidade mínima para não cair ($N = 0$) é $v_{\\text{mín}}^2 = gR$. Pela conservação da energia mecânica entre a largada ($H$) e o topo ($2R$): $mgH = mg(2R) + \\frac{1}{2}m(gR) = 2{,}5 mgR \\implies H = 2{,}5 R = 2{,}5 \\cdot 2{,}0 = 5{,}0\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-exame-q27",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um pêndulo balístico de demonstração, um projétil de massa $m = 0{,}050\\text{ kg}$ movendo-se horizontalmente a $120\\text{ m/s}$ aloja-se instantaneamente em um bloco de madeira de massa $M = 1{,}45\\text{ kg}$ inicialmente parado, suspenso por fios longos ($g = 10\\text{ m/s}^2$).",
+      "command": "Após o projétil alojar-se no bloco, qual é a altura vertical máxima $h$ que o conjunto (bloco + projétil) atinge na oscilação subsequente?",
+      "options": {
+        "A": "$0{,}40\\text{ m}$",
+        "B": "$0{,}80\\text{ m}$",
+        "C": "$1{,}6\\text{ m}$",
+        "D": "$2{,}0\\text{ m}$",
+        "E": "$3{,}2\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "Etapa 1 — Na colisão inelástica conserva-se apenas $\\vec{Q}$ (massa total $0{,}050 + 1{,}45 = 1{,}50\\text{ kg}$): $0{,}050 \\cdot 120 = 1{,}50 \\cdot v_f \\implies 6{,}0 = 1{,}50 v_f \\implies v_f = 4{,}0\\text{ m/s}$. Etapa 2 — Na subida após o impacto conserva-se a energia mecânica: $\\frac{1}{2} v_f^2 = g h \\implies h = 4{,}0^2 / (2 \\cdot 10) = 16 / 20 = 0{,}80\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-exame-q28",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um bloco de $2{,}0\\text{ kg}$ comprime em $x = 0{,}40\\text{ m}$ uma mola horizontal ideal de constante elástica $k = 500\\text{ N/m}$ sobre um trecho inicial liso. Ao ser liberado, o bloco perde contato com a mola e entra em uma faixa horizontal áspera onde o coeficiente de atrito cinético vale $\\mu_c = 0{,}50$ ($g = 10\\text{ m/s}^2$).",
+      "command": "Que distância o bloco percorre sobre a faixa áspera até parar completamente?",
+      "options": {
+        "A": "$2{,}0\\text{ m}$",
+        "B": "$3{,}0\\text{ m}$",
+        "C": "$4{,}0\\text{ m}$",
+        "D": "$5{,}0\\text{ m}$",
+        "E": "$8{,}0\\text{ m}$"
+      },
+      "answer": "C",
+      "resolution": "Toda a energia potencial elástica inicial ($E_{pe} = \\frac{1}{2}kx^2 = \\frac{1}{2} \\cdot 500 \\cdot 0{,}40^2 = 250 \\cdot 0{,}16 = 40\\text{ J}$) é dissipada pelo trabalho do atrito cinético ($f_c = \\mu_c m g = 0{,}50 \\cdot 2{,}0 \\cdot 10 = 10\\text{ N}$): $f_c \\cdot d = 40 \\implies 10 d = 40 \\implies d = 4{,}0\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-exame-q29",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma barra homogênea horizontal de comprimento $L = 3{,}0\\text{ m}$ e peso $P_{\\text{barra}} = 200\\text{ N}$ é articulada na parede em sua extremidade esquerda $O$. Na extremidade direita pende um luminoso de $250\\text{ N}$, e um cabo preso a essa mesma extremidade direita sobe formando $30^\\circ$ com a barra até a parede ($\\operatorname{sen} 30^\\circ = 0{,}50$).",
+      "command": "Para manter o sistema em equilíbrio horizontal, a intensidade da tração $T$ no cabo deve ser igual a:",
+      "options": {
+        "A": "$450\\text{ N}$",
+        "B": "$600\\text{ N}$",
+        "C": "$500\\text{ N}$",
+        "D": "$700\\text{ N}$",
+        "E": "$900\\text{ N}$"
+      },
+      "answer": "D",
+      "resolution": "Tomando o pivô na articulação $O$ (peso da barra em $1{,}5\\text{ m}$; luminoso e cabo em $3{,}0\\text{ m}$): $(T \\operatorname{sen} 30^\\circ) \\cdot 3{,}0 = 200 \\cdot 1{,}5 + 250 \\cdot 3{,}0 = 300 + 750 = 1\\,050 \\implies 1{,}5 T = 1\\,050 \\implies T = 700\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-exame-q30",
+      "stage": "enem",
+      "use": ["quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H23",
+      "context": "Um caminhão elétrico de entregas de massa total $4\\,000\\text{ kg}$ sobe uma rodovia serrana com inclinação constante $\\theta$ ($\\operatorname{sen}\\theta = 0{,}08$) mantendo velocidade constante de $15\\text{ m/s}$ ($g = 10\\text{ m/s}^2$). Além da componente do peso, o veículo vence forças dissipativas totais (atrito de rolamento + arrasto do ar) de $800\\text{ N}$, e seu conjunto motor–transmissão possui rendimento $\\eta = 80\\%$.",
+      "command": "Qual é a potência elétrica total que a bateria deve fornecer ao motor durante essa subida constante?",
+      "options": {
+        "A": "$48\\text{ kW}$",
+        "B": "$50\\text{ kW}$",
+        "C": "$60\\text{ kW}$",
+        "D": "$64\\text{ kW}$",
+        "E": "$75\\text{ kW}$"
+      },
+      "answer": "E",
+      "resolution": "Em velocidade constante, a força motriz equilibra $P_x + F_{\\text{diss}}$: $F = m g \\operatorname{sen}\\theta + 800 = 4\\,000 \\cdot 10 \\cdot 0{,}08 + 800 = 3\\,200 + 800 = 4\\,000\\text{ N}$. A potência mecânica útil é $P_u = F \\cdot v = 4\\,000 \\cdot 15 = 60\\,000\\text{ W} = 60\\text{ kW}$. Dividindo pelo rendimento ($0{,}80$): $P_t = 60 / 0{,}80 = 75\\text{ kW}$."
+    }
+  ]
+}

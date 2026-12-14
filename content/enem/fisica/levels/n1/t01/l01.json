@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t01-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sistema Internacional (SI), prefixos métricos e conversões críticas",
+  "subtitle": "As 7 grandezas de base do SI, tabela de prefixos (n a G) e conversões campeãs do ENEM (km/h ↔ m/s, L ↔ m³, kWh ↔ J)",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Identificar as $7$ grandezas de base do **Sistema Internacional de Unidades (SI)** e os prefixos métricos mais cobrados no ENEM (de nano $10^{-9}$ a giga $10^9$).",
+    "Executar com reflexo automático as quatro conversões críticas da Física no ENEM: $\\text{km/h} \\leftrightarrow \\text{m/s}$, áreas e volumes ($\\text{cm}^2/\\text{m}^2$, $\\text{L} \\leftrightarrow \\text{m}^3 \\leftrightarrow \\text{cm}^3$), tempo e energia ($1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J}$).",
+    "Aplicar o método do **fator unitário (cancelamento de unidades)** para converter grandezas compostas como densidade ($\\text{g/cm}^3 \\leftrightarrow \\text{kg/m}^3$) e vazão sem depender de decoreba."
+  ],
+  "prerequisites": ["fis-n1-t00-l01"],
+  "theory": {
+    "hook": "Em 1999, a NASA perdeu a sonda *Mars Climate Orbiter* (de 125 milhões de dólares!) porque uma equipe calculou o empuxo em libras-força enquanto a outra esperava **newtons (SI)**. No ENEM, o desastre equivalente acontece toda semana com quem mistura $\\text{km/h}$ com segundos ou esquece que $1\\text{ m}^3$ cabe **$1\\,000\\text{ litros}$** — dominar o SI é o primeiro escudo da sua nota!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Conversões Críticas do SI no ENEM",
+        "latex": "1\\text{ m/s} = 3{,}6\\text{ km/h}, \\qquad 1\\text{ m}^3 = 1\\,000\\text{ L} = 10^6\\text{ cm}^3, \\qquad 1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J}, \\qquad 1\\text{ g/cm}^3 = 1\\,000\\text{ kg/m}^3",
+        "variables": [
+          { "symbol": "\\text{m, kg, s}", "meaning": "Tríade fundamental da Mecânica no SI: metro (comprimento), quilograma (massa — atenção: não é grama!) e segundo (tempo)", "unitSI": "m, kg, s" },
+          { "symbol": "\\text{A, K, mol, cd}", "meaning": "Demais grandezas de base do SI: ampère (corrente), kelvin (temperatura), mol (matéria) e candela (intensidade luminosa)", "unitSI": "A, K, mol, cd" },
+          { "symbol": "\\text{Prefixos SI}", "meaning": "n (10⁻⁹), μ (10⁻⁶), m (10⁻³), c (10⁻²), k (10³), M (10⁶), G (10⁹) — sempre substituíveis direto pela potência de 10", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Por que $\\text{km/h} \\to \\text{m/s}$ divide por $3{,}6$? Porque $\\frac{1\\text{ km}}{1\\text{ h}} = \\frac{1\\,000\\text{ m}}{3\\,600\\text{ s}} = \\frac{1}{3{,}6}\\text{ m/s}$! E por que $1\\text{ kWh} = 3{,}6\\text{ MJ}$? Porque $1\\text{ kW} \\cdot 1\\text{ h} = 1\\,000\\text{ (J/s)} \\cdot 3\\,600\\text{ s} = 3{,}6 \\times 10^6\\text{ J}$!",
+        "conditions": "Ao converter **áreas** ($L^2$), o fator linear vai **ao quadrado** ($1\\text{ m}^2 = 10^4\\text{ cm}^2$); ao converter **volumes** ($L^3$), o fator linear vai **ao cubo** ($1\\text{ m}^3 = 10^6\\text{ cm}^3$)."
+      },
+      {
+        "type": "concept",
+        "title": "Fator Unitário (Cadeia de Cancelamento) para Qualquer Conversão",
+        "intuition": "Se surgir uma unidade composta diferente na prova (ex.: $\\text{L/min} \\to \\text{m}^3\\text{/s}$ ou $\\text{mg/L} \\to \\text{kg/m}^3$), você nunca precisa adivinhar se multiplica ou divide: basta multiplicar por frações iguais a $1$ que **cancelam a unidade antiga e deixam a nova**!",
+        "formalDefinition": "A **massa no SI é o quilograma ($\\text{kg}$)** — a única unidade de base que carrega prefixo no próprio nome. Em todas as fórmulas de Dinâmica e Energia ($F = ma$, $P = mg$, $E_c = \\frac{1}{2}mv^2$), a massa entra em **$\\text{kg}$**, o comprimento em **$\\text{m}$** e o tempo em **$\\text{s}$**."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá velocidade em km/h e pede distância em metros (ou tempo em segundos), ou dá potência em W/kW e tempo em minutos/horas.",
+        "rule": "Para **$\\text{km/h} \\to \\text{m/s}$**, **divida por $3{,}6$** (o número diminui: $72\\text{ km/h} = 20\\text{ m/s}$); para **$\\text{m/s} \\to \\text{km/h}$**, **multiplique por $3{,}6$**! Para energia em **$\\text{kWh}$**, passe potência para $\\text{kW}$ ($\\div 1\\,000$) e tempo para $\\text{h}$ ($\\div 60$ se estiver em min)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t01-l01-ex01",
+      "title": "Convertendo velocidade em km/h para m/s e calculando distância no tempo de reação",
+      "statement": "Um automóvel trafega em uma rodovia a 108 km/h. Se o motorista leva 0,8 s para reagir antes de acionar o freio, quantos metros o carro percorre durante esse intervalo de reação?",
+      "extractedData": [
+        "Velocidade: $v = 108\\text{ km/h}$",
+        "Tempo de reação: $\\Delta t = 0{,}8\\text{ s}$"
+      ],
+      "strategy": "Converter a velocidade de $\\text{km/h}$ para $\\text{m/s}$ dividindo por $3{,}6$ e depois multiplicar pelo tempo em segundos.",
+      "steps": [
+        {
+          "reasoning": "Convertemos $108\\text{ km/h}$ para o SI ($\\text{m/s}$) dividindo por $3{,}6$:",
+          "expression": "$v = \\frac{108}{3{,}6} = 30\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Calculamos a distância percorrida em $0{,}8\\text{ s}$ com unidades compatíveis:",
+          "expression": "$d = v \\cdot \\Delta t = 30\\text{ m/s} \\cdot 0{,}8\\text{ s} = 24\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Em $1\\text{ s}$ o carro anda $30\\text{ m}$; em $0{,}8\\text{ s}$ (um pouco menos de $1\\text{ s}$) anda $24\\text{ m}$ — totalmente coerente ✓!",
+      "conclusion": "O carro percorre 24 m durante o tempo de reação do motorista."
+    },
+    {
+      "id": "fis-n1-t01-l01-ex02",
+      "title": "Convertendo energia elétrica de kWh para megajoules (MJ) e vazão para SI",
+      "statement": "Um chuveiro elétrico de 5 500 W fica ligado por 12 minutos. Calcule o consumo de energia elétrica desse banho em kWh e em megajoules (MJ).",
+      "extractedData": [
+        "Potência: $P = 5\\,500\\text{ W} = 5{,}5\\text{ kW}$",
+        "Tempo: $\\Delta t = 12\\text{ min} = \\frac{12}{60}\\text{ h} = 0{,}2\\text{ h} = 720\\text{ s}$"
+      ],
+      "strategy": "Calcular em $\\text{kWh}$ multiplicando $\\text{kW} \\times \\text{h}$, e converter para $\\text{MJ}$ usando $1\\text{ kWh} = 3{,}6\\text{ MJ}$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o consumo em $\\text{kWh}$ com potência em $\\text{kW}$ e tempo em horas:",
+          "expression": "$E = P \\cdot \\Delta t = 5{,}5\\text{ kW} \\cdot 0{,}2\\text{ h} = 1{,}1\\text{ kWh}$"
+        },
+        {
+          "reasoning": "Convertemos para megajoules lembrando que $1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J} = 3{,}6\\text{ MJ}$:",
+          "expression": "$E = 1{,}1 \\cdot 3{,}6\\text{ MJ} = 3{,}96\\text{ MJ}$"
+        }
+      ],
+      "sanityCheck": "Conferindo direto no SI: $5\\,500\\text{ W} \\cdot 720\\text{ s} = 3\\,960\\,000\\text{ J} = 3{,}96\\text{ MJ}$ ✓!",
+      "conclusion": "O banho consome 1,1 kWh, o que equivale a 3,96 MJ."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t01-l01-tr01",
+      "title": "Multiplicar por 3,6 em vez de dividir ao passar de km/h para m/s",
+      "mistake": "Converter $72\\text{ km/h}$ fazendo $72 \\times 3{,}6 = 259{,}2\\text{ m/s}$ (quase a velocidade do som!) em vez de $72 / 3{,}6 = 20\\text{ m/s}$.",
+      "fix": "Lembre da referência visual: **$36\\text{ km/h} = 10\\text{ m/s}$**! De $\\text{km/h}$ para $\\text{m/s}$, o número **diminui** ($\\div 3{,}6$)."
+    },
+    {
+      "id": "fis-n1-t01-l01-tr02",
+      "title": "Usar fator linear (100) em vez de quadrático (10 000) ou cúbico (1 000 000)",
+      "mistake": "Afirmar que $1\\text{ m}^2 = 100\\text{ cm}^2$ ou que $1\\text{ m}^3 = 100\\text{ L}$.",
+      "fix": "Como $1\\text{ m} = 10^2\\text{ cm}$: em área eleve ao quadrado ($1\\text{ m}^2 = 10^4\\text{ cm}^2$); em volume eleve ao cubo ($1\\text{ m}^3 = 10^6\\text{ cm}^3 = 1\\,000\\text{ L}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t01-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Qual das alternativas apresenta **exclusivamente** unidades de base do Sistema Internacional (SI) para comprimento, massa, tempo e temperatura?",
+      "options": {
+        "A": "Quilômetro, grama, segundo e grau Celsius.",
+        "B": "Metro, grama, hora e kelvin.",
+        "C": "Metro, quilograma, segundo e kelvin.",
+        "D": "Centímetro, quilograma, segundo e grau Celsius.",
+        "E": "Metro, tonelada, segundo e kelvin."
+      },
+      "answer": "C",
+      "resolution": "No SI, as unidades de base oficiais para comprimento, massa, tempo e temperatura termodinâmica são metro ($\\text{m}$), quilograma ($\\text{kg}$), segundo ($\\text{s}$) e kelvin ($\\text{K}$) (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t01-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Um trem de alta velocidade desloca-se a $216\\text{ km/h}$. Essa velocidade, expressa no Sistema Internacional ($\\text{m/s}$), vale:",
+      "options": {
+        "A": "$60\\text{ m/s}$.",
+        "B": "$777{,}6\\text{ m/s}$.",
+        "C": "$36\\text{ m/s}$.",
+        "D": "$21{,}6\\text{ m/s}$.",
+        "E": "$72\\text{ m/s}$."
+      },
+      "answer": "A",
+      "resolution": "Para converter de $\\text{km/h}$ para $\\text{m/s}$, dividimos por $3{,}6$: $v = \\frac{216}{3{,}6} = 60\\text{ m/s}$ (conferindo: $60 \\times 3{,}6 = 216\\text{ km/h}$, alternativa A)."
+    },
+    {
+      "id": "fis-n1-t01-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Um reservatório cúbico tem capacidade de $2{,}5\\text{ m}^3$. Esse volume equivale, em litros ($\\text{L}$), a:",
+      "options": {
+        "A": "$250\\text{ L}$.",
+        "B": "$2\\,500\\text{ L}$.",
+        "C": "$25\\,000\\text{ L}$.",
+        "D": "$25\\text{ L}$.",
+        "E": "$2{,}5 \\times 10^6\\text{ L}$."
+      },
+      "answer": "B",
+      "resolution": "Como $1\\text{ m}^3 = 1\\,000\\text{ L}$ (pois $1\\text{ L} = 1\\text{ dm}^3$), multiplicamos por $1\\,000$: $2{,}5 \\times 1\\,000 = 2\\,500\\text{ L}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Uma onda de rádio possui comprimento de onda de $500\\text{ nm}$ (nanômetros) e um capacitor tem capacitância de $4\\,\\mu\\text{F}$ (microfarads). Os fatores de potência de $10$ correspondentes aos prefixos **nano ($\\text{n}$)** e **micro ($\\mu$)** são, respectivamente:",
+      "options": {
+        "A": "$10^{-6}$ e $10^{-3}$.",
+        "B": "$10^{-12}$ e $10^{-6}$.",
+        "C": "$10^{-9}$ e $10^{-6}$.",
+        "D": "$10^{-9}$ e $10^{-3}$.",
+        "E": "$10^9$ e $10^6$."
+      },
+      "answer": "C",
+      "resolution": "Na escala oficial de prefixos do SI, mili ($\\text{m}$) vale $10^{-3}$, micro ($\\mu$) vale $10^{-6}$ e nano ($\\text{n}$) vale $10^{-9}$; logo nano e micro correspondem a $10^{-9}$ e $10^{-6}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t01-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um atleta velocista conclui uma prova de $100\\text{ m}$ rasos com velocidade escalar média de $10\\text{ m/s}$. Para comparar esse desempenho com o limite de velocidade de uma via urbana sinalizada em $\\text{km/h}$, um treinador converte o valor.",
+      "command": "A velocidade média desse atleta, em $\\text{km/h}$, corresponde a:",
+      "options": {
+        "A": "$2{,}8\\text{ km/h}$.",
+        "B": "$10\\text{ km/h}$.",
+        "C": "$28\\text{ km/h}$.",
+        "D": "$36\\text{ km/h}$.",
+        "E": "$60\\text{ km/h}$."
+      },
+      "answer": "D",
+      "resolution": "Para converter de $\\text{m/s}$ para $\\text{km/h}$, multiplicamos por $3{,}6$: $10\\text{ m/s} \\times 3{,}6 = 36\\text{ km/h}$ (referência de memorização rápida do SI, alternativa D)."
+    },
+    {
+      "id": "fis-n1-t01-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C2-H5",
+      "context": "A conta de energia elétrica de uma residência registrou um consumo mensal de $200\\text{ kWh}$. Um estudante deseja expressar essa mesma quantidade de energia na unidade oficial do Sistema Internacional, o joule ($\\text{J}$).",
+      "command": "O consumo mensal dessa residência, em joules, é igual a:",
+      "options": {
+        "A": "$2{,}0 \\times 10^5\\text{ J}$.",
+        "B": "$7{,}2 \\times 10^5\\text{ J}$.",
+        "C": "$3{,}6 \\times 10^8\\text{ J}$.",
+        "D": "$7{,}2 \\times 10^7\\text{ J}$.",
+        "E": "$7{,}2 \\times 10^8\\text{ J}$."
+      },
+      "answer": "E",
+      "resolution": "Sabendo que $1\\text{ kWh} = 1\\,000\\text{ W} \\cdot 3\\,600\\text{ s} = 3{,}6 \\times 10^6\\text{ J}$, multiplicamos por $200$: $E = 200 \\times 3{,}6 \\times 10^6 = 720 \\times 10^6 = 7{,}2 \\times 10^8\\text{ J}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t01-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um bloco metálico de alumínio possui massa específica (densidade) tabelada em $2{,}7\\text{ g/cm}^3$. Para utilizá-la em uma equação de hidrostática no Sistema Internacional, o engenheiro deve convertê-la para $\\text{kg/m}^3$.",
+      "command": "A densidade do alumínio expressa no Sistema Internacional é:",
+      "options": {
+        "A": "$2\\,700\\text{ kg/m}^3$.",
+        "B": "$270\\text{ kg/m}^3$.",
+        "C": "$0{,}0027\\text{ kg/m}^3$.",
+        "D": "$27\\,000\\text{ kg/m}^3$.",
+        "E": "$27\\text{ kg/m}^3$."
+      },
+      "answer": "A",
+      "resolution": "Pelo fator unitário: $\\frac{2{,}7\\text{ g}}{1\\text{ cm}^3} = \\frac{2{,}7 \\times 10^{-3}\\text{ kg}}{10^{-6}\\text{ m}^3} = 2{,}7 \\times 10^3\\text{ kg/m}^3 = 2\\,700\\text{ kg/m}^3$ (regra prática: $1\\text{ g/cm}^3 = 1\\,000\\text{ kg/m}^3$, alternativa A)."
+    },
+    {
+      "id": "fis-n1-t01-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Uma bomba hidráulica retira água de um poço com vazão constante de $120\\text{ L/min}$ (litros por minuto). Para dimensionar a tubulação em um projeto de engenharia no SI, é necessário expressar essa vazão em $\\text{m}^3\\text{/s}$.",
+      "command": "A vazão dessa bomba no Sistema Internacional vale:",
+      "options": {
+        "A": "$2{,}0\\text{ m}^3\\text{/s}$.",
+        "B": "$2{,}0 \\times 10^{-3}\\text{ m}^3\\text{/s}$.",
+        "C": "$2{,}0 \\times 10^{-2}\\text{ m}^3\\text{/s}$.",
+        "D": "$7{,}2 \\times 10^{-3}\\text{ m}^3\\text{/s}$.",
+        "E": "$1{,}2 \\times 10^{-1}\\text{ m}^3\\text{/s}$."
+      },
+      "answer": "B",
+      "resolution": "Convertendo numerador ($120\\text{ L} = 120 \\times 10^{-3}\\text{ m}^3$) e denominador ($1\\text{ min} = 60\\text{ s}$): $Z = \\frac{120 \\times 10^{-3}\\text{ m}^3}{60\\text{ s}} = 2{,}0 \\times 10^{-3}\\text{ m}^3\\text{/s}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H23",
+      "context": "Uma pequena usina fotovoltaica gera potência elétrica média de $2{,}5\\text{ MW}$ (megawatts) durante $6$ horas por dia de insolação útil.",
+      "command": "A energia elétrica gerada por essa usina em um único dia, expressa em $\\text{kWh}$ e em $\\text{GJ}$ (gigajoules), vale respectivamente:",
+      "options": {
+        "A": "$15\\text{ kWh}$ e $54\\text{ GJ}$.",
+        "B": "$1\\,500\\text{ kWh}$ e $5{,}4\\text{ GJ}$.",
+        "C": "$15\\,000\\text{ kWh}$ e $54\\text{ GJ}$.",
+        "D": "$15\\,000\\text{ kWh}$ e $15\\text{ GJ}$.",
+        "E": "$25\\,000\\text{ kWh}$ e $90\\text{ GJ}$."
+      },
+      "answer": "C",
+      "resolution": "Primeiro convertemos $2{,}5\\text{ MW} = 2\\,500\\text{ kW}$. Em $6\\text{ h}$: $E = 2\\,500\\text{ kW} \\cdot 6\\text{ h} = 15\\,000\\text{ kWh}$. Em joules: $15\\,000 \\times 3{,}6 \\times 10^6\\text{ J} = 54\\,000 \\times 10^6\\text{ J} = 54 \\times 10^9\\text{ J} = 54\\text{ GJ}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t01-l01-ak01",
+      "kind": "definicao",
+      "front": "Quais são as $3$ unidades de base do SI mais usadas em Mecânica (comprimento, massa e tempo)?",
+      "back": "Metro ($\\text{m}$), **quilograma ($\\text{kg}$)** (não grama!) e segundo ($\\text{s}$)."
+    },
+    {
+      "id": "fis-n1-t01-l01-ak02",
+      "kind": "formula",
+      "front": "Como converter rapidamente velocidade entre $\\text{km/h}$ e $\\text{m/s}$?",
+      "back": "$\\text{km/h} \\to \\text{m/s}$: **divida por $3{,}6$**. $\\text{m/s} \\to \\text{km/h}$: **multiplique por $3{,}6$** (referência: $36\\text{ km/h} = 10\\text{ m/s}$)."
+    },
+    {
+      "id": "fis-n1-t01-l01-ak03",
+      "kind": "formula",
+      "front": "Quanto vale $1\\text{ kWh}$ em joules ($\\text{J}$) no Sistema Internacional?",
+      "back": "$1\\text{ kWh} = 1\\,000\\text{ W} \\cdot 3\\,600\\text{ s} = 3{,}6 \\times 10^6\\text{ J} = 3{,}6\\text{ MJ}$."
+    },
+    {
+      "id": "fis-n1-t01-l01-ak04",
+      "kind": "formula",
+      "front": "Qual é a relação exata entre $\\text{m}^3$, litros ($\\text{L}$) e $\\text{cm}^3$? E entre $\\text{g/cm}^3$ e $\\text{kg/m}^3$?",
+      "back": "$1\\text{ m}^3 = 1\\,000\\text{ L} = 10^6\\text{ cm}^3$ ($1\\text{ L} = 1\\,000\\text{ cm}^3$). Na densidade: **$1\\text{ g/cm}^3 = 1\\,000\\text{ kg/m}^3$**."
+    },
+    {
+      "id": "fis-n1-t01-l01-ak05",
+      "kind": "definicao",
+      "front": "Quais potências de $10$ correspondem aos prefixos SI: nano ($\\text{n}$), micro ($\\mu$), mili ($\\text{m}$), quilo ($\\text{k}$), mega ($\\text{M}$) e giga ($\\text{G}$)?",
+      "back": "$\\text{n} = 10^{-9}$, $\\mu = 10^{-6}$, $\\text{m} = 10^{-3}$, $\\text{k} = 10^3$, $\\text{M} = 10^6$, $\\text{G} = 10^9$ (saltos de $3$ em $3$!)."
+    },
+    {
+      "id": "fis-n1-t01-l01-ak06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quantos $\\text{cm}^2$ existem em $1\\text{ m}^2$?",
+      "back": "**$10\\,000\\text{ cm}^2 = 10^4\\text{ cm}^2$** (nunca $100$!), pois $1\\text{ m}^2 = (100\\text{ cm})^2$."
+    }
+  ]
+}

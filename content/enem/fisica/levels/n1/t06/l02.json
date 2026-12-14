@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t06-l02",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Transmissão de MCU: acoplamento coaxial vs. correia/engrenagens",
+  "subtitle": "Mesmo eixo (ω_A = ω_B) vs. mesma correia ou contato dentado (v_A = v_B ⇒ f_A·R_A = f_B·R_B) e sistema de marchas de bicicleta no ENEM",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Diferenciar instantaneamente os dois acoplamentos de rotação: **coaxial (mesmo eixo)** mantém $\\omega$ e $f$ iguais, enquanto **correia/corrente/engrenagens em contato** mantém a velocidade linear $v$ igual.",
+    "Aplicar **$f_A R_A = f_B R_B$** (ou **$f_A N_A = f_B N_B$** com número de dentes) para descobrir qual engrenagem gira mais rápido e em qual sentido.",
+    "Analisar o sistema completo **pedal–coroa–corrente–catraca–roda traseira** de uma bicicleta (tema campeão absoluto do ENEM) para escolher marchas de subida vs. velocidade."
+  ],
+  "prerequisites": ["fis-n1-t06-l01"],
+  "theory": {
+    "hook": "Por que, ao pedalar em uma **subida íngreme**, você coloca a corrente na **coroa menor** (frente) e na **catraca maior** (trás), enquanto na descida faz exatamente o oposto? Tudo se explica com duas linhas de transmissão de MCU: a corrente iguala a **velocidade linear $v$** entre coroa e catraca, enquanto catraca e roda traseira compartilham o **mesmo eixo ($f$ igual)**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Os Dois Regimes de Transmissão de MCU",
+        "latex": "\\text{Correia/Contato: } v_A = v_B \\implies f_A R_A = f_B R_B \\quad (f_A N_A = f_B N_B) \\qquad | \\qquad \\text{Coaxial: } \\omega_B = \\omega_C \\implies f_B = f_C",
+        "variables": [
+          { "symbol": "R_A, R_B", "meaning": "Raios das polias ou engrenagens acopladas por correia, corrente ou dentes", "unitSI": "m" },
+          { "symbol": "N_A, N_B", "meaning": "Número de dentes de engrenagens acopladas (proporcional ao raio R)", "unitSI": "adimensional" },
+          { "symbol": "f_A, f_B, f_C", "meaning": "Frequências de rotação de cada componente do sistema", "unitSI": "Hz" }
+        ],
+        "proportionality": "Em acoplamento por **correia ou contato**, frequência e raio são **inversamente proporcionais** ($f \\propto 1/R$): a engrenagem **menor** gira com **maior frequência**! Já no acoplamento **coaxial**, $f$ é igual e **$v \\propto R$**.",
+        "conditions": "**Sentido de rotação:** correia aberta (não cruzada) e acoplamento coaxial giram no **mesmo sentido**; engrenagens em **contato direto pelos dentes** (ou correia cruzada) giram em **sentidos opostos**!"
+      },
+      {
+        "type": "concept",
+        "title": "Anatomia da Bicicleta no ENEM (Coroa → Corrente → Catraca → Roda)",
+        "intuition": "Acompanhe o fluxo da pedalada em 2 elos: **(1) Coroa (A) ↔ Catraca (B) pela corrente:** têm a **mesma velocidade linear** ($f_A R_A = f_B R_B$), então a frequência da catraca é $f_B = f_A (R_A / R_B)$. **(2) Catraca (B) ↔ Roda traseira (C) no mesmo eixo:** giram juntas ($f_C = f_B$), logo a bicicleta avança com **$v_{\\text{bike}} = 2\\pi R_C f_C = 2\\pi R_C f_A (R_A / R_B)$**!",
+        "formalDefinition": "A distância percorrida por pedalada é proporcional à razão **$R_{\\text{coroa}} / R_{\\text{catraca}}$** (ou $N_{\\text{coroa}} / N_{\\text{catraca}}$): **coroa grande + catraca pequena** maximiza a distância e a velocidade por pedalada (marcha pesada); **coroa pequena + catraca grande** reduz o esforço em subidas (marcha leve).",
+        "figure": {
+          "src": "figures/n1-t06-transmissao-mcu.svg",
+          "alt": "Comparação visual dos dois regimes de transmissão de MCU: painel esquerdo com polias A (maior) e B (menor) ligadas por correia (v_A = v_B, f_A·R_A = f_B·R_B) e painel direito com catraca B e roda C no mesmo eixo coaxial (ω_B = ω_C, f_B = f_C, v_C > v_B)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra um conjunto de 2 ou 3 polias/engrenagens (bicicleta, relógio, motor-compressor) e pede a frequência final ou a distância por volta.",
+        "rule": "**Identifique cada conexão separadamente:** se liga pela **borda** (correia, corrente ou dentes), iguale **$v$** ($f_1 R_1 = f_2 R_2$); se liga pelo **centro** (mesmo eixo), iguale **$f$** ($f_2 = f_3$). Em bicicleta, multiplique $f_{\\text{pedal}}$ por $(N_{\\text{coroa}}/N_{\\text{catraca}})$ para achar $f_{\\text{roda}}$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t06-l02-ex01",
+      "title": "Velocidade de uma bicicleta a partir de coroa, catraca e roda traseira",
+      "statement": "Um ciclista pedala a 60 rpm em uma bicicleta cuja coroa dianteira tem 48 dentes, a catraca traseira tem 16 dentes e a roda traseira tem raio R = 0,35 m. Adotando π = 3, determine a frequência da roda traseira (em Hz) e a velocidade da bicicleta (em m/s).",
+      "extractedData": [
+        "$f_{\\text{coroa}} = 60\\text{ rpm} = 1\\text{ Hz}$, $N_{\\text{coroa}} = 48$, $N_{\\text{catraca}} = 16$, $R_{\\text{roda}} = 0{,}35\\text{ m}$"
+      ],
+      "strategy": "Usar f_coroa·N_coroa = f_catraca·N_catraca na corrente, igualar f_roda = f_catraca (coaxial) e calcular v = 2π·R_roda·f_roda.",
+      "steps": [
+        {
+          "reasoning": "Aplique a transmissão por corrente entre coroa e catraca:",
+          "expression": "$f_{\\text{catraca}} = f_{\\text{coroa}} \\cdot \\frac{N_{\\text{coroa}}}{N_{\\text{catraca}}} = 1 \\cdot \\frac{48}{16} = 3\\text{ Hz}$"
+        },
+        {
+          "reasoning": "Como catraca e roda traseira são coaxiais, $f_{\\text{roda}} = 3\\text{ Hz}$. Calcule $v$:",
+          "expression": "$v = 2\\pi R_{\\text{roda}} f_{\\text{roda}} = 2 \\cdot 3 \\cdot 0{,}35 \\cdot 3 = 6{,}3\\text{ m/s}$"
+        }
+      ],
+      "sanityCheck": "Cada volta do pedal gera $48/16 = 3$ voltas da roda ($3 \\cdot 2{,}1\\text{ m} = 6{,}3\\text{ m}$ por segundo, cerca de $22{,}7\\text{ km/h}$) ✓!",
+      "conclusion": "A roda gira a 3 Hz e a bicicleta se desloca a 6,3 m/s."
+    },
+    {
+      "id": "fis-n1-t06-l02-ex02",
+      "title": "Trem de três engrenagens em contato direto",
+      "statement": "Três engrenagens A, B e C estão engatadas em sequência pelos dentes (A toca B, que toca C), com números de dentes N_A = 60, N_B = 20 e N_C = 30. Se A gira no sentido horário a 100 rpm, qual é a frequência e o sentido de rotação da engrenagem C?",
+      "extractedData": [
+        "$N_A = 60$, $N_B = 20$, $N_C = 30$, $f_A = 100\\text{ rpm}$ (horário)"
+      ],
+      "strategy": "Em engrenagens engatadas em sequência, v_A = v_B = v_C, logo f_A·N_A = f_C·N_C diretamente (a engrenagem intermediária B apenas inverte o sentido!).",
+      "steps": [
+        {
+          "reasoning": "Aplique $f_A N_A = f_B N_B = f_C N_C$ diretamente entre A e C:",
+          "expression": "$100 \\cdot 60 = f_C \\cdot 30 \\implies f_C = \\frac{6\\,000}{30} = 200\\text{ rpm}$"
+        },
+        {
+          "reasoning": "Verifique o sentido de rotação a cada contato dentado:",
+          "expression": "$A\\text{ (horário)} \\to B\\text{ (anti-horário)} \\to C\\text{ (horário)}$"
+        }
+      ],
+      "sanityCheck": "A engrenagem intermediária $B$ não altera a razão final entre $A$ e $C$, mas faz $C$ girar no **mesmo sentido horário** de $A$ ✓!",
+      "conclusion": "A engrenagem C gira a 200 rpm no sentido horário."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t06-l02-tr01",
+      "title": "Inverter qual grandeza é igual na correia e no mesmo eixo",
+      "mistake": "Dizer que duas polias ligadas por uma correia têm a mesma frequência $f$, ou que catraca e roda traseira têm a mesma velocidade linear $v$.",
+      "fix": "**Correia/corrente/dentes** igualam a velocidade da borda (**$v_A = v_B$**). **Mesmo eixo (coaxial)** iguala o giro (**$f_B = f_C$ e $\\omega_B = \\omega_C$**)."
+    },
+    {
+      "id": "fis-n1-t06-l02-tr02",
+      "title": "Achar que coroa pequena + catraca grande dá maior velocidade na bicicleta",
+      "mistake": "Escolher catraca maior achando que 'roda maior anda mais rápido'.",
+      "fix": "A velocidade da bicicleta cresce com **$R_{\\text{coroa}} / R_{\\text{catraca}}$**: para máxima velocidade por pedalada, use **coroa MAIOR** e **catraca MENOR**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t06-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Duas polias $A$ (raio $20\\text{ cm}$) e $B$ (raio $5\\text{ cm}$) são acopladas por uma correia inextensível que não desliza. Se a polia $A$ gira a $150\\text{ rpm}$, a frequência de rotação da polia $B$ é:",
+      "options": {
+        "A": "$37{,}5\\text{ rpm}$",
+        "B": "$150\\text{ rpm}$",
+        "C": "$300\\text{ rpm}$",
+        "D": "$600\\text{ rpm}$",
+        "E": "$750\\text{ rpm}$"
+      },
+      "answer": "D",
+      "resolution": "Em transmissão por correia, $v_A = v_B \\implies f_A R_A = f_B R_B$. Assim, $150 \\cdot 20 = f_B \\cdot 5 \\implies f_B = 3\\,000 / 5 = 600\\text{ rpm}$."
+    },
+    {
+      "id": "fis-n1-t06-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em uma bicicleta, a catraca traseira e a roda traseira estão fixadas solidariamente ao mesmo eixo (acoplamento coaxial). Isso garante que ambas tenham necessariamente:",
+      "options": {
+        "A": "a mesma velocidade linear na borda externa.",
+        "B": "o mesmo raio efetivo de contato.",
+        "C": "sentidos de rotação opostos entre si.",
+        "D": "a mesma velocidade angular e a mesma frequência.",
+        "E": "frequências inversamente proporcionais aos seus raios."
+      },
+      "answer": "D",
+      "resolution": "Componentes acoplados coaxialmente (mesmo eixo rígido) completam voltas juntos, possuindo exatamente a mesma frequência $f$, o mesmo período $T$ e a mesma velocidade angular $\\omega$."
+    },
+    {
+      "id": "fis-n1-t06-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Duas engrenagens $X$ (com $40$ dentes) e $Y$ (com $10$ dentes) estão em contato direto pelos dentes. Se $X$ gira no sentido horário a $2\\text{ Hz}$, então $Y$ gira:",
+      "options": {
+        "A": "no sentido horário a $8\\text{ Hz}$.",
+        "B": "no sentido anti-horário a $0{,}5\\text{ Hz}$.",
+        "C": "no sentido horário a $0{,}5\\text{ Hz}$.",
+        "D": "no sentido anti-horário a $2\\text{ Hz}$.",
+        "E": "no sentido anti-horário a $8\\text{ Hz}$."
+      },
+      "answer": "E",
+      "resolution": "Pelo contato dentado, $f_X N_X = f_Y N_Y \\implies 2 \\cdot 40 = f_Y \\cdot 10 \\implies f_Y = 8\\text{ Hz}$. Como há contato direto entre dentes, os sentidos de rotação são opostos (anti-horário)."
+    },
+    {
+      "id": "fis-n1-t06-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Para que um ciclista percorra a **maior distância possível a cada volta completa do pedal** em uma pista plana, ele deve selecionar a combinação de marcha composta por:",
+      "options": {
+        "A": "coroa de maior raio e catraca de menor raio.",
+        "B": "coroa de menor raio e catraca de maior raio.",
+        "C": "coroa de menor raio e catraca de menor raio.",
+        "D": "coroa de maior raio e catraca de maior raio.",
+        "E": "qualquer combinação, pois o raio da roda traseira é fixo."
+      },
+      "answer": "A",
+      "resolution": "O número de voltas da roda traseira por pedalada é $R_{\\text{coroa}} / R_{\\text{catraca}}$. Para maximizar essa razão (e portanto a distância por pedalada), escolhe-se a maior coroa e a menor catraca."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t06-l02-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma bicicleta de marchas possui duas coroas dianteiras ($36$ e $54$ dentes) e duas catracas traseiras ($12$ e $18$ dentes). Um ciclista mantém a cadência fixa de $1$ pedalada por segundo ($1\\text{ Hz}$) em uma avenida plana.",
+      "command": "A maior frequência de rotação que a roda traseira pode atingir com essa bicicleta, mantendo $1\\text{ Hz}$ no pedal, é:",
+      "options": {
+        "A": "$2{,}0\\text{ Hz}$",
+        "B": "$4{,}5\\text{ Hz}$",
+        "C": "$3{,}0\\text{ Hz}$",
+        "D": "$6{,}0\\text{ Hz}$",
+        "E": "$9{,}0\\text{ Hz}$"
+      },
+      "answer": "B",
+      "resolution": "Para maximizar $f_{\\text{roda}} = f_{\\text{pedal}} \\cdot (N_{\\text{coroa}} / N_{\\text{catraca}})$, escolhemos a maior coroa ($54$) e a menor catraca ($12$): $f_{\\text{roda}} = 1 \\cdot (54 / 12) = 4{,}5\\text{ Hz}$."
+    },
+    {
+      "id": "fis-n1-t06-l02-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em uma oficina mecânica, um motor elétrico com polia de raio $R_1 = 6\\text{ cm}$ gira a $1\\,500\\text{ rpm}$ e aciona, por meio de uma correia, uma polia $2$ de raio $R_2 = 18\\text{ cm}$. Presa ao mesmo eixo da polia $2$ existe uma serra circular de raio $R_3 = 30\\text{ cm}$.",
+      "command": "Qual é a frequência de rotação da serra circular, em $\\text{rpm}$?",
+      "options": {
+        "A": "$150\\text{ rpm}$",
+        "B": "$300\\text{ rpm}$",
+        "C": "$500\\text{ rpm}$",
+        "D": "$900\\text{ rpm}$",
+        "E": "$4\\,500\\text{ rpm}$"
+      },
+      "answer": "C",
+      "resolution": "Pela correia entre $1$ e $2$: $f_1 R_1 = f_2 R_2 \\implies 1\\,500 \\cdot 6 = f_2 \\cdot 18 \\implies f_2 = 500\\text{ rpm}$. Como a serra $3$ está no mesmo eixo (coaxial) da polia $2$, sua frequência é igual: $f_3 = f_2 = 500\\text{ rpm}$."
+    },
+    {
+      "id": "fis-n1-t06-l02-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um ciclista usa uma bicicleta com coroa de raio $12\\text{ cm}$, catraca de raio $4\\text{ cm}$ e roda traseira de raio $30\\text{ cm}$. Ele dá exatamente $10$ voltas completas nos pedais em linha reta, sem derrapar.",
+      "command": "Adotando $\\pi = 3$, qual é a distância total percorrida pela bicicleta após essas $10$ pedaladas?",
+      "options": {
+        "A": "$18\\text{ m}$",
+        "B": "$27\\text{ m}$",
+        "C": "$36\\text{ m}$",
+        "D": "$54\\text{ m}$",
+        "E": "$90\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "Cada volta do pedal gera $R_{\\text{coroa}}/R_{\\text{catraca}} = 12/4 = 3$ voltas da roda. Em $10$ pedaladas, a roda dá $30$ voltas. Cada volta da roda avança $2\\pi R_{\\text{roda}} = 2 \\cdot 3 \\cdot 0{,}30 = 1{,}8\\text{ m}$. Logo, $d = 30 \\cdot 1{,}8 = 54\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-t06-l02-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Na caixa de redução de um guincho industrial, a engrenagem motora $A$ ($15$ dentes) gira no sentido horário a $1\\,200\\text{ rpm}$ e aciona a engrenagem $B$ ($45$ dentes) por contato direto. Coaxial a $B$, uma engrenagem $C$ ($20$ dentes) aciona por contato direto a engrenagem de saída $D$ ($80$ dentes).",
+      "command": "A frequência de rotação e o sentido da engrenagem de saída $D$ são, respectivamente:",
+      "options": {
+        "A": "$100\\text{ rpm}$ e anti-horário.",
+        "B": "$200\\text{ rpm}$ e horário.",
+        "C": "$400\\text{ rpm}$ e anti-horário.",
+        "D": "$300\\text{ rpm}$ e horário.",
+        "E": "$100\\text{ rpm}$ e horário."
+      },
+      "answer": "E",
+      "resolution": "Entre $A$ e $B$ (contato): $f_B = 1\\,200 \\cdot (15/45) = 400\\text{ rpm}$ (anti-horário). Coaxial $B$–$C$: $f_C = 400\\text{ rpm}$ (anti-horário). Entre $C$ e $D$ (contato): $f_D = 400 \\cdot (20/80) = 100\\text{ rpm}$, invertendo novamente o sentido para **horário**."
+    },
+    {
+      "id": "fis-n1-t06-l02-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um motor de gerador hidrelétrico de pequeno porte possui uma turbina de raio $R_1 = 50\\text{ cm}$ acoplada coaxialmente a uma polia $P_1$ de raio $20\\text{ cm}$. Uma correia liga $P_1$ à polia $P_2$ do dínamo, de raio $5\\text{ cm}$. A água passa pelas pás da turbina fazendo sua borda mover-se a $v_1 = 5{,}0\\text{ m/s}$.",
+      "command": "Qual é a velocidade linear de um ponto na borda da polia $P_2$ do dínamo?",
+      "options": {
+        "A": "$2{,}0\\text{ m/s}$",
+        "B": "$5{,}0\\text{ m/s}$",
+        "C": "$8{,}0\\text{ m/s}$",
+        "D": "$12{,}5\\text{ m/s}$",
+        "E": "$20{,}0\\text{ m/s}$"
+      },
+      "answer": "A",
+      "resolution": "Turbina e $P_1$ são coaxiais ($\\omega$ igual): $\\omega = v_1 / R_1 = 5{,}0 / 0{,}50 = 10\\text{ rad/s}$. Logo, a velocidade linear na borda de $P_1$ é $v_{P1} = \\omega \\cdot R_{P1} = 10 \\cdot 0{,}20 = 2{,}0\\text{ m/s}$. Como a correia transmite a mesma velocidade linear para $P_2$, temos $v_{P2} = v_{P1} = 2{,}0\\text{ m/s}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t06-l02-ak01",
+      "kind": "formula",
+      "front": "Em duas polias ou engrenagens ligadas por correia/corrente/dentes, qual grandeza é igual e qual a equação?",
+      "back": "A **velocidade linear $v$** é igual ($v_A = v_B$).\nEquação: $f_A R_A = f_B R_B$ (ou $f_A N_A = f_B N_B$). A menor gira mais rápido!"
+    },
+    {
+      "id": "fis-n1-t06-l02-ak02",
+      "kind": "formula",
+      "front": "Em duas rodas/engrenagens acopladas no mesmo eixo (coaxial), o que é igual?",
+      "back": "Mesma frequência $f$, mesmo período $T$ e mesma velocidade angular $\\omega$ ($\\omega_A = \\omega_B$).\nA velocidade linear cresce com o raio: $v_A / R_A = v_B / R_B$."
+    },
+    {
+      "id": "fis-n1-t06-l02-ak03",
+      "kind": "definicao",
+      "front": "Como se comportam os sentidos de rotação na correia aberta vs. engrenagens em contato direto?",
+      "back": "Correia aberta (e coaxial): **mesmo sentido**.\nEngrenagens em contato direto pelos dentes (ou correia cruzada): **sentidos opostos**."
+    },
+    {
+      "id": "fis-n1-t06-l02-ak04",
+      "kind": "formula",
+      "front": "Na bicicleta, como calcular a frequência da roda traseira a partir da frequência do pedal?",
+      "back": "$f_{\\text{roda}} = f_{\\text{catraca}} = f_{\\text{pedal}} \\cdot \\dfrac{R_{\\text{coroa}}}{R_{\\text{catraca}}} = f_{\\text{pedal}} \\cdot \\dfrac{N_{\\text{coroa}}}{N_{\\text{catraca}}}$."
+    },
+    {
+      "id": "fis-n1-t06-l02-ak05",
+      "kind": "definicao",
+      "front": "Qual marcha de bicicleta escolher para máxima velocidade no plano e qual escolher para subida íngreme?",
+      "back": "Velocidade no plano: **coroa MAIOR + catraca MENOR** (mais voltas da roda por pedalada).\nSubida íngreme: **coroa MENOR + catraca MAIOR** (menos esforço por pedalada)."
+    },
+    {
+      "id": "fis-n1-t06-l02-ak06",
+      "kind": "pegadinha",
+      "front": "Pegadinha ENEM em trem de 3 engrenagens em contato ($A$–$B$–$C$): a engrenagem intermediária $B$ muda $f_C$?",
+      "back": "NÃO altera o módulo de $f_C$ ($f_A N_A = f_C N_C$ direto!), mas **inverte o sentido** duas vezes, fazendo $C$ girar no **mesmo sentido** de $A$."
+    }
+  ]
+}

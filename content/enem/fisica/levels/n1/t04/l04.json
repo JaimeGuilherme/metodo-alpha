@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t04-l04",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Força Normal, Tração, Lei de Hooke (F_el = k·x) e Diagrama de Corpo Livre",
+  "subtitle": "Normal perpendicular ao apoio (e quando N ≠ P), tração em fios ideais, força elástica F_el = k·x, dinamômetros e montagem do DCL",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Caracterizar e desenhar corretamente a **Força Normal ($\\vec{N}$)** (sempre perpendicular à superfície de contato), reconhecendo quando $N = P$, quando $N < P$ (puxão inclinado) e quando $N > P$ (empurrão para baixo).",
+    "Compreender a **Força de Tração ($\\vec{T}$)** em fios ideais (sempre de puxão, nunca de empurrão, transmitida integralmente ao longo do fio) e a leitura de **dinamômetros**.",
+    "Aplicar a **Lei de Hooke ($F_{el} = k\\cdot x$)** para molas em regime elástico (inclusive associação simples de molas e conversão $\\text{cm} \\to \\text{m}$) e montar um **Diagrama de Corpo Livre (DCL)** limpo."
+  ],
+  "prerequisites": ["fis-n1-t04-l03"],
+  "theory": {
+    "hook": "Uma caixa de $200\\text{ N}$ repousa no chão. Se você aplica uma força de $50\\text{ N}$ para cima em sua alça, a caixa não sai do chão — mas quanto o chão empurra a caixa para cima agora? Apenas **$150\\text{ N}$**! A **Força Normal** não é uma fórmula fixa \"$N = mg$\": ela é uma força de reação elástica do apoio que **se ajusta automaticamente** — assim como a **Tração** nos cabos e a **Lei de Hooke** nas molas!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Força Normal, Tração Ideal e Lei de Hooke (Força Elástica)",
+        "latex": "F_{el} = k\\cdot x \\quad (x = |L - L_0|), \\qquad N_{\\text{horiz}} = P \\pm F_y, \\qquad k_{\\text{paralelo}} = k_1 + k_2, \\quad \\frac{1}{k_{\\text{em série}}} = \\frac{1}{k_1} + \\frac{1}{k_2}",
+        "variables": [
+          { "symbol": "k", "meaning": "Constante elástica (rigidez) da mola: quanto maior k, mais dura é a mola", "unitSI": "N/m" },
+          { "symbol": "x", "meaning": "Deformação (alongamento ou compressão) em relação ao comprimento natural L₀ — NUNCA o comprimento total L!", "unitSI": "m" },
+          { "symbol": "\\vec{N}", "meaning": "Força de contato sempre PERPENDICULAR (90°) à superfície de apoio (zera quando o corpo perde contato!)", "unitSI": "N" },
+          { "symbol": "\\vec{T}", "meaning": "Força de tração em fios/cabos: sempre ao longo do fio e sempre PUXANDO o corpo", "unitSI": "N" }
+        ],
+        "proportionality": "Na **Lei de Hooke**, a força elástica é **restauradora** (sempre contrária à deformação) e diretamente proporcional a $x$: dobrar o peso pendurado em um dinamômetro de mola **dobra a deformação $x$**!",
+        "conditions": "**Atenção à unidade de $k$ e $x$:** se $k$ estiver em $\\text{N/m}$ e $x$ em $\\text{cm}$, converta $x$ para metros ($\\div 100$)! E note que, em molas **em série**, a mola equivalente fica mais **macia** ($k_{\\text{eq}} < k_1, k_2$); em **paralelo**, fica mais **dura** ($k_{\\text{eq}} = k_1 + k_2$)."
+      },
+      {
+        "type": "concept",
+        "title": "Montagem do Diagrama de Corpo Livre (DCL) e Leitura de Dinamômetros",
+        "intuition": "Para nunca esquecer nem inventar forças em um **Diagrama de Corpo Livre (DCL)**, siga a checagem em 4 perguntas sobre o corpo isolado: (1) Tem gravidade? Desenhe **Peso $\\vec{P}$** vertical para baixo. (2) Encosta em superfície? Desenhe **Normal $\\vec{N}$** a $90^\\circ$ saindo da superfície (e atrito, se houver). (3) Tem fio amarrado? Desenhe **Tração $\\vec{T}$** puxando ao longo do fio. (4) Tem mola presa? Desenhe **$\\vec{F}_{el}$** contra a deformação.",
+        "formalDefinition": "Um **dinamômetro ideal** (balança de mola) mede exatamente o módulo da **força de tração $T$** que o estica! Pegadinha clássica: se duas pessoas puxam as pontas de um dinamômetro horizontal com $50\\text{ N}$ cada uma (em sentidos opostos, em equilíbrio), ele marca **$50\\text{ N}$** (e **NÃO** $100\\text{ N}$!), exatamente como se uma ponta estivesse presa na parede!",
+        "figure": {
+          "src": "figures/n1-t04-forcas-basicas.svg",
+          "alt": "Diagrama de Corpo Livre duplo mostrando à esquerda um bloco puxado por fio ideal com Normal N, Peso P e Tração T; à direita uma mola presa à parede obedecendo à Lei de Hooke F_el = k·x oposta à força externa F_ext."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede a Normal sobre um bloco empurrado/puxado verticalmente ou inclinado, a leitura de um dinamômetro ou a deformação de uma mola.",
+        "rule": "1) **Nunca assuma $N = P$ automaticamente**: faça $\\sum F_y = 0$ no eixo perpendicular ao apoio! 2) Na Lei de Hooke, use sempre a **deformação $x = |L - L_0|$** em metros (nunca o comprimento total $L$)! 3) Em um dinamômetro puxado com $F$ de cada lado, a leitura é **$F$** (não $2F$!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t04-l04-ex01",
+      "title": "Calculando a Normal quando há força inclinada puxando um bloco",
+      "statement": "Uma caixa de massa 10 kg repousa sobre um piso horizontal (g = 10 m/s²). Uma pessoa puxa a caixa através de uma corda inclinada a 37° acima da horizontal com força T = 50 N (sen 37° = 0,6; cos 37° = 0,8). Determine o módulo da força Normal exercida pelo piso sobre a caixa.",
+      "extractedData": [
+        "$P = mg = 10 \\cdot 10 = 100\\text{ N}$ (para baixo)",
+        "Componente vertical da tração: $T_y = T\\operatorname{sen} 37^\\circ = 50 \\cdot 0{,}6 = 30\\text{ N}$ (para cima)"
+      ],
+      "strategy": "Aplicar o equilíbrio no eixo vertical ($N + T_y = P$) para encontrar a Normal reduzida.",
+      "steps": [
+        {
+          "reasoning": "Decompomos a tração na vertical (separada do ângulo de $37^\\circ$):",
+          "expression": "$T_y = 50 \\cdot \\operatorname{sen} 37^\\circ = 50 \\cdot 0{,}6 = 30\\text{ N}$"
+        },
+        {
+          "reasoning": "Como a caixa não sobe nem desce ($\\sum F_y = 0$), equilibramos forças para cima e para baixo:",
+          "expression": "$N + T_y = P \\implies N + 30 = 100 \\implies N = 70\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Como puxamos a caixa ligeiramente para cima, aliviamos a pressão sobre o chão, reduzindo a Normal de $100\\text{ N}$ para $70\\text{ N}$ ✓!",
+      "conclusion": "O módulo da força Normal exercida pelo piso sobre a caixa é 70 N."
+    },
+    {
+      "id": "fis-n1-t04-l04-ex02",
+      "title": "Aplicando a Lei de Hooke para achar o comprimento final de uma mola",
+      "statement": "Uma mola helicoidal ideal tem comprimento natural L₀ = 20 cm e constante elástica k = 400 N/m. Ao pendurar verticalmente um bloco de massa 6,0 kg em equilíbrio na extremidade livre (g = 10 m/s²), qual será o comprimento total L da mola?",
+      "extractedData": [
+        "$L_0 = 20\\text{ cm}$, $k = 400\\text{ N/m}$",
+        "Força elástica no equilíbrio: $F_{el} = P = 6{,}0 \\cdot 10 = 60\\text{ N}$"
+      ],
+      "strategy": "Achar a deformação $x = F_{el} / k$ em metros, converter para centímetros e somar ao comprimento natural $L_0$.",
+      "steps": [
+        {
+          "reasoning": "Igualamos a força elástica ao peso do bloco e isolamos $x$:",
+          "expression": "$k\\cdot x = P \\implies 400\\cdot x = 60 \\implies x = 0{,}15\\text{ m} = 15\\text{ cm}$"
+        },
+        {
+          "reasoning": "Somamos a deformação $x$ ao comprimento natural $L_0$:",
+          "expression": "$L = L_0 + x = 20 + 15 = 35\\text{ cm}$"
+        }
+      ],
+      "sanityCheck": "Atenção: $15\\text{ cm}$ é apenas o quanto ela esticou ($x$); o comprimento total pedido é $20 + 15 = 35\\text{ cm}$ ✓!",
+      "conclusion": "O comprimento total da mola em equilíbrio será 35 cm."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t04-l04-tr01",
+      "title": "Usar o comprimento total L da mola em vez da deformação x = |L − L₀| na Lei de Hooke",
+      "mistake": "Para uma mola de $L_0 = 20\\text{ cm}$ que estica até $25\\text{ cm}$, substituir $x = 0{,}25\\text{ m}$ em vez de $x = 0{,}05\\text{ m}$ ($5\\text{ cm}$) em $F_{el} = kx$.",
+      "fix": "Na Lei de Hooke, $x$ é **SEMPRE a variação de comprimento** ($|L - L_0|$), nunca o tamanho total da mola!"
+    },
+    {
+      "id": "fis-n1-t04-l04-tr02",
+      "title": "Achar que um dinamômetro puxado por 50 N em cada ponta marca 100 N",
+      "mistake": "Somar as duas forças opostas ($50 + 50 = 100\\text{ N}$) na leitura de um dinamômetro horizontal em equilíbrio.",
+      "fix": "Para que o dinamômetro não acelere, é **obrigatório** existir $50\\text{ N}$ na outra ponta (seja uma parede ou outra mão)! A tração interna — e a leitura — vale exatamente **$50\\text{ N}$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t04-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma mola ideal de constante elástica $k = 500\\text{ N/m}$ sofre uma compressão de $4\\text{ cm}$. O módulo da força elástica exercida pela mola é:",
+      "options": {
+        "A": "$2\\,000\\text{ N}$.",
+        "B": "$20\\text{ N}$.",
+        "C": "$125\\text{ N}$.",
+        "D": "$200\\text{ N}$.",
+        "E": "$2\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Convertemos a deformação para metros: $x = 4\\text{ cm} = 0{,}04\\text{ m}$. Pela Lei de Hooke: $F_{el} = k\\cdot x = 500 \\cdot 0{,}04 = 20\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um livro de peso $15\\text{ N}$ está em repouso sobre uma mesa horizontal, e uma pessoa pressiona a capa do livro verticalmente para baixo com uma força de $25\\text{ N}$. O módulo da força Normal que a mesa exerce sobre o livro vale:",
+      "options": {
+        "A": "$15\\text{ N}$.",
+        "B": "$10\\text{ N}$.",
+        "C": "$40\\text{ N}$.",
+        "D": "$25\\text{ N}$.",
+        "E": "$0\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Equilibrando as forças verticais sobre o livro ($\\sum F_y = 0$): a Normal para cima equilibra o Peso mais o empurrão para baixo: $N = 15 + 25 = 40\\text{ N}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t04-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um bloco de massa $8\\text{ kg}$ ($g = 10\\text{ m/s}^2$) repousa no chão enquanto um cabo vertical o puxa para cima com tração $T = 30\\text{ N}$. O módulo da força Normal do chão sobre o bloco é:",
+      "options": {
+        "A": "$80\\text{ N}$.",
+        "B": "$110\\text{ N}$.",
+        "C": "$30\\text{ N}$.",
+        "D": "$50\\text{ N}$.",
+        "E": "$0\\text{ N}$."
+      },
+      "answer": "D",
+      "resolution": "O peso do bloco é $P = mg = 80\\text{ N}$ para baixo. Como $N + T = P$ no equilíbrio vertical: $N = 80 - 30 = 50\\text{ N}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t04-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um dinamômetro ideal horizontal é puxado simultaneamente em suas duas extremidades por duas forças opostas de módulos iguais a $60\\text{ N}$, permanecendo em repouso. A leitura indicada pelo dinamômetro é:",
+      "options": {
+        "A": "$0\\text{ N}$.",
+        "B": "$120\\text{ N}$.",
+        "C": "$30\\text{ N}$.",
+        "D": "$90\\text{ N}$.",
+        "E": "$60\\text{ N}$."
+      },
+      "answer": "E",
+      "resolution": "O dinamômetro registra o módulo da tração interna que tensiona sua mola; para equilibrar $60\\text{ N}$ de um lado é necessário $60\\text{ N}$ do outro (como uma parede fixa), logo ele marca exatamente $60\\text{ N}$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t04-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Na suspensão de um automóvel, uma mola helicoidal tem comprimento natural de $30\\text{ cm}$. Quando suporta a parcela de peso de $3\\,000\\text{ N}$ de uma das rodas em repouso, seu comprimento reduz-se para $24\\text{ cm}$.",
+      "command": "A constante elástica $k$ dessa mola, no Sistema Internacional ($\\text{N/m}$), vale:",
+      "options": {
+        "A": "$50\\,000\\text{ N/m}$.",
+        "B": "$12\\,500\\text{ N/m}$.",
+        "C": "$10\\,000\\text{ N/m}$.",
+        "D": "$500\\text{ N/m}$.",
+        "E": "$18\\,000\\text{ N/m}$."
+      },
+      "answer": "A",
+      "resolution": "A deformação (compressão) é $x = 30 - 24 = 6\\text{ cm} = 0{,}06\\text{ m}$. Pela Lei de Hooke: $k = \\frac{F_{el}}{x} = \\frac{3\\,000}{0{,}06} = 50\\,000\\text{ N/m}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t04-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um bloco de $5\\text{ kg}$ está suspenso por um fio ideal preso ao teto, e de sua base parte um segundo fio ideal que sustenta um bloco inferior de $3\\text{ kg}$ (todo o sistema em repouso, $g = 10\\text{ m/s}^2$).",
+      "command": "Os módulos das trações no fio superior ($T_1$) e no fio inferior ($T_2$) valem, respectivamente:",
+      "options": {
+        "A": "$50\\text{ N}$ e $30\\text{ N}$.",
+        "B": "$80\\text{ N}$ e $30\\text{ N}$.",
+        "C": "$80\\text{ N}$ e $50\\text{ N}$.",
+        "D": "$30\\text{ N}$ e $80\\text{ N}$.",
+        "E": "$80\\text{ N}$ e $80\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "O fio inferior sustenta apenas o bloco de $3\\text{ kg}$: $T_2 = 3 \\cdot 10 = 30\\text{ N}$. Já o fio superior sustenta os dois blocos juntos ($5 + 3 = 8\\text{ kg}$): $T_1 = 8 \\cdot 10 = 80\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um equipamento de laboratório de massa $12\\text{ kg}$ ($g = 10\\text{ m/s}^2$) é sustentado por duas molas idênticas associadas **em paralelo**, cada uma com constante elástica $k = 300\\text{ N/m}$.",
+      "command": "No equilíbrio estático, o alongamento $x$ sofrido por cada uma das molas é:",
+      "options": {
+        "A": "$40\\text{ cm}$.",
+        "B": "$10\\text{ cm}$.",
+        "C": "$20\\text{ cm}$.",
+        "D": "$25\\text{ cm}$.",
+        "E": "$5\\text{ cm}$."
+      },
+      "answer": "C",
+      "resolution": "Em paralelo, as molas dividem a carga e somam rigidez: $k_{\\text{eq}} = 300 + 300 = 600\\text{ N/m}$. Com $P = 12 \\cdot 10 = 120\\text{ N}$: $x = \\frac{120}{600} = 0{,}20\\text{ m} = 20\\text{ cm}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t04-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um teste de ergonomia, uma operária empurra um carrinho de $15\\text{ kg}$ ($g = 10\\text{ m/s}^2$) sobre um piso plano aplicando uma força de $100\\text{ N}$ dirigida para frente e **para baixo**, formando $30^\\circ$ com a horizontal ($\\operatorname{sen} 30^\\circ = 0{,}5$, $\\cos 30^\\circ \\approx 0{,}87$).",
+      "command": "O módulo da força Normal que o piso exerce sobre o carrinho durante esse empurrão vale:",
+      "options": {
+        "A": "$150\\text{ N}$.",
+        "B": "$100\\text{ N}$.",
+        "C": "$237\\text{ N}$.",
+        "D": "$200\\text{ N}$.",
+        "E": "$250\\text{ N}$."
+      },
+      "answer": "D",
+      "resolution": "Como o empurrão aponta para baixo, sua componente vertical ($F_y = 100\\operatorname{sen} 30^\\circ = 50\\text{ N}$) soma-se ao peso ($P = 150\\text{ N}$)! Logo $N = P + F_y = 150 + 50 = 200\\text{ N}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t04-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Duas molas ideais de constantes elásticas $k_1 = 600\\text{ N/m}$ e $k_2 = 300\\text{ N/m}$ são conectadas **em série** (uma na ponta da outra) e penduradas verticalmente no teto para sustentar um peso de $40\\text{ N}$.",
+      "command": "Qual é o alongamento **total** do conjunto das duas molas em série?",
+      "options": {
+        "A": "$4{,}4\\text{ cm}$.",
+        "B": "$10\\text{ cm}$.",
+        "C": "$15\\text{ cm}$.",
+        "D": "$5\\text{ cm}$.",
+        "E": "$20\\text{ cm}$."
+      },
+      "answer": "E",
+      "resolution": "Em molas em série, ambas sofrem a mesma força ($40\\text{ N}$) e a constante equivalente é $k_{\\text{eq}} = \\frac{k_1 k_2}{k_1 + k_2} = \\frac{600 \\cdot 300}{900} = 200\\text{ N/m}$. Logo $x_{\\text{total}} = \\frac{40}{200} = 0{,}20\\text{ m} = 20\\text{ cm}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t04-l04-ak01",
+      "kind": "formula",
+      "front": "Qual é a **Lei de Hooke** para a força elástica de uma mola ideal e o que significa $x$?",
+      "back": "$F_{el} = k\\cdot x$ (em $\\text{N}$), onde $k$ é a constante elástica ($\\text{N/m}$) e $x = |L - L_0|$ é a **deformação** (nunca o comprimento total $L$!)."
+    },
+    {
+      "id": "fis-n1-t04-l04-ak02",
+      "kind": "definicao",
+      "front": "Qual é a direção e o sentido obrigatórios da **Força Normal ($\\vec{N}$)**?",
+      "back": "Sempre **perpendicular ($90^\\circ$) à superfície de contato**, apontando da superfície para fora (empurrando o corpo). Se perder contato, $N = 0$."
+    },
+    {
+      "id": "fis-n1-t04-l04-ak03",
+      "kind": "pegadinha",
+      "front": "Em um piso horizontal, a Normal $N$ é sempre igual ao Peso $P$?",
+      "back": "**Não!** Se houver uma força vertical puxando para cima ($F_y$), $N = P - F_y$; se empurrar para baixo, $N = P + F_y$."
+    },
+    {
+      "id": "fis-n1-t04-l04-ak04",
+      "kind": "pegadinha",
+      "front": "Se um dinamômetro horizontal em equilíbrio é puxado por $50\\text{ N}$ em cada extremidade, quanto ele marca?",
+      "back": "Marca exatamente **$50\\text{ N}$** (nunca $100\\text{ N}$!), pois a outra ponta apenas garante o equilíbrio da tração interna de $50\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t04-l04-ak05",
+      "kind": "formula",
+      "front": "Como calcular a constante elástica equivalente $k_{\\text{eq}}$ de duas molas em **paralelo** e **em série**?",
+      "back": "**Paralelo:** $k_{\\text{eq}} = k_1 + k_2$ (mais dura). **Em série:** $\\frac{1}{k_{\\text{eq}}} = \\frac{1}{k_1} + \\frac{1}{k_2}$ (mais macia)."
+    },
+    {
+      "id": "fis-n1-t04-l04-ak06",
+      "kind": "definicao",
+      "front": "Quais são as propriedades essenciais da **Força de Tração ($\\vec{T}$)** em um fio ideal?",
+      "back": "Atua sempre **ao longo do fio**, sempre **puxando** (fio não empurra!) e mantém o mesmo módulo em toda a extensão do fio ideal."
+    }
+  ]
+}

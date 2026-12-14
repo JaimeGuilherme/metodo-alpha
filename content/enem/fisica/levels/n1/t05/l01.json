@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t05-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Atrito estático vs. cinético e frenagem segura (ABS)",
+  "subtitle": "Atrito estático variável (f_e ≤ μ_e·N), atrito cinético constante (f_c = μ_c·N), μ_c < μ_e, freio ABS e atrito como força motriz",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Distinguir com precisão o **atrito estático** (sem deslizamento, **variável** até o teto $f_{e,\\text{máx}} = \\mu_e N$) do **atrito cinético/dinâmico** (com deslizamento, **constante** $f_c = \\mu_c N$, com $\\mu_c < \\mu_e$).",
+    "Explicar o funcionamento do **sistema de freios ABS** (campeão de incidência no ENEM): impedir o travamento das rodas mantém o contato pneu–asfalto em regime de **atrito estático**, que é maior que o cinético e preserva a dirigibilidade.",
+    "Identificar corretamente o sentido do atrito em rodas motrizes e caminhada (onde o atrito atua **a favor** do movimento!) e resolver problemas com $\\mu_e$ e $\\mu_c$."
+  ],
+  "prerequisites": ["fis-n1-t04-l04"],
+  "theory": {
+    "hook": "Você empurra um sofá pesado com $100\\text{ N}$ e ele não sai do lugar; sabendo que $\\mu_e N = 300\\text{ N}$, quanto vale a força de atrito nesse momento? **NÃO vale $300\\text{ N}$!** Se valesse $300\\text{ N}$, o sofá aceleraria para trás na sua direção! Enquanto o sofá está parado, o **atrito estático se adapta** exatamente à sua força: vale apenas **$100\\text{ N}$**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Atrito Estático (Limite) vs. Atrito Cinético (Deslizamento)",
+        "latex": "0 \\le f_e \\le f_{e,\\text{máx}} = \\mu_e \\cdot N, \\qquad f_c = \\mu_c \\cdot N, \\qquad \\mu_c < \\mu_e",
+        "variables": [
+          { "symbol": "f_e", "meaning": "Força de atrito estático (sem escorregamento): assume o valor exato necessário para impedir o movimento, até o teto μ_e·N", "unitSI": "N" },
+          { "symbol": "f_c", "meaning": "Força de atrito cinético (com escorregamento): módulo constante igual a μ_c·N", "unitSI": "N" },
+          { "symbol": "\\mu_e, \\mu_c", "meaning": "Coeficientes de atrito estático e cinético (adimensionais; dependem dos materiais e rugosidade, NÃO da área de contato!)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Pelas leis empíricas de Coulomb, o atrito é proporcional à **Força Normal $N$** e **independe da área de contato macroscópica** (um tijolo apoiado deitado ou em pé sobre a mesma mesa tem o mesmo atrito máximo!).",
+        "conditions": "**Teste obrigatório antes de usar $\\mu_e N$ ou $\\mu_c N$:** compare primeiro a força aplicada $F$ com o teto estático $f_{e,\\text{máx}} = \\mu_e N$! Se **$F \\le \\mu_e N$**, o bloco **fica parado** e **$f_{\\text{at}} = F$**; se **$F > \\mu_e N$**, o bloco **desliza** e o atrito cai para **$f_c = \\mu_c N$**!"
+      },
+      {
+        "type": "concept",
+        "title": "Freio ABS e Atrito como Força Motriz no ENEM",
+        "intuition": "Quando um carro sem ABS freia bruscamente e **trava as rodas**, o pneu passa a **derrapar (deslizar)** sobre o asfalto, caindo para o regime de **atrito cinético** ($\\mu_c < \\mu_e$) — menos força de frenagem e perda de controle no volante! O **freio ABS** pulsa a frenagem dezenas de vezes por segundo para impedir o travamento, mantendo o pneu rolando sem derrapar (**atrito estático**, maior força de frenagem e menor distância de parada!).",
+        "formalDefinition": "O atrito **nem sempre é contra o movimento do veículo**! Ele sempre se opõe à **tendência de deslizamento entre as superfícies em contato**: quando um carro acelera, o pneu motriz empurra o asfalto para trás, e o asfalto aplica **atrito estático para frente** sobre o pneu — é o atrito que acelera o carro!",
+        "figure": {
+          "src": "figures/n1-t05-atrito-grafico.svg",
+          "alt": "Gráfico da força de atrito em função da força aplicada F: rampa crescente a 45° no regime estático (f_e = F) até o pico de iminência μ_e·N, seguida de queda súbita para o patamar horizontal constante do atrito cinético μ_c·N, com destaque para o freio ABS."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá massa, μ_e, μ_c e uma força horizontal F aplicada a um bloco em repouso, e pergunta o valor do atrito ou a aceleração.",
+        "rule": "**Passo 1:** calcule $N$ e o teto estático **$f_{e,\\text{máx}} = \\mu_e N$**. **Passo 2:** se $F \\le f_{e,\\text{máx}}$, o bloco **não se move** ($a = 0$) e **$f_{\\text{at}} = F$** (NÃO $\\mu_e N$!). Se $F > f_{e,\\text{máx}}$, ele desliza com **$f_c = \\mu_c N$** e $a = (F - f_c)/m$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t05-l01-ex01",
+      "title": "Testando o regime estático vs. cinético em um bloco sobre piso horizontal",
+      "statement": "Um caixote de massa 10 kg está em repouso sobre um piso horizontal (g = 10 m/s², μ_e = 0,5 e μ_c = 0,4). Determine a força de atrito e a aceleração do caixote quando aplicamos uma força horizontal de: (a) F = 35 N; (b) F = 60 N.",
+      "extractedData": [
+        "$N = P = mg = 10 \\cdot 10 = 100\\text{ N}$",
+        "$f_{e,\\text{máx}} = 0{,}5 \\cdot 100 = 50\\text{ N}$; $f_c = 0{,}4 \\cdot 100 = 40\\text{ N}$"
+      ],
+      "strategy": "Comparar cada força aplicada com o teto estático $f_{e,\\text{máx}} = 50\\text{ N}$ para decidir se há repouso ou deslizamento.",
+      "steps": [
+        {
+          "reasoning": "Caso (a) — $F = 35\\text{ N} \\le 50\\text{ N}$: o caixote não vence o atrito estático máximo, logo fica parado e o atrito apenas equilibra $F$:",
+          "expression": "$f_{\\text{at}} = 35\\text{ N}; \\qquad a = 0\\text{ m/s}^2$"
+        },
+        {
+          "reasoning": "Caso (b) — $F = 60\\text{ N} > 50\\text{ N}$: o caixote entra em deslizamento, o atrito cai para o regime cinético ($f_c = 40\\text{ N}$) e calculamos $a$:",
+          "expression": "$f_{\\text{at}} = f_c = 40\\text{ N}; \\qquad a = \\frac{60 - 40}{10} = 2{,}0\\text{ m/s}^2$"
+        }
+      ],
+      "sanityCheck": "No caso (a) o erro fatal seria responder $50\\text{ N}$; no caso (b) o erro fatal seria usar $50\\text{ N}$ na 2ª Lei em vez de $f_c = 40\\text{ N}$ ✓!",
+      "conclusion": "Para F = 35 N: f_at = 35 N e a = 0. Para F = 60 N: f_at = 40 N e a = 2,0 m/s²."
+    },
+    {
+      "id": "fis-n1-t05-l01-ex02",
+      "title": "Distância mínima de frenagem com freio ABS vs. rodas travadas",
+      "statement": "Um automóvel trafega a 20 m/s sobre uma pista horizontal (g = 10 m/s²) onde os coeficientes de atrito pneu–asfalto são μ_e = 0,8 (frenagem com ABS, sem derrapar) e μ_c = 0,5 (rodas travadas, derrapando). Compare a distância mínima de frenagem nos dois casos.",
+      "extractedData": [
+        "$v_0 = 20\\text{ m/s}$, $v = 0$, desaceleração máxima $|a| = \\mu g$ (pois $f_{\\text{at}} = \\mu mg = ma$)"
+      ],
+      "strategy": "Usar $|a| = \\mu g$ (independente da massa!) e aplicar Torricelli $d = v_0^2 / (2\\mu g)$ para cada caso.",
+      "steps": [
+        {
+          "reasoning": "Com ABS (atrito estático máximo, $|a_e| = 0{,}8 \\cdot 10 = 8\\text{ m/s}^2$):",
+          "expression": "$d_{\\text{ABS}} = \\frac{20^2}{2 \\cdot 8} = \\frac{400}{16} = 25\\text{ m}$"
+        },
+        {
+          "reasoning": "Com rodas travadas (atrito cinético, $|a_c| = 0{,}5 \\cdot 10 = 5\\text{ m/s}^2$):",
+          "expression": "$d_{\\text{travado}} = \\frac{20^2}{2 \\cdot 5} = \\frac{400}{10} = 40\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "O freio ABS reduz a distância de frenagem de $40\\text{ m}$ para $25\\text{ m}$ ($15\\text{ m}$ a menos!) justamente porque $\\mu_e > \\mu_c$ ✓!",
+      "conclusion": "Com ABS o carro para em 25 m; com rodas travadas precisa de 40 m (15 m a mais)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t05-l01-tr01",
+      "title": "Achar que o atrito estático vale SEMPRE μ_e · N",
+      "mistake": "Calcular $\\mu_e N = 80\\text{ N}$ e responder $f_e = 80\\text{ N}$ mesmo quando a força aplicada ao bloco parado é de apenas $30\\text{ N}$.",
+      "fix": "$\\mu_e N$ é apenas o **TETO MÁXIMO** (iminência de movimento)! Para qualquer $F \\le \\mu_e N$, o atrito estático vale exatamente **$f_e = F$**."
+    },
+    {
+      "id": "fis-n1-t05-l01-tr02",
+      "title": "Achar que o atrito sempre aponta contra o movimento do veículo",
+      "mistake": "Dizer que em um carro acelerando para frente o atrito nas rodas motrizes aponta para trás.",
+      "fix": "O pneu motriz gira empurrando o asfalto para trás; por reação, o atrito estático do asfalto aponta **PARA FRENTE**, acelerando o carro!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t05-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Sobre o coeficiente de atrito estático ($\\mu_e$) e o coeficiente de atrito cinético ($\\mu_c$) entre duas superfícies sólidas secas, vale em geral que:",
+      "options": {
+        "A": "$\\mu_c > \\mu_e$, pois é mais difícil manter o corpo em movimento.",
+        "B": "$\\mu_e > \\mu_c$, pois vencer o repouso exige força maior do que manter o deslizamento.",
+        "C": "$\\mu_e = \\mu_c$ sempre, independentemente do material.",
+        "D": "Ambos são diretamente proporcionais à área de contato macroscópica.",
+        "E": "Ambos têm unidade de newtons ($\\text{N}$) no SI."
+      },
+      "answer": "B",
+      "resolution": "Para um mesmo par de superfícies secas, o coeficiente de atrito estático é maior que o cinético ($\\mu_e > \\mu_c$), ambos são adimensionais e independem da área macroscópica de contato (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma caixa de massa $20\\text{ kg}$ está em repouso sobre um piso horizontal ($g = 10\\text{ m/s}^2$, $\\mu_e = 0{,}4$). Uma pessoa aplica sobre ela uma força horizontal de $50\\text{ N}$. O módulo da força de atrito exercida pelo piso sobre a caixa é:",
+      "options": {
+        "A": "$50\\text{ N}$ (a caixa permanece em repouso).",
+        "B": "$80\\text{ N}$ (a caixa permanece em repouso).",
+        "C": "$30\\text{ N}$ (a caixa acelera para frente).",
+        "D": "$0\\text{ N}$ (não há atrito no repouso).",
+        "E": "$200\\text{ N}$ (igual ao peso da caixa)."
+      },
+      "answer": "A",
+      "resolution": "O teto estático vale $f_{e,\\text{máx}} = \\mu_e N = 0{,}4 \\cdot 200 = 80\\text{ N}$. Como a força aplicada ($50\\text{ N}$) é menor que $80\\text{ N}$, a caixa permanece parada e o atrito estático iguala exatamente a força aplicada: $50\\text{ N}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t05-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um bloco de massa $5\\text{ kg}$ desliza sobre um piso horizontal plano ($g = 10\\text{ m/s}^2$, $\\mu_c = 0{,}3$) puxado por uma força horizontal de $25\\text{ N}$. A aceleração do bloco vale:",
+      "options": {
+        "A": "$5{,}0\\text{ m/s}^2$.",
+        "B": "$2{,}0\\text{ m/s}^2$.",
+        "C": "$3{,}0\\text{ m/s}^2$.",
+        "D": "$1{,}5\\text{ m/s}^2$.",
+        "E": "$8{,}0\\text{ m/s}^2$."
+      },
+      "answer": "B",
+      "resolution": "Atrito cinético: $f_c = \\mu_c N = 0{,}3 \\cdot 50 = 15\\text{ N}$. Força resultante: $F_R = 25 - 15 = 10\\text{ N}$. Aceleração: $a = \\frac{10}{5} = 2{,}0\\text{ m/s}^2$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um carro freia em pista horizontal seca ($g = 10\\text{ m/s}^2$) usando o limite máximo de aderência ($\\mu_e = 0{,}7$). Qual é o módulo máximo da desaceleração que o carro pode atingir sem derrapar?",
+      "options": {
+        "A": "Depende da massa do carro.",
+        "B": "$10\\text{ m/s}^2$.",
+        "C": "$7{,}0\\text{ m/s}^2$.",
+        "D": "$3{,}5\\text{ m/s}^2$.",
+        "E": "$0{,}7\\text{ m/s}^2$."
+      },
+      "answer": "C",
+      "resolution": "Pela 2ª Lei de Newton na frenagem horizontal: $F_R = f_{e,\\text{máx}} \\implies m\\cdot |a| = \\mu_e m g \\implies |a| = \\mu_e g = 0{,}7 \\cdot 10 = 7{,}0\\text{ m/s}^2$ (independe da massa!, alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t05-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "O sistema de freios ABS (*Anti-lock Braking System*) tornou-se obrigatório em automóveis novos no Brasil. Durante uma freada brusca de emergência, sensores detectam a iminência de travamento de cada roda e modulam a pressão hidráulica nas pastilhas várias vezes por segundo.",
+      "command": "A principal vantagem física do freio ABS em comparação ao travamento completo das rodas sobre asfalto seco é que ele:",
+      "options": {
+        "A": "Aumenta o peso do veículo durante a frenagem, ampliando a força normal.",
+        "B": "Substitui o atrito estático pelo atrito cinético, que é maior e mais estável.",
+        "C": "Elimina completamente o atrito entre o pneu e o asfalto para evitar desgaste.",
+        "D": "Impede o deslizamento (derrapagem) dos pneus, mantendo o contato no regime de atrito estático — que possui maior coeficiente ($\\mu_e > \\mu_c$) e preserva o controle da direção.",
+        "E": "Reduz a massa inercial do automóvel no instante do acionamento do pedal."
+      },
+      "answer": "D",
+      "resolution": "Ao evitar o travamento das rodas, o ABS mantém o rolamento sem escorregamento (atrito estático, cujo coeficiente $\\mu_e$ supera o cinético $\\mu_c$), garantindo maior desaceleração e permitindo ao motorista desviar de obstáculos (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t05-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um tijolo maciço retangular de dimensões $20\\text{ cm} \\times 10\\text{ cm} \\times 5\\text{ cm}$ e massa $2\\text{ kg}$ ($g = 10\\text{ m/s}^2$) é arrastado em velocidade constante sobre uma tábua horizontal áspera ($\\mu_c = 0{,}4$), primeiro apoiado sobre sua face maior ($20 \\times 10\\text{ cm}$) e depois apoiado sobre sua face menor ($10 \\times 5\\text{ cm}$).",
+      "command": "Comparando a força horizontal necessária para arrastar o tijolo em MRU nas duas posições, conclui-se que:",
+      "options": {
+        "A": "Apoiar na face maior exige $4$ vezes mais força porque a área de contato quadruplicou.",
+        "B": "Apoiar na face menor exige $4$ vezes mais força porque a pressão no piso quadruplicou.",
+        "C": "Apoiar na face maior exige o dobro de força.",
+        "D": "Apoiar na face menor reduz o atrito à metade.",
+        "E": "A força necessária é exatamente a mesma ($8\\text{ N}$) nas duas posições, pois o atrito independe da área macroscópica de contato."
+      },
+      "answer": "E",
+      "resolution": "Em ambas as posições, o peso ($20\\text{ N}$), a Normal ($20\\text{ N}$) e o coeficiente $\\mu_c = 0{,}4$ são idênticos; como o atrito independe da área macroscópica de contato, $f_c = 0{,}4 \\cdot 20 = 8\\text{ N}$ nos dois casos (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t05-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um automóvel com tração dianteira acelera para a direita em uma rua horizontal plana sem que seus pneus patinem. Considere a roda dianteira (motriz, acionada pelo motor) e a roda traseira (livre, arrastada pelo chassi).",
+      "command": "O sentido da força de atrito exercida pelo asfalto sobre o ponto de contato da **roda dianteira motriz** durante a aceleração é:",
+      "options": {
+        "A": "Para a direita (no mesmo sentido do movimento do carro), sendo atrito estático que impulsiona o veículo.",
+        "B": "Para a esquerda (contra o movimento do carro), sendo atrito cinético.",
+        "C": "Vertical para cima, equilibrando o peso do motor.",
+        "D": "Nulo, pois a roda gira sem patinar.",
+        "E": "Para a esquerda, sendo atrito estático resistente."
+      },
+      "answer": "A",
+      "resolution": "O motor faz a roda dianteira girar tentando empurrar o asfalto para a esquerda; pela 3ª Lei de Newton, o asfalto reage aplicando **atrito estático para a direita** (no sentido do avanço), impulsionando o carro (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t05-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um bloco de massa $4\\text{ kg}$ é lançado sobre uma mesa horizontal áspera com velocidade inicial de $6\\text{ m/s}$ e desliza livremente até parar após percorrer $9\\text{ m}$ ($g = 10\\text{ m/s}^2$).",
+      "command": "O coeficiente de atrito cinético ($\\mu_c$) entre o bloco e a mesa vale:",
+      "options": {
+        "A": "$0{,}40$.",
+        "B": "$0{,}20$.",
+        "C": "$0{,}30$.",
+        "D": "$0{,}15$.",
+        "E": "$0{,}50$."
+      },
+      "answer": "B",
+      "resolution": "Por Torricelli ($v = 0$): $0 = 6^2 - 2|a|(9) \\implies 18|a| = 36 \\implies |a| = 2{,}0\\text{ m/s}^2$. Como a desaceleração livre por atrito em piso horizontal é $|a| = \\mu_c g$: $\\mu_c = \\frac{2{,}0}{10} = 0{,}20$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um operário puxa uma caixa de $10\\text{ kg}$ ($g = 10\\text{ m/s}^2$) sobre um piso horizontal ($\\mu_c = 0{,}5$) usando uma corda inclinada a $37^\\circ$ acima da horizontal ($\\cos 37^\\circ = 0{,}8$, $\\operatorname{sen} 37^\\circ = 0{,}6$) com força de módulo $T = 100\\text{ N}$.",
+      "command": "Considerando a redução da Normal causada pela componente vertical da corda, o módulo da força de atrito cinético e a aceleração horizontal da caixa valem, respectivamente:",
+      "options": {
+        "A": "$50\\text{ N}$ e $3{,}0\\text{ m/s}^2$.",
+        "B": "$50\\text{ N}$ e $5{,}0\\text{ m/s}^2$.",
+        "C": "$20\\text{ N}$ e $6{,}0\\text{ m/s}^2$.",
+        "D": "$30\\text{ N}$ e $5{,}0\\text{ m/s}^2$.",
+        "E": "$20\\text{ N}$ e $8{,}0\\text{ m/s}^2$."
+      },
+      "answer": "C",
+      "resolution": "Decompondo $T = 100\\text{ N}$: $T_x = 100(0{,}8) = 80\\text{ N}$ e $T_y = 100(0{,}6) = 60\\text{ N}$ (para cima!). Logo a Normal cai para $N = P - T_y = 100 - 60 = 40\\text{ N}$, e o atrito cinético vale $f_c = 0{,}5 \\cdot 40 = 20\\text{ N}$! Aceleração horizontal: $a = \\frac{80 - 20}{10} = 6{,}0\\text{ m/s}^2$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t05-l01-ak01",
+      "kind": "formula",
+      "front": "Quais são as expressões do **atrito estático** ($f_e$) e do **atrito cinético** ($f_c$), e qual coeficiente é maior?",
+      "back": "$0 \\le f_e \\le \\mu_e N$ (variável!) e $f_c = \\mu_c N$ (constante), sempre com **$\\mu_e > \\mu_c$**."
+    },
+    {
+      "id": "fis-n1-t05-l01-ak02",
+      "kind": "pegadinha",
+      "front": "Se $f_{e,\\text{máx}} = 80\\text{ N}$ e empurramos um bloco parado com $30\\text{ N}$, quanto vale a força de atrito?",
+      "back": "Vale exatamente **$30\\text{ N}$** (igual à força aplicada!), e NÃO $80\\text{ N}$ — o atrito estático só atinge $\\mu_e N$ na iminência de deslizar."
+    },
+    {
+      "id": "fis-n1-t05-l01-ak03",
+      "kind": "relacao",
+      "front": "Por que o **freio ABS** reduz a distância de frenagem em asfalto seco em comparação a travar as rodas?",
+      "back": "Porque impede a derrapagem, mantendo o contato pneu–asfalto em regime de **atrito estático** ($\\mu_e > \\mu_c$) e preservando a dirigibilidade."
+    },
+    {
+      "id": "fis-n1-t05-l01-ak04",
+      "kind": "formula",
+      "front": "Qual é a desaceleração máxima de um veículo freando em piso horizontal (e a distância mínima de frenagem)?",
+      "back": "$|a_{\\text{máx}}| = \\mu g$ (independe da massa!) e $d_{\\text{mín}} = \\frac{v_0^2}{2\\mu g}$."
+    },
+    {
+      "id": "fis-n1-t05-l01-ak05",
+      "kind": "pegadinha",
+      "front": "A força de atrito seco entre dois sólidos depende da **área de contato macroscópica**?",
+      "back": "**Não!** Depende apenas da natureza das superfícies ($\\mu$) e da **Força Normal ($N$)**."
+    },
+    {
+      "id": "fis-n1-t05-l01-ak06",
+      "kind": "relacao",
+      "front": "Qual é o sentido do atrito na **roda motriz** de um carro acelerando para frente (sem patinar)?",
+      "back": "**Para frente** (atrito estático a favor do movimento!): a roda empurra o asfalto para trás e o asfalto reage impulsionando a roda para frente."
+    }
+  ]
+}

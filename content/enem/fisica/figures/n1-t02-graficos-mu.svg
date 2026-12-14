@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" rx="14" fill="#0f172a"/>
+  <text x="320" y="28" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Graficos do Movimento Uniforme (MU): Posicao (s x t) e Velocidade (v x t)</text>
+
+  <!-- Left chart: s x t -->
+  <rect x="22" y="44" width="292" height="194" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.3"/>
+  <text x="168" y="64" text-anchor="middle" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Grafico s x t (Inclinacao = v)</text>
+  <line x1="60" y1="212" x2="294" y2="212" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="60" y1="212" x2="60" y2="82" stroke="#64748b" stroke-width="1.8"/>
+  <text x="296" y="226" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">t (s)</text>
+  <text x="52" y="88" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">s (m)</text>
+
+  <!-- Line A (progressive, v > 0) and Line B (retrograde, v < 0) crossing at (180, 142) -->
+  <line x1="60" y1="196" x2="276" y2="98" stroke="#38bdf8" stroke-width="2.6"/>
+  <line x1="60" y1="96" x2="276" y2="178" stroke="#f59e0b" stroke-width="2.6"/>
+  <circle cx="179" cy="142" r="5.5" fill="#4ade80" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="179" y1="148" x2="179" y2="212" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="60" y1="142" x2="173" y2="142" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <text x="242" y="100" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="11" font-weight="700">A (v &gt; 0)</text>
+  <text x="236" y="192" fill="#fcd34d" font-family="system-ui,sans-serif" font-size="11" font-weight="700">B (v &lt; 0)</text>
+  <text x="182" y="128" fill="#86efac" font-family="system-ui,sans-serif" font-size="11" font-weight="700">Encontro</text>
+  <text x="179" y="226" text-anchor="middle" fill="#86efac" font-family="monospace" font-size="10.5">t_enc</text>
+
+  <!-- Right chart: v x t -->
+  <rect x="326" y="44" width="292" height="194" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.3"/>
+  <text x="472" y="64" text-anchor="middle" fill="#4ade80" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700">Grafico v x t (Area = Δs)</text>
+  <line x1="366" y1="212" x2="598" y2="212" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="366" y1="212" x2="366" y2="82" stroke="#64748b" stroke-width="1.8"/>
+  <text x="600" y="226" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">t (s)</text>
+  <text x="358" y="88" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">v</text>
+
+  <!-- Shaded area rectangle -->
+  <rect x="366" y="122" width="176" height="90" fill="#22c55e" fill-opacity="0.22"/>
+  <line x1="366" y1="122" x2="574" y2="122" stroke="#4ade80" stroke-width="2.8"/>
+  <line x1="542" y1="122" x2="542" y2="212" stroke="#4ade80" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <text x="358" y="126" text-anchor="end" fill="#86efac" font-family="monospace" font-size="11">v0</text>
+  <text x="542" y="226" text-anchor="middle" fill="#86efac" font-family="monospace" font-size="11">Δt</text>
+  <text x="454" y="172" text-anchor="middle" fill="#dcfce7" font-family="monospace" font-size="13" font-weight="700">Area = v0·Δt = Δs</text>
+
+  <!-- Bottom formula bar -->
+  <rect x="22" y="250" width="596" height="36" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="320" y="272" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">MU: s(t) = s0 + v·t  |  Inclinação(s x t) = v = constante  |  Área(v x t) = Δs</text>
+</svg>

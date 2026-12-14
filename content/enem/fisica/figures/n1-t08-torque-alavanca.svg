@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" rx="12" fill="#0f172a"/>
+  <text x="320" y="28" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Torque (M = ±F·d_⊥), Equilíbrio de Barra e Classes de Alavancas</text>
+
+  <!-- Painel Esquerdo: Equilíbrio de Barra / Gangorra -->
+  <rect x="18" y="42" width="304" height="240" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="170" y="64" fill="#38bdf8" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">1. Equilíbrio Rotacional (ΣM_O = 0)</text>
+
+  <!-- Barra horizontal -->
+  <rect x="44" y="138" width="252" height="10" rx="4" fill="#94a3b8"/>
+  <!-- Fulcro O (triângulo) -->
+  <polygon points="154,148 140,176 168,176" fill="#f59e0b" stroke="#f8fafc" stroke-width="1.2"/>
+  <text x="154" y="191" fill="#f59e0b" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Pivô O</text>
+
+  <!-- Força F_1 à esquerda (curto braço, força maior) -->
+  <line x1="78" y1="148" x2="78" y2="206" stroke="#f43f5e" stroke-width="2.8"/>
+  <polygon points="78,212 73,202 83,202" fill="#f43f5e"/>
+  <text x="78" y="226" fill="#f43f5e" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">F₁ (anti-hor.)</text>
+
+  <!-- Braço d_1 -->
+  <line x1="78" y1="126" x2="154" y2="126" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="116" y="119" fill="#38bdf8" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">d₁</text>
+
+  <!-- Força F_2 à direita (longo braço, força menor) -->
+  <line x1="274" y1="148" x2="274" y2="188" stroke="#10b981" stroke-width="2.8"/>
+  <polygon points="274,194 269,184 279,184" fill="#10b981"/>
+  <text x="266" y="210" fill="#10b981" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">F₂ (hor.)</text>
+
+  <!-- Braço d_2 -->
+  <line x1="154" y1="126" x2="274" y2="126" stroke="#10b981" stroke-width="1.6"/>
+  <text x="214" y="119" fill="#10b981" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">d₂ &gt; d₁</text>
+
+  <!-- Fórmula esquerda -->
+  <rect x="34" y="234" width="272" height="38" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+  <text x="170" y="257" fill="#f8fafc" font-family="sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle">F₁·d₁ = F₂·d₂   (se inclinada: M = F·d·senθ)</text>
+
+  <!-- Painel Direito: As 3 Alavancas (elemento central) -->
+  <rect x="334" y="42" width="288" height="240" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="478" y="64" fill="#a78bfa" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">2. As 3 Alavancas (Quem fica no MEIO?)</text>
+
+  <!-- Interfixa -->
+  <rect x="350" y="80" width="256" height="54" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+  <text x="362" y="99" fill="#f59e0b" font-family="sans-serif" font-size="11.5" font-weight="bold">Interfixa (APOIO A no meio):</text>
+  <text x="362" y="118" fill="#cbd5e1" font-family="sans-serif" font-size="11">[ F_p ] ──── ▲ A ──── [ F_r ]  (gangorra, alicate, tesoura)</text>
+
+  <!-- Inter-resistente -->
+  <rect x="350" y="144" width="256" height="54" rx="6" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="362" y="163" fill="#10b981" font-family="sans-serif" font-size="11.5" font-weight="bold">Inter-resistente (RESISTÊNCIA F_r no meio):</text>
+  <text x="362" y="182" fill="#cbd5e1" font-family="sans-serif" font-size="11">▲ A ──── [ F_r ] ──── [ F_p ]  (carrinho de mão, abridor)</text>
+
+  <!-- Interpotente -->
+  <rect x="350" y="208" width="256" height="62" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+  <text x="362" y="227" fill="#38bdf8" font-family="sans-serif" font-size="11.5" font-weight="bold">Interpotente (POTÊNCIA F_p no meio):</text>
+  <text x="362" y="245" fill="#cbd5e1" font-family="sans-serif" font-size="11">▲ A ──── [ F_p ] ──── [ F_r ]  (pinça, antebraço/bíceps!)</text>
+  <text x="362" y="261" fill="#f43f5e" font-family="sans-serif" font-size="10">Desvantagem mecânica (F_p &gt; F_r), ganho em amplitude!</text>
+</svg>

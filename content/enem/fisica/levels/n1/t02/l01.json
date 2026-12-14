@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t02-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Referencial, trajetória, distância percorrida e deslocamento escalar",
+  "subtitle": "Relatividade do repouso e do movimento, dependência da trajetória no referencial, ponto material vs. corpo extenso e Δs vs. d",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Compreender que **repouso, movimento e trajetória dependem do referencial adotado**, explicando fenômenos clássicos como um objeto solto de um avião ou trem em movimento.",
+    "Distinguir **ponto material** (dimensões desprezíveis frente ao percurso) de **corpo extenso** (comprimento relevante, como um trem atravessando uma ponte).",
+    "Diferenciar rigorosamente **variação de espaço / deslocamento escalar ($\\Delta s = s_f - s_i$)** de **distância efetivamente percorrida ($d$)** em trajetos com inversão de sentido."
+  ],
+  "prerequisites": ["fis-n1-t01-l04"],
+  "theory": {
+    "hook": "Você está sentado lendo este texto agora — parado ou a $107\\,000\\text{ km/h}$? Depende! Em relação à cadeira, você está em **repouso**; em relação ao Sol, está orbitando a mais de $100\\text{ mil km/h}$! Na Física, não existe repouso absoluto: todo movimento só faz sentido depois que escolhemos um **referencial**.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Posição (s), Deslocamento Escalar (Δs) e Distância Percorrida (d)",
+        "latex": "\\Delta s = s_f - s_i, \\qquad d = |\\Delta s_1| + |\\Delta s_2| + \\dots + |\\Delta s_k| \\ge |\\Delta s|",
+        "variables": [
+          { "symbol": "s_i, s_f", "meaning": "Posições inicial e final medidas sobre a trajetória orientada a partir da origem (marco zero)", "unitSI": "m" },
+          { "symbol": "\\Delta s", "meaning": "Deslocamento escalar (variação de espaço): só depende do início e do fim; pode ser positivo, negativo ou ZERO!", "unitSI": "m" },
+          { "symbol": "d", "meaning": "Distância efetivamente percorrida (o que o hodômetro do carro marca): sempre ≥ 0 e acumula idas e voltas", "unitSI": "m" }
+        ],
+        "proportionality": "Se um móvel não inverte o sentido do movimento, vale $d = |\\Delta s|$. Mas se houver **inversão de sentido** (vai e volta), a distância percorrida $d$ é estritamente **maior** que $|\\Delta s|$ — em uma volta completa, $\\Delta s = 0$ enquanto $d > 0$!",
+        "conditions": "Um objeto é tratado como **ponto material** quando seu tamanho é desprezível comparado ao percurso (ex.: um carro viajando $300\\text{ km}$); é **corpo extenso** quando seu comprimento influencia o problema (ex.: o mesmo carro entrando em uma garagem de $5\\text{ m}$ ou um trem cruzando um túnel)."
+      },
+      {
+        "type": "concept",
+        "title": "A Trajetória Depende do Referencial!",
+        "intuition": "Imagine um avião voando horizontalmente com velocidade constante que solta um pacote de suprimentos (sem resistência do ar). Para o **piloto do avião**, o pacote acompanha o avião horizontalmente e cai em uma **linha reta vertical** bem abaixo da fuselagem! Já para um **observador parado no solo**, o pacote mantém a velocidade horizontal do avião enquanto cai, descrevendo um **arco de parábola**!",
+        "formalDefinition": "Diz-se que um corpo está em **movimento** em relação a um referencial quando sua posição muda com o tempo; está em **repouso** quando sua posição permanece constante. Logo, um mesmo corpo pode estar simultaneamente em repouso (em relação ao ônibus em que viaja) e em movimento (em relação ao solo)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve um móvel que avança até uma posição e depois retorna (ex.: vai do km 20 ao km 80 e volta ao km 50).",
+        "rule": "Separe imediatamente o que o comando pediu: se pediu **deslocamento escalar ($\\Delta s$)**, faça apenas **$s_f - s_i$** ($50 - 20 = +30\\text{ km}$); se pediu **distância percorrida ($d$)**, some os módulos de cada trecho ($|80 - 20| + |50 - 80| = 60 + 30 = 90\\text{ km}$)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t02-l01-ex01",
+      "title": "Diferenciando deslocamento escalar e distância percorrida em trajeto de ida e volta",
+      "statement": "Um caminhão de entregas parte do marco km 15 de uma rodovia retilínea, segue até o marco km 75 para descarregar e, em seguida, retorna até o marco km 35 para abastecer. Calcule o deslocamento escalar (Δs) e a distância total percorrida (d) pelo caminhão.",
+      "extractedData": [
+        "Posição inicial: $s_i = 15\\text{ km}$",
+        "Ponto de retorno: $s_1 = 75\\text{ km}$; posição final: $s_f = 35\\text{ km}$"
+      ],
+      "strategy": "Calcular $\\Delta s = s_f - s_i$ direto para o deslocamento escalar e somar os módulos $|s_1 - s_i| + |s_f - s_1|$ para a distância percorrida.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o deslocamento escalar usando apenas as posições inicial e final:",
+          "expression": "$\\Delta s = s_f - s_i = 35 - 15 = +20\\text{ km}$"
+        },
+        {
+          "reasoning": "Calculamos a distância total percorrida somando a ida e a volta:",
+          "expression": "$d = |75 - 15| + |35 - 75| = 60 + 40 = 100\\text{ km}$"
+        }
+      ],
+      "sanityCheck": "O caminhão gastou combustível rodando $100\\text{ km}$ no hodômetro ($d = 100\\text{ km}$), embora tenha terminado apenas $20\\text{ km}$ à frente de onde começou ($\\Delta s = +20\\text{ km}$) ✓!",
+      "conclusion": "O deslocamento escalar é +20 km e a distância total percorrida é 100 km."
+    },
+    {
+      "id": "fis-n1-t02-l01-ex02",
+      "title": "Analisando o movimento simultâneo em dois referenciais distintos",
+      "statement": "Dois trens A e B deslocam-se paralelamente sobre trilhos retilíneos no mesmo sentido, ambos com velocidade constante de 60 km/h em relação ao solo. Uma passageira caminha dentro do trem A na direção da locomotiva a 4 km/h em relação ao piso do trem A. Descreva o estado (repouso ou movimento) do trem B e da passageira em relação: (a) ao maquinista do trem A; (b) a uma árvore ao lado do trilho.",
+      "extractedData": [
+        "$v_A = v_B = 60\\text{ km/h}$ (mesmo sentido em relação ao solo)",
+        "Passageira: $+4\\text{ km/h}$ em relação ao trem A"
+      ],
+      "strategy": "Avaliar se a distância/posição de cada corpo varia em relação ao referencial especificado.",
+      "steps": [
+        {
+          "reasoning": "Em relação ao maquinista do trem A (referencial A): como A e B têm mesma velocidade vetorial, a posição de B não muda (repouso); já a passageira anda a $4\\text{ km/h}$ (movimento):",
+          "expression": "$v_{B/A} = 60 - 60 = 0\\text{ (repouso)}; \\qquad v_{\\text{pass}/A} = 4\\text{ km/h (movimento)}$"
+        },
+        {
+          "reasoning": "Em relação à árvore no solo: tanto o trem B ($60\\text{ km/h}$) quanto a passageira ($60 + 4 = 64\\text{ km/h}$) mudam de posição continuamente:",
+          "expression": "$v_{B/\\text{solo}} = 60\\text{ km/h (movimento)}; \\qquad v_{\\text{pass}/\\text{solo}} = 64\\text{ km/h (movimento)}$"
+        }
+      ],
+      "sanityCheck": "O trem B está simultaneamente em repouso (para A) e em movimento (para o solo) — confirmação direta da relatividade do movimento ✓!",
+      "conclusion": "Em relação a A: trem B em repouso e passageira em movimento (4 km/h). Em relação ao solo: ambos em movimento (60 km/h e 64 km/h)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t02-l01-tr01",
+      "title": "Afirmar que um objeto solto de um avião cai 'para trás' em linha reta",
+      "mistake": "Achar que, ao ser solto de um avião em voo horizontal, o pacote para no ar e cai para trás (ou cai em reta vertical para quem está no solo).",
+      "fix": "Desprezando o ar, o pacote mantém a velocidade horizontal do avião: para o **piloto**, cai em **reta vertical**; para o **solo**, descreve uma **parábola para frente**!"
+    },
+    {
+      "id": "fis-n1-t02-l01-tr02",
+      "title": "Confundir deslocamento escalar Δs = 0 com 'o móvel ficou parado'",
+      "mistake": "Ver $\\Delta s = 0$ em uma prova de circuito fechado (como Fórmula 1 ou piscina de ida e volta) e concluir que a distância percorrida foi nula.",
+      "fix": "$\\Delta s = 0$ significa apenas que o móvel **voltou ao ponto de partida** ($s_f = s_i$); a distância percorrida $d$ pode ser enorme!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t02-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em qual das situações abaixo um automóvel de $4{,}5\\text{ m}$ de comprimento deve ser tratado obrigatoriamente como **corpo extenso** (e não como ponto material)?",
+      "options": {
+        "A": "Ao percorrer uma rodovia de $450\\text{ km}$ entre duas capitais.",
+        "B": "Ao ser monitorado por satélite em uma viagem interestadual.",
+        "C": "Ao realizar uma manobra de baliza em uma vaga de $5{,}2\\text{ m}$ de comprimento.",
+        "D": "Ao calcular o tempo total de um trajeto de $120\\text{ km}$ a $80\\text{ km/h}$.",
+        "E": "Ao comparar sua velocidade média com a de um avião em um percurso de $1\\,000\\text{ km}$."
+      },
+      "answer": "C",
+      "resolution": "Na baliza em uma vaga de $5{,}2\\text{ m}$, o comprimento do carro ($4{,}5\\text{ m}$) é comparável às dimensões do espaço analisado, exigindo o modelo de corpo extenso (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t02-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um nadador percorre uma piscina olímpica de $50\\text{ m}$ indo de uma borda à outra e retornando ao ponto de partida (prova de $100\\text{ m}$). O deslocamento escalar $\\Delta s$ e a distância percorrida $d$ são, respectivamente:",
+      "options": {
+        "A": "$0\\text{ m}$ e $100\\text{ m}$.",
+        "B": "$100\\text{ m}$ e $100\\text{ m}$.",
+        "C": "$100\\text{ m}$ e $0\\text{ m}$.",
+        "D": "$50\\text{ m}$ e $100\\text{ m}$.",
+        "E": "$0\\text{ m}$ e $50\\text{ m}$."
+      },
+      "answer": "A",
+      "resolution": "Como o nadador retorna exatamente à borda de largada ($s_f = s_i$), seu deslocamento escalar é $\\Delta s = 0\\text{ m}$, mas a distância efetivamente nadada é $d = 50 + 50 = 100\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t02-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um ciclista parte do marco $s_i = 10\\text{ km}$, pedala até $s_1 = 42\\text{ km}$ e retorna até o marco $s_f = 28\\text{ km}$. O deslocamento escalar $\\Delta s$ e a distância percorrida $d$ valem, respectivamente:",
+      "options": {
+        "A": "$+46\\text{ km}$ e $18\\text{ km}$.",
+        "B": "$+18\\text{ km}$ e $46\\text{ km}$.",
+        "C": "$+18\\text{ km}$ e $32\\text{ km}$.",
+        "D": "$-18\\text{ km}$ e $46\\text{ km}$.",
+        "E": "$+32\\text{ km}$ e $46\\text{ km}$."
+      },
+      "answer": "B",
+      "resolution": "Deslocamento escalar: $\\Delta s = s_f - s_i = 28 - 10 = +18\\text{ km}$. Distância percorrida: $d = |42 - 10| + |28 - 42| = 32 + 14 = 46\\text{ km}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um passageiro está sentado dentro de um trem que se move em linha reta com velocidade constante. Ele deixa cair uma moeda da mão (despreze a resistência do ar). A trajetória da moeda observada pelo **passageiro** e por uma **pessoa parada na estação** são, respectivamente:",
+      "options": {
+        "A": "Parabólica e retilínea vertical.",
+        "B": "Ambas retilíneas verticais.",
+        "C": "Retilínea vertical e parabólica.",
+        "D": "Ambas parabólicas.",
+        "E": "Retilínea inclinada para trás e retilínea vertical."
+      },
+      "answer": "C",
+      "resolution": "Como a moeda mantém a velocidade horizontal do trem por inércia, para o passageiro (mesmo referencial) ela cai em linha reta vertical; já para quem está na estação ela avança enquanto cai, formando uma parábola (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t02-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Durante uma operação humanitária, uma aeronave voa horizontalmente com velocidade constante e libera uma caixa de mantimentos (despreze a resistência do ar) para atingir uma clareira no solo.",
+      "command": "Para acertar o alvo na clareira, o piloto deve liberar a caixa:",
+      "options": {
+        "A": "Exatamente quando a aeronave estiver verticalmente acima da clareira.",
+        "B": "Depois de passar sobre a clareira, pois a caixa recua ao ser solta.",
+        "C": "Somente depois de reduzir a velocidade do avião a zero no ar.",
+        "D": "Antes de chegar à vertical da clareira, pois a caixa conserva a velocidade horizontal do avião durante a queda.",
+        "E": "Apenas se a massa da caixa for grande o suficiente para anular a inércia horizontal."
+      },
+      "answer": "D",
+      "resolution": "Por inércia, ao ser solta a caixa mantém a mesma velocidade horizontal do avião enquanto desce sob ação da gravidade, descrevendo uma parábola para frente; logo deve ser liberada antes da vertical do alvo (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t02-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Dois amigos viajam lado a lado em um ônibus que percorre uma avenida retilínea a $50\\text{ km/h}$ em relação ao asfalto. Um terceiro amigo observa o ônibus passar, parado em um ponto de embarque na calçada.",
+      "command": "Com base nos conceitos cinemáticos de referencial, repouso e movimento, é correto afirmar que:",
+      "options": {
+        "A": "Os dois amigos dentro do ônibus estão em movimento um em relação ao outro.",
+        "B": "O amigo na calçada está em repouso absoluto em relação a qualquer referencial do Universo.",
+        "C": "O motorista do ônibus está em movimento em relação ao volante que segura.",
+        "D": "O ônibus está em repouso em relação à calçada porque sua velocidade é constante.",
+        "E": "Os dois amigos no ônibus estão em repouso um em relação ao outro, mas em movimento em relação ao amigo na calçada."
+      },
+      "answer": "E",
+      "resolution": "Entre si, os passageiros mantêm distância fixa (repouso relativo); em relação à calçada, suas posições mudam continuamente a $50\\text{ km/h}$ (movimento relativo, alternativa E)."
+    },
+    {
+      "id": "fis-n1-t02-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um veículo de manutenção percorre uma estrada reta partindo do marco $\\text{km } 120$, indo até o marco $\\text{km } 40$ (sentido decrescente da rodovia) e depois retornando até o marco $\\text{km } 70$.",
+      "command": "O deslocamento escalar $\\Delta s$ e a distância total percorrida $d$ nesse trajeto são, respectivamente:",
+      "options": {
+        "A": "$-50\\text{ km}$ e $110\\text{ km}$.",
+        "B": "$+50\\text{ km}$ e $110\\text{ km}$.",
+        "C": "$-50\\text{ km}$ e $50\\text{ km}$.",
+        "D": "$-80\\text{ km}$ e $110\\text{ km}$.",
+        "E": "$+110\\text{ km}$ e $50\\text{ km}$."
+      },
+      "answer": "A",
+      "resolution": "Deslocamento escalar com sinal: $\\Delta s = s_f - s_i = 70 - 120 = -50\\text{ km}$. Distância percorrida: $d = |40 - 120| + |70 - 40| = 80 + 30 = 110\\text{ km}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t02-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Ao observar a roda de uma bicicleta em movimento sem deslizar sobre uma rua plana, um ciclista marca um ponto luminoso na borda do pneu (válvula da câmara de ar).",
+      "command": "A trajetória descrita por essa válvula em relação ao **eixo da roda** e em relação ao **asfalto** são, respectivamente:",
+      "options": {
+        "A": "Retilínea e circular.",
+        "B": "Circular e cicloide (curva de arcos sucessivos que tocam o chão).",
+        "C": "Circular e circular.",
+        "D": "Parabólica e circular.",
+        "E": "Um ponto fixo e uma reta horizontal."
+      },
+      "answer": "B",
+      "resolution": "Em relação ao eixo da roda (que acompanha a bicicleta), a válvula mantém distância fixa igual ao raio, descrevendo uma circunferência; em relação ao asfalto, ela gira enquanto avança, traçando uma cicloide (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um piloto de corrida completa exatamente $5$ voltas inteiras em um autódromo de extensão igual a $4{,}3\\text{ km}$, cruzando a linha de chegada exatamente no mesmo ponto em que largou, ao final de $8\\text{ min}$.",
+      "command": "Ao final das $5$ voltas, sobre o deslocamento escalar $\\Delta s$ (ao longo da pista medida a partir da linha de largada) e a distância percorrida $d$, conclui-se que:",
+      "options": {
+        "A": "$\\Delta s = 21{,}5\\text{ km}$ e $d = 0\\text{ km}$.",
+        "B": "$\\Delta s = 4{,}3\\text{ km}$ e $d = 21{,}5\\text{ km}$.",
+        "C": "$\\Delta s = 0\\text{ km}$ (na posição cíclica de largada/chegada) e $d = 21{,}5\\text{ km}$.",
+        "D": "$\\Delta s = 0\\text{ km}$ e $d = 0\\text{ km}$.",
+        "E": "$\\Delta s = 21{,}5\\text{ km}$ e $d = 4{,}3\\text{ km}$."
+      },
+      "answer": "C",
+      "resolution": "A distância efetivamente percorrida pelo carro nas $5$ voltas é $d = 5 \\times 4{,}3 = 21{,}5\\text{ km}$, enquanto o deslocamento líquido entre largada e chegada (mesmo ponto físico) é nulo ($0\\text{ km}$, alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t02-l01-ak01",
+      "kind": "definicao",
+      "front": "Por que repouso, movimento e trajetória são considerados conceitos **relativos** na Física?",
+      "back": "Porque todos dependem do **referencial escolhido**: um mesmo corpo pode estar parado para um observador e em movimento (com trajetória distinta) para outro."
+    },
+    {
+      "id": "fis-n1-t02-l01-ak02",
+      "kind": "relacao",
+      "front": "Qual é a diferença entre **ponto material** e **corpo extenso**?",
+      "back": "**Ponto material:** dimensões desprezíveis frente ao percurso (ex.: trem viajando $500\\text{ km}$). **Corpo extenso:** dimensões relevantes (ex.: trem atravessando ponte de $200\\text{ m}$)."
+    },
+    {
+      "id": "fis-n1-t02-l01-ak03",
+      "kind": "formula",
+      "front": "Qual é a diferença entre **deslocamento escalar ($\\Delta s$)** e **distância percorrida ($d$)**?",
+      "back": "$\\Delta s = s_f - s_i$ (só depende do início e do fim; pode ser negativo ou $0$). $d = \\sum |\\Delta s_k|$ (soma todos os trechos; sempre $\\ge |\\Delta s|$)."
+    },
+    {
+      "id": "fis-n1-t02-l01-ak04",
+      "kind": "pegadinha",
+      "front": "Um objeto solto de um avião em voo horizontal (sem ar) descreve qual trajetória para o piloto e para o solo?",
+      "back": "Para o **piloto:** linha reta vertical (pois ambos têm mesma velocidade horizontal). Para o **solo:** arco de **parábola** para frente."
+    },
+    {
+      "id": "fis-n1-t02-l01-ak05",
+      "kind": "pegadinha",
+      "front": "Se o deslocamento escalar $\\Delta s$ de um móvel em um intervalo foi $0$, podemos concluir que ele ficou parado?",
+      "back": "**Não!** Significa apenas que $s_f = s_i$ (voltou ao ponto de partida); a distância percorrida $d$ pode ser positiva."
+    },
+    {
+      "id": "fis-n1-t02-l01-ak06",
+      "kind": "definicao",
+      "front": "Quando a distância percorrida $d$ coincide exatamente com o módulo do deslocamento escalar $|\\Delta s|$?",
+      "back": "Quando o móvel percorre a trajetória **sem inverter o sentido** do movimento durante o intervalo analisado."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t05-l02",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Plano inclinado sem e com atrito",
+  "subtitle": "Decomposição do peso na rampa (Px = P·sen θ, Py = P·cos θ = N), a = g·sen θ, descida com atrito e ângulo limite μ_e ≥ tg θ",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Decompor corretamente a força Peso em um plano inclinado de ângulo $\\theta$ usando os eixos paralelos e perpendiculares à rampa: **$P_x = P\\operatorname{sen}\\theta$** (puxa rampa abaixo) e **$P_y = P\\cos\\theta = N$** (comprime a rampa).",
+    "Calcular a aceleração na descida **sem atrito** ($a = g\\operatorname{sen}\\theta$) e **com atrito** ($a = g(\\operatorname{sen}\\theta - \\mu_c\\cos\\theta)$), reconhecendo a independência em relação à massa do bloco.",
+    "Determinar a condição de equilíbrio em uma rampa áspera (**$\\mu_e \\ge \\operatorname{tg}\\theta$**) e o esforço reduzido em rampas de acessibilidade (benefício mecânico do plano inclinado)."
+  ],
+  "prerequisites": ["fis-n1-t05-l01"],
+  "theory": {
+    "hook": "Por que rampas de acessibilidade e estradas de serra têm inclinação suave? Porque, ao inclinar o caminho em um ângulo $\\theta$, você não precisa vencer $100\\%$ do peso $P$ — basta vencer apenas a componente paralela à rampa **$P_x = P\\operatorname{sen}\\theta$** (por exemplo, em $30^\\circ$ você faz apenas **metade** da força)! E a massa do objeto nem altera sua aceleração na descida!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Decomposição do Peso e Aceleração no Plano Inclinado",
+        "latex": "P_x = mg\\operatorname{sen}\\theta, \\qquad N = P_y = mg\\cos\\theta \\qquad | \\qquad a_{\\text{liso}} = g\\operatorname{sen}\\theta, \\qquad a_{\\text{atrito}} = g(\\operatorname{sen}\\theta - \\mu_c\\cos\\theta)",
+        "variables": [
+          { "symbol": "P_x = P\\operatorname{sen}\\theta", "meaning": "Componente do peso paralela à rampa (aponta SEMPRE rampa abaixo!)", "unitSI": "N" },
+          { "symbol": "P_y = P\\cos\\theta", "meaning": "Componente do peso perpendicular à rampa; sem outras forças perpendiculares, N = P_y!", "unitSI": "N" },
+          { "symbol": "\\mu_e \\ge \\operatorname{tg}\\theta", "meaning": "Condição para um bloco solto em rampa áspera NÃO escorregar (pois P_x ≤ μ_e·N ⇒ sen θ ≤ μ_e·cos θ)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Guarde o mnemônico imbatível para nunca trocar seno e cosseno no plano inclinado: **$P_x$ faz o bloco escorregar SEM atrito $\\implies$ SENo**; **$P_y$ segura o bloco COM a rampa $\\implies$ COsseno**!",
+        "conditions": "Na **subida** de um bloco lançado rampa acima com atrito, **tanto $P_x$ quanto o atrito $f_c$ apontam rampa abaixo** (ambos freiam a subida!): logo $|a_{\\text{subida}}| = g(\\operatorname{sen}\\theta + \\mu_c\\cos\\theta)$ — maior que na descida!"
+      },
+      {
+        "type": "concept",
+        "title": "Por Que a Normal Diminui na Rampa e a Massa Se Cancela",
+        "intuition": "Em uma rampa inclinada, a Normal **NÃO é igual ao Peso**! Ela vale $N = P\\cos\\theta < P$: quanto mais íngreme a rampa ($\\theta \\to 90^\\circ$), menor fica $\\cos\\theta$, menor fica a Normal e menor fica o atrito! A $90^\\circ$ (parede vertical), $\\cos 90^\\circ = 0 \\implies N = 0$ e $a = g\\operatorname{sen} 90^\\circ = g$ (queda livre!).",
+        "formalDefinition": "Tanto na rampa lisa ($mg\\operatorname{sen}\\theta = ma \\implies a = g\\operatorname{sen}\\theta$) quanto na rampa com atrito ($mg\\operatorname{sen}\\theta - \\mu_c mg\\cos\\theta = ma \\implies a = g(\\operatorname{sen}\\theta - \\mu_c\\cos\\theta)$), a **massa $m$ aparece em todos os termos e se cancela** — blocos leves e pesados descem juntos com a mesma aceleração!",
+        "figure": {
+          "src": "figures/n1-t05-plano-inclinado.svg",
+          "alt": "Diagrama de corpo livre de um bloco de massa m sobre um plano inclinado de ângulo θ, exibindo Peso vertical P, decomposição Px = P·sen(θ) ao longo da rampa, Py = P·cos(θ) equilibrada pela Normal N, atrito f_at subindo a rampa e quadro de equações."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Um bloco está apoiado em um plano inclinado de ângulo θ (com ou sem atrito).",
+        "rule": "Alinhe os eixos com a rampa: **$P_x = mg\\operatorname{sen}\\theta$** (rampa abaixo) e **$N = mg\\cos\\theta$** (perpendicular). Nunca use $N = mg$ na rampa! E lembre: se o bloco está **parado** na rampa, o atrito estático aponta **rampa acima** e vale exatamente $P_x$ (desde que $\\mu_e \\ge \\operatorname{tg}\\theta$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t05-l02-ex01",
+      "title": "Descida de um bloco em plano inclinado com atrito (calculando N, f_c e a)",
+      "statement": "Um bloco de massa 5,0 kg é abandonado no topo de uma rampa inclinada de 37° com a horizontal (g = 10 m/s², sen 37° = 0,6, cos 37° = 0,8) cujo coeficiente de atrito cinético é μ_c = 0,25. Determine a Normal N, o atrito cinético f_c e a aceleração de descida do bloco.",
+      "extractedData": [
+        "$P = 5{,}0 \\cdot 10 = 50\\text{ N}$",
+        "$\\operatorname{sen} 37^\\circ = 0{,}6$, $\\cos 37^\\circ = 0{,}8$, $\\mu_c = 0{,}25$"
+      ],
+      "strategy": "Calcular $P_x = P\\operatorname{sen} 37^\\circ$, $N = P_y = P\\cos 37^\\circ$, depois $f_c = \\mu_c N$ e aplicar $a = (P_x - f_c)/m$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos as componentes $P_x$ e $N = P_y$ e o atrito cinético $f_c$:",
+          "expression": "$P_x = 50(0{,}6) = 30\\text{ N}; \\qquad N = 50(0{,}8) = 40\\text{ N}; \\qquad f_c = 0{,}25 \\cdot 40 = 10\\text{ N}$"
+        },
+        {
+          "reasoning": "Aplicamos a 2ª Lei de Newton ao longo da rampa:",
+          "expression": "$F_R = P_x - f_c = 30 - 10 = 20\\text{ N} \\implies a = \\frac{20}{5{,}0} = 4{,}0\\text{ m/s}^2$"
+        }
+      ],
+      "sanityCheck": "Conferindo pela fórmula sem massa: $a = g(\\operatorname{sen} 37^\\circ - \\mu_c\\cos 37^\\circ) = 10(0{,}6 - 0{,}25\\cdot 0{,}8) = 10(0{,}4) = 4{,}0\\text{ m/s}^2$ ✓!",
+      "conclusion": "A Normal vale 40 N, o atrito cinético vale 10 N e a aceleração de descida é 4,0 m/s²."
+    },
+    {
+      "id": "fis-n1-t05-l02-ex02",
+      "title": "Determinando o ângulo máximo de repouso (limite de escorregamento)",
+      "statement": "Uma caixa é colocada sobre uma prancha horizontal cujo coeficiente de atrito estático é μ_e = 0,75. Levanta-se lentamente uma extremidade da prancha até o instante exato em que a caixa começa a escorregar. Qual é o valor da tangente do ângulo θ nesse instante limite?",
+      "extractedData": [
+        "$\\mu_e = 0{,}75$; na iminência de escorregar, $P_x = f_{e,\\text{máx}}$"
+      ],
+      "strategy": "Igualar $P_x = \\mu_e N$ ($mg\\operatorname{sen}\\theta = \\mu_e mg\\cos\\theta$) e simplificar para obter $\\operatorname{tg}\\theta = \\mu_e$.",
+      "steps": [
+        {
+          "reasoning": "Na iminência de deslizar, o atrito estático atinge seu teto máximo equilibrando $P_x$:",
+          "expression": "$mg\\operatorname{sen}\\theta = \\mu_e \\cdot mg\\cos\\theta$"
+        },
+        {
+          "reasoning": "Cancelamos $mg$ e dividimos ambos os lados por $\\cos\\theta$:",
+          "expression": "$\\frac{\\operatorname{sen}\\theta}{\\cos\\theta} = \\operatorname{tg}\\theta = \\mu_e = 0{,}75 \\quad (\\theta \\approx 37^\\circ)$"
+        }
+      ],
+      "sanityCheck": "O ângulo crítico de escorregamento depende **apenas de $\\mu_e$** (independe da massa da caixa e até da gravidade $g$!) ✓!",
+      "conclusion": "A caixa começa a escorregar quando tg θ = 0,75 (aproximadamente 37°)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t05-l02-tr01",
+      "title": "Usar N = P (= mg) em vez de N = P·cos θ no plano inclinado",
+      "mistake": "Calcular o atrito na rampa fazendo $f_c = \\mu_c mg$ em vez de $\\mu_c mg\\cos\\theta$.",
+      "fix": "Na rampa inclinada, a Normal é sempre **menor que o peso**: **$N = mg\\cos\\theta$**!"
+    },
+    {
+      "id": "fis-n1-t05-l02-tr02",
+      "title": "Trocar seno por cosseno na decomposição do peso na rampa",
+      "mistake": "Escrever $P_x = P\\cos\\theta$ por hábito de vetores no plano horizontal.",
+      "fix": "Na rampa, o ângulo $\\theta$ fica colado na **perpendicular ($P_y$)**! Por isso **$P_x = P\\operatorname{sen}\\theta$** (SEM atrito = SENo) e **$P_y = P\\cos\\theta$** (COM a rampa = COsseno)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t05-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um bloco de massa $4\\text{ kg}$ é solto em um plano inclinado perfeitamente liso (sem atrito) de ângulo $30^\\circ$ ($\\operatorname{sen} 30^\\circ = 0{,}5$, $g = 10\\text{ m/s}^2$). Sua aceleração ao descer a rampa vale:",
+      "options": {
+        "A": "$10\\text{ m/s}^2$.",
+        "B": "$5{,}0\\text{ m/s}^2$.",
+        "C": "$20\\text{ m/s}^2$.",
+        "D": "$8{,}7\\text{ m/s}^2$.",
+        "E": "$2{,}5\\text{ m/s}^2$."
+      },
+      "answer": "B",
+      "resolution": "Em plano inclinado sem atrito, a aceleração de descida independe da massa e vale $a = g\\operatorname{sen}\\theta = 10 \\cdot 0{,}5 = 5{,}0\\text{ m/s}^2$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um caixote de peso $200\\text{ N}$ repousa sobre uma rampa inclinada de $30^\\circ$ ($\\operatorname{sen} 30^\\circ = 0{,}5$, $\\cos 30^\\circ \\approx 0{,}87$). Os módulos das componentes $P_x$ (paralela à rampa) e $N$ (Normal) valem, respectivamente:",
+      "options": {
+        "A": "$174\\text{ N}$ e $100\\text{ N}$.",
+        "B": "$200\\text{ N}$ e $100\\text{ N}$.",
+        "C": "$100\\text{ N}$ e $200\\text{ N}$.",
+        "D": "$100\\text{ N}$ e $174\\text{ N}$.",
+        "E": "$100\\text{ N}$ e $100\\text{ N}$."
+      },
+      "answer": "D",
+      "resolution": "No plano inclinado: $P_x = P\\operatorname{sen} 30^\\circ = 200 \\cdot 0{,}5 = 100\\text{ N}$ e $N = P_y = P\\cos 30^\\circ \\approx 200 \\cdot 0{,}87 = 174\\text{ N}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t05-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um bloco de massa $6\\text{ kg}$ ($g = 10\\text{ m/s}^2$) permanece **em repouso** sobre uma rampa áspera inclinada a $30^\\circ$ ($\\operatorname{sen} 30^\\circ = 0{,}5$, $\\cos 30^\\circ \\approx 0{,}87$). O módulo da força de atrito estático que o segura na rampa é:",
+      "options": {
+        "A": "$60\\text{ N}$.",
+        "B": "$52{,}2\\text{ N}$.",
+        "C": "$0\\text{ N}$.",
+        "D": "$15\\text{ N}$.",
+        "E": "$30\\text{ N}$."
+      },
+      "answer": "E",
+      "resolution": "Como o bloco está em repouso na rampa, o atrito estático rampa acima equilibra exatamente a componente $P_x$ rampa abaixo: $f_e = P_x = mg\\operatorname{sen} 30^\\circ = 60 \\cdot 0{,}5 = 30\\text{ N}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t05-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um bloco está apoiado em uma rampa inclinada de $45^\\circ$ ($\\operatorname{tg} 45^\\circ = 1$). Qual é o menor coeficiente de atrito estático $\\mu_e$ capaz de impedir que o bloco escorregue?",
+      "options": {
+        "A": "$1{,}0$.",
+        "B": "$0{,}5$.",
+        "C": "$0{,}71$.",
+        "D": "$0{,}87$.",
+        "E": "Depende da massa do bloco."
+      },
+      "answer": "A",
+      "resolution": "A condição de repouso em plano inclinado é $\\mu_e \\ge \\operatorname{tg}\\theta$. Para $\\theta = 45^\\circ$, $\\operatorname{tg} 45^\\circ = 1{,}0$, logo $\\mu_{e,\\text{mín}} = 1{,}0$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t05-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Para subir uma cadeira de rodas (massa total $80\\text{ kg}$, $g = 10\\text{ m/s}^2$) até um patamar elevado, construiu-se uma rampa lisa de acessibilidade com inclinação tal que $\\operatorname{sen}\\theta = 0{,}10$ (inclinação de $10\\%$).",
+      "command": "Desprezando o atrito de rolamento, a força paralela à rampa necessária para empurrar a cadeira de rodas rampa acima com **velocidade constante** é:",
+      "options": {
+        "A": "$800\\text{ N}$.",
+        "B": "$80\\text{ N}$.",
+        "C": "$400\\text{ N}$.",
+        "D": "$160\\text{ N}$.",
+        "E": "$40\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Em velocidade constante (MRU, $F_R = 0$), a força aplicada rampa acima precisa apenas equilibrar a componente $P_x$ do peso: $F = P_x = mg\\operatorname{sen}\\theta = 800 \\cdot 0{,}10 = 80\\text{ N}$ (apenas $10\\%$ do peso total!, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um tobogã de água perfeitamente liso (atrito desprezível) de comprimento $20\\text{ m}$ e inclinação constante de $30^\\circ$ ($\\operatorname{sen} 30^\\circ = 0{,}5$, $g = 10\\text{ m/s}^2$), uma criança parte do repouso no topo.",
+      "command": "Qual é a velocidade da criança ao chegar à base do tobogã?",
+      "options": {
+        "A": "$10\\text{ m/s}$.",
+        "B": "$20\\text{ m/s}$.",
+        "C": "$10\\sqrt{2}\\text{ m/s}$.",
+        "D": "$5\\sqrt{2}\\text{ m/s}$.",
+        "E": "$15\\text{ m/s}$."
+      },
+      "answer": "C",
+      "resolution": "Aceleração na rampa lisa: $a = g\\operatorname{sen} 30^\\circ = 10 \\cdot 0{,}5 = 5\\text{ m/s}^2$. Por Torricelli ($v_0 = 0$, $\\Delta s = 20\\text{ m}$): $v^2 = 2 \\cdot 5 \\cdot 20 = 200 \\implies v = \\sqrt{200} = 10\\sqrt{2}\\text{ m/s}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t05-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Dois pacotes fechados, um de $2\\text{ kg}$ e outro de $10\\text{ kg}$, são soltos simultaneamente do repouso no alto da mesma esteira inclinada áspera ($\\mu_c = 0{,}2$, $\\theta = 37^\\circ$, $\\operatorname{sen} 37^\\circ = 0{,}6$, $\\cos 37^\\circ = 0{,}8$, $g = 10\\text{ m/s}^2$).",
+      "command": "Desprezando a resistência do ar, comparando o movimento de descida dos dois pacotes, conclui-se que:",
+      "options": {
+        "A": "O pacote de $10\\text{ kg}$ chega antes porque seu peso é $5$ vezes maior.",
+        "B": "O pacote de $2\\text{ kg}$ chega antes porque sofre $5$ vezes menos atrito.",
+        "C": "Ambos descem juntos com aceleração de $6{,}0\\text{ m/s}^2$.",
+        "D": "Ambos descem juntos com a mesma aceleração de $4{,}4\\text{ m/s}^2$, pois a massa se cancela na equação da rampa.",
+        "E": "O pacote de $2\\text{ kg}$ fica parado enquanto o de $10\\text{ kg}$ escorrega."
+      },
+      "answer": "D",
+      "resolution": "Como $a = g(\\operatorname{sen}\\theta - \\mu_c\\cos\\theta)$ não depende da massa, ambos descem juntos com $a = 10(0{,}6 - 0{,}2 \\cdot 0{,}8) = 10(0{,}6 - 0{,}16) = 4{,}4\\text{ m/s}^2$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t05-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um bloco é lançado **rampa acima** sobre um plano inclinado áspero ($\\theta = 37^\\circ$, $\\operatorname{sen} 37^\\circ = 0{,}6$, $\\cos 37^\\circ = 0{,}8$, $\\mu_c = 0{,}25$, $g = 10\\text{ m/s}^2$) com velocidade inicial de $16\\text{ m/s}$.",
+      "command": "O módulo da desaceleração do bloco durante a subida e o tempo até ele parar instantaneamente no ponto mais alto da rampa são, respectivamente:",
+      "options": {
+        "A": "$4{,}0\\text{ m/s}^2$ e $4{,}0\\text{ s}$.",
+        "B": "$6{,}0\\text{ m/s}^2$ e $2{,}7\\text{ s}$.",
+        "C": "$8{,}0\\text{ m/s}^2$ e $4{,}0\\text{ s}$.",
+        "D": "$2{,}0\\text{ m/s}^2$ e $8{,}0\\text{ s}$.",
+        "E": "$8{,}0\\text{ m/s}^2$ e $2{,}0\\text{ s}$."
+      },
+      "answer": "E",
+      "resolution": "Na **subida**, tanto $P_x$ quanto o atrito $f_c$ apontam **rampa abaixo** (somam-se para frear!): $|a_{\\text{sub}}| = g(\\operatorname{sen} 37^\\circ + \\mu_c\\cos 37^\\circ) = 10(0{,}6 + 0{,}25 \\cdot 0{,}8) = 10(0{,}8) = 8{,}0\\text{ m/s}^2$. Tempo até parar: $t = \\frac{16}{8{,}0} = 2{,}0\\text{ s}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t05-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um caminhão basculante descarrega uma caixa de madeira apoiada na caçamba metálica ($\\mu_e = 0{,}50$, $\\mu_c = 0{,}30$). O motorista inclina lentamente a caçamba até atingir $\\theta = 37^\\circ$ ($\\operatorname{sen} 37^\\circ = 0{,}6$, $\\cos 37^\\circ = 0{,}8$, $\\operatorname{tg} 37^\\circ = 0{,}75$, $g = 10\\text{ m/s}^2$).",
+      "command": "Quando a caçamba atinge $37^\\circ$, o comportamento da caixa e sua aceleração são:",
+      "options": {
+        "A": "A caixa já escorrega descendo com aceleração de $3{,}6\\text{ m/s}^2$.",
+        "B": "A caixa permanece em repouso porque $\\mu_e > 0{,}30$.",
+        "C": "A caixa escorrega descendo com aceleração de $2{,}0\\text{ m/s}^2$.",
+        "D": "A caixa escorrega descendo com aceleração de $6{,}0\\text{ m/s}^2$.",
+        "E": "A caixa permanece na iminência de deslizar com aceleração nula."
+      },
+      "answer": "A",
+      "resolution": "Como $\\operatorname{tg} 37^\\circ = 0{,}75 > \\mu_e = 0{,}50$, o atrito estático foi superado e a caixa já está deslizando no regime **cinético** ($\\mu_c = 0{,}30$): $a = g(\\operatorname{sen} 37^\\circ - \\mu_c\\cos 37^\\circ) = 10(0{,}6 - 0{,}30 \\cdot 0{,}8) = 10(0{,}36) = 3{,}6\\text{ m/s}^2$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t05-l02-ak01",
+      "kind": "formula",
+      "front": "Quais são as componentes paralela ($P_x$) e perpendicular ($P_y = N$) do Peso em um plano inclinado de ângulo $\\theta$?",
+      "back": "$P_x = mg\\operatorname{sen}\\theta$ (rampa abaixo) e $N = P_y = mg\\cos\\theta$ (mnemônico: escorrega **SEM** atrito = **SENo**; fica **COM** a rampa = **COsseno**)."
+    },
+    {
+      "id": "fis-n1-t05-l02-ak02",
+      "kind": "formula",
+      "front": "Qual é a aceleração de um bloco descendo um plano inclinado **sem atrito** e **com atrito cinético $\\mu_c$**?",
+      "back": "Sem atrito: $a = g\\operatorname{sen}\\theta$. Com atrito: $a = g(\\operatorname{sen}\\theta - \\mu_c\\cos\\theta)$ — ambas **independem da massa**!"
+    },
+    {
+      "id": "fis-n1-t05-l02-ak03",
+      "kind": "formula",
+      "front": "Qual é a condição exata para um bloco solto em uma rampa áspera de ângulo $\\theta$ **NÃO escorregar**?",
+      "back": "$\\mu_e \\ge \\operatorname{tg}\\theta$ (pois $mg\\operatorname{sen}\\theta \\le \\mu_e mg\\cos\\theta$ — independe da massa e da gravidade!)."
+    },
+    {
+      "id": "fis-n1-t05-l02-ak04",
+      "kind": "pegadinha",
+      "front": "Ao lançar um bloco **rampa acima** com atrito cinético $\\mu_c$, qual é o módulo da desaceleração durante a subida?",
+      "back": "$|a_{\\text{sub}}| = g(\\operatorname{sen}\\theta + \\mu_c\\cos\\theta)$ — o sinal é **$+$** porque tanto $P_x$ quanto o atrito apontam rampa abaixo!"
+    },
+    {
+      "id": "fis-n1-t05-l02-ak05",
+      "kind": "pegadinha",
+      "front": "Se um bloco está em repouso sobre uma rampa inclinada de $30^\\circ$, quanto vale a força de atrito estático?",
+      "back": "Equilibra exatamente $P_x$: **$f_e = mg\\operatorname{sen} 30^\\circ = 0{,}5\\,mg$** (apontando rampa acima)."
+    },
+    {
+      "id": "fis-n1-t05-l02-ak06",
+      "kind": "relacao",
+      "front": "O que acontece com a Força Normal $N$ sobre um bloco à medida que aumentamos a inclinação $\\theta$ da rampa?",
+      "back": "A Normal **diminui** ($N = mg\\cos\\theta$), zerando completamente quando a rampa fica vertical ($\\theta = 90^\\circ$)."
+    }
+  ]
+}

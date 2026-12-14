@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t00-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t00",
+  "kind": "orientation",
+  "profile": "exatas_natureza",
+  "title": "Como estudar Física para o ENEM sem decorar fórmulas cegamente",
+  "subtitle": "Protocolo de leitura física em 4 passos, poder das unidades SI e gráficos, mapa dos 8 pilares do N1 e uso do baralho ENEM::Fisica",
+  "estimatedMinutes": 8,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Compreender como a Física é avaliada na área de Ciências da Natureza do ENEM: interpretação de fenômenos reais, leitura de gráficos, conversão de unidades SI e modelagem enxuta.",
+    "Aplicar o protocolo de resolução ativa em 4 passos (fenômeno → dados no SI → relação física → teste de sanidade) em vez de caçar fórmulas soltas.",
+    "Organizar o ritmo Pomodoro (25/5), os 8 pilares fundacionais de Física N1 e a revisão espaçada no baralho único ENEM::Fisica no Anki."
+  ],
+  "prerequisites": [],
+  "theory": {
+    "hook": "Quase todo estudante trava em Física pelo mesmo motivo: tenta decorar dezenas de fórmulas desconexas como se fossem senhas aleatórias. No ENEM, **fórmula sem significado físico não resolve nem metade da prova**! Quando você entende o que cada grandeza mede, confere as **unidades SI** e lê **gráficos** com clareza, as equações passam a fazer sentido imediato — e Física vira uma das maiores alavancas de nota do 2º dia!",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Mapa dos 8 Pilares de Física — Nível 1 (Sua Base de Mecânica, Hidrostática e Termologia)",
+        "intuition": "Antes de atacar Eletrodinâmica, Ondulatória e Óptica no Nível 2, você precisa ter automatismo total em unidades, vetores, movimentos, forças, energia, fluidos e calor.",
+        "formalDefinition": "O Nível 1 organiza 32 lições de estudo em 8 pilares progressivos: (T01) Grandezas SI, Ordem de Grandeza e Vetores; (T02) Cinemática I — Referencial, Velocidade Média e MU; (T03) Cinemática II — Aceleração, MUV, Queda Livre e Gráficos; (T04) Dinâmica Fundamental — 3 Leis de Newton e Forças Básicas; (T05) Atrito, Plano Inclinado e Sistemas de Blocos; (T06) Trabalho, Energia Mecânica, Potência e Rendimento; (T07) Hidrostática — Densidade, Pressão, Stevin, Pascal e Arquimedes; (T08) Termologia — Escalas, Dilatação, Calorimetria e Propagação de Calor."
+      },
+      {
+        "type": "mechanism",
+        "title": "O Protocolo de 4 Passos para Resolver Qualquer Questão de Física no ENEM",
+        "steps": [
+          "1. Tradução Física (15 segundos): identifique qual fenômeno está ocorrendo (freio, queda, balança, aquecimento, flutuação) e o que o comando pergunta — muitas questões do ENEM são 100% conceituais e não pedem conta alguma!",
+          "2. Extração de Dados e Conferência no SI: anote cada dado com sua unidade (ex.: $\\text{km/h} \\to \\text{m/s}$, $\\text{g} \\to \\text{kg}$, $\\text{min} \\to \\text{s}$). Metade dos erros de cálculo em Física nasce de misturar unidades incompatíveis.",
+          "3. Diagrama + Equação Simbólica: desenhe o esboço (vetores, forças, nível de líquido ou gráfico) e escreva a lei física na forma literal antes de substituir números — frequentemente a massa $m$ ou fatores constantes se cancelam!",
+          "4. Teste de Sanidade Física: verifique se a ordem de grandeza e a unidade do resultado fazem sentido no mundo real (ex.: um carro não freia em $0{,}002\\text{ m}$ nem um chuveiro aquece água a $800\\,^\\circ\\text{C}$!)."
+        ],
+        "summary": "Resolver Física com papel e caneta seguindo esses 4 passos transforma questões aparentemente assustadoras em problemas previsíveis e rápidos."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Como combinar estudo de lições, Desafios de Tópico e cartões Anki no baralho ENEM::Fisica.",
+        "rule": "Estude cada lição em blocos Pomodoro de 25 min com 5 min de pausa, resolva todos os exercícios de fixação e ENEM antes de conferir a resolução e incorpore diariamente os **6 cartões atômicos** de cada lição no baralho único **`ENEM::Fisica`** (tags automáticas `enem::fisica::n1::*`). Ao concluir todas as lições de um tópico, faça o **Desafio do Tópico** (mín. 70%) para avançar."
+      }
+    ]
+  },
+  "workedExamples": [],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t00-l01-tr01",
+      "title": "Substituir números na fórmula antes de conferir se todas as unidades estão compatíveis",
+      "mistake": "Multiplicar uma velocidade em $\\text{km/h}$ por um tempo em segundos ($72 \\times 5 = 360\\text{ m}$), ignorando que $\\text{km/h}$ exige conversão para $\\text{m/s}$ ($20 \\times 5 = 100\\text{ m}$!).",
+      "fix": "Crie o reflexo de ouro: **jamais coloque um número numa equação de Física sem olhar sua unidade primeiro**!"
+    },
+    {
+      "id": "fis-n1-t00-l01-tr02",
+      "title": "Ignorar questões conceituais e focar apenas em decorar fórmulas",
+      "mistake": "Achar que Física no ENEM é só substituir números e perder questões fáceis sobre inércia, ação e reação, freio ABS ou condução/convecção por erro de conceito.",
+      "fix": "Em toda equação de Física, pergunte sempre: **\"se eu dobrar esta grandeza, o que acontece com o resultado?\"** — isso une conceito e fórmula de uma vez!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t00-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Ao iniciar a resolução de uma questão quantitativa de Física no ENEM que mistura dados em $\\text{km/h}$, gramas e minutos, qual deve ser a primeira providência técnica antes de aplicar qualquer equação?",
+      "options": {
+        "A": "Substituir os números diretamente na fórmula e ajustar a unidade apenas na alternativa final.",
+        "B": "Converter e padronizar as grandezas para unidades compatíveis (preferencialmente o Sistema Internacional: $\\text{m}$, $\\text{kg}$ e $\\text{s}$) e esboçar a situação física.",
+        "C": "Arredondar todos os valores para potências de $10$ antes de ler o comando da questão.",
+        "D": "Ignorar as unidades das grandezas intermediárias e confiar apenas no valor numérico.",
+        "E": "Resolver a equação duas vezes usando sistemas de unidades diferentes para comparar."
+      },
+      "answer": "B",
+      "resolution": "Misturar unidades incompatíveis ($\text{km/h}$ com $\text{s}$, ou $\text{g}$ com $\text{N}$) é a principal causa de erro numérico em Física; padronizar para o SI antes de calcular evita erros de fator $3{,}6$, $60$ ou $1\\,000$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t00-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Por que o Método Alpha recomenda escrever a equação física na forma **simbólica** (com letras) antes de substituir os valores numéricos?",
+      "options": {
+        "A": "Porque o ENEM exige demonstrações algébricas extensas em questões discursivas.",
+        "B": "Porque substituir números logo no início impede o uso do Sistema Internacional.",
+        "C": "Porque grandezas como massa $m$, gravidade $g$ ou fatores constantes frequentemente se cancelam dos dois lados, economizando contas e revelando relações de proporcionalidade.",
+        "D": "Porque questões de Física do ENEM nunca fornecem dados numéricos no enunciado.",
+        "E": "Porque as fórmulas literais dispensam completamente a verificação do sentido físico da resposta."
+      },
+      "answer": "C",
+      "resolution": "Trabalhar simbolicamente antes de jogar números permite cancelar variáveis que nem foram dadas (como $m$ na conservação de energia ou no plano inclinado) e enxergar rapidamente como uma grandeza varia com outra (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t00-l01-f03",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "command": "Qual hábito de estudo com o baralho `ENEM::Fisica` garante maior retenção das leis físicas, unidades e armadilhas até o dia da prova?",
+      "options": {
+        "A": "Criar cartões com parágrafos longos copiando toda a teoria de cada lição no verso.",
+        "B": "Revisar todos os cartões apenas na véspera da prova em uma maratona única.",
+        "C": "Memorizar apenas as letras das fórmulas sem saber o significado físico nem a unidade SI de cada símbolo.",
+        "D": "Fazer revisões espaçadas diárias de cartões atômicos curtos (fórmula + unidades SI + conceito + pegadinha), combinadas com resolução ativa de questões inéditas.",
+        "E": "Excluir os cartões de Mecânica assim que começar a estudar Termologia."
+      },
+      "answer": "D",
+      "resolution": "A repetição espaçada diária de cartões curtos e objetivos (unindo fórmula, unidades SI, relações conceituais e pegadinhas do INEP), somada à prática ativa em questões, fixa o repertório em memória de longo prazo (alternativa D)."
+    }
+  ],
+  "enemQuestions": [],
+  "ankiCards": []
+}

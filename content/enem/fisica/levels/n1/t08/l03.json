@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t08-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Alavancas (interfixa, inter-resistente, interpotente), gangorras e biomecânica",
+  "subtitle": "Lei das alavancas F_p·d_p = F_r·d_r, classificação pelo elemento central, vantagem mecânica e alavancas no corpo humano (bíceps, pescoço e pé)",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Classificar sem hesitação qualquer ferramenta ou articulação nas três classes de alavanca olhando **exclusivamente para quem está NO MEIO**: **Interfixa (Apoio $A$)**, **Inter-resistente (Resistência $F_r$)** e **Interpotente (Potência $F_p$)**.",
+    "Calcular forças e vantagens mecânicas ($VM = F_r / F_p = d_p / d_r$) pela **Lei de Arquimedes das Alavancas ($F_p \\cdot d_p = F_r \\cdot d_r$)**.",
+    "Dominar a **biomecânica no ENEM**: explicar por que o **antebraço humano (bíceps)** e a **pinça** são alavancas **interpotentes** ($F_p > F_r$, desvantagem de força em troca de velocidade e amplitude na mão!), enquanto ficar **na ponta do pé (panturrilha)** é **inter-resistente**."
+  ],
+  "prerequisites": ["fis-n1-t08-l02"],
+  "theory": {
+    "hook": "Quando você segura um haltere de $50\\text{ N}$ ($5\\text{ kg}$) na palma da mão com o cotovelo dobrado a $90^\\circ$, qual é a força que o seu **músculo bíceps** precisa fazer? Muitos chutam '$50\\text{ N}$' — mas na realidade passa de **$400\\text{ N}$ ($8$ vezes maior!)**! Como o tendão do bíceps se prende bem pertinho do cotovelo ($d_p \\approx 4\\text{ cm}$) e a mão fica longe ($d_r \\approx 32\\text{ cm}$), o antebraço é uma **alavanca interpotente**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Lei das Alavancas e Vantagem Mecânica (VM)",
+        "latex": "F_p \\cdot d_p = F_r \\cdot d_r \\implies VM = \\frac{F_r}{F_p} = \\frac{d_p}{d_r}",
+        "variables": [
+          { "symbol": "F_p, d_p", "meaning": "Força potente (aplicada pela mão/músculo) e seu braço perpendicular até o ponto de Apoio (fulcro A)", "unitSI": "N e m" },
+          { "symbol": "F_r, d_r", "meaning": "Força resistente (peso da carga/objeto a vencer) e seu braço perpendicular até o ponto de Apoio A", "unitSI": "N e m" },
+          { "symbol": "VM", "meaning": "Vantagem mecânica: se d_p > d_r (VM > 1), multiplica-se a força; se d_p < d_r (VM < 1), perde-se força e ganha-se amplitude/velocidade", "unitSI": "adimensional" }
+        ],
+        "proportionality": "**Atenção:** os dois braços **$d_p$ e $d_r$ são SEMPRE medidos a partir do APOIO (fulcro $A$)**, jamais como a distância entre $F_p$ e $F_r$ (cuidado especial no carrinho de mão e na pinça!).",
+        "conditions": "Uma alavanca pode multiplicar **força**, mas **NUNCA multiplica energia/trabalho**: ganhar $4\\times$ na força exige deslocar a mão por uma distância $4\\times$ maior ($\\tau_p = \\tau_r$)!"
+      },
+      {
+        "type": "concept",
+        "title": "Regra do Elemento Central e Biomecânica do Corpo Humano",
+        "intuition": "O prefixo **'inter-'** diz exatamente **quem mora NO MEIO** entre os outros dois elementos: **(1) Inter-FIXA** (ponto **fixo/Apoio $A$** no meio): gangorra, tesoura, alicate, martelo arrancando prego e **cabeça sobre o pescoço**; **(2) Inter-RESISTENTE** (**Resistência $F_r$** no meio $\\implies d_p > d_r$ **sempre**!): carrinho de mão, quebra-nozes, abridor de garrafa e **ficar na ponta dos pés** (apoio nos dedos, peso no tornozelo, panturrilha no calcanhar); **(3) Inter-POTENTE** (**Potência $F_p$** no meio $\\implies d_p < d_r$ **sempre**!): pinça, vara de pescar, vassoura e **antebraço flexionado pelo bíceps**!",
+        "formalDefinition": "**Consequência mecânica direta:** toda alavanca **inter-resistente** oferece **vantagem mecânica obrigatória ($F_p < F_r$)**; toda alavanca **interpotente** opera com **desvantagem mecânica de força ($F_p > F_r$)** para amplificar precisão, velocidade ou alcance na extremidade; já a **interfixa** pode ter $VM > 1$, $= 1$ ou $< 1$ dependendo da posição do apoio."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra uma ferramenta cotidiana (alicate, carrinho de mão, cortador de unhas, pinça) ou membro humano e pede a classe da alavanca e a força necessária.",
+        "rule": "**Passo 1:** localize na figura os 3 pontos: **Apoio $A$** (eixo que não sai do lugar), **Resistência $F_r$** (carga/objeto) e **Potência $F_p$** (mão/músculo). **Quem ficou no meio dá o nome!** **Passo 2:** meça $d_p$ (de $A$ até $F_p$) e $d_r$ (de $A$ até $F_r$) e aplique **$F_p \\cdot d_p = F_r \\cdot d_r$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t08-l03-ex01",
+      "title": "Carrinho de mão (alavanca inter-resistente): cuidado com a medida de d_p!",
+      "statement": "Um operário usa um carrinho de mão para transportar uma carga de areia de peso F_r = 900 N. O centro de gravidade da carga fica a 0,40 m do eixo da roda dianteira (apoio A), e as mãos do operário seguram os cabos a 0,80 m atrás da carga (ou seja, a 1,20 m do eixo da roda). Classifique a alavanca e calcule a força vertical total F_p exercida pelas mãos.",
+      "extractedData": [
+        "Apoio $A$ = eixo da roda; $F_r = 900\\text{ N}$ em $d_r = 0{,}40\\text{ m}$ de $A$",
+        "Mãos em $d_p = 0{,}40 + 0{,}80 = 1{,}20\\text{ m}$ de $A$ (NÃO $0{,}80\\text{ m}$!)"
+      ],
+      "strategy": "Identificar que F_r está entre A e F_p (inter-resistente) e aplicar F_p · 1,20 = 900 · 0,40.",
+      "steps": [
+        {
+          "reasoning": "Como a carga resistente ($F_r$) fica entre o eixo da roda ($A$) e as mãos ($F_p$), a alavanca é **inter-resistente**.",
+          "expression": "$A \\text{ (roda)} \\longleftarrow 0{,}40\\text{ m} \\longrightarrow F_r \\longleftarrow 0{,}80\\text{ m} \\longrightarrow F_p \\implies d_p = 1{,}20\\text{ m}$"
+        },
+        {
+          "reasoning": "Aplique a Lei das Alavancas com os braços medidos até o apoio $A$:",
+          "expression": "$F_p \\cdot 1{,}20 = 900 \\cdot 0{,}40 = 360 \\implies F_p = \\frac{360}{1{,}20} = 300\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Vantagem mecânica $VM = 1{,}20 / 0{,}40 = 3$: o operário faz apenas $1/3$ do peso da carga ($300\\text{ N}$), enquanto a roda no solo sustenta os outros $600\\text{ N}$ ✓!",
+      "conclusion": "O carrinho de mão é inter-resistente e exige força total de 300 N nas mãos."
+    },
+    {
+      "id": "fis-n1-t08-l03-ex02",
+      "title": "Biomecânica do bíceps segurando um peso na mão (alavanca interpotente)",
+      "statement": "Um atleta mantém o antebraço horizontal (90° com o braço), segurando uma esfera de 60 N na mão, a 32 cm da articulação do cotovelo (apoio A). Desprezando o peso do próprio antebraço e sabendo que o tendão do bíceps puxa verticalmente para cima a 4,0 cm do cotovelo, classifique a alavanca e calcule a força muscular F_p do bíceps.",
+      "extractedData": [
+        "Apoio $A$ = cotovelo; $d_p = 4{,}0\\text{ cm}$; $F_r = 60\\text{ N}$ em $d_r = 32\\text{ cm}$"
+      ],
+      "strategy": "Constatar que a inserção muscular F_p fica entre o cotovelo (A) e a mão (F_r) — interpotente — e aplicar F_p · 4 = 60 · 32.",
+      "steps": [
+        {
+          "reasoning": "Como a força potente do bíceps atua entre o cotovelo ($A$) e a carga na mão ($F_r$), trata-se de uma alavanca **interpotente**:",
+          "expression": "$F_p \\cdot 4{,}0 = 60 \\cdot 32 = 1\\,920$"
+        },
+        {
+          "reasoning": "Isolando a força muscular $F_p$:",
+          "expression": "$F_p = \\frac{1\\,920}{4{,}0} = 480\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "O bíceps faz $8$ vezes o peso da esfera ($480\\text{ N}$ vs. $60\\text{ N}$), mas em compensação uma contração de apenas $2\\text{ cm}$ do músculo move a mão por $16\\text{ cm}$ com alta velocidade ✓!",
+      "conclusion": "O antebraço atua como alavanca interpotente e o bíceps exerce 480 N."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t08-l03-tr01",
+      "title": "Usar a distância entre F_r e F_p em vez da distância até o APOIO",
+      "mistake": "No carrinho de mão com carga a $0{,}4\\text{ m}$ da roda e mãos a $0{,}8\\text{ m}$ da carga, usar $d_p = 0{,}8\\text{ m}$ em vez de $d_p = 0{,}4 + 0{,}8 = 1{,}2\\text{ m}$.",
+      "fix": "Todos os braços de alavanca são medidos **SEMPRE A PARTIR DO APOIO (FULCRO $A$)**! Some os trechos até chegar ao eixo de rotação."
+    },
+    {
+      "id": "fis-n1-t08-l03-tr02",
+      "title": "Achar que toda alavanca serve para reduzir a força aplicada",
+      "mistake": "Dizer que uma pinça ou o antebraço humano multiplicam a força aplicada ($F_p < F_r$).",
+      "fix": "Alavancas **interpotentes** (pinça, vara de pescar, bíceps) têm $d_p < d_r$, logo exigem **MAIS força ($F_p > F_r$)** — sua vantagem é ganhar **precisão, velocidade ou alcance**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t08-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma tesoura de cortar papel, um carrinho de mão e uma pinça de sobrancelha são classificados, respectivamente, como alavancas:",
+      "options": {
+        "A": "interfixa, inter-resistente e interpotente.",
+        "B": "inter-resistente, interfixa e interpotente.",
+        "C": "interfixa, interpotente e inter-resistente.",
+        "D": "interpotente, inter-resistente e interfixa.",
+        "E": "interfixa, interfixa e inter-resistente."
+      },
+      "answer": "A",
+      "resolution": "Na tesoura, o pino de apoio fica no meio (interfixa); no carrinho de mão, a carga resistente fica entre a roda e as mãos (inter-resistente); na pinça, os dedos aplicam força potente no meio (interpotente)."
+    },
+    {
+      "id": "fis-n1-t08-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em uma gangorra de parque infantil (alavanca interfixa), um pai de $800\\text{ N}$ senta-se a $0{,}90\\text{ m}$ do apoio central. A que distância do apoio, do lado oposto, deve sentar-se seu filho de $300\\text{ N}$ para equilibrar a gangorra na horizontal?",
+      "options": {
+        "A": "$1{,}5\\text{ m}$",
+        "B": "$1{,}8\\text{ m}$",
+        "C": "$2{,}4\\text{ m}$",
+        "D": "$2{,}7\\text{ m}$",
+        "E": "$3{,}0\\text{ m}$"
+      },
+      "answer": "C",
+      "resolution": "Pela Lei das Alavancas: $800 \\cdot 0{,}90 = 300 \\cdot d \\implies 720 = 300 d \\implies d = 720 / 300 = 2{,}4\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-t08-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Qual classe de alavanca apresenta **sempre** vantagem mecânica maior que $1$ ($F_p < F_r$), independentemente das dimensões específicas da ferramenta?",
+      "options": {
+        "A": "Alavanca interfixa.",
+        "B": "Alavanca inter-resistente.",
+        "C": "Alavanca interpotente.",
+        "D": "Qualquer alavanca de massa desprezível.",
+        "E": "Nenhuma, pois depende sempre do peso do operador."
+      },
+      "answer": "B",
+      "resolution": "Na alavanca inter-resistente, a resistência $F_r$ fica entre o apoio $A$ e a potência $F_p$, garantindo geometricamente $d_p > d_r$ em todos os casos e, portanto, $F_p < F_r$ ($VM > 1$)."
+    },
+    {
+      "id": "fis-n1-t08-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um alicate corta um fio metálico posicionado a $2{,}0\\text{ cm}$ do pino de articulação central, enquanto a mão do eletricista aperta o cabo a $12\\text{ cm}$ do mesmo pino com força de $50\\text{ N}$. A força exercida pelas lâminas sobre o fio vale:",
+      "options": {
+        "A": "$100\\text{ N}$",
+        "B": "$150\\text{ N}$",
+        "C": "$300\\text{ N}$",
+        "D": "$240\\text{ N}$",
+        "E": "$600\\text{ N}$"
+      },
+      "answer": "C",
+      "resolution": "O alicate é uma alavanca interfixa com $d_p = 12\\text{ cm}$ e $d_r = 2{,}0\\text{ cm}$. Logo, $F_r = F_p \\cdot (d_p / d_r) = 50 \\cdot (12 / 2{,}0) = 50 \\cdot 6 = 300\\text{ N}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t08-l03-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Quando uma bailarina se ergue ficando apoiada apenas na ponta dos dedos dos pés, o ponto de apoio com o chão está nos dedos ($A$), o peso corporal desce pela tíbia sobre o tornozelo ($F_r$, no meio do pé) e o músculo da panturrilha puxa o osso do calcanhar verticalmente para cima pelo tendão calcâneo ($F_p$, atrás).",
+      "command": "Nessa postura biomecânica, o pé humano funciona como uma alavanca classificada como:",
+      "options": {
+        "A": "interfixa, com desvantagem mecânica.",
+        "B": "interpotente, multiplicando a velocidade dos dedos.",
+        "C": "interfixa, com vantagem mecânica unitária.",
+        "D": "inter-resistente, pois a força peso no tornozelo situa-se entre o apoio nos dedos e a tração muscular no calcanhar.",
+        "E": "interpotente, pois o tendão calcâneo exerce força maior que o peso corporal."
+      },
+      "answer": "D",
+      "resolution": "Seguindo a ordem espacial ao longo do pé — Dedos ($A$) → Tornozelo ($F_r$) → Calcanhar ($F_p$) — quem fica no meio é a **resistência ($F_r$)**, caracterizando uma alavanca **inter-resistente** ($d_p > d_r$)."
+    },
+    {
+      "id": "fis-n1-t08-l03-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um quebra-nozes articulado na extremidade frontal ($A$), uma castanha é encaixada a $3{,}0\\text{ cm}$ da articulação e exige uma força compressiva de $240\\text{ N}$ para romper sua casca. A mão do usuário aperta as hastes a $15\\text{ cm}$ da articulação.",
+      "command": "A força mínima $F_p$ que a mão precisa aplicar nas hastes e a vantagem mecânica obtida pelo utensílio são, respectivamente:",
+      "options": {
+        "A": "$16\\text{ N}$ e $15$.",
+        "B": "$60\\text{ N}$ e $4$.",
+        "C": "$80\\text{ N}$ e $3$.",
+        "D": "$48\\text{ N}$ e $4$.",
+        "E": "$48\\text{ N}$ e $5$."
+      },
+      "answer": "E",
+      "resolution": "No quebra-nozes (inter-resistente), $d_p = 15\\text{ cm}$ e $d_r = 3{,}0\\text{ cm}$. A vantagem mecânica é $VM = d_p / d_r = 15 / 3{,}0 = 5$, e a força necessária é $F_p = F_r / 5 = 240 / 5 = 48\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t08-l03-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Durante um exercício de fisioterapia, um paciente mantém o antebraço na horizontal segurando uma bola medicinal de $30\\text{ N}$ a $35\\text{ cm}$ do cotovelo ($A$). Considere que o próprio antebraço tenha peso de $20\\text{ N}$ aplicado em seu centro de massa a $15\\text{ cm}$ do cotovelo, e que o bíceps atue verticalmente a $5{,}0\\text{ cm}$ do cotovelo.",
+      "command": "Qual é a intensidade da força exercida pelo bíceps para sustentar o conjunto em equilíbrio estático?",
+      "options": {
+        "A": "$270\\text{ N}$",
+        "B": "$210\\text{ N}$",
+        "C": "$180\\text{ N}$",
+        "D": "$350\\text{ N}$",
+        "E": "$50\\text{ N}$"
+      },
+      "answer": "A",
+      "resolution": "Tomando o pivô no cotovelo ($A$): o torque do bíceps ($F_p \\cdot 5{,}0$) equilibra a soma dos torques do antebraço e da bola: $F_p \\cdot 5{,}0 = 20 \\cdot 15 + 30 \\cdot 35 = 300 + 1\\,050 = 1\\,350 \\implies F_p = 1\\,350 / 5{,}0 = 270\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t08-l03-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Um cirurgião utiliza uma pinça delicada de $16\\text{ cm}$ de comprimento total (articulada na base traseira $A$), pressionando-a com os dedos exatamente na metade de seu comprimento ($8{,}0\\text{ cm}$ da base) para segurar um tecido na ponta ($16\\text{ cm}$ da base) com força controlada de $4{,}0\\text{ N}$.",
+      "command": "A força aplicada pelos dedos do cirurgião em cada haste da pinça e a principal razão funcional para usar uma alavanca com essa geometria são:",
+      "options": {
+        "A": "$2{,}0\\text{ N}$; multiplicar a força para esmagar tecidos rígidos.",
+        "B": "$8{,}0\\text{ N}$; ganhar precisão e controle fino na ponta em troca de aplicar força maior no meio.",
+        "C": "$4{,}0\\text{ N}$; igualar trabalho e força ao longo da pinça.",
+        "D": "$16\\text{ N}$; reduzir o deslocamento da ponta em relação aos dedos.",
+        "E": "$2{,}0\\text{ N}$; eliminar o torque sobre a articulação traseira."
+      },
+      "answer": "B",
+      "resolution": "A pinça é interpotente ($d_p = 8\\text{ cm}$, $d_r = 16\\text{ cm}$): $F_p \\cdot 8 = 4{,}0 \\cdot 16 \\implies F_p = 8{,}0\\text{ N}$. Embora exija o dobro de força ($VM = 0{,}5$), permite precisão delicada e alcance cirúrgico na ponta."
+    },
+    {
+      "id": "fis-n1-t08-l03-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Para erguer uma pedra de $1\\,200\\text{ N}$ em uma obra rural, um trabalhador apoia uma barra rígida de ferro de $2{,}0\\text{ m}$ (massa desprezível) sobre um cepo de madeira (fulcro $A$) colocado a $0{,}40\\text{ m}$ da pedra e empurra a outra extremidade da barra para baixo.",
+      "command": "Desprezando atritos, a força mínima que o trabalhador precisa aplicar na extremidade da barra e a distância vertical que sua mão deve descer para erguer a pedra em $5{,}0\\text{ cm}$ são, respectivamente:",
+      "options": {
+        "A": "$240\\text{ N}$ e $25\\text{ cm}$.",
+        "B": "$300\\text{ N}$ e $15\\text{ cm}$.",
+        "C": "$300\\text{ N}$ e $20\\text{ cm}$.",
+        "D": "$400\\text{ N}$ e $15\\text{ cm}$.",
+        "E": "$240\\text{ N}$ e $20\\text{ cm}$."
+      },
+      "answer": "C",
+      "resolution": "Os braços são $d_r = 0{,}40\\text{ m}$ e $d_p = 2{,}0 - 0{,}40 = 1{,}60\\text{ m}$ ($VM = 1{,}60 / 0{,}40 = 4$). Assim, $F_p = 1\\,200 / 4 = 300\\text{ N}$. Pela conservação do trabalho ($F_p \\cdot h_p = F_r \\cdot h_r$), para erguer a pedra de $5{,}0\\text{ cm}$, a mão deve descer $4 \\cdot 5{,}0 = 20\\text{ cm}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t08-l03-ak01",
+      "kind": "definicao",
+      "front": "Como identificar rapidamente se uma alavanca é interfixa, inter-resistente ou interpotente?",
+      "back": "Olhe **quem está NO MEIO**:\n**Interfixa:** Apoio $A$ (tesoura/gangorra); **Inter-resistente:** Resistência $F_r$ (carrinho de mão); **Interpotente:** Potência $F_p$ (pinça/bíceps)."
+    },
+    {
+      "id": "fis-n1-t08-l03-ak02",
+      "kind": "formula",
+      "front": "Qual é a Lei das Alavancas e a definição de Vantagem Mecânica ($VM$)?",
+      "back": "$F_p \\cdot d_p = F_r \\cdot d_r \\implies VM = \\dfrac{F_r}{F_p} = \\dfrac{d_p}{d_r}$.\nAtenção: $d_p$ e $d_r$ são **SEMPRE** medidos até o **Apoio $A$**!"
+    },
+    {
+      "id": "fis-n1-t08-l03-ak03",
+      "kind": "definicao",
+      "front": "Na biomecânica humana, a que classes pertencem o antebraço (bíceps) e o pé ao ficar na ponta dos dedos (panturrilha)?",
+      "back": "Antebraço/bíceps: **interpotente** (bíceps entre cotovelo e mão $\\implies F_p > F_r$).\nPonta do pé/panturrilha: **inter-resistente** (peso no tornozelo entre dedos e calcanhar $\\implies F_p < F_r$)."
+    },
+    {
+      "id": "fis-n1-t08-l03-ak04",
+      "kind": "pegadinha",
+      "front": "Uma alavanca com vantagem mecânica $VM = 4$ reduz a força por $4$. Ela também reduz o trabalho mecânico por $4$?",
+      "back": "NÃO! Nenhuma máquina simples economiza trabalho: para reduzir a força por $4$, você precisa deslocar a mão por uma distância **$4$ vezes maior** ($\\tau_p = \\tau_r$)."
+    },
+    {
+      "id": "fis-n1-t08-l03-ak05",
+      "kind": "relacao",
+      "front": "Por que usamos alavancas interpotentes (como pinça, vassoura ou vara de pescar) se elas exigem mais força ($VM < 1$)?",
+      "back": "Para ganhar **amplitude de movimento, velocidade na ponta ou precisão fina**!"
+    },
+    {
+      "id": "fis-n1-t08-l03-ak06",
+      "kind": "pegadinha",
+      "front": "Pegadinha ENEM no carrinho de mão: a carga está a $0{,}4\\text{ m}$ da roda e as mãos a $0{,}8\\text{ m}$ atrás da carga. Quanto vale $d_p$?",
+      "back": "$d_p = 0{,}4 + 0{,}8 = 1{,}2\\text{ m}$ (soma até o eixo da roda, que é o apoio $A$!). Nunca use $0{,}8\\text{ m}$."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t05-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sistemas de blocos ligados por fios e polias fixas",
+  "subtitle": "Método de 2 passos (visão sistêmica para a aceleração + isolamento de 1 bloco para tração T ou contato F_AB), blocos em mesa e Máquina de Atwood",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar o **Método de 2 Passos** em qualquer sistema de blocos conectados (sem atrito ou com atrito): (1) tratar o conjunto como um único corpo para achar **$a = F_{\\text{ext}} / m_{\\text{total}}$**; (2) isolar **um único bloco** para achar a tração $T$ ou a força de contato $F_{AB}$.",
+    "Resolver os três arranjos clássicos da Dinâmica: blocos encostados/ligados na horizontal, bloco na mesa ligado por polia fixa a bloco suspenso e **Máquina de Atwood** ($a = \\frac{m_A - m_B}{m_A + m_B}g$).",
+    "Compreender por que forças internas ($T$ ou $F_{AB}$) se cancelam na equação global do sistema e como verificar rapidamente a coerência do valor de $T$."
+  ],
+  "prerequisites": ["fis-n1-t05-l02"],
+  "theory": {
+    "hook": "Três vagões de trem ligados por engates são puxados pela locomotiva com força $F$. Se você montar 3 sistemas de equações separados, perde 4 minutos; mas se usar a **visão sistêmica**, o engate vira força interna (cancela!) e você acha a aceleração em **1 linha**: $a = F / (m_1 + m_2 + m_3)$! Depois isola apenas o último vagão para descobrir a tração no engate em 5 segundos!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Método de 2 Passos (Visão Sistêmica + Isolamento) e Máquina de Atwood",
+        "latex": "a = \\frac{\\sum F_{\\text{externas}}}{m_{\\text{total}}}, \\qquad \\text{Atwood: } a = \\left(\\frac{m_A - m_B}{m_A + m_B}\\right)g, \\qquad T_{\\text{Atwood}} = \\frac{2\\,m_A m_B}{m_A + m_B}\\,g",
+        "variables": [
+          { "symbol": "\\sum F_{\\text{externas}}", "meaning": "Resultante apenas das forças EXTERNAS na direção do movimento (forças de tração T e contato F_AB entre os blocos se cancelam!)", "unitSI": "N" },
+          { "symbol": "m_{\\text{total}}", "meaning": "Soma de TODAS as massas que aceleram juntas (m_A + m_B + ...)", "unitSI": "kg" },
+          { "symbol": "T \\text{ ou } F_{AB}", "meaning": "Força interna de tração ou contato: encontrada isolando o bloco mais simples (o da ponta!)", "unitSI": "N" }
+        ],
+        "proportionality": "Em uma **polia fixa ideal**, a polia apenas **muda a direção** do fio sem alterar o módulo da tração! Na Máquina de Atwood ($m_A > m_B$), o bloco $A$ desce e o $B$ sobe com o mesmo módulo de aceleração $a$, e a tração fica sempre **entre os dois pesos**: **$P_B < T < P_A$**!",
+        "conditions": "**Teste de sanidade da força interna:** em dois blocos empurrados/puxados na horizontal sem atrito ($F$ atuando em $A$, que empurra $B$), a força de contato $F_{AB}$ é sempre **menor que $F$** ($F_{AB} = m_B \\cdot a = \\frac{m_B}{m_A + m_B} F$) — pois o bloco $B$ só precisa da fração de força proporcional à sua própria massa!"
+      },
+      {
+        "type": "concept",
+        "title": "Por Que Isolar Sempre o Bloco 'Mais Limpo' no Passo 2?",
+        "intuition": "No Passo 1, você trata todos os blocos como um único \"trem\" para achar $a$. No Passo 2, você precisa achar a tração $T$ (ou força de contato $F_{AB}$). **Escolha o bloco que tem MENOS forças desenhadas nele** (geralmente o último bloco puxado, ou o bloco que sobe)! Nele, $T$ aparece sozinha (ou só contra o peso/atrito), zerando a chance de errar sinais!",
+        "formalDefinition": "No arranjo clássico de **bloco $A$ sobre mesa horizontal lisa ligado por polia a bloco $B$ pendurado**, a única força externa que puxa o conjunto é o peso de $B$ ($P_B = m_B g$), mas **ambas as massas aceleram**: $a = \\frac{m_B g}{m_A + m_B}$ (e $T = m_A \\cdot a < P_B$ — nunca igual a $P_B$, pois $B$ está descendo acelerado!)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Dois ou três blocos estão encostados ou ligados por fios/polias ideais e a questão pede a aceleração a e a tração T (ou força de contato F_AB).",
+        "rule": "**Passo 1 (Sistema inteiro):** ignore $T$/$F_{AB}$ e faça **$a = \\frac{F_{\\text{a favor}} - F_{\\text{contra}}}{m_{\\text{total}}}$**. **Passo 2 (1 bloco só):** isole o bloco com menos forças e aplique $F_R = m\\cdot a$ para achar $T$ ou $F_{AB}$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t05-l03-ex01",
+      "title": "Dois blocos encostados na horizontal: aceleração e força de contato",
+      "statement": "Dois blocos A (m_A = 6 kg) e B (m_B = 4 kg) estão encostados sobre um piso horizontal sem atrito. Uma força horizontal F = 50 N empurra o bloco A contra o bloco B. Determine a aceleração do conjunto e o módulo da força de contato que A exerce sobre B.",
+      "extractedData": [
+        "$m_A = 6\\text{ kg}$, $m_B = 4\\text{ kg} \\implies m_{\\text{total}} = 10\\text{ kg}$",
+        "Força externa horizontal: $F = 50\\text{ N}$"
+      ],
+      "strategy": "Passo 1: achar $a = F / m_{\\text{total}}$. Passo 2: isolar o bloco B (que só recebe a força de contato $F_{AB}$ na horizontal!).",
+      "steps": [
+        {
+          "reasoning": "Passo 1 (sistema inteiro $A + B$):",
+          "expression": "$a = \\frac{F}{m_A + m_B} = \\frac{50}{6 + 4} = 5{,}0\\text{ m/s}^2$"
+        },
+        {
+          "reasoning": "Passo 2 (isolando apenas o bloco B, cuja única força horizontal é $F_{AB}$):",
+          "expression": "$F_{AB} = m_B \\cdot a = 4 \\cdot 5{,}0 = 20\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Conferindo no bloco A: $F - F_{BA} = m_A a \\implies 50 - 20 = 30 = 6 \\cdot 5$ ✓! E $F_{AB} = 20\\text{ N} < 50\\text{ N}$ ✓!",
+      "conclusion": "A aceleração do conjunto é 5,0 m/s² e a força de contato entre A e B vale 20 N."
+    },
+    {
+      "id": "fis-n1-t05-l03-ex02",
+      "title": "Bloco em mesa lisa ligado por polia fixa a bloco suspenso",
+      "statement": "Um bloco A de massa 3 kg repousa sobre uma mesa horizontal sem atrito, ligado por um fio ideal que passa por uma polia fixa ideal a um bloco B de massa 2 kg suspenso verticalmente (g = 10 m/s²). Soltando o sistema, determine a aceleração e a tração no fio.",
+      "extractedData": [
+        "$m_A = 3\\text{ kg}$ (mesa lisa), $m_B = 2\\text{ kg}$ (suspenso, $P_B = 20\\text{ N}$)",
+        "$m_{\\text{total}} = 3 + 2 = 5\\text{ kg}$"
+      ],
+      "strategy": "Passo 1: usar $P_B$ como única força motriz externa sobre $m_A + m_B$. Passo 2: isolar o bloco A (onde $T$ é a única força horizontal!).",
+      "steps": [
+        {
+          "reasoning": "Passo 1 (sistema inteiro $A + B$, puxado apenas por $P_B = 20\\text{ N}$):",
+          "expression": "$a = \\frac{P_B}{m_A + m_B} = \\frac{20}{3 + 2} = 4{,}0\\text{ m/s}^2$"
+        },
+        {
+          "reasoning": "Passo 2 (isolando o bloco A na mesa lisa, onde só atua $T$):",
+          "expression": "$T = m_A \\cdot a = 3 \\cdot 4{,}0 = 12\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Conferindo no bloco B que desce: $P_B - T = m_B a \\implies 20 - 12 = 8 = 2 \\cdot 4$ ✓! Note que $T = 12\\text{ N} < P_B = 20\\text{ N}$ ✓!",
+      "conclusion": "A aceleração do sistema é 4,0 m/s² e a tração no fio vale 12 N."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t05-l03-tr01",
+      "title": "Assumir que a tração T no bloco suspenso em movimento é igual ao seu peso P_B",
+      "mistake": "No sistema mesa + bloco suspenso B ($P_B = 20\\text{ N}$), substituir $T = 20\\text{ N}$ no bloco A, errando a aceleração ($20/3$ em vez de $20/5$).",
+      "fix": "$T$ só é igual a $P_B$ quando o bloco $B$ está em **equilíbrio ($a = 0$)**! Se $B$ desce acelerado, **$T < P_B$** ($P_B - T = m_B a$)."
+    },
+    {
+      "id": "fis-n1-t05-l03-tr02",
+      "title": "Esquecer de incluir a massa do bloco suspenso no denominador m_total",
+      "mistake": "Dividir $P_B$ apenas por $m_A$ (esquecendo que o bloco $B$ também precisa acelerar junto com $A$!).",
+      "fix": "No Passo 1, o denominador é **SEMPRE a soma de TODAS as massas que se movem juntas** ($m_A + m_B + \\dots$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t05-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Dois blocos $A$ ($2\\text{ kg}$) e $B$ ($3\\text{ kg}$) estão ligados por um fio ideal sobre uma superfície horizontal lisa. Puxa-se o bloco $B$ para a direita com força horizontal $F = 20\\text{ N}$. A aceleração do conjunto e a tração no fio entre eles valem, respectivamente:",
+      "options": {
+        "A": "$4{,}0\\text{ m/s}^2$ e $12\\text{ N}$.",
+        "B": "$4{,}0\\text{ m/s}^2$ e $8{,}0\\text{ N}$.",
+        "C": "$10\\text{ m/s}^2$ e $20\\text{ N}$.",
+        "D": "$6{,}7\\text{ m/s}^2$ e $8{,}0\\text{ N}$.",
+        "E": "$4{,}0\\text{ m/s}^2$ e $20\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Passo 1: $a = \\frac{20}{2 + 3} = 4{,}0\\text{ m/s}^2$. Passo 2 (isolando o bloco traseiro $A$, puxado apenas pelo fio): $T = m_A \\cdot a = 2 \\cdot 4{,}0 = 8{,}0\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em uma Máquina de Atwood ideal ($g = 10\\text{ m/s}^2$), um bloco de massa $6\\text{ kg}$ e outro de massa $4\\text{ kg}$ estão pendurados nas extremidades de um fio que passa por uma polia fixa. O módulo da aceleração dos blocos é:",
+      "options": {
+        "A": "$10\\text{ m/s}^2$.",
+        "B": "$5{,}0\\text{ m/s}^2$.",
+        "C": "$2{,}0\\text{ m/s}^2$.",
+        "D": "$4{,}0\\text{ m/s}^2$.",
+        "E": "$1{,}0\\text{ m/s}^2$."
+      },
+      "answer": "C",
+      "resolution": "Pela visão sistêmica na Máquina de Atwood: $a = \\frac{P_A - P_B}{m_A + m_B} = \\frac{60 - 40}{6 + 4} = \\frac{20}{10} = 2{,}0\\text{ m/s}^2$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t05-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Na Máquina de Atwood com blocos de $6\\text{ kg}$ e $4\\text{ kg}$ ($g = 10\\text{ m/s}^2$, aceleração $a = 2{,}0\\text{ m/s}^2$), o módulo da **tração $T$** no fio vale:",
+      "options": {
+        "A": "$40\\text{ N}$.",
+        "B": "$48\\text{ N}$.",
+        "C": "$60\\text{ N}$.",
+        "D": "$50\\text{ N}$.",
+        "E": "$20\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Isolando o bloco de $4\\text{ kg}$ que **sobe** com $a = 2{,}0\\text{ m/s}^2$: $T - P_B = m_B a \\implies T - 40 = 4 \\cdot 2 \\implies T = 48\\text{ N}$ (conferindo no de $6\\text{ kg}$: $60 - 48 = 12 = 6 \\cdot 2$ ✓, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Três blocos idênticos de massa $2\\text{ kg}$ cada ($A, B$ e $C$, nessa ordem) estão encostados em fila sobre um piso horizontal liso. Uma força horizontal $F = 30\\text{ N}$ empurra o bloco $A$. O módulo da força de contato entre os blocos **$B$ e $C$** vale:",
+      "options": {
+        "A": "$30\\text{ N}$.",
+        "B": "$20\\text{ N}$.",
+        "C": "$10\\text{ N}$.",
+        "D": "$15\\text{ N}$.",
+        "E": "$5\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Aceleração do trio: $a = \\frac{30}{2 + 2 + 2} = 5{,}0\\text{ m/s}^2$. Isolando apenas o bloco da ponta $C$, que só recebe a força de contato $F_{BC}$: $F_{BC} = m_C \\cdot a = 2 \\cdot 5{,}0 = 10\\text{ N}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t05-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma locomotiva de massa $40\\text{ toneladas}$ puxa um vagão de carga de massa $20\\text{ toneladas}$ sobre trilhos horizontais (atrito desprezível). Os trilhos exercem força motriz horizontal de $60\\text{ kN}$ sobre a locomotiva.",
+      "command": "Qual é o módulo da força de tração no engate que liga a locomotiva ao vagão?",
+      "options": {
+        "A": "$60\\text{ kN}$.",
+        "B": "$40\\text{ kN}$.",
+        "C": "$30\\text{ kN}$.",
+        "D": "$20\\text{ kN}$.",
+        "E": "$10\\text{ kN}$."
+      },
+      "answer": "D",
+      "resolution": "Passo 1: $a = \\frac{60\\,000}{40\\,000 + 20\\,000} = 1{,}0\\text{ m/s}^2$. Passo 2 (isolando o vagão traseiro de $20\\text{ t}$): $T = m_{\\text{vag}} \\cdot a = 20\\,000 \\cdot 1{,}0 = 20\\,000\\text{ N} = 20\\text{ kN}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t05-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um experimento de bancada ($g = 10\\text{ m/s}^2$), um bloco $A$ de $4\\text{ kg}$ desliza sobre uma mesa horizontal **áspera** ($\\mu_c = 0{,}25$) puxado por um fio ideal que passa por uma polia fixa e se liga a um bloco $B$ suspenso de $6\\text{ kg}$.",
+      "command": "O módulo da aceleração do sistema vale:",
+      "options": {
+        "A": "$6{,}0\\text{ m/s}^2$.",
+        "B": "$4{,}0\\text{ m/s}^2$.",
+        "C": "$10{,}0\\text{ m/s}^2$.",
+        "D": "$2{,}5\\text{ m/s}^2$.",
+        "E": "$5{,}0\\text{ m/s}^2$."
+      },
+      "answer": "E",
+      "resolution": "Força externa a favor: $P_B = 60\\text{ N}$. Força externa contra (atrito em $A$): $f_c = \\mu_c N_A = 0{,}25 \\cdot 40 = 10\\text{ N}$. Pelo Passo 1: $a = \\frac{60 - 10}{4 + 6} = \\frac{50}{10} = 5{,}0\\text{ m/s}^2$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t05-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um elevador de cargas com contrapeso (modelo de Máquina de Atwood, $g = 10\\text{ m/s}^2$), a cabine carregada tem massa $600\\text{ kg}$ e o contrapeso tem massa $400\\text{ kg}$. O cabo principal passa por uma polia fixa ideal no topo do poço, e o freio do motor solta-se acidentalmente com o sistema em repouso.",
+      "command": "Se o motor não atuar, a cabine carregada descerá com aceleração de:",
+      "options": {
+        "A": "$2{,}0\\text{ m/s}^2$.",
+        "B": "$10{,}0\\text{ m/s}^2$.",
+        "C": "$5{,}0\\text{ m/s}^2$.",
+        "D": "$3{,}3\\text{ m/s}^2$.",
+        "E": "$4{,}0\\text{ m/s}^2$."
+      },
+      "answer": "A",
+      "resolution": "Pela equação da Máquina de Atwood: $a = \\frac{m_A - m_B}{m_A + m_B}g = \\frac{600 - 400}{600 + 400} \\cdot 10 = \\frac{200}{1\\,000} \\cdot 10 = 2{,}0\\text{ m/s}^2$ (bem menor que a queda livre graças ao contrapeso!, alternativa A)."
+    },
+    {
+      "id": "fis-n1-t05-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um bloco $A$ de massa $6\\text{ kg}$ está apoiado sobre um plano inclinado **liso** de $30^\\circ$ ($\\operatorname{sen} 30^\\circ = 0{,}5$, $g = 10\\text{ m/s}^2$), ligado por um fio que passa por uma polia no topo da rampa a um bloco $B$ de massa $4\\text{ kg}$ suspenso verticalmente.",
+      "command": "Ao liberar o sistema do repouso, o bloco $B$ desce e o bloco $A$ sobe a rampa com aceleração de módulo igual a:",
+      "options": {
+        "A": "$4{,}0\\text{ m/s}^2$.",
+        "B": "$1{,}0\\text{ m/s}^2$.",
+        "C": "$2{,}0\\text{ m/s}^2$.",
+        "D": "$3{,}0\\text{ m/s}^2$.",
+        "E": "$0{,}5\\text{ m/s}^2$."
+      },
+      "answer": "B",
+      "resolution": "Força externa puxando $B$ para baixo: $P_B = 40\\text{ N}$. Força externa puxando $A$ rampa abaixo: $P_{Ax} = 60 \\cdot \\operatorname{sen} 30^\\circ = 30\\text{ N}$. Como $P_B > P_{Ax}$, o sistema acelera com $a = \\frac{40 - 30}{6 + 4} = \\frac{10}{10} = 1{,}0\\text{ m/s}^2$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um cabo de reboque suporta tração máxima de $3\\,000\\text{ N}$ sem arrebentar. Um jipe de massa $2\\,000\\text{ kg}$ reboca um carro enguiçado de massa $1\\,000\\text{ kg}$ sobre uma avenida horizontal plana (despreze atritos).",
+      "command": "Qual é a **maior aceleração** que o jipe pode imprimir ao conjunto sem romper o cabo de reboque?",
+      "options": {
+        "A": "$1{,}0\\text{ m/s}^2$.",
+        "B": "$1{,}5\\text{ m/s}^2$.",
+        "C": "$3{,}0\\text{ m/s}^2$.",
+        "D": "$2{,}0\\text{ m/s}^2$.",
+        "E": "$6{,}0\\text{ m/s}^2$."
+      },
+      "answer": "C",
+      "resolution": "Isolando o carro rebocado ($m = 1\\,000\\text{ kg}$), a única força horizontal que o acelera é a tração do cabo: $T = m_{\\text{carro}} \\cdot a \\le 3\\,000 \\implies a_{\\text{máx}} = \\frac{3\\,000}{1\\,000} = 3{,}0\\text{ m/s}^2$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t05-l03-ak01",
+      "kind": "relacao",
+      "front": "Qual é o **Método de 2 Passos** para resolver qualquer sistema de blocos conectados por fios ou contato?",
+      "back": "**Passo 1 (sistema inteiro):** ache $a = \\frac{\\sum F_{\\text{ext}}}{m_{\\text{total}}}$ (forças internas cancelam!). **Passo 2 (1 bloco só):** isole o bloco com menos forças para achar $T$ ou $F_{AB}$."
+    },
+    {
+      "id": "fis-n1-t05-l03-ak02",
+      "kind": "formula",
+      "front": "Qual é a aceleração de uma **Máquina de Atwood** ideal com massas $m_A > m_B$?",
+      "back": "$a = \\left(\\frac{m_A - m_B}{m_A + m_B}\\right)g$ (o maior desce e o menor sobe com o mesmo módulo $a$)."
+    },
+    {
+      "id": "fis-n1-t05-l03-ak03",
+      "kind": "pegadinha",
+      "front": "Na Máquina de Atwood ($m_A > m_B$), em que intervalo fica obrigatoriamente o valor da tração $T$?",
+      "back": "Sempre **entre os dois pesos**: **$P_B < T < P_A$** (maior que $P_B$ para fazê-lo subir; menor que $P_A$ para deixá-lo descer!)."
+    },
+    {
+      "id": "fis-n1-t05-l03-ak04",
+      "kind": "formula",
+      "front": "Um bloco $A$ em mesa lisa está ligado por polia fixa a um bloco $B$ suspenso. Quanto valem $a$ e $T$?",
+      "back": "$a = \\frac{m_B g}{m_A + m_B}$ e $T = m_A \\cdot a$ (atenção: $T$ é sempre **menor** que $P_B$!)."
+    },
+    {
+      "id": "fis-n1-t05-l03-ak05",
+      "kind": "definicao",
+      "front": "Qual é o papel físico de uma **polia fixa ideal** em um sistema de blocos?",
+      "back": "Apenas **mudar a direção** do fio sem alterar o módulo da força de tração $T$ (não reduz a força necessária!)."
+    },
+    {
+      "id": "fis-n1-t05-l03-ak06",
+      "kind": "relacao",
+      "front": "Dois blocos encostados ($A$ e $B$) são empurrados por $F$ (em $A$) sem atrito. Como achar a força de contato $F_{AB}$ rapidamente?",
+      "back": "Isole o bloco da ponta ($B$): $F_{AB} = m_B \\cdot a = \\frac{m_B}{m_A + m_B}\\cdot F$ (sempre menor que $F$!)."
+    }
+  ]
+}

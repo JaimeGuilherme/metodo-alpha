@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t07-l04",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Impulso, Quantidade de Movimento, Teorema do Impulso e Colisões",
+  "subtitle": "Q = m·v, I = F·Δt = ΔQ, área no gráfico F × t, física de airbags/capacetes e conservação da quantidade de movimento em colisões e recuos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular a **Quantidade de Movimento ($\\vec{Q} = m\\vec{v}$, em $\\text{kg}\\cdot\\text{m/s}$)** e o **Impulso ($\\vec{I} = \\vec{F}\\Delta t$ ou área sob o gráfico $F \\times t$)** respeitando rigorosamente o caráter **vetorial** (sinais de ida e volta!).",
+    "Explicar com precisão o **Teorema do Impulso ($\\vec{I} = \\Delta\\vec{Q}$)** aplicado a **airbags, capacetes, para-choques e colchões**: eles **NÃO reduzem o impulso** (pois $\\Delta Q$ é fixo!), mas **aumentam o tempo de impacto $\\Delta t$ para reduzir drasticamente a força média $F_m$**.",
+    "Aplicar a **Conservação da Quantidade de Movimento ($\\vec{Q}_{\\text{antes}} = \\vec{Q}_{\\text{depois}}$)** em sistemas isolados para resolver **colisões** (elásticas e inelásticas) e **explosões/recuos** (canhões, foguetes e patinadores)."
+  ],
+  "prerequisites": ["fis-n1-t04-l03", "fis-n1-t07-l02"],
+  "theory": {
+    "hook": "Em uma batida de carro, por que o **airbag** salva a vida do motorista? Muitos respondem que ele 'diminui o impulso da batida' — **ERRADO!** O motorista vai da velocidade $v$ até $0$ nos dois casos, então a variação de quantidade de movimento $\\Delta Q$ (e portanto o **Impulso $I$**) é **EXATAMENTE A MESMA**! O segredo do airbag é **aumentar o tempo de colisão $\\Delta t$** para **derrubar a força média $F_m = I / \\Delta t$** sobre o corpo!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Quantidade de Movimento, Impulso e Teorema do Impulso",
+        "latex": "\\vec{Q} = m \\vec{v}, \\qquad \\vec{I} = \\vec{F}_m \\cdot \\Delta t = \\Delta \\vec{Q} = \\vec{Q}_f - \\vec{Q}_i",
+        "variables": [
+          { "symbol": "\\vec{Q}", "meaning": "Quantidade de movimento (momento linear): grandeza VETORIAL com mesma direção e sentido de v", "unitSI": "kg·m/s" },
+          { "symbol": "\\vec{I}", "meaning": "Impulso da força resultante (em N·s = kg·m/s); para força variável, vale a ÁREA sob o gráfico F × t", "unitSI": "N·s" },
+          { "symbol": "\\Delta t", "meaning": "Duração do impacto: quanto MAIOR Δt para um mesmo ΔQ, MENOR a força média F_m = ΔQ / Δt", "unitSI": "s" }
+        ],
+        "proportionality": "Para uma variação fixa de velocidade ($\\Delta Q$ fixo), a força média de impacto é **inversamente proporcional ao tempo de contato ($F_m \\propto 1/\\Delta t$)**!",
+        "conditions": "**Atenção ao sinal vetorial no rebote!** Se uma bola bate na parede com $+v$ e volta com $-v$, a variação é **$\\Delta Q = m(-v) - m(+v) = -2mv$** (módulo **$2mv$**, e NÃO zero!)."
+      },
+      {
+        "type": "concept",
+        "title": "Conservação da Quantidade de Movimento em Colisões e Recuos",
+        "intuition": "Em qualquer **sistema mecanicamente isolado** (resultante das forças externas nula, ou durante colisões/explosões muito rápidas), as forças internas formam pares ação–reação que se cancelam na soma total, garantindo sempre **$\\vec{Q}_{\\text{antes}} = \\vec{Q}_{\\text{depois}}$**! Isso explica o **recuo** de um canhão ou de dois patinadores que se empurram no gelo ($0 = m_A v_A + m_B v_B$, sentidos opostos!).",
+        "formalDefinition": "**Classificação das colisões no ENEM:** em **TODAS** as colisões isoladas, **$\\vec{Q}$ se conserva**! Na **colisão perfeitamente elástica**, a energia cinética $E_c$ **também se conserva**; na **colisão perfeitamente inelástica**, os corpos seguem **unidos** com velocidade comum **$v_f = \\frac{m_A v_A + m_B v_B}{m_A + m_B}$** e há **dissipação máxima de $E_c$** em calor/deformação!",
+        "figure": {
+          "src": "figures/n1-t07-impulso-colisoes.svg",
+          "alt": "Dois painéis: à esquerda, gráficos F × t com a mesma área (mesmo impulso ΔQ) comparando impacto sem airbag (pico de força alto e Δt curto) vs. com airbag (pico baixo e Δt longo); à direita, esquema de colisão perfeitamente inelástica mostrando conservação da quantidade de movimento m_A·v_A = (m_A + m_B)·v_f."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve batida de veículos, bola quicando na parede, airbag/capacete, recuo ou corpos que se acoplam após colidir.",
+        "rule": "**Para força e tempo de impacto:** use **$F_m \\cdot \\Delta t = m(v_f - v_i)$** (sem esquecer de pôr sinal **−** se inverter o sentido!). **Para 2 corpos colidindo ou se separando:** escolha um sentido positivo $+$, escreva **$m_A v_{Ai} + m_B v_{Bi} = m_A v_{Af} + m_B v_{Bf}$** e lembre que se grudam, $v_{Af} = v_{Bf} = v_f$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t07-l04-ex01",
+      "title": "Força média de impacto com e sem airbag (Teorema do Impulso)",
+      "statement": "Em um teste de segurança, um boneco de massa m = 70 kg viaja a 20 m/s e para completamente (v_f = 0) em uma colisão frontal. Calcule o módulo do impulso e a força média sobre o boneco se a parada durar: (a) Δt = 0,02 s (sem airbag); (b) Δt = 0,20 s (com airbag).",
+      "extractedData": [
+        "$m = 70\\text{ kg}$, $v_i = 20\\text{ m/s}$, $v_f = 0 \\implies |\\Delta Q| = 70 \\cdot 20 = 1\\,400\\text{ kg}\\cdot\\text{m/s}$"
+      ],
+      "strategy": "Constatar que o módulo do impulso |I| = 1 400 N·s é idêntico nos dois casos e calcular F_m = |I| / Δt.",
+      "steps": [
+        {
+          "reasoning": "Caso (a) — Sem airbag ($\\Delta t = 0{,}02\\text{ s}$):",
+          "expression": "$F_{m,\\text{sem}} = \\frac{1\\,400}{0{,}02} = 70\\,000\\text{ N}$"
+        },
+        {
+          "reasoning": "Caso (b) — Com airbag ($\\Delta t = 0{,}20\\text{ s}$, $10$ vezes maior):",
+          "expression": "$F_{m,\\text{com}} = \\frac{1\\,400}{0{,}20} = 7\\,000\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Multiplicar o tempo de parada por $10$ reduziu a força média de impacto em **$10$ vezes** (de $70\\text{ kN}$ para $7\\text{ kN}$), mantendo exatamente o mesmo impulso de $1\\,400\\text{ N}\\cdot\\text{s}$ ✓!",
+      "conclusion": "O impulso é 1 400 N·s em ambos; a força média cai de 70 000 N (sem airbag) para 7 000 N (com airbag)."
+    },
+    {
+      "id": "fis-n1-t07-l04-ex02",
+      "title": "Colisão perfeitamente inelástica entre vagões e energia dissipada",
+      "statement": "Um vagão ferroviário A de massa 20 000 kg move-se a 6,0 m/s sobre trilhos horizontais lisos e engata-se perfeitamente (colisão inelástica) a um vagão B de massa 10 000 kg inicialmente parado. Determine a velocidade final do conjunto acoplado e a energia cinética dissipada no engate.",
+      "extractedData": [
+        "$m_A = 20\\,000\\text{ kg}$, $v_A = 6{,}0\\text{ m/s}$, $m_B = 10\\,000\\text{ kg}$, $v_B = 0$"
+      ],
+      "strategy": "Usar Q_antes = Q_depois para achar v_f e depois comparar E_c(antes) com E_c(depois).",
+      "steps": [
+        {
+          "reasoning": "Aplique a conservação da quantidade de movimento:",
+          "expression": "$20\\,000 \\cdot 6{,}0 + 0 = (20\\,000 + 10\\,000) \\cdot v_f \\implies 120\\,000 = 30\\,000 \\cdot v_f \\implies v_f = 4{,}0\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Calcule $E_{c,\\text{antes}}$, $E_{c,\\text{depois}}$ e a energia dissipada:",
+          "expression": "$E_{c,i} = \\frac{1}{2}(20\\,000)(6^2) = 360\\text{ kJ}; \\quad E_{c,f} = \\frac{1}{2}(30\\,000)(4^2) = 240\\text{ kJ} \\implies E_{\\text{diss}} = 120\\text{ kJ}$"
+        }
+      ],
+      "sanityCheck": "$Q$ se conservou perfeitamente ($120\\,000\\text{ kg}\\cdot\\text{m/s}$), enquanto $1/3$ da energia cinética ($120\\text{ kJ}$) foi dissipada no impacto do engate ✓!",
+      "conclusion": "O conjunto acoplado move-se a 4,0 m/s e 120 kJ de energia cinética são dissipados."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t07-l04-tr01",
+      "title": "Dizer que o airbag 'diminui o impulso' ou 'diminui a variação da quantidade de movimento'",
+      "mistake": "Marcar que o airbag protege o motorista porque reduz o impulso total recebido durante a colisão.",
+      "fix": "FALSO! Para ir de $v$ até $0$, $\\Delta Q = -mv$ é fixo, logo o **Impulso $I = \\Delta Q$ é RIGOROSAMENTE IGUAL** com ou sem airbag! O airbag **aumenta $\\Delta t$** para **diminuir a força média $F_m$**!"
+    },
+    {
+      "id": "fis-n1-t07-l04-tr02",
+      "title": "Esquecer o sinal negativo quando o corpo rebate (inverte o sentido)",
+      "mistake": "Uma bola de $0{,}5\\text{ kg}$ chega à parede a $10\\text{ m/s}$ e volta a $10\\text{ m/s}$; calcular $\\Delta Q = 0{,}5(10 - 10) = 0$.",
+      "fix": "$\\vec{Q}$ é **VETORIAL**! Adotando a ida como $+10\\text{ m/s}$, a volta é **$-10\\text{ m/s}$**: $\\Delta Q = 0{,}5(-10) - 0{,}5(+10) = -10\\text{ kg}\\cdot\\text{m/s}$ (módulo $2mv$, o dobro de parar!)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t07-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma força constante de $200\\text{ N}$ atua sobre uma bola parada durante $\\Delta t = 0{,}05\\text{ s}$. O módulo do impulso comunicado à bola vale:",
+      "options": {
+        "A": "$4{,}0\\text{ N}\\cdot\\text{s}$",
+        "B": "$10\\text{ N}\\cdot\\text{s}$",
+        "C": "$40\\text{ N}\\cdot\\text{s}$",
+        "D": "$100\\text{ N}\\cdot\\text{s}$",
+        "E": "$4\\,000\\text{ N}\\cdot\\text{s}$"
+      },
+      "answer": "B",
+      "resolution": "Para força constante, o módulo do impulso é $I = F \\cdot \\Delta t = 200 \\cdot 0{,}05 = 10\\text{ N}\\cdot\\text{s}$."
+    },
+    {
+      "id": "fis-n1-t07-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um patinador de $60\\text{ kg}$ inicialmente em repouso sobre uma pista de gelo sem atrito arremessa horizontalmente uma bola de $3{,}0\\text{ kg}$ para a direita a $10\\text{ m/s}$. A velocidade de recuo do patinador para a esquerda vale:",
+      "options": {
+        "A": "$0{,}20\\text{ m/s}$",
+        "B": "$0{,}50\\text{ m/s}$",
+        "C": "$2{,}0\\text{ m/s}$",
+        "D": "$5{,}0\\text{ m/s}$",
+        "E": "$10\\text{ m/s}$"
+      },
+      "answer": "B",
+      "resolution": "Pela conservação da quantidade de movimento ($Q_i = 0$): $0 = m_{\\text{bola}} v_{\\text{bola}} + m_{\\text{pat}} v_{\\text{pat}} \\implies 60 \\cdot |v_{\\text{pat}}| = 3{,}0 \\cdot 10 = 30 \\implies |v_{\\text{pat}}| = 0{,}50\\text{ m/s}$ para a esquerda."
+    },
+    {
+      "id": "fis-n1-t07-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma bola de tênis de massa $0{,}10\\text{ kg}$ atinge perpendicularmente uma parede rígida a $20\\text{ m/s}$ e rebate na mesma direção, voltando com velocidade de $20\\text{ m/s}$ em sentido oposto. O módulo do impulso exercido pela parede sobre a bola foi de:",
+      "options": {
+        "A": "$0\\text{ N}\\cdot\\text{s}$",
+        "B": "$1{,}0\\text{ N}\\cdot\\text{s}$",
+        "C": "$2{,}0\\text{ N}\\cdot\\text{s}$",
+        "D": "$4{,}0\\text{ N}\\cdot\\text{s}$",
+        "E": "$8{,}0\\text{ N}\\cdot\\text{s}$"
+      },
+      "answer": "D",
+      "resolution": "Adotando o sentido da chegada como positivo ($v_i = +20\\text{ m/s}$), o rebote tem $v_f = -20\\text{ m/s}$. Logo, $|I| = |m(v_f - v_i)| = |0{,}10 \\cdot (-20 - 20)| = 0{,}10 \\cdot 40 = 4{,}0\\text{ N}\\cdot\\text{s}$."
+    },
+    {
+      "id": "fis-n1-t07-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em qualquer colisão entre dois corpos pertencentes a um sistema mecanicamente isolado (seja ela elástica ou inelástica), a grandeza que **sempre** se conserva é:",
+      "options": {
+        "A": "a energia cinética total dos corpos.",
+        "B": "a energia potencial gravitacional.",
+        "C": "a velocidade escalar de cada corpo separadamente.",
+        "D": "a aceleração média durante o choque.",
+        "E": "a quantidade de movimento total do sistema."
+      },
+      "answer": "E",
+      "resolution": "Em um sistema isolado, a soma vetorial das quantidades de movimento ($\\vec{Q}_{\\text{total}}$) conserva-se em **qualquer** tipo de colisão. A energia cinética só se conserva nas colisões perfeitamente elásticas."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t07-l04-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Nos automóveis modernos, zonas de deformação programada na carroceria, cintos elásticos e airbags trabalham em conjunto para proteger os ocupantes em caso de colisão frontal, levando o motorista do movimento até o repouso.",
+      "command": "Do ponto de vista da Mecânica, o principal papel físico desses dispositivos de segurança é:",
+      "options": {
+        "A": "aumentar o intervalo de tempo de desaceleração para reduzir a força média de impacto, mantendo o mesmo impulso.",
+        "B": "reduzir pela metade o impulso total recebido pelo motorista durante a freada brusca.",
+        "C": "anular a variação da quantidade de movimento do motorista antes da parada.",
+        "D": "converter a colisão inelástica em uma colisão perfeitamente elástica com rebote.",
+        "E": "aumentar a quantidade de movimento do carro para absorver o choque."
+      },
+      "answer": "A",
+      "resolution": "Como o motorista vai de $v$ até $0$, $\\Delta Q = I$ é fixo. Pelo Teorema do Impulso ($F_m = I / \\Delta t$), deformar a carroceria e inflar o airbag **aumenta $\\Delta t$**, reduzindo proporcionalmente a força média $F_m$ sobre o ocupante."
+    },
+    {
+      "id": "fis-n1-t07-l04-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um carrinho de supermercado $A$ de massa $15\\text{ kg}$ desloca-se a $4{,}0\\text{ m/s}$ em um piso plano sem atrito e colide com a traseira de outro carrinho $B$ de massa $10\\text{ kg}$ inicialmente em repouso. Após a batida, os dois carrinhos seguem encaixados um no outro.",
+      "command": "Qual é a velocidade do conjunto formado pelos dois carrinhos imediatamente após a colisão?",
+      "options": {
+        "A": "$1{,}6\\text{ m/s}$",
+        "B": "$2{,}4\\text{ m/s}$",
+        "C": "$3{,}0\\text{ m/s}$",
+        "D": "$4{,}0\\text{ m/s}$",
+        "E": "$6{,}0\\text{ m/s}$"
+      },
+      "answer": "B",
+      "resolution": "Pela conservação da quantidade de movimento na colisão inelástica: $m_A v_A + 0 = (m_A + m_B) v_f \\implies 15 \\cdot 4{,}0 = (15 + 10) v_f \\implies 60 = 25 v_f \\implies v_f = 2{,}4\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t07-l04-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Durante um chute em uma bola de futebol parada de massa $0{,}40\\text{ kg}$, a força exercida pela chuteira cresce linearmente de $0\\text{ N}$ até um pico de $400\\text{ N}$ e retorna linearmente a $0\\text{ N}$, formando um triângulo no gráfico $F \\times t$ com duração total de contato $\\Delta t = 0{,}04\\text{ s}$.",
+      "command": "Com qual velocidade a bola sai do pé do jogador imediatamente após o chute?",
+      "options": {
+        "A": "$10\\text{ m/s}$",
+        "B": "$15\\text{ m/s}$",
+        "C": "$20\\text{ m/s}$",
+        "D": "$40\\text{ m/s}$",
+        "E": "$80\\text{ m/s}$"
+      },
+      "answer": "C",
+      "resolution": "O impulso é a área do triângulo no gráfico $F \\times t$: $I = \\frac{\\text{base} \\cdot \\text{altura}}{2} = \\frac{0{,}04 \\cdot 400}{2} = 8{,}0\\text{ N}\\cdot\\text{s}$. Pelo Teorema do Impulso ($I = m v_f - 0$), $8{,}0 = 0{,}40 \\cdot v_f \\implies v_f = 20\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t07-l04-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um exercício de sinuca sobre uma mesa horizontal lisa, duas bolas de mesma massa $m$ colidem frontalmente: a bola branca vem a $+3{,}0\\text{ m/s}$ e atinge a bola colorida parada. Após a colisão, a bola branca para instantaneamente ($v = 0$) e a bola colorida sai a $+3{,}0\\text{ m/s}$.",
+      "command": "Analisando a quantidade de movimento total e a energia cinética total antes e depois desse choque, conclui-se que a colisão foi:",
+      "options": {
+        "A": "perfeitamente inelástica, pois a bola branca perdeu toda a sua energia cinética.",
+        "B": "parcialmente inelástica, com perda de $50\\%$ da energia cinética.",
+        "C": "impossível fisicamente, pois viola a 3ª Lei de Newton.",
+        "D": "perfeitamente elástica, pois tanto a quantidade de movimento total quanto a energia cinética total se conservaram.",
+        "E": "não conservativa na quantidade de movimento, mas conservativa na energia."
+      },
+      "answer": "D",
+      "resolution": "Antes: $Q_i = m(3{,}0)$ e $E_{c,i} = \\frac{1}{2}m(3{,}0)^2$. Depois: $Q_f = 0 + m(3{,}0) = Q_i$ e $E_{c,f} = 0 + \\frac{1}{2}m(3{,}0)^2 = E_{c,i}$. Quando a energia cinética total também se conserva, a colisão é **perfeitamente elástica** (troca de velocidades entre massas iguais!)."
+    },
+    {
+      "id": "fis-n1-t07-l04-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Dois carrinhos de laboratório trafegam em sentidos opostos sobre um trilho de ar sem atrito: o carrinho $1$ ($m_1 = 2{,}0\\text{ kg}$) move-se para a direita a $+5{,}0\\text{ m/s}$, e o carrinho $2$ ($m_2 = 3{,}0\\text{ kg}$) move-se para a esquerda a $-2{,}0\\text{ m/s}$. Eles colidem frontalmente e ficam grudados por velcro.",
+      "command": "Qual é a velocidade e o sentido do conjunto imediatamente após a colisão?",
+      "options": {
+        "A": "$3{,}2\\text{ m/s}$ para a direita.",
+        "B": "$0{,}80\\text{ m/s}$ para a esquerda.",
+        "C": "$1{,}0\\text{ m/s}$ para a esquerda.",
+        "D": "$2{,}0\\text{ m/s}$ para a direita.",
+        "E": "$0{,}80\\text{ m/s}$ para a direita."
+      },
+      "answer": "E",
+      "resolution": "Adotando a direita como positiva: $Q_{\\text{antes}} = m_1 v_1 + m_2 v_2 = 2{,}0(+5{,}0) + 3{,}0(-2{,}0) = 10 - 6 = +4{,}0\\text{ kg}\\cdot\\text{m/s}$. Após grudarem, $Q_{\\text{depois}} = (2{,}0 + 3{,}0) v_f = 5{,}0 v_f$. Igualando: $5{,}0 v_f = +4{,}0 \\implies v_f = +0{,}80\\text{ m/s}$ (para a direita)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t07-l04-ak01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da Quantidade de Movimento ($\\vec{Q}$), do Impulso ($\\vec{I}$) e do Teorema do Impulso?",
+      "back": "$\\vec{Q} = m\\vec{v}$ (kg·m/s) e $\\vec{I} = \\vec{F}_m \\Delta t = \\Delta\\vec{Q} = \\vec{Q}_f - \\vec{Q}_i$ (N·s).\nNo gráfico $F \\times t$, o impulso é a **ÁREA** sob a curva!"
+    },
+    {
+      "id": "fis-n1-t07-l04-ak02",
+      "kind": "pegadinha",
+      "front": "Pegadinha campeã do ENEM: o airbag reduz o impulso da batida ou reduz a força média?",
+      "back": "O **Impulso ($I = \\Delta Q$) é IGUAL** com ou sem airbag!\nO airbag **AUMENTA o tempo de impacto $\\Delta t$** para **REDUZIR a força média $F_m = I/\\Delta t$**."
+    },
+    {
+      "id": "fis-n1-t07-l04-ak03",
+      "kind": "pegadinha",
+      "front": "Uma bola de massa $m$ chega à parede a $+v$ e rebate a $-v$. Qual é o módulo da variação $\\Delta Q$?",
+      "back": "$|\\Delta Q| = |m(-v) - m(+v)| = 2mv$ (e NÃO zero!).\nSempre respeite o sinal vetorial de ida ($+$) e volta ($-$)!"
+    },
+    {
+      "id": "fis-n1-t07-l04-ak04",
+      "kind": "definicao",
+      "front": "Em uma colisão isolada, qual a diferença entre colisão perfeitamente elástica e perfeitamente inelástica?",
+      "back": "$\\vec{Q}$ conserva-se em **TODAS**!\n**Elástica:** $E_c$ também se conserva. **Inelástica:** corpos seguem **unidos** e há dissipação máxima de $E_c$."
+    },
+    {
+      "id": "fis-n1-t07-l04-ak05",
+      "kind": "formula",
+      "front": "Qual é a velocidade final $v_f$ após uma colisão perfeitamente inelástica entre dois corpos $A$ e $B$?",
+      "back": "$v_f = \\dfrac{m_A v_A + m_B v_B}{m_A + m_B}$ (lembrando de usar sinal negativo se um corpo vier em sentido oposto!)."
+    },
+    {
+      "id": "fis-n1-t07-l04-ak06",
+      "kind": "definicao",
+      "front": "Por que um canhão (ou patinador no gelo) recua para trás ao disparar um projétil para frente?",
+      "back": "Pela conservação de $\\vec{Q}$ ($\\vec{Q}_i = \\vec{0}$): o projétil ganha $+mv$ para frente e o canhão ganha $-MV$ de mesmo módulo para trás ($MV = mv$)."
+    }
+  ]
+}

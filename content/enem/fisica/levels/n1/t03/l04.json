@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t03-l04",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Análise gráfica completa do MUV (s × t, v × t e a × t)",
+  "subtitle": "Inclinação (= a) e área (= Δs) no gráfico v × t, leitura da parábola s × t (concavidade e vértice v = 0) e área de a × t (= Δv)",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Extrair **aceleração ($a = \\text{inclinação}$)**, **deslocamento ($\\Delta s = \\text{área com sinal}$)** e **inversão de sentido (cruzamento do eixo $t$)** diretamente de qualquer gráfico **$v \\times t$** do MUV (triângulos e trapézios).",
+    "Interpretar a **parábola do gráfico $s \\times t$**: concavidade para cima ($a > 0$) vs. para baixo ($a < 0$), e **vértice = inversão de sentido ($v = 0$)**.",
+    "Relacionar entre si os três gráficos da Cinemática ($s \\times t$, $v \\times t$ e $a \\times t$), usando a **área de $a \\times t = \\Delta v$** em problemas integrados de frenagem e desempenho de veículos do ENEM."
+  ],
+  "prerequisites": ["fis-n1-t03-l03"],
+  "theory": {
+    "hook": "Uma questão do ENEM mostra o gráfico $v \\times t$ de um carro que anda a $20\\text{ m/s}$ durante $0{,}8\\text{ s}$ (reação) e freia até $0$ em $4{,}0\\text{ s}$. Em vez de montar três equações horárias, você olha a figura: é um **trapézio**! A área $\\frac{(B + b)\\cdot h}{2} = \\frac{(4{,}8 + 0{,}8)\\cdot 20}{2} = 56\\text{ m}$ entrega a distância total de parada em **uma única linha**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Tríade Gráfica do MUV (s × t, v × t e a × t)",
+        "latex": "\\text{Área}(v \\times t) = \\Delta s, \\qquad \\text{Inclinação}(v \\times t) = a, \\qquad \\text{Área}(a \\times t) = \\Delta v = v_f - v_i",
+        "variables": [
+          { "symbol": "\\text{Gráfico } s \\times t", "meaning": "Parábola no MUV: concavidade p/ cima (U) ⇒ a > 0; concavidade p/ baixo (∩) ⇒ a < 0; vértice ⇒ v = 0!", "unitSI": "m vs. s" },
+          { "symbol": "\\text{Gráfico } v \\times t", "meaning": "Reta inclinada no MUV: cruza eixo t ⇒ v = 0 (inversão); área de triângulo/trapézio ⇒ Δs!", "unitSI": "m/s vs. s" },
+          { "symbol": "\\text{Gráfico } a \\times t", "meaning": "Reta horizontal no MUV (a = constante ≠ 0): sua área fornece a variação de velocidade Δv!", "unitSI": "m/s² vs. s" }
+        ],
+        "proportionality": "A regra da **área sob $v \\times t$** é ainda mais poderosa do que as equações do MUV: ela funciona **mesmo quando o movimento mistura MU + MUV + acelerações diferentes** — basta somar as áreas de retângulos, triângulos e trapézios!",
+        "conditions": "No gráfico **$a \\times t$**, a área dá **$\\Delta v$** (a variação de velocidade), **NÃO** a velocidade final $v_f$ — para achar $v_f$, some sempre $v_0$: **$v_f = v_0 + \\text{Área}(a \\times t)$**!"
+      },
+      {
+        "type": "concept",
+        "title": "Traduzindo Instantaneamente entre s × t, v × t e a × t",
+        "intuition": "Memorize a escada de leitura: descer de $s \\to v \\to a$ é ler a **inclinação**; subir de $a \\to v \\to s$ é calcular a **área**! Na parábola $s \\times t$, pense no sorriso: **carinha feliz ($\\cup$) = $a > 0$**; **carinha triste ($\\cap$) = $a < 0$**. E no ponto do **vértice**, a tangente fica horizontal, sinalizando exatamente **$v = 0$** (inversão de sentido)!",
+        "formalDefinition": "No gráfico **$v \\times t$**, o instante em que a reta **cruza o eixo horizontal $t$** ($v = 0$) marca a inversão de sentido: antes do cruzamento o móvel se move em um sentido (área de um sinal), e depois do cruzamento move-se no sentido contrário (área de sinal oposto).",
+        "figure": {
+          "src": "figures/n1-t03-graficos-muv.svg",
+          "alt": "Dois gráficos lado a lado do MUV: à esquerda v × t de frenagem dividido em retângulo (reação em MU) e triângulo (frenagem em MUV); à direita a parábola s × t com concavidade para baixo (a < 0) destacando o vértice onde v = 0."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra um gráfico v × t por trechos (acelera, mantém velocidade, freia) ou um gráfico a × t e pede distância ou velocidade final.",
+        "rule": "Não monte equações separadas! Em **$v \\times t$**, quebre a figura em **retângulos, triângulos ou trapézios** e some as áreas para obter $\\Delta s$! Em **$a \\times t$**, calcule a área e some com $v_0$ para obter $v_f$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t03-l04-ex01",
+      "title": "Calculando distância total em um ciclo urbano via área de trapézio em v × t",
+      "statement": "Um ônibus sai de um ponto (v = 0 em t = 0), acelera uniformemente até atingir 16 m/s em t = 8 s, mantém 16 m/s constantes até t = 28 s e freia uniformemente até parar em t = 36 s. Calcule a distância total percorrida entre os dois pontos usando a área do gráfico v × t.",
+      "extractedData": [
+        "Base maior do trapézio (tempo total): $B = 36\\text{ s}$",
+        "Base menor do trapézio (trecho em MU): $b = 28 - 8 = 20\\text{ s}$",
+        "Altura do trapézio (velocidade máxima): $h = 16\\text{ m/s}$"
+      ],
+      "strategy": "Calcular diretamente a área do trapézio no gráfico $v \\times t$: $\\Delta s = \\frac{(B + b) \\cdot h}{2}$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos a fórmula da área do trapézio diretamente sobre o gráfico $v \\times t$:",
+          "expression": "$\\Delta s = \\frac{(B + b)\\cdot h}{2} = \\frac{(36 + 20)\\cdot 16}{2}$"
+        },
+        {
+          "reasoning": "Simplificamos $16 / 2 = 8$ e efetuamos a multiplicação:",
+          "expression": "$\\Delta s = 56 \\cdot 8 = 448\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Quebrando em $3$ peças: triângulo $1$ ($8\\cdot 16/2 = 64\\text{ m}$) + retângulo ($20\\cdot 16 = 320\\text{ m}$) + triângulo $2$ ($8\\cdot 16/2 = 64\\text{ m}$) $= 448\\text{ m}$ ✓!",
+      "conclusion": "A distância total percorrida entre os dois pontos é 448 m."
+    },
+    {
+      "id": "fis-n1-t03-l04-ex02",
+      "title": "Encontrando velocidade final a partir de um gráfico a × t",
+      "statement": "Um foguete experimental inicia o acionamento de um propulsor com velocidade inicial v₀ = 15 m/s em t = 0. Seu gráfico a × t mostra uma aceleração constante de +4,0 m/s² de t = 0 até t = 5,0 s, e depois +2,0 m/s² de t = 5,0 s até t = 10,0 s. Qual é a velocidade do foguete em t = 10,0 s?",
+      "extractedData": [
+        "$v_0 = 15\\text{ m/s}$",
+        "Área 1 ($0$ a $5\\text{ s}$): $5 \\cdot 4{,}0 = +20\\text{ m/s}$",
+        "Área 2 ($5$ a $10\\text{ s}$): $5 \\cdot 2{,}0 = +10\\text{ m/s}$"
+      ],
+      "strategy": "Somar as áreas dos dois retângulos no gráfico $a \\times t$ para achar $\\Delta v$ e somar com $v_0$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a variação total de velocidade $\\Delta v$ pela área sob a curva $a \\times t$:",
+          "expression": "$\\Delta v = (5 \\cdot 4{,}0) + (5 \\cdot 2{,}0) = 20 + 10 = +30\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Somamos $\\Delta v$ à velocidade inicial $v_0 = 15\\text{ m/s}$:",
+          "expression": "$v_f = v_0 + \\Delta v = 15 + 30 = 45\\text{ m/s}$"
+        }
+      ],
+      "sanityCheck": "De $0$ a $5\\text{ s}$ vai de $15$ a $35\\text{ m/s}$; de $5$ a $10\\text{ s}$ ganha mais $10\\text{ m/s}$, chegando a $45\\text{ m/s}$ ✓!",
+      "conclusion": "A velocidade do foguete em t = 10,0 s é 45 m/s."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t03-l04-tr01",
+      "title": "Achar que a área do gráfico a × t dá diretamente a velocidade final v_f",
+      "mistake": "Calcular $\\text{Área}(a \\times t) = 30\\text{ m/s}$ e marcar $v_f = 30\\text{ m/s}$, esquecendo que o móvel já tinha $v_0 = 15\\text{ m/s}$!",
+      "fix": "A área de $a \\times t$ fornece sempre a **variação $\\Delta v = v_f - v_0$**! Só iguala $v_f$ quando o corpo parte do repouso ($v_0 = 0$)."
+    },
+    {
+      "id": "fis-n1-t03-l04-tr02",
+      "title": "Confundir a inclinação decrescente em v × t (freando) com retorno imediato no espaço",
+      "mistake": "Ver uma reta descendo de $+20\\text{ m/s}$ até $+5\\text{ m/s}$ no gráfico $v \\times t$ e afirmar que o carro está voltando de marcha à ré.",
+      "fix": "Enquanto a curva em $v \\times t$ estiver **acima do eixo $t$ ($v > 0$)**, o carro continua **avançando** (apenas mais devagar)! Ele só volta quando cruza para baixo do eixo ($v < 0$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t03-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Em um gráfico $s \\times t$ de um móvel em MUV, a curva é uma parábola com **concavidade voltada para cima** ($\\cup$). Isso permite afirmar com certeza que:",
+      "options": {
+        "A": "A velocidade é sempre positiva.",
+        "B": "A aceleração escalar é positiva ($a > 0$).",
+        "C": "A aceleração escalar é negativa ($a < 0$).",
+        "D": "O movimento é uniforme ($a = 0$).",
+        "E": "O móvel nunca inverte o sentido."
+      },
+      "answer": "B",
+      "resolution": "Na função quadrática $s(t) = s_0 + v_0 t + \\frac{a}{2}t^2$, o sinal do coeficiente de $t^2$ determina a concavidade da parábola: concavidade para cima significa $\\frac{a}{2} > 0 \\implies a > 0$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "No gráfico $v \\times t$ de um carro em frenagem uniforme, a reta liga o ponto $(0\\text{ s}, 24\\text{ m/s})$ ao ponto $(6\\text{ s}, 0\\text{ m/s})$. A aceleração e a distância percorrida nesse intervalo são, respectivamente:",
+      "options": {
+        "A": "$-4\\text{ m/s}^2$ e $144\\text{ m}$.",
+        "B": "$+4\\text{ m/s}^2$ e $72\\text{ m}$.",
+        "C": "$-4\\text{ m/s}^2$ e $72\\text{ m}$.",
+        "D": "$-6\\text{ m/s}^2$ e $72\\text{ m}$.",
+        "E": "$-4\\text{ m/s}^2$ e $36\\text{ m}$."
+      },
+      "answer": "C",
+      "resolution": "Inclinação: $a = \\frac{0 - 24}{6 - 0} = -4\\text{ m/s}^2$. Área do triângulo: $\\Delta s = \\frac{6 \\cdot 24}{2} = 72\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t03-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "command": "O gráfico $v \\times t$ de um elevador que sobe do térreo ao último andar forma um trapézio de altura $4\\text{ m/s}$, base menor $10\\text{ s}$ e base maior $16\\text{ s}$. A altura total percorrida pelo elevador é:",
+      "options": {
+        "A": "$64\\text{ m}$.",
+        "B": "$40\\text{ m}$.",
+        "C": "$104\\text{ m}$.",
+        "D": "$52\\text{ m}$.",
+        "E": "$26\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "Pela área do trapézio no gráfico $v \\times t$: $\\Delta s = \\frac{(B + b)\\cdot h}{2} = \\frac{(16 + 10)\\cdot 4}{2} = 26 \\cdot 2 = 52\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t03-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "command": "No gráfico $v \\times t$ de uma partícula em MUV, a reta passa por $(0\\text{ s}, +12\\text{ m/s})$, cruza o eixo $t$ em $t = 4\\text{ s}$ e chega a $(6\\text{ s}, -6\\text{ m/s})$. O deslocamento escalar $\\Delta s$ e a distância percorrida $d$ de $0$ a $6\\text{ s}$ são, respectivamente:",
+      "options": {
+        "A": "$30\\text{ m}$ e $30\\text{ m}$.",
+        "B": "$24\\text{ m}$ e $30\\text{ m}$.",
+        "C": "$18\\text{ m}$ e $24\\text{ m}$.",
+        "D": "$30\\text{ m}$ e $18\\text{ m}$.",
+        "E": "$18\\text{ m}$ e $30\\text{ m}$."
+      },
+      "answer": "E",
+      "resolution": "Triângulo acima do eixo ($0$ a $4\\text{ s}$): $A_+ = \\frac{4 \\cdot 12}{2} = +24\\text{ m}$. Triângulo abaixo do eixo ($4$ a $6\\text{ s}$): $A_- = \\frac{2 \\cdot (-6)}{2} = -6\\text{ m}$. Logo $\\Delta s = 24 - 6 = 18\\text{ m}$ e $d = 24 + 6 = 30\\text{ m}$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t03-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "O gráfico $v \\times t$ de um teste de frenagem mostra que um veículo trafega a $25\\text{ m/s}$ constantes durante o tempo de reação de $0{,}8\\text{ s}$ e, a partir daí, sua velocidade cai linearmente até $0\\text{ m/s}$ no instante $t = 5{,}8\\text{ s}$.",
+      "command": "A distância total percorrida pelo veículo desde $t = 0$ até a parada completa é:",
+      "options": {
+        "A": "$82{,}5\\text{ m}$.",
+        "B": "$62{,}5\\text{ m}$.",
+        "C": "$72{,}5\\text{ m}$.",
+        "D": "$145{,}0\\text{ m}$.",
+        "E": "$92{,}5\\text{ m}$."
+      },
+      "answer": "A",
+      "resolution": "Pela área do trapézio no gráfico $v \\times t$ (base menor $b = 0{,}8\\text{ s}$, base maior $B = 5{,}8\\text{ s}$, altura $h = 25\\text{ m/s}$): $\\Delta s = \\frac{(5{,}8 + 0{,}8)\\cdot 25}{2} = \\frac{6{,}6 \\cdot 25}{2} = 3{,}3 \\cdot 25 = 82{,}5\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t03-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H18",
+      "context": "O gráfico $s \\times t$ de uma bola lançada verticalmente para cima (orientação positiva para cima) tem a forma de uma parábola com vértice no ponto $(3\\text{ s}, 45\\text{ m})$ e passa pela origem $(0\\text{ s}, 0\\text{ m})$.",
+      "command": "A leitura física correta do vértice dessa parábola e do trecho imediatamente posterior ($3\\text{ s} < t < 6\\text{ s}$) é:",
+      "options": {
+        "A": "No vértice, tanto a velocidade quanto a aceleração são nulas; após $3\\text{ s}$ o movimento é progressivo.",
+        "B": "No vértice ($t = 3\\text{ s}$), a velocidade se anula ($v = 0$) na altura máxima de $45\\text{ m}$ com $a < 0$; após $3\\text{ s}$ a bola desce em movimento retrógrado e acelerado.",
+        "C": "No vértice, a velocidade atinge seu valor máximo e depois diminui até o solo.",
+        "D": "A concavidade voltada para baixo indica aceleração positiva durante toda a subida.",
+        "E": "Após $3\\text{ s}$ a bola desce em movimento retrógrado e retardado porque $a < 0$."
+      },
+      "answer": "B",
+      "resolution": "No vértice da parábola $s \\times t$ ($t = 3\\text{ s}$), a tangente é horizontal ($v = 0$) na altura máxima ($45\\text{ m}$) e a concavidade para baixo confirma $a = -g < 0$; após $3\\text{ s}$, tanto $v < 0$ quanto $a < 0$, caracterizando movimento retrógrado e acelerado (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um acelerômetro instalado em um vagão registra o gráfico $a \\times t$ durante $10\\text{ s}$: de $0$ a $4\\text{ s}$ a aceleração é constante e igual a $+3\\text{ m/s}^2$; de $4$ a $7\\text{ s}$ vale $0$; e de $7$ a $10\\text{ s}$ vale $-2\\text{ m/s}^2$. Sabe-se que em $t = 0$ o vagão já se movia a $v_0 = 5\\text{ m/s}$.",
+      "command": "Qual é a velocidade do vagão exatamente no instante $t = 10\\text{ s}$?",
+      "options": {
+        "A": "$6\\text{ m/s}$.",
+        "B": "$17\\text{ m/s}$.",
+        "C": "$11\\text{ m/s}$.",
+        "D": "$23\\text{ m/s}$.",
+        "E": "$18\\text{ m/s}$."
+      },
+      "answer": "C",
+      "resolution": "Calculamos $\\Delta v$ pela área com sinal de $a \\times t$: $A_1 = 4(3) = +12\\text{ m/s}$, $A_2 = 0$, $A_3 = 3(-2) = -6\\text{ m/s} \\implies \\Delta v = 12 - 6 = +6\\text{ m/s}$. Somando à velocidade inicial $v_0 = 5\\text{ m/s}$: $v(10) = 5 + 6 = 11\\text{ m/s}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t03-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C5-H18",
+      "context": "Em um teste de aceleração, dois carros $A$ e $B$ partem do repouso da mesma linha em $t = 0$. No gráfico $v \\times t$, o carro $A$ sobe em reta até $20\\text{ m/s}$ em $t = 4\\text{ s}$ e depois mantém $20\\text{ m/s}$ constantes até $t = 10\\text{ s}$; já o carro $B$ sobe em reta constante de $0$ até $30\\text{ m/s}$ em $t = 10\\text{ s}$.",
+      "command": "Em $t = 10\\text{ s}$, qual carro está à frente na pista e por quantos metros de vantagem?",
+      "options": {
+        "A": "Carro $B$ está à frente por $10\\text{ m}$.",
+        "B": "Carro $A$ está à frente por $20\\text{ m}$.",
+        "C": "Os dois carros estão empatados na mesma posição.",
+        "D": "Carro $A$ está à frente por $10\\text{ m}$.",
+        "E": "Carro $B$ está à frente por $50\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "Comparamos as áreas em $v \\times t$ de $0$ a $10\\text{ s}$: para $A$ (trapézio com $B = 10$, $b = 6$, $h = 20$), $\\Delta s_A = \\frac{(10 + 6)\\cdot 20}{2} = 160\\text{ m}$; para $B$ (triângulo com base $10$ e altura $30$), $\\Delta s_B = \\frac{10 \\cdot 30}{2} = 150\\text{ m}$. Logo $A$ está à frente por $160 - 150 = 10\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t03-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C5-H18",
+      "context": "Um veículo parte do repouso em $t = 0$ e acelera uniformemente até uma velocidade máxima $v_{\\text{máx}}$, mantendo-a constante por $10\\text{ s}$ e depois freando uniformemente até parar no instante $t = 20\\text{ s}$. Sabe-se que a distância total percorrida foi exatamente $300\\text{ m}$.",
+      "command": "Qual foi a velocidade máxima $v_{\\text{máx}}$ atingida por esse veículo?",
+      "options": {
+        "A": "$15\\text{ m/s}$.",
+        "B": "$30\\text{ m/s}$.",
+        "C": "$25\\text{ m/s}$.",
+        "D": "$10\\text{ m/s}$.",
+        "E": "$20\\text{ m/s}$."
+      },
+      "answer": "E",
+      "resolution": "O gráfico $v \\times t$ forma um trapézio de base maior $B = 20\\text{ s}$, base menor $b = 10\\text{ s}$ e altura $v_{\\text{máx}}$, cuja área vale $300\\text{ m}$: $\\frac{(20 + 10)\\cdot v_{\\text{máx}}}{2} = 300 \\implies 15\\,v_{\\text{máx}} = 300 \\implies v_{\\text{máx}} = 20\\text{ m/s}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t03-l04-ak01",
+      "kind": "formula",
+      "front": "O que representam a **inclinação** e a **área** no gráfico $v \\times t$ de um movimento qualquer?",
+      "back": "**Inclinação** de $v \\times t$ = **aceleração $a$** ($\\Delta v / \\Delta t$). **Área** de $v \\times t$ = **deslocamento $\\Delta s$** (com sinal)."
+    },
+    {
+      "id": "fis-n1-t03-l04-ak02",
+      "kind": "formula",
+      "front": "O que representa a **área sob a curva** no gráfico de aceleração versus tempo ($a \\times t$)?",
+      "back": "A **variação da velocidade $\\Delta v = v_f - v_0$** — nunca esqueça de somar $v_0$ para obter a velocidade final $v_f$!"
+    },
+    {
+      "id": "fis-n1-t03-l04-ak03",
+      "kind": "relacao",
+      "front": "Na parábola do gráfico $s \\times t$ no MUV, o que indicam a **concavidade** e o **vértice**?",
+      "back": "Concavidade p/ cima ($\\cup$): **$a > 0$**; p/ baixo ($\\cap$): **$a < 0$**. **Vértice:** instante de **inversão de sentido ($v = 0$)**."
+    },
+    {
+      "id": "fis-n1-t03-l04-ak04",
+      "kind": "relacao",
+      "front": "No gráfico $v \\times t$, qual ponto indica o instante de **inversão de sentido** do movimento?",
+      "back": "O ponto em que a curva **cruza o eixo horizontal $t$** ($v = 0$, trocando de sinal entre positivo e negativo)."
+    },
+    {
+      "id": "fis-n1-t03-l04-ak05",
+      "kind": "relacao",
+      "front": "Qual figura geométrica resolve em uma linha a distância total de um carro que reage (MU) e depois freia (MUV) no gráfico $v \\times t$?",
+      "back": "Um **trapézio** (retângulo da reação + triângulo da frenagem): $\\Delta s = \\frac{(t_{\\text{total}} + t_{\\text{reação}})\\cdot v_0}{2}$."
+    },
+    {
+      "id": "fis-n1-t03-l04-ak06",
+      "kind": "pegadinha",
+      "front": "Se a reta em $v \\times t$ está descendo de $+20\\text{ m/s}$ para $+5\\text{ m/s}$, o móvel está voltando para trás?",
+      "back": "**Não!** Enquanto $v > 0$ (acima do eixo $t$), ele continua **avançando** (apenas freando); só volta atrás quando $v < 0$."
+    }
+  ]
+}

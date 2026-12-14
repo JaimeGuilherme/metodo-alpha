@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-tfim-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "tfim",
+  "kind": "orientation",
+  "profile": "exatas_natureza",
+  "title": "Checklist Completo de Mecânica (Física N1) e Estratégia para o Exame de Progressão",
+  "subtitle": "Auditoria integrada dos 8 pilares de Mecânica (T01–T08), diagnóstico de lacunas, protocolo das 2 passadas em 72 min e transição para Física N2",
+  "estimatedMinutes": 8,
+  "pomodoros": 1,
+  "learningGoals": [
+    "Auditar o domínio integrado dos **8 pilares da Mecânica do ENEM** cobertos em Física Nível 1 (`34` lições, `294` questões nas lições, `15` figuras SVG e `192` cartões Anki em `ENEM::Fisica`).",
+    "Executar o protocolo das **2 passadas em 72 minutos** no **Exame de Progressão `fis-n1-exame`** (`24` questões sorteadas de um banco interdisciplinar de `30` questões: meta global `≥ 70%` e `≥ 80%` no estrato fácil).",
+    "Diagnosticar eventuais lacunas entre Cinemática, Leis de Newton, MCU, Energia/Impulso e Estática antes de destravar **Física Nível 2** (Hidrostática, Termologia, Termodinâmica, Óptica, Ondulatória e Eletrodinâmica)."
+  ],
+  "prerequisites": ["fis-n1-t08-l04"],
+  "theory": {
+    "hook": "Você concluiu **100% da Mecânica do Plano Base de Física**: das conversões SI e decomposição vetorial até cinemática gráfica, freios ABS, transmissão por engrenagens, força centrípeta, conservação de energia, airbags, alavancas biomecânicas e sistemas de roldanas! Agora resta um único marco para cravar o Nível 1: o **Exame de Progressão `fis-n1-exame`**!",
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "Mapa de Diagnóstico dos 8 Pilares de Mecânica (T01 a T08)",
+        "intuition": "Na prova de Ciências da Natureza do ENEM, os itens mais valiosos raramente cobram um tópico isolado: uma única questão pode combinar **tempo de reação (MU) + frenagem (Torricelli/ABS)**, ou **conservação de energia na rampa + força centrípeta no looping**, ou **potência útil de bomba + rendimento**!",
+        "formalDefinition": "**Checklist rápido antes do Exame:** (T01) $\\text{km/h} \\div 3{,}6 = \\text{m/s}$, $1\\text{ kWh} = 3{,}6\\text{ MJ}$, OG com corte $3{,}16$ e decomposição $\\cos / \\operatorname{sen}$; (T02–T03) inclinação de $s \\times t$ = $v$, área de $v \\times t$ = $\\Delta s$, Torricelli ($d_{\\text{freio}} \\propto v_0^2$) e queda livre independente da massa; (T04–T05) ação e reação em corpos distintos, $f_e \\le \\mu_e N$ (ABS!), $a = g(\\operatorname{sen}\\theta - \\mu\\cos\\theta)$ e elevadores $N = m(g \\pm a)$; (T06) correia $f_A R_A = f_B R_B$, coaxial $f_A = f_B$, $F_{cp} = mv^2/R$ e $v_{\\text{mín}} = \\sqrt{gR}$; (T07) $\\tau_R = \\Delta E_c$, conservação/dissipação de $E_m$, $P_t = P_u / \\eta$ e airbag ($\\uparrow \\Delta t \\implies \\downarrow F_m$ com mesmo impulso $\\Delta Q$); (T08) $\\sum F = 0$, $\\sum M_O = 0$, alavancas pelo elemento central e talha exponencial $F = P / 2^n$."
+      },
+      {
+        "type": "mechanism",
+        "title": "Protocolo das 2 Passadas para o Exame de Progressão (24q em 72 min)",
+        "steps": [
+          "1. Primeira Passada — Blindagem da TRI Fácil (primeiros 32 min): percorra todas as 24 questões resolvendo imediatamente os itens conceituais e de aplicação direta (unidades, inércia, ABS, airbag, sentido de engrenagens, alavancas e leitura direta de gráfico). Lembre-se: o exame exige no mínimo 80% de acerto nas questões fáceis!",
+          "2. Segunda Passada — Montagem Algébrica Limpa (próximos 32 min): retorne às questões médias e difíceis multiestágio (encontros, blocos, pontes biapoiadas, colisões e conservação + looping). Escreva dados em unidades SI antes de substituir números.",
+          "3. Auditoria de Sanidade (últimos 8 min): confira em cada resposta se a unidade faz sentido, se você não usou diâmetro no lugar de raio, se não somou polia fixa em 2^n e se respondeu exatamente à grandeza pedida no comando."
+        ],
+        "summary": "Com média de $3\\text{ minutos por questão}$, a gestão em $2$ passadas garante tranquilidade para superar os $70\\%$ globais e os $80\\%$ no estrato fácil sem atropelos."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Como escolher a ferramenta física mais rápida diante de uma questão interdisciplinar de Mecânica no Exame.",
+        "rule": "**Olhe o que foi dado e o que foi pedido:** envolve **posição/velocidade e TEMPO** com aceleração constante? $\\to$ **Cinemática ($v = v_0 + at$, gráfico $v \\times t$)**. Envolve **altura, mola e velocidade SEM tempo** (mesmo em pista curva)? $\\to$ **Energia ($E_m$ ou TEC $\\tau_R = \\Delta E_c$)**. Envolve **impacto curto, força média e $\\Delta t$** ou **dois corpos colidindo**? $\\to$ **Impulso e Quantidade de Movimento ($F_m \\Delta t = \\Delta Q$, $Q_{\\text{antes}} = Q_{\\text{depois}}$)**. Corpo **parado sem girar**? $\\to$ **Estática ($\\sum F = 0$ e $\\sum M_O = 0$)**!"
+      }
+    ]
+  },
+  "workedExamples": [],
+  "enemTraps": [
+    {
+      "id": "fis-n1-tfim-l01-tr01",
+      "title": "Tentar usar Torricelli ou MUV em rampas curvas e montanhas-russas",
+      "mistake": "Aplicar $v^2 = v_0^2 + 2a\\Delta s$ ao longo de um trilho curvo onde a inclinação (e portanto a aceleração tangencial) muda a cada ponto.",
+      "fix": "Em trajetórias curvas com desnível $h$, a aceleração escalar **não é constante**! Use sempre **Conservação/Dissipação da Energia Mecânica** ($mgh = \\frac{1}{2}mv^2 + E_{\\text{diss}}$)."
+    },
+    {
+      "id": "fis-n1-tfim-l01-tr02",
+      "title": "Misturar unidades fora do SI na última etapa da conta (km/h, cm, g, min, kWh)",
+      "mistake": "Montar a lei física perfeita, mas substituir $72\\text{ km/h}$ junto com $g = 10\\text{ m/s}^2$, ou $2\\text{ min}$ direto em $P = E / \\Delta t$ em Watts.",
+      "fix": "Antes de qualquer conta, converta **tudo para o SI** ($\\text{kg, m, s, N, J, W, Hz}$), exceto no cálculo direto de conta de luz ($\\text{kW} \\times \\text{h} = \\text{kWh}$)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-tfim-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em uma questão interdisciplinar do ENEM, um carrinho desce sem atrito uma rampa curva de formato irregular a partir do repouso a uma altura $H$ e entra em um looping circular vertical de raio $R$. Quais duas ferramentas físicas resolvem esse problema da forma mais direta?",
+      "options": {
+        "A": "Conservação da Energia Mecânica na descida ($mgH \\to E_c + E_{pg}$) combinada com Resultante Centrípeta ($P + N = mv^2/R$) no looping.",
+        "B": "Função horária do MU na descida combinada com Teorema de Varignon no looping.",
+        "C": "Equação de Torricelli com aceleração constante na curva irregular e Lei de Hooke no topo.",
+        "D": "Conservação da Quantidade de Movimento na descida e Talha Exponencial no looping.",
+        "E": "3ª Lei de Kepler na rampa e velocidade média harmônica no looping."
+      },
+      "answer": "A",
+      "resolution": "Como a rampa é curva e sem atrito, a Conservação da Energia Mecânica entrega imediatamente a velocidade em qualquer altura; dentro do looping, a dinâmica curvilínea ($P + N = mv^2/R$ no topo) determina o contato com o trilho."
+    },
+    {
+      "id": "fis-n1-tfim-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "command": "No Exame de Progressão `fis-n1-exame` ($24$ questões sorteadas, $72\\text{ minutos}$), os dois critérios simultâneos exigidos para aprovação e desbloqueio de Física Nível 2 são:",
+      "options": {
+        "A": "50% de acerto global, independentemente da dificuldade das questões.",
+        "B": "70% de acerto global e pelo menos 80% de acerto nas questões do estrato fácil (coerência TRI).",
+        "C": "100% de acerto nas questões difíceis, mesmo errando metade das questões fáceis.",
+        "D": "60% de acerto apenas em Cinemática, sem avaliar Estática ou Energia.",
+        "E": "resolver todas as questões na ordem numérica estrita de 1 a 24 sem pular nenhuma."
+      },
+      "answer": "B",
+      "resolution": "Seguindo a modelagem TRI do Método Alpha, a aprovação no Exame de Progressão exige simultaneamente $\\ge 70\\%$ de aproveitamento global e $\\ge 80\\%$ no estrato fácil, premiando consistência de base."
+    },
+    {
+      "id": "fis-n1-tfim-l01-f03",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Após concluir as $34$ lições de Física N1 e acumular os $192$ cartões no baralho `ENEM::Fisica`, qual deve ser o procedimento com esse baralho ao iniciar Física Nível 2 (Hidrostática, Termologia, Óptica, Ondulatória e Eletrodinâmica)?",
+      "options": {
+        "A": "Apagar os 192 cartões de Mecânica para abrir espaço aos cartões de Eletricidade.",
+        "B": "Suspender todas as revisões de Mecânica até a véspera do ENEM.",
+        "C": "Manter as revisões diárias ativas no mesmo baralho `ENEM::Fisica`, pois Mecânica é pré-requisito direto para Hidrostática, Termodinâmica, Ondas e Eletromagnetismo.",
+        "D": "Refazer os 192 cartões todos os dias do zero ignorando o agendamento espaçado.",
+        "E": "Estudar apenas fórmulas isoladas sem revisar os cartões de pegadinhas conceituais."
+      },
+      "answer": "C",
+      "resolution": "Manter os 192 cartões ativos em `ENEM::Fisica` consome poucos minutos diários e preserva os conceitos de pressão ($F/A$), trabalho, potência ($P = E/\\Delta t$), energia e equilíbrio que sustentam toda a Física N2 e N3."
+    }
+  ],
+  "enemQuestions": [],
+  "ankiCards": []
+}

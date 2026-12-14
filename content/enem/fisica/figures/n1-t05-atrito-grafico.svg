@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" rx="14" fill="#0f172a"/>
+  <text x="320" y="28" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Forca de Atrito: Regime Estatico (Variavel) vs. Cinetico (Constante)</text>
+
+  <!-- Axes -->
+  <line x1="78" y1="224" x2="394" y2="224" stroke="#64748b" stroke-width="2"/>
+  <line x1="78" y1="224" x2="78" y2="56" stroke="#64748b" stroke-width="2"/>
+  <text x="396" y="240" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11.5">F aplicada (N)</text>
+  <text x="70" y="64" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11.5">f_at</text>
+
+  <!-- Dashed guides for peak & kinetic -->
+  <line x1="78" y1="86" x2="216" y2="86" stroke="#38bdf8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="216" y1="86" x2="216" y2="224" stroke="#38bdf8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="78" y1="126" x2="216" y2="126" stroke="#f59e0b" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- Static ramp (45 deg) + drop + kinetic plateau -->
+  <line x1="78" y1="224" x2="216" y2="86" stroke="#38bdf8" stroke-width="3.2"/>
+  <line x1="216" y1="86" x2="216" y2="126" stroke="#f87171" stroke-width="2" stroke-dasharray="3,3"/>
+  <line x1="216" y1="126" x2="378" y2="126" stroke="#f59e0b" stroke-width="3.2"/>
+  <circle cx="216" cy="86" r="5.5" fill="#4ade80" stroke="#0f172a" stroke-width="1.5"/>
+
+  <text x="72" y="90" text-anchor="end" fill="#7dd3fc" font-family="monospace" font-size="10.5" font-weight="700">μe·N</text>
+  <text x="72" y="130" text-anchor="end" fill="#fcd34d" font-family="monospace" font-size="10.5" font-weight="700">μc·N</text>
+  <text x="148" y="196" text-anchor="middle" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700">REPOUSO (f_e = F)</text>
+  <text x="304" y="114" text-anchor="middle" fill="#fcd34d" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700">DESLIZANDO (f_c = μc·N)</text>
+  <text x="224" y="78" fill="#86efac" font-family="system-ui,sans-serif" font-size="11" font-weight="700">Iminencia</text>
+
+  <!-- Right summary card -->
+  <rect x="414" y="56" width="204" height="184" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.4"/>
+  <text x="516" y="80" text-anchor="middle" fill="#4ade80" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Regras de Ouro (ENEM)</text>
+  <text x="426" y="106" fill="#7dd3fc" font-family="monospace" font-size="11.5" font-weight="700">1. f_e ≤ μe·N (se adapta!)</text>
+  <text x="426" y="126" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">   Se F &lt; μe·N, f_e = F!</text>
+  <text x="426" y="150" fill="#fcd34d" font-family="monospace" font-size="11.5" font-weight="700">2. f_c = μc·N (constante)</text>
+  <text x="426" y="170" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">   Sempre μc &lt; μe!</text>
+  <line x1="426" y1="184" x2="606" y2="184" stroke="#334155" stroke-width="1"/>
+  <text x="426" y="204" fill="#86efac" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700">Freio ABS:</text>
+  <text x="426" y="222" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">Evita travar a roda para manter</text>
+  <text x="426" y="236" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11">o atrito estatico (maior!).</text>
+
+  <text x="320" y="276" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11.5">Atrito independe da area de contato macroscopica (depende apenas de μ e da Normal N).</text>
+</svg>

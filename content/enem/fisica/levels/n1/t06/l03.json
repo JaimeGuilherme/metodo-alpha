@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t06-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Aceleração centrípeta e Força Centrípeta (F_cp = m·v²/R)",
+  "subtitle": "a_cp = v²/R = ω²R, F_cp como resultante (não força extra), curvas planas com atrito, curvas inclinadas sem atrito e o mito da força centrífuga",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Compreender que a **Força Centrípeta ($F_{cp} = mv^2/R = m\\omega^2 R$)** **NÃO é uma força nova**, mas sim o **papel exercido pela resultante radial** das forças reais (atrito, tração, normal, gravidade) apontando para o centro da curva.",
+    "Calcular a velocidade máxima segura em **curvas planas com atrito** ($v_{\\text{máx}} = \\sqrt{\\mu_e g R}$, independente da massa!) e em **curvas inclinadas sem atrito** ($v = \\sqrt{R g \\operatorname{tg}\\theta}$).",
+    "Desmontar a pegadinha clássica da **'força centrífuga'**: em referencial inercial, um corpo que escapa de uma curva **NÃO é puxado para fora** — ele simplesmente segue **pela tangente por inércia** (1ª Lei de Newton)."
+  ],
+  "prerequisites": ["fis-n1-t05-l01", "fis-n1-t06-l02"],
+  "theory": {
+    "hook": "Quando você faz uma curva fechada de carro e sente seu corpo 'ser jogado contra a porta', será que existe alguma força real empurrando você para fora? **NÃO!** Por inércia (1ª Lei de Newton), seu corpo quer continuar em **linha reta pela tangente** enquanto o carro vira para dentro — quem faz força real é a **porta do carro empurrando você para o centro** (força centrípeta)!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Aceleração Centrípeta e Resultante Centrípeta",
+        "latex": "a_{cp} = \\frac{v^2}{R} = \\omega^2 R, \\qquad F_{cp} = m \\cdot a_{cp} = \\frac{m v^2}{R} = m \\omega^2 R",
+        "variables": [
+          { "symbol": "a_{cp}", "meaning": "Aceleração centrípeta: perpendicular à velocidade v, aponta sempre para o centro da curva e muda a DIREÇÃO de v", "unitSI": "m/s²" },
+          { "symbol": "F_{cp}", "meaning": "Resultante centrípeta: soma vetorial das forças reais na direção radial (NÃO desenhe F_cp separada no DCL!)", "unitSI": "N" },
+          { "symbol": "R", "meaning": "Raio de curvatura da trajetória circular", "unitSI": "m" }
+        ],
+        "proportionality": "A força centrípeta exigida cresce com o **QUADRADO da velocidade ($F_{cp} \\propto v^2$)** e cai com o raio ($F_{cp} \\propto 1/R$): dobrar a velocidade na mesma curva exige **$4$ vezes mais atrito**!",
+        "conditions": "Na **curva plana horizontal**, quem faz o papel de $F_{cp}$ é o **atrito estático lateral** ($\\mu_e m g = mv^2/R \\implies v_{\\text{máx}} = \\sqrt{\\mu_e g R}$), que **independe da massa** do carro!"
+      },
+      {
+        "type": "concept",
+        "title": "Curva Inclinada (Sem Atrito), Pêndulo Cônico e Pseudo-Força Centrífuga",
+        "intuition": "Em pistas de alta velocidade (autódromos e velódromos), o piso é inclinado de um ângulo $\\theta$ para dentro: assim a **componente horizontal da Normal ($N_x = N\\operatorname{sen}\\theta$)** aponta para o centro da curva e fornece a $F_{cp}$ mesmo sem atrito ($v = \\sqrt{R g \\operatorname{tg}\\theta}$, exatamente como no pêndulo cônico com a tração $T\\operatorname{sen}\\theta$!).",
+        "formalDefinition": "**Centrifugação sem mitos:** na máquina de lavar roupas, o tambor furado aplica Normal centrípeta sobre as roupas (mantendo-as em círculo), mas onde há furos **falta Normal** para a água — então as gotas escapam **em linha reta pela tangente** por inércia, e não por uma 'força centrífuga' real!",
+        "figure": {
+          "src": "figures/n1-t06-forca-centripeta.svg",
+          "alt": "Dois painéis de dinâmica curvilínea: à esquerda, curva plana vista de cima com velocidade tangencial v, força centrípeta fornecida pelo atrito estático f_e apontando ao centro e fuga pela tangente sem atrito; à direita, curva inclinada sem atrito mostrando Peso P, Normal N decomposta em N_y = P e N_x = F_cp apontando horizontalmente para o centro."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve um carro em curva (plana ou inclinada), pedra girando em fio horizontal ou centrífuga, pedindo v_máx, tração ou direção de escape.",
+        "rule": "**Passo 1:** desenhe **apenas forças reais** (Peso, Normal, Tração, Atrito) — **NUNCA desenhe $F_{cp}$ nem 'força centrífuga'**. **Passo 2:** identifique qual força (ou componente) aponta para o **centro da curva** e iguale-a a **$mv^2/R$** (curva plana: $\\mu_e mg = mv^2/R$; pista inclinada sem atrito: $mg\\operatorname{tg}\\theta = mv^2/R$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t06-l03-ex01",
+      "title": "Velocidade máxima em curva plana seca vs. molhada",
+      "statement": "Uma curva plana horizontal de rodovia tem raio R = 80 m (g = 10 m/s²). Em pista seca, o coeficiente de atrito estático entre pneu e asfalto é μ_e = 0,50; sob chuva intensa, cai para μ_e = 0,20. Calcule a velocidade máxima segura (sem derrapar) em pista seca e sob chuva.",
+      "extractedData": [
+        "$R = 80\\text{ m}$, $g = 10\\text{ m/s}^2$, $\\mu_{\\text{seco}} = 0{,}50$, $\\mu_{\\text{chuva}} = 0{,}20$"
+      ],
+      "strategy": "Igualar o atrito estático máximo à força centrípeta (μ_e·m·g = m·v²/R ⇒ v_máx = √(μ_e·g·R)) e observar que a massa m se cancela.",
+      "steps": [
+        {
+          "reasoning": "Em pista seca ($\\mu_e = 0{,}50$):",
+          "expression": "$v_{\\text{seca}} = \\sqrt{0{,}50 \\cdot 10 \\cdot 80} = \\sqrt{400} = 20\\text{ m/s} = 72\\text{ km/h}$"
+        },
+        {
+          "reasoning": "Em pista molhada ($\\mu_e = 0{,}20$):",
+          "expression": "$v_{\\text{chuva}} = \\sqrt{0{,}20 \\cdot 10 \\cdot 80} = \\sqrt{160} \\approx 12{,}6\\text{ m/s} \\approx 45{,}5\\text{ km/h}$"
+        }
+      ],
+      "sanityCheck": "Reduzir $\\mu_e$ em $60\\%$ exige reduzir drasticamente a velocidade máxima, e o resultado vale igualmente para um carro leve ou um SUV pesado ✓!",
+      "conclusion": "A velocidade máxima segura é 20 m/s (72 km/h) no seco e cerca de 12,6 m/s (45,5 km/h) sob chuva."
+    },
+    {
+      "id": "fis-n1-t06-l03-ex02",
+      "title": "Velocidade ideal em curva inclinada sem atrito",
+      "statement": "Uma pista circular de testes possui curva de raio R = 40 m inclinada de um ângulo θ com a horizontal tal que tgθ = 0,40 (g = 10 m/s²). Qual deve ser a velocidade do carro para contornar a curva sem depender de nenhuma força de atrito lateral?",
+      "extractedData": [
+        "$R = 40\\text{ m}$, $\\operatorname{tg}\\theta = 0{,}40$, $g = 10\\text{ m/s}^2$, $f_{\\text{at}} = 0$"
+      ],
+      "strategy": "Decompor a Normal N: N·cosθ = m·g na vertical e N·senθ = m·v²/R na horizontal; dividir as equações para obter v = √(R·g·tgθ).",
+      "steps": [
+        {
+          "reasoning": "Dividindo a equação horizontal ($N\\operatorname{sen}\\theta = mv^2/R$) pela vertical ($N\\cos\\theta = mg$):",
+          "expression": "$\\operatorname{tg}\\theta = \\frac{v^2}{R g} \\implies v = \\sqrt{R g \\operatorname{tg}\\theta}$"
+        },
+        {
+          "reasoning": "Substitua os valores dados:",
+          "expression": "$v = \\sqrt{40 \\cdot 10 \\cdot 0{,}40} = \\sqrt{160} = 4\\sqrt{10} \\approx 12{,}6\\text{ m/s}$"
+        }
+      ],
+      "sanityCheck": "Note que a Normal inclina a resultante para o centro da curva — e novamente a massa $m$ cancela completamente ✓!",
+      "conclusion": "A velocidade ideal sem atrito é 4√10 m/s (aproximadamente 12,6 m/s)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t06-l03-tr01",
+      "title": "Achar que o carro ou a gota d'água 'escapa radialmente para fora' por força centrífuga",
+      "mistake": "Marcar que, ao arrebentar o fio de uma pedra girando em círculo, ela sai voando radialmente para fora (afastando-se do centro em linha radial).",
+      "fix": "No instante em que a força centrípeta cessa, a resultante zera e o corpo segue **em linha reta pela TANGENTE** à trajetória naquele ponto (1ª Lei de Newton)!"
+    },
+    {
+      "id": "fis-n1-t06-l03-tr02",
+      "title": "Achar que dobrar a velocidade na curva apenas dobra a força centrípeta necessária",
+      "mistake": "Calcular $F_{cp}$ proporcional a $v$ em vez de $v^2$ e subestimar o risco de derrapagem.",
+      "fix": "Como **$F_{cp} = mv^2/R$**, dobrar a velocidade multiplica a força centrípeta exigida por **$4$** (e triplicar multiplica por **$9$**)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t06-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma pedra de massa $0{,}50\\text{ kg}$ gira sobre uma mesa horizontal sem atrito, presa a um fio ideal de comprimento $R = 1{,}0\\text{ m}$, com velocidade constante de $4{,}0\\text{ m/s}$. A tração no fio vale:",
+      "options": {
+        "A": "$2{,}0\\text{ N}$",
+        "B": "$4{,}0\\text{ N}$",
+        "C": "$8{,}0\\text{ N}$",
+        "D": "$16\\text{ N}$",
+        "E": "$32\\text{ N}$"
+      },
+      "answer": "C",
+      "resolution": "No plano horizontal sem atrito, a tração no fio é a própria resultante centrípeta: $T = F_{cp} = m v^2 / R = 0{,}50 \\cdot 4{,}0^2 / 1{,}0 = 0{,}50 \\cdot 16 = 8{,}0\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t06-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um atleta gira um martelo preso a um cabo em trajetória circular horizontal e, em dado instante, solta o cabo. Desprezando a resistência do ar, visto de cima, imediatamente após ser solto o martelo passa a se mover:",
+      "options": {
+        "A": "em linha reta na direção radial, afastando-se do atleta.",
+        "B": "em linha reta pela tangente à trajetória circular no ponto de soltura.",
+        "C": "em trajetória espiral crescente por ação da força centrífuga.",
+        "D": "em linha reta na direção radial, aproximando-se do atleta.",
+        "E": "em círculo de raio maior durante alguns segundos antes de parar."
+      },
+      "answer": "B",
+      "resolution": "Ao soltar o cabo, cessa a força centrípeta horizontal. Pela 1ª Lei de Newton (Inércia), o martelo mantém a direção do vetor velocidade instantânea, saindo pela tangente ao círculo."
+    },
+    {
+      "id": "fis-n1-t06-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em um teste de pista plana horizontal, um carro contorna uma curva circular de raio $R$ com velocidade $v$. Se o motorista repetir a mesma curva com velocidade $2v$, a força de atrito lateral necessária para mantê-lo na trajetória será:",
+      "options": {
+        "A": "a mesma.",
+        "B": "$4$ vezes maior.",
+        "C": "$2$ vezes maior.",
+        "D": "$2$ vezes menor.",
+        "E": "$8$ vezes maior."
+      },
+      "answer": "B",
+      "resolution": "Como a resultante centrípeta vale $F_{cp} = mv^2/R$, ela é proporcional ao quadrado da velocidade. Dobrando $v$ (para $2v$) com $m$ e $R$ fixos, a força necessária fica $(2)^2 = 4$ vezes maior."
+    },
+    {
+      "id": "fis-n1-t06-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um automóvel contorna uma curva plana horizontal de raio $R = 50\\text{ m}$ ($g = 10\\text{ m/s}^2$) onde o coeficiente de atrito estático entre pneus e asfalto vale $\\mu_e = 0{,}80$. A velocidade máxima com que o carro pode fazer essa curva sem derrapar é:",
+      "options": {
+        "A": "$10\\text{ m/s}$",
+        "B": "$16\\text{ m/s}$",
+        "C": "$20\\text{ m/s}$",
+        "D": "$25\\text{ m/s}$",
+        "E": "$40\\text{ m/s}$"
+      },
+      "answer": "C",
+      "resolution": "Na iminência de derrapar, $f_{e,\\text{máx}} = F_{cp} \\implies \\mu_e mg = mv^2/R \\implies v = \\sqrt{\\mu_e g R} = \\sqrt{0{,}80 \\cdot 10 \\cdot 50} = \\sqrt{400} = 20\\text{ m/s}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t06-l03-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Durante a etapa de centrifugação de uma máquina de lavar roupas, o tambor perfurado gira em altíssima rotação. A água consegue separar-se dos tecidos atravessando os pequenos furos da parede metálica enquanto as roupas permanecem retidas dentro do cesto.",
+      "command": "Do ponto de vista de um observador parado na lavanderia (referencial inercial), a separação da água ocorre porque:",
+      "options": {
+        "A": "uma força centrífuga real empurra as gotas de água radialmente para fora dos furos.",
+        "B": "a força gravitacional anula a força centrípeta nas regiões perfuradas do tambor.",
+        "C": "a água possui menor massa que o tecido, sofrendo maior força centrípeta para fora.",
+        "D": "nos furos não há parede para exercer força centrípeta sobre a água, que escapa pela tangente por inércia.",
+        "E": "o atrito entre o ar e o tecido cria um vácuo externo que suga a água radialmente."
+      },
+      "answer": "D",
+      "resolution": "Em referencial inercial não existe 'força centrífuga'. A parede exerce Normal centrípeta mantendo as roupas em círculo; nos furos, sem parede para empurrar a água para o centro, as gotas escapam pela tangente por inércia (1ª Lei de Newton)."
+    },
+    {
+      "id": "fis-n1-t06-l03-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um engenheiro rodoviário analisa a placa de limite de velocidade de uma curva plana horizontal em que dois veículos diferentes — um carro compacto de $1\\,000\\text{ kg}$ e um utilitário de $2\\,000\\text{ kg}$ — possuem pneus idênticos com o mesmo coeficiente de atrito estático $\\mu_e$ em relação ao asfalto.",
+      "command": "Desprezando efeitos aerodinâmicos e risco de tombamento, a velocidade máxima segura na curva para o utilitário ($v_U$) em comparação à do carro compacto ($v_C$) satisfaz:",
+      "options": {
+        "A": "$v_U = 2 v_C$, pois o peso maior aumenta a normal e a velocidade limite.",
+        "B": "$v_U = v_C / 2$, pois a inércia dobrada reduz a velocidade limite à metade.",
+        "C": "$v_U = \\sqrt{2}\\, v_C$, pois a força de atrito cresce com a massa.",
+        "D": "$v_U = v_C / \\sqrt{2}$, pois a força centrípeta dobra com a massa.",
+        "E": "$v_U = v_C$, pois tanto o atrito máximo quanto a força centrípeta são proporcionais à massa."
+      },
+      "answer": "E",
+      "resolution": "Na curva plana, $\\mu_e m g = m v_{\\text{máx}}^2 / R$. A massa $m$ aparece multiplicando os dois lados e se cancela, resultando em $v_{\\text{máx}} = \\sqrt{\\mu_e g R}$, independente da massa do veículo."
+    },
+    {
+      "id": "fis-n1-t06-l03-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um velódromo olímpico, as curvas são inclinadas em relação à horizontal para permitir que os ciclistas mantenham velocidades elevadas com segurança, mesmo quando o atrito lateral dos pneus é desprezível.",
+      "command": "Em uma curva inclinada percorrida sem atrito lateral, a força responsável por fornecer a resultante centrípeta que faz o ciclista curvar é:",
+      "options": {
+        "A": "a componente horizontal da força Normal exercida pela pista inclinada.",
+        "B": "a componente paralela à rampa da força Peso do ciclista.",
+        "C": "a força de arrasto aerodinâmico perpendicular ao movimento.",
+        "D": "a resultante entre o Peso e a força centrífuga para cima da rampa.",
+        "E": "a tração da corrente transmitida à roda traseira da bicicleta."
+      },
+      "answer": "A",
+      "resolution": "Sem atrito, atuam apenas Peso (vertical para baixo) e Normal (perpendicular à pista inclinada). A componente vertical da Normal equilibra o Peso ($N\\cos\\theta = P$), enquanto sua componente horizontal ($N\\operatorname{sen}\\theta$) aponta para o centro da curva e atua como $F_{cp}$."
+    },
+    {
+      "id": "fis-n1-t06-l03-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Uma curva inclinada de um autódromo tem raio $R = 90\\text{ m}$ e foi projetada com inclinação $\\theta$ tal que $\\operatorname{tg}\\theta = 0{,}40$. Considere $g = 10\\text{ m/s}^2$.",
+      "command": "A velocidade ideal para que um carro de corrida percorra essa curva sem exigir qualquer força de atrito lateral dos pneus é:",
+      "options": {
+        "A": "$12\\text{ m/s}$",
+        "B": "$19\\text{ m/s}$",
+        "C": "$24\\text{ m/s}$",
+        "D": "$30\\text{ m/s}$",
+        "E": "$36\\text{ m/s}$"
+      },
+      "answer": "B",
+      "resolution": "Sem atrito lateral, $v = \\sqrt{R g \\operatorname{tg}\\theta} = \\sqrt{90 \\cdot 10 \\cdot 0{,}40} = \\sqrt{360} \\approx 18{,}97\\text{ m/s} \\approx 19\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t06-l03-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um brinquedo de parque chamado chapéu mexicano gira em MCU com velocidade angular $\\omega = 2{,}0\\text{ rad/s}$. Uma cadeira de massa $m = 50\\text{ kg}$ (com o passageiro) descreve um círculo horizontal de raio $R = 2{,}5\\text{ m}$, suspensa por uma corrente inclinada (pêndulo cônico).",
+      "command": "Qual é o módulo da resultante centrípeta que atua sobre o conjunto cadeira–passageiro durante esse giro?",
+      "options": {
+        "A": "$200\\text{ N}$",
+        "B": "$250\\text{ N}$",
+        "C": "$500\\text{ N}$",
+        "D": "$750\\text{ N}$",
+        "E": "$1\\,000\\text{ N}$"
+      },
+      "answer": "C",
+      "resolution": "Usando a forma angular da resultante centrípeta, $F_{cp} = m \\omega^2 R = 50 \\cdot (2{,}0)^2 \\cdot 2{,}5 = 50 \\cdot 4{,}0 \\cdot 2{,}5 = 500\\text{ N}$ (fornecida pela componente horizontal da tração na corrente)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t06-l03-ak01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da aceleração centrípeta ($a_{cp}$) e da força centrípeta ($F_{cp}$)?",
+      "back": "$a_{cp} = \\dfrac{v^2}{R} = \\omega^2 R$ e $F_{cp} = \\dfrac{mv^2}{R} = m\\omega^2 R$.\nSempre perpendiculares a $\\vec{v}$ e apontando para o centro da curva."
+    },
+    {
+      "id": "fis-n1-t06-l03-ak02",
+      "kind": "definicao",
+      "front": "A Força Centrípeta deve ser desenhada como uma força extra no Diagrama de Corpo Livre?",
+      "back": "NÃO! $F_{cp}$ não é uma força nova — é o **nome da resultante radial** das forças reais (atrito, tração, normal ou peso) que apontam para o centro."
+    },
+    {
+      "id": "fis-n1-t06-l03-ak03",
+      "kind": "formula",
+      "front": "Qual é a velocidade máxima segura em uma curva plana horizontal com atrito estático $\\mu_e$?",
+      "back": "$v_{\\text{máx}} = \\sqrt{\\mu_e g R}$.\nNote que **independe da massa $m$** do veículo!"
+    },
+    {
+      "id": "fis-n1-t06-l03-ak04",
+      "kind": "formula",
+      "front": "Qual é a velocidade ideal em uma curva inclinada de ângulo $\\theta$ sem atrito lateral?",
+      "back": "$v = \\sqrt{R g \\operatorname{tg}\\theta}$.\nQuem fornece a $F_{cp}$ é a componente horizontal da Normal ($N\\operatorname{sen}\\theta$)."
+    },
+    {
+      "id": "fis-n1-t06-l03-ak05",
+      "kind": "pegadinha",
+      "front": "Pegadinha ENEM: na centrifugação ou quando um fio arrebenta no MCU, o corpo escapa para fora por 'força centrífuga'?",
+      "back": "FALSO em referencial inercial! Sem força centrípeta, a resultante zera e o corpo escapa **pela TANGENTE** em linha reta por **inércia** (1ª Lei)."
+    },
+    {
+      "id": "fis-n1-t06-l03-ak06",
+      "kind": "definicao",
+      "front": "Se um motorista dobra a velocidade ao entrar na mesma curva, quanto aumenta a força centrípeta exigida?",
+      "back": "Aumenta **$4$ vezes**, pois $F_{cp} = mv^2/R$ cresce com o **quadrado** da velocidade!"
+    }
+  ]
+}

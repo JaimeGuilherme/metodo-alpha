@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t06-l04",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Dinâmica curvilínea aplicada: lombadas, globo da morte e órbitas circulares",
+  "subtitle": "Lombadas (P − N = F_cp), depressões (N − P = F_cp), looping (v_mín = √(gR)), satélites em órbita circular e introdução às Leis de Kepler",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Montar a resultante centrípeta em trajetórias verticais usando a regra universal **'quem aponta para o centro menos quem aponta para fora = $mv^2/R$'**: topo de lombada ($P - N$), fundo de vale ($N - P$) e topo de looping ($P + N$).",
+    "Determinar a **velocidade mínima no topo de um globo da morte/looping** ($v_{\\text{mín}} = \\sqrt{gR}$, condição $N = 0$) e a **velocidade limite de decolagem em lombadas** ($v_{\\text{máx}} = \\sqrt{gR}$).",
+    "Aplicar a força gravitacional como força centrípeta em **órbitas circulares de satélites** ($v_{\\text{orb}} = \\sqrt{gR}$) e reconhecer qualitativamente as **Leis de Kepler** (órbitas elípticas, áreas iguais em tempos iguais e $T^2 \\propto R^3$)."
+  ],
+  "prerequisites": ["fis-n1-t06-l03"],
+  "theory": {
+    "hook": "Por que, ao passar rápido sobre uma **lombada**, você sente um 'frio na barriga' (sensação de leveza), enquanto no **fundo de uma depressão** parece ficar mais pesado no banco? Porque no topo da lombada o **centro da curva está ABAIXO do carro** ($P - N = mv^2/R \\implies N < P$), enquanto no fundo do vale o **centro está ACIMA** ($N - P = mv^2/R \\implies N > P$)!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Regra Universal da Dinâmica em Curvas Verticais",
+        "latex": "\\sum F_{\\text{para o centro}} - \\sum F_{\\text{para fora}} = \\frac{m v^2}{R} \\implies \\begin{cases} \\text{Lombada (topo): } P - N = \\frac{mv^2}{R} \\\\ \\text{Vale (fundo): } N - P = \\frac{mv^2}{R} \\\\ \\text{Looping (topo): } P + N = \\frac{mv^2}{R} \\end{cases}",
+        "variables": [
+          { "symbol": "P", "meaning": "Força Peso (m·g), sempre vertical para baixo", "unitSI": "N" },
+          { "symbol": "N", "meaning": "Força Normal (contato do piso/trilho; peso aparente no banco). Perder contato significa N = 0", "unitSI": "N" },
+          { "symbol": "v_{\\text{crít}}", "meaning": "Velocidade crítica (N = 0 no topo da lombada ou do looping): v = √(gR)", "unitSI": "m/s" }
+        ],
+        "proportionality": "No fundo do vale ($N = P + mv^2/R$), a sobrecarga sobre a suspensão e o corpo cresce com $v^2$; no topo do looping, quanto maior $v$, maior a compressão $N$ contra o trilho.",
+        "conditions": "No **topo do looping (globo da morte)**, tanto o Peso $P$ quanto a Normal $N$ apontam **para baixo (para o centro!)**, então **$P + N = mv^2/R$**. A velocidade **mínima** para não cair ocorre na iminência de perder contato ($N = 0$): **$v_{\\text{mín}} = \\sqrt{gR}$**!"
+      },
+      {
+        "type": "concept",
+        "title": "Satélites em Órbita Circular e As Três Leis de Kepler (Visão Base ENEM)",
+        "intuition": "Um satélite em órbita circular está em **queda livre eterna** em torno da Terra! A **força gravitacional ($F_G = mg_{\\text{orb}}$)** atua exatamente como **força centrípeta** ($m g_{\\text{orb}} = m v_{\\text{orb}}^2 / R \\implies v_{\\text{orb}} = \\sqrt{g_{\\text{orb}} R}$), sem necessidade de propulsores ligados nem de 'gravidade zero' — a sensação de flutuação dos astronautas (imponderabilidade) ocorre porque eles e a estação caem juntos com a mesma aceleração!",
+        "formalDefinition": "**Resumo das 3 Leis de Kepler para o ENEM:** (1ª — **Órbitas**) planetas descrevem **elipses** com o Sol em um dos focos; (2ª — **Áreas**) o raio vetor varre áreas iguais em tempos iguais, logo o planeta é **mais rápido no periélio** (mais perto do Sol) e **mais lento no afélio** (mais longe); (3ª — **Períodos**) **$T^2 / R^3 = \\text{constante}$**, ou seja, quanto maior o raio médio da órbita, **maior o período** de translação (e menor a velocidade orbital!)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra lombada, depressão, globo da morte, pêndulo no ponto mais baixo ou satélite em órbita.",
+        "rule": "**Passo 1:** marque o **centro da circunferência** no desenho. **Passo 2:** quem aponta **para o centro** entra com sinal **+**; quem aponta **para longe do centro** entra com sinal **−**; iguale à $mv^2/R$. **Passo 3:** em 'iminência de perder contato' ou 'velocidade mínima no topo do looping', faça **$N = 0 \\implies v = \\sqrt{gR}$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t06-l04-ex01",
+      "title": "Força Normal no topo de uma lombada e no fundo de um vale",
+      "statement": "Um carro de massa m = 1 000 kg passa com velocidade constante v = 10 m/s por duas pistas circulares de mesmo raio R = 25 m (g = 10 m/s²): primeiro pelo topo de uma lombada e depois pelo fundo de uma depressão. Calcule a força Normal N exercida pelo asfalto sobre o carro em cada ponto.",
+      "extractedData": [
+        "$m = 1\\,000\\text{ kg}$, $P = 10\\,000\\text{ N}$, $v = 10\\text{ m/s}$, $R = 25\\text{ m}$"
+      ],
+      "strategy": "Calcular F_cp = m·v²/R e aplicar P − N = F_cp no topo da lombada e N − P = F_cp no fundo da depressão.",
+      "steps": [
+        {
+          "reasoning": "Calcule primeiro o módulo da resultante centrípeta $F_{cp}$:",
+          "expression": "$F_{cp} = \\frac{m v^2}{R} = \\frac{1\\,000 \\cdot 10^2}{25} = \\frac{100\\,000}{25} = 4\\,000\\text{ N}$"
+        },
+        {
+          "reasoning": "No topo da lombada ($P - N = F_{cp}$) e no fundo da depressão ($N - P = F_{cp}$):",
+          "expression": "$N_{\\text{topo}} = 10\\,000 - 4\\,000 = 6\\,000\\text{ N}; \\qquad N_{\\text{fundo}} = 10\\,000 + 4\\,000 = 14\\,000\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "No topo o carro 'alivia' $40\\%$ do peso ($6\\,000\\text{ N} < P$); no fundo a suspensão suporta $40\\%$ a mais ($14\\,000\\text{ N} > P$) ✓!",
+      "conclusion": "A força Normal vale 6 000 N no topo da lombada e 14 000 N no fundo da depressão."
+    },
+    {
+      "id": "fis-n1-t06-l04-ex02",
+      "title": "Velocidade mínima no topo do globo da morte e 3ª Lei de Kepler",
+      "statement": "(a) Um motociclista percorre um globo da morte vertical de raio R = 4,9 m (g = 10 m/s²). Qual é a velocidade mínima no ponto mais alto para não perder contato com a grade? (b) Um satélite B orbita um planeta a uma distância 4 vezes maior que o satélite A (R_B = 4·R_A). Quantas vezes maior é o período T_B em relação a T_A?",
+      "extractedData": [
+        "Item (a): $R = 4{,}9\\text{ m}$, $g = 10\\text{ m/s}^2$, $N = 0$",
+        "Item (b): $R_B / R_A = 4$, $T^2 / R^3 = \\text{cte}$"
+      ],
+      "strategy": "Em (a), usar N = 0 no topo do looping (v_mín = √(gR)); em (b), aplicar a 3ª Lei de Kepler (T_B/T_A)² = (R_B/R_A)³.",
+      "steps": [
+        {
+          "reasoning": "Item (a) — No topo do looping com $N = 0$, $mg = mv_{\\text{mín}}^2/R$:",
+          "expression": "$v_{\\text{mín}} = \\sqrt{g R} = \\sqrt{10 \\cdot 4{,}9} = \\sqrt{49} = 7{,}0\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Item (b) — Pela 3ª Lei de Kepler, $(T_B / T_A)^2 = (R_B / R_A)^3 = 4^3 = 64$:",
+          "expression": "$\\frac{T_B}{T_A} = \\sqrt{64} = 8 \\implies T_B = 8 T_A$"
+        }
+      ],
+      "sanityCheck": "Em (a) $7{,}0\\text{ m/s} = 25{,}2\\text{ km/h}$ é perfeitamente realista num globo da morte; em (b) órbita $4\\times$ mais distante leva $8\\times$ mais tempo ✓!",
+      "conclusion": "(a) A velocidade mínima no topo é 7,0 m/s; (b) T_B é 8 vezes maior que T_A."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t06-l04-tr01",
+      "title": "Achar que astronautas flutuam na Estação Espacial porque 'não há gravidade no espaço'",
+      "mistake": "Marcar que a força gravitacional da Terra é nula na órbita da Estação Espacial Internacional (~400 km de altitude).",
+      "fix": "A $400\\text{ km}$ de altitude, a gravidade ainda vale quase **$90\\%$ da gravidade na superfície**! É justamente ela quem fornece a **Força Centrípeta** da órbita; os astronautas flutuam porque estão em **queda livre contínua** junto com a nave ($N = 0$)!"
+    },
+    {
+      "id": "fis-n1-t06-l04-tr02",
+      "title": "Achar que no topo do looping a Normal aponta para cima",
+      "mistake": "Escrever $P - N = mv^2/R$ no topo de um globo da morte ou montanha-russa invertida.",
+      "fix": "No topo de um looping, o trilho está **ACIMA** do carrinho, logo empurra o carrinho **PARA BAIXO** (para o centro!). Tanto $P$ quanto $N$ apontam para baixo: **$P + N = mv^2/R$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t06-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um carrinho de montanha-russa percorre um looping circular vertical de raio $R = 10\\text{ m}$ ($g = 10\\text{ m/s}^2$). A velocidade mínima que o carrinho deve ter no ponto mais alto do looping para não perder contato com o trilho é:",
+      "options": {
+        "A": "$5{,}0\\text{ m/s}$",
+        "B": "$10\\text{ m/s}$",
+        "C": "$15\\text{ m/s}$",
+        "D": "$20\\text{ m/s}$",
+        "E": "$100\\text{ m/s}$"
+      },
+      "answer": "B",
+      "resolution": "Na iminência de perder contato no ponto mais alto do looping, $N = 0$ e apenas o peso atua como centrípeta: $mg = mv_{\\text{mín}}^2/R \\implies v_{\\text{mín}} = \\sqrt{gR} = \\sqrt{10 \\cdot 10} = 10\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t06-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "De acordo com a 2ª Lei de Kepler (Lei das Áreas), ao longo de sua órbita elíptica em torno do Sol, a velocidade de translação de um planeta é:",
+      "options": {
+        "A": "constante em todos os pontos da elipse.",
+        "B": "maior no afélio (ponto mais afastado do Sol).",
+        "C": "maior no periélio (ponto mais próximo do Sol).",
+        "D": "nula nos pontos extremos da elipse.",
+        "E": "diretamente proporcional à distância ao Sol."
+      },
+      "answer": "C",
+      "resolution": "Para varrer áreas iguais em intervalos de tempo iguais, quando o planeta está mais próximo do Sol (periélio, menor raio), precisa percorrer um arco maior no mesmo tempo — logo sua velocidade é máxima no periélio."
+    },
+    {
+      "id": "fis-n1-t06-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um veículo passa pelo ponto mais alto de uma lombada circular de raio $R = 40\\text{ m}$ ($g = 10\\text{ m/s}^2$). A partir de qual velocidade escalar o veículo perde totalmente o contato com o asfalto no topo da lombada?",
+      "options": {
+        "A": "$10\\text{ m/s}$",
+        "B": "$15\\text{ m/s}$",
+        "C": "$18\\text{ m/s}$",
+        "D": "$20\\text{ m/s}$",
+        "E": "$40\\text{ m/s}$"
+      },
+      "answer": "D",
+      "resolution": "No topo da lombada, $P - N = mv^2/R$. Na perda de contato, $N = 0 \\implies mg = mv^2/R \\implies v = \\sqrt{gR} = \\sqrt{10 \\cdot 40} = \\sqrt{400} = 20\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t06-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "No ponto mais baixo de uma depressão circular (fundo de vale) de raio $R$, um passageiro de peso $P$ sente-se comprimido contra o assento por uma força Normal $N$. A relação correta entre $N$, $P$ e $F_{cp}$ nesse ponto é:",
+      "options": {
+        "A": "$N = P$",
+        "B": "$N = P - mv^2/R$",
+        "C": "$N = mv^2/R - P$",
+        "D": "$N = 0$",
+        "E": "$N = P + mv^2/R$"
+      },
+      "answer": "E",
+      "resolution": "No fundo de uma depressão, o centro da curva está acima do veículo. Assim, a Normal aponta para o centro e o Peso para fora: $N - P = mv^2/R \\implies N = P + mv^2/R$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t06-l04-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Astronautas a bordo da Estação Espacial Internacional, que orbita a Terra a cerca de $400\\text{ km}$ de altitude em trajetória praticamente circular, flutuam livremente no interior da cabine, fenômeno conhecido como imponderabilidade.",
+      "command": "A explicação física correta para a sensação de flutuação desses astronautas é que:",
+      "options": {
+        "A": "tanto os astronautas quanto a estação estão sob ação da gravidade terrestre em queda livre contínua em torno do planeta.",
+        "B": "a $400\\text{ km}$ de altitude o campo gravitacional da Terra já é rigorosamente igual a zero.",
+        "C": "a gravidade da Lua equilibra exatamente a gravidade da Terra naquela altitude.",
+        "D": "os motores da estação mantêm um empuxo constante para cima que anula o peso interno.",
+        "E": "a ausência de ar no interior da cabine elimina a força peso dos astronautas."
+      },
+      "answer": "A",
+      "resolution": "A $400\\text{ km}$ de altitude a gravidade terrestre ainda é intensa (~$8{,}7\\text{ m/s}^2$) e atua como força centrípeta. Astronautas e estação caem juntos com a mesma aceleração centrípeta, anulando a força normal de apoio ($N = 0$)."
+    },
+    {
+      "id": "fis-n1-t06-l04-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um motociclista e sua moto (massa total $m = 200\\text{ kg}$) passam pelo ponto mais baixo de um globo da morte vertical de raio $R = 5{,}0\\text{ m}$ com velocidade $v = 10\\text{ m/s}$ ($g = 10\\text{ m/s}^2$).",
+      "command": "Qual é a intensidade da força Normal que a parede inferior do globo exerce sobre a moto nesse instante?",
+      "options": {
+        "A": "$2\\,000\\text{ N}$",
+        "B": "$6\\,000\\text{ N}$",
+        "C": "$4\\,000\\text{ N}$",
+        "D": "$8\\,000\\text{ N}$",
+        "E": "$10\\,000\\text{ N}$"
+      },
+      "answer": "B",
+      "resolution": "No ponto mais baixo, o centro do globo está acima da moto: $N - P = mv^2/R$. Temos $P = 200 \\cdot 10 = 2\\,000\\text{ N}$ e $F_{cp} = 200 \\cdot 10^2 / 5{,}0 = 4\\,000\\text{ N}$. Logo, $N = 2\\,000 + 4\\,000 = 6\\,000\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t06-l04-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um balde contendo $2{,}0\\text{ kg}$ de água é girado em um plano vertical preso a uma corda de $1{,}0\\text{ m}$ de comprimento ($g = 10\\text{ m/s}^2$). Ao passar pelo ponto mais alto da trajetória (de cabeça para baixo), o balde tem velocidade de $5{,}0\\text{ m/s}$ e a água não cai.",
+      "command": "Qual é a intensidade da força que o fundo do balde exerce sobre a água no ponto mais alto?",
+      "options": {
+        "A": "$0\\text{ N}$",
+        "B": "$20\\text{ N}$",
+        "C": "$30\\text{ N}$",
+        "D": "$50\\text{ N}$",
+        "E": "$70\\text{ N}$"
+      },
+      "answer": "C",
+      "resolution": "No ponto mais alto, tanto o Peso quanto a Normal do fundo do balde apontam para baixo (para o centro): $P + N = mv^2/R$. Como $P = 2{,}0 \\cdot 10 = 20\\text{ N}$ e $F_{cp} = 2{,}0 \\cdot 5{,}0^2 / 1{,}0 = 50\\text{ N}$, vem $N = 50 - 20 = 30\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t06-l04-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Dois satélites de telecomunicação, $S_1$ e $S_2$, orbitam um mesmo planeta em trajetórias circulares. O satélite $S_1$ tem raio orbital $R_1 = 10\\,000\\text{ km}$ e período $T_1 = 3{,}0\\text{ h}$. O satélite $S_2$ opera em uma órbita circular de raio $R_2 = 40\\,000\\text{ km}$.",
+      "command": "Aplicando a 3ª Lei de Kepler ($T^2 / R^3 = \\text{constante}$), o período orbital $T_2$ do satélite $S_2$ é de:",
+      "options": {
+        "A": "$6{,}0\\text{ h}$",
+        "B": "$12\\text{ h}$",
+        "C": "$18\\text{ h}$",
+        "D": "$24\\text{ h}$",
+        "E": "$48\\text{ h}$"
+      },
+      "answer": "D",
+      "resolution": "Pela 3ª Lei de Kepler, $(T_2 / T_1)^2 = (R_2 / R_1)^3 = (40\\,000 / 10\\,000)^3 = 4^3 = 64$. Extraindo a raiz quadrada, $T_2 / T_1 = 8 \\implies T_2 = 8 \\cdot 3{,}0 = 24\\text{ h}$."
+    },
+    {
+      "id": "fis-n1-t06-l04-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um pêndulo simples composto por uma esfera de massa $m = 0{,}50\\text{ kg}$ presa a um fio ideal de comprimento $L = 2{,}0\\text{ m}$ ($g = 10\\text{ m/s}^2$) passa pelo ponto mais baixo de sua oscilação com velocidade escalar $v = 4{,}0\\text{ m/s}$.",
+      "command": "A tração no fio no instante exato em que a esfera passa pelo ponto mais baixo vale:",
+      "options": {
+        "A": "$1{,}0\\text{ N}$",
+        "B": "$4{,}0\\text{ N}$",
+        "C": "$5{,}0\\text{ N}$",
+        "D": "$7{,}0\\text{ N}$",
+        "E": "$9{,}0\\text{ N}$"
+      },
+      "answer": "E",
+      "resolution": "No ponto mais baixo do pêndulo, o centro da trajetória está acima da esfera: $T - P = mv^2/L$. Calculando $P = 0{,}50 \\cdot 10 = 5{,}0\\text{ N}$ e $F_{cp} = 0{,}50 \\cdot 4{,}0^2 / 2{,}0 = 4{,}0\\text{ N}$, obtemos $T = 5{,}0 + 4{,}0 = 9{,}0\\text{ N}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t06-l04-ak01",
+      "kind": "formula",
+      "front": "Qual é a equação da Normal no topo de uma lombada e no fundo de uma depressão (vale)?",
+      "back": "Topo da lombada: $P - N = \\dfrac{mv^2}{R} \\implies N < P$ (leveza).\nFundo do vale: $N - P = \\dfrac{mv^2}{R} \\implies N > P$ (peso aparente maior)."
+    },
+    {
+      "id": "fis-n1-t06-l04-ak02",
+      "kind": "formula",
+      "front": "Qual é a equação no ponto mais alto de um globo da morte (looping) e a velocidade mínima para não cair?",
+      "back": "Equação: $P + N = \\dfrac{mv^2}{R}$ (ambas apontam para baixo, ao centro!).\nVelocidade mínima ($N = 0$): $v_{\\text{mín}} = \\sqrt{gR}$."
+    },
+    {
+      "id": "fis-n1-t06-l04-ak03",
+      "kind": "definicao",
+      "front": "Por que astronautas flutuam na Estação Espacial em órbita da Terra?",
+      "back": "NÃO é por ausência de gravidade! A gravidade lá ainda é ~90% da superfície e atua como $F_{cp}$; astronautas e nave estão em **queda livre contínua** ($N = 0$)."
+    },
+    {
+      "id": "fis-n1-t06-l04-ak04",
+      "kind": "definicao",
+      "front": "O que afirma a 2ª Lei de Kepler (Lei das Áreas) sobre a velocidade de um planeta em órbita elíptica?",
+      "back": "O raio vetor varre áreas iguais em tempos iguais.\nLogo, o planeta é **mais rápido no periélio** (perto do Sol) e **mais lento no afélio** (longe do Sol)."
+    },
+    {
+      "id": "fis-n1-t06-l04-ak05",
+      "kind": "formula",
+      "front": "O que expressa a 3ª Lei de Kepler (Lei dos Períodos)?",
+      "back": "$\\dfrac{T^2}{R^3} = \\text{constante}$ para todos os corpos orbitando o mesmo astro central.\nMaior raio médio $R \\implies$ maior período orbital $T$."
+    },
+    {
+      "id": "fis-n1-t06-l04-ak06",
+      "kind": "formula",
+      "front": "No ponto mais baixo de um pêndulo simples (comprimento $L$, velocidade $v$), quanto vale a tração $T$ no fio?",
+      "back": "$T - P = \\dfrac{mv^2}{L} \\implies T = mg + \\dfrac{mv^2}{L}$ (sempre maior que o peso enquanto $v > 0$!)."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t04-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "3ª Lei de Newton (Ação e Reação)",
+  "subtitle": "Pares ação-reação (mesmo módulo, mesma direção, sentidos opostos e corpos diferentes), propulsão no vácuo e por que N e P não são par",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Enunciar e aplicar a **3ª Lei de Newton (Princípio da Ação e Reação)**: toda força nasce aos pares ($\\vec{F}_{AB} = -\\vec{F}_{BA}$), com mesmo módulo, mesma direção, sentidos opostos, mesma natureza e atuando em **corpos diferentes**.",
+    "Destruir definitivamente a pegadinha nº 1 da Dinâmica no ENEM: explicar por que um par ação-reação **nunca se anula** e por que **Normal ($\\vec{N}$) e Peso ($\\vec{P}$) sobre um livro na mesa NÃO são ação e reação**.",
+    "Explicar propulsão de foguetes no vácuo, caminhada humana, natação e colisões entre corpos de massas muito diferentes (ex.: caminhão vs. mosquito — mesma força de impacto, acelerações opostas e desiguais!)."
+  ],
+  "prerequisites": ["fis-n1-t04-l02"],
+  "theory": {
+    "hook": "Um caminhão de $20\\text{ toneladas}$ colide frontalmente com um mosquito de $0{,}01\\text{ g}$ na rodovia. Qual dos dois sofre a **maior força de impacto**? A resposta que surpreende quase todo iniciante: **exatamente a MESMA força** ($|\\vec{F}_{\\text{cam}\\to\\text{mosq}}| = |\\vec{F}_{\\text{mosq}\\to\\text{cam}}|$)! O mosquito sofre consequências catastróficas não porque a força foi maior, mas porque sua **massa minúscula** gera uma aceleração gigantesca ($a = F/m$)!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "3ª Lei de Newton (Princípio da Ação e Reação)",
+        "latex": "\\vec{F}_{A \\to B} = -\\vec{F}_{B \\to A} \\qquad \\Longrightarrow \\qquad |\\vec{F}_{A \\to B}| = |\\vec{F}_{B \\to A}|, \\quad \\text{mas } \\frac{a_A}{a_B} = \\frac{m_B}{m_A}",
+        "variables": [
+          { "symbol": "\\vec{F}_{A \\to B}", "meaning": "Força que o corpo A aplica SOBRE o corpo B", "unitSI": "N" },
+          { "symbol": "\\vec{F}_{B \\to A}", "meaning": "Reação simultânea que o corpo B aplica SOBRE o corpo A (mesma natureza física: ambas de contato ou ambas gravitacionais!)", "unitSI": "N" },
+          { "symbol": "a_A / a_B", "meaning": "Razão entre os módulos das acelerações produzidas: a mesma força gera aceleração maior no corpo de MENOR massa!", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Ação e reação ocorrem **simultaneamente** (não existe \"primeiro vem a ação, depois a reação\") e têm **exatamente a mesma intensidade**, independentemente de um corpo ser milhões de vezes mais pesado que o outro!",
+        "conditions": "**Por que ação e reação NUNCA se equilibram/anulam?** Porque para duas forças se anularem na soma $\\vec{F}_R$, elas precisam atuar no **MESMO corpo** — já ação e reação atuam obrigatoriamente em **CORPOS DIFERENTES** ($A$ e $B$)!"
+      },
+      {
+        "type": "concept",
+        "title": "Por Que Normal e Peso NÃO São Ação e Reação — e Como Foguetes Voam no Vácuo",
+        "intuition": "Considere um livro em repouso sobre uma mesa. Sobre o livro atuam o **Peso** (Terra $\\to$ livro) e a **Normal** (mesa $\\to$ livro). Eles têm o mesmo módulo e sentidos opostos, mas **NÃO são ação e reação** por dois motivos fatais: (1) atuam no **mesmo corpo** (o livro); (2) têm **naturezas diferentes** (gravitacional vs. contato)! A reação do Peso do livro está no **centro da Terra** (o livro puxa a Terra para cima!); e a reação da Normal está na **mesa** (o livro empurra a mesa para baixo!).",
+        "formalDefinition": "Como um **foguete acelera no vácuo espacial**, onde não há ar para empurrar? O foguete ejeta gases de combustão em altíssima velocidade para trás (força do foguete sobre os gases) e, pela 3ª Lei de Newton, os gases empurram o foguete com igual força para frente — dispensando completamente atmosfera externa!",
+        "figure": {
+          "src": "figures/n1-t04-acao-reacao.svg",
+          "alt": "Diagrama contrastando à esquerda Normal e Peso atuando no mesmo bloco (equilíbrio, não são ação-reação) e à direita os dois pares reais de ação-reação em corpos diferentes: contato (Bloco ↔ Mesa) e gravidade (Bloco ↔ Terra)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pergunta qual é a reação de uma força F (ex.: Peso, Normal ou força de colisão) ou explica propulsão (foguete, natação, caminhada).",
+        "rule": "Use o **teste da inversão de sujeito e objeto**: se a ação é **\"X puxa/empurra Y\"**, a reação é obrigatoriamente **\"Y puxa/empurra X\"** (mesma natureza, mesmo módulo, sentido oposto, **corpos trocados**)! Nunca procure a reação no mesmo corpo!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t04-l03-ex01",
+      "title": "Dois patinadores se empurrando no gelo: mesma força, acelerações diferentes",
+      "statement": "Dois patinadores, Ana (massa 50 kg) e Bruno (massa 75 kg), estão em repouso frente a frente sobre uma pista de gelo sem atrito. Ana empurra Bruno com uma força horizontal constante de 150 N durante 0,5 s. Determine a força que Bruno exerce sobre Ana e o módulo da aceleração de cada um durante o empurrão.",
+      "extractedData": [
+        "$m_A = 50\\text{ kg}$, $m_B = 75\\text{ kg}$",
+        "$F_{A \\to B} = 150\\text{ N}$"
+      ],
+      "strategy": "Aplicar a 3ª Lei de Newton para igualar as forças de interação e a 2ª Lei ($a = F/m$) para achar a aceleração de cada patinador.",
+      "steps": [
+        {
+          "reasoning": "Pela 3ª Lei de Newton, a reação de Bruno sobre Ana tem exatamente o mesmo módulo e sentido oposto:",
+          "expression": "$F_{B \\to A} = F_{A \\to B} = 150\\text{ N}$"
+        },
+        {
+          "reasoning": "Aplicamos $a = F / m$ separadamente para Ana e para Bruno:",
+          "expression": "$a_A = \\frac{150}{50} = 3{,}0\\text{ m/s}^2; \\qquad a_B = \\frac{150}{75} = 2{,}0\\text{ m/s}^2$"
+        }
+      ],
+      "sanityCheck": "Ana, que tem menor massa ($50\\text{ kg}$), recua com maior aceleração ($3{,}0\\text{ m/s}^2$), embora ambos sintam exatamente $150\\text{ N}$ ✓!",
+      "conclusion": "Bruno exerce 150 N sobre Ana; as acelerações são 3,0 m/s² para Ana e 2,0 m/s² para Bruno, em sentidos opostos."
+    },
+    {
+      "id": "fis-n1-t04-l03-ex02",
+      "title": "Identificando os pares reais de ação-reação em um quadro pendurado na parede",
+      "statement": "Um quadro de peso 20 N está pendurado em equilíbrio por um único fio vertical preso a um prego no teto. Identifique: (a) as duas forças que atuam no quadro; (b) o par ação-reação da força Peso do quadro; (c) o par ação-reação da tração que o fio faz no quadro.",
+      "extractedData": [
+        "Quadro em equilíbrio: $P = 20\\text{ N}$ (para baixo), $T = 20\\text{ N}$ (para cima)"
+      ],
+      "strategy": "Aplicar o teste da inversão de sujeito e objeto (\"X atua em Y\" $\\leftrightarrow$ \"Y atua em X\") para cada força.",
+      "steps": [
+        {
+          "reasoning": "Sobre o quadro atuam Peso (Terra $\\to$ quadro) e Tração (fio $\\to$ quadro); eles se equilibram ($T = P = 20\\text{ N}$), mas não são par ação-reação:",
+          "expression": "$\\text{Par do Peso (Terra} \\to \\text{quadro): força gravitacional de } 20\\text{ N do quadro} \\to \\text{Terra (para cima)}$"
+        },
+        {
+          "reasoning": "Invertendo os agentes da tração (fio $\\to$ quadro):",
+          "expression": "$\\text{Par da Tração (fio} \\to \\text{quadro): força de } 20\\text{ N do quadro} \\to \\text{fio (para baixo)}$"
+        }
+      ],
+      "sanityCheck": "Em ambos os pares, os agentes foram exatamente trocados e a natureza física foi preservada (gravidade com gravidade; contato/tração com contato/tração) ✓!",
+      "conclusion": "A reação do Peso atua na Terra (20 N para cima) e a reação da Tração atua no fio (20 N para baixo)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t04-l03-tr01",
+      "title": "Marcar que Normal e Peso de um corpo sobre uma mesa formam um par ação-reação",
+      "mistake": "Como $N = P$ em módulo e sentidos opostos em uma mesa horizontal, achar que $N$ é a reação de $P$.",
+      "fix": "**FALSO!** $N$ e $P$ atuam no **mesmo corpo** e têm **naturezas diferentes** (se você inclinar a mesa, $N$ até muda de valor e direção enquanto $P$ continua vertical!)."
+    },
+    {
+      "id": "fis-n1-t04-l03-tr02",
+      "title": "Achar que em uma colisão o corpo mais pesado aplica uma força maior no mais leve",
+      "mistake": "Dizer que um caminhão batendo em um carro pequeno exerce uma força muito maior sobre o carro do que o carro sobre o caminhão.",
+      "fix": "Pela 3ª Lei de Newton, as forças de colisão são **sempre iguais em módulo**! O que é muito maior no carro leve é a **aceleração ($a = F/m$)**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t04-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Qual característica é **obrigatória** para duas forças constituírem um par ação-reação segundo a 3ª Lei de Newton?",
+      "options": {
+        "A": "Atuarem sobre o mesmo corpo para produzir equilíbrio.",
+        "B": "Terem mesmo módulo, mesma direção, sentidos opostos e atuarem em corpos diferentes.",
+        "C": "Terem módulos proporcionais às massas dos corpos envolvidos.",
+        "D": "Ocorrerem com atraso de tempo (primeiro a ação, depois a reação).",
+        "E": "Terem naturezas físicas distintas (uma de contato e outra gravitacional)."
+      },
+      "answer": "B",
+      "resolution": "Um par ação-reação ocorre simultaneamente, possui mesmo módulo, mesma direção, sentidos opostos, mesma natureza física e atua obrigatoriamente em **corpos distintos** (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um vaso de flores está em repouso sobre uma mesa horizontal. Onde está aplicada a **força de reação** à força **Peso** que a Terra exerce sobre o vaso?",
+      "options": {
+        "A": "Sobre o próprio vaso, apontando para cima (a força Normal).",
+        "B": "Sobre a superfície da mesa, apontando para baixo.",
+        "C": "Sobre o planeta Terra (no seu centro), apontando para cima (no sentido do vaso).",
+        "D": "Não existe reação porque o vaso está parado.",
+        "E": "Sobre o ar ao redor do vaso."
+      },
+      "answer": "C",
+      "resolution": "Pelo teste da inversão de agentes: se o Peso é a atração gravitacional da **Terra sobre o vaso** (para baixo), sua reação é a atração gravitacional do **vaso sobre a Terra** (para cima, alternativa C)."
+    },
+    {
+      "id": "fis-n1-t04-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um caminhão de $10\\,000\\text{ kg}$ colide com um automóvel de $1\\,000\\text{ kg}$. Durante o contato da colisão, comparando as forças trocadas e os módulos das acelerações sofridas pelos dois veículos, conclui-se que:",
+      "options": {
+        "A": "O caminhão aplica força $10$ vezes maior e ambos têm a mesma aceleração.",
+        "B": "As forças de impacto têm exatamente o mesmo módulo, mas o automóvel sofre aceleração $10$ vezes maior.",
+        "C": "As forças têm o mesmo módulo e as acelerações também são iguais.",
+        "D": "O automóvel aplica força $10$ vezes menor e sofre aceleração $10$ vezes menor.",
+        "E": "O caminhão não sofre força alguma por ter massa muito superior."
+      },
+      "answer": "B",
+      "resolution": "Pela 3ª Lei de Newton, $F_{\\text{cam}\\to\\text{auto}} = F_{\\text{auto}\\to\\text{cam}} = F$. Pela 2ª Lei ($a = F/m$), como a massa do automóvel é $10\\times$ menor, sua aceleração é $10\\times$ maior (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Por que um par de forças ação e reação **nunca se anula**?",
+      "options": {
+        "A": "Porque a ação é sempre ligeiramente maior que a reação.",
+        "B": "Porque elas possuem o mesmo sentido.",
+        "C": "Porque atuam em corpos diferentes, não podendo ser somadas na resultante de um único corpo.",
+        "D": "Porque a reação só surge depois que o corpo já começou a se mover.",
+        "E": "Porque apenas forças de contato admitem soma vetorial."
+      },
+      "answer": "C",
+      "resolution": "Duas forças só podem se anular na força resultante $\\vec{F}_R$ quando atuam sobre o **mesmo corpo**; como ação e reação atuam em corpos distintos, jamais se cancelam (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t04-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "No espaço sideral, onde praticamente não existe atmosfera (vácuo), um foguete precisa acionar seus motores principais para acelerar e alterar sua órbita rumo a Marte.",
+      "command": "O princípio físico que permite a propulsão de um foguete no vácuo é corretamente explicado pelo fato de que:",
+      "options": {
+        "A": "As chamas empurram o vácuo espacial para trás, impulsionando a nave.",
+        "B": "A ausência de gravidade no espaço faz o foguete acelerar sem necessidade de reação.",
+        "C": "O calor dos motores cria uma atmosfera temporária que sustenta as asas do foguete.",
+        "D": "O foguete exerce força para trás ao ejetar gases de combustão, e esses gases exercem uma força de reação de igual módulo para frente sobre o foguete.",
+        "E": "A pressão atmosférica da Terra continua empurrando o foguete a milhões de quilômetros."
+      },
+      "answer": "D",
+      "resolution": "Pela 3ª Lei de Newton, a interação ocorre entre o **foguete** e os **gases ejetados**: ao empurrar os gases para trás, os gases empurram o foguete para frente, sem precisar de ar externo (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t04-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Para caminhar para frente sobre uma calçada plana, uma pessoa apoia o pé no chão e empurra o solo horizontalmente para trás.",
+      "command": "A força horizontal que efetivamente impulsiona a pessoa para **frente** é:",
+      "options": {
+        "A": "A força peso da pessoa.",
+        "B": "A força normal do solo sobre a pessoa.",
+        "C": "A força que o pé da pessoa aplica para trás no solo.",
+        "D": "A força de inércia da atmosfera.",
+        "E": "A força de atrito (reação) que o solo aplica para frente sobre o pé da pessoa."
+      },
+      "answer": "E",
+      "resolution": "Ação: o pé empurra o solo para trás (atrito pé $\\to$ solo). Reação (3ª Lei): o solo empurra o pé para frente (atrito solo $\\to$ pé), impulsionando a pessoa para frente (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t04-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um nadador em uma piscina empurra a água com as mãos e os pés para trás durante uma braçada de crawl, deslocando-se rapidamente para frente. De forma semelhante, um polvo expele jatos de água por seu sifão para escapar de predadores.",
+      "command": "A comparação física correta entre a locomoção do nadador e a do polvo é que ambos:",
+      "options": {
+        "A": "Aceleram para frente graças à força de reação exercida pela água sobre eles quando aplicam força sobre a água para trás (3ª Lei de Newton).",
+        "B": "Dependem exclusivamente da força de empuxo vertical para ganhar velocidade horizontal.",
+        "C": "Violam a 3ª Lei de Newton porque a água se desloca menos que o nadador.",
+        "D": "Precisam de uma força resultante nula para acelerar na saída da borda.",
+        "E": "Aumentam sua própria massa ao empurrar a água para trás."
+      },
+      "answer": "A",
+      "resolution": "Tanto o nadador quanto o polvo exploram a 3ª Lei de Newton: aplicam força sobre a massa de água para trás e recebem da água a força de reação de mesmo módulo para frente (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t04-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em uma brincadeira clássica de \"cabo de guerra\" sobre um piso horizontal, a Equipe A (mais pesada e com tênis de boa aderência) consegue arrastar a Equipe B (com sapatos lisos) com aceleração para o lado de A, através de uma corda ideal esticada.",
+      "command": "Durante o momento em que a Equipe A vence e puxa a Equipe B, comparando a força que A faz na corda ($F_A$) com a força que B faz na corda ($F_B$), conclui-se que:",
+      "options": {
+        "A": "A Equipe A vence porque faz uma força na corda muito maior que a força que a corda faz de volta em A.",
+        "B": "A corda transmite a mesma tração para os dois lados; a Equipe A vence porque o atrito que o chão exerce para trás nos pés de A supera o atrito nos pés de B.",
+        "C": "A Equipe B não exerce nenhuma força sobre a corda quando começa a escorregar.",
+        "D": "A 3ª Lei de Newton deixa de valer quando há aceleração no sistema.",
+        "E": "A força que a corda faz em A é sempre metade da força que faz em B."
+      },
+      "answer": "B",
+      "resolution": "Em uma corda ideal (massa desprezível), a tração é idêntica nos dois extremos! Quem decide o cabo de guerra não é quem puxa a corda mais forte isoladamente, mas quem consegue empurrar o **chão** com maior força de atrito (recebendo do chão a maior reação horizontal, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um astronauta de massa $80\\text{ kg}$ (já com traje) encontra-se parado flutuando fora de uma estação espacial, segurando uma ferramenta de massa $4\\text{ kg}$. Para retornar à escotilha, ele arremessa a ferramenta no sentido oposto aplicando sobre ela uma força média constante de $40\\text{ N}$ durante $0{,}4\\text{ s}$.",
+      "command": "Imediatamente após soltar a ferramenta, o módulo da velocidade adquirida pelo astronauta em direção à estação é:",
+      "options": {
+        "A": "$4{,}0\\text{ m/s}$.",
+        "B": "$0{,}5\\text{ m/s}$.",
+        "C": "$0{,}2\\text{ m/s}$.",
+        "D": "$2{,}0\\text{ m/s}$.",
+        "E": "$0{,}1\\text{ m/s}$."
+      },
+      "answer": "C",
+      "resolution": "Pela 3ª Lei de Newton, a ferramenta aplica uma reação de $40\\text{ N}$ no astronauta durante $0{,}4\\text{ s}$. Aceleração do astronauta: $a = \\frac{F}{m} = \\frac{40}{80} = 0{,}5\\text{ m/s}^2$. Velocidade adquirida em $0{,}4\\text{ s}$: $v = a\\cdot t = 0{,}5 \\cdot 0{,}4 = 0{,}2\\text{ m/s}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t04-l03-ak01",
+      "kind": "definicao",
+      "front": "Quais são as 5 características obrigatórias de um par **ação e reação** (3ª Lei de Newton)?",
+      "back": "1) Mesmo módulo; 2) Mesma direção; 3) Sentidos opostos; 4) Mesma natureza física; 5) Atuam simultaneamente em **corpos diferentes**."
+    },
+    {
+      "id": "fis-n1-t04-l03-ak02",
+      "kind": "pegadinha",
+      "front": "Por que a **Normal ($\\vec{N}$)** e o **Peso ($\\vec{P}$)** de um bloco sobre uma mesa NÃO são um par ação-reação?",
+      "back": "Porque atuam no **mesmo corpo** (o bloco) e têm **naturezas diferentes** (contato vs. gravitacional). Elas apenas se equilibram!"
+    },
+    {
+      "id": "fis-n1-t04-l03-ak03",
+      "kind": "pegadinha",
+      "front": "Onde está aplicada a reação da força **Peso** que a Terra exerce sobre um livro?",
+      "back": "No **centro da Terra** (o livro atrai gravitacionalmente a Terra para cima com a mesma força $P$!)."
+    },
+    {
+      "id": "fis-n1-t04-l03-ak04",
+      "kind": "relacao",
+      "front": "Por que um par ação e reação **nunca se anula**?",
+      "back": "Porque as duas forças atuam em **corpos diferentes** — só se somam (ou anulam) forças aplicadas sobre o mesmo corpo."
+    },
+    {
+      "id": "fis-n1-t04-l03-ak05",
+      "kind": "relacao",
+      "front": "Como um foguete consegue acelerar no **vácuo espacial**, onde não existe ar?",
+      "back": "Pela 3ª Lei de Newton: ao ejetar gases para trás, os gases exercem força de reação de igual módulo para frente sobre o foguete."
+    },
+    {
+      "id": "fis-n1-t04-l03-ak06",
+      "kind": "pegadinha",
+      "front": "Na colisão de um caminhão pesado com um carro leve, quem sofre maior força e quem sofre maior aceleração?",
+      "back": "**Força:** exatamente **igual** nos dois (3ª Lei). **Aceleração:** muito **maior no carro leve** ($a = F/m$, menor massa!)."
+    }
+  ]
+}

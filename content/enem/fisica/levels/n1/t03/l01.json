@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t03-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Aceleração escalar média, acelerado vs. retardado e v(t) = v₀ + a·t",
+  "subtitle": "Definição a_m = Δv/Δt (m/s²), regra dos sinais entre v e a, função horária da velocidade no MUV e inversão de sentido (v = 0)",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular e interpretar a **aceleração escalar média ($a_m = \\Delta v / \\Delta t$)** no SI ($\\text{m/s}^2$), entendendo-a como a variação de velocidade a cada segundo.",
+    "Classificar corretamente um movimento em **acelerado** (módulo de $v$ aumenta: $v$ e $a$ têm o **mesmo sinal**) ou **retardado** (módulo de $v$ diminui: $v$ e $a$ têm **sinais opostos**).",
+    "Aplicar a função horária da velocidade no MUV **$v(t) = v_0 + a\\cdot t$** para calcular velocidades futuras, tempos de frenagem ($v = 0$) e instantes de inversão de sentido."
+  ],
+  "prerequisites": ["fis-n1-t02-l04"],
+  "theory": {
+    "hook": "Quando a ficha técnica de um carro elétrico diz \"de $0$ a $108\\text{ km/h}$ ($30\\text{ m/s}$) em $3\\text{ segundos}$\", o que isso mede fisicamente? Mede a **aceleração escalar média**: a velocidade cresce $10\\text{ m/s}$ a cada segundo ($a = 10\\text{ m/s}^2$)! E atenção à pegadinha campeã: aceleração negativa **não** significa necessariamente que o carro está freando!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Aceleração Escalar Média e Função Horária da Velocidade (MUV)",
+        "latex": "a_m = \\frac{\\Delta v}{\\Delta t} = \\frac{v_f - v_i}{t_f - t_i}, \\qquad v(t) = v_0 + a\\cdot t, \\qquad \\begin{cases} v \\cdot a > 0 \\implies \\textbf{Acelerado} \\\\ v \\cdot a < 0 \\implies \\textbf{Retardado} \\end{cases}",
+        "variables": [
+          { "symbol": "a", "meaning": "Aceleração escalar constante e não nula no Movimento Uniformemente Variado (MUV)", "unitSI": "m/s²" },
+          { "symbol": "v_0", "meaning": "Velocidade escalar inicial no instante t = 0", "unitSI": "m/s" },
+          { "symbol": "v(t)", "meaning": "Velocidade escalar instantânea no instante t (zera no instante de parada ou inversão de sentido)", "unitSI": "m/s" }
+        ],
+        "proportionality": "No **MUV**, a velocidade varia **quantidades iguais em intervalos de tempo iguais**! Se $a = -4\\text{ m/s}^2$ e $v_0 = 20\\text{ m/s}$, a velocidade cai $4\\text{ m/s}$ por segundo ($20 \\to 16 \\to 12 \\to 8 \\to 4 \\to 0$ em $5\\text{ s}$).",
+        "conditions": "**Regra de ouro dos sinais:** um carro em marcha à ré ($v = -10\\text{ m/s}$) com aceleração $a = -2\\text{ m/s}^2$ passa a $-12\\text{ m/s}$, $-14\\text{ m/s}$... seu módulo **aumenta** — portanto é **retrógrado e ACELERADO** (mesmo com $a < 0$!)."
+      },
+      {
+        "type": "concept",
+        "title": "Frenagem, Inversão de Sentido e Conversão Obrigatória de km/h para m/s",
+        "intuition": "Em problemas de aceleração de carros e trens no ENEM, o enunciado quase sempre dá a velocidade em **$\\text{km/h}$** e o tempo em **segundos** (ex.: \"freia de $72\\text{ km/h}$ até parar em $4\\text{ s}$\")! Converta imediatamente $72\\text{ km/h} \\to 20\\text{ m/s}$ antes de dividir por $4\\text{ s}$ ($a = -5\\text{ m/s}^2$).",
+        "formalDefinition": "Diz-se que um móvel em MUV **inverte o sentido do movimento** no instante exato em que sua velocidade se anula ($v(t) = 0$) e muda de sinal logo em seguida (de positivo para negativo ou vice-versa), obtido por $t_{\\text{inv}} = -\\frac{v_0}{a}$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá v₀, v e Δt (ou a função v(t) = v₀ + a·t) e pede a aceleração, o tempo de frenagem ou a classificação do movimento.",
+        "rule": "1) Converta todas as velocidades para **$\\text{m/s}$** ($\\div 3{,}6$). 2) Use **$v = v_0 + a\\cdot t$** (com $v = 0$ se parar). 3) Para classificar em acelerado/retardado, olhe o **produto dos sinais de $v$ e $a$**: sinais iguais = **acelerado**; sinais opostos = **retardado**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t03-l01-ex01",
+      "title": "Calculando a desaceleração de um carro em frenagem de emergência",
+      "statement": "Um automóvel trafega a 108 km/h quando o motorista aciona os freios, imprimindo desaceleração constante até parar completamente em 6,0 s. Determine a aceleração escalar do automóvel (em m/s²) e sua velocidade após 2,0 s de frenagem.",
+      "extractedData": [
+        "$v_0 = 108\\text{ km/h} = 30\\text{ m/s}$",
+        "$v_f = 0\\text{ m/s}$ em $\\Delta t = 6{,}0\\text{ s}$"
+      ],
+      "strategy": "Converter $v_0$ para $\\text{m/s}$, calcular $a = (v_f - v_0)/\\Delta t$ e substituir $t = 2{,}0\\text{ s}$ em $v(t) = v_0 + at$.",
+      "steps": [
+        {
+          "reasoning": "Convertemos $v_0 = 108 / 3{,}6 = 30\\text{ m/s}$ e calculamos a aceleração escalar:",
+          "expression": "$a = \\frac{v_f - v_0}{\\Delta t} = \\frac{0 - 30}{6{,}0} = -5{,}0\\text{ m/s}^2$"
+        },
+        {
+          "reasoning": "Calculamos a velocidade em $t = 2{,}0\\text{ s}$ usando $v(t) = 30 - 5t$:",
+          "expression": "$v(2) = 30 - 5(2) = 20\\text{ m/s} = 72\\text{ km/h}$"
+        }
+      ],
+      "sanityCheck": "Como $v > 0$ e $a < 0$, os sinais são opostos (movimento retardado) e a velocidade cai $5\\text{ m/s}$ a cada segundo: $30 \\to 25 \\to 20 \\to 15 \\to 10 \\to 5 \\to 0$ ✓!",
+      "conclusion": "A aceleração é −5,0 m/s² e a velocidade após 2,0 s é 20 m/s (72 km/h)."
+    },
+    {
+      "id": "fis-n1-t03-l01-ex02",
+      "title": "Analisando inversão de sentido e classificação em v(t) = −12 + 3t",
+      "statement": "Um móvel em MUV obedece à equação da velocidade v(t) = −12 + 3t (no SI). Em qual instante o móvel inverte o sentido do movimento? Classifique o movimento nos instantes t = 2 s e t = 6 s.",
+      "extractedData": [
+        "$v_0 = -12\\text{ m/s}$, $a = +3\\text{ m/s}^2$"
+      ],
+      "strategy": "Zerar $v(t) = 0$ para achar o instante de inversão e comparar os sinais de $v(t)$ e $a$ em $t = 2\\text{ s}$ e $t = 6\\text{ s}$.",
+      "steps": [
+        {
+          "reasoning": "Achamos o instante de inversão impondo $v(t) = 0$:",
+          "expression": "$-12 + 3t = 0 \\implies 3t = 12 \\implies t_{\\text{inv}} = 4\\text{ s}$"
+        },
+        {
+          "reasoning": "Avaliamos $v(2)$ e $v(6)$ e comparamos o sinal de $v$ com $a = +3 > 0$:",
+          "expression": "$v(2) = -6\\text{ m/s} \\;(v<0, a>0 \\implies \\text{retrógrado retardado}); \\qquad v(6) = +6\\text{ m/s} \\;(v>0, a>0 \\implies \\text{progressivo acelerado})$"
+        }
+      ],
+      "sanityCheck": "Antes de $4\\text{ s}$ o móvel freia andando para trás ($|-12| \\to |-6| \\to 0$); após $4\\text{ s}$ acelera para frente ($0 \\to +6$) ✓!",
+      "conclusion": "Inverte o sentido em t = 4 s; em t = 2 s é retrógrado retardado e em t = 6 s é progressivo acelerado."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t03-l01-tr01",
+      "title": "Achar que aceleração negativa (a < 0) significa SEMPRE que o corpo está freando",
+      "mistake": "Ver $a = -4\\text{ m/s}^2$ e marcar \"movimento retardado\" sem conferir o sinal da velocidade $v$.",
+      "fix": "Se **$v < 0$ e $a < 0$**, o corpo está ganhando rapidez no sentido negativo (**retrógrado ACELERADO**)! Olhe sempre o **par de sinais $(v, a)$**."
+    },
+    {
+      "id": "fis-n1-t03-l01-tr02",
+      "title": "Dividir km/h diretamente por segundos ao calcular aceleração",
+      "mistake": "Para um carro que vai de $0$ a $90\\text{ km/h}$ em $5\\text{ s}$, fazer $90 / 5 = 18\\text{ m/s}^2$ em vez de converter $90\\text{ km/h} = 25\\text{ m/s}$ ($25 / 5 = 5\\text{ m/s}^2$).",
+      "fix": "Para obter **$\\text{m/s}^2$**, converta obrigatoriamente a velocidade para **$\\text{m/s}$** ($\\div 3{,}6$) antes de dividir pelo tempo em segundos!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t03-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um veículo parte do repouso ($v_0 = 0$) e atinge $72\\text{ km/h}$ em $4\\text{ s}$ com aceleração constante. Sua aceleração escalar, no SI, vale:",
+      "options": {
+        "A": "$18\\text{ m/s}^2$.",
+        "B": "$5\\text{ m/s}^2$.",
+        "C": "$20\\text{ m/s}^2$.",
+        "D": "$4\\text{ m/s}^2$.",
+        "E": "$2{,}5\\text{ m/s}^2$."
+      },
+      "answer": "B",
+      "resolution": "Convertemos $72\\text{ km/h} \\div 3{,}6 = 20\\text{ m/s}$. Aplicando $a = \\frac{\\Delta v}{\\Delta t} = \\frac{20 - 0}{4} = 5\\text{ m/s}^2$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um móvel possui, em determinado instante, velocidade escalar $v = -15\\text{ m/s}$ e aceleração escalar $a = -3\\text{ m/s}^2$. Nesse instante, o movimento é classificado como:",
+      "options": {
+        "A": "Retrógrado e acelerado.",
+        "B": "Retrógrado e retardado.",
+        "C": "Progressivo e acelerado.",
+        "D": "Progressivo e retardado.",
+        "E": "Uniforme e retrógrado."
+      },
+      "answer": "A",
+      "resolution": "Como $v < 0$, o movimento é **retrógrado**; como $v$ e $a$ têm o **mesmo sinal** ($v\\cdot a > 0$), o módulo da velocidade aumenta, logo é **acelerado** (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t03-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "A velocidade de um trem em frenagem uniforme é dada por $v(t) = 24 - 1{,}5t$ (no SI). Após quantos segundos esse trem para completamente?",
+      "options": {
+        "A": "$12\\text{ s}$.",
+        "B": "$16\\text{ s}$.",
+        "C": "$24\\text{ s}$.",
+        "D": "$8\\text{ s}$.",
+        "E": "$36\\text{ s}$."
+      },
+      "answer": "B",
+      "resolution": "O trem para quando $v(t) = 0$: $24 - 1{,}5t = 0 \\implies 1{,}5t = 24 \\implies t = \\frac{24}{1{,}5} = 16\\text{ s}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um avião na pista de decolagem parte do repouso com aceleração constante de $3{,}0\\text{ m/s}^2$. Qual velocidade (em **$\\text{km/h}$**) ele atinge exatamente $20\\text{ s}$ após iniciar a corrida?",
+      "options": {
+        "A": "$60\\text{ km/h}$.",
+        "B": "$180\\text{ km/h}$.",
+        "C": "$216\\text{ km/h}$.",
+        "D": "$108\\text{ km/h}$.",
+        "E": "$240\\text{ km/h}$."
+      },
+      "answer": "C",
+      "resolution": "Calculamos no SI: $v = v_0 + at = 0 + 3{,}0 \\cdot 20 = 60\\text{ m/s}$. Convertendo para $\\text{km/h}$ ($\\times 3{,}6$): $60 \\times 3{,}6 = 216\\text{ km/h}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t03-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um automóvel esportivo de teste passa de $36\\text{ km/h}$ para $144\\text{ km/h}$ em uma retomada de velocidade que dura exatamente $5{,}0\\text{ s}$ em linha reta.",
+      "command": "A aceleração escalar média desse automóvel durante a retomada vale:",
+      "options": {
+        "A": "$21{,}6\\text{ m/s}^2$.",
+        "B": "$8{,}0\\text{ m/s}^2$.",
+        "C": "$4{,}0\\text{ m/s}^2$.",
+        "D": "$6{,}0\\text{ m/s}^2$.",
+        "E": "$10{,}0\\text{ m/s}^2$."
+      },
+      "answer": "D",
+      "resolution": "Convertemos ambas as velocidades para $\\text{m/s}$: $v_i = 36 / 3{,}6 = 10\\text{ m/s}$ e $v_f = 144 / 3{,}6 = 40\\text{ m/s}$. Logo $a_m = \\frac{40 - 10}{5{,}0} = \\frac{30}{5{,}0} = 6{,}0\\text{ m/s}^2$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t03-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Durante um teste de impacto (crash test), um automóvel colide contra uma barreira rígida a $54\\text{ km/h}$ ($15\\text{ m/s}$) e chega ao repouso completo em apenas $0{,}15\\text{ s}$.",
+      "command": "O módulo da aceleração escalar média (desaceleração) sofrida pelo veículo durante a colisão, em múltiplos da aceleração da gravidade ($g = 10\\text{ m/s}^2$), é:",
+      "options": {
+        "A": "$1{,}5\\,g$.",
+        "B": "$5\\,g$.",
+        "C": "$36\\,g$.",
+        "D": "$20\\,g$.",
+        "E": "$10\\,g$."
+      },
+      "answer": "E",
+      "resolution": "Calculamos o módulo da desaceleração: $|a_m| = \\frac{15}{0{,}15} = 100\\text{ m/s}^2$. Dividindo por $g = 10\\text{ m/s}^2$, obtemos $\\frac{100}{10} = 10\\,g$ (dez vezes a gravidade, alternativa E)."
+    },
+    {
+      "id": "fis-n1-t03-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um trem do metrô sai da Estação 1 partindo do repouso com aceleração constante de $1{,}2\\text{ m/s}^2$ durante $15\\text{ s}$, mantém a velocidade atingida constante por alguns minutos e depois freia com desaceleração constante de módulo $1{,}5\\text{ m/s}^2$ até parar na Estação 2.",
+      "command": "A velocidade máxima atingida pelo trem e o tempo gasto apenas na etapa de frenagem são, respectivamente:",
+      "options": {
+        "A": "$18\\text{ m/s}$ e $12\\text{ s}$.",
+        "B": "$18\\text{ m/s}$ e $15\\text{ s}$.",
+        "C": "$22{,}5\\text{ m/s}$ e $15\\text{ s}$.",
+        "D": "$15\\text{ m/s}$ e $10\\text{ s}$.",
+        "E": "$18\\text{ m/s}$ e $27\\text{ s}$."
+      },
+      "answer": "A",
+      "resolution": "Na aceleração: $v_{\\text{máx}} = 0 + 1{,}2 \\cdot 15 = 18\\text{ m/s}$. Na frenagem até $v = 0$ com $a = -1{,}5\\text{ m/s}^2$: $0 = 18 - 1{,}5t \\implies t = \\frac{18}{1{,}5} = 12\\text{ s}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t03-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma esfera sobe uma rampa inclinada lisa, desacelera até parar instantaneamente no ponto mais alto e volta a descer pela mesma rampa, sempre sob aceleração constante de $-2{,}0\\text{ m/s}^2$ (orientação positiva subindo a rampa). No instante $t = 0$, sua velocidade inicial é $+8{,}0\\text{ m/s}$.",
+      "command": "Qual é a velocidade da esfera no instante $t = 6{,}0\\text{ s}$ e qual a classificação de seu movimento nesse instante?",
+      "options": {
+        "A": "$-4{,}0\\text{ m/s}$, retrógrado e retardado.",
+        "B": "$-4{,}0\\text{ m/s}$, retrógrado e acelerado.",
+        "C": "$+4{,}0\\text{ m/s}$, progressivo e retardado.",
+        "D": "$-12{,}0\\text{ m/s}$, retrógrado e acelerado.",
+        "E": "$0\\text{ m/s}$, em repouso permanente."
+      },
+      "answer": "B",
+      "resolution": "Pela função horária $v(t) = 8 - 2t$: em $t = 6\\text{ s}$, $v(6) = 8 - 12 = -4{,}0\\text{ m/s}$. Como $v < 0$ (descendo, retrógrado) e $a = -2{,}0 < 0$ (mesmo sinal de $v$), a esfera está descendo cada vez mais rápido: **retrógrado e acelerado** (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um guepardo em repouso avista uma presa e acelera a $8{,}0\\text{ m/s}^2$ até atingir sua velocidade de pico de $28\\text{ m/s}$. No mesmo instante da largada do guepardo, uma moto de filmagem que já vinha a $12\\text{ m/s}$ acelera a $4{,}0\\text{ m/s}^2$.",
+      "command": "Após quantos segundos da largada o guepardo e a moto atingem exatamente a **mesma velocidade**?",
+      "options": {
+        "A": "$2{,}0\\text{ s}$.",
+        "B": "$4{,}0\\text{ s}$.",
+        "C": "$3{,}0\\text{ s}$.",
+        "D": "$3{,}5\\text{ s}$.",
+        "E": "$1{,}5\\text{ s}$."
+      },
+      "answer": "C",
+      "resolution": "Igualamos as funções horárias de velocidade: $v_{\\text{guep}}(t) = 8t$ e $v_{\\text{moto}}(t) = 12 + 4t \\implies 8t = 12 + 4t \\implies 4t = 12 \\implies t = 3{,}0\\text{ s}$. Conferindo se o guepardo já não atingiu o pico: $v(3) = 24\\text{ m/s} < 28\\text{ m/s}$ ✓ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t03-l01-ak01",
+      "kind": "formula",
+      "front": "Quais são a fórmula da aceleração escalar média e a função horária da velocidade no MUV?",
+      "back": "$a_m = \\frac{\\Delta v}{\\Delta t}$ (em $\\text{m/s}^2$) e $v(t) = v_0 + a\\cdot t$ (para aceleração constante $a$)."
+    },
+    {
+      "id": "fis-n1-t03-l01-ak02",
+      "kind": "pegadinha",
+      "front": "Como distinguir movimento **acelerado** de **retardado** usando os sinais de $v$ e $a$?",
+      "back": "**Mesmo sinal** ($v \\cdot a > 0$): **acelerado** ($|v|$ aumenta). **Sinais opostos** ($v \\cdot a < 0$): **retardado** ($|v|$ diminui)."
+    },
+    {
+      "id": "fis-n1-t03-l01-ak03",
+      "kind": "pegadinha",
+      "front": "Um corpo com $v = -10\\text{ m/s}$ e $a = -2\\text{ m/s}^2$ está freando ou acelerando?",
+      "back": "Está **acelerando** (no sentido negativo — retrógrado acelerado), pois $v$ e $a$ têm o mesmo sinal e $|v|$ cresce ($10 \\to 12 \\to 14\\text{ m/s}$)."
+    },
+    {
+      "id": "fis-n1-t03-l01-ak04",
+      "kind": "definicao",
+      "front": "O que significa fisicamente uma aceleração constante de $4\\text{ m/s}^2$?",
+      "back": "Significa que a velocidade escalar do móvel aumenta exatamente **$4\\text{ m/s}$ a cada $1\\text{ segundo}$**."
+    },
+    {
+      "id": "fis-n1-t03-l01-ak05",
+      "kind": "relacao",
+      "front": "Como determinar o instante exato de **inversão de sentido** de um móvel em MUV?",
+      "back": "Basta igualar a função da velocidade a zero: $v(t) = v_0 + at = 0 \\implies t_{\\text{inv}} = -\\frac{v_0}{a}$."
+    },
+    {
+      "id": "fis-n1-t03-l01-ak06",
+      "kind": "relacao",
+      "front": "Qual conversão é obrigatória antes de calcular $a_m$ em $\\text{m/s}^2$ quando o enunciado dá $v$ em $\\text{km/h}$ e $t$ em $\\text{s}$?",
+      "back": "Dividir as velocidades em $\\text{km/h}$ por **$3{,}6$** para passá-las a $\\text{m/s}$ antes de dividir por $\\Delta t$."
+    }
+  ]
+}

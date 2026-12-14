@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t02-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Movimento Uniforme (MU): função horária, encontros e tempo de reação",
+  "subtitle": "Equação horária s(t) = s₀ + v·t, movimento progressivo vs. retrógrado, encontro de móveis (s_A = s_B) e perseguições",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Escrever e interpretar a **função horária da posição no Movimento Uniforme (MU)**: $s(t) = s_0 + v\\cdot t$, extraindo diretamente a posição inicial $s_0$ e a velocidade constante $v$ (com sinal).",
+    "Classificar um MU como **progressivo** ($v > 0$, a favor da orientação da trajetória) ou **retrógrado** ($v < 0$, contra a orientação) e determinar o instante de passagem pela origem ($s = 0$).",
+    "Resolver problemas de **encontro e perseguição** igualando $s_A(t) = s_B(t)$ ou aplicando o atalho da velocidade relativa ($t = d_0 / v_{\\text{rel}}$), incluindo atraso de largada e tempo de reação."
+  ],
+  "prerequisites": ["fis-n1-t02-l02"],
+  "theory": {
+    "hook": "Dois trens partem simultaneamente de cidades separadas por $300\\text{ km}$, um indo ao encontro do outro a $80\\text{ km/h}$ e $70\\text{ km/h}$. Onde e quando eles se cruzam? Você pode montar as duas funções horárias $s_A(t) = s_B(t)$ — ou simplesmente notar que eles se aproximam a $80 + 70 = 150\\text{ km/h}$ e vão se encontrar em $300 / 150 = 2\\text{ horas}$! No **Movimento Uniforme (MU)**, a física é linear, limpa e direta.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Função Horária do Movimento Uniforme (MU) e Condição de Encontro",
+        "latex": "s(t) = s_0 + v\\cdot t, \\qquad \\text{Encontro: } s_A(t) = s_B(t) \\iff t_{\\text{enc}} = \\frac{d_0}{v_{\\text{rel}}}",
+        "variables": [
+          { "symbol": "s_0", "meaning": "Posição inicial do móvel no instante t = 0", "unitSI": "m" },
+          { "symbol": "v", "meaning": "Velocidade escalar constante e não nula (v > 0: progressivo; v < 0: retrógrado)", "unitSI": "m/s" },
+          { "symbol": "d_0", "meaning": "Distância inicial entre dois móveis que partem juntos (t = 0) em rota de encontro ou perseguição", "unitSI": "m" }
+        ],
+        "proportionality": "No MU, o móvel percorre **distâncias iguais em intervalos de tempos iguais** ($a = 0$, velocidade constante). A função $s(t) = s_0 + vt$ é exatamente uma **função afim** $y = b + ax$ onde a velocidade $v$ é a taxa de variação!",
+        "conditions": "**Cuidado com largadas em instantes diferentes!** Se o móvel $B$ parte $t_1$ segundos *depois* do móvel $A$, primeiro calcule onde $A$ já está quando $B$ liga o motor (a nova separação inicial $d_0$) — ou use $(t - t_1)$ na função de $B$!"
+      },
+      {
+        "type": "concept",
+        "title": "Movimento Progressivo vs. Retrógrado e Tempo de Reação",
+        "intuition": "O sinal de $v$ indica apenas o **sentido** em relação ao eixo escolhido (não tem nada a ver com acelerar ou frear!): em $s(t) = 120 - 15t$ (SI), o móvel parte de $s_0 = 120\\text{ m}$ e se desloca no sentido negativo (**retrógrado**) com rapidez constante de $15\\text{ m/s}$, cruzando a origem ($s = 0$) em $t = 120 / 15 = 8\\text{ s}$.",
+        "formalDefinition": "No trânsito (tema recorrente do ENEM), durante o **tempo de reação** (tipicamente $0{,}5\\text{ s}$ a $1{,}0\\text{ s}$ — ou mais sob efeito de álcool/celular), o motorista ainda não pisou no freio, logo o veículo percorre a **distância de reação** em **Movimento Uniforme**: $d_{\\text{reação}} = v \\cdot t_{\\text{reação}}$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve dois móveis em MU (encontro em sentidos opostos ou perseguição no mesmo sentido), podendo um deles sair depois.",
+        "rule": "1) Se saem **juntos**, use o atalho **$t = \\frac{d_0}{v_{\\text{rel}}}$** (soma as velocidades se opostos; subtrai se perseguição) e substitua $t$ em $s_A(t)$ para achar a posição! 2) Se o segundo sai **depois**, avance primeiro o primeiro móvel durante o atraso para atualizar $d_0$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t02-l03-ex01",
+      "title": "Encontro de dois móveis com funções horárias dadas no SI",
+      "statement": "Dois ciclistas percorrem uma ciclovia reta obedecendo às funções horárias (no SI): s_A(t) = 20 + 6t e s_B(t) = 140 − 4t. Determine o instante e a posição em que os ciclistas se cruzam.",
+      "extractedData": [
+        "Ciclista A: $s_0 = 20\\text{ m}$, $v_A = +6\\text{ m/s}$ (progressivo)",
+        "Ciclista B: $s_0 = 140\\text{ m}$, $v_B = -4\\text{ m/s}$ (retrógrado)"
+      ],
+      "strategy": "Igualar $s_A(t) = s_B(t)$ para encontrar o instante $t_{\\text{enc}}$ e substituir em qualquer uma das duas funções para obter a posição.",
+      "steps": [
+        {
+          "reasoning": "Igualamos as posições $s_A(t) = s_B(t)$ e isolamos $t$:",
+          "expression": "$20 + 6t = 140 - 4t \\implies 10t = 120 \\implies t_{\\text{enc}} = 12\\text{ s}$"
+        },
+        {
+          "reasoning": "Substituímos $t = 12\\text{ s}$ em $s_A(t)$ (e conferimos em $s_B(t)$):",
+          "expression": "$s_{\\text{enc}} = 20 + 6(12) = 20 + 72 = 92\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Conferindo em B: $140 - 4(12) = 140 - 48 = 92\\text{ m}$ ✓! (E pelo atalho: $d_0 = 120\\text{ m}$, $v_{\\text{rel}} = 6 + 4 = 10\\text{ m/s} \\implies t = 12\\text{ s}$ ✓!)",
+      "conclusion": "Os ciclistas se cruzam em t = 12 s na posição s = 92 m."
+    },
+    {
+      "id": "fis-n1-t02-l03-ex02",
+      "title": "Perseguição com atraso de largada em rodovia",
+      "statement": "Um caminhão passa por um posto policial a 60 km/h em movimento uniforme. Exatamente 30 minutos depois, uma viatura parte do mesmo posto no mesmo sentido a 90 km/h para alcançá-lo. Quanto tempo após a saída da viatura ocorre o alcance e a que distância do posto?",
+      "extractedData": [
+        "Atraso da viatura: $\\Delta t_0 = 30\\text{ min} = 0{,}5\\text{ h}$",
+        "$v_{\\text{cam}} = 60\\text{ km/h}$, $v_{\\text{viat}} = 90\\text{ km/h}$ (mesmo sentido)"
+      ],
+      "strategy": "Calcular a vantagem $d_0$ acumulada pelo caminhão durante os $30\\text{ min}$ e aplicar $t = d_0 / v_{\\text{rel}}$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a distância percorrida pelo caminhão antes de a viatura sair:",
+          "expression": "$d_0 = v_{\\text{cam}} \\cdot 0{,}5\\text{ h} = 60 \\cdot 0{,}5 = 30\\text{ km}$"
+        },
+        {
+          "reasoning": "Calculamos o tempo de perseguição com $v_{\\text{rel}} = 90 - 60 = 30\\text{ km/h}$ e a distância total do posto:",
+          "expression": "$t = \\frac{30}{30} = 1{,}0\\text{ h}; \\qquad s = v_{\\text{viat}} \\cdot t = 90 \\cdot 1{,}0 = 90\\text{ km}$"
+        }
+      ],
+      "sanityCheck": "O caminhão rodou $0{,}5 + 1{,}0 = 1{,}5\\text{ h}$ a $60\\text{ km/h} \\implies 90\\text{ km}$ — bate exatamente com os $90\\text{ km}$ da viatura ✓!",
+      "conclusion": "A viatura alcança o caminhão 1,0 hora após sua partida, a 90 km do posto."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t02-l03-tr01",
+      "title": "Usar t = 0 para ambos os móveis quando o segundo sai atrasado",
+      "mistake": "Escrever $s_A = 60t$ e $s_B = 90t$ quando $B$ saiu $30\\text{ min}$ depois, concluindo que eles só se encontraram em $t = 0$.",
+      "fix": "Sempre **adiante o 1º móvel durante o tempo de atraso** para achar a distância $d_0$ no instante em que o 2º móvel começa a andar!"
+    },
+    {
+      "id": "fis-n1-t02-l03-tr02",
+      "title": "Achar que velocidade negativa no MU significa 'está freando'",
+      "mistake": "Ler $s(t) = 80 - 10t$ e afirmar que o móvel está desacelerando porque aparece o sinal de menos.",
+      "fix": "No MU a velocidade é **constante** (não freia nem acelera!). O sinal negativo indica apenas **movimento retrógrado** (sentido contrário ao da orientação do eixo)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t02-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um móvel realiza Movimento Uniforme segundo a equação $s(t) = -30 + 15t$ (no SI). Sua posição inicial $s_0$, sua velocidade $v$ e o instante em que passa pela origem ($s = 0$) são, respectivamente:",
+      "options": {
+        "A": "$15\\text{ m}$, $-30\\text{ m/s}$ e $0{,}5\\text{ s}$.",
+        "B": "$-30\\text{ m}$, $+15\\text{ m/s}$ e $2\\text{ s}$.",
+        "C": "$-30\\text{ m}$, $-15\\text{ m/s}$ e $2\\text{ s}$.",
+        "D": "$30\\text{ m}$, $+15\\text{ m/s}$ e $2\\text{ s}$.",
+        "E": "$-30\\text{ m}$, $+15\\text{ m/s}$ e $45\\text{ s}$."
+      },
+      "answer": "B",
+      "resolution": "Comparando com $s = s_0 + vt$: $s_0 = -30\\text{ m}$ e $v = +15\\text{ m/s}$. Para $s = 0$: $-30 + 15t = 0 \\implies t = 2\\text{ s}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um corpo descreve um MU com função horária $s(t) = 100 - 20t$ (no SI). Esse movimento é classificado como:",
+      "options": {
+        "A": "Progressivo e acelerado.",
+        "B": "Retrógrado e retardado.",
+        "C": "Retrógrado com velocidade constante de módulo $20\\text{ m/s}$.",
+        "D": "Progressivo com velocidade constante de $100\\text{ m/s}$.",
+        "E": "Retrógrado com aceleração de $-20\\text{ m/s}^2$."
+      },
+      "answer": "C",
+      "resolution": "Trata-se de função de 1º grau (MU, logo aceleração nula e velocidade constante); como $v = -20\\text{ m/s} < 0$, o movimento é retrógrado de módulo $20\\text{ m/s}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t02-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Dois corredores partem simultaneamente dos marcos $0\\text{ m}$ e $300\\text{ m}$ de uma pista reta, correndo um ao encontro do outro com velocidades constantes de $6\\text{ m/s}$ e $4\\text{ m/s}$. Após quantos segundos eles se encontram?",
+      "options": {
+        "A": "$150\\text{ s}$.",
+        "B": "$30\\text{ s}$.",
+        "C": "$50\\text{ s}$.",
+        "D": "$75\\text{ s}$.",
+        "E": "$25\\text{ s}$."
+      },
+      "answer": "B",
+      "resolution": "Em sentidos opostos, a velocidade relativa de aproximação é $v_{\\text{rel}} = 6 + 4 = 10\\text{ m/s}$. Logo $t = \\frac{d_0}{v_{\\text{rel}}} = \\frac{300}{10} = 30\\text{ s}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um carro $A$ passa pelo marco $\\text{km } 10$ a $80\\text{ km/h}$ no mesmo instante em que um carro $B$ passa pelo marco $\\text{km } 50$ a $60\\text{ km/h}$, ambos no mesmo sentido em MU. Em qual marco quilométrico o carro $A$ alcança o carro $B$?",
+      "options": {
+        "A": "$\\text{km } 120$.",
+        "B": "$\\text{km } 160$.",
+        "C": "$\\text{km } 170$.",
+        "D": "$\\text{km } 140$.",
+        "E": "$\\text{km } 90$."
+      },
+      "answer": "C",
+      "resolution": "Separação inicial $d_0 = 50 - 10 = 40\\text{ km}$; velocidade relativa $v_{\\text{rel}} = 80 - 60 = 20\\text{ km/h} \\implies t = 40/20 = 2\\text{ h}$. Posição de encontro: $s_A(2) = 10 + 80(2) = 170\\text{ km}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t02-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Estudos de segurança viária mostram que o tempo médio de reação de um motorista atento é $0{,}7\\text{ s}$, mas sobe para $1{,}5\\text{ s}$ se ele estiver lendo uma mensagem no celular. Considere um carro trafegando a $72\\text{ km/h}$ ($20\\text{ m/s}$) em linha reta.",
+      "command": "Quantos metros **a mais** o carro percorre (ainda sem acionar os freios!) quando o motorista está distraído no celular em comparação ao motorista atento?",
+      "options": {
+        "A": "$14\\text{ m}$.",
+        "B": "$30\\text{ m}$.",
+        "C": "$57{,}6\\text{ m}$.",
+        "D": "$16\\text{ m}$.",
+        "E": "$20\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "A diferença no tempo de reação é $\\Delta t = 1{,}5 - 0{,}7 = 0{,}8\\text{ s}$. Em MU a $20\\text{ m/s}$, a distância extra percorrida sem frear vale $\\Delta d = 20 \\times 0{,}8 = 16\\text{ m}$ (quase o comprimento de $4$ carros, alternativa D)."
+    },
+    {
+      "id": "fis-n1-t02-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Durante uma tempestade, um observador vê o clarão de um raio (propagação da luz praticamente instantânea) e escuta o trovão exatamente $4{,}5\\text{ s}$ depois. Considere a velocidade do som no ar constante e igual a $340\\text{ m/s}$.",
+      "command": "A que distância aproximada do observador ocorreu a descarga elétrica?",
+      "options": {
+        "A": "$75{,}6\\text{ m}$.",
+        "B": "$1\\,360\\text{ m}$.",
+        "C": "$1\\,700\\text{ m}$.",
+        "D": "$1\\,200\\text{ m}$.",
+        "E": "$1\\,530\\text{ m}$."
+      },
+      "answer": "E",
+      "resolution": "Como o som viaja em MU no ar homogêneo a $340\\text{ m/s}$ durante $4{,}5\\text{ s}$: $d = v_{\\text{som}} \\cdot \\Delta t = 340 \\times 4{,}5 = 1\\,530\\text{ m}$ (cerca de $1{,}53\\text{ km}$, alternativa E)."
+    },
+    {
+      "id": "fis-n1-t02-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um navio utiliza um sonar para medir a profundidade do oceano, emitindo um pulso sonoro verticalmente para baixo na água ($v_{\\text{som}} = 1\\,500\\text{ m/s}$). O eco refletido no fundo do mar retorna ao receptor do navio $2{,}4\\text{ s}$ após a emissão.",
+      "command": "A profundidade local do oceano abaixo do navio é:",
+      "options": {
+        "A": "$1\\,800\\text{ m}$.",
+        "B": "$3\\,600\\text{ m}$.",
+        "C": "$900\\text{ m}$.",
+        "D": "$1\\,250\\text{ m}$.",
+        "E": "$625\\text{ m}$."
+      },
+      "answer": "A",
+      "resolution": "Atenção ao **eco (ida e volta)**! O pulso percorre $2h$ em $2{,}4\\text{ s}$ (ou $h$ em $1{,}2\\text{ s}$): $h = v \\cdot \\frac{\\Delta t}{2} = 1\\,500 \\times 1{,}2 = 1\\,800\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t02-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Duas cidades, Alfa e Beta, distam $420\\text{ km}$ por uma rodovia reta. Às $8\\text{h}00$, um ônibus parte de Alfa rumo a Beta a $80\\text{ km/h}$. Às $9\\text{h}00$, um carro parte de Beta rumo a Alfa a $90\\text{ km/h}$, ambos em movimento uniforme.",
+      "command": "A que horas o carro e o ônibus se cruzam na rodovia?",
+      "options": {
+        "A": "$10\\text{h}30$.",
+        "B": "$11\\text{h}00$.",
+        "C": "$11\\text{h}30$.",
+        "D": "$10\\text{h}00$.",
+        "E": "$12\\text{h}00$."
+      },
+      "answer": "B",
+      "resolution": "Entre $8\\text{h}$ e $9\\text{h}$ o ônibus anda $80\\text{ km}$, reduzindo a distância entre eles às $9\\text{h}$ para $d_0 = 420 - 80 = 340\\text{ km}$. A partir das $9\\text{h}$, a aproximação ocorre a $v_{\\text{rel}} = 80 + 90 = 170\\text{ km/h} \\implies t = 340 / 170 = 2\\text{ h}$. Logo se cruzam às $9\\text{h} + 2\\text{h} = 11\\text{h}00$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um atleta corre em uma pista retilínea a $18\\text{ km/h}$ ($5\\text{ m/s}$). Exatamente $20\\text{ s}$ após ele passar pela linha de partida, um ciclista sai da mesma linha e no mesmo sentido a $36\\text{ km/h}$ ($10\\text{ m/s}$) para entregar-lhe uma garrafa de água.",
+      "command": "A que distância da linha de partida o ciclista alcança o corredor?",
+      "options": {
+        "A": "$100\\text{ m}$.",
+        "B": "$150\\text{ m}$.",
+        "C": "$200\\text{ m}$.",
+        "D": "$300\\text{ m}$.",
+        "E": "$250\\text{ m}$."
+      },
+      "answer": "C",
+      "resolution": "Nos $20\\text{ s}$ de vantagem, o corredor avança $d_0 = 5 \\times 20 = 100\\text{ m}$. Depois o ciclista aproxima-se a $v_{\\text{rel}} = 10 - 5 = 5\\text{ m/s}$, levando $t = 100 / 5 = 20\\text{ s}$ para alcançá-lo. Distância percorrida pelo ciclista: $s = 10 \\times 20 = 200\\text{ m}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t02-l03-ak01",
+      "kind": "formula",
+      "front": "Qual é a função horária da posição do **Movimento Uniforme (MU)** e o que significa cada termo?",
+      "back": "$s(t) = s_0 + v\\cdot t$: $s_0$ é a posição em $t = 0$ e $v$ é a velocidade escalar constante (aceleração $a = 0$)."
+    },
+    {
+      "id": "fis-n1-t02-l03-ak02",
+      "kind": "definicao",
+      "front": "No MU, o que distingue movimento **progressivo** de movimento **retrógrado**?",
+      "back": "**Progressivo:** $v > 0$ (a favor da orientação do eixo). **Retrógrado:** $v < 0$ (contra a orientação do eixo)."
+    },
+    {
+      "id": "fis-n1-t02-l03-ak03",
+      "kind": "formula",
+      "front": "Como determinar rapidamente o instante de encontro de dois móveis que partem juntos separados por $d_0$?",
+      "back": "$t_{\\text{enc}} = \\frac{d_0}{v_{\\text{rel}}}$ (ou igualando $s_A(t) = s_B(t)$), somando velocidades se opostos e subtraindo se mesmo sentido."
+    },
+    {
+      "id": "fis-n1-t02-l03-ak04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM (sonar/eco): um pulso sonoro leva $\\Delta t$ para ir até o fundo do mar e voltar. Qual é a profundidade $h$?",
+      "back": "$h = \\frac{v_{\\text{som}} \\cdot \\Delta t}{2}$ — nunca esqueça de **dividir por $2$** porque o som percorre ida e volta ($2h$)!"
+    },
+    {
+      "id": "fis-n1-t02-l03-ak05",
+      "kind": "relacao",
+      "front": "Em um problema de encontro/perseguição onde o 2º móvel parte **depois** do 1º, qual é o primeiro passo obrigatório?",
+      "back": "Calcular quanto o 1º móvel andou durante o atraso para encontrar a **nova distância inicial $d_0$** no instante em que o 2º móvel parte."
+    },
+    {
+      "id": "fis-n1-t02-l03-ak06",
+      "kind": "definicao",
+      "front": "Que tipo de movimento o carro executa durante o **tempo de reação** do motorista antes de pisar no freio?",
+      "back": "**Movimento Uniforme (MU):** a velocidade ainda permanece constante, gerando $d_{\\text{reação}} = v \\cdot t_{\\text{reação}}$."
+    }
+  ]
+}

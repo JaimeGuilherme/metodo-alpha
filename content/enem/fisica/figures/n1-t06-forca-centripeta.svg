@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" rx="12" fill="#0f172a"/>
+  <text x="320" y="28" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Dinâmica Curvilínea: Força Centrípeta em Curva Plana vs. Inclinada</text>
+
+  <!-- Painel Esquerdo: Curva Plana (vista superior) -->
+  <rect x="18" y="42" width="294" height="240" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="165" y="64" fill="#38bdf8" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">1. Curva Plana (Atrito Estático = F_cp)</text>
+
+  <!-- Arco da curva -->
+  <path d="M 65 215 A 120 120 0 0 1 255 110" fill="none" stroke="#475569" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 65 215 A 120 120 0 0 1 255 110" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,5"/>
+
+  <!-- Centro da curva O -->
+  <circle cx="210" cy="210" r="4" fill="#f8fafc"/>
+  <text x="218" y="220" fill="#cbd5e1" font-family="sans-serif" font-size="11" font-weight="bold">Centro O</text>
+
+  <!-- Carro na curva -->
+  <rect x="122" y="114" width="28" height="16" rx="4" transform="rotate(-38 136 122)" fill="#38bdf8" stroke="#f8fafc" stroke-width="1.2"/>
+
+  <!-- Vetor velocidade tangencial -->
+  <line x1="136" y1="122" x2="188" y2="82" stroke="#10b981" stroke-width="2.5"/>
+  <polygon points="193,78 182,80 187,88" fill="#10b981"/>
+  <text x="200" y="84" fill="#10b981" font-family="sans-serif" font-size="12" font-weight="bold">v (tangente)</text>
+
+  <!-- Vetor F_cp = f_e apontando ao centro -->
+  <line x1="136" y1="122" x2="196" y2="192" stroke="#f43f5e" stroke-width="2.8"/>
+  <polygon points="201,198 190,193 197,186" fill="#f43f5e"/>
+  <text x="148" y="182" fill="#f43f5e" font-family="sans-serif" font-size="11" font-weight="bold">F_cp = f_e</text>
+
+  <!-- Linha de inércia (escapa pela tangente) -->
+  <line x1="136" y1="122" x2="215" y2="62" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="224" y="102" fill="#f59e0b" font-family="sans-serif" font-size="10">Sem atrito:</text>
+  <text x="224" y="114" fill="#f59e0b" font-family="sans-serif" font-size="10">sai pela tangente!</text>
+
+  <!-- Fórmula esquerda -->
+  <rect x="34" y="232" width="262" height="38" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+  <text x="165" y="255" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">μ_e·m·g = m·v²/R  ⇒  v_máx = √(μ_e·g·R)</text>
+
+  <!-- Painel Direito: Curva Inclinada (sem atrito) -->
+  <rect x="328" y="42" width="294" height="240" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="475" y="64" fill="#a78bfa" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">2. Pista Inclinada / Sem Atrito (N_x = F_cp)</text>
+
+  <!-- Rampa inclinada -->
+  <polygon points="365,205 585,205 585,125" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 412 205 A 45 45 0 0 0 408 189" fill="none" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="422" y="198" fill="#f59e0b" font-family="sans-serif" font-size="12" font-weight="bold">θ</text>
+
+  <!-- Bloco / carro de frente -->
+  <rect x="468" y="138" width="32" height="22" rx="4" transform="rotate(-20 484 149)" fill="#38bdf8" stroke="#f8fafc" stroke-width="1.2"/>
+
+  <!-- Vetor Peso P (para baixo) -->
+  <line x1="484" y1="149" x2="484" y2="210" stroke="#94a3b8" stroke-width="2.5"/>
+  <polygon points="484,216 479,206 489,206" fill="#94a3b8"/>
+  <text x="494" y="200" fill="#cbd5e1" font-family="sans-serif" font-size="11" font-weight="bold">P = m·g</text>
+
+  <!-- Vetor Normal N (perpendicular à pista) -->
+  <line x1="484" y1="149" x2="454" y2="85" stroke="#10b981" stroke-width="2.5"/>
+  <polygon points="451,79 451,90 460,86" fill="#10b981"/>
+  <text x="438" y="92" fill="#10b981" font-family="sans-serif" font-size="12" font-weight="bold">N</text>
+
+  <!-- Componentes N_y e N_x -->
+  <line x1="484" y1="149" x2="484" y2="85" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="490" y="96" fill="#10b981" font-family="sans-serif" font-size="10">N_y = N·cosθ = P</text>
+
+  <line x1="484" y1="149" x2="424" y2="149" stroke="#f43f5e" stroke-width="2.8"/>
+  <polygon points="418,149 428,144 428,154" fill="#f43f5e"/>
+  <text x="362" y="142" fill="#f43f5e" font-family="sans-serif" font-size="11" font-weight="bold">N_x = F_cp</text>
+  <text x="356" y="155" fill="#f43f5e" font-family="sans-serif" font-size="10">(para o centro)</text>
+
+  <!-- Fórmula direita -->
+  <rect x="344" y="232" width="262" height="38" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1"/>
+  <text x="475" y="255" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">N·senθ = m·v²/R  ⇒  v = √(R·g·tgθ)</text>
+</svg>

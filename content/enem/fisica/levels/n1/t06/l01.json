@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t06-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Período (T), frequência (f), velocidade angular (ω) e linear (v = ω·R)",
+  "subtitle": "Relação f = 1/T, conversão rpm ↔ Hz, velocidade angular ω = 2πf = 2π/T e velocidade tangencial v = ω·R em movimentos periódicos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Relacionar com segurança **período $T$** (tempo de uma volta, em $\\text{s}$) e **frequência $f$** (voltas por segundo, em $\\text{Hz}$), convertendo imediatamente $\\text{rpm} \\to \\text{Hz}$ dividindo por $60$.",
+    "Calcular a **velocidade angular $\\omega = 2\\pi f = 2\\pi/T$** ($\\text{rad/s}$) e vinculá-la à **velocidade linear/tangencial $v = \\omega R = 2\\pi R f$** ($\\text{m/s}$).",
+    "Resolver problemas típicos do ENEM com ponteiros de relógio, rotação da Terra, rodas de veículos e turbinas eólicas sem confundir raio com diâmetro."
+  ],
+  "prerequisites": ["fis-n1-t02-l02", "fis-n1-t05-l04"],
+  "theory": {
+    "hook": "Duas formigas estão sobre um disco giratório de vitrola: uma perto do centro ($R = 5\\text{ cm}$) e outra na borda ($R = 15\\text{ cm}$). Elas dão o mesmo número de voltas por minuto, então têm a **mesma velocidade angular $\\omega$**, mas a formiga da borda percorre uma circunferência $3$ vezes maior no mesmo tempo — logo sua **velocidade linear $v = \\omega R$** é **$3$ vezes maior**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Período, Frequência e Conversão rpm → Hz",
+        "latex": "f = \\frac{1}{T}, \\qquad 1\\text{ Hz} = 1\\text{ s}^{-1}, \\qquad f(\\text{Hz}) = \\frac{f(\\text{rpm})}{60}",
+        "variables": [
+          { "symbol": "T", "meaning": "Período: tempo gasto para completar exatamente 1 volta completa", "unitSI": "s" },
+          { "symbol": "f", "meaning": "Frequência: número de voltas completas realizadas a cada 1 segundo", "unitSI": "Hz" },
+          { "symbol": "\\text{rpm}", "meaning": "Rotações por minuto: divida por 60 para obter rotações por segundo (Hz)", "unitSI": "min⁻¹" }
+        ],
+        "proportionality": "Frequência e período são **inversamente proporcionais**: se a frequência de uma turbina dobra, o período cai pela metade.",
+        "conditions": "No **MCU (Movimento Circular Uniforme)**, o **módulo** da velocidade linear $v$ é constante, mas o **vetor velocidade $\\vec{v}$ muda de direção** a cada instante — portanto o MCU **NÃO é um movimento sem aceleração**!"
+      },
+      {
+        "type": "equation",
+        "title": "Velocidade Angular (ω) e Velocidade Linear / Tangencial (v)",
+        "latex": "\\omega = \\frac{2\\pi}{T} = 2\\pi f, \\qquad v = \\frac{2\\pi R}{T} = 2\\pi R f = \\omega \\cdot R",
+        "variables": [
+          { "symbol": "\\omega", "meaning": "Velocidade angular: ângulo varrido (em radianos) por segundo; 1 volta = 2π rad", "unitSI": "rad/s" },
+          { "symbol": "v", "meaning": "Velocidade escalar linear (tangencial): comprimento de arco percorrido por segundo", "unitSI": "m/s" },
+          { "symbol": "R", "meaning": "Raio da trajetória circular (cuidado: se a questão der o DIÂMETRO D, use R = D/2!)", "unitSI": "m" }
+        ],
+        "proportionality": "Para um mesmo corpo rígido em rotação ($\\omega$ igual em todos os pontos), a velocidade linear $v$ cresce **linearmente com a distância $R$ ao eixo** ($v \\propto R$).",
+        "conditions": "Para rolar **sem deslizar**, a distância percorrida pelo centro de uma roda em $1$ volta equivale ao perímetro $2\\pi R$, e a velocidade de translação do veículo coincide com $v = \\omega R$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão fornece rotações por minuto (rpm) e o diâmetro (ou raio) de uma roda, hélice ou tambor, pedindo velocidade linear ou distância percorrida.",
+        "rule": "**Checklist de 3 passos:** (1) converta $\\text{rpm} \\to \\text{Hz}$ dividindo por $60$; (2) confirme se o dado é **raio $R$** ou **diâmetro $D = 2R$** e passe para **metros**; (3) aplique **$v = 2\\pi R f$** (ou multiplique $2\\pi R$ pelo número de voltas para a distância)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t06-l01-ex01",
+      "title": "Velocidade na ponta da pá de um aerogerador (turbina eólica)",
+      "statement": "Uma turbina eólica possui pás de comprimento R = 40 m e gira com frequência constante de 15 rpm. Adotando π = 3, determine a frequência em Hz, a velocidade angular ω e a velocidade linear v na extremidade de cada pá.",
+      "extractedData": [
+        "$R = 40\\text{ m}$, $f = 15\\text{ rpm}$, $\\pi = 3$"
+      ],
+      "strategy": "Converter rpm para Hz dividindo por 60, calcular ω = 2πf e depois v = ω·R.",
+      "steps": [
+        {
+          "reasoning": "Converta a frequência de $\\text{rpm}$ para $\\text{Hz}$:",
+          "expression": "$f = \\frac{15}{60} = 0{,}25\\text{ Hz} \\implies T = \\frac{1}{0{,}25} = 4\\text{ s}$"
+        },
+        {
+          "reasoning": "Calcule a velocidade angular $\\omega$ e a velocidade linear $v$ na ponta da pá:",
+          "expression": "$\\omega = 2\\pi f = 2 \\cdot 3 \\cdot 0{,}25 = 1{,}5\\text{ rad/s}; \\qquad v = \\omega R = 1{,}5 \\cdot 40 = 60\\text{ m/s}$"
+        }
+      ],
+      "sanityCheck": "$60\\text{ m/s} = 216\\text{ km/h}$ na ponta da pá mesmo girando devagar ($1$ volta a cada $4\\text{ s}$) porque o raio de $40\\text{ m}$ amplifica $v = \\omega R$ ✓!",
+      "conclusion": "f = 0,25 Hz, ω = 1,5 rad/s e v = 60 m/s."
+    },
+    {
+      "id": "fis-n1-t06-l01-ex02",
+      "title": "Comparação entre ponteiros de relógio e rotação da Terra",
+      "statement": "Em um relógio analógico convencional, determine a razão ω_min / ω_h entre a velocidade angular do ponteiro dos minutos e a do ponteiro das horas.",
+      "extractedData": [
+        "Período do ponteiro dos minutos: $T_{\\text{min}} = 1\\text{ h} = 60\\text{ min}$",
+        "Período do ponteiro das horas: $T_{\\text{h}} = 12\\text{ h}$"
+      ],
+      "strategy": "Como ω = 2π/T, a razão das velocidades angulares é o inverso da razão dos períodos.",
+      "steps": [
+        {
+          "reasoning": "Escreva a razão usando $\\omega = 2\\pi / T$ (em qualquer unidade coerente de tempo, pois cancela):",
+          "expression": "$\\frac{\\omega_{\\text{min}}}{\\omega_{\\text{h}}} = \\frac{2\\pi / T_{\\text{min}}}{2\\pi / T_{\\text{h}}} = \\frac{T_{\\text{h}}}{T_{\\text{min}}}$"
+        },
+        {
+          "reasoning": "Substitua $T_{\\text{h}} = 12\\text{ h}$ e $T_{\\text{min}} = 1\\text{ h}$:",
+          "expression": "$\\frac{\\omega_{\\text{min}}}{\\omega_{\\text{h}}} = \\frac{12\\text{ h}}{1\\text{ h}} = 12$"
+        }
+      ],
+      "sanityCheck": "Enquanto o ponteiro das horas dá $1$ volta completa no mostrador ($12\\text{ h}$), o ponteiro dos minutos dá exatamente $12$ voltas ✓!",
+      "conclusion": "A velocidade angular do ponteiro dos minutos é 12 vezes maior que a do ponteiro das horas."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t06-l01-tr01",
+      "title": "Substituir rpm direto em v = 2πRf sem dividir por 60",
+      "mistake": "Usar $f = 300\\text{ rpm}$ diretamente na fórmula $v = 2\\pi R f$ e obter uma velocidade $60$ vezes maior que a real.",
+      "fix": "No SI, frequência é em **Hz (voltas/segundo)**! Sempre faça **$f(\\text{Hz}) = \\text{rpm} / 60$** antes de multiplicar por $2\\pi R$."
+    },
+    {
+      "id": "fis-n1-t06-l01-tr02",
+      "title": "Usar o diâmetro da roda no lugar do raio R",
+      "mistake": "Ler 'pneu de diâmetro $60\\text{ cm}$' e substituir $R = 0{,}60\\text{ m}$ em $v = 2\\pi R f$, dobrando a resposta correta.",
+      "fix": "O comprimento da circunferência é $2\\pi R = \\pi D$! Se o enunciado der o **diâmetro $D$**, divida por $2$ para achar **$R = D/2$**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t06-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Um motor elétrico industrial opera com frequência de rotação constante de $1\\,800\\text{ rpm}$. Em unidades do Sistema Internacional (SI), essa frequência equivale a:",
+      "options": {
+        "A": "$30\\text{ Hz}$",
+        "B": "$60\\text{ Hz}$",
+        "C": "$300\\text{ Hz}$",
+        "D": "$1\\,800\\text{ Hz}$",
+        "E": "$108\\,000\\text{ Hz}$"
+      },
+      "answer": "A",
+      "resolution": "Para converter rotações por minuto (rpm) em hertz (rotações por segundo), dividimos o valor por $60$: $f = 1\\,800 / 60 = 30\\text{ Hz}$."
+    },
+    {
+      "id": "fis-n1-t06-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Uma centrífuga de laboratório executa $20$ voltas completas em $4{,}0\\text{ s}$ em movimento circular uniforme. O período $T$ e a frequência $f$ desse movimento valem, respectivamente:",
+      "options": {
+        "A": "$0{,}20\\text{ s}$ e $5{,}0\\text{ Hz}$",
+        "B": "$5{,}0\\text{ s}$ e $0{,}20\\text{ Hz}$",
+        "C": "$4{,}0\\text{ s}$ e $20\\text{ Hz}$",
+        "D": "$0{,}25\\text{ s}$ e $4{,}0\\text{ Hz}$",
+        "E": "$80\\text{ s}$ e $0{,}0125\\text{ Hz}$"
+      },
+      "answer": "A",
+      "resolution": "A frequência é $f = N / \\Delta t = 20 / 4{,}0 = 5{,}0\\text{ Hz}$. O período é o inverso da frequência: $T = 1 / f = 1 / 5{,}0 = 0{,}20\\text{ s}$."
+    },
+    {
+      "id": "fis-n1-t06-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Dois pontos $P$ e $Q$ pertencem a um mesmo disco rígido em rotação uniforme, distando $R_P = 10\\text{ cm}$ e $R_Q = 30\\text{ cm}$ do centro. Comparando suas velocidades angular ($\\omega$) e linear ($v$), afirma-se corretamente que:",
+      "options": {
+        "A": "$\\omega_Q = 3\\omega_P$ e $v_Q = v_P$.",
+        "B": "$\\omega_Q = \\omega_P$ e $v_Q = 3v_P$.",
+        "C": "$\\omega_Q = \\omega_P / 3$ e $v_Q = v_P$.",
+        "D": "$\\omega_Q = \\omega_P$ e $v_Q = v_P$.",
+        "E": "$\\omega_Q = 3\\omega_P$ e $v_Q = 9v_P$."
+      },
+      "answer": "B",
+      "resolution": "Todos os pontos de um mesmo disco rígido giram com a mesma velocidade angular ($\\omega_Q = \\omega_P$). Como $v = \\omega R$ e $R_Q = 3R_P$, temos $v_Q = 3v_P$."
+    },
+    {
+      "id": "fis-n1-t06-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Uma roda de bicicleta com raio $R = 0{,}30\\text{ m}$ gira em MCU com velocidade angular $\\omega = 20\\text{ rad/s}$ sem deslizar sobre o solo. A velocidade linear de deslocamento da bicicleta vale:",
+      "options": {
+        "A": "$2{,}0\\text{ m/s}$",
+        "B": "$3{,}0\\text{ m/s}$",
+        "C": "$6{,}0\\text{ m/s}$",
+        "D": "$12\\text{ m/s}$",
+        "E": "$60\\text{ m/s}$"
+      },
+      "answer": "C",
+      "resolution": "Sem deslizamento, a velocidade linear da bicicleta coincide com a velocidade tangencial na borda da roda: $v = \\omega R = 20 \\cdot 0{,}30 = 6{,}0\\text{ m/s}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t06-l01-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um parque eólico utiliza aerogeradores cujas pás têm $30\\text{ m}$ de comprimento do eixo até a ponta. Em regime nominal de vento, o rotor gira a uma taxa constante de $20\\text{ rpm}$.",
+      "command": "Adotando $\\pi = 3$, qual é a velocidade escalar linear da ponta de cada pá em regime nominal?",
+      "options": {
+        "A": "$15\\text{ m/s}$",
+        "B": "$30\\text{ m/s}$",
+        "C": "$45\\text{ m/s}$",
+        "D": "$60\\text{ m/s}$",
+        "E": "$180\\text{ m/s}$"
+      },
+      "answer": "D",
+      "resolution": "A frequência é $f = 20/60 = 1/3\\text{ Hz}$. Logo, a velocidade linear na ponta da pá é $v = 2\\pi R f = 2 \\cdot 3 \\cdot 30 \\cdot (1/3) = 60\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t06-l01-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um automóvel trafega em estrada reta a $72\\text{ km/h}$ com pneus de diâmetro externo igual a $0{,}60\\text{ m}$, rolando sem escorregar sobre o asfalto.",
+      "command": "Considerando $\\pi = 3$, a frequência aproximada de rotação de cada pneu, em $\\text{rpm}$, é mais próxima de:",
+      "options": {
+        "A": "$111\\text{ rpm}$",
+        "B": "$222\\text{ rpm}$",
+        "C": "$333\\text{ rpm}$",
+        "D": "$500\\text{ rpm}$",
+        "E": "$667\\text{ rpm}$"
+      },
+      "answer": "E",
+      "resolution": "Converta $v = 72/3{,}6 = 20\\text{ m/s}$ e use o raio $R = 0{,}60/2 = 0{,}30\\text{ m}$. De $v = 2\\pi R f$, vem $20 = 2 \\cdot 3 \\cdot 0{,}30 \\cdot f = 1{,}8f \\implies f = 20/1{,}8 = 100/9\\text{ Hz}$. Em rpm: $f = (100/9) \\cdot 60 = 6\\,000/9 \\approx 667\\text{ rpm}$."
+    },
+    {
+      "id": "fis-n1-t06-l01-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Devido ao movimento de rotação da Terra em torno do próprio eixo (período de $24\\text{ h}$), uma cidade localizada sobre a Linha do Equador (raio terrestre $R_T \\approx 6\\,400\\text{ km}$) move-se com velocidade tangencial muito maior do que uma cidade localizada na latitude $60^\\circ$ Sul, cujo círculo de rotação tem raio $R = R_T \\cos 60^\\circ$.",
+      "command": "Usando $\\cos 60^\\circ = 0{,}5$, qual é a razão $v_{\\text{Equador}} / v_{60^\\circ}$ entre as velocidades lineares dessas duas cidades?",
+      "options": {
+        "A": "$2{,}0$",
+        "B": "$0{,}5$",
+        "C": "$1{,}0$",
+        "D": "$4{,}0$",
+        "E": "$1{,}5$"
+      },
+      "answer": "A",
+      "resolution": "Ambas as cidades giram juntas com a Terra, tendo a mesma velocidade angular $\\omega = 2\\pi / 24\\text{ h}$. Assim, $v_{\\text{Equador}} / v_{60^\\circ} = (\\omega R_T) / (\\omega R_T \\cos 60^\\circ) = 1 / 0{,}5 = 2{,}0$."
+    },
+    {
+      "id": "fis-n1-t06-l01-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "O tambor cilíndrico de uma máquina de lavar roupas possui diâmetro interno de $50\\text{ cm}$ e executa a etapa de centrifugação a $1\\,200\\text{ rpm}$.",
+      "command": "Adotando $\\pi = 3$, qual é a velocidade tangencial de uma peça de roupa encostada na parede interna do tambor?",
+      "options": {
+        "A": "$15\\text{ m/s}$",
+        "B": "$30\\text{ m/s}$",
+        "C": "$60\\text{ m/s}$",
+        "D": "$90\\text{ m/s}$",
+        "E": "$120\\text{ m/s}$"
+      },
+      "answer": "B",
+      "resolution": "O raio é $R = 50/2 = 25\\text{ cm} = 0{,}25\\text{ m}$ e a frequência é $f = 1\\,200/60 = 20\\text{ Hz}$. Logo, $v = 2\\pi R f = 2 \\cdot 3 \\cdot 0{,}25 \\cdot 20 = 30\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t06-l01-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um ciclista percorre uma pista circular de raio $R = 50\\text{ m}$ em movimento circular uniforme, completando $3$ voltas inteiras em exatamente $1\\text{ min}$ e $30\\text{ s}$.",
+      "command": "Adotando $\\pi = 3$, a velocidade escalar linear mantida pelo ciclista é de:",
+      "options": {
+        "A": "$5{,}0\\text{ m/s}$",
+        "B": "$8{,}0\\text{ m/s}$",
+        "C": "$10\\text{ m/s}$",
+        "D": "$15\\text{ m/s}$",
+        "E": "$20\\text{ m/s}$"
+      },
+      "answer": "C",
+      "resolution": "O tempo total é $90\\text{ s}$ para $3$ voltas, logo o período de $1$ volta é $T = 90 / 3 = 30\\text{ s}$. Assim, $v = 2\\pi R / T = (2 \\cdot 3 \\cdot 50) / 30 = 300 / 30 = 10\\text{ m/s}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t06-l01-ak01",
+      "kind": "formula",
+      "front": "Como converter frequência de rpm para Hz (SI) e relacionar frequência $f$ com período $T$?",
+      "back": "$f(\\text{Hz}) = \\dfrac{f(\\text{rpm})}{60}$ e $f = \\dfrac{1}{T}$.\nPeríodo $T$ (s) = tempo de 1 volta; frequência $f$ (Hz) = voltas por segundo."
+    },
+    {
+      "id": "fis-n1-t06-l01-ak02",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da velocidade angular $\\omega$ e da velocidade linear $v$ no MCU?",
+      "back": "$\\omega = \\dfrac{2\\pi}{T} = 2\\pi f$ (rad/s) e $v = \\omega R = 2\\pi R f$ (m/s)."
+    },
+    {
+      "id": "fis-n1-t06-l01-ak03",
+      "kind": "definicao",
+      "front": "No MCU, o módulo da velocidade é constante. A aceleração é nula?",
+      "back": "NÃO! Embora o módulo de $v$ seja constante, a **direção** de $\\vec{v}$ muda continuamente.\nExiste aceleração centrípeta apontando sempre para o centro da trajetória."
+    },
+    {
+      "id": "fis-n1-t06-l01-ak04",
+      "kind": "definicao",
+      "front": "Em um disco rígido girando (ou na Terra em rotação), o que é igual e o que varia com o raio $R$?",
+      "back": "Todos os pontos têm a **mesma $\\omega$** (mesmo $f$ e $T$).\nJá a velocidade linear **$v = \\omega R$** é proporcional à distância $R$ ao eixo."
+    },
+    {
+      "id": "fis-n1-t06-l01-ak05",
+      "kind": "pegadinha",
+      "front": "Pegadinha ENEM em rodas e centrífugas: o enunciado dá o diâmetro $D$ e a rotação em rpm. O que fazer antes de calcular $v$?",
+      "back": "1) Dividir o diâmetro por 2 para obter o raio ($R = D/2$) em metros.\n2) Dividir os rpm por 60 para obter $f$ em Hz, só então usar $v = 2\\pi R f$."
+    },
+    {
+      "id": "fis-n1-t06-l01-ak06",
+      "kind": "definicao",
+      "front": "Qual é a razão entre a velocidade angular do ponteiro dos minutos e a do ponteiro das horas de um relógio?",
+      "back": "$\\dfrac{\\omega_{\\text{min}}}{\\omega_{\\text{h}}} = \\dfrac{T_{\\text{h}}}{T_{\\text{min}}} = \\dfrac{12\\text{ h}}{1\\text{ h}} = 12$."
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t03-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Equação de Torricelli, Queda Livre e Lançamento Vertical",
+  "subtitle": "Torricelli (v² = v₀² + 2aΔs), dependência quadrática da distância de frenagem, queda livre no vácuo (H = gt²/2, v = √(2gH)) e simetria vertical",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a **Equação de Torricelli** ($v^2 = v_0^2 + 2a\\Delta s$) sempre que o problema não fornecer nem pedir o tempo $t$, explorando a proporcionalidade quadrática da frenagem ($d_{\\text{fren}} = v_0^2 / (2|a|)$).",
+    "Resolver problemas de **Queda Livre** no vácuo ($H = \\frac{1}{2}gt^2$, $v = gt$, $v = \\sqrt{2gH}$), compreendendo a independência em relação à massa do corpo (experimento de Galileu).",
+    "Dominar o **Lançamento Vertical para Cima**: $v = 0$ (mas $a = g \\neq 0$!) no topo, $t_{\\text{subida}} = v_0 / g$, $H_{\\text{máx}} = v_0^2 / (2g)$ e simetria perfeita entre subida e descida ($t_{\\text{sub}} = t_{\\text{desc}}$)."
+  ],
+  "prerequisites": ["fis-n1-t03-l02"],
+  "theory": {
+    "hook": "Se um carro a $40\\text{ km/h}$ precisa de $10\\text{ m}$ para frear até parar, de quantos metros ele precisa a **$80\\text{ km/h}$** (o dobro da velocidade)? Quem responde $20\\text{ m}$ cai na maior pegadinha de trânsito do ENEM! Pela **Equação de Torricelli**, $d_{\\text{fren}} = \\frac{v_0^2}{2|a|}$: dobrar a velocidade **QUADRUPLICA** a distância de frenagem para **$40\\text{ m}$**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Equação de Torricelli, Queda Livre e Lançamento Vertical",
+        "latex": "v^2 = v_0^2 + 2a\\Delta s \\qquad | \\qquad \\text{Queda livre: } H = \\frac{g t^2}{2},\\; v = \\sqrt{2gH} \\qquad | \\qquad \\text{Topo: } t_{\\text{sub}} = \\frac{v_0}{g},\\; H_{\\text{máx}} = \\frac{v_0^2}{2g}",
+        "variables": [
+          { "symbol": "g", "meaning": "Aceleração da gravidade local (no ENEM, quase sempre adotada como g = 10 m/s²)", "unitSI": "m/s²" },
+          { "symbol": "H_{\\text{máx}}", "meaning": "Altura máxima atingida no lançamento vertical para cima (onde v = 0, mas a = g ≠ 0!)", "unitSI": "m" },
+          { "symbol": "d_{\\text{fren}}", "meaning": "Distância de frenagem até parar (v = 0): d_fren = v₀²/(2|a|), proporcional ao QUADRADO de v₀!", "unitSI": "m" }
+        ],
+        "proportionality": "Tanto na queda livre quanto no lançamento vertical e na frenagem, **distância e velocidade ao quadrado são proporcionais** ($H \\propto v_0^2$ e $d_{\\text{fren}} \\propto v_0^2$)! E o tempo de queda cresce com a **raiz quadrada da altura**: $t = \\sqrt{\\frac{2H}{g}}$ (para dobrar o tempo de queda, precisa de $4\\times$ a altura!).",
+        "conditions": "No **vácuo** (ou desprezando a resistência do ar), uma pena e uma bola de chumbo soltas da mesma altura caem **juntas com a mesma aceleração $g$** — a massa **NÃO** aparece em nenhuma equação da queda livre!"
+      },
+      {
+        "type": "concept",
+        "title": "Simetria do Lançamento Vertical e a Armadilha do Topo",
+        "intuition": "Lance uma bola para cima a $30\\text{ m/s}$ ($g = 10\\text{ m/s}^2$). A cada segundo ela perde $10\\text{ m/s}$: em $3\\text{ s}$ chega ao topo ($v = 0$, $H_{\\text{máx}} = 45\\text{ m}$). Na descida, ganha $10\\text{ m/s}$ por segundo e volta à sua mão em mais $3\\text{ s}$ ($t_{\\text{total}} = 6\\text{ s}$) com exatamente $-30\\text{ m/s}$! Em qualquer altura intermediária, a velocidade na descida tem o **mesmo módulo** da velocidade na subida (sinal oposto).",
+        "formalDefinition": "A pegadinha mais clássica do INEP no topo da trajetória: no ponto mais alto, a **velocidade instantânea é nula ($v = 0$)**, mas a **aceleração NÃO é nula** — ela continua valendo **$g = 10\\text{ m/s}^2$ apontando para baixo** (se fosse zero, a bola ficaria flutuando parada no ar para sempre!).",
+        "figure": {
+          "src": "figures/n1-t03-queda-livre.svg",
+          "alt": "Diagrama duplo comparando a queda livre com g = 10 m/s² (posições 0 m, 5 m, 20 m, 45 m em t = 0, 1, 2, 3 s) e a simetria do lançamento vertical com v = 0 e a = g ≠ 0 no topo e módulos iguais na subida (+v) e descida (−v)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O enunciado de MUV, frenagem, queda livre ou lançamento vertical NÃO informa nem pede o tempo t.",
+        "rule": "Acione imediatamente a **Equação de Torricelli ($v^2 = v_0^2 + 2a\\Delta s$)**! E se o problema comparar duas velocidades de frenagem ou duas alturas de queda, use diretamente a **proporção quadrática** ($d \\propto v_0^2$ e $H \\propto t^2$) sem nem precisar achar $a$ ou $g$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t03-l03-ex01",
+      "title": "Distância de frenagem usando Equação de Torricelli (sem o tempo)",
+      "statement": "Um automóvel desloca-se a 72 km/h (20 m/s) quando freia com desaceleração constante de módulo 4,0 m/s² até parar. Calcule a distância de frenagem e preveja qual seria essa distância se o carro estivesse a 144 km/h (o dobro da velocidade).",
+      "extractedData": [
+        "$v_0 = 20\\text{ m/s}$, $v = 0\\text{ m/s}$, $a = -4{,}0\\text{ m/s}^2$ (sem o tempo $t$!)"
+      ],
+      "strategy": "Aplicar Torricelli $v^2 = v_0^2 + 2a\\Delta s$ para achar $\\Delta s$ e depois aplicar a proporção quadrática ($2^2 = 4\\times$).",
+      "steps": [
+        {
+          "reasoning": "Substituímos os dados na Equação de Torricelli com $v = 0$:",
+          "expression": "$0^2 = 20^2 + 2(-4{,}0)\\Delta s \\implies 8\\Delta s = 400 \\implies \\Delta s = 50\\text{ m}$"
+        },
+        {
+          "reasoning": "Como $d_{\\text{fren}} = \\frac{v_0^2}{2|a|} \\propto v_0^2$, dobrar a velocidade ($72 \\to 144\\text{ km/h}$) quadruplica a distância:",
+          "expression": "$\\Delta s' = 4 \\cdot 50 = 200\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Conferindo a $40\\text{ m/s}$: $40^2 / 8 = 1\\,600 / 8 = 200\\text{ m}$ ✓!",
+      "conclusion": "A distância de frenagem a 72 km/h é 50 m; a 144 km/h sobe para 200 m (4 vezes maior)."
+    },
+    {
+      "id": "fis-n1-t03-l03-ex02",
+      "title": "Lançamento vertical para cima: altura máxima e tempo total de voo",
+      "statement": "Uma pedra é lançada verticalmente para cima a partir do solo com velocidade inicial v₀ = 25 m/s (despreze a resistência do ar e adote g = 10 m/s²). Determine a altura máxima atingida e o tempo total até a pedra retornar ao solo.",
+      "extractedData": [
+        "$v_0 = 25\\text{ m/s}$, $g = 10\\text{ m/s}^2$, no topo $v = 0$"
+      ],
+      "strategy": "Usar $H_{\\text{máx}} = v_0^2 / (2g)$ (Torricelli) e $t_{\\text{total}} = 2 \\cdot t_{\\text{sub}} = 2v_0 / g$ pela simetria.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a altura máxima atingida pela pedra:",
+          "expression": "$H_{\\text{máx}} = \\frac{v_0^2}{2g} = \\frac{25^2}{2 \\cdot 10} = \\frac{625}{20} = 31{,}25\\text{ m}$"
+        },
+        {
+          "reasoning": "Calculamos o tempo de subida e dobramos pela simetria subida = descida:",
+          "expression": "$t_{\\text{sub}} = \\frac{25}{10} = 2{,}5\\text{ s} \\implies t_{\\text{total}} = 2 \\cdot 2{,}5 = 5{,}0\\text{ s}$"
+        }
+      ],
+      "sanityCheck": "Pelo atalho da velocidade média na subida: $v_m = \\frac{25 + 0}{2} = 12{,}5\\text{ m/s} \\implies H = 12{,}5 \\cdot 2{,}5 = 31{,}25\\text{ m}$ ✓!",
+      "conclusion": "A altura máxima é 31,25 m e o tempo total de voo até retornar ao solo é 5,0 s."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t03-l03-tr01",
+      "title": "Afirmar que no ponto mais alto do lançamento vertical a aceleração vale zero",
+      "mistake": "Confundir $v = 0$ no topo com $a = 0$, marcando que tanto velocidade quanto aceleração se anulam no ponto mais alto.",
+      "fix": "No topo do lançamento vertical: **$v = 0$**, mas a **aceleração continua sendo $g = 10\\text{ m/s}^2$ para baixo** o tempo todo!"
+    },
+    {
+      "id": "fis-n1-t03-l03-tr02",
+      "title": "Achar que corpos mais pesados caem mais rápido em queda livre no vácuo",
+      "mistake": "Afirmar que uma esfera de $10\\text{ kg}$ chega ao chão antes de uma de $1\\text{ kg}$ soltas juntas da mesma altura (sem resistência do ar).",
+      "fix": "Em queda livre (vácuo), **$H = \\frac{1}{2}gt^2$** e **$v = \\sqrt{2gH}$** não dependem da massa! Chegam **exatamente juntas**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t03-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma bola é abandonada do repouso do alto de um edifício de $80\\text{ m}$ de altura (despreze a resistência do ar e adote $g = 10\\text{ m/s}^2$). O tempo de queda e a velocidade ao atingir o solo são, respectivamente:",
+      "options": {
+        "A": "$8\\text{ s}$ e $80\\text{ m/s}$.",
+        "B": "$4\\text{ s}$ e $40\\text{ m/s}$.",
+        "C": "$4\\text{ s}$ e $20\\text{ m/s}$.",
+        "D": "$16\\text{ s}$ e $40\\text{ m/s}$.",
+        "E": "$2\\text{ s}$ e $20\\text{ m/s}$."
+      },
+      "answer": "B",
+      "resolution": "De $H = \\frac{1}{2}gt^2$: $80 = 5t^2 \\implies t^2 = 16 \\implies t = 4\\text{ s}$. Velocidade ao atingir o solo: $v = gt = 10 \\cdot 4 = 40\\text{ m/s}$ (ou $\\sqrt{2\\cdot 10\\cdot 80} = 40\\text{ m/s}$, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um carro em movimento retilíneo passa de $10\\text{ m/s}$ para $30\\text{ m/s}$ ao percorrer $100\\text{ m}$ com aceleração constante. Usando Torricelli, sua aceleração vale:",
+      "options": {
+        "A": "$2{,}0\\text{ m/s}^2$.",
+        "B": "$8{,}0\\text{ m/s}^2$.",
+        "C": "$4{,}0\\text{ m/s}^2$.",
+        "D": "$5{,}0\\text{ m/s}^2$.",
+        "E": "$1{,}0\\text{ m/s}^2$."
+      },
+      "answer": "C",
+      "resolution": "Por Torricelli ($v^2 = v_0^2 + 2a\\Delta s$): $30^2 = 10^2 + 2a(100) \\implies 900 - 100 = 200a \\implies a = \\frac{800}{200} = 4{,}0\\text{ m/s}^2$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t03-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma moeda é lançada verticalmente para cima no vácuo ($g = 10\\text{ m/s}^2$). Exatamente no **ponto mais alto** de sua trajetória:",
+      "options": {
+        "A": "A velocidade e a aceleração valem ambas zero.",
+        "B": "A velocidade vale zero, mas a aceleração continua sendo $10\\text{ m/s}^2$ orientada para baixo.",
+        "C": "A velocidade é máxima e a aceleração vale zero.",
+        "D": "A velocidade vale zero e a aceleração aponta para cima.",
+        "E": "A velocidade e a aceleração invertem simultaneamente de sentido."
+      },
+      "answer": "B",
+      "resolution": "No ponto mais alto, a moeda para instantaneamente ($v = 0$) antes de descer, mas a ação gravitacional nunca desaparece — logo a aceleração permanece constante e igual a $g = 10\\text{ m/s}^2$ para baixo (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um projétil é lançado verticalmente para cima do solo com $v_0 = 40\\text{ m/s}$ ($g = 10\\text{ m/s}^2$, sem ar). A altura máxima atingida e o tempo total de voo (subida + descida) são, respectivamente:",
+      "options": {
+        "A": "$40\\text{ m}$ e $4\\text{ s}$.",
+        "B": "$80\\text{ m}$ e $4\\text{ s}$.",
+        "C": "$80\\text{ m}$ e $8\\text{ s}$.",
+        "D": "$160\\text{ m}$ e $8\\text{ s}$.",
+        "E": "$80\\text{ m}$ e $16\\text{ s}$."
+      },
+      "answer": "C",
+      "resolution": "Altura máxima: $H_{\\text{máx}} = \\frac{v_0^2}{2g} = \\frac{1\\,600}{20} = 80\\text{ m}$. Tempo de subida: $t_{\\text{sub}} = \\frac{40}{10} = 4\\text{ s}$; pela simetria, tempo total de voo $= 2 \\cdot 4 = 8\\text{ s}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t03-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em campanhas educativas de trânsito, especialistas alertam que trafegar a $90\\text{ km/h}$ em vez de $60\\text{ km/h}$ aumenta drasticamente o espaço necessário para o veículo parar após o acionamento dos freios (mantendo a mesma desaceleração constante).",
+      "command": "A razão entre a distância de frenagem a $90\\text{ km/h}$ e a distância de frenagem a $60\\text{ km/h}$ é igual a:",
+      "options": {
+        "A": "$1{,}50$.",
+        "B": "$3{,}00$.",
+        "C": "$2{,}00$.",
+        "D": "$2{,}25$.",
+        "E": "$4{,}50$."
+      },
+      "answer": "D",
+      "resolution": "Pela Equação de Torricelli ($d_{\\text{fren}} = v_0^2 / (2|a|)$), a distância de frenagem é proporcional ao quadrado da velocidade! Como $\\frac{90}{60} = 1{,}5$, a razão das distâncias é $(1{,}5)^2 = 2{,}25$ (aumenta $125\\%$, alternativa D)."
+    },
+    {
+      "id": "fis-n1-t03-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um engenheiro deseja medir a profundidade de um poço seco soltando uma pequena pedra a partir do repouso na borda e cronometrando o tempo até ela tocar o fundo ($g = 10\\text{ m/s}^2$, despreze a resistência do ar e o tempo de retorno do som). A pedra toca o fundo em exatamente $3{,}0\\text{ s}$.",
+      "command": "A profundidade do poço e a velocidade da pedra no instante do impacto com o fundo são, respectivamente:",
+      "options": {
+        "A": "$30\\text{ m}$ e $30\\text{ m/s}$.",
+        "B": "$90\\text{ m}$ e $30\\text{ m/s}$.",
+        "C": "$45\\text{ m}$ e $15\\text{ m/s}$.",
+        "D": "$15\\text{ m}$ e $30\\text{ m/s}$.",
+        "E": "$45\\text{ m}$ e $30\\text{ m/s}$."
+      },
+      "answer": "E",
+      "resolution": "Em queda livre ($v_0 = 0$, $g = 10\\text{ m/s}^2$): $H = \\frac{1}{2}gt^2 = 5(3{,}0)^2 = 45\\text{ m}$, e $v = gt = 10(3{,}0) = 30\\text{ m/s}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t03-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em uma atração de queda livre em um parque de diversões, uma torre despenca a partir do repouso por uma altura de $45\\text{ m}$ em queda livre ($g = 10\\text{ m/s}^2$) e, em seguida, entra no sistema de freios magnéticos que para a cabine completamente nos últimos $15\\text{ m}$ da torre.",
+      "command": "O módulo da desaceleração média imposta pelos freios magnéticos nos últimos $15\\text{ m}$ vale:",
+      "options": {
+        "A": "$30\\text{ m/s}^2$.",
+        "B": "$10\\text{ m/s}^2$.",
+        "C": "$15\\text{ m/s}^2$.",
+        "D": "$20\\text{ m/s}^2$.",
+        "E": "$45\\text{ m/s}^2$."
+      },
+      "answer": "A",
+      "resolution": "Na queda de $45\\text{ m}$, $v^2 = 2gH = 2(10)(45) = 900\\text{ m}^2/\\text{s}^2$. Na frenagem de $15\\text{ m}$ até $v_f = 0$ por Torricelli: $0 = 900 - 2|a|(15) \\implies 30|a| = 900 \\implies |a| = 30\\text{ m/s}^2$ (ou direto por proporção: $1/3$ da distância exige $3g = 30\\text{ m/s}^2$, alternativa A)."
+    },
+    {
+      "id": "fis-n1-t03-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Na superfície da Lua, onde a aceleração da gravidade é aproximadamente $g_{\\text{Lua}} = 1{,}6\\text{ m/s}^2$ (e não há atmosfera), o astronauta David Scott (Apollo 15) soltou simultaneamente, da mesma altura de $1{,}8\\text{ m}$, um martelo de $1{,}3\\text{ kg}$ e uma pena de $0{,}03\\text{ kg}$.",
+      "command": "Sobre a chegada ao solo lunar e o tempo de queda, em comparação com o mesmo experimento no vácuo na Terra ($g_{\\text{Terra}} \\approx 10\\text{ m/s}^2$), conclui-se que:",
+      "options": {
+        "A": "O martelo chegou antes da pena porque sua massa é muito maior.",
+        "B": "Martelo e pena chegaram exatamente juntos ao solo lunar, levando um tempo de queda maior do que levariam na Terra ($t_{\\text{Lua}} = 1{,}5\\text{ s}$).",
+        "C": "Martelo e pena chegaram juntos ao solo lunar, levando menos tempo do que na Terra.",
+        "D": "A pena flutuou indefinidamente porque não existe gravidade na Lua.",
+        "E": "Martelo e pena chegaram juntos em $0{,}6\\text{ s}$, o mesmo tempo que levariam na Terra."
+      },
+      "answer": "B",
+      "resolution": "Sem atmosfera, ambos caem com a mesma aceleração $g_{\\text{Lua}} = 1{,}6\\text{ m/s}^2$, chegando juntos! Tempo na Lua: $t = \\sqrt{\\frac{2H}{g}} = \\sqrt{\\frac{3{,}6}{1{,}6}} = \\sqrt{2{,}25} = 1{,}5\\text{ s}$ (bem maior que na Terra, onde seria $0{,}6\\text{ s}$, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma torneira pinga gotas de água em intervalos regulares de tempo, em queda livre a partir do repouso ($g = 10\\text{ m/s}^2$). No instante em que a 1ª gota atinge a pia após $1{,}0\\text{ s}$ de queda, a 2ª gota já caiu por $0{,}5\\text{ s}$ e a 3ª gota está prestes a se soltar.",
+      "command": "Qual é a razão entre a distância que separa a 1ª da 2ª gota e a distância que separa a 2ª da 3ª gota nesse instante?",
+      "options": {
+        "A": "$1$.",
+        "B": "$2$.",
+        "C": "$3$.",
+        "D": "$4$.",
+        "E": "$5$."
+      },
+      "answer": "C",
+      "resolution": "Posições a partir da torneira ($H = 5t^2$): 3ª gota ($t=0$) em $0\\text{ m}$; 2ª gota ($t=0{,}5\\text{ s}$) em $5(0{,}25) = 1{,}25\\text{ m}$; 1ª gota ($t=1{,}0\\text{ s}$) em $5(1) = 5{,}0\\text{ m}$. Distância (1ª–2ª) $= 5{,}0 - 1{,}25 = 3{,}75\\text{ m}$; distância (2ª–3ª) $= 1{,}25\\text{ m}$. Razão $= \\frac{3{,}75}{1{,}25} = 3$ (números ímpares de Galileu $1 : 3 : 5 : 7$, alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t03-l03-ak01",
+      "kind": "formula",
+      "front": "Qual é a **Equação de Torricelli** e quando devemos escolhê-la no MUV?",
+      "back": "$v^2 = v_0^2 + 2a\\Delta s$ — use sempre que o enunciado **não fornecer nem pedir o tempo $t$**."
+    },
+    {
+      "id": "fis-n1-t03-l03-ak02",
+      "kind": "relacao",
+      "front": "Se um carro dobra (ou triplica) sua velocidade inicial, o que ocorre com sua **distância de frenagem** (mesma desaceleração)?",
+      "back": "Como $d_{\\text{fren}} = \\frac{v_0^2}{2|a|} \\propto v_0^2$, dobrar $v_0$ **quadruplica ($4\\times$)** a distância; triplicar $v_0$ multiplica por **$9\\times$**!"
+    },
+    {
+      "id": "fis-n1-t03-l03-ak03",
+      "kind": "formula",
+      "front": "Quais são as $3$ equações essenciais da **Queda Livre** ($v_0 = 0$) no vácuo?",
+      "back": "$H = \\frac{1}{2}gt^2$, $v = gt$ e $v = \\sqrt{2gH}$ (todas **independentes da massa** do corpo!)."
+    },
+    {
+      "id": "fis-n1-t03-l03-ak04",
+      "kind": "formula",
+      "front": "No **Lançamento Vertical para Cima** a partir do solo com $v_0$, quanto valem $t_{\\text{subida}}$, $t_{\\text{total}}$ e $H_{\\text{máx}}$?",
+      "back": "$t_{\\text{sub}} = \\frac{v_0}{g}$, $t_{\\text{total}} = \\frac{2v_0}{g}$ (subida = descida) e $H_{\\text{máx}} = \\frac{v_0^2}{2g}$."
+    },
+    {
+      "id": "fis-n1-t03-l03-ak05",
+      "kind": "pegadinha",
+      "front": "No ponto mais alto de um lançamento vertical, quanto valem a velocidade $v$ e a aceleração $a$?",
+      "back": "Velocidade **$v = 0$**, mas aceleração **$a = g \\neq 0$** (apontando verticalmente para baixo o tempo todo!)."
+    },
+    {
+      "id": "fis-n1-t03-l03-ak06",
+      "kind": "marco",
+      "front": "Qual é a proporção de Galileu para as distâncias percorridas em intervalos de tempo iguais sucessivos na queda livre?",
+      "back": "Sequência dos números ímpares: **$1 : 3 : 5 : 7 \\dots$** (com $g = 10\\text{ m/s}^2$: $5\\text{ m}$ no 1º s, $15\\text{ m}$ no 2º s, $25\\text{ m}$ no 3º s)."
+    }
+  ]
+}

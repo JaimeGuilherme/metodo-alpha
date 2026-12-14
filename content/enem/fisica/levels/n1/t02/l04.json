@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t02-l04",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Gráficos do MU (s × t e v × t): inclinação, encontros e área",
+  "subtitle": "Leitura da inclinação em s × t (= velocidade v), cruzamento de retas (encontro/ultrapassagem) e área sob v × t (= deslocamento Δs)",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Ler e interpretar gráficos **$s \\times t$** do Movimento Uniforme: reta crescente ($v > 0$), reta decrescente ($v < 0$), reta horizontal (repouso, $v = 0$) e **inclinação (coeficiente angular) = velocidade $v$**.",
+    "Identificar instantaneamente o **ponto de encontro (ou ultrapassagem)** de dois móveis pelo cruzamento de suas curvas no gráfico $s \\times t$, diferenciando-o do cruzamento em $v \\times t$ (onde apenas as velocidades se igualam!).",
+    "Calcular o deslocamento escalar $\\Delta s$ e a distância percorrida $d$ pela **área sob a curva no gráfico $v \\times t$** (considerando o sinal abaixo do eixo $t$)."
+  ],
+  "prerequisites": ["fis-n1-t02-l03"],
+  "theory": {
+    "hook": "No ENEM, quase metade das questões de Cinemática nem escreve equações: ela entrega um **gráfico $s \\times t$** ou **$v \\times t$** e pergunta qual veículo é mais rápido, onde houve ultrapassagem ou qual distância foi percorrida. Com duas regras de ouro (**inclinação de $s \\times t$ = velocidade**; **área de $v \\times t$ = deslocamento**), você resolve essas questões em menos de $1$ minuto!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "As Duas Regras de Ouro dos Gráficos do MU",
+        "latex": "\\text{Gráfico } s \\times t:\\; v = \\frac{\\Delta s}{\\Delta t} = \\text{inclinação} \\qquad | \\qquad \\text{Gráfico } v \\times t:\\; \\Delta s = \\text{Área com sinal}",
+        "variables": [
+          { "symbol": "\\text{Inclinação } (s \\times t)", "meaning": "Razão Δs/Δt da reta: quanto mais íngreme a reta, maior o módulo da velocidade!", "unitSI": "m/s" },
+          { "symbol": "\\text{Área } (v \\times t)", "meaning": "Área entre a curva e o eixo t: positiva acima do eixo (avanço) e negativa abaixo do eixo (recuo)", "unitSI": "m" },
+          { "symbol": "\\text{Reta horizontal}", "meaning": "Em s × t significa REPOUSO (v = 0); em v × t significa MU (velocidade constante ≠ 0)!", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Sempre **olhe os rótulos dos eixos** antes de responder! Uma reta horizontal no eixo $s \\times t$ significa \"carro parado\"; a mesma reta horizontal no eixo $v \\times t$ significa \"carro em velocidade constante\"!",
+        "conditions": "No gráfico **$v \\times t$**, se a área acima do eixo $t$ é $A_+$ e a área abaixo do eixo $t$ é $A_-$ (em módulo): o **deslocamento escalar** vale $\\Delta s = A_+ - A_-$, enquanto a **distância percorrida** vale $d = A_+ + A_-$!"
+      },
+      {
+        "type": "concept",
+        "title": "Cruzamento em s × t vs. Cruzamento em v × t",
+        "intuition": "Quando duas retas se cruzam no gráfico **$s \\times t$**, os dois móveis têm a **mesma posição no mesmo instante**: ocorreu um **encontro / ultrapassagem**! Já quando duas curvas se cruzam no gráfico **$v \\times t$**, eles têm apenas a **mesma velocidade** naquele instante — podem estar a quilômetros de distância um do outro!",
+        "formalDefinition": "Em um gráfico $s \\times t$ por trechos (vários segmentos de reta ligados), a velocidade escalar média no intervalo inteiro é dada pela inclinação da **reta secante** que liga o ponto inicial $(t_i, s_i)$ ao ponto final $(t_f, s_f)$: $v_m = \\frac{s_f - s_i}{t_f - t_i}$.",
+        "figure": {
+          "src": "figures/n1-t02-graficos-mu.svg",
+          "alt": "Dois gráficos lado a lado do Movimento Uniforme: à esquerda s × t mostrando duas retas A (v > 0) e B (v < 0) se cruzando no ponto de encontro; à direita v × t mostrando uma reta horizontal v0 cuja área sombreada v0·Δt equivale ao deslocamento Δs."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão exibe um gráfico cinemático e pede velocidade, repouso, encontro ou distância percorrida.",
+        "rule": "**Passo 0 obrigatório:** circule o rótulo do eixo vertical (**$s$** ou **$v$**)! Se for **$s \\times t$**: inclinação $= v$, horizontal $= \\text{parado}$, cruzamento $= \\text{encontro}$. Se for **$v \\times t$**: área $= \\Delta s$, horizontal $= \\text{MU}$, cruzamento $= \\text{mesma velocidade}$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t02-l04-ex01",
+      "title": "Lendo velocidades e instante de encontro em um gráfico s × t",
+      "statement": "No gráfico s × t de dois móveis A e B, a reta de A passa pelos pontos (0 s, 10 m) e (4 s, 50 m), enquanto a reta de B passa por (0 s, 70 m) e (4 s, 50 m). Determine a velocidade de cada móvel e o instante de encontro.",
+      "extractedData": [
+        "Móvel A: $(0, 10) \\to (4, 50)$",
+        "Móvel B: $(0, 70) \\to (4, 50)$"
+      ],
+      "strategy": "Calcular a inclinação $\\Delta s / \\Delta t$ de cada reta e observar o ponto em comum das duas retas.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a velocidade de cada móvel pela inclinação das retas no gráfico $s \\times t$:",
+          "expression": "$v_A = \\frac{50 - 10}{4 - 0} = +10\\text{ m/s}; \\qquad v_B = \\frac{50 - 70}{4 - 0} = -5\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Identificamos o ponto comum $(t, s)$ onde as duas retas se cruzam:",
+          "expression": "$\\text{Em } t = 4\\text{ s},\\; s_A = s_B = 50\\text{ m} \\implies \\text{encontro em } t = 4\\text{ s},\\; s = 50\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "A reta de A sobe ($v_A > 0$, mais íngreme, módulo $10$) e a de B desce ($v_B < 0$, menos íngreme, módulo $5$) ✓!",
+      "conclusion": "As velocidades são v_A = +10 m/s e v_B = −5 m/s, e eles se encontram em t = 4 s na posição s = 50 m."
+    },
+    {
+      "id": "fis-n1-t02-l04-ex02",
+      "title": "Calculando deslocamento e distância percorrida pela área de um gráfico v × t em degraus",
+      "statement": "Um robô desloca-se sobre um trilho reto com velocidade constante de +4 m/s entre t = 0 s e t = 5 s, permanece parado (v = 0) entre t = 5 s e t = 8 s, e retorna com velocidade constante de −3 m/s entre t = 8 s e t = 12 s. Calcule o deslocamento escalar (Δs) e a distância total percorrida (d) pelo robô.",
+      "extractedData": [
+        "Retângulo 1 (acima de $t$): base $5\\text{ s}$, altura $+4\\text{ m/s}$",
+        "Trecho 2: $v = 0$ (área nula)",
+        "Retângulo 3 (abaixo de $t$): base $4\\text{ s}$, altura $-3\\text{ m/s}$"
+      ],
+      "strategy": "Calcular as áreas dos retângulos no gráfico $v \\times t$; usar sinal para $\\Delta s$ e módulos para $d$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a área positiva (avanço) e a área negativa (recuo):",
+          "expression": "$A_1 = 5 \\cdot 4 = +20\\text{ m}; \\qquad A_3 = 4 \\cdot (-3) = -12\\text{ m}$"
+        },
+        {
+          "reasoning": "Obtemos o deslocamento escalar $\\Delta s$ e a distância total percorrida $d$:",
+          "expression": "$\\Delta s = 20 - 12 = +8\\text{ m}; \\qquad d = |20| + |-12| = 32\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "O robô avançou $20\\text{ m}$, parou $3\\text{ s}$ e recuou $12\\text{ m}$, terminando em $+8\\text{ m}$ após rodar $32\\text{ m}$ ✓!",
+      "conclusion": "O deslocamento escalar é +8 m e a distância total percorrida é 32 m."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t02-l04-tr01",
+      "title": "Interpretar reta horizontal em v × t como 'móvel parado'",
+      "mistake": "Olhar uma linha horizontal em $v = 15\\text{ m/s}$ num gráfico $v \\times t$ e marcar que o carro ficou parado naquele intervalo.",
+      "fix": "Reta horizontal só indica **repouso** no gráfico **$s \\times t$**! Em **$v \\times t$**, reta horizontal acima de zero indica **MU com velocidade constante**!"
+    },
+    {
+      "id": "fis-n1-t02-l04-tr02",
+      "title": "Interpretar o cruzamento de duas curvas em v × t como 'ultrapassagem'",
+      "mistake": "Ver duas curvas se cruzando no gráfico $v \\times t$ em $t = 6\\text{ s}$ e concluir que os carros se encontraram naquele instante.",
+      "fix": "Cruzamento em **$v \\times t$** significa apenas **mesma velocidade**! O encontro/ultrapassagem ocorre quando as **áreas** (deslocamentos a partir da mesma posição) se igualam — ou no cruzamento em **$s \\times t$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t02-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Em um gráfico de posição versus tempo ($s \\times t$), um trecho representado por um segmento de reta perfeitamente **horizontal** indica que, naquele intervalo, o móvel está:",
+      "options": {
+        "A": "Em Movimento Uniforme com velocidade positiva constante.",
+        "B": "Em repouso (velocidade igual a zero).",
+        "C": "Acelerando uniformemente.",
+        "D": "Em movimento retrógrado constante.",
+        "E": "Invertendo o sentido da aceleração."
+      },
+      "answer": "B",
+      "resolution": "Uma reta horizontal em $s \\times t$ tem inclinação nula ($\\Delta s = 0$ enquanto $t$ passa), o que significa posição fixa — isto é, repouso ($v = 0$, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Em um gráfico $v \\times t$, um carro mantém velocidade constante de $25\\text{ m/s}$ durante $8\\text{ s}$. A área do retângulo formado sob a curva representa fisicamente:",
+      "options": {
+        "A": "A aceleração média de $3{,}125\\text{ m/s}^2$.",
+        "B": "A velocidade média de $200\\text{ m/s}$.",
+        "C": "O deslocamento escalar de $200\\text{ m}$.",
+        "D": "A força resultante de $200\\text{ N}$.",
+        "E": "O tempo total de parada de $8\\text{ s}$."
+      },
+      "answer": "C",
+      "resolution": "A área sob a curva no gráfico $v \\times t$ equivale ao deslocamento escalar: $\\Delta s = \\text{base} \\times \\text{altura} = 8\\text{ s} \\times 25\\text{ m/s} = 200\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t02-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "No gráfico $s \\times t$ de uma bicicleta em MU, a reta passa pelos pontos $(2\\text{ s}, 14\\text{ m})$ e $(7\\text{ s}, 44\\text{ m})$. A velocidade escalar da bicicleta é:",
+      "options": {
+        "A": "$7\\text{ m/s}$.",
+        "B": "$4\\text{ m/s}$.",
+        "C": "$8\\text{ m/s}$.",
+        "D": "$6\\text{ m/s}$.",
+        "E": "$5\\text{ m/s}$."
+      },
+      "answer": "D",
+      "resolution": "Pela inclinação da reta no gráfico $s \\times t$: $v = \\frac{\\Delta s}{\\Delta t} = \\frac{44 - 14}{7 - 2} = \\frac{30}{5} = 6\\text{ m/s}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t02-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Em um gráfico $v \\times t$, um móvel apresenta velocidade $+10\\text{ m/s}$ de $t = 0$ a $t = 4\\text{ s}$ e velocidade $-10\\text{ m/s}$ de $t = 4\\text{ s}$ a $t = 6\\text{ s}$. Seu deslocamento escalar $\\Delta s$ e a distância percorrida $d$ nos $6\\text{ s}$ são, respectivamente:",
+      "options": {
+        "A": "$60\\text{ m}$ e $60\\text{ m}$.",
+        "B": "$20\\text{ m}$ e $20\\text{ m}$.",
+        "C": "$40\\text{ m}$ e $60\\text{ m}$.",
+        "D": "$-20\\text{ m}$ e $60\\text{ m}$.",
+        "E": "$+20\\text{ m}$ e $60\\text{ m}$."
+      },
+      "answer": "E",
+      "resolution": "Área acima do eixo: $A_+ = 4 \\times 10 = +40\\text{ m}$; área abaixo do eixo: $A_- = 2 \\times (-10) = -20\\text{ m}$. Logo $\\Delta s = 40 - 20 = +20\\text{ m}$ e $d = 40 + 20 = 60\\text{ m}$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t02-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um gráfico $s \\times t$ registra a viagem de um caminhão por três trechos retilíneos: de $t = 0$ a $t = 2\\text{ h}$, a posição sobe linearmente de $0\\text{ km}$ a $160\\text{ km}$; de $t = 2\\text{ h}$ a $t = 3\\text{ h}$, permanece constante em $160\\text{ km}$; de $t = 3\\text{ h}$ a $t = 5\\text{ h}$, sobe linearmente de $160\\text{ km}$ a $260\\text{ km}$.",
+      "command": "Qual foi a velocidade escalar média do caminhão durante as $5$ horas totais e em qual intervalo ele esteve parado?",
+      "options": {
+        "A": "$52\\text{ km/h}$ e ficou parado entre $2\\text{ h}$ e $3\\text{ h}$.",
+        "B": "$65\\text{ km/h}$ e ficou parado entre $2\\text{ h}$ e $3\\text{ h}$.",
+        "C": "$52\\text{ km/h}$ e manteve MU de $160\\text{ km/h}$ entre $2\\text{ h}$ e $3\\text{ h}$.",
+        "D": "$65\\text{ km/h}$ e não parou em nenhum momento.",
+        "E": "$80\\text{ km/h}$ e ficou parado entre $3\\text{ h}$ e $5\\text{ h}$."
+      },
+      "answer": "A",
+      "resolution": "O patamar horizontal em $s = 160\\text{ km}$ ($2\\text{ h}$ a $3\\text{ h}$) indica repouso! A velocidade média nas $5\\text{ h}$ totais é $v_m = \\frac{260 - 0}{5 - 0} = 52\\text{ km/h}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t02-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H18",
+      "context": "Em um mesmo gráfico $s \\times t$, são traçadas duas retas representando os movimentos uniformes de dois corredores, $X$ e $Y$, na mesma pista. Em $t = 0$, $X$ está em $s = 0$ e $Y$ está em $s = 40\\text{ m}$. As duas retas se cruzam no ponto $(10\\text{ s}, 100\\text{ m})$.",
+      "command": "A diferença entre as velocidades de $X$ e de $Y$ ($v_X - v_Y$) vale:",
+      "options": {
+        "A": "$10\\text{ m/s}$.",
+        "B": "$4\\text{ m/s}$.",
+        "C": "$6\\text{ m/s}$.",
+        "D": "$2\\text{ m/s}$.",
+        "E": "$8\\text{ m/s}$."
+      },
+      "answer": "B",
+      "resolution": "Calculamos cada velocidade pela inclinação até o cruzamento $(10, 100)$: $v_X = \\frac{100 - 0}{10} = 10\\text{ m/s}$ e $v_Y = \\frac{100 - 40}{10} = 6\\text{ m/s}$. Logo $v_X - v_Y = 10 - 6 = 4\\text{ m/s}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t02-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "O gráfico $v \\times t$ de um drone que sobe e desce verticalmente mostra uma reta horizontal em $+6\\text{ m/s}$ de $t = 0$ a $t = 10\\text{ s}$, e em seguida uma reta horizontal em $-4\\text{ m/s}$ de $t = 10\\text{ s}$ a $t = 20\\text{ s}$.",
+      "command": "Sabendo que o drone decolou do solo ($h = 0$), qual é a sua altitude em $t = 20\\text{ s}$?",
+      "options": {
+        "A": "$100\\text{ m}$.",
+        "B": "$60\\text{ m}$.",
+        "C": "$20\\text{ m}$.",
+        "D": "$40\\text{ m}$.",
+        "E": "$0\\text{ m}$."
+      },
+      "answer": "C",
+      "resolution": "Pela área com sinal no gráfico $v \\times t$: nos primeiros $10\\text{ s}$ sobe $+6 \\times 10 = +60\\text{ m}$; nos $10\\text{ s}$ seguintes desce $-4 \\times 10 = -40\\text{ m}$. Altitude final: $h = 60 - 40 = 20\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t02-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H18",
+      "context": "Três carros ($P, Q, R$) trafegam em movimento uniforme e suas trajetórias estão representadas em um mesmo gráfico $s \\times t$ com escalas idênticas: a reta de $P$ sobe fazendo $60^\\circ$ com o eixo $t$; a reta de $Q$ sobe fazendo $30^\\circ$ com o eixo $t$; a reta de $R$ desce fazendo $45^\\circ$ com o eixo $t$.",
+      "command": "Ordenando os carros do **maior para o menor módulo de velocidade** ($|v|$), obtém-se:",
+      "options": {
+        "A": "$Q > R > P$.",
+        "B": "$P > Q > R$.",
+        "C": "$R > P > Q$.",
+        "D": "$P > R > Q$.",
+        "E": "Todos têm o mesmo módulo de velocidade."
+      },
+      "answer": "D",
+      "resolution": "No gráfico $s \\times t$, o módulo da velocidade é proporcional à tangente do ângulo com o eixo $t$ (inclinação)! Como $\\operatorname{tg} 60^\\circ > \\operatorname{tg} 45^\\circ > \\operatorname{tg} 30^\\circ$, a ordem decrescente de rapidez é $|v_P| > |v_R| > |v_Q|$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t02-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C5-H18",
+      "context": "Dois veículos, $M$ e $N$, partem do mesmo ponto em $t = 0$. O gráfico $v \\times t$ mostra que $M$ mantém velocidade constante de $15\\text{ m/s}$ o tempo todo, enquanto $N$ parte do repouso e atinge $15\\text{ m/s}$ em $t = 6\\text{ s}$, cruzando a curva de $M$ nesse instante e continuando a acelerar depois.",
+      "command": "Sobre a posição relativa dos dois veículos exatamente no instante do cruzamento das curvas no gráfico $v \\times t$ ($t = 6\\text{ s}$), conclui-se corretamente que:",
+      "options": {
+        "A": "$N$ já ultrapassou $M$ porque sua curva subiu mais rápido.",
+        "B": "$M$ e $N$ estão lado a lado na mesma posição da pista.",
+        "C": "$N$ está à frente de $M$ porque atingiu $15\\text{ m/s}$.",
+        "D": "A distância entre $M$ e $N$ é zero porque suas velocidades são iguais.",
+        "E": "$M$ ainda está à frente de $N$, pois a área sob a curva de $M$ de $0$ a $6\\text{ s}$ é maior que a área sob a curva de $N$."
+      },
+      "answer": "E",
+      "resolution": "No gráfico $v \\times t$, o cruzamento em $t = 6\\text{ s}$ indica apenas que $v_M = v_N = 15\\text{ m/s}$! Durante todo o intervalo $[0, 6\\text{ s}]$, $M$ teve velocidade maior que $N$ (área maior = maior deslocamento), portanto $M$ ainda está à frente de $N$ — inclusive é o instante de **máxima separação** entre eles (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t02-l04-ak01",
+      "kind": "formula",
+      "front": "O que representam a **inclinação** no gráfico $s \\times t$ e a **área** sob a curva no gráfico $v \\times t$?",
+      "back": "Inclinação de **$s \\times t$** = **velocidade $v$** ($\\Delta s / \\Delta t$). Área de **$v \\times t$** = **deslocamento $\\Delta s$** (com sinal)."
+    },
+    {
+      "id": "fis-n1-t02-l04-ak02",
+      "kind": "pegadinha",
+      "front": "O que significa uma **reta horizontal** no gráfico $s \\times t$ versus no gráfico $v \\times t$?",
+      "back": "Em **$s \\times t$:** **repouso** ($v = 0$). Em **$v \\times t$:** **Movimento Uniforme** (velocidade constante $\\neq 0$, se fora do eixo $t$)."
+    },
+    {
+      "id": "fis-n1-t02-l04-ak03",
+      "kind": "pegadinha",
+      "front": "O que significa o **cruzamento de duas curvas** no gráfico $s \\times t$ versus no gráfico $v \\times t$?",
+      "back": "Em **$s \\times t$:** **encontro/ultrapassagem** (mesma posição). Em **$v \\times t$:** apenas **mesma velocidade** (ainda não se encontraram!)."
+    },
+    {
+      "id": "fis-n1-t02-l04-ak04",
+      "kind": "formula",
+      "front": "Em um gráfico $v \\times t$ com área $A_+$ acima do eixo $t$ e área $A_-$ abaixo do eixo $t$, quanto valem $\\Delta s$ e $d$?",
+      "back": "Deslocamento escalar: **$\\Delta s = A_+ - A_-$**. Distância percorrida: **$d = A_+ + A_-$**."
+    },
+    {
+      "id": "fis-n1-t02-l04-ak05",
+      "kind": "relacao",
+      "front": "Em um gráfico $s \\times t$ com duas retas de MU, como identificar visualmente qual móvel tem maior rapidez ($|v|$)?",
+      "back": "O móvel cuja reta é **mais íngreme** (maior ângulo com o eixo horizontal $t$, seja subindo ou descendo) tem maior $|v|$."
+    },
+    {
+      "id": "fis-n1-t02-l04-ak06",
+      "kind": "relacao",
+      "front": "Em um gráfico $s \\times t$ formado por vários trechos, como obter a velocidade média $v_m$ do percurso inteiro?",
+      "back": "Basta calcular a inclinação da reta secante entre o ponto inicial e o final: $v_m = \\frac{s_f - s_i}{t_f - t_i}$."
+    }
+  ]
+}

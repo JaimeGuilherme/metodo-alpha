@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t01-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Grandezas escalares vs. vetoriais e soma de vetores",
+  "subtitle": "Módulo, direção e sentido, soma colinear, perpendicular (Pitágoras), Regra do Paralelogramo e limites |A − B| ≤ R ≤ A + B",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Distinguir com precisão **grandezas escalares** (massa, tempo, temperatura, energia, trabalho, potência) de **grandezas vetoriais** (deslocamento, velocidade, aceleração, força, impulso, campo elétrico).",
+    "Calcular o módulo da resultante $\\vec{R} = \\vec{A} + \\vec{B}$ nos quatro casos essenciais: mesma direção e sentido ($A + B$), sentidos opostos ($|A - B|$), perpendiculares ($\\sqrt{A^2 + B^2}$) e ângulo $\\theta$ qualquer ($R^2 = A^2 + B^2 + 2AB\\cos\\theta$).",
+    "Aplicar a desigualdade vetorial $|A - B| \\le R \\le A + B$ e a Regra do Polígono em deslocamentos sucessivos, forças em cabos e navegação com correnteza/vento."
+  ],
+  "prerequisites": ["fis-n1-t01-l02"],
+  "theory": {
+    "hook": "Se um barco navega a $4\\text{ m/s}$ apontando direto para a margem norte de um rio cuja correnteza corre para o leste a $3\\text{ m/s}$, qual é a velocidade real do barco vista por alguém na margem? Não é $4 + 3 = 7\\text{ m/s}$! Porque velocidade é uma **grandeza vetorial**: como as direções são perpendiculares, o módulo resultante é $\\sqrt{4^2 + 3^2} = 5\\text{ m/s}$ na diagonal!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Módulo da Soma Vetorial (Regra do Paralelogramo) e Limites",
+        "latex": "R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}, \\qquad |A - B| \\le R \\le A + B, \\qquad \\theta = 90^\\circ \\implies R = \\sqrt{A^2 + B^2}",
+        "variables": [
+          { "symbol": "A, B", "meaning": "Módulos (intensidades não negativas) dos dois vetores somados", "unitSI": "unid. grandeza" },
+          { "symbol": "\\theta", "meaning": "Ângulo formado entre os vetores quando colocados com a MESMA ORIGEM (0° ≤ θ ≤ 180°)", "unitSI": "graus ou rad" },
+          { "symbol": "R", "meaning": "Módulo do vetor resultante R = A + B (máximo em θ = 0° e mínimo em θ = 180°)", "unitSI": "unid. grandeza" }
+        ],
+        "proportionality": "Atenção ao sinal de $+2AB\\cos\\theta$: na Regra do Paralelogramo (vetores com a mesma origem), o sinal é **$+$**! Casos notáveis para memorizar: dois vetores **iguais ($F$ e $F$)** a $120^\\circ$ dão resultante **$R = F$**; a $90^\\circ$ dão **$F\\sqrt{2}$**; a $60^\\circ$ dão **$F\\sqrt{3}$**!",
+        "conditions": "Na **Regra do Polígono** (encadeando a origem do próximo vetor na ponta do anterior), o vetor soma liga a **origem do primeiro** à **ponta do último**. Se o polígono se fecha perfeitamente no ponto de partida, a resultante vale **zero** ($\\vec{R} = \\vec{0}$)!"
+      },
+      {
+        "type": "concept",
+        "title": "Escalar vs. Vetorial e Direção vs. Sentido",
+        "intuition": "Uma **grandeza escalar** fica 100% definida por um número + unidade (ex.: $25\\,^\\circ\\text{C}$, $5\\text{ kg}$, $200\\text{ J}$ — não faz sentido dizer \"$25\\,^\\circ\\text{C}$ para o norte\"!). Já uma **grandeza vetorial** exige três informações: **módulo** (tamanho), **direção** (a reta suporte, ex.: horizontal ou vertical) e **sentido** (para qual lado da reta aponta, ex.: direita ou esquerda).",
+        "formalDefinition": "A subtração vetorial $\\vec{D} = \\vec{A} - \\vec{B}$ equivale a somar $\\vec{A}$ com o vetor oposto $(-\\vec{B})$, cujo módulo é dado por $D = \\sqrt{A^2 + B^2 - 2AB\\cos\\theta}$ (com sinal negativo!).",
+        "figure": {
+          "src": "figures/n1-t01-vetores-soma.svg",
+          "alt": "Diagrama comparando a Regra do Paralelogramo para dois vetores A e B formando ângulo θ (resultante R = A + B) e o caso perpendicular de 90 graus com A = 4, B = 3 e R = 5 pelo Teorema de Pitágoras."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão soma dois vetores de módulos A e B (forças, velocidades ou deslocamentos) formando ângulo θ entre si.",
+        "rule": "Cheque primeiro os $4$ atalhos rápidos: **$0^\\circ \\to A+B$**; **$180^\\circ \\to |A-B|$**; **$90^\\circ \\to \\sqrt{A^2+B^2}$**; **vetores iguais a $120^\\circ \\to R = F$**! Para outros ângulos, use $R^2 = A^2 + B^2 + 2AB\\cos\\theta$ com os vetores saindo da **mesma origem**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t01-l03-ex01",
+      "title": "Deslocamento resultante de um drone em três trechos ortogonais",
+      "statement": "Um drone de entrega parte da base, voa 800 m para o Leste, depois 600 m para o Norte e, por fim, 200 m para o Oeste (mantendo altitude constante). Qual é a distância total percorrida (escalar) e qual é o módulo do vetor deslocamento resultante do drone?",
+      "extractedData": [
+        "Trechos horizontais (Leste–Oeste): $+800\\text{ m}$ (L) e $-200\\text{ m}$ (O)",
+        "Trecho vertical no mapa (Norte): $+600\\text{ m}$ (N)"
+      ],
+      "strategy": "Somar escalarmente todos os trechos para a distância percorrida; para o vetor deslocamento, reduzir primeiro o eixo Leste–Oeste e aplicar Pitágoras com o eixo Norte.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a distância percorrida (grandeza escalar) e o deslocamento líquido em cada eixo:",
+          "expression": "$d = 800 + 600 + 200 = 1\\,600\\text{ m}; \\qquad \\Delta x = 800 - 200 = 600\\text{ m (L)}; \\qquad \\Delta y = 600\\text{ m (N)}$"
+        },
+        {
+          "reasoning": "Como Leste e Norte são perpendiculares ($90^\\circ$), aplicamos Pitágoras para o módulo do deslocamento resultante:",
+          "expression": "$|\\Delta\\vec{r}| = \\sqrt{600^2 + 600^2} = 600\\sqrt{2} \\approx 849\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "O módulo do deslocamento resultante ($849\\text{ m}$) é sempre menor ou igual à distância total percorrida ($1\\,600\\text{ m}$) ✓!",
+      "conclusion": "A distância percorrida é 1 600 m e o módulo do deslocamento resultante é 600√2 m (≈ 849 m)."
+    },
+    {
+      "id": "fis-n1-t01-l03-ex02",
+      "title": "Força resultante de dois rebocadores puxando um navio sob ângulo de 60°",
+      "statement": "Dois rebocadores aplicam forças horizontais de módulos F₁ = 30 kN e F₂ = 50 kN sobre a proa de um navio, formando um ângulo de 60° entre si (cos 60° = 0,5). Determine o módulo da força resultante aplicada ao navio.",
+      "extractedData": [
+        "$F_1 = 30\\text{ kN}$, $F_2 = 50\\text{ kN}$",
+        "$\\theta = 60^\\circ$, $\\cos 60^\\circ = 0{,}5$"
+      ],
+      "strategy": "Aplicar diretamente a Regra do Paralelogramo $R = \\sqrt{F_1^2 + F_2^2 + 2F_1 F_2 \\cos 60^\\circ}$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos os dados na equação da soma vetorial:",
+          "expression": "$R^2 = 30^2 + 50^2 + 2(30)(50)(0{,}5) = 900 + 2\\,500 + 1\\,500 = 4\\,900$"
+        },
+        {
+          "reasoning": "Extraímos a raiz quadrada para obter o módulo da resultante:",
+          "expression": "$R = \\sqrt{4\\,900} = 70\\text{ kN}$"
+        }
+      ],
+      "sanityCheck": "Conferindo a desigualdade $|50 - 30| = 20 \\le 70 \\le 50 + 30 = 80$ — perfeitamente dentro dos limites físicos ✓!",
+      "conclusion": "A força resultante aplicada pelos dois rebocadores tem módulo igual a 70 kN."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t01-l03-tr01",
+      "title": "Usar sinal negativo (−2AB cos θ) na soma de dois vetores",
+      "mistake": "Misturar a Lei dos Cossenos do triângulo geométrico com a soma vetorial de mesma origem e escrever $R^2 = A^2 + B^2 - 2AB\\cos\\theta$ (o que na verdade calcula a **diferença** $|\\vec{A} - \\vec{B}|$!).",
+      "fix": "Para **SOMA** de vetores com a **mesma origem**, o sinal é sempre **POSITIVO ($+2AB\\cos\\theta$)**! Teste mental: em $\\theta = 0^\\circ$ ($\\cos 0^\\circ = 1$), precisa dar $(A + B)^2$!"
+    },
+    {
+      "id": "fis-n1-t01-l03-tr02",
+      "title": "Confundir 'mesma direção' com 'mesmo sentido'",
+      "mistake": "Dizer que duas forças uma para a direita e outra para a esquerda têm \"direções opostas\".",
+      "fix": "Elas têm a **MESMA DIREÇÃO** (horizontal) e **SENTIDOS OPOSTOS** (direita vs. esquerda)! Direção é a reta; sentido é a ponta da flecha."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t01-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Qual alternativa lista **exclusivamente grandezas vetoriais**?",
+      "options": {
+        "A": "Massa, tempo e temperatura.",
+        "B": "Força, velocidade e deslocamento.",
+        "C": "Energia cinética, força e potência.",
+        "D": "Aceleração, tempo e pressão.",
+        "E": "Trabalho mecânico, massa e velocidade."
+      },
+      "answer": "B",
+      "resolution": "Força, velocidade e deslocamento exigem módulo, direção e sentido para ficarem completamente definidos, sendo todas grandezas vetoriais (massa, tempo, temperatura, energia, trabalho e potência são escalares, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Duas forças perpendiculares ($90^\\circ$) de módulos $6\\text{ N}$ e $8\\text{ N}$ atuam simultaneamente sobre um bloco. O módulo da força resultante vale:",
+      "options": {
+        "A": "$14\\text{ N}$.",
+        "B": "$2\\text{ N}$.",
+        "C": "$10\\text{ N}$.",
+        "D": "$12\\text{ N}$.",
+        "E": "$48\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Como o ângulo entre as forças é $90^\\circ$, aplicamos o Teorema de Pitágoras: $R = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\text{ N}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t01-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Dois vetores de módulos $A = 5\\text{ N}$ e $B = 12\\text{ N}$ atuam no mesmo ponto. Qual dos valores abaixo **NÃO pode** corresponder ao módulo da resultante $\\vec{R} = \\vec{A} + \\vec{B}$ para nenhum ângulo $\\theta$?",
+      "options": {
+        "A": "$7\\text{ N}$.",
+        "B": "$6\\text{ N}$.",
+        "C": "$13\\text{ N}$.",
+        "D": "$17\\text{ N}$.",
+        "E": "$10\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Pela desigualdade vetorial $|A - B| \\le R \\le A + B$, a resultante está limitada ao intervalo $[|12 - 5|;\\; 12 + 5] = [7\\text{ N};\\; 17\\text{ N}]$; logo $6\\text{ N}$ é fisicamente impossível (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Duas forças de **mesmo módulo $F = 20\\text{ N}$** atuam em um anel formando um ângulo de $120^\\circ$ entre si ($\\cos 120^\\circ = -0{,}5$). O módulo da força resultante é:",
+      "options": {
+        "A": "$0\\text{ N}$.",
+        "B": "$40\\text{ N}$.",
+        "C": "$20\\text{ N}$.",
+        "D": "$20\\sqrt{2}\\text{ N}$.",
+        "E": "$20\\sqrt{3}\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Pela Regra do Paralelogramo: $R = \\sqrt{20^2 + 20^2 + 2(20)(20)(-0{,}5)} = \\sqrt{400 + 400 - 400} = \\sqrt{400} = 20\\text{ N}$ (caso notável: dois vetores iguais a $120^\\circ$ sempre resultam em $R = F$, alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t01-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um barco motorizado desenvolve velocidade de $12\\text{ km/h}$ em águas paradas. O piloto aponta a proa perpendicularmente às margens retilíneas de um rio cujas águas correm a $5\\text{ km/h}$ paralelamente às margens.",
+      "command": "O módulo da velocidade resultante do barco em relação a um observador parado na margem é:",
+      "options": {
+        "A": "$7\\text{ km/h}$.",
+        "B": "$17\\text{ km/h}$.",
+        "C": "$11\\text{ km/h}$.",
+        "D": "$13\\text{ km/h}$.",
+        "E": "$15\\text{ km/h}$."
+      },
+      "answer": "D",
+      "resolution": "Como a velocidade do barco ($12\\text{ km/h}$) e a velocidade da correnteza ($5\\text{ km/h}$) são perpendiculares ($90^\\circ$), aplicamos Pitágoras: $v_R = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\\text{ km/h}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t01-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um entregador em uma cidade de quarteirões ortogonais percorre $400\\text{ m}$ para o Norte, $900\\text{ m}$ para o Leste, $100\\text{ m}$ para o Sul e finalmente $500\\text{ m}$ para o Oeste até chegar ao destino.",
+      "command": "O módulo do vetor deslocamento resultante (distância em linha reta do ponto de partida ao ponto de chegada) é:",
+      "options": {
+        "A": "$1\\,900\\text{ m}$.",
+        "B": "$700\\text{ m}$.",
+        "C": "$600\\text{ m}$.",
+        "D": "$400\\text{ m}$.",
+        "E": "$500\\text{ m}$."
+      },
+      "answer": "E",
+      "resolution": "Reduzimos cada eixo separadamente: no eixo Norte–Sul, $\\Delta y = 400 - 100 = 300\\text{ m}$ (Norte); no eixo Leste–Oeste, $\\Delta x = 900 - 500 = 400\\text{ m}$ (Leste). Por Pitágoras: $|\\Delta\\vec{r}| = \\sqrt{300^2 + 400^2} = 500\\text{ m}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t01-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Três operários puxam uma caixa pesada sobre um piso horizontal liso aplicando três forças horizontais de mesmo módulo $F = 100\\text{ N}$ dispostas simetricamente, de modo que o ângulo entre quaisquer duas forças vizinhas seja exatamente $120^\\circ$.",
+      "command": "Nessas condições simétricas, o módulo da força resultante sobre a caixa é igual a:",
+      "options": {
+        "A": "$0\\text{ N}$.",
+        "B": "$100\\text{ N}$.",
+        "C": "$100\\sqrt{3}\\text{ N}$.",
+        "D": "$200\\text{ N}$.",
+        "E": "$300\\text{ N}$."
+      },
+      "answer": "A",
+      "resolution": "A resultante de duas forças iguais de $100\\text{ N}$ formando $120^\\circ$ tem módulo $100\\text{ N}$ na bissetriz entre elas — exatamente na mesma direção e sentido oposto à terceira força de $100\\text{ N}$, anulando-a ($100 - 100 = 0\\text{ N}$, alternativa A)."
+    },
+    {
+      "id": "fis-n1-t01-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Dois cabos tensionados puxam um poste de iluminação no mesmo plano horizontal com forças de módulos $F_1 = 80\\text{ N}$ e $F_2 = 80\\text{ N}$, formando entre si um ângulo de $60^\\circ$ ($\\cos 60^\\circ = 0{,}5$, $\\sqrt{3} \\approx 1{,}73$).",
+      "command": "O módulo aproximado da força resultante exercida pelos dois cabos sobre o poste é:",
+      "options": {
+        "A": "$80\\text{ N}$.",
+        "B": "$138{,}4\\text{ N}$.",
+        "C": "$160\\text{ N}$.",
+        "D": "$113{,}1\\text{ N}$.",
+        "E": "$92{,}4\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Pela Regra do Paralelogramo: $R = \\sqrt{80^2 + 80^2 + 2(80)(80)(0{,}5)} = \\sqrt{3 \\cdot 80^2} = 80\\sqrt{3} \\approx 80 \\times 1{,}73 = 138{,}4\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um atleta em uma pista circular de raio $R = 50\\text{ m}$ completa exatamente **meia volta** (saindo do ponto $A$ e chegando ao ponto diametralmente oposto $B$). Considere $\\pi \\approx 3{,}14$.",
+      "command": "A diferença entre a distância escalar percorrida pelo atleta e o módulo de seu vetor deslocamento resultante vale aproximadamente:",
+      "options": {
+        "A": "$0\\text{ m}$.",
+        "B": "$107\\text{ m}$.",
+        "C": "$57\\text{ m}$.",
+        "D": "$157\\text{ m}$.",
+        "E": "$214\\text{ m}$."
+      },
+      "answer": "C",
+      "resolution": "Em meia volta, a distância escalar percorrida sobre o arco é $\\pi R \\approx 3{,}14 \\times 50 = 157\\text{ m}$, enquanto o módulo do vetor deslocamento é o diâmetro em linha reta $2R = 100\\text{ m}$. A diferença vale $157 - 100 = 57\\text{ m}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t01-l03-ak01",
+      "kind": "definicao",
+      "front": "Qual é a diferença fundamental entre uma grandeza **escalar** e uma grandeza **vetorial**?",
+      "back": "**Escalar:** basta número + unidade (massa, tempo, temperatura, energia). **Vetorial:** exige módulo, direção e sentido (força, velocidade, aceleração, deslocamento)."
+    },
+    {
+      "id": "fis-n1-t01-l03-ak02",
+      "kind": "formula",
+      "front": "Qual é a fórmula do módulo da soma de dois vetores $\\vec{A}$ e $\\vec{B}$ com mesma origem formando ângulo $\\theta$?",
+      "back": "$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$ (atenção ao sinal **$+$** na soma!)."
+    },
+    {
+      "id": "fis-n1-t01-l03-ak03",
+      "kind": "formula",
+      "front": "Quais são os 3 casos notáveis para dois vetores de **mesmo módulo $F$** formando $60^\\circ$, $90^\\circ$ e $120^\\circ$?",
+      "back": "$60^\\circ \\implies R = F\\sqrt{3}$; $90^\\circ \\implies R = F\\sqrt{2}$; **$120^\\circ \\implies R = F$**."
+    },
+    {
+      "id": "fis-n1-t01-l03-ak04",
+      "kind": "formula",
+      "front": "Entre quais limites mínimo e máximo pode variar o módulo da soma $\\vec{R} = \\vec{A} + \\vec{B}$?",
+      "back": "$|A - B| \\le R \\le A + B$ (mínimo em $180^\\circ$, máximo em $0^\\circ$)."
+    },
+    {
+      "id": "fis-n1-t01-l03-ak05",
+      "kind": "pegadinha",
+      "front": "Qual a diferença técnica entre **direção** e **sentido** de um vetor?",
+      "back": "**Direção** é a reta suporte (ex.: horizontal, vertical); **sentido** é a orientação da seta sobre essa reta (ex.: direita vs. esquerda)."
+    },
+    {
+      "id": "fis-n1-t01-l03-ak06",
+      "kind": "relacao",
+      "front": "Na Regra do Polígono, o que acontece quando a sequência de vetores fecha exatamente no ponto de partida?",
+      "back": "O vetor resultante é **nulo ($\\vec{R} = \\vec{0}$)** — situação clássica de equilíbrio de forças ou volta completa em circuito fechado."
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t07-l02",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Energias Cinética e Potenciais, Conservação da Energia Mecânica e Dissipação",
+  "subtitle": "E_c = mv²/2, E_pg = mgh, E_pe = kx²/2, Teorema da Energia Cinética (τ_R = ΔE_c), conservação sem atrito e dissipação em sistemas reais",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular e converter entre si as três formas de energia mecânica: **Cinética ($E_c = \\frac{1}{2}mv^2$)**, **Potencial Gravitacional ($E_{pg} = mgh$)** e **Potencial Elástica ($E_{pe} = \\frac{1}{2}kx^2$)**.",
+    "Aplicar o **Teorema da Energia Cinética (TEC: $\\tau_R = \\Delta E_c = E_{c,f} - E_{c,i}$)** para resolver problemas de frenagem, aceleração e atrito sem precisar calcular aceleração nem tempo.",
+    "Usar a **Conservação da Energia Mecânica** ($E_{m,A} = E_{m,B}$ em sistemas conservativos) e a equação com **dissipação** ($E_{m,f} = E_{m,i} - |\\tau_{\\text{diss}}|$) em montanhas-russas, pêndulos, molas e quiques de bola."
+  ],
+  "prerequisites": ["fis-n1-t07-l01"],
+  "theory": {
+    "hook": "Um carro viaja a $60\\text{ km/h}$ e outro idêntico viaja a $120\\text{ km/h}$ (o dobro da velocidade). Quantas vezes maior é a energia cinética que os freios do carro mais rápido precisam dissipar em calor até parar? **QUATRO vezes maior ($2^2 = 4$)!** Por isso, pela equação $E_c = \\frac{1}{2}mv^2$, dobrar a velocidade **quadruplica** a energia de impacto e a distância de frenagem!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "As Três Energias Mecânicas e o Teorema da Energia Cinética (TEC)",
+        "latex": "E_c = \\frac{1}{2}m v^2, \\qquad E_{pg} = m g h, \\qquad E_{pe} = \\frac{1}{2}k x^2, \\qquad \\tau_R = \\Delta E_c = E_{c,f} - E_{c,i}",
+        "variables": [
+          { "symbol": "E_c", "meaning": "Energia cinética (associada ao movimento): cresce com o QUADRADO da velocidade", "unitSI": "J" },
+          { "symbol": "E_{pg}", "meaning": "Energia potencial gravitacional (armazenada pela altura h em relação ao nível de referência)", "unitSI": "J" },
+          { "symbol": "E_{pe}", "meaning": "Energia potencial elástica (armazenada em mola ou elástico deformado de x)", "unitSI": "J" }
+        ],
+        "proportionality": "**$E_c \\propto v^2$** e **$E_{pe} \\propto x^2$**: dobrar a deformação de uma mola quadruplica a energia armazenada; dobrar a velocidade quadruplica a energia cinética!",
+        "conditions": "O **TEC ($\\tau_R = \\Delta E_c$)** vale **SEMPRE** — com ou sem atrito, com força constante ou variável! Ele conecta diretamente o trabalho resultante à mudança de velocidade."
+      },
+      {
+        "type": "concept",
+        "title": "Conservação da Energia Mecânica vs. Dissipação por Atrito",
+        "intuition": "A **Energia Mecânica total** é a soma **$E_m = E_c + E_{pg} + E_{pe}$**. Quando **não há forças dissipativas** (sem atrito nem resistência do ar), $E_m$ apenas muda de forma sem diminuir: **$E_{m,\\text{antes}} = E_{m,\\text{depois}}$** (ex.: descendo um escorregador liso de altura $h$ a partir do repouso, $mgh = \\frac{1}{2}mv^2 \\implies v = \\sqrt{2gh}$, **independente da massa e do formato da rampa!**).",
+        "formalDefinition": "Em sistemas reais **com atrito ou arrasto**, parte da energia mecânica transforma-se em energia térmica/sonora (**dissipada**): **$E_{m,\\text{final}} = E_{m,\\text{inicial}} - E_{\\text{dissipada}}$**, onde $E_{\\text{dissipada}} = |\\tau_{\\text{atrito}}|$. Assim, uma bola que quica de $H_1$ para $H_2$ perde fração percentual $(H_1 - H_2)/H_1$ de sua energia mecânica!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve rampas curvas, montanha-russa, pêndulo, lançamento com mola ou frenagem por atrito e pede velocidade, altura, deformação x ou energia dissipada.",
+        "rule": "**Passo 1:** fixe o nível de referência ($h = 0$ no ponto mais baixo!). **Passo 2:** liste $E_c, E_{pg}, E_{pe}$ no ponto inicial $A$ e no final $B$. **Passo 3:** sem atrito, faça **$E_{m,A} = E_{m,B}$**; com atrito, faça **$E_{m,A} - E_{\\text{diss}} = E_{m,B}$** (nunca use cinemática de MUV em rampas curvas — a aceleração não é constante!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t07-l02-ex01",
+      "title": "Montanha-russa com conservação e depois com dissipação por atrito",
+      "statement": "Um carrinho de montanha-russa de massa m = 400 kg parte do repouso no topo de uma colina de altura H = 20 m (g = 10 m/s²). (a) Sem atrito, qual é sua velocidade no fundo (h = 0)? (b) Se o carrinho chegar ao fundo com apenas v = 16 m/s devido ao atrito, quanta energia mecânica foi dissipada?",
+      "extractedData": [
+        "$m = 400\\text{ kg}$, $H = 20\\text{ m}$, $v_0 = 0$, $g = 10\\text{ m/s}^2$",
+        "$E_{m,\\text{topo}} = mgh = 400 \\cdot 10 \\cdot 20 = 80\\,000\\text{ J}$"
+      ],
+      "strategy": "Em (a) igualar mgh = mv²/2; em (b) subtrair a energia cinética real no fundo da energia mecânica inicial.",
+      "steps": [
+        {
+          "reasoning": "Item (a) — Conservação ($E_{c,\\text{fundo}} = E_{pg,\\text{topo}}$):",
+          "expression": "$\\frac{1}{2}mv^2 = mgh \\implies v = \\sqrt{2gh} = \\sqrt{2 \\cdot 10 \\cdot 20} = \\sqrt{400} = 20\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Item (b) — Com atrito ($v_{\\text{real}} = 16\\text{ m/s}$), calcule $E_{c,\\text{real}}$ e subtraia de $80\\,000\\text{ J}$:",
+          "expression": "$E_{c,\\text{real}} = \\frac{1}{2} \\cdot 400 \\cdot 16^2 = 200 \\cdot 256 = 51\\,200\\text{ J} \\implies E_{\\text{diss}} = 80\\,000 - 51\\,200 = 28\\,800\\text{ J}$"
+        }
+      ],
+      "sanityCheck": "Perder $20\\%$ da velocidade ($20 \\to 16\\text{ m/s}$) significou dissipar $28\\,800/80\\,000 = 36\\%$ da energia mecânica inicial ($1 - 0{,}8^2 = 0{,}36$) ✓!",
+      "conclusion": "(a) Sem atrito, v = 20 m/s; (b) Com atrito, foram dissipados 28 800 J (28,8 kJ)."
+    },
+    {
+      "id": "fis-n1-t07-l02-ex02",
+      "title": "Lançador com mola convertendo energia potencial elástica em cinética",
+      "statement": "Em um brinquedo de pinball, uma mola de constante elástica k = 200 N/m é comprimida de x = 0,10 m e dispara horizontalmente uma esfera de massa m = 0,050 kg sobre uma mesa lisa (sem atrito). Qual é a velocidade de lançamento da esfera ao perder contato com a mola?",
+      "extractedData": [
+        "$k = 200\\text{ N/m}$, $x = 0{,}10\\text{ m}$, $m = 0{,}050\\text{ kg}$"
+      ],
+      "strategy": "Igualar a energia potencial elástica armazenada (kx²/2) à energia cinética final (mv²/2).",
+      "steps": [
+        {
+          "reasoning": "Aplique a conservação da energia mecânica ($E_{pe} = E_c$):",
+          "expression": "$\\frac{1}{2} k x^2 = \\frac{1}{2} m v^2 \\implies k x^2 = m v^2$"
+        },
+        {
+          "reasoning": "Substitua os dados e resolva para $v$:",
+          "expression": "$200 \\cdot (0{,}10)^2 = 0{,}050 \\cdot v^2 \\implies 2{,}0 = 0{,}050 \\cdot v^2 \\implies v^2 = 40 \\implies v = 2\\sqrt{10} \\approx 6{,}3\\text{ m/s}$"
+        }
+      ],
+      "sanityCheck": "A energia armazenada na mola é $E_{pe} = 1{,}0\\text{ J}$, que vira integralmente $E_c = \\frac{1}{2}(0{,}05)(40) = 1{,}0\\text{ J}$ ✓!",
+      "conclusion": "A esfera é lançada com velocidade v = 2√10 m/s (cerca de 6,3 m/s)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t07-l02-tr01",
+      "title": "Achar que o carrinho mais pesado chega mais rápido ao final de um escorregador sem atrito",
+      "mistake": "Dizer que uma pessoa de $80\\text{ kg}$ chega ao final de um toboágua liso com velocidade maior que uma criança de $40\\text{ kg}$.",
+      "fix": "Em $mgh = \\frac{1}{2}mv^2$, a massa $m$ **cancela**! Sem atrito, ambos chegam com a mesma velocidade **$v = \\sqrt{2gh}$** (embora o mais pesado tenha o dobro de energia cinética)!"
+    },
+    {
+      "id": "fis-n1-t07-l02-tr02",
+      "title": "Achar que a energia mecânica 'desaparece' quando há atrito",
+      "mistake": "Confundir conservação da **energia mecânica** com conservação da **energia total** do universo.",
+      "fix": "A **energia total sempre se conserva**! O que diminui com atrito é a **energia mecânica**, pois parte dela se converte em **energia térmica (calor)** e som."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t07-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um ciclista (conjunto bicicleta + atleta de massa $80\\text{ kg}$) pedala a $10\\text{ m/s}$. A energia cinética desse conjunto vale:",
+      "options": {
+        "A": "$400\\text{ J}$",
+        "B": "$800\\text{ J}$",
+        "C": "$4\\,000\\text{ J}$",
+        "D": "$8\\,000\\text{ J}$",
+        "E": "$16\\,000\\text{ J}$"
+      },
+      "answer": "C",
+      "resolution": "Aplicando diretamente $E_c = \\frac{1}{2}mv^2 = \\frac{1}{2} \\cdot 80 \\cdot 10^2 = 40 \\cdot 100 = 4\\,000\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma bola de massa $0{,}50\\text{ kg}$ é abandonada do repouso a uma altura de $5{,}0\\text{ m}$ acima do solo ($g = 10\\text{ m/s}^2$). Desprezando a resistência do ar, sua velocidade ao tocar o solo é:",
+      "options": {
+        "A": "$5{,}0\\text{ m/s}$",
+        "B": "$7{,}0\\text{ m/s}$",
+        "C": "$25\\text{ m/s}$",
+        "D": "$10\\text{ m/s}$",
+        "E": "$50\\text{ m/s}$"
+      },
+      "answer": "D",
+      "resolution": "Pela conservação da energia mecânica, $mgh = \\frac{1}{2}mv^2 \\implies v = \\sqrt{2gh} = \\sqrt{2 \\cdot 10 \\cdot 5{,}0} = \\sqrt{100} = 10\\text{ m/s}$."
+    },
+    {
+      "id": "fis-n1-t07-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma mola de constante elástica $k = 800\\text{ N/m}$ é comprimida em $x = 0{,}05\\text{ m}$. A energia potencial elástica armazenada nessa mola vale:",
+      "options": {
+        "A": "$20\\text{ J}$",
+        "B": "$40\\text{ J}$",
+        "C": "$2{,}0\\text{ J}$",
+        "D": "$0{,}5\\text{ J}$",
+        "E": "$1{,}0\\text{ J}$"
+      },
+      "answer": "E",
+      "resolution": "Usando $E_{pe} = \\frac{1}{2}kx^2 = \\frac{1}{2} \\cdot 800 \\cdot (0{,}05)^2 = 400 \\cdot 0{,}0025 = 1{,}0\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Pelo Teorema da Energia Cinética (TEC), o trabalho realizado pela força resultante sobre um bloco de $4{,}0\\text{ kg}$ para aumentar sua velocidade de $5{,}0\\text{ m/s}$ para $10\\text{ m/s}$ vale:",
+      "options": {
+        "A": "$150\\text{ J}$",
+        "B": "$50\\text{ J}$",
+        "C": "$100\\text{ J}$",
+        "D": "$200\\text{ J}$",
+        "E": "$300\\text{ J}$"
+      },
+      "answer": "A",
+      "resolution": "Pelo TEC, $\\tau_R = E_{c,f} - E_{c,i} = \\frac{1}{2} \\cdot 4{,}0 \\cdot 10^2 - \\frac{1}{2} \\cdot 4{,}0 \\cdot 5{,}0^2 = 200 - 50 = 150\\text{ J}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t07-l02-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Em um parque aquático, três toboáguas diferentes — um reto, um em curva suave e outro em espiral — partem exatamente da mesma plataforma de $12\\text{ m}$ de altura e terminam no mesmo nível da piscina. Considere que o fluxo de água torne o atrito desprezível em todos eles.",
+      "command": "Se uma mesma pessoa deslizar a partir do repouso em cada um dos três toboáguas, a velocidade com que ela chega à piscina será:",
+      "options": {
+        "A": "maior no toboágua reto, pois a aceleração é constante e máxima.",
+        "B": "igual nos três toboáguas, pois a conservação de energia depende apenas do desnível vertical.",
+        "C": "maior no toboágua em espiral, pois o percurso é mais longo.",
+        "D": "menor no toboágua em espiral, pois a força normal realiza trabalho negativo nas curvas.",
+        "E": "dependente da massa da pessoa em todos os três casos."
+      },
+      "answer": "B",
+      "resolution": "Sem atrito, a Normal é sempre perpendicular ao deslocamento ($\\tau_N = 0$) e a energia mecânica se conserva: $mgh = \\frac{1}{2}mv^2 \\implies v = \\sqrt{2gh}$, dependendo apenas da altura $h = 12\\text{ m}$, independentemente do formato do toboágua ou da massa."
+    },
+    {
+      "id": "fis-n1-t07-l02-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma bola de tênis é abandonada do repouso de uma altura de $2{,}0\\text{ m}$ acima de uma quadra rígida. Após o primeiro quique no solo, ela sobe até uma altura máxima de $1{,}3\\text{ m}$. Despreze a resistência do ar durante o voo.",
+      "command": "Qual foi a porcentagem de energia mecânica dissipada durante a colisão da bola com o piso da quadra?",
+      "options": {
+        "A": "$15\\%$",
+        "B": "$25\\%$",
+        "C": "$35\\%$",
+        "D": "$65\\%$",
+        "E": "$70\\%$"
+      },
+      "answer": "C",
+      "resolution": "Nos pontos de altura máxima ($v = 0$), toda a energia mecânica é potencial gravitacional ($E_m = mgh$). A fração dissipada é $\\frac{E_i - E_f}{E_i} = \\frac{H_i - H_f}{H_i} = \\frac{2{,}0 - 1{,}3}{2{,}0} = \\frac{0{,}7}{2{,}0} = 0{,}35 = 35\\%$."
+    },
+    {
+      "id": "fis-n1-t07-l02-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um automóvel de massa $1\\,200\\text{ kg}$ trafega a $20\\text{ m/s}$ em uma pista horizontal quando o motorista aciona os freios, exercendo uma força de frenagem constante de $6\\,000\\text{ N}$ até a parada completa.",
+      "command": "Utilizando o Teorema da Energia Cinética, a distância percorrida pelo automóvel durante toda a frenagem vale:",
+      "options": {
+        "A": "$10\\text{ m}$",
+        "B": "$20\\text{ m}$",
+        "C": "$30\\text{ m}$",
+        "D": "$40\\text{ m}$",
+        "E": "$60\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "Pelo TEC, $\\tau_{\\text{freio}} = E_{c,f} - E_{c,i} \\implies -F \\cdot d = 0 - \\frac{1}{2}mv^2$. Assim, $6\\,000 \\cdot d = \\frac{1}{2} \\cdot 1\\,200 \\cdot 20^2 = 600 \\cdot 400 = 240\\,000\\text{ J} \\implies d = 240\\,000 / 6\\,000 = 40\\text{ m}$."
+    },
+    {
+      "id": "fis-n1-t07-l02-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um skatista de massa $60\\text{ kg}$ parte do repouso do topo de uma rampa em U (half-pipe) a $4{,}5\\text{ m}$ de altura em relação ao fundo ($g = 10\\text{ m/s}^2$). Ao passar pelo fundo da rampa, sua velocidade é medida em $8{,}0\\text{ m/s}$.",
+      "command": "A energia mecânica dissipada pelo atrito e pela resistência do ar durante essa descida foi de:",
+      "options": {
+        "A": "$300\\text{ J}$",
+        "B": "$480\\text{ J}$",
+        "C": "$600\\text{ J}$",
+        "D": "$1\\,920\\text{ J}$",
+        "E": "$780\\text{ J}$"
+      },
+      "answer": "E",
+      "resolution": "Energia inicial no topo: $E_{m,i} = mgh = 60 \\cdot 10 \\cdot 4{,}5 = 2\\,700\\text{ J}$. Energia no fundo: $E_{m,f} = \\frac{1}{2}mv^2 = \\frac{1}{2} \\cdot 60 \\cdot 8{,}0^2 = 30 \\cdot 64 = 1\\,920\\text{ J}$. Logo, $E_{\\text{diss}} = 2\\,700 - 1\\,920 = 780\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l02-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um sistema de segurança no fim de um trilho horizontal utiliza uma mola amortecedora de constante elástica $k = 5\\,000\\text{ N/m}$ para deter um carrinho de carga de massa $m = 200\\text{ kg}$ que se aproxima sem atrito a $5{,}0\\text{ m/s}$.",
+      "command": "Qual é a compressão máxima sofrida pela mola no instante em que o carrinho para completamente?",
+      "options": {
+        "A": "$1{,}0\\text{ m}$",
+        "B": "$0{,}5\\text{ m}$",
+        "C": "$1{,}5\\text{ m}$",
+        "D": "$2{,}0\\text{ m}$",
+        "E": "$2{,}5\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "Sem atrito, toda a energia cinética converte-se em potencial elástica: $\\frac{1}{2}mv^2 = \\frac{1}{2}kx^2 \\implies 200 \\cdot 5{,}0^2 = 5\\,000 \\cdot x^2 \\implies 5\\,000 = 5\\,000 \\cdot x^2 \\implies x^2 = 1 \\implies x = 1{,}0\\text{ m}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t07-l02-ak01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas das energias Cinética ($E_c$), Potencial Gravitacional ($E_{pg}$) e Potencial Elástica ($E_{pe}$)?",
+      "back": "$E_c = \\dfrac{1}{2}mv^2$, $E_{pg} = mgh$ e $E_{pe} = \\dfrac{1}{2}kx^2$ (todas em Joules, J)."
+    },
+    {
+      "id": "fis-n1-t07-l02-ak02",
+      "kind": "formula",
+      "front": "O que afirma o Teorema da Energia Cinética (TEC) e quando ele é válido?",
+      "back": "$\\tau_R = \\Delta E_c = E_{c,f} - E_{c,i}$.\nVale **SEMPRE** (com ou sem atrito, com força constante ou variável!)."
+    },
+    {
+      "id": "fis-n1-t07-l02-ak03",
+      "kind": "definicao",
+      "front": "Se a velocidade de um carro dobra, o que acontece com sua energia cinética e distância de frenagem?",
+      "back": "Ambas **quadruplicam ($4\\times$)**, pois $E_c = \\frac{1}{2}mv^2$ cresce com o quadrado de $v$."
+    },
+    {
+      "id": "fis-n1-t07-l02-ak04",
+      "kind": "formula",
+      "front": "Qual é a velocidade no fundo de qualquer rampa sem atrito descendo de altura $h$ a partir do repouso?",
+      "back": "$v = \\sqrt{2gh}$.\n**Independe da massa** e do formato da rampa (reta, curva ou espiral)!"
+    },
+    {
+      "id": "fis-n1-t07-l02-ak05",
+      "kind": "formula",
+      "front": "Como calcular a energia mecânica dissipada por atrito entre um estado inicial $A$ e final $B$?",
+      "back": "$E_{\\text{diss}} = E_{m,A} - E_{m,B} = |\\tau_{\\text{atrito}}|$.\nEm quiques de bola ($H_1 \\to H_2$): fração perdida $= \\dfrac{H_1 - H_2}{H_1}$."
+    },
+    {
+      "id": "fis-n1-t07-l02-ak06",
+      "kind": "pegadinha",
+      "front": "Pegadinha ENEM: quando há atrito, a energia total deixa de se conservar?",
+      "back": "FALSO! A **energia total sempre se conserva**; apenas a **energia mecânica** diminui porque parte dela vira calor (energia térmica) e som."
+    }
+  ]
+}

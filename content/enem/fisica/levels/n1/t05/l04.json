@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t05-l04",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Elevadores (peso aparente) e resistência do ar (velocidade terminal)",
+  "subtitle": "Leitura de balança em elevadores N = m(g ± a), imponderabilidade em queda livre (N = 0) e equilíbrio com arrasto do ar (paraquedistas)",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Compreender que uma balança mede a **Força Normal ($N$, peso aparente)** e aplicar **$N = m(g + a)$** (aceleração vetorial para cima) e **$N = m(g - a)$** (aceleração vetorial para baixo).",
+    "Distinguir rigorosamente o sentido do **movimento** do sentido da **aceleração**: subir freando e descer acelerando têm ambos aceleração para baixo ($N < P$); subir acelerando e descer freando têm ambos aceleração para cima ($N > P$).",
+    "Analisar qualitativamente a queda real na atmosfera com **resistência do ar** ($F_{\\text{ar}}$ crescente com $v$) até atingir a **velocidade terminal** ($F_{\\text{ar}} = P \\implies a = 0$) e o efeito da abertura do paraquedas."
+  ],
+  "prerequisites": ["fis-n1-t05-l03"],
+  "theory": {
+    "hook": "Você já sentiu o estômago \"afundar\" quando o elevador arranca para baixo, ou sentiu as pernas ficarem \"mais pesadas\" quando ele freia chegando ao térreo? Seu peso gravitacional $P = mg$ não mudou nada! O que mudou foi a **Força Normal $N$** que o piso empurra sob seus pés — o chamado **peso aparente**, exatamente o que uma balança dentro do elevador marca!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Peso Aparente no Elevador (Normal N) e Velocidade Terminal",
+        "latex": "\\vec{a} \\text{ p/ cima} \\implies N = m(g + a) > P, \\qquad \\vec{a} \\text{ p/ baixo} \\implies N = m(g - a) < P, \\qquad \\text{Vel. terminal: } F_{\\text{ar}} = P \\implies a = 0",
+        "variables": [
+          { "symbol": "N", "meaning": "Peso aparente (força Normal marcada pela balança sob os pés do passageiro)", "unitSI": "N" },
+          { "symbol": "\\vec{a} \\text{ p/ cima}", "meaning": "Ocorre em 2 casos: subindo ACELERADO ou descendo FREANDO (ambos dão N > P!)", "unitSI": "m/s²" },
+          { "symbol": "\\vec{a} \\text{ p/ baixo}", "meaning": "Ocorre em 2 casos: descendo ACELERADO ou subindo FREANDO (ambos dão N < P!)", "unitSI": "m/s²" }
+        ],
+        "proportionality": "Se o elevador sobe ou desce com **velocidade constante (MRU, $a = 0$)**, a balança marca exatamente o peso real: **$N = P = mg$**! E se o cabo arrebentar (**queda livre, $a = g$ para baixo**), **$N = m(g - g) = 0$** (**imponderabilidade aparente** — mesma sensação dos astronautas em órbita!).",
+        "conditions": "**Nunca associe \"subir\" automaticamente a \"$N > P$\"!** O que manda no sinal de $\\pm a$ é **exclusivamente o sentido do vetor aceleração $\\vec{a}$**, nunca o sentido da velocidade!"
+      },
+      {
+        "type": "concept",
+        "title": "Queda Real na Atmosfera, Velocidade Terminal e Abertura do Paraquedas",
+        "intuition": "Ao saltar de um avião, inicialmente $v = 0 \\implies F_{\\text{ar}} = 0$ e o paraquedista cai com $a = g$. À medida que $v$ cresce, a força de arrasto $F_{\\text{ar}}$ (para cima) cresce junto, reduzindo gradualmente a aceleração $a = (P - F_{\\text{ar}})/m$ até que **$F_{\\text{ar}} = P$**: a aceleração zera e o corpo segue em **velocidade terminal constante**!",
+        "formalDefinition": "No instante em que o **paraquedas abre**, a área frontal aumenta bruscamente e **$F_{\\text{ar}}$ fica momentaneamente MAIOR que o Peso $P$**! Logo a resultante e a aceleração apontam **para cima** (o paraquedista **freia** enquanto continua descendo — ele **NÃO sobe**!), reduzindo $v$ até atingir uma nova velocidade terminal muito menor e segura ($F_{\\text{ar}} = P$ novamente)!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pergunta quanto marca uma balança (ou a tração no cabo) de um elevador subindo/descendo acelerado ou freando.",
+        "rule": "Identifique o sentido da **aceleração $\\vec{a}$**: se **acelera**, $\\vec{a}$ está **a favor** do movimento; se **freia**, $\\vec{a}$ está **contra** o movimento! Deu $\\vec{a}$ **para cima** $\\implies N = m(g + a)$ (mais pesado); deu $\\vec{a}$ **para baixo** $\\implies N = m(g - a)$ (mais leve)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t05-l04-ex01",
+      "title": "Leitura da balança em um elevador que desce freando",
+      "statement": "Uma pessoa de massa 60 kg está sobre uma balança graduada em newtons dentro de um elevador (g = 10 m/s²). Ao aproximar-se do andar térreo, o elevador desce freando com desaceleração de módulo 2,0 m/s². Qual é o valor indicado pela balança durante essa frenagem?",
+      "extractedData": [
+        "$m = 60\\text{ kg}$, $g = 10\\text{ m/s}^2 \\implies P = 600\\text{ N}$",
+        "Desce FREANDO $\\implies$ velocidade para baixo, mas **aceleração $\\vec{a}$ para CIMA** ($a = 2{,}0\\text{ m/s}^2$)!"
+      ],
+      "strategy": "Aplicar $N - P = m\\cdot a \\implies N = m(g + a)$, já que a resultante aponta para cima.",
+      "steps": [
+        {
+          "reasoning": "Como o elevador desce freando, a aceleração aponta para cima (contra o movimento), logo $N > P$:",
+          "expression": "$N - P = m\\cdot a \\implies N = m(g + a)$"
+        },
+        {
+          "reasoning": "Substituímos os valores numéricos:",
+          "expression": "$N = 60(10 + 2{,}0) = 60 \\cdot 12 = 720\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Se a balança fosse graduada em kg (dividindo por $10$), marcaria $72\\text{ kg}$ — você se sente mais pesado chegando ao térreo ✓!",
+      "conclusion": "A balança indica 720 N durante a frenagem na descida."
+    },
+    {
+      "id": "fis-n1-t05-l04-ex02",
+      "title": "Tração no cabo de um elevador que sobe acelerando",
+      "statement": "Um elevador de massa total 800 kg (cabine + passageiros) parte do repouso subindo com aceleração constante de 1,5 m/s² (g = 10 m/s²). Qual é a força de tração no cabo de aço que sustenta o elevador durante essa arrancada?",
+      "extractedData": [
+        "$m = 800\\text{ kg}$, $P = 8\\,000\\text{ N}$",
+        "Sobe ACELERANDO $\\implies \\vec{a}$ para CIMA ($1{,}5\\text{ m/s}^2$)"
+      ],
+      "strategy": "Aplicar a 2ª Lei de Newton na vertical ($T - P = ma \\implies T = m(g + a)$).",
+      "steps": [
+        {
+          "reasoning": "A força resultante para cima é $T - P = m\\cdot a$:",
+          "expression": "$T = m(g + a) = 800(10 + 1{,}5)$"
+        },
+        {
+          "reasoning": "Efetuamos a multiplicação:",
+          "expression": "$T = 800 \\cdot 11{,}5 = 9\\,200\\text{ N} = 9{,}2\\text{ kN}$"
+        }
+      ],
+      "sanityCheck": "Para acelerar para cima, o cabo precisa puxar com força maior que o peso ($9\\,200\\text{ N} > 8\\,000\\text{ N}$) ✓!",
+      "conclusion": "A tração no cabo durante a arrancada de subida é 9 200 N (9,2 kN)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t05-l04-tr01",
+      "title": "Achar que 'descendo' dá sempre N < P e 'subindo' dá sempre N > P",
+      "mistake": "Usar $N = m(g - a)$ quando o elevador **desce freando** (errado: descer freando tem $\\vec{a}$ para cima $\\implies N = m(g + a)$!).",
+      "fix": "Esqueça se está subindo ou descendo isoladamente: descubra o **sentido da ACELERAÇÃO $\\vec{a}$**! $\\vec{a}$ p/ cima $\\to g + a$; $\\vec{a}$ p/ baixo $\\to g - a$."
+    },
+    {
+      "id": "fis-n1-t05-l04-tr02",
+      "title": "Achar que um paraquedista 'sobe' quando abre o paraquedas",
+      "mistake": "Ver em vídeos o paraquedista se afastando para cima em relação ao cinegrafista (que ainda está em queda livre!) e concluir que ele subiu em relação ao solo.",
+      "fix": "Ao abrir o paraquedas, $F_{\\text{ar}} > P$ gera **aceleração para cima**, mas ele apenas **freia** continuando a **descer** em relação ao solo!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t05-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma pessoa de massa $70\\text{ kg}$ ($g = 10\\text{ m/s}^2$) está sobre uma balança dentro de um elevador que **sobe com velocidade constante** de $3\\text{ m/s}$. A leitura da balança vale:",
+      "options": {
+        "A": "$910\\text{ N}$.",
+        "B": "$700\\text{ N}$.",
+        "C": "$490\\text{ N}$.",
+        "D": "$0\\text{ N}$.",
+        "E": "$730\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Com velocidade constante ($a = 0$), o sistema está em equilíbrio dinâmico: a Normal iguala exatamente o peso real $N = P = 70 \\cdot 10 = 700\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um passageiro de $50\\text{ kg}$ ($g = 10\\text{ m/s}^2$) está em um elevador que **desce acelerando** com $a = 2{,}0\\text{ m/s}^2$. O peso aparente (Normal) indicado pela balança sob seus pés é:",
+      "options": {
+        "A": "$600\\text{ N}$.",
+        "B": "$500\\text{ N}$.",
+        "C": "$400\\text{ N}$.",
+        "D": "$100\\text{ N}$.",
+        "E": "$250\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Descendo acelerado, a aceleração aponta para baixo: $N = m(g - a) = 50(10 - 2{,}0) = 50 \\cdot 8 = 400\\text{ N}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t05-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um passageiro de massa $80\\text{ kg}$ ($g = 10\\text{ m/s}^2$) está em um elevador que **sobe freando** ao chegar à cobertura com desaceleração de módulo $2{,}5\\text{ m/s}^2$. O peso aparente marcado pela balança vale:",
+      "options": {
+        "A": "$1\\,000\\text{ N}$.",
+        "B": "$800\\text{ N}$.",
+        "C": "$200\\text{ N}$.",
+        "D": "$600\\text{ N}$.",
+        "E": "$750\\text{ N}$."
+      },
+      "answer": "D",
+      "resolution": "Subindo freando, a aceleração aponta **para baixo** (contra o movimento de subida): $N = m(g - a) = 80(10 - 2{,}5) = 80 \\cdot 7{,}5 = 600\\text{ N}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t05-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Em qual das situações abaixo uma balança sob os pés de uma pessoa dentro de um elevador marcará **exatamente zero ($0\\text{ N}$)**?",
+      "options": {
+        "A": "Subindo com velocidade constante muito alta.",
+        "B": "Descendo com velocidade constante.",
+        "C": "Parado no último andar de um arranha-céu.",
+        "D": "Subindo acelerado com $a = g$.",
+        "E": "Em queda livre (cabo rompido, descendo com $a = g$)."
+      },
+      "answer": "E",
+      "resolution": "Em queda livre ($a = g$ para baixo), o elevador e a pessoa caem juntos com a mesma aceleração $g$, anulando a força de contato entre os pés e a balança: $N = m(g - g) = 0\\text{ N}$ (imponderabilidade aparente, alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t05-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Durante o salto de um paraquedista a partir de um avião, sua velocidade vertical cresce até atingir um patamar constante (velocidade terminal de queda livre). Em seguida, ele aciona a abertura do paraquedas, reduzindo drasticamente sua velocidade até um novo patamar constante bem menor.",
+      "command": "No instante imediatamente posterior à abertura completa do paraquedas (enquanto o paraquedista está freando rapidamente), a relação entre a força de resistência do ar ($F_{\\text{ar}}$) e o peso ($P$) é:",
+      "options": {
+        "A": "$F_{\\text{ar}} > P$, gerando aceleração resultante para cima que reduz a velocidade de descida.",
+        "B": "$F_{\\text{ar}} = P$, mantendo a velocidade instantaneamente constante.",
+        "C": "$F_{\\text{ar}} < P$, pois ele continua descendo em direção ao solo.",
+        "D": "$F_{\\text{ar}} > P$, fazendo o paraquedista inverter o movimento e subir em relação ao solo.",
+        "E": "$F_{\\text{ar}} = 0$, pois o ar é expulso do velame."
+      },
+      "answer": "A",
+      "resolution": "Para frear um corpo que desce, a força resultante e a aceleração devem apontar **para cima**, o que exige $F_{\\text{ar}} > P$! Ele continua descendo, apenas cada vez mais devagar até $F_{\\text{ar}}$ voltar a igualar $P$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t05-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um estudante de massa $60\\text{ kg}$ ($g = 10\\text{ m/s}^2$) entra em um elevador sobre uma balança de mola graduada em quilogramas (calibrada para $g = 10\\text{ m/s}^2$). Durante um trecho da viagem, ele observa que o visor da balança marca **$75\\text{ kg}$** de forma estável.",
+      "command": "Essa leitura de $75\\text{ kg}$ ($N = 750\\text{ N}$) indica que o elevador possui aceleração de módulo **$2{,}5\\text{ m/s}^2$** orientada para:",
+      "options": {
+        "A": "Baixo, podendo estar descendo acelerado ou subindo freando.",
+        "B": "Cima, podendo estar subindo acelerado ou descendo freando.",
+        "C": "Cima, estando obrigatoriamente subindo acelerado.",
+        "D": "Baixo, estando obrigatoriamente descendo acelerado.",
+        "E": "Zero, estando em velocidade constante para cima."
+      },
+      "answer": "B",
+      "resolution": "Como $N = 750\\text{ N} > P = 600\\text{ N}$, a aceleração aponta **para cima**: $750 - 600 = 60a \\implies a = 2{,}5\\text{ m/s}^2$. Aceleração para cima ocorre tanto ao **subir acelerado** quanto ao **descer freando** (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t05-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Astronautas dentro da Estação Espacial Internacional (ISS), a cerca de $400\\text{ km}$ de altitude, flutuam livremente no interior da cabine como se não tivessem peso, embora nessa altitude a aceleração da gravidade terrestre ainda seja cerca de $89\\%$ da gravidade na superfície ($g \\approx 8{,}7\\text{ m/s}^2$).",
+      "command": "A explicação física correta para a sensação de ausência de peso (imponderabilidade) dos astronautas na ISS é que:",
+      "options": {
+        "A": "Acima da atmosfera terrestre a força gravitacional da Terra torna-se rigorosamente zero.",
+        "B": "A massa dos astronautas se reduz a zero fora da atmosfera.",
+        "C": "Tanto a estação quanto os astronautas estão em queda livre contínua em torno da Terra, anulando a força de contato (Normal) entre eles e o piso da cabine.",
+        "D": "O vácuo espacial exerce empuxo igual ao peso dos astronautas.",
+        "E": "A gravidade da Lua equilibra exatamente a gravidade da Terra na altitude da ISS."
+      },
+      "answer": "C",
+      "resolution": "A gravidade existe e mantém a ISS em órbita! Como estação e astronautas caem juntos em queda livre orbital com a mesma aceleração centrípeta $g_{\\text{orb}}$, a força Normal de contato se anula ($N = 0$), gerando a imponderabilidade aparente (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t05-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Duas esferas de mesmo diâmetro externo — uma de chumbo (massa $1\\,000\\text{ g}$) e outra de isopor (massa $10\\text{ g}$) — são soltas simultaneamente do alto de um prédio de $50\\text{ m}$ **na presença do ar atmosférico**.",
+      "command": "Diferentemente do experimento no vácuo, na presença do ar a esfera de chumbo atinge o solo bem antes da esfera de isopor porque:",
+      "options": {
+        "A": "A aceleração da gravidade $g$ é maior sobre o chumbo do que sobre o isopor.",
+        "B": "A esfera de isopor não sofre ação da força peso.",
+        "C": "A força de resistência do ar sobre o chumbo é nula.",
+        "D": "Tendo o mesmo tamanho, para uma mesma velocidade elas sofrem igual força de arrasto do ar, mas essa força equilibra rapidamente o pequeno peso do isopor (atingindo baixa velocidade terminal), enquanto é quase desprezível frente ao grande peso do chumbo.",
+        "E": "A massa de chumbo aumenta durante a queda por compressão do ar."
+      },
+      "answer": "D",
+      "resolution": "Com mesma forma/área, o arrasto $F_{\\text{ar}}$ depende da velocidade! Como o peso do isopor ($0{,}1\\text{ N}$) é minúsculo, $F_{\\text{ar}}$ rapidamente iguala $0{,}1\\text{ N}$ limitando sua velocidade terminal; já o chumbo ($10\\text{ N}$) continua acelerando quase livremente (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t05-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um guindaste de obra iça verticalmente uma viga de aço de massa $500\\text{ kg}$ ($g = 10\\text{ m/s}^2$) usando um cabo que suporta tração máxima de $6\\,500\\text{ N}$ sem romper.",
+      "command": "A maior aceleração vertical para cima com que o guindaste pode erguer essa viga com segurança é:",
+      "options": {
+        "A": "$13{,}0\\text{ m/s}^2$.",
+        "B": "$10{,}0\\text{ m/s}^2$.",
+        "C": "$6{,}5\\text{ m/s}^2$.",
+        "D": "$1{,}5\\text{ m/s}^2$.",
+        "E": "$3{,}0\\text{ m/s}^2$."
+      },
+      "answer": "E",
+      "resolution": "Na subida acelerada, $T - P = m\\cdot a \\implies 6\\,500 - 5\\,000 = 500\\cdot a \\implies 1\\,500 = 500a \\implies a_{\\text{máx}} = 3{,}0\\text{ m/s}^2$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t05-l04-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do **peso aparente (Normal $N$)** em um elevador com aceleração $\\vec{a}$ para cima e para baixo?",
+      "back": "$\\vec{a}$ para cima: **$N = m(g + a)$** (mais pesado). $\\vec{a}$ para baixo: **$N = m(g - a)$** (mais leve). MRU ($a = 0$): **$N = mg$**."
+    },
+    {
+      "id": "fis-n1-t05-l04-ak02",
+      "kind": "pegadinha",
+      "front": "Quais os 2 movimentos de elevador em que o passageiro se sente **mais pesado ($N > P$)** e os 2 em que se sente **mais leve ($N < P$)**?",
+      "back": "**$N > P$ ($\\vec{a}$ p/ cima):** subindo acelerado OU descendo freando. **$N < P$ ($\\vec{a}$ p/ baixo):** descendo acelerado OU subindo freando."
+    },
+    {
+      "id": "fis-n1-t05-l04-ak03",
+      "kind": "definicao",
+      "front": "O que é a **imponderabilidade aparente** ($N = 0$) em um elevador em queda livre ou na Estação Espacial (ISS)?",
+      "back": "É a anulação da força de contato (Normal) porque a pessoa e a cabine caem juntas com a mesma aceleração $g$ — **a gravidade NÃO é zero**!"
+    },
+    {
+      "id": "fis-n1-t05-l04-ak04",
+      "kind": "definicao",
+      "front": "O que caracteriza a **velocidade terminal** de um corpo caindo na atmosfera com resistência do ar?",
+      "back": "É a velocidade constante atingida quando o arrasto do ar iguala o peso (**$F_{\\text{ar}} = P$**), zerando a força resultante e a aceleração ($a = 0$)."
+    },
+    {
+      "id": "fis-n1-t05-l04-ak05",
+      "kind": "pegadinha",
+      "front": "Logo após abrir o paraquedas, o paraquedista sobe em relação ao solo?",
+      "back": "**Não!** $F_{\\text{ar}}$ fica maior que $P$, gerando **aceleração para cima**, que apenas **freia** a descida até uma nova velocidade terminal menor."
+    },
+    {
+      "id": "fis-n1-t05-l04-ak06",
+      "kind": "relacao",
+      "front": "Por que uma esfera de chumbo cai mais rápido que uma de isopor de mesmo tamanho no ar (mas chegam juntas no vácuo)?",
+      "back": "No ar, o mesmo arrasto $F_{\\text{ar}}$ equilibra rapidamente o pequeno peso do isopor (baixa velocidade terminal), enquanto é quase desprezível frente ao grande peso do chumbo."
+    }
+  ]
+}

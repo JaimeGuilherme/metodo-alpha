@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t01-l02",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Notação científica, algarismos significativos e Ordem de Grandeza",
+  "subtitle": "Forma padrão a × 10ⁿ, critério da média geométrica (√10 ≈ 3,16) para Ordem de Grandeza, estimativas de Fermi e precisão de medidas",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Escrever e operar números muito grandes ou muito pequenos em **notação científica** ($N = a \\times 10^n$, com $1 \\le a < 10$) em escalas astronômicas e subatômicas.",
+    "Determinar com rigor a **Ordem de Grandeza (OG)** de qualquer medida usando o ponto de corte geométrico $\\sqrt{10} \\approx 3{,}16$ ($a < 3{,}16 \\implies 10^n$; $a \\ge 3{,}16 \\implies 10^{n+1}$).",
+    "Identificar **algarismos significativos** de uma medição experimental (algarismos corretos + $1$ duvidoso) e realizar estimativas rápidas de ordem de grandeza em problemas contextualizados do ENEM."
+  ],
+  "prerequisites": ["fis-n1-t01-l01"],
+  "theory": {
+    "hook": "Quantas vezes o coração humano bate ao longo de uma vida de $80$ anos? Em Física e no ENEM, muitas vezes não importa se a resposta é $2{,}9 \\times 10^9$ ou $3{,}0 \\times 10^9$ — o que importa é saber instantaneamente que estamos na escala dos **bilhões ($10^9$)**! Essa é a arte da **Ordem de Grandeza**: enxergar a escala correta do universo sem se perder na quinta casa decimal.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Notação Científica e Critério da Ordem de Grandeza (OG)",
+        "latex": "N = a \\times 10^n \\quad (1 \\le a < 10) \\qquad \\Longrightarrow \\qquad \\text{OG}(N) = \\begin{cases} 10^n, & \\text{se } a < \\sqrt{10} \\approx 3{,}16 \\\\ 10^{n+1}, & \\text{se } a \\ge \\sqrt{10} \\approx 3{,}16 \\end{cases}",
+        "variables": [
+          { "symbol": "a", "meaning": "Mantissa (coeficiente) obrigatoriamente no intervalo [1, 10)", "unitSI": "adimensional" },
+          { "symbol": "n", "meaning": "Expoente inteiro da potência de 10 (positivo para números grandes, negativo para números menores que 1)", "unitSI": "adimensional" },
+          { "symbol": "\\sqrt{10} \\approx 3{,}16", "meaning": "Média geométrica entre 1 e 10 (10^0,5): ponto de corte oficial que decide se a OG permanece 10^n ou sobe para 10^(n+1)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Por que o corte é **$3{,}16$** e não $5$? Porque potências de $10$ vivem em **escala logarítmica**! O ponto médio entre $10^0$ e $10^1$ é $10^{0{,}5} = \\sqrt{10} \\approx 3{,}162$ — assim, $4$ está mais perto de $10$ (fator $2{,}5\\times$) do que de $1$ (fator $4\\times$)!",
+        "conditions": "Antes de testar $a$ contra $3{,}16$, **garanta que o número esteja na notação científica correta** ($1 \\le a < 10$)! Por exemplo, $40 \\times 10^3$ vira $4{,}0 \\times 10^4$, cuja OG é **$10^5$** (pois $4{,}0 \\ge 3{,}16$)."
+      },
+      {
+        "type": "concept",
+        "title": "Algarismos Significativos e Estimativas de Fermi na Física",
+        "intuition": "Se você mede um lápis com uma régua milimetrada e escreve $14{,}35\\text{ cm}$, os dígitos $1, 4, 3$ são exatos e o último ($5$) é o **algarismo duvidoso** — todos os $4$ são **algarismos significativos**. Zeros **à esquerda** (como em $0{,}0045\\text{ m}$) servem apenas para posicionar a vírgula e **NÃO** são significativos ($0{,}0045$ tem apenas $2$ significativos: $4$ e $5$); já zeros **à direita após a vírgula** (como em $4{,}50\\text{ m}$) indicam precisão do instrumento e **SÃO** significativos ($3$ significativos)!",
+        "formalDefinition": "Em problemas de **estimativa de ordem de grandeza** (problemas de Fermi), converta todos os dados para potências de $10$, faça multiplicações/divisões aproximadas mantendo apenas $1$ ou $2$ dígitos na mantissa e aplique o critério de $3{,}16$ somente no resultado final."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede a ordem de grandeza de um valor (ou o número de algarismos significativos de uma leitura de régua/balança).",
+        "rule": "1) Para **OG**, coloque em $a \\times 10^n$ ($1 \\le a < 10$) e compare $a$ com **$3{,}16$** ($\\ge 3{,}16$ soma $+1$ no expoente!). 2) Para **algarismos significativos**, descarte todos os zeros à esquerda e conte todos os demais dígitos (incluindo zeros no meio e à direita após a vírgula)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t01-l02-ex01",
+      "title": "Estimando a ordem de grandeza dos batimentos cardíacos em 1 ano",
+      "statement": "O coração de um adulto em repouso bate, em média, 70 vezes por minuto. Determine a ordem de grandeza do número total de batimentos cardíacos dessa pessoa ao longo de 1 ano completo (365 dias).",
+      "extractedData": [
+        "Frequência: $70\\text{ bat/min}$",
+        "Tempo: $1\\text{ ano} = 365\\text{ dias} \\times 24\\text{ h/dia} \\times 60\\text{ min/h}$"
+      ],
+      "strategy": "Calcular o total de minutos em $1$ ano, multiplicar por $70$, escrever em notação científica $a \\times 10^n$ e comparar $a$ com $3{,}16$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o número de minutos em $1$ ano e multiplicamos por $70$:",
+          "expression": "$N = 70 \\times 60 \\times 24 \\times 365 = 4\\,200 \\times 8\\,760 = 36\\,792\\,000 = 3{,}68 \\times 10^7$"
+        },
+        {
+          "reasoning": "Aplicamos o critério oficial de Ordem de Grandeza comparando $a = 3{,}68$ com $\\sqrt{10} \\approx 3{,}16$:",
+          "expression": "$3{,}68 \\ge 3{,}16 \\implies \\text{OG}(N) = 10^{7 + 1} = 10^8$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos errado usando o corte $5$, teríamos marcado $10^7$! Como $3{,}68 > 3{,}16$, $36{,}8$ milhões está geometricamente mais próximo de $10^8$ ($2{,}7\\times$) do que de $10^7$ ($3{,}7\\times$) ✓!",
+      "conclusion": "A ordem de grandeza do número de batimentos cardíacos em 1 ano é 10⁸."
+    },
+    {
+      "id": "fis-n1-t01-l02-ex02",
+      "title": "Ordem de grandeza da distância percorrida pela luz em 1 dia",
+      "statement": "A velocidade da luz no vácuo é c = 3,0 × 10⁸ m/s. Qual é a ordem de grandeza da distância, em metros, percorrida por um pulso de luz durante 1 dia (86 400 s)?",
+      "extractedData": [
+        "$c = 3{,}0 \\times 10^8\\text{ m/s}$",
+        "$\\Delta t = 86\\,400\\text{ s} = 8{,}64 \\times 10^4\\text{ s}$"
+      ],
+      "strategy": "Multiplicar $c \\cdot \\Delta t$ usando propriedades de potências de $10$, ajustar para notação científica e aplicar o corte $3{,}16$.",
+      "steps": [
+        {
+          "reasoning": "Multiplicamos as mantissas e somamos os expoentes:",
+          "expression": "$d = (3{,}0 \\times 10^8) \\cdot (8{,}64 \\times 10^4) = 25{,}92 \\times 10^{12} = 2{,}592 \\times 10^{13}\\text{ m}$"
+        },
+        {
+          "reasoning": "Comparamos a mantissa $a = 2{,}592$ com $3{,}16$:",
+          "expression": "$2{,}592 < 3{,}16 \\implies \\text{OG}(d) = 10^{13}\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Note que $2{,}592 \\times 10^{13}$ já está corretamente ajustado ($1 \\le 2{,}592 < 10$) antes do teste com $3{,}16$ ✓!",
+      "conclusion": "A ordem de grandeza da distância percorrida pela luz em 1 dia é 10¹³ m."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t01-l02-tr01",
+      "title": "Usar 5 como ponto de corte da Ordem de Grandeza em vez de √10 ≈ 3,16",
+      "mistake": "Para $4{,}2 \\times 10^6$, responder OG $= 10^6$ pensando em arredondamento aritmético ($4{,}2 < 5$), quando na escala logarítmica $4{,}2 > 3{,}16 \\implies 10^7$!",
+      "fix": "O corte da Ordem de Grandeza na Física é **$\\sqrt{10} \\approx 3{,}16$** (média geométrica), nunca $5$!"
+    },
+    {
+      "id": "fis-n1-t01-l02-tr02",
+      "title": "Contar zeros à esquerda como algarismos significativos",
+      "mistake": "Afirmar que a medida $0{,}00250\\text{ m}$ possui $6$ algarismos significativos, quando os três zeros iniciais apenas posicionam a vírgula (ela tem **$3$ significativos**: $2$, $5$ e o zero final!).",
+      "fix": "Converta para notação científica: $0{,}00250 = 2{,}50 \\times 10^{-3}$ — conte os dígitos da mantissa ($3$) e nunca mais erre!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t01-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "O diâmetro médio de um glóbulo vermelho humano é $0{,}0000075\\text{ m}$. Escrito corretamente em notação científica, esse valor é:",
+      "options": {
+        "A": "$75 \\times 10^{-7}\\text{ m}$.",
+        "B": "$7{,}5 \\times 10^{-6}\\text{ m}$.",
+        "C": "$7{,}5 \\times 10^{-5}\\text{ m}$.",
+        "D": "$0{,}75 \\times 10^{-5}\\text{ m}$.",
+        "E": "$7{,}5 \\times 10^{6}\\text{ m}$."
+      },
+      "answer": "B",
+      "resolution": "Deslocando a vírgula $6$ casas para a direita para deixar a mantissa entre $1$ e $10$, obtemos $7{,}5 \\times 10^{-6}\\text{ m}$ (equivalente a $7{,}5\\,\\mu\\text{m}$, alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Qual é a **Ordem de Grandeza** da distância média da Terra à Lua, que vale aproximadamente $3{,}84 \\times 10^8\\text{ m}$?",
+      "options": {
+        "A": "$10^7\\text{ m}$.",
+        "B": "$10^8\\text{ m}$.",
+        "C": "$10^{10}\\text{ m}$.",
+        "D": "$10^9\\text{ m}$.",
+        "E": "$3{,}8 \\times 10^8\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "Na notação científica $3{,}84 \\times 10^8\\text{ m}$, comparamos a mantissa $3{,}84$ com $\\sqrt{10} \\approx 3{,}16$. Como $3{,}84 \\ge 3{,}16$, somamos $1$ ao expoente: $\\text{OG} = 10^{8+1} = 10^9\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t01-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "A medida experimental de espessura de uma lâmina metálica registrada por um micrômetro foi $0{,}04050\\text{ mm}$. O número de **algarismos significativos** dessa medida é:",
+      "options": {
+        "A": "$2$.",
+        "B": "$3$.",
+        "C": "$5$.",
+        "D": "$6$.",
+        "E": "$4$."
+      },
+      "answer": "E",
+      "resolution": "Descartando os zeros à esquerda ($0{,}0$), restam os dígitos $4$, $0$, $5$ e o zero final após a vírgula ($4{,}050 \\times 10^{-2}\\text{ mm}$), totalizando exatamente $4$ algarismos significativos (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t01-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "command": "A massa de um próton é aproximadamente $1{,}67 \\times 10^{-27}\\text{ kg}$, e a carga elementar do elétron tem módulo $1{,}60 \\times 10^{-19}\\text{ C}$. As Ordens de Grandeza da massa do próton (em $\\text{kg}$) e da carga elementar (em $\\text{C}$) são, respectivamente:",
+      "options": {
+        "A": "$10^{-27}$ e $10^{-19}$.",
+        "B": "$10^{-26}$ e $10^{-18}$.",
+        "C": "$10^{-28}$ e $10^{-20}$.",
+        "D": "$10^{-27}$ e $10^{-18}$.",
+        "E": "$10^{-26}$ e $10^{-19}$."
+      },
+      "answer": "A",
+      "resolution": "Em ambos os valores, as mantissas ($1{,}67$ e $1{,}60$) são estritamente menores que $\\sqrt{10} \\approx 3{,}16$; portanto ambos os expoentes permanecem inalterados: $10^{-27}$ e $10^{-19}$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t01-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "context": "A distância média entre a Terra e o Sol (chamada de $1$ Unidade Astronômica) é de aproximadamente $150\\text{ milhões de quilômetros}$.",
+      "command": "Expressa em **metros**, a Ordem de Grandeza dessa distância é:",
+      "options": {
+        "A": "$10^{8}\\text{ m}$.",
+        "B": "$10^{11}\\text{ m}$.",
+        "C": "$10^{12}\\text{ m}$.",
+        "D": "$10^{10}\\text{ m}$.",
+        "E": "$10^{9}\\text{ m}$."
+      },
+      "answer": "B",
+      "resolution": "Convertemos primeiro para metros: $150 \\times 10^6\\text{ km} = 150 \\times 10^9\\text{ m} = 1{,}5 \\times 10^{11}\\text{ m}$. Como $1{,}5 < 3{,}16$, a Ordem de Grandeza permanece $10^{11}\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um estádio de futebol tem gramado retangular com $105\\text{ m}$ de comprimento por $68\\text{ m}$ de largura. Para estimar a quantidade de folhas de grama no campo, um agrônomo mediu uma densidade média de $800$ folhas de grama por metro quadrado.",
+      "command": "A Ordem de Grandeza do número total de folhas de grama nesse campo é:",
+      "options": {
+        "A": "$10^5$.",
+        "B": "$10^6$.",
+        "C": "$10^7$.",
+        "D": "$10^8$.",
+        "E": "$10^9$."
+      },
+      "answer": "C",
+      "resolution": "Calculamos a área $A = 105 \\times 68 = 7\\,140\\text{ m}^2$ e multiplicamos por $800$: $N = 7\\,140 \\times 800 = 5\\,712\\,000 = 5{,}712 \\times 10^6$. Como $5{,}712 \\ge 3{,}16$, a Ordem de Grandeza sobe para $10^7$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t01-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H18",
+      "context": "Uma torneira mal fechada goteja continuamente a uma taxa de $1$ gota a cada $2$ segundos. Considere que cada gota tenha volume médio de $0{,}05\\text{ mL}$ e que um mês comercial possui $30$ dias ($2{,}592 \\times 10^6\\text{ s}$).",
+      "command": "A Ordem de Grandeza do volume de água desperdiçado por essa torneira em $1$ mês, em **litros**, é:",
+      "options": {
+        "A": "$10^0\\text{ L}$.",
+        "B": "$10^1\\text{ L}$.",
+        "C": "$10^3\\text{ L}$.",
+        "D": "$10^2\\text{ L}$.",
+        "E": "$10^4\\text{ L}$."
+      },
+      "answer": "D",
+      "resolution": "Em $1$ mês caem $\\frac{2{,}592 \\times 10^6}{2} = 1{,}296 \\times 10^6$ gotas. Multiplicando por $0{,}05\\text{ mL} = 5 \\times 10^{-5}\\text{ L}$: $V = 1{,}296 \\times 10^6 \\times 5 \\times 10^{-5} = 64{,}8\\text{ L} = 6{,}48 \\times 10^1\\text{ L}$. Como $6{,}48 \\ge 3{,}16$, a OG é $10^2\\text{ L}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t01-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Em um experimento de laboratório, um técnico mede o comprimento de uma barra metálica usando uma régua cuja menor divisão é $1\\text{ mm}$ ($0{,}1\\text{ cm}$). O final da barra fica ligeiramente além da marca de $12{,}4\\text{ cm}$, pouco antes de chegar à metade até $12{,}5\\text{ cm}$.",
+      "command": "Respeitando a convenção científica de algarismos significativos (corretos + $1$ algarismo duvidoso estimado), o registro mais adequado para essa medição é:",
+      "options": {
+        "A": "$12\\text{ cm}$.",
+        "B": "$12{,}4\\text{ cm}$.",
+        "C": "$12{,}435\\text{ cm}$.",
+        "D": "$12{,}400\\text{ cm}$.",
+        "E": "$12{,}43\\text{ cm}$."
+      },
+      "answer": "E",
+      "resolution": "A régua milimetrada garante exatidão até a 1ª casa decimal em centímetros ($12{,}4\\text{ cm}$); devemos acrescentar exatamente **um** algarismo duvidoso na casa dos centésimos (estimado visualmente como $3$), gerando $12{,}43\\text{ cm}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t01-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H23",
+      "context": "Um data center consome potência elétrica média de $50\\text{ MW}$ ininterruptamente durante os $365$ dias do ano ($1\\text{ ano} \\approx 8\\,760\\text{ h}$). Uma residência típica brasileira consome cerca de $200\\text{ kWh}$ por mês ($2\\,400\\text{ kWh/ano}$).",
+      "command": "A Ordem de Grandeza do número de residências típicas cujo consumo anual equivale ao consumo anual desse data center é:",
+      "options": {
+        "A": "$10^5$.",
+        "B": "$10^4$.",
+        "C": "$10^6$.",
+        "D": "$10^3$.",
+        "E": "$10^7$."
+      },
+      "answer": "A",
+      "resolution": "Consumo anual do data center: $50\\,000\\text{ kW} \\times 8\\,760\\text{ h} = 4{,}38 \\times 10^8\\text{ kWh}$. Dividindo pelo consumo anual de $1$ residência ($2{,}4 \\times 10^3\\text{ kWh}$): $N = \\frac{4{,}38 \\times 10^8}{2{,}4 \\times 10^3} \\approx 1{,}825 \\times 10^5$ residências. Como $1{,}825 < 3{,}16$, a OG é $10^5$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t01-l02-ak01",
+      "kind": "formula",
+      "front": "Qual é o critério oficial de **Ordem de Grandeza** para um número em notação científica $N = a \\times 10^n$ ($1 \\le a < 10$)?",
+      "back": "Compare $a$ com $\\sqrt{10} \\approx 3{,}16$: se $a < 3{,}16$, $\\text{OG} = 10^n$; se $a \\ge 3{,}16$, $\\text{OG} = 10^{n+1}$."
+    },
+    {
+      "id": "fis-n1-t01-l02-ak02",
+      "kind": "pegadinha",
+      "front": "Por que o ponto de corte da Ordem de Grandeza é $3{,}16$ e NÃO $5$?",
+      "back": "Porque potências de $10$ seguem escala logarítmica: o ponto médio geométrico entre $10^0$ e $10^1$ é $10^{0{,}5} = \\sqrt{10} \\approx 3{,}16$."
+    },
+    {
+      "id": "fis-n1-t01-l02-ak03",
+      "kind": "definicao",
+      "front": "O que são os **algarismos significativos** de uma medida experimental?",
+      "back": "São todos os algarismos corretos lidos diretamente no instrumento **mais exatamente um** algarismo duvidoso estimado na casa seguinte."
+    },
+    {
+      "id": "fis-n1-t01-l02-ak04",
+      "kind": "pegadinha",
+      "front": "Na medida $0{,}00450\\text{ m}$, quais zeros são algarismos significativos?",
+      "back": "Zeros **à esquerda** ($0{,}00$) NÃO são significativos; apenas o zero **à direita após a vírgula** é significativo ($4{,}50 \\times 10^{-3} \\to 3$ significativos)."
+    },
+    {
+      "id": "fis-n1-t01-l02-ak05",
+      "kind": "relacao",
+      "front": "O que fazer ANTES de aplicar o critério de $3{,}16$ a um número como $45 \\times 10^4$?",
+      "back": "Ajustar primeiro para notação científica válida ($1 \\le a < 10$): $45 \\times 10^4 = 4{,}5 \\times 10^5$, e só então testar $4{,}5 \\ge 3{,}16 \\implies \\text{OG} = 10^6$."
+    },
+    {
+      "id": "fis-n1-t01-l02-ak06",
+      "kind": "marco",
+      "front": "Quais são os valores aproximados de referência de $1\\text{ dia}$ e $1\\text{ ano}$ em segundos para estimativas rápidas?",
+      "back": "$1\\text{ dia} = 86\\,400\\text{ s} \\approx 8{,}6 \\times 10^4\\text{ s}$ ($\\text{OG } 10^5$); $1\\text{ ano} \\approx 3{,}15 \\times 10^7\\text{ s}$ ($\\approx \\pi \\times 10^7\\text{ s}$)."
+    }
+  ]
+}

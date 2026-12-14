@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t07-l03",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Potência média/instantânea (P = E/Δt = F·v), kWh e rendimento (η)",
+  "subtitle": "Potência mecânica (W), energia em kWh vs. potência em W, potência de bombas e usinas hidrelétricas e cálculo de rendimento η = P_u/P_t",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular a **potência média ($P_m = E/\\Delta t = \\tau/\\Delta t$, em Watts $\\text{W} = \\text{J/s}$)** e a **potência instantânea ($P = F \\cdot v$)** em veículos, guindastes e bombas hidráulicas.",
+    "Eliminar definitivamente a confusão entre **Potência ($\text{W}$ ou $\\text{kW}$)** e **Energia ($\\text{J}$ ou $\\text{kWh}$)**, aplicando **$E(\\text{kWh}) = P(\\text{kW}) \\cdot \\Delta t(\\text{h})$** e $1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J}$.",
+    "Resolver problemas clássicos do ENEM de **rendimento ($\\eta = P_u / P_t = E_u / E_t$, $0 < \\eta < 1$)** em motores, bombas d'água e **usinas hidrelétricas** ($P_u = \\eta \\cdot \\frac{mgh}{\\Delta t}$)."
+  ],
+  "prerequisites": ["fis-n1-t01-l01", "fis-n1-t07-l02"],
+  "theory": {
+    "hook": "Duas bombas d'água enchem exatamente a mesma caixa d'água de $1\\,000\\text{ L}$ no alto de um prédio: a bomba A leva $10\\text{ min}$ e a bomba B leva $5\\text{ min}$. Elas realizam exatamente o **mesmo trabalho** ($mgh$ igual!), mas a bomba B tem o **DOBRO da potência**, porque realiza o mesmo trabalho na **metade do tempo**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Potência Mecânica Média, Instantânea e Conversão kWh",
+        "latex": "P_m = \\frac{\\tau}{\\Delta t} = \\frac{E}{\\Delta t}, \\qquad P = F \\cdot v, \\qquad 1\\text{ W} = 1\\text{ J/s}, \\qquad 1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J}",
+        "variables": [
+          { "symbol": "P", "meaning": "Potência: rapidez com que a energia é transformada ou transferida por segundo", "unitSI": "W" },
+          { "symbol": "E", "meaning": "Energia total consumida ou transferida (E = P·Δt). Atenção: kWh é unidade de ENERGIA, nunca de potência!", "unitSI": "J" },
+          { "symbol": "v", "meaning": "Velocidade constante do corpo sob ação da força motriz F paralela ao movimento", "unitSI": "m/s" }
+        ],
+        "proportionality": "Em um veículo com potência máxima fixa $P = Fv$, para obter **força de tração $F$ elevada** (em subidas íngremes), é obrigatório reduzir a velocidade $v$ (marcha reduzida)!",
+        "conditions": "Na conta de luz, multiplique **kW por horas** para obter **kWh** diretamente (sem precisar passar para Joules!). Só converta para Joules quando o enunciado misturar $\\text{kWh}$ com $mgh$, $\\text{m/s}$ ou $\\text{kg}$."
+      },
+      {
+        "type": "equation",
+        "title": "Rendimento (η) e Potência de Usinas Hidrelétricas",
+        "latex": "\\eta = \\frac{P_u}{P_t} = \\frac{E_u}{E_t}, \\qquad P_t = P_u + P_{\\text{dissipada}}, \\qquad P_{\\text{hidro}} = \\eta \\cdot \\frac{\\Delta m}{\\Delta t} \\cdot g \\cdot h",
+        "variables": [
+          { "symbol": "\\eta", "meaning": "Rendimento (eficiência): fração aproveitada da energia/potência total; sempre entre 0 e 1 (ou 0% e 100%)", "unitSI": "adimensional" },
+          { "symbol": "P_u, P_t", "meaning": "Potência útil (aproveitada na tarefa) e potência total (fornecida pela fonte/queda d'água); sempre P_u < P_t", "unitSI": "W" },
+          { "symbol": "\\Delta m / \\Delta t", "meaning": "Vazão mássica de água na turbina (para água: 1 L = 1 kg e 1 m³ = 1 000 kg!)", "unitSI": "kg/s" }
+        ],
+        "proportionality": "O rendimento **jamais pode ser maior que $100\\%$** ($P_u$ vai sempre no numerador e $P_t$ no denominador!).",
+        "conditions": "Se uma bomba precisa entregar potência útil $P_u$ com rendimento $\\eta$, a potência total que ela consome da rede é **$P_t = P_u / \\eta$** (maior que $P_u$ — cuidado para não multiplicar por $\\eta$ por engano!)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve usina hidrelétrica, bomba elevando água, elevador ou motor com rendimento η%.",
+        "rule": "**Passo 1:** calcule a energia gravitacional $mgh$ (lembre que para água **$1\\text{ L} = 1\\text{ kg}$** e **$1\\text{ m}^3 = 1\\,000\\text{ kg}$**) e divida pelo tempo em **segundos** para achar a potência em **Watts**. **Passo 2:** identifique o que é **total (entrada)** e o que é **útil (saída)**: na hidrelétrica, a queda d'água é o **total** ($P_u = \\eta P_t$); na bomba elétrica, erguer a água é o **útil** ($P_t = P_u / \\eta$)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t07-l03-ex01",
+      "title": "Potência elétrica gerada por uma usina hidrelétrica",
+      "statement": "Uma pequena usina hidrelétrica opera com queda d'água de altura h = 25 m e vazão constante de 40 m³/s (densidade da água = 1 000 kg/m³, g = 10 m/s²). Sabendo que o rendimento global da usina é η = 80%, determine a potência elétrica útil gerada, em megawatts (MW).",
+      "extractedData": [
+        "$h = 25\\text{ m}$, vazão mássica $\\Delta m / \\Delta t = 40 \\cdot 1\\,000 = 40\\,000\\text{ kg/s}$, $\\eta = 0{,}80$"
+      ],
+      "strategy": "Calcular a potência total disponível da queda d'água (P_t = (Δm/Δt)·g·h) e multiplicar por η = 0,80.",
+      "steps": [
+        {
+          "reasoning": "Calcule a potência hidráulica total disponível na queda d'água:",
+          "expression": "$P_t = \\frac{\\Delta m}{\\Delta t} \\cdot g \\cdot h = 40\\,000 \\cdot 10 \\cdot 25 = 10\\,000\\,000\\text{ W} = 10\\text{ MW}$"
+        },
+        {
+          "reasoning": "Aplique o rendimento de $80\\%$ ($\\eta = 0{,}80$) para obter a potência elétrica útil:",
+          "expression": "$P_u = 0{,}80 \\cdot 10\\text{ MW} = 8{,}0\\text{ MW}$"
+        }
+      ],
+      "sanityCheck": "A potência útil ($8{,}0\\text{ MW}$) é menor que a potência total da queda ($10\\text{ MW}$), com $2{,}0\\text{ MW}$ dissipados por atrito/efeito Joule ✓!",
+      "conclusion": "A usina gera uma potência elétrica útil de 8,0 MW."
+    },
+    {
+      "id": "fis-n1-t07-l03-ex02",
+      "title": "Potência total consumida por uma bomba d'água com rendimento de 75%",
+      "statement": "Uma bomba elétrica de rendimento η = 75% eleva 600 litros de água (600 kg) até um reservatório situado a 15 m de altura em exatamente 2 minutos (g = 10 m/s²). Qual é a potência útil da bomba e qual é a potência elétrica total que ela consome da rede?",
+      "extractedData": [
+        "$m = 600\\text{ kg}$, $h = 15\\text{ m}$, $\\Delta t = 2\\text{ min} = 120\\text{ s}$, $\\eta = 0{,}75$"
+      ],
+      "strategy": "Calcular primeiro P_u = mgh/Δt e depois dividir por η (pois a rede fornece P_t > P_u!).",
+      "steps": [
+        {
+          "reasoning": "Calcule a potência útil necessária para erguer a água em $120\\text{ s}$:",
+          "expression": "$P_u = \\frac{m g h}{\\Delta t} = \\frac{600 \\cdot 10 \\cdot 15}{120} = \\frac{90\\,000}{120} = 750\\text{ W}$"
+        },
+        {
+          "reasoning": "Divida pelo rendimento $\\eta = 0{,}75$ para descobrir a potência total consumida da rede elétrica:",
+          "expression": "$P_t = \\frac{P_u}{\\eta} = \\frac{750}{0{,}75} = 1\\,000\\text{ W} = 1{,}0\\text{ kW}$"
+        }
+      ],
+      "sanityCheck": "$75\\%$ de $1\\,000\\text{ W}$ são realmente $750\\text{ W}$ úteis (e $250\\text{ W}$ aquecem o motor) ✓!",
+      "conclusion": "A potência útil é 750 W e a potência elétrica total consumida é 1 000 W (1,0 kW)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t07-l03-tr01",
+      "title": "Confundir quilowatt-hora (kWh) com potência",
+      "mistake": "Ler 'consumo de $150\\text{ kWh}$' na conta de energia e achar que $\\text{kWh}$ mede potência (ou dividir por horas em vez de multiplicar).",
+      "fix": "**Watt ($\\text{W}$ ou $\\text{kW}$) é POTÊNCIA** (energia por segundo). **Quilowatt-hora ($\\text{kWh} = \\text{kW} \\times \\text{h}$) é ENERGIA**! ($1\\text{ kWh} = 3{,}6\\text{ MJ}$)."
+    },
+    {
+      "id": "fis-n1-t07-l03-tr02",
+      "title": "Multiplicar pelo rendimento em vez de dividir ao calcular potência consumida",
+      "mistake": "Achar que uma bomba precisa de $750\\text{ W}$ úteis com $\\eta = 75\\%$ e fazer $750 \\cdot 0{,}75 = 562{,}5\\text{ W}$ para a potência consumida da rede.",
+      "fix": "A potência **consumida (total)** é **SEMPRE MAIOR** que a útil! Logo, **$P_t = P_u / \\eta$** (dividir por um número menor que $1$ aumenta o valor)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t07-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um guindaste ergue uma viga de aço realizando trabalho de $36\\,000\\text{ J}$ em exatamente $1\\text{ minuto}$ ($60\\text{ s}$). A potência média desenvolvida pelo guindaste é:",
+      "options": {
+        "A": "$60\\text{ W}$",
+        "B": "$360\\text{ W}$",
+        "C": "$600\\text{ W}$",
+        "D": "$3\\,600\\text{ W}$",
+        "E": "$6\\,000\\text{ W}$"
+      },
+      "answer": "C",
+      "resolution": "Convertendo o tempo para segundos ($\\Delta t = 60\\text{ s}$), a potência média é $P_m = \\tau / \\Delta t = 36\\,000 / 60 = 600\\text{ W}$."
+    },
+    {
+      "id": "fis-n1-t07-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um veículo trafega em estrada reta com velocidade constante de $25\\text{ m/s}$, vencendo uma força total de resistência (atrito + arrasto do ar) de $800\\text{ N}$. A potência mecânica desenvolvida pelo motor nesse instante vale:",
+      "options": {
+        "A": "$32\\text{ W}$",
+        "B": "$2\\,000\\text{ W}$",
+        "C": "$10\\,000\\text{ W}$",
+        "D": "$20\\,000\\text{ W}$",
+        "E": "$25\\,000\\text{ W}$"
+      },
+      "answer": "D",
+      "resolution": "Em velocidade constante, a força motriz equilibra a resistência ($F = 800\\text{ N}$). Usando $P = F \\cdot v = 800 \\cdot 25 = 20\\,000\\text{ W}$ ($20\\text{ kW}$)."
+    },
+    {
+      "id": "fis-n1-t07-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Na fatura mensal de eletricidade de uma residência, a unidade **quilowatt-hora ($\\text{kWh}$)** representa a grandeza física:",
+      "options": {
+        "A": "potência elétrica média consumida por hora.",
+        "B": "energia elétrica consumida no período.",
+        "C": "corrente elétrica fornecida pela concessionária.",
+        "D": "rendimento médio dos aparelhos da casa.",
+        "E": "tensão elétrica multiplicada pelo tempo de uso."
+      },
+      "answer": "B",
+      "resolution": "Como $P = E / \\Delta t$, segue que $E = P \\cdot \\Delta t$. Multiplicar potência ($\\text{kW}$) por tempo ($\\text{h}$) gera a grandeza **energia** ($1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J}$)."
+    },
+    {
+      "id": "fis-n1-t07-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um motor elétrico recebe $2\\,500\\text{ W}$ da rede elétrica e dissipa $500\\text{ W}$ na forma de calor e vibrações. O rendimento percentual desse motor é:",
+      "options": {
+        "A": "$20\\%$",
+        "B": "$25\\%$",
+        "C": "$80\\%$",
+        "D": "$75\\%$",
+        "E": "$90\\%$"
+      },
+      "answer": "C",
+      "resolution": "A potência útil é $P_u = P_t - P_{\\text{diss}} = 2\\,500 - 500 = 2\\,000\\text{ W}$. Logo, o rendimento é $\\eta = P_u / P_t = 2\\,000 / 2\\,500 = 0{,}80 = 80\\%$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t07-l03-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C3-H10",
+      "context": "Um chuveiro elétrico de potência nominal $5\\,400\\text{ W}$ ($5{,}4\\text{ kW}$) é utilizado em uma residência durante $20\\text{ minutos}$ por dia ao longo de $30\\text{ dias}$.",
+      "command": "Qual é o consumo mensal de energia elétrica desse chuveiro, em $\\text{kWh}$?",
+      "options": {
+        "A": "$18\\text{ kWh}$",
+        "B": "$36\\text{ kWh}$",
+        "C": "$45\\text{ kWh}$",
+        "D": "$54\\text{ kWh}$",
+        "E": "$108\\text{ kWh}$"
+      },
+      "answer": "D",
+      "resolution": "O tempo total de uso no mês é $30 \\cdot 20\\text{ min} = 600\\text{ min} = 10\\text{ h}$. Multiplicando potência em kW pelo tempo em horas: $E = 5{,}4\\text{ kW} \\cdot 10\\text{ h} = 54\\text{ kWh}$."
+    },
+    {
+      "id": "fis-n1-t07-l03-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H23",
+      "context": "Uma microusina hidrelétrica instalada em uma fazenda aproveita uma cachoeira de $20\\text{ m}$ de desnível vertical com vazão de $500\\text{ litros por segundo}$ ($500\\text{ kg/s}$, $g = 10\\text{ m/s}^2$). A turbina e o gerador juntos operam com rendimento de $70\\%$.",
+      "command": "Qual é a potência elétrica útil fornecida por essa microusina?",
+      "options": {
+        "A": "$10\\text{ kW}$",
+        "B": "$30\\text{ kW}$",
+        "C": "$50\\text{ kW}$",
+        "D": "$100\\text{ kW}$",
+        "E": "$70\\text{ kW}$"
+      },
+      "answer": "E",
+      "resolution": "A potência total da queda d'água é $P_t = (\\Delta m/\\Delta t) \\cdot g \\cdot h = 500 \\cdot 10 \\cdot 20 = 100\\,000\\text{ W} = 100\\text{ kW}$. Com rendimento de $70\\%$, a potência útil é $P_u = 0{,}70 \\cdot 100\\text{ kW} = 70\\text{ kW}$."
+    },
+    {
+      "id": "fis-n1-t07-l03-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um motor de elevador de edifício precisa erguer uma cabine carregada de massa total $1\\,200\\text{ kg}$ com velocidade constante de $2{,}0\\text{ m/s}$ ($g = 10\\text{ m/s}^2$). O sistema de tração e cabos apresenta rendimento de $80\\%$.",
+      "command": "Qual é a potência elétrica total que o motor deve consumir da rede durante essa subida?",
+      "options": {
+        "A": "$30\\text{ kW}$",
+        "B": "$19{,}2\\text{ kW}$",
+        "C": "$24\\text{ kW}$",
+        "D": "$15\\text{ kW}$",
+        "E": "$48\\text{ kW}$"
+      },
+      "answer": "A",
+      "resolution": "Em velocidade constante, a força útil iguala o peso: $F = mg = 1\\,200 \\cdot 10 = 12\\,000\\text{ N}$. A potência útil é $P_u = F \\cdot v = 12\\,000 \\cdot 2{,}0 = 24\\,000\\text{ W} = 24\\text{ kW}$. Dividindo pelo rendimento ($0{,}80$): $P_t = 24 / 0{,}80 = 30\\text{ kW}$."
+    },
+    {
+      "id": "fis-n1-t07-l03-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Ao dirigir um automóvel em uma serra íngreme, o motorista reduz a marcha (passa da 5ª para a 2ª marcha) mantendo o motor próximo à sua potência máxima $P$.",
+      "command": "Pela relação $P = F \\cdot v$, essa redução de marcha é fisicamente necessária porque, para uma mesma potência disponível do motor:",
+      "options": {
+        "A": "aumentar a velocidade aumenta proporcionalmente a força motriz nas rodas.",
+        "B": "reduzir a velocidade permite aumentar a força motriz nas rodas para vencer a componente do peso na subida.",
+        "C": "reduzir a velocidade reduz a energia potencial gravitacional necessária para subir a serra.",
+        "D": "a potência do motor torna-se independente da força aplicada às rodas.",
+        "E": "o atrito estático entre pneu e asfalto deixa de atuar em velocidades menores."
+      },
+      "answer": "B",
+      "resolution": "Como $P = F \\cdot v$ (com $P$ aproximadamente fixa na rotação ótima do motor), $F$ e $v$ são inversamente proporcionais: reduzir a marcha diminui $v$ e multiplica a força motriz $F$ nas rodas para vencer $P_x = mg\\operatorname{sen}\\theta$."
+    },
+    {
+      "id": "fis-n1-t07-l03-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H23",
+      "context": "Um motor a combustão consome $1{,}0\\text{ kg}$ de combustível (poder calorífico de $40\\text{ MJ/kg}$) em $500\\text{ s}$ de operação, operando com rendimento mecânico global de $30\\%$.",
+      "command": "Qual é a potência mecânica útil média entregue por esse motor durante os $500\\text{ s}$?",
+      "options": {
+        "A": "$8{,}0\\text{ kW}$",
+        "B": "$16\\text{ kW}$",
+        "C": "$24\\text{ kW}$",
+        "D": "$40\\text{ kW}$",
+        "E": "$80\\text{ kW}$"
+      },
+      "answer": "C",
+      "resolution": "A energia total liberada pelo combustível é $E_t = 40\\text{ MJ} = 40\\,000\\text{ kJ}$. A energia útil ($30\\%$) é $E_u = 0{,}30 \\cdot 40\\,000 = 12\\,000\\text{ kJ}$. Dividindo pelo tempo ($500\\text{ s}$): $P_u = 12\\,000\\text{ kJ} / 500\\text{ s} = 24\\text{ kW}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t07-l03-ak01",
+      "kind": "formula",
+      "front": "Quais são as duas fórmulas principais da potência mecânica ($P$) no SI?",
+      "back": "$P_m = \\dfrac{\\tau}{\\Delta t} = \\dfrac{E}{\\Delta t}$ e $P = F \\cdot v$ (unidade SI: Watt, $1\\text{ W} = 1\\text{ J/s}$)."
+    },
+    {
+      "id": "fis-n1-t07-l03-ak02",
+      "kind": "pegadinha",
+      "front": "Quilowatt-hora (kWh) é unidade de potência ou de energia? Qual sua equivalência em Joules?",
+      "back": "É unidade de **ENERGIA** ($E = P \\cdot \\Delta t$)! Watt (W/kW) é potência.\nConversão: $1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J} = 3{,}6\\text{ MJ}$."
+    },
+    {
+      "id": "fis-n1-t07-l03-ak03",
+      "kind": "formula",
+      "front": "Como calcular o rendimento ($\\eta$) e como achar $P_t$ a partir de $P_u$ em bombas e motores?",
+      "back": "$\\eta = \\dfrac{P_u}{P_t} = \\dfrac{E_u}{E_t}$ (sempre $0 < \\eta < 1$, pois $P_u < P_t$).\nPara achar a potência consumida da rede: $P_t = \\dfrac{P_u}{\\eta}$ (divide, nunca multiplica!)."
+    },
+    {
+      "id": "fis-n1-t07-l03-ak04",
+      "kind": "formula",
+      "front": "Como calcular a potência elétrica útil de uma usina hidrelétrica com vazão mássica $\\Delta m / \\Delta t$, altura $h$ e rendimento $\\eta$?",
+      "back": "$P_u = \\eta \\cdot \\dfrac{\\Delta m}{\\Delta t} \\cdot g \\cdot h$.\nLembre para água: $1\\text{ L} = 1\\text{ kg}$ e $1\\text{ m}^3 = 1\\,000\\text{ kg}$!"
+    },
+    {
+      "id": "fis-n1-t07-l03-ak05",
+      "kind": "definicao",
+      "front": "Por que um carro precisa reduzir a marcha (diminuir $v$) para subir uma ladeira íngreme?",
+      "back": "Porque $P = F \\cdot v$: mantendo a potência do motor fixa, **reduzir a velocidade $v$ aumenta a força motriz $F$** nas rodas."
+    },
+    {
+      "id": "fis-n1-t07-l03-ak06",
+      "kind": "definicao",
+      "front": "Duas máquinas erguem a mesma carga à mesma altura, mas a máquina A leva metade do tempo da B. Compare trabalho e potência.",
+      "back": "Ambas realizam o **mesmo trabalho** ($mgh$ igual), mas a máquina A desenvolve o **dobro da potência** ($P \\propto 1/\\Delta t$)."
+    }
+  ]
+}

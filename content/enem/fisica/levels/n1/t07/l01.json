@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t07-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Trabalho mecânico (τ = F·d·cosθ), trabalho do peso e gráfico F × d",
+  "subtitle": "Trabalho motor, resistente e nulo (θ = 90°), trabalho do peso (±mgh) independente da trajetória e área sob gráficos de força variável",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular o **trabalho de uma força constante** ($\\tau = F \\cdot d \\cdot \\cos\\theta$, em Joules $\\text{J}$) e classificar o trabalho em **motor ($\\tau > 0$)**, **resistente ($\\tau < 0$)** ou **nulo ($\\tau = 0$)**.",
+    "Identificar imediatamente situações de **trabalho nulo** muito cobradas no ENEM: deslocamento nulo, força perpendicular ao deslocamento (Normal em piso plano, Força Centrípeta no MCU!) e trajetória fechada sob forças conservativas.",
+    "Calcular o **trabalho da força Peso** ($\\tau_P = \\pm mgh$, independente da trajetória!) e o **trabalho de forças variáveis** (como a força elástica $F = kx$) pela **área sob o gráfico $F \\times d$**."
+  ],
+  "prerequisites": ["fis-n1-t04-l04", "fis-n1-t06-l03"],
+  "theory": {
+    "hook": "Um garçom segura uma bandeja pesada na altura dos ombros e caminha $20\\text{ m}$ em linha reta sobre um piso perfeitamente plano e horizontal. Quanto **trabalho mecânico** a força vertical da mão dele realizou sobre a bandeja? **EXATAMENTE ZERO ($0\\text{ J}$)!** Como a força é vertical e o deslocamento é horizontal ($\\theta = 90^\\circ$), $\\cos 90^\\circ = 0$ — cansaço muscular não equivale a trabalho físico!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Trabalho de Força Constante e Sinais do Trabalho",
+        "latex": "\\tau = F \\cdot d \\cdot \\cos\\theta, \\qquad 1\\text{ J} = 1\\text{ N}\\cdot\\text{m}",
+        "variables": [
+          { "symbol": "\\tau", "meaning": "Trabalho mecânico (energia transferida pela força ao longo do deslocamento; grandeza ESCALAR com sinal)", "unitSI": "J" },
+          { "symbol": "F", "meaning": "Módulo da força constante aplicada", "unitSI": "N" },
+          { "symbol": "\\theta", "meaning": "Ângulo entre o vetor força F e o vetor deslocamento d", "unitSI": "° ou rad" }
+        ],
+        "proportionality": "Apenas a componente da força **paralela ao deslocamento** ($F\\cos\\theta$) realiza trabalho: se $\\theta < 90^\\circ$, $\\tau > 0$ (**motor**, fornece energia); se $\\theta > 90^\\circ$, $\\tau < 0$ (**resistente**, retira energia, como o atrito); se $\\theta = 90^\\circ$, **$\\tau = 0$ (nulo)**!",
+        "conditions": "**Fórmula $\\tau = Fd\\cos\\theta$ vale SOMENTE para força CONSTANTE!** Quando a força varia com a posição (como uma mola $F = kx$), o trabalho é numericamente igual à **ÁREA sob o gráfico $F \\times d$**!"
+      },
+      {
+        "type": "concept",
+        "title": "Trabalho do Peso (±mgh), Forças Conservativas e Área no Gráfico F × d",
+        "intuition": "A força Peso é **conservativa**: seu trabalho depende **apenas do desnível vertical $h$**, jamais do caminho escolhido (**$\\tau_P = +mgh$ na descida** e **$\\tau_P = -mgh$ na subida**)! Se você sobe uma escada em espiral, uma rampa longa ou um elevador até o mesmo andar, $\\tau_P$ é idêntico — e em qualquer **trajetória fechada** (saiu e voltou ao mesmo nível), **$\\tau_P = 0$**!",
+        "formalDefinition": "Para uma mola obedecendo à Lei de Hooke ($F = kx$), o gráfico $F \\times x$ é um **triângulo** de base $x$ e altura $kx$: sua área fornece o trabalho elástico **$|\\tau_{el}| = \\frac{1}{2}kx^2$**. Já o atrito é **dissipativo (não conservativo)**: em trajetória fechada seu trabalho é sempre **negativo** ($-f_c \\cdot d_{\\text{total}} < 0$).",
+        "figure": {
+          "src": "figures/n1-t07-trabalho-energia.svg",
+          "alt": "Dois painéis: à esquerda, gráfico F × d mostrando a área sombreada sob força variável e constante representando o trabalho τ em Joules (com destaque para o triângulo da mola kx²/2 e trabalho nulo em θ = 90°); à direita, pista curva ilustrando a conservação da energia mecânica entre os pontos A, B e C."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede o trabalho realizado por uma força específica (Peso, Atrito, Normal, Centrípeta, Mola ou Força inclinada).",
+        "rule": "**Verifique primeiro se $\\tau = 0$** (força perpendicular ao movimento como Normal ou Centrípeta, ou $d = 0$). **Se for força constante**, use **$\\tau = Fd\\cos\\theta$** (ou $\\pm mgh$ para o Peso). **Se houver gráfico $F \\times d$ ou mola**, calcule a **ÁREA** (retângulo, triângulo ou trapézio) respeitando o sinal acima/abaixo do eixo!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t07-l01-ex01",
+      "title": "Trabalho de força inclinada, atrito e normal em um bloco arrastado",
+      "statement": "Um trabalhador puxa uma caixa de 20 kg por 10 m sobre um piso horizontal usando uma corda que faz 60° com a horizontal (cos60° = 0,50), exercendo tração constante T = 100 N. Sabendo que o atrito cinético constante vale f_c = 30 N, calcule o trabalho da tração, do atrito, da normal e o trabalho resultante.",
+      "extractedData": [
+        "$d = 10\\text{ m}$, $T = 100\\text{ N}$ ($\\theta = 60^\\circ$), $f_c = 30\\text{ N}$ ($\\theta = 180^\\circ$), $N$ ($\\theta = 90^\\circ$)"
+      ],
+      "strategy": "Aplicar τ = F·d·cosθ para cada força separadamente e somar os trabalhos escalares para achar τ_R.",
+      "steps": [
+        {
+          "reasoning": "Calcule o trabalho da tração ($\\cos 60^\\circ = 0{,}5$), do atrito ($\\cos 180^\\circ = -1$) e da normal ($\\cos 90^\\circ = 0$):",
+          "expression": "$\\tau_T = 100 \\cdot 10 \\cdot 0{,}5 = +500\\text{ J}; \\qquad \\tau_{\\text{at}} = 30 \\cdot 10 \\cdot (-1) = -300\\text{ J}; \\qquad \\tau_N = 0\\text{ J}$"
+        },
+        {
+          "reasoning": "Some os trabalhos (como $\\tau_P = 0$ no plano horizontal) para achar o trabalho resultante:",
+          "expression": "$\\tau_R = 500 - 300 + 0 + 0 = +200\\text{ J}$"
+        }
+      ],
+      "sanityCheck": "A componente horizontal da tração é $50\\text{ N}$; a resultante horizontal é $50 - 30 = 20\\text{ N}$, e $20 \\cdot 10 = 200\\text{ J}$ ✓!",
+      "conclusion": "τ_T = +500 J, τ_at = −300 J, τ_N = 0 J e τ_R = +200 J."
+    },
+    {
+      "id": "fis-n1-t07-l01-ex02",
+      "title": "Trabalho de força variável pela área do gráfico F × d",
+      "statement": "Uma força paralela ao deslocamento varia linearmente de F = 0 N (em d = 0 m) até F = 40 N (em d = 6 m) e permanece constante em 40 N de d = 6 m até d = 10 m. Determine o trabalho total realizado por essa força de 0 a 10 m.",
+      "extractedData": [
+        "Trecho 1 ($0$ a $6\\text{ m}$): triângulo de base $6\\text{ m}$ e altura $40\\text{ N}$",
+        "Trecho 2 ($6$ a $10\\text{ m}$): retângulo de base $4\\text{ m}$ e altura $40\\text{ N}$"
+      ],
+      "strategy": "Dividir a área sob o gráfico F × d em um triângulo + um retângulo (ou um trapézio único) e somar.",
+      "steps": [
+        {
+          "reasoning": "Calcule a área do triângulo (0 a 6 m) e do retângulo (6 a 10 m):",
+          "expression": "$A_1 = \\frac{6 \\cdot 40}{2} = 120\\text{ J}; \\qquad A_2 = 4 \\cdot 40 = 160\\text{ J}$"
+        },
+        {
+          "reasoning": "Some as duas áreas para obter o trabalho total:",
+          "expression": "$\\tau_{\\text{total}} = 120 + 160 = 280\\text{ J}$"
+        }
+      ],
+      "sanityCheck": "Como trapézio de bases $10\\text{ m}$ e $4\\text{ m}$ e altura $40\\text{ N}$: $\\frac{(10 + 4) \\cdot 40}{2} = 280\\text{ J}$ ✓!",
+      "conclusion": "O trabalho total realizado pela força variável é 280 J."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t07-l01-tr01",
+      "title": "Achar que a Força Centrípeta realiza trabalho no MCU",
+      "mistake": "Multiplicar $F_{cp}$ pelo comprimento da circunferência $2\\pi R$ para calcular o 'trabalho da força centrípeta' em uma volta.",
+      "fix": "No MCU, a Força Centrípeta aponta sempre para o centro, formando **$90^\\circ$** com a velocidade tangencial a cada instante! Logo, o trabalho da força centrípeta é **SEMPRE ZERO ($0\\text{ J}$)**!"
+    },
+    {
+      "id": "fis-n1-t07-l01-tr02",
+      "title": "Usar o comprimento da rampa em vez da altura vertical no trabalho do Peso",
+      "mistake": "Calcular $\\tau_P = m \\cdot g \\cdot L_{\\text{rampa}}$ em vez de usar o desnível vertical $h$.",
+      "fix": "O trabalho da força Peso depende **exclusivamente da variação vertical de altura $h$**: **$\\tau_P = \\pm mgh$** (não importa se a rampa é curta, longa ou sinuosa)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t07-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma força horizontal constante de $60\\text{ N}$ empurra um carrinho no mesmo sentido do deslocamento por uma distância de $5{,}0\\text{ m}$. O trabalho realizado por essa força é:",
+      "options": {
+        "A": "$12\\text{ J}$",
+        "B": "$65\\text{ J}$",
+        "C": "$300\\text{ J}$",
+        "D": "$600\\text{ J}$",
+        "E": "$0\\text{ J}$"
+      },
+      "answer": "C",
+      "resolution": "Com força constante paralela e no mesmo sentido do deslocamento ($\\theta = 0^\\circ$, $\\cos 0^\\circ = 1$), temos $\\tau = F \\cdot d \\cdot 1 = 60 \\cdot 5{,}0 = 300\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um satélite artificial descreve uma órbita perfeitamente circular em torno da Terra em movimento circular uniforme. Durante meia volta orbital, o trabalho realizado pela força gravitacional sobre o satélite vale:",
+      "options": {
+        "A": "$0\\text{ J}$, pois a força gravitacional é sempre perpendicular ao deslocamento tangencial.",
+        "B": "$F_G \\cdot \\pi R$, pois o satélite percorre meia circunferência.",
+        "C": "$-F_G \\cdot \\pi R$, pois a gravidade segura o satélite na órbita.",
+        "D": "$F_G \\cdot 2R$, pois depende apenas do diâmetro da órbita.",
+        "E": "metade da energia cinética do satélite."
+      },
+      "answer": "A",
+      "resolution": "Em órbita circular uniforme, a força gravitacional atua como força centrípeta, mantendo-se sempre perpendicular ($\\theta = 90^\\circ$) ao vetor velocidade tangencial. Como $\\cos 90^\\circ = 0$, o trabalho realizado é rigorosamente nulo ($0\\text{ J}$)."
+    },
+    {
+      "id": "fis-n1-t07-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um operário ergue um saco de cimento de $50\\text{ kg}$ do térreo até uma laje a $4{,}0\\text{ m}$ de altura com velocidade constante ($g = 10\\text{ m/s}^2$). O trabalho realizado pela **força Peso** durante essa subida é:",
+      "options": {
+        "A": "$+2\\,000\\text{ J}$",
+        "B": "$-2\\,000\\text{ J}$",
+        "C": "$+200\\text{ J}$",
+        "D": "$-200\\text{ J}$",
+        "E": "$0\\text{ J}$"
+      },
+      "answer": "B",
+      "resolution": "Na subida, a força Peso aponta para baixo enquanto o deslocamento é para cima (trabalho resistente, sinal negativo): $\\tau_P = -mgh = -50 \\cdot 10 \\cdot 4{,}0 = -2\\,000\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma mola ideal de constante elástica $k = 400\\text{ N/m}$ é esticada lentamente a partir de seu comprimento natural até uma deformação $x = 0{,}20\\text{ m}$. O módulo do trabalho realizado pela força elástica nesse alongamento é:",
+      "options": {
+        "A": "$4{,}0\\text{ J}$",
+        "B": "$16\\text{ J}$",
+        "C": "$8{,}0\\text{ J}$",
+        "D": "$40\\text{ J}$",
+        "E": "$80\\text{ J}$"
+      },
+      "answer": "C",
+      "resolution": "Como a força elástica varia linearmente ($F = kx$), o módulo do trabalho corresponde à área do triângulo no gráfico $F \\times x$: $|\\tau_{el}| = \\frac{1}{2}kx^2 = \\frac{1}{2} \\cdot 400 \\cdot (0{,}20)^2 = 200 \\cdot 0{,}04 = 8{,}0\\text{ J}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t07-l01-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Um carregador sustenta uma mala de $20\\text{ kg}$ imóvel em suas mãos enquanto caminha $30\\text{ m}$ em velocidade constante ao longo de um corredor perfeitamente plano e horizontal de um aeroporto ($g = 10\\text{ m/s}^2$).",
+      "command": "O trabalho mecânico realizado pela força vertical exercida pela mão do carregador sobre a mala ao longo desses $30\\text{ m}$ é igual a:",
+      "options": {
+        "A": "$6\\,000\\text{ J}$",
+        "B": "$600\\text{ J}$",
+        "C": "$-6\\,000\\text{ J}$",
+        "D": "$0\\text{ J}$",
+        "E": "$200\\text{ J}$"
+      },
+      "answer": "D",
+      "resolution": "A força exercida pela mão para sustentar a mala é vertical para cima, enquanto o deslocamento ocorre no corredor horizontal ($\\theta = 90^\\circ$). Como $\\tau = F d \\cos 90^\\circ = 0\\text{ J}$, não há realização de trabalho mecânico."
+    },
+    {
+      "id": "fis-n1-t07-l01-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Para levar uma carga de massa $m = 80\\text{ kg}$ do solo até uma plataforma a $3{,}0\\text{ m}$ de altura ($g = 10\\text{ m/s}^2$), um depósito dispõe de duas opções: uma rampa suave de $12\\text{ m}$ de comprimento ou um guincho vertical direto de $3{,}0\\text{ m}$.",
+      "command": "Comparando o trabalho realizado pela **força Peso** nos dois caminhos (rampa vs. guincho vertical), conclui-se que:",
+      "options": {
+        "A": "na rampa o trabalho do peso é $4$ vezes maior em módulo devido ao percurso de $12\\text{ m}$.",
+        "B": "na rampa o trabalho do peso é $4$ vezes menor em módulo por exigir menos força.",
+        "C": "no guincho vertical o trabalho do peso é $+2\\,400\\text{ J}$ e na rampa é nulo.",
+        "D": "na rampa o trabalho do peso é $-9\\,600\\text{ J}$ e no guincho é $-2\\,400\\text{ J}$.",
+        "E": "em ambos os caminhos o trabalho da força Peso é idêntico e vale $-2\\,400\\text{ J}$."
+      },
+      "answer": "E",
+      "resolution": "A força Peso é conservativa: seu trabalho depende apenas do desnível vertical $h = 3{,}0\\text{ m}$ e não da trajetória. Na subida, em ambos os casos, $\\tau_P = -mgh = -80 \\cdot 10 \\cdot 3{,}0 = -2\\,400\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l01-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um passageiro puxa sua mala de rodinhas pelo saguão horizontal aplicando uma força constante de $50\\text{ N}$ ao longo da alça, que forma ângulo de $37^\\circ$ com o piso ($\\cos 37^\\circ = 0{,}80$; $\\operatorname{sen} 37^\\circ = 0{,}60$). Ele percorre $25\\text{ m}$ em linha reta.",
+      "command": "Qual é o trabalho realizado pela força do passageiro sobre a mala nesse trajeto?",
+      "options": {
+        "A": "$1\\,000\\text{ J}$",
+        "B": "$750\\text{ J}$",
+        "C": "$1\\,250\\text{ J}$",
+        "D": "$500\\text{ J}$",
+        "E": "$1\\,500\\text{ J}$"
+      },
+      "answer": "A",
+      "resolution": "Apenas a componente horizontal ($F\\cos 37^\\circ$) realiza trabalho ao longo do piso: $\\tau = F \\cdot d \\cdot \\cos 37^\\circ = 50 \\cdot 25 \\cdot 0{,}80 = 1\\,250 \\cdot 0{,}80 = 1\\,000\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l01-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um ensaio de tração industrial, um atuador aplica sobre uma peça uma força horizontal paralela ao deslocamento que cresce uniformemente de $20\\text{ N}$ (em $d = 0\\text{ m}$) até $60\\text{ N}$ (em $d = 5{,}0\\text{ m}$).",
+      "command": "O trabalho total realizado por essa força variável ao longo dos $5{,}0\\text{ m}$ de deslocamento vale:",
+      "options": {
+        "A": "$100\\text{ J}$",
+        "B": "$200\\text{ J}$",
+        "C": "$300\\text{ J}$",
+        "D": "$400\\text{ J}$",
+        "E": "$150\\text{ J}$"
+      },
+      "answer": "B",
+      "resolution": "O gráfico $F \\times d$ forma um trapézio de bases $20\\text{ N}$ e $60\\text{ N}$ e largura $5{,}0\\text{ m}$. A área (trabalho) é $\\tau = \\frac{(20 + 60) \\cdot 5{,}0}{2} = \\frac{80 \\cdot 5{,}0}{2} = 200\\text{ J}$."
+    },
+    {
+      "id": "fis-n1-t07-l01-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um bloco é empurrado sobre uma mesa horizontal áspera ao longo de um quadrado fechado de $2{,}0\\text{ m}$ de lado (perímetro total $8{,}0\\text{ m}$), retornando exatamente ao ponto de partida. Durante todo o trajeto, a força de atrito cinético tem módulo constante de $15\\text{ N}$ e sentido sempre contrário ao movimento.",
+      "command": "Ao completar a volta fechada, o trabalho realizado pelo Peso e o trabalho realizado pela força de atrito cinético valem, respectivamente:",
+      "options": {
+        "A": "$0\\text{ J}$ e $0\\text{ J}$.",
+        "B": "$+120\\text{ J}$ e $-120\\text{ J}$.",
+        "C": "$0\\text{ J}$ e $-120\\text{ J}$.",
+        "D": "$0\\text{ J}$ e $-30\\text{ J}$.",
+        "E": "$-120\\text{ J}$ e $0\\text{ J}$."
+      },
+      "answer": "C",
+      "resolution": "O Peso é perpendicular ao deslocamento horizontal (e conservativo em trajetória fechada), logo $\\tau_P = 0\\text{ J}$. Já o atrito cinético é dissipativo e oposto ao movimento em todos os $8{,}0\\text{ m}$: $\\tau_{\\text{at}} = -f_c \\cdot d_{\\text{total}} = -15 \\cdot 8{,}0 = -120\\text{ J}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t07-l01-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do trabalho de uma força constante e quando ele é motor, resistente ou nulo?",
+      "back": "$\\tau = F \\cdot d \\cdot \\cos\\theta$ (em Joules, J).\n$\\theta < 90^\\circ$: motor ($+$); $\\theta > 90^\\circ$: resistente ($-$); $\\theta = 90^\\circ$: nulo ($0$)."
+    },
+    {
+      "id": "fis-n1-t07-l01-ak02",
+      "kind": "pegadinha",
+      "front": "Qual é o trabalho realizado pela Força Centrípeta em um movimento circular e pela Normal em um piso plano?",
+      "back": "**SEMPRE ZERO ($0\\text{ J}$)!**\nAmbas são perpendiculares ao deslocamento ($\\theta = 90^\\circ \\implies \\cos 90^\\circ = 0$)."
+    },
+    {
+      "id": "fis-n1-t07-l01-ak03",
+      "kind": "formula",
+      "front": "Como calcular o trabalho da força Peso ($\\tau_P$) e de que ele depende?",
+      "back": "$\\tau_P = +mgh$ (descida) ou $\\tau_P = -mgh$ (subida).\nDepende **apenas do desnível vertical $h$** (força conservativa; independe da trajetória!)."
+    },
+    {
+      "id": "fis-n1-t07-l01-ak04",
+      "kind": "formula",
+      "front": "Como calcular o trabalho de uma força variável (como a mola $F = kx$) a partir do gráfico $F \\times d$?",
+      "back": "O trabalho equivale numericamente à **ÁREA sob o gráfico $F \\times d$**.\nPara uma mola (triângulo): $|\\tau_{el}| = \\dfrac{1}{2}kx^2$."
+    },
+    {
+      "id": "fis-n1-t07-l01-ak05",
+      "kind": "definicao",
+      "front": "Em uma trajetória fechada (ida e volta ao mesmo ponto), qual a diferença entre o trabalho do Peso e o do Atrito?",
+      "back": "Peso (conservativo): $\\tau_P = 0\\text{ J}$ em qualquer trajetória fechada.\nAtrito (dissipativo): $\\tau_{\\text{at}} = -f_c \\cdot d_{\\text{total}} < 0$ (sempre negativo!)."
+    },
+    {
+      "id": "fis-n1-t07-l01-ak06",
+      "kind": "pegadinha",
+      "front": "Caminhar em piso horizontal segurando uma caixa pesada realiza trabalho mecânico sobre a caixa?",
+      "back": "NÃO! A força de sustentação é vertical e o deslocamento é horizontal ($\\theta = 90^\\circ \\implies \\tau = 0\\text{ J}$). Cansaço fisiológico não é trabalho físico!"
+    }
+  ]
+}

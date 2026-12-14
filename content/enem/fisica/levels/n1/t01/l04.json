@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t01-l04",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Decomposição ortogonal de vetores e análise dimensional intuitiva",
+  "subtitle": "Projeções V_x = V·cos θ e V_y = V·sen θ, soma vetorial por componentes e conferência dimensional de unidades SI (N, J, W, Pa)",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Decompor qualquer vetor inclinado $\\vec{V}$ em dois componentes perpendiculares ($V_x$ e $V_y$) usando a regra **colado no ângulo ($\\cos\\theta$) / separado do ângulo ($\\operatorname{sen}\\theta$)**.",
+    "Somar $3$ ou mais vetores em direções variadas reduzindo primeiro tudo aos eixos $x$ e $y$ ($R_x = \\sum V_x$, $R_y = \\sum V_y$) e fechando com $R = \\sqrt{R_x^2 + R_y^2}$.",
+    "Aplicar **análise dimensional intuitiva** no SI ($\\text{N} = \\text{kg}\\cdot\\text{m/s}^2$, $\\text{J} = \\text{N}\\cdot\\text{m}$, $\\text{W} = \\text{J/s}$, $\\text{Pa} = \\text{N/m}^2$) para conferir fórmulas, deduzir unidades de constantes físicas e eliminar alternativas impossíveis no ENEM."
+  ],
+  "prerequisites": ["fis-n1-t01-l03"],
+  "theory": {
+    "hook": "Quando você puxa uma mala de rodinhas por uma alça inclinada a $37^\\circ$ com o chão, apenas a parcela horizontal ($F\\cos 37^\\circ$) move a mala para frente, enquanto a parcela vertical ($F\\operatorname{sen} 37^\\circ$) alivia o peso no piso! **Decompor vetores** transforma qualquer problema inclinado (rampas, cabos, lançamentos) em duas contas simples em linha reta — e a **análise dimensional** blinda suas equações contra qualquer troca de fórmula!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Decomposição Ortogonal e Unidades Derivadas do SI",
+        "latex": "V_x = V\\cos\\theta, \\qquad V_y = V\\operatorname{sen}\\theta, \\qquad V = \\sqrt{V_x^2 + V_y^2} \\qquad | \\qquad 1\\text{ N} = 1\\,\\frac{\\text{kg}\\cdot\\text{m}}{\\text{s}^2}, \\quad 1\\text{ J} = 1\\text{ N}\\cdot\\text{m}, \\quad 1\\text{ W} = 1\\,\\frac{\\text{J}}{\\text{s}}",
+        "variables": [
+          { "symbol": "V_x, V_y", "meaning": "Componentes ortogonais do vetor V sobre os eixos x e y (aqui θ é medido a partir do eixo x)", "unitSI": "unid. grandeza" },
+          { "symbol": "\\text{N, J, W, Pa}", "meaning": "Unidades derivadas da Mecânica no SI: newton (força), joule (energia/trabalho), watt (potência) e pascal (pressão = N/m²)", "unitSI": "SI derivado" },
+          { "symbol": "[G]", "meaning": "Dimensão física de uma grandeza em termos de massa (M ou kg), comprimento (L ou m) e tempo (T ou s)", "unitSI": "dimensional" }
+        ],
+        "proportionality": "Atenção à armadilha mais famosa de vetores: **nem sempre $x$ leva cosseno**! Se o ângulo $\\theta$ estiver desenhado encostado no eixo vertical $y$, então **$V_y = V\\cos\\theta$** e **$V_x = V\\operatorname{sen}\\theta$**! Por isso nunca decore \"$x$ = cosseno\": decore **COLADO no ângulo = COsseno; SEPARADO do ângulo = SEno**!",
+        "conditions": "Na **análise dimensional**, toda igualdade física válida exige homogeneidade: **os dois lados da equação têm obrigatoriamente a mesma unidade SI** (e só é possível somar ou subtrair grandezas com a mesma dimensão!)."
+      },
+      {
+        "type": "concept",
+        "title": "Regra Colado/Separado e Poder da Análise Dimensional no ENEM",
+        "intuition": "Esqueceu na hora da prova se energia cinética é $\\frac{mv^2}{2}$ ou $\\frac{m^2 v}{2}$? Faça a prova das unidades: $1\\text{ J} = \\text{kg}\\cdot\\text{m}^2/\\text{s}^2$. Como $v$ é $\\text{m/s}$, só $m \\cdot v^2$ produz $\\text{kg}\\cdot(\\text{m/s})^2 = \\text{kg}\\cdot\\text{m}^2/\\text{s}^2$! A análise dimensional entrega a fórmula certa em $5$ segundos!",
+        "formalDefinition": "Em questões que apresentam uma constante empírica nova $k$ (por exemplo, $F = k \\cdot A \\cdot v^2$ para arrasto aerodinâmico), basta isolar $k = \\frac{F}{A \\cdot v^2}$ e substituir as unidades SI ($\\text{N}$, $\\text{m}^2$, $\\text{m/s}$) para descobrir instantaneamente a unidade de $k$ ($\\text{kg/m}^3$)!",
+        "figure": {
+          "src": "figures/n1-t01-vetores-decomposicao.svg",
+          "alt": "Vetor V no plano cartesiano (x, y) formando ângulo θ com o eixo x, destacando as projeções ortogonais Vx = V·cos(θ) (colado) e Vy = V·sen(θ) (separado), junto com quadro-resumo de análise dimensional de Newton, Joule e Watt."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve um vetor inclinado (força em cabo/alça/rampa) ou pede a unidade SI de uma constante física desconhecida.",
+        "rule": "1) Para vetores inclinados, olhe **onde o ângulo $\\theta$ encosta**: componente **COlado** leva **COsseno**, componente **SEparado** leva **SEno**! 2) Para unidade de uma constante $k$, **isole $k$** na equação e simplifique as unidades SI até chegar a $\\text{kg}, \\text{m}, \\text{s}$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t01-l04-ex01",
+      "title": "Decompondo a força em uma mala inclinada e somando forças por componentes",
+      "statement": "Um viajante puxa uma mala sobre um piso horizontal aplicando uma força de módulo F = 50 N através de uma alça que forma 37° com a horizontal (considere cos 37° = 0,8 e sen 37° = 0,6). Determine os módulos das componentes horizontal (Fx) e vertical (Fy) dessa força.",
+      "extractedData": [
+        "$F = 50\\text{ N}$, ângulo $\\theta = 37^\\circ$ encostado no eixo horizontal $x$",
+        "$\\cos 37^\\circ = 0{,}8$, $\\operatorname{sen} 37^\\circ = 0{,}6$"
+      ],
+      "strategy": "Aplicar a regra colado/separado: $F_x$ está colado em $37^\\circ$ ($\\cos$) e $F_y$ está separado de $37^\\circ$ ($\\operatorname{sen}$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos a componente horizontal (colada no ângulo de $37^\\circ$):",
+          "expression": "$F_x = F\\cos 37^\\circ = 50 \\cdot 0{,}8 = 40\\text{ N}$"
+        },
+        {
+          "reasoning": "Calculamos a componente vertical (separada do ângulo de $37^\\circ$):",
+          "expression": "$F_y = F\\operatorname{sen} 37^\\circ = 50 \\cdot 0{,}6 = 30\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Conferência por Pitágoras: $\\sqrt{40^2 + 30^2} = \\sqrt{1\\,600 + 900} = 50\\text{ N} = F$ ✓!",
+      "conclusion": "As componentes valem Fx = 40 N (move a mala) e Fy = 30 N (alivia o contato com o chão)."
+    },
+    {
+      "id": "fis-n1-t01-l04-ex02",
+      "title": "Descobrindo a unidade SI de uma constante física por análise dimensional",
+      "statement": "A força de arrasto aerodinâmico sobre um ciclista é modelada pela equação F = k · v², onde F é a força (em newtons) e v é a velocidade (em m/s). Determine a unidade da constante k em termos exclusivamente das unidades de base do SI (kg, m e s).",
+      "extractedData": [
+        "$[F] = \\text{N} = \\text{kg}\\cdot\\text{m}/\\text{s}^2$",
+        "$[v] = \\text{m/s} \\implies [v^2] = \\text{m}^2/\\text{s}^2$"
+      ],
+      "strategy": "Isolar $k = F / v^2$, substituir as unidades de base do SI e simplificar as potências.",
+      "steps": [
+        {
+          "reasoning": "Isolamos a constante $k$ na equação física:",
+          "expression": "$k = \\frac{F}{v^2} \\implies [k] = \\frac{[F]}{[v]^2} = \\frac{\\text{kg}\\cdot\\text{m}/\\text{s}^2}{\\text{m}^2/\\text{s}^2}$"
+        },
+        {
+          "reasoning": "Cancelamos $\\text{s}^2$ no numerador e denominador e simplificamos $\\text{m}/\\text{m}^2 = 1/\\text{m}$:",
+          "expression": "$[k] = \\frac{\\text{kg}\\cdot\\text{m}}{\\text{m}^2} = \\frac{\\text{kg}}{\\text{m}} = \\text{kg}\\cdot\\text{m}^{-1}$"
+        }
+      ],
+      "sanityCheck": "Multiplicando de volta $[k]\\cdot[v^2] = (\\text{kg/m})\\cdot(\\text{m}^2/\\text{s}^2) = \\text{kg}\\cdot\\text{m/s}^2 = \\text{N}$ ✓!",
+      "conclusion": "A unidade da constante k nas unidades de base do SI é kg/m (ou kg·m⁻¹)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t01-l04-tr01",
+      "title": "Usar sempre cos θ no eixo x mesmo quando o ângulo está encostado no eixo y",
+      "mistake": "Em um pêndulo ou cabo que forma $30^\\circ$ com a **vertical**, escrever $T_x = T\\cos 30^\\circ$ por hábito mecânico, invertendo as duas componentes!",
+      "fix": "Olhe primeiro o desenho! Se o ângulo está encostado na **vertical**, a vertical é que leva **cosseno** ($T_y = T\\cos 30^\\circ$) e a horizontal leva **seno** ($T_x = T\\operatorname{sen} 30^\\circ$)!"
+    },
+    {
+      "id": "fis-n1-t01-l04-tr02",
+      "title": "Confundir watt (potência) com joule (energia) na análise dimensional",
+      "mistake": "Trocar $\\text{W}$ por $\\text{J}$ ou esquecer que $\\text{W} = \\text{J/s} = \\text{kg}\\cdot\\text{m}^2/\\text{s}^3$.",
+      "fix": "Lembre sempre da definição: **Potência = Energia ÷ Tempo** ($1\\text{ W} = 1\\text{ J/s}$), logo **Energia = Potência × Tempo** ($1\\text{ J} = 1\\text{ W}\\cdot\\text{s}$, assim como $\\text{kWh}$ é unidade de energia!)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t01-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma força de módulo $100\\text{ N}$ forma um ângulo de $60^\\circ$ com o eixo horizontal $x$ ($\\cos 60^\\circ = 0{,}5$, $\\operatorname{sen} 60^\\circ \\approx 0{,}87$). Os módulos de suas componentes $F_x$ e $F_y$ são, respectivamente:",
+      "options": {
+        "A": "$87\\text{ N}$ e $50\\text{ N}$.",
+        "B": "$50\\text{ N}$ e $87\\text{ N}$.",
+        "C": "$50\\text{ N}$ e $50\\text{ N}$.",
+        "D": "$60\\text{ N}$ e $80\\text{ N}$.",
+        "E": "$100\\text{ N}$ e $0\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Como o ângulo de $60^\\circ$ está encostado no eixo $x$: $F_x = 100\\cos 60^\\circ = 50\\text{ N}$ e $F_y = 100\\operatorname{sen} 60^\\circ \\approx 87\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Expressando a unidade SI de energia, o **joule ($\\text{J}$)**, exclusivamente em função de $\\text{kg}$, $\\text{m}$ e $\\text{s}$, obtemos:",
+      "options": {
+        "A": "$\\text{kg}\\cdot\\text{m}/\\text{s}^2$.",
+        "B": "$\\text{kg}\\cdot\\text{m}^2/\\text{s}^3$.",
+        "C": "$\\text{kg}\\cdot\\text{m}^2/\\text{s}^2$.",
+        "D": "$\\text{kg}/(\\text{m}\\cdot\\text{s}^2)$.",
+        "E": "$\\text{kg}\\cdot\\text{m}/\\text{s}$."
+      },
+      "answer": "C",
+      "resolution": "Como $1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$ e $1\\text{ N} = 1\\text{ kg}\\cdot\\text{m}/\\text{s}^2$, multiplicando por $\\text{m}$ obtemos $1\\text{ J} = 1\\text{ kg}\\cdot\\text{m}^2/\\text{s}^2$ (mesma dimensão de $mv^2/2$, alternativa C)."
+    },
+    {
+      "id": "fis-n1-t01-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um cabo de aço sustenta um lustre exercendo tração de módulo $T = 40\\text{ N}$ formando $30^\\circ$ com a **vertical** ($\\cos 30^\\circ \\approx 0{,}87$, $\\operatorname{sen} 30^\\circ = 0{,}5$). O módulo da componente **horizontal** $T_x$ dessa tração é:",
+      "options": {
+        "A": "$34{,}8\\text{ N}$.",
+        "B": "$40\\text{ N}$.",
+        "C": "$28{,}3\\text{ N}$.",
+        "D": "$20\\text{ N}$.",
+        "E": "$10\\text{ N}$."
+      },
+      "answer": "D",
+      "resolution": "Atenção ao ângulo encostado na vertical! A componente horizontal $T_x$ está **separada** do ângulo de $30^\\circ$, logo leva seno: $T_x = T\\operatorname{sen} 30^\\circ = 40 \\cdot 0{,}5 = 20\\text{ N}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t01-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "command": "Na Lei de Hooke ($F = k \\cdot x$), onde $F$ é força (em $\\text{N}$) e $x$ é a deformação da mola (em $\\text{m}$), qual é a unidade da constante elástica $k$ expressa nas unidades de base do SI?",
+      "options": {
+        "A": "$\\text{kg}\\cdot\\text{m}/\\text{s}^2$.",
+        "B": "$\\text{kg}\\cdot\\text{s}^2$.",
+        "C": "$\\text{kg}/\\text{m}$.",
+        "D": "$\\text{kg}\\cdot\\text{m}^2/\\text{s}^2$.",
+        "E": "$\\text{kg}/\\text{s}^2$."
+      },
+      "answer": "E",
+      "resolution": "Isolando $k = F / x$: $[k] = \\frac{\\text{N}}{\\text{m}} = \\frac{\\text{kg}\\cdot\\text{m}/\\text{s}^2}{\\text{m}} = \\text{kg}/\\text{s}^2$ (o metro do numerador cancela com o metro do denominador, alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t01-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um carrinho de carga é puxado sobre um piso horizontal plano por uma corda inclinada a $53^\\circ$ acima da horizontal com força de módulo $100\\text{ N}$, ao mesmo tempo em que uma força de atrito horizontal contrária ao movimento atua com módulo $20\\text{ N}$. (Considere $\\cos 53^\\circ = 0{,}6$ e $\\operatorname{sen} 53^\\circ = 0{,}8$.)",
+      "command": "O módulo da força resultante na direção **horizontal** sobre esse carrinho é:",
+      "options": {
+        "A": "$40\\text{ N}$.",
+        "B": "$60\\text{ N}$.",
+        "C": "$80\\text{ N}$.",
+        "D": "$100\\text{ N}$.",
+        "E": "$20\\text{ N}$."
+      },
+      "answer": "A",
+      "resolution": "A componente horizontal da corda (colada em $53^\\circ$) vale $F_x = 100\\cos 53^\\circ = 100 \\cdot 0{,}6 = 60\\text{ N}$. Subtraindo o atrito horizontal contrário ($20\\text{ N}$), obtemos $F_{R,x} = 60 - 20 = 40\\text{ N}$ (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t01-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "Um estudante esqueceu a expressão exata do período $T$ (em segundos) de oscilação de um pêndulo simples de comprimento $L$ (em metros) submetido à aceleração da gravidade $g$ (em $\\text{m/s}^2$), mas sabe que $T$ depende apenas de uma constante adimensional $2\\pi$, de $L$ e de $g$.",
+      "command": "Usando exclusivamente **análise dimensional**, qual das expressões abaixo possui unidade coerente de tempo ($\\text{s}$)?",
+      "options": {
+        "A": "$T = 2\\pi\\sqrt{\\frac{g}{L}}$",
+        "B": "$T = 2\\pi\\sqrt{\\frac{L}{g}}$",
+        "C": "$T = 2\\pi\\sqrt{L\\cdot g}$",
+        "D": "$T = 2\\pi\\frac{L}{g}$",
+        "E": "$T = 2\\pi\\frac{g}{L}$"
+      },
+      "answer": "B",
+      "resolution": "Testando as unidades de $\\frac{L}{g}$: $\\frac{\\text{m}}{\\text{m/s}^2} = \\text{s}^2$. Extraindo a raiz quadrada, $\\sqrt{\\frac{L}{g}}$ tem dimensão exata de $\\sqrt{\\text{s}^2} = \\text{s}$ (tempo!), confirmando $T = 2\\pi\\sqrt{L/g}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t01-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C5-H17",
+      "context": "A pressão ($p$) é definida como a razão entre a força perpendicular aplicada ($F$) e a área da superfície ($A$), cuja unidade no SI é o pascal ($1\\text{ Pa} = 1\\text{ N/m}^2$).",
+      "command": "Expressando $1\\text{ Pa}$ apenas em termos das unidades de base $\\text{kg}$, $\\text{m}$ e $\\text{s}$, obtém-se:",
+      "options": {
+        "A": "$\\text{kg}\\cdot\\text{m}/\\text{s}^2$.",
+        "B": "$\\text{kg}\\cdot\\text{m}^2/\\text{s}^2$.",
+        "C": "$\\text{kg}/(\\text{m}\\cdot\\text{s}^2)$.",
+        "D": "$\\text{kg}/(\\text{m}^2\\cdot\\text{s}^2)$.",
+        "E": "$\\text{kg}\\cdot\\text{s}^2/\\text{m}$."
+      },
+      "answer": "C",
+      "resolution": "Substituindo $1\\text{ N} = \\text{kg}\\cdot\\text{m}/\\text{s}^2$ em $p = F/A$: $[\\text{Pa}] = \\frac{\\text{kg}\\cdot\\text{m}/\\text{s}^2}{\\text{m}^2} = \\frac{\\text{kg}}{\\text{m}\\cdot\\text{s}^2}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t01-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Três forças coplanares atuam em um gancho fixo na origem $(0, 0)$: $\\vec{F}_1$ tem módulo $50\\text{ N}$ inclinado $37^\\circ$ acima do semieixo $+x$ ($\\cos 37^\\circ = 0{,}8$, $\\operatorname{sen} 37^\\circ = 0{,}6$); $\\vec{F}_2$ tem módulo $40\\text{ N}$ apontando no semieixo $-x$; e $\\vec{F}_3$ tem módulo $30\\text{ N}$ apontando no semieixo $-y$.",
+      "command": "O módulo da força resultante total sobre esse gancho é:",
+      "options": {
+        "A": "$50\\text{ N}$.",
+        "B": "$30\\text{ N}$.",
+        "C": "$40\\text{ N}$.",
+        "D": "$0\\text{ N}$.",
+        "E": "$10\\text{ N}$."
+      },
+      "answer": "D",
+      "resolution": "Decompondo $\\vec{F}_1$: $F_{1x} = +50(0{,}8) = +40\\text{ N}$ e $F_{1y} = +50(0{,}6) = +30\\text{ N}$. Somando por eixos: $R_x = +40 - 40 = 0\\text{ N}$ e $R_y = +30 - 30 = 0\\text{ N}$. Logo o gancho está em equilíbrio com resultante $R = 0\\text{ N}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t01-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H23",
+      "context": "A potência mecânica $P$ extraída do vento por uma turbina eólica é dada por $P = \\frac{1}{2}\\,C_p\\, \\rho\\, A\\, v^3$, onde $C_p$ é um fator adimensional de eficiência, $\\rho$ é a densidade do ar (em $\\text{kg/m}^3$), $A$ é a área varrida pelas pás (em $\\text{m}^2$) e $v$ é a velocidade do vento (em $\\text{m/s}$).",
+      "command": "Conferindo a dimensão do produto $\\rho \\cdot A \\cdot v^3$ no SI, verifica-se que ele equivale exatamente à unidade de potência ($1\\text{ W}$), expressa nas unidades de base por:",
+      "options": {
+        "A": "$\\text{kg}\\cdot\\text{m}/\\text{s}^3$.",
+        "B": "$\\text{kg}\\cdot\\text{m}^2/\\text{s}^2$.",
+        "C": "$\\text{kg}\\cdot\\text{m}^3/\\text{s}^3$.",
+        "D": "$\\text{kg}/(\\text{m}\\cdot\\text{s}^3)$.",
+        "E": "$\\text{kg}\\cdot\\text{m}^2/\\text{s}^3$."
+      },
+      "answer": "E",
+      "resolution": "Multiplicando as unidades de base: $[\\rho]\\cdot[A]\\cdot[v^3] = \\frac{\\text{kg}}{\\text{m}^3} \\cdot \\text{m}^2 \\cdot \\frac{\\text{m}^3}{\\text{s}^3} = \\frac{\\text{kg}\\cdot\\text{m}^2}{\\text{s}^3} = \\frac{\\text{J}}{\\text{s}} = 1\\text{ W}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t01-l04-ak01",
+      "kind": "formula",
+      "front": "Como decompor um vetor $\\vec{V}$ em componentes ortogonais sem decorar cegamente se $x$ leva seno ou cosseno?",
+      "back": "Use a regra **COlado / SEparado**: o eixo **COlado** no ângulo $\\theta$ leva **$V\\cos\\theta$**; o eixo **SEparado** do ângulo $\\theta$ leva **$V\\operatorname{sen}\\theta$**."
+    },
+    {
+      "id": "fis-n1-t01-l04-ak02",
+      "kind": "formula",
+      "front": "Quais são as expressões das unidades SI **newton ($\\text{N}$)**, **joule ($\\text{J}$)** e **watt ($\\text{W}$)** nas unidades de base ($\\text{kg}, \\text{m}, \\text{s}$)?",
+      "back": "$1\\text{ N} = \\text{kg}\\cdot\\text{m}/\\text{s}^2$; $1\\text{ J} = \\text{N}\\cdot\\text{m} = \\text{kg}\\cdot\\text{m}^2/\\text{s}^2$; $1\\text{ W} = \\text{J}/\\text{s} = \\text{kg}\\cdot\\text{m}^2/\\text{s}^3$."
+    },
+    {
+      "id": "fis-n1-t01-l04-ak03",
+      "kind": "formula",
+      "front": "Como expressar $1\\text{ pascal (Pa)}$ exclusivamente nas unidades de base $\\text{kg}$, $\\text{m}$ e $\\text{s}$?",
+      "back": "$1\\text{ Pa} = 1\\text{ N/m}^2 = \\frac{\\text{kg}\\cdot\\text{m}/\\text{s}^2}{\\text{m}^2} = \\text{kg}/(\\text{m}\\cdot\\text{s}^2)$."
+    },
+    {
+      "id": "fis-n1-t01-l04-ak04",
+      "kind": "relacao",
+      "front": "Como somar $3$ ou mais vetores em direções inclinadas diferentes pelo método das componentes?",
+      "back": "Decomponha cada vetor em $x$ e $y$, some separadamente $R_x = \\sum V_x$ e $R_y = \\sum V_y$, e feche com $R = \\sqrt{R_x^2 + R_y^2}$."
+    },
+    {
+      "id": "fis-n1-t01-l04-ak05",
+      "kind": "relacao",
+      "front": "Como descobrir a unidade SI de uma constante desconhecida $k$ em uma equação física nova do ENEM?",
+      "back": "**Isole $k$** na fórmula, substitua todas as demais grandezas por suas unidades SI ($\\text{kg}, \\text{m}, \\text{s}$) e simplifique as potências."
+    },
+    {
+      "id": "fis-n1-t01-l04-ak06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se o ângulo $\\theta$ de um cabo está medido em relação à **vertical**, qual componente leva $\\cos\\theta$?",
+      "back": "A componente **vertical** ($T_y = T\\cos\\theta$, pois está colada no ângulo), enquanto a horizontal leva seno ($T_x = T\\operatorname{sen}\\theta$)."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t08-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Equilíbrio de ponto material (ΣF = 0) e suspensão por cabos",
+  "subtitle": "Equilíbrio estático vs. dinâmico, decomposição ortogonal ΣF_x = 0 e ΣF_y = 0, tração em cabos inclinados e por que um varal nunca fica 100% horizontal",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a condição vetorial de **equilíbrio translacional de um ponto material ($\\sum \\vec{F} = \\vec{0}$)** projetada em eixos ortogonais (**$\\sum F_x = 0$** e **$\\sum F_y = 0$**).",
+    "Calcular as trações em sistemas clássicos de **suspensão por dois ou três cabos** (semáforos, placas, quadros e lustres), dominando o caso simétrico **$2 T \\operatorname{sen}\\theta = P$**.",
+    "Explicar fisicamente por que **é impossível esticar um cabo horizontal perfeito ($\\theta = 0^\\circ$) com um peso pendurado no meio**: como $T = P / (2\\operatorname{sen}\\theta)$, quando $\\theta \\to 0^\\circ$ a tração tende ao infinito e o cabo arrebenta!"
+  ],
+  "prerequisites": ["fis-n1-t01-l04", "fis-n1-t04-l04"],
+  "theory": {
+    "hook": "Você já tentou esticar um varal de roupas com uma toalha molhada pendurada no meio até o fio ficar **100% reto na horizontal**? Por mais força que você faça, ele sempre mantém uma pequena barriga! Isso não é fraqueza sua: pela Estática, para equilibrar o peso **vertical** da toalha, os cabos **precisam ter componente vertical ($2T\\operatorname{sen}\\theta = P$)** — se $\\theta$ fosse zero, nenhuma força horizontal jamais sustentaria um peso vertical!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Condições Escalares de Equilíbrio de Ponto Material",
+        "latex": "\\sum \\vec{F} = \\vec{0} \\iff \\begin{cases} \\sum F_x = 0 \\quad (\\text{direita} = \\text{esquerda}) \\\\ \\sum F_y = 0 \\quad (\\text{cima} = \\text{baixo}) \\end{cases}",
+        "variables": [
+          { "symbol": "\\sum F_x", "meaning": "Soma algébrica das componentes horizontais de todas as forças aplicadas ao nó/ponto", "unitSI": "N" },
+          { "symbol": "\\sum F_y", "meaning": "Soma algébrica das componentes verticais de todas as forças aplicadas ao nó/ponto", "unitSI": "N" },
+          { "symbol": "T", "meaning": "Tração em cada cabo simétrico formando ângulo θ com a horizontal: 2·T·senθ = P", "unitSI": "N" }
+        ],
+        "proportionality": "Na suspensão simétrica por dois cabos ($T = \\frac{P}{2\\operatorname{sen}\\theta}$), quanto **MENOR o ângulo $\\theta$ com o teto/horizontal** (cabo mais esticado/aberto), **MAIOR a tração $T$** e maior o risco de ruptura!",
+        "conditions": "**Ponto material** é qualquer corpo (ou nó de cordas) cujas dimensões são irrelevantes ou onde todas as linhas de ação das forças se cruzam em um único ponto concorrente (sem giro)."
+      },
+      {
+        "type": "concept",
+        "title": "Polígono Fechado de Forças e Cabos Assimétricos",
+        "intuition": "Geometricamente, $\\sum \\vec{F} = \\vec{0}$ significa que, ao desenhar as setas das forças em sequência (ponta com origem), elas formam um **polígono fechado** (com 3 forças, um **triângulo retângulo ou qualquer**!). Se um cabo é horizontal ($T_1$) e outro faz ângulo $\\theta$ com o teto ($T_2$) sustentando um peso $P$, o triângulo entrega direto: **$T_2 \\operatorname{sen}\\theta = P$** e **$T_1 = T_2 \\cos\\theta = P / \\operatorname{tg}\\theta$**!",
+        "formalDefinition": "Para minimizar a tração nos cabos que seguram um quadro ou lustre de peso $P$, os fios devem ficar **verticais ($\\theta = 90^\\circ$ com a horizontal)**, caso em que $\\operatorname{sen} 90^\\circ = 1$ e cada um dos dois fios suporta a tração mínima possível **$T_{\\text{mín}} = P/2$**."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra um semáforo, lustre ou bloco suspenso por cabos inclinados em equilíbrio estático e pede a tração em cada cabo.",
+        "rule": "**Passo 1:** isole o **NÓ** onde os cabos se encontram (a tração no cabo vertical inferior vale o próprio peso $P$!). **Passo 2:** decomponha cada cabo inclinado em $x$ e $y$ (ângulo $\\theta$ com a horizontal $\\implies T_x = T\\cos\\theta$ e $T_y = T\\operatorname{sen}\\theta$). **Passo 3:** iguale **esquerda = direita** e **cima = baixo**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t08-l01-ex01",
+      "title": "Semáforo suspenso simetricamente por dois cabos inclinados",
+      "statement": "Um semáforo de massa 30 kg (P = 300 N, g = 10 m/s²) está pendurado em equilíbrio no ponto médio entre dois postes por dois cabos simétricos que formam ângulo θ = 30° com a horizontal (sen30° = 0,50). Qual é a tração T em cada cabo? Compare com o caso θ = 90° (cabos verticais).",
+      "extractedData": [
+        "$P = 300\\text{ N}$, dois cabos simétricos com $\\theta = 30^\\circ$ ($\\operatorname{sen} 30^\\circ = 0{,}50$)"
+      ],
+      "strategy": "Pela simetria horizontal (T₁cos30° = T₂cos30° ⇒ T₁ = T₂ = T), somar as componentes verticais: 2·T·sen30° = P.",
+      "steps": [
+        {
+          "reasoning": "Equilíbrio vertical no nó central ($2 T \\operatorname{sen} 30^\\circ = P$):",
+          "expression": "$2 \\cdot T \\cdot 0{,}50 = 300 \\implies 1{,}0 \\cdot T = 300\\text{ N}$"
+        },
+        {
+          "reasoning": "Compare com dois cabos verticais ($\\theta = 90^\\circ$, $\\operatorname{sen} 90^\\circ = 1$):",
+          "expression": "$2 \\cdot T_{\\text{vert}} \\cdot 1 = 300 \\implies T_{\\text{vert}} = 150\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "Com $\\theta = 30^\\circ$, cada cabo sofre tração igual ao peso inteiro ($300\\text{ N}$ — o dobro do caso vertical!), e se $\\theta$ caísse para $5^\\circ$, passaria de $1\\,700\\text{ N}$ ✓!",
+      "conclusion": "A tração em cada cabo a 30° é 300 N (o dobro dos 150 N de cabos verticais)."
+    },
+    {
+      "id": "fis-n1-t08-l01-ex02",
+      "title": "Placa suspensa por um cabo horizontal e um cabo inclinado a 53°",
+      "statement": "Uma luminária de peso P = 80 N está presa em equilíbrio a um nó O ligado a dois fios ideais: o fio A é horizontal (preso à parede esquerda) e o fio B sobe inclinado formando 53° com a horizontal até o teto (sen53° = 0,80; cos53° = 0,60). Determine as trações T_A e T_B.",
+      "extractedData": [
+        "$P = 80\\text{ N}$, fio A horizontal ($T_{Ay} = 0$), fio B a $53^\\circ$ com a horizontal"
+      ],
+      "strategy": "Resolver primeiro o eixo y (só T_B tem componente vertical para cima!) e depois substituir T_B no eixo x.",
+      "steps": [
+        {
+          "reasoning": "Equilíbrio vertical ($\\sum F_y = 0$): apenas $T_B \\operatorname{sen} 53^\\circ$ sustenta o peso $P$:",
+          "expression": "$T_B \\cdot 0{,}80 = 80 \\implies T_B = \\frac{80}{0{,}80} = 100\\text{ N}$"
+        },
+        {
+          "reasoning": "Equilíbrio horizontal ($\\sum F_x = 0$): $T_A$ para a esquerda equilibra $T_B \\cos 53^\\circ$ para a direita:",
+          "expression": "$T_A = T_B \\cdot \\cos 53^\\circ = 100 \\cdot 0{,}60 = 60\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "As três forças ($60\\text{ N}$, $80\\text{ N}$ e $100\\text{ N}$) fecham exatamente um triângulo retângulo pitagórico $3$-$4$-$5$ ($60^2 + 80^2 = 100^2$) ✓!",
+      "conclusion": "As trações valem T_B = 100 N no cabo inclinado e T_A = 60 N no cabo horizontal."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t08-l01-tr01",
+      "title": "Achar que dois cabos simétricos sempre dividem o peso como T = P/2, qualquer que seja o ângulo",
+      "mistake": "Ver um quadro de $40\\text{ N}$ preso por dois fios muito abertos ($\\theta = 10^\\circ$) e responder que cada fio suporta $20\\text{ N}$.",
+      "fix": "$T = P/2$ vale **APENAS** quando os dois fios são **verticais** ($\\theta = 90^\\circ$)! Com inclinação $\\theta$, vale **$T = \\frac{P}{2\\operatorname{sen}\\theta}$**, que fica muito maior que $P/2$ (e até maior que $P$ quando $\\theta < 30^\\circ$)!"
+    },
+    {
+      "id": "fis-n1-t08-l01-tr02",
+      "title": "Trocar seno por cosseno quando o enunciado dá o ângulo com a VERTICAL em vez da horizontal",
+      "mistake": "Aplicar mecanicamente $T_y = T\\operatorname{sen}\\alpha$ quando $\\alpha$ foi dado entre o cabo e a parede/eixo vertical.",
+      "fix": "Use sempre a regra **Colado = $\\cos$, Separado = $\\operatorname{sen}$**: se o ângulo $\\alpha$ está **colado na vertical**, então a componente vertical é **$T_y = T\\cos\\alpha$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t08-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Para que um ponto material permaneça em equilíbrio estático sob a ação exclusiva de três forças coplanares $\\vec{F}_1$, $\\vec{F}_2$ e $\\vec{F}_3$, é necessário e suficiente que:",
+      "options": {
+        "A": "as três forças tenham o mesmo módulo.",
+        "B": "a soma vetorial $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3$ seja igual ao vetor nulo.",
+        "C": "duas forças sejam horizontais e uma seja vertical.",
+        "D": "a soma algébrica dos módulos $F_1 + F_2 + F_3$ seja nula.",
+        "E": "pelo menos uma das forças seja a força de atrito."
+      },
+      "answer": "B",
+      "resolution": "O equilíbrio de um ponto material em repouso exige que a resultante vetorial seja nula ($\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$), formando um triângulo vetorial fechado."
+    },
+    {
+      "id": "fis-n1-t08-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um lustre de peso $120\\text{ N}$ é sustentado simetricamente por dois cabos idênticos presos ao teto, formando cada um um ângulo de $30^\\circ$ com o teto horizontal ($\\operatorname{sen} 30^\\circ = 0{,}50$). A tração em cada cabo vale:",
+      "options": {
+        "A": "$120\\text{ N}$",
+        "B": "$60\\text{ N}$",
+        "C": "$240\\text{ N}$",
+        "D": "$80\\text{ N}$",
+        "E": "$30\\text{ N}$"
+      },
+      "answer": "A",
+      "resolution": "No equilíbrio vertical simétrico, $2 T \\operatorname{sen} 30^\\circ = P \\implies 2 \\cdot T \\cdot 0{,}50 = 120 \\implies T = 120\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t08-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Deseja-se pendurar um quadro pesado no teto utilizando dois fios de náilon idênticos de baixa resistência à ruptura. Para que a tração em cada fio seja a **menor possível**, os dois fios devem ser instalados:",
+      "options": {
+        "A": "quase horizontais, formando ângulo próximo de $0^\\circ$ com o teto.",
+        "B": "paralelos entre si na direção vertical ($90^\\circ$ com o teto).",
+        "C": "inclinados a $30^\\circ$ com o teto.",
+        "D": "inclinados a $45^\\circ$ com o teto.",
+        "E": "em qualquer inclinação, pois a tração depende apenas do peso."
+      },
+      "answer": "B",
+      "resolution": "Como $T = P / (2\\operatorname{sen}\\theta)$, a tração é mínima quando $\\operatorname{sen}\\theta$ é máximo ($\\operatorname{sen} 90^\\circ = 1$, fios verticais), resultando em $T_{\\text{mín}} = P/2$."
+    },
+    {
+      "id": "fis-n1-t08-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma esfera de peso $P = 30\\text{ N}$ pende em equilíbrio presa a um nó que é puxado horizontalmente para a direita por uma força $F = 40\\text{ N}$ e sustentado por um único fio inclinado preso ao teto. A tração nesse fio inclinado vale:",
+      "options": {
+        "A": "$35\\text{ N}$",
+        "B": "$70\\text{ N}$",
+        "C": "$50\\text{ N}$",
+        "D": "$10\\text{ N}$",
+        "E": "$25\\text{ N}$"
+      },
+      "answer": "C",
+      "resolution": "O fio inclinado deve equilibrar simultaneamente $F = 40\\text{ N}$ na horizontal ($T_x = 40\\text{ N}$) e $P = 30\\text{ N}$ na vertical ($T_y = 30\\text{ N}$). Por Pitágoras: $T = \\sqrt{40^2 + 30^2} = \\sqrt{2\\,500} = 50\\text{ N}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t08-l01-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Ao instalar um varal doméstico entre duas paredes e pendurar um cobertor molhado no centro do fio, um morador percebe que, por mais que puxe as extremidades, o fio sempre apresenta uma inclinação ('barriga') para baixo e jamais permanece perfeitamente horizontal.",
+      "command": "A impossibilidade física de manter o varal perfeitamente horizontal com o cobertor suspenso no centro explica-se porque:",
+      "options": {
+        "A": "o peso do cobertor aumenta conforme o fio é esticado horizontalmente.",
+        "B": "fios horizontais sofrem atrito com o ar que empurra o cobertor para baixo.",
+        "C": "a gravidade terrestre atua também na direção horizontal quando há tração.",
+        "D": "sem inclinação vertical nos ramos do fio, não existe componente vertical de tração capaz de equilibrar o peso do cobertor.",
+        "E": "a 3ª Lei de Newton impede que duas paredes opostas exerçam forças iguais."
+      },
+      "answer": "D",
+      "resolution": "O peso do cobertor é vertical para baixo. Se o fio ficasse 100% horizontal ($\\theta = 0^\\circ$), as trações seriam puramente horizontais ($T_y = T\\operatorname{sen} 0^\\circ = 0$), sendo impossível satisfazer $\\sum F_y = 0$."
+    },
+    {
+      "id": "fis-n1-t08-l01-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um ginásio olímpico, um ginasta de massa $64\\text{ kg}$ ($g = 10\\text{ m/s}^2$) permanece imóvel na posição conhecida como 'crucifixo' nas argolas, mantendo os dois cabos das argolas simetricamente abertos a um ângulo de $53^\\circ$ com a horizontal ($\\operatorname{sen} 53^\\circ = 0{,}80$; $\\cos 53^\\circ = 0{,}60$).",
+      "command": "Qual é a intensidade da força de tração suportada por cada um dos dois cabos das argolas nessa posição?",
+      "options": {
+        "A": "$256\\text{ N}$",
+        "B": "$320\\text{ N}$",
+        "C": "$533\\text{ N}$",
+        "D": "$640\\text{ N}$",
+        "E": "$400\\text{ N}$"
+      },
+      "answer": "E",
+      "resolution": "O peso do ginasta é $P = 64 \\cdot 10 = 640\\text{ N}$. No equilíbrio vertical simétrico, $2 T \\operatorname{sen} 53^\\circ = P \\implies 2 \\cdot T \\cdot 0{,}80 = 640 \\implies 1{,}6 T = 640 \\implies T = 400\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t08-l01-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma placa comercial de massa $18\\text{ kg}$ ($g = 10\\text{ m/s}^2$) é sustentada em equilíbrio por um nó $O$ preso a um cabo horizontal $1$ (ligado à fachada do prédio) e a um cabo inclinado $2$ que faz $37^\\circ$ com a horizontal até uma marquise superior ($\\operatorname{sen} 37^\\circ = 0{,}60$; $\\cos 37^\\circ = 0{,}80$).",
+      "command": "A tração no cabo horizontal $1$ ($T_1$) e a tração no cabo inclinado $2$ ($T_2$) valem, respectivamente:",
+      "options": {
+        "A": "$240\\text{ N}$ e $300\\text{ N}$.",
+        "B": "$180\\text{ N}$ e $300\\text{ N}$.",
+        "C": "$300\\text{ N}$ e $240\\text{ N}$.",
+        "D": "$135\\text{ N}$ e $225\\text{ N}$.",
+        "E": "$144\\text{ N}$ e $180\\text{ N}$."
+      },
+      "answer": "A",
+      "resolution": "No eixo vertical: $T_2 \\operatorname{sen} 37^\\circ = P = 180\\text{ N} \\implies T_2 \\cdot 0{,}60 = 180 \\implies T_2 = 300\\text{ N}$. No eixo horizontal: $T_1 = T_2 \\cos 37^\\circ = 300 \\cdot 0{,}80 = 240\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t08-l01-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em uma tirolesa de resgate, uma carga de peso $P = 600\\text{ N}$ fica momentaneamente estacionada exatamente no meio de um cabo de aço, fazendo os dois trechos do cabo formarem um pequeno ângulo de $\\theta$ com a horizontal tal que $\\operatorname{sen}\\theta = 0{,}10$.",
+      "command": "A tração suportada pelo cabo de aço em cada lado da carga nesse instante é de:",
+      "options": {
+        "A": "$600\\text{ N}$",
+        "B": "$3\\,000\\text{ N}$",
+        "C": "$1\\,200\\text{ N}$",
+        "D": "$6\\,000\\text{ N}$",
+        "E": "$300\\text{ N}$"
+      },
+      "answer": "B",
+      "resolution": "Pelo equilíbrio vertical simétrico: $2 T \\operatorname{sen}\\theta = P \\implies 2 \\cdot T \\cdot 0{,}10 = 600 \\implies 0{,}20 T = 600 \\implies T = 3\\,000\\text{ N}$ ($5$ vezes o peso da carga!)."
+    },
+    {
+      "id": "fis-n1-t08-l01-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um bloco de peso $P = 100\\text{ N}$ está suspenso em equilíbrio por dois cabos perpendiculares entre si presos ao teto: o cabo $A$ forma $37^\\circ$ com o teto horizontal e o cabo $B$ forma $53^\\circ$ com o teto horizontal ($\\operatorname{sen} 37^\\circ = \\cos 53^\\circ = 0{,}60$; $\\cos 37^\\circ = \\operatorname{sen} 53^\\circ = 0{,}80$).",
+      "command": "As intensidades das trações $T_A$ e $T_B$ são, respectivamente:",
+      "options": {
+        "A": "$80\\text{ N}$ e $60\\text{ N}$.",
+        "B": "$50\\text{ N}$ e $50\\text{ N}$.",
+        "C": "$60\\text{ N}$ e $80\\text{ N}$.",
+        "D": "$60\\text{ N}$ e $100\\text{ N}$.",
+        "E": "$100\\text{ N}$ e $80\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Equilíbrio horizontal: $T_A \\cos 37^\\circ = T_B \\cos 53^\\circ \\implies 0{,}8 T_A = 0{,}6 T_B \\implies T_A = 0{,}75 T_B$. Equilíbrio vertical: $T_A \\operatorname{sen} 37^\\circ + T_B \\operatorname{sen} 53^\\circ = 100 \\implies 0{,}6(0{,}75 T_B) + 0{,}8 T_B = 100 \\implies 1{,}25 T_B = 100 \\implies T_B = 80\\text{ N}$ e $T_A = 60\\text{ N}$ (o cabo mais próximo da vertical sustenta maior tração!)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t08-l01-ak01",
+      "kind": "formula",
+      "front": "Quais são as condições escalares de equilíbrio estático de um ponto material no plano?",
+      "back": "$\\sum F_x = 0$ (forças para a direita $=$ esquerda) e $\\sum F_y = 0$ (forças para cima $=$ baixo)."
+    },
+    {
+      "id": "fis-n1-t08-l01-ak02",
+      "kind": "formula",
+      "front": "Qual é a tração $T$ em cada cabo quando um peso $P$ é suspenso simetricamente por dois cabos a um ângulo $\\theta$ com a horizontal?",
+      "back": "$2 T \\operatorname{sen}\\theta = P \\implies T = \\dfrac{P}{2\\operatorname{sen}\\theta}$.\nQuanto menor $\\theta$ (mais aberto/horizontal), **MAIOR** a tração!"
+    },
+    {
+      "id": "fis-n1-t08-l01-ak03",
+      "kind": "pegadinha",
+      "front": "Por que é fisicamente impossível manter um varal 100% horizontal ($\\theta = 0^\\circ$) com uma roupa pendurada no meio?",
+      "back": "Porque em $\\theta = 0^\\circ$ não há componente vertical de tração ($2T\\operatorname{sen} 0^\\circ = 0$) para equilibrar o peso vertical $P$ ($T \\to \\infty$)."
+    },
+    {
+      "id": "fis-n1-t08-l01-ak04",
+      "kind": "definicao",
+      "front": "Como posicionar dois fios presos ao teto para que a tração em cada um seja mínima ao segurar um quadro de peso $P$?",
+      "back": "Fios **verticais e paralelos** ($\\theta = 90^\\circ$ com o teto), pois $\\operatorname{sen} 90^\\circ = 1 \\implies T_{\\text{mín}} = P/2$."
+    },
+    {
+      "id": "fis-n1-t08-l01-ak05",
+      "kind": "relacao",
+      "front": "Quando um peso é sustentado por dois cabos inclinados de ângulos diferentes com o teto, qual cabo sofre maior tração?",
+      "back": "O cabo **mais inclinado (mais próximo da vertical, maior ângulo com o teto)** sofre sempre a **maior tração**!"
+    },
+    {
+      "id": "fis-n1-t08-l01-ak06",
+      "kind": "definicao",
+      "front": "O que significa geometricamente a condição $\\sum \\vec{F} = \\vec{0}$ para três forças aplicadas a um nó?",
+      "back": "Colocadas ponta com origem, as três setas vetoriais formam um **triângulo fechado**."
+    }
+  ]
+}

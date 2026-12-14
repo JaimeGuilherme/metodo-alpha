@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t03-l02",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Função horária da posição no MUV e velocidade média no MUV",
+  "subtitle": "Equação s(t) = s₀ + v₀t + (a/2)t², leitura do coeficiente a/2 e atalho de ouro da velocidade média no MUV: Δs = ((v₀ + v)/2)·t",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar e interpretar a **função horária da posição no MUV**: $s(t) = s_0 + v_0 t + \\frac{1}{2}at^2$, extraindo corretamente $s_0$, $v_0$ e a aceleração $a$ (lembrando que o coeficiente de $t^2$ é **$a/2$**, não $a$!).",
+    "Utilizar o **atalho da velocidade média no MUV** ($v_m = \\frac{v_0 + v}{2} \\implies \\Delta s = \\frac{v_0 + v}{2}\\cdot t$) para calcular distâncias de aceleração e frenagem em 2 linhas, sem precisar achar $a$ primeiro.",
+    "Resolver problemas de encontro envolvendo um móvel em MUV e outro em MU (como perseguição de viatura partindo do repouso)."
+  ],
+  "prerequisites": ["fis-n1-t03-l01"],
+  "theory": {
+    "hook": "Um carro freia uniformemente de $20\\text{ m/s}$ até parar ($0\\text{ m/s}$) em $5\\text{ segundos}$. Quantos metros ele percorreu? Você nem precisa calcular a aceleração nem usar $s = s_0 + v_0 t + \\frac{1}{2}at^2$! No MUV, a velocidade média é simplesmente a média entre a inicial e a final: $v_m = \\frac{20 + 0}{2} = 10\\text{ m/s} \\implies \\Delta s = 10 \\times 5 = 50\\text{ m}$ em **3 segundos**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Função Horária da Posição no MUV e Atalho da Velocidade Média",
+        "latex": "s(t) = s_0 + v_0 t + \\frac{a}{2}\\,t^2, \\qquad v_m = \\frac{v_0 + v}{2} \\implies \\Delta s = \\left(\\frac{v_0 + v}{2}\\right)\\cdot t",
+        "variables": [
+          { "symbol": "s_0, v_0", "meaning": "Posição inicial (m) e velocidade inicial (m/s) em t = 0", "unitSI": "m e m/s" },
+          { "symbol": "\\frac{a}{2}", "meaning": "Coeficiente de t² na função horária: para achar a aceleração a, MULTIPLIQUE esse coeficiente por 2!", "unitSI": "m/s²" },
+          { "symbol": "v_m = \\frac{v_0 + v}{2}", "meaning": "Atalho exclusivo do MUV (aceleração constante): média aritmética exata entre v₀ e v!", "unitSI": "m/s" }
+        ],
+        "proportionality": "Quando o móvel parte do **repouso ($v_0 = 0$)**, a fórmula simplifica para **$\\Delta s = \\frac{1}{2}at^2$** — ou seja, a distância percorrida cresce com o **quadrado do tempo**! Em $2t$ ele percorre $4\\times$ mais distância; em $3t$ percorre $9\\times$ mais!",
+        "conditions": "**Atenção:** a fórmula $v_m = \\frac{v_0 + v}{2}$ vale **exclusivamente** quando a aceleração é **constante** (MUV), nunca em movimentos com aceleração variável ou dois trechos de MU com distâncias iguais!"
+      },
+      {
+        "type": "concept",
+        "title": "Lendo Coeficientes de s(t) e Encontro MU + MUV",
+        "intuition": "Se a questão fornece $s(t) = 10 - 6t + 2t^2$ (SI), leia na hora: $s_0 = 10\\text{ m}$, $v_0 = -6\\text{ m/s}$ e $\\frac{a}{2} = +2 \\implies \\mathbf{a = +4\\text{ m/s}^2}$! Daí você monta imediatamente a velocidade $v(t) = -6 + 4t$ e descobre o instante de inversão ($v = 0 \\implies t = 1{,}5\\text{ s}$).",
+        "formalDefinition": "Em encontros onde um veículo $A$ passa em MU ($s_A = v_A t$) e uma viatura $B$ parte do repouso em MUV no mesmo instante ($s_B = \\frac{1}{2}at^2$), igualar $s_A = s_B$ dá $\\frac{1}{2}at^2 = v_A t \\implies t = \\frac{2v_A}{a}$ (note que no encontro a velocidade da viatura é exatamente o **dobro** da velocidade de $A$: $v_B = 2v_A$!)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O problema dá v₀, v e t (sem dar a aceleração a) e pede Δs — ou dá a função s(t) = c₀ + c₁t + c₂t² e pede a aceleração.",
+        "rule": "1) Se tiver $v_0, v$ e $t$ no MUV, use direto **$\\Delta s = \\frac{v_0 + v}{2}\\cdot t$**! 2) Se ler $s(t) = c_0 + c_1 t + c_2 t^2$, **dobre o coeficiente de $t^2$**: **$a = 2 c_2$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t03-l02-ex01",
+      "title": "Distância de decolagem de um avião pelo atalho da velocidade média no MUV",
+      "statement": "Um jato comercial parte do repouso na cabeceira da pista e, sob aceleração constante, atinge a velocidade de decolagem de 288 km/h após 25 segundos. Qual é a distância mínima percorrida pelo jato na pista até decolar?",
+      "extractedData": [
+        "$v_0 = 0\\text{ m/s}$",
+        "$v = 288\\text{ km/h} \\div 3{,}6 = 80\\text{ m/s}$",
+        "$\\Delta t = 25\\text{ s}$"
+      ],
+      "strategy": "Aplicar diretamente o atalho do MUV $\\Delta s = \\frac{v_0 + v}{2}\\cdot t$ sem precisar calcular a aceleração $a$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a velocidade média durante a corrida de decolagem em MUV:",
+          "expression": "$v_m = \\frac{0 + 80}{2} = 40\\text{ m/s}$"
+        },
+        {
+          "reasoning": "Multiplicamos a velocidade média pelo tempo de $25\\text{ s}$:",
+          "expression": "$\\Delta s = v_m \\cdot t = 40 \\cdot 25 = 1\\,000\\text{ m} = 1{,}0\\text{ km}$"
+        }
+      ],
+      "sanityCheck": "Conferindo pela fórmula longa: $a = 80 / 25 = 3{,}2\\text{ m/s}^2 \\implies \\Delta s = \\frac{1}{2}(3{,}2)(25^2) = 1{,}6 \\cdot 625 = 1\\,000\\text{ m}$ ✓!",
+      "conclusion": "O jato percorre exatamente 1 000 m (1,0 km) na pista até decolar."
+    },
+    {
+      "id": "fis-n1-t03-l02-ex02",
+      "title": "Extraindo aceleração e posição de inversão de s(t) = 20 − 12t + 3t²",
+      "statement": "Um carrinho em trilho reto obedece à equação horária s(t) = 20 − 12t + 3t² (no SI). Determine sua aceleração escalar, o instante em que ele inverte o sentido do movimento e sua posição nesse instante.",
+      "extractedData": [
+        "$s_0 = 20\\text{ m}$, $v_0 = -12\\text{ m/s}$, $\\frac{a}{2} = +3 \\implies a = +6\\text{ m/s}^2$"
+      ],
+      "strategy": "Dobrar o coeficiente de $t^2$ para achar $a$, montar $v(t) = v_0 + at = 0$ para achar $t_{\\text{inv}}$ e substituir em $s(t)$.",
+      "steps": [
+        {
+          "reasoning": "Obtemos $a = 2(3) = 6\\text{ m/s}^2$, montamos $v(t)$ e zeramos para achar o instante de inversão:",
+          "expression": "$v(t) = -12 + 6t = 0 \\implies t_{\\text{inv}} = 2\\text{ s}$"
+        },
+        {
+          "reasoning": "Substituímos $t = 2\\text{ s}$ na função horária da posição $s(t)$:",
+          "expression": "$s(2) = 20 - 12(2) + 3(2)^2 = 20 - 24 + 12 = 8\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Pelo atalho da velocidade média de $t=0$ a $t=2\\text{ s}$: $\\Delta s = \\frac{-12 + 0}{2}\\cdot 2 = -12\\text{ m} \\implies s(2) = 20 - 12 = 8\\text{ m}$ ✓!",
+      "conclusion": "A aceleração é +6 m/s², o carrinho inverte o sentido em t = 2 s na posição s = 8 m."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t03-l02-tr01",
+      "title": "Ler o coeficiente de t² em s(t) como sendo a aceleração a (esquecendo o fator 1/2)",
+      "mistake": "Em $s(t) = 5 + 4t + 3t^2$, afirmar que $a = 3\\text{ m/s}^2$ em vez de $a = 2 \\cdot 3 = 6\\text{ m/s}^2$.",
+      "fix": "A equação tem **$\\frac{a}{2}t^2$**! Para sair de $s(t)$ para $a$, **SEMPRE MULTIPLIQUE o coeficiente de $t^2$ por $2$**!"
+    },
+    {
+      "id": "fis-n1-t03-l02-tr02",
+      "title": "Usar Δs = v·t (fórmula do MU) em um movimento acelerado",
+      "mistake": "Em um carro que parte do repouso e atinge $20\\text{ m/s}$ em $5\\text{ s}$, fazer $20 \\times 5 = 100\\text{ m}$ em vez de $\\frac{0 + 20}{2} \\times 5 = 50\\text{ m}$ (exatamente o dobro do valor real!).",
+      "fix": "Se a velocidade mudou uniformemente de $v_0$ até $v$, use a **velocidade média $\\frac{v_0 + v}{2}$**, nunca a velocidade final isolada!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t03-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um móvel descreve um MUV segundo a equação horária $s(t) = 8 + 5t - 4t^2$ (no SI). Sua posição inicial $s_0$, velocidade inicial $v_0$ e aceleração escalar $a$ são, respectivamente:",
+      "options": {
+        "A": "$8\\text{ m}$, $5\\text{ m/s}$ e $-4\\text{ m/s}^2$.",
+        "B": "$8\\text{ m}$, $5\\text{ m/s}$ e $-8\\text{ m/s}^2$.",
+        "C": "$8\\text{ m}$, $5\\text{ m/s}$ e $-2\\text{ m/s}^2$.",
+        "D": "$5\\text{ m}$, $8\\text{ m/s}$ e $-8\\text{ m/s}^2$.",
+        "E": "$8\\text{ m}$, $-4\\text{ m/s}$ e $+10\\text{ m/s}^2$."
+      },
+      "answer": "B",
+      "resolution": "Comparando com $s(t) = s_0 + v_0 t + \\frac{a}{2}t^2$: $s_0 = 8\\text{ m}$, $v_0 = 5\\text{ m/s}$ e $\\frac{a}{2} = -4 \\implies a = -8\\text{ m/s}^2$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um ciclista parte do repouso e acelera uniformemente a $2{,}0\\text{ m/s}^2$ durante $6{,}0\\text{ s}$. Qual distância ele percorre nesse intervalo?",
+      "options": {
+        "A": "$12\\text{ m}$.",
+        "B": "$72\\text{ m}$.",
+        "C": "$24\\text{ m}$.",
+        "D": "$36\\text{ m}$.",
+        "E": "$18\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "Partindo do repouso ($v_0 = 0$): $\\Delta s = \\frac{1}{2}at^2 = \\frac{1}{2}(2{,}0)(6{,}0)^2 = 1 \\cdot 36 = 36\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t03-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um carro freia com aceleração constante passando de $24\\text{ m/s}$ para $8\\text{ m/s}$ em exatamente $4{,}0\\text{ s}$. A distância percorrida durante esses $4{,}0\\text{ s}$ é:",
+      "options": {
+        "A": "$32\\text{ m}$.",
+        "B": "$96\\text{ m}$.",
+        "C": "$48\\text{ m}$.",
+        "D": "$80\\text{ m}$.",
+        "E": "$64\\text{ m}$."
+      },
+      "answer": "E",
+      "resolution": "Pelo atalho da velocidade média no MUV: $v_m = \\frac{24 + 8}{2} = 16\\text{ m/s} \\implies \\Delta s = 16 \\cdot 4{,}0 = 64\\text{ m}$ (alternativa E)."
+    },
+    {
+      "id": "fis-n1-t03-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um veículo parte do repouso em MUV e percorre $15\\text{ m}$ nos primeiros $2\\text{ s}$. Mantendo exatamente a mesma aceleração constante, qual será a distância total percorrida desde o início após **$6\\text{ s}$**?",
+      "options": {
+        "A": "$135\\text{ m}$.",
+        "B": "$45\\text{ m}$.",
+        "C": "$90\\text{ m}$.",
+        "D": "$60\\text{ m}$.",
+        "E": "$180\\text{ m}$."
+      },
+      "answer": "A",
+      "resolution": "Partindo do repouso, $\\Delta s = \\frac{1}{2}at^2$ é diretamente proporcional a $t^2$! Como o tempo triplicou ($2\\text{ s} \\to 6\\text{ s}$, fator $3$), a distância multiplica por $3^2 = 9$: $15 \\times 9 = 135\\text{ m}$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t03-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um trem de carga trafega a $72\\text{ km/h}$ ($20\\text{ m/s}$) quando o maquinista aciona os freios, reduzindo a velocidade uniformemente até parar completamente após $16\\text{ s}$.",
+      "command": "Quantos metros o trem percorre desde o acionamento dos freios até parar?",
+      "options": {
+        "A": "$320\\text{ m}$.",
+        "B": "$160\\text{ m}$.",
+        "C": "$80\\text{ m}$.",
+        "D": "$240\\text{ m}$.",
+        "E": "$576\\text{ m}$."
+      },
+      "answer": "B",
+      "resolution": "Pelo atalho da velocidade média no MUV: $v_m = \\frac{20 + 0}{2} = 10\\text{ m/s}$. Multiplicando pelo tempo de frenagem ($16\\text{ s}$): $\\Delta s = 10 \\times 16 = 160\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t03-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Em um teste de segurança de uma pista de aeroporto, um avião pousa tocando o solo a $216\\text{ km/h}$ ($60\\text{ m/s}$) e desacelera uniformemente a $3{,}0\\text{ m/s}^2$ até parar completamente.",
+      "command": "Qual é o comprimento mínimo de pista percorrido pelo avião durante essa frenagem?",
+      "options": {
+        "A": "$1\\,200\\text{ m}$.",
+        "B": "$300\\text{ m}$.",
+        "C": "$600\\text{ m}$.",
+        "D": "$900\\text{ m}$.",
+        "E": "$450\\text{ m}$."
+      },
+      "answer": "C",
+      "resolution": "Tempo até parar: $t = \\frac{60}{3{,}0} = 20\\text{ s}$. Velocidade média no MUV: $v_m = \\frac{60 + 0}{2} = 30\\text{ m/s}$. Logo $\\Delta s = 30 \\times 20 = 600\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "fis-n1-t03-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um ônibus municipal parte do repouso em um ponto com aceleração constante de $1{,}0\\text{ m/s}^2$ durante $10\\text{ s}$ e, em seguida, percorre mais $20\\text{ s}$ em Movimento Uniforme com a velocidade atingida.",
+      "command": "Qual foi a distância total percorrida pelo ônibus nesses $30\\text{ s}$?",
+      "options": {
+        "A": "$300\\text{ m}$.",
+        "B": "$200\\text{ m}$.",
+        "C": "$150\\text{ m}$.",
+        "D": "$250\\text{ m}$.",
+        "E": "$350\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "Etapa 1 (MUV, $10\\text{ s}$): $v = 0 + 1(10) = 10\\text{ m/s}$ e $d_1 = \\frac{1}{2}(1)(10^2) = 50\\text{ m}$. Etapa 2 (MU, $20\\text{ s}$ a $10\\text{ m/s}$): $d_2 = 10 \\times 20 = 200\\text{ m}$. Total: $50 + 200 = 250\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t03-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um carro em excesso de velocidade passa por um radar a $90\\text{ km/h}$ ($25\\text{ m/s}$) em Movimento Uniforme. No exato instante em que o carro cruza o radar, uma viatura policial parada ao lado do radar parte do repouso em perseguição com aceleração constante de $2{,}5\\text{ m/s}^2$.",
+      "command": "Após quantos segundos da largada a viatura alcança o carro, e qual a velocidade da viatura nesse instante?",
+      "options": {
+        "A": "$10\\text{ s}$ e $25\\text{ m/s}$.",
+        "B": "$15\\text{ s}$ e $37{,}5\\text{ m/s}$.",
+        "C": "$20\\text{ s}$ e $25\\text{ m/s}$.",
+        "D": "$25\\text{ s}$ e $50\\text{ m/s}$.",
+        "E": "$20\\text{ s}$ e $50\\text{ m/s}$."
+      },
+      "answer": "E",
+      "resolution": "Igualamos as posições: $s_{\\text{carro}} = 25t$ e $s_{\\text{viat}} = \\frac{1}{2}(2{,}5)t^2 = 1{,}25t^2 \\implies 1{,}25t^2 = 25t \\implies t = \\frac{25}{1{,}25} = 20\\text{ s}$. Nesse instante, a velocidade da viatura é $v = 2{,}5 \\cdot 20 = 50\\text{ m/s}$ (exatamente o dobro de $25\\text{ m/s}$, alternativa E)."
+    },
+    {
+      "id": "fis-n1-t03-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um motorista dirige a $72\\text{ km/h}$ ($20\\text{ m/s}$) em uma avenida reta quando avista um obstáculo $55\\text{ m}$ à sua frente. Seu tempo de reação até pisar no freio é $0{,}5\\text{ s}$ (em MU) e, a partir daí, os freios impõem desaceleração constante de módulo $5{,}0\\text{ m/s}^2$ até o repouso.",
+      "command": "Ao parar completamente, a que distância do obstáculo o carro estaciona?",
+      "options": {
+        "A": "$5\\text{ m}$ antes do obstáculo.",
+        "B": "$15\\text{ m}$ antes do obstáculo.",
+        "C": "Exatamente sobre o obstáculo ($0\\text{ m}$).",
+        "D": "$10\\text{ m}$ antes do obstáculo.",
+        "E": "O carro colide porque precisaria de $60\\text{ m}$ para parar."
+      },
+      "answer": "A",
+      "resolution": "Etapa 1 (reação em MU): $d_r = 20 \\cdot 0{,}5 = 10\\text{ m}$. Etapa 2 (frenagem em MUV): $t_f = 20 / 5 = 4\\text{ s}$ e $d_f = \\frac{20 + 0}{2} \\cdot 4 = 40\\text{ m}$. Distância total de parada $= 10 + 40 = 50\\text{ m}$, parando $55 - 50 = 5\\text{ m}$ antes do obstáculo (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t03-l02-ak01",
+      "kind": "formula",
+      "front": "Qual é a função horária da posição no Movimento Uniformemente Variado (MUV)?",
+      "back": "$s(t) = s_0 + v_0 t + \\frac{1}{2}at^2$ (no SI: $s$ em $\\text{m}$, $v_0$ em $\\text{m/s}$, $a$ em $\\text{m/s}^2$, $t$ em $\\text{s}$)."
+    },
+    {
+      "id": "fis-n1-t03-l02-ak02",
+      "kind": "pegadinha",
+      "front": "Dada a função horária $s(t) = 12 - 4t + 3t^2$ (SI), qual é o valor da aceleração escalar $a$?",
+      "back": "$a = +6\\text{ m/s}^2$! O coeficiente de $t^2$ vale $\\frac{a}{2}$ (nunca $a$), logo multiplique sempre por **$2$**."
+    },
+    {
+      "id": "fis-n1-t03-l02-ak03",
+      "kind": "formula",
+      "front": "Qual é o atalho de ouro da **velocidade média no MUV** para achar $\\Delta s$ sem precisar da aceleração $a$?",
+      "back": "$v_m = \\frac{v_0 + v}{2} \\implies \\Delta s = \\left(\\frac{v_0 + v}{2}\\right)\\cdot t$ (válido exclusivamente quando $a$ é constante!)."
+    },
+    {
+      "id": "fis-n1-t03-l02-ak04",
+      "kind": "relacao",
+      "front": "Partindo do repouso em MUV ($\\Delta s = \\frac{1}{2}at^2$), o que acontece com a distância percorrida se o tempo dobra ou triplica?",
+      "back": "Como $\\Delta s \\propto t^2$: dobrar o tempo **quadruplica ($4\\times$)** a distância; triplicar o tempo multiplica a distância por **$9\\times$**."
+    },
+    {
+      "id": "fis-n1-t03-l02-ak05",
+      "kind": "relacao",
+      "front": "Uma viatura parte do repouso em MUV para alcançar um carro em MU de velocidade $v_A$. Qual é a velocidade da viatura no instante do alcance?",
+      "back": "Exatamente o **dobro** da velocidade do carro ($v_{\\text{viat}} = 2v_A$), para que sua velocidade média no trecho iguale $v_A$!"
+    },
+    {
+      "id": "fis-n1-t03-l02-ak06",
+      "kind": "relacao",
+      "front": "Como calcular a distância total de parada de um carro que possui tempo de reação $t_r$ antes de frear?",
+      "back": "Some dois trechos: **$d_{\\text{total}} = d_{\\text{reação}} + d_{\\text{frenagem}}$** $= (v_0 \\cdot t_r) + \\left(\\frac{v_0}{2}\\cdot t_f\\right)$."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t08-l02",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Momento de uma força (Torque: M = ±F·d_⊥) e equilíbrio rotacional",
+  "subtitle": "Torque M = ±F·d·senθ (N·m), braço de alavanca perpendicular, Teorema de Varignon, escolha esperta do pivô e vigas biapoiadas",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular o **Momento (Torque) de uma força** em relação a um polo/pivô $O$ (**$M_O = \\pm F \\cdot d_\\perp = \\pm F \\cdot d \\cdot \\operatorname{sen}\\theta$**, em $\\text{N}\\cdot\\text{m}$), identificando quando o torque é nulo (linha de ação passa pelo pivô!).",
+    "Aplicar as **duas condições completas de equilíbrio de corpo extenso**: equilíbrio translacional (**$\\sum \\vec{F} = \\vec{0}$**) + equilíbrio rotacional / Teorema de Varignon (**$\\sum M_O = 0$** em torno de qualquer polo $O$).",
+    "Usar o **truque de ouro do ENEM**: escolher o **pivô $O$ exatamente sobre uma força desconhecida** (como uma reação de apoio ou dobradiça) para zerar o torque dela e descobrir a outra incógnita em uma única linha!"
+  ],
+  "prerequisites": ["fis-n1-t08-l01"],
+  "theory": {
+    "hook": "Por que toda maçaneta de porta é instalada **o mais longe possível das dobradiças**, e por que mecânicos encaixam um cano longo na chave de roda para soltar um parafuso emperrado? Porque para girar um corpo extenso não basta força — o que produz rotação é o **TORQUE ($M = F \\cdot d_\\perp$)**: triplicar o braço de alavanca $d_\\perp$ **triplica o efeito de giro** com a mesma força!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Torque (Momento de uma Força) e Equilíbrio de Corpo Extenso",
+        "latex": "M_O = \\pm F \\cdot d_\\perp = \\pm F \\cdot d \\cdot \\operatorname{sen}\\theta, \\qquad \\text{Equilíbrio: } \\begin{cases} \\sum \\vec{F} = \\vec{0} \\\\ \\sum M_O = 0 \\end{cases}",
+        "variables": [
+          { "symbol": "M_O", "meaning": "Momento (torque) da força F em relação ao polo O (N·m; atenção: NÃO se escreve Joule para torque!)", "unitSI": "N·m" },
+          { "symbol": "d_\\perp", "meaning": "Braço de alavanca: distância PERPENDICULAR do polo O até a linha de ação da força (d·senθ)", "unitSI": "m" },
+          { "symbol": "\\theta", "meaning": "Ângulo entre a barra/vetor posição d e a força F (se F passa por O ou θ = 0°/180°, M_O = 0!)", "unitSI": "° ou rad" }
+        ],
+        "proportionality": "Para produzir o mesmo torque necessário para soltar uma porca ($M$ fixo), a força exigida é **inversamente proporcional ao braço ($F \\propto 1/d_\\perp$)**.",
+        "conditions": "**Teorema de Varignon:** o momento da resultante de várias forças em relação a um polo $O$ é igual à soma algébrica dos momentos de cada força ($\\sum M_{\\text{anti-horário}} = \\sum M_{\\text{horário}}$ no equilíbrio)."
+      },
+      {
+        "type": "concept",
+        "title": "Peso no Centro de Gravidade e Escolha Estratégica do Pivô",
+        "intuition": "Em qualquer barra, prancha ou ponte **homogênea** de comprimento $L$, o seu próprio peso $P_{\\text{barra}}$ atua concentrado exatamente no **ponto médio ($L/2$)**! E como uma barra em repouso não gira em torno de **nenhum** ponto, você tem liberdade total para **escolher onde colocar o pivô $O$** na conta!",
+        "formalDefinition": "**Estratégia matadora em vigas com dois apoios ($A$ e $B$):** coloque o pivô sobre o **apoio $A$**! Como $d_A = 0$, a reação desconhecida $N_A$ tem **torque ZERO** e some da equação $\\sum M_A = 0$, entregando $N_B$ imediatamente; depois basta usar $N_A + N_B = P_{\\text{total}}$!",
+        "figure": {
+          "src": "figures/n1-t08-torque-alavanca.svg",
+          "alt": "Dois painéis de Estática: à esquerda, barra horizontal em equilíbrio sobre o pivô O com F₁·d₁ (anti-horário) equilibrando F₂·d₂ (horário); à direita, esquema comparativo das três classes de alavancas identificadas pelo elemento central (Interfixa com apoio no meio, Inter-resistente com resistência no meio e Interpotente com potência no meio)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão traz uma barra, ponte, prancha de pintor ou guindaste com pesos e apoios/cabos e pede uma força de apoio ou tração.",
+        "rule": "**Checklist infalível:** (1) desenhe todas as forças, **incluindo o peso da própria barra no seu centro ($L/2$)** se ela não tiver massa desprezível! (2) escolha o **pivô $O$ em cima da força que você NÃO quer calcular** (dobradiça ou outro apoio); (3) iguale **$\\sum(F \\cdot d_\\perp)_{\\text{horário}} = \\sum(F \\cdot d_\\perp)_{\\text{anti-horário}}$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t08-l02-ex01",
+      "title": "Reações nos pilares de uma ponte biapoiada com caminhão fora do centro",
+      "statement": "Uma ponte homogênea de comprimento L = 20 m e peso P_ponte = 100 kN apoia-se em dois pilares A (extremidade esquerda, x = 0) e B (extremidade direita, x = 20 m). Um caminhão de peso P_c = 60 kN está parado a 5 m do pilar A. Calcule as forças normais N_A e N_B nos dois pilares.",
+      "extractedData": [
+        "$P_{\\text{ponte}} = 100\\text{ kN}$ aplicado no centro $x = 10\\text{ m}$",
+        "$P_c = 60\\text{ kN}$ aplicado em $x = 5\\text{ m}$; pilares em $x_A = 0$ e $x_B = 20\\text{ m}$"
+      ],
+      "strategy": "Colocar o pivô em A (x = 0) para eliminar N_A, igualar torques horários e anti-horários para achar N_B, e usar N_A + N_B = 160 kN.",
+      "steps": [
+        {
+          "reasoning": "Tomando o pivô no pilar $A$ ($N_A$ tem braço $0$), $N_B$ gira no sentido anti-horário (braço $20\\text{ m}$) e os pesos giram no horário:",
+          "expression": "$N_B \\cdot 20 = 60 \\cdot 5 + 100 \\cdot 10 = 300 + 1\\,000 = 1\\,300 \\implies N_B = 65\\text{ kN}$"
+        },
+        {
+          "reasoning": "Aplique o equilíbrio vertical ($N_A + N_B = 100 + 60 = 160\\text{ kN}$):",
+          "expression": "$N_A = 160 - 65 = 95\\text{ kN}$"
+        }
+      ],
+      "sanityCheck": "Como o caminhão está mais perto do pilar $A$ ($5\\text{ m}$ vs. $15\\text{ m}$), faz total sentido que $N_A = 95\\text{ kN}$ seja maior que $N_B = 65\\text{ kN}$ ✓!",
+      "conclusion": "O pilar A suporta 95 kN e o pilar B suporta 65 kN."
+    },
+    {
+      "id": "fis-n1-t08-l02-ex02",
+      "title": "Torque de força inclinada em barra articulada na parede",
+      "statement": "Uma barra homogênea horizontal de comprimento L = 2,0 m e peso P = 120 N é articulada na parede em sua extremidade esquerda O e sustentada na extremidade direita por um cabo que faz ângulo θ = 30° com a barra (sen30° = 0,50). Determine a tração T no cabo.",
+      "extractedData": [
+        "$P = 120\\text{ N}$ no centro da barra ($d_P = 1{,}0\\text{ m}$ de $O$)",
+        "Cabo na ponta direita ($d_T = 2{,}0\\text{ m}$ de $O$) com $\\theta = 30^\\circ$"
+      ],
+      "strategy": "Colocar o pivô na articulação O (eliminando a força da dobradiça!) e igualar o torque da componente perpendicular do cabo (T·sen30°·L) ao torque do peso (P·L/2).",
+      "steps": [
+        {
+          "reasoning": "Apenas a componente perpendicular à barra ($T\\operatorname{sen} 30^\\circ$) gera torque em torno de $O$:",
+          "expression": "$(T \\cdot \\operatorname{sen} 30^\\circ) \\cdot 2{,}0 = 120 \\cdot 1{,}0$"
+        },
+        {
+          "reasoning": "Substitua $\\operatorname{sen} 30^\\circ = 0{,}50$ e resolva para $T$:",
+          "expression": "$T \\cdot 0{,}50 \\cdot 2{,}0 = 120 \\implies 1{,}0 \\cdot T = 120\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "A componente vertical do cabo na ponta vale $120 \\cdot 0{,}5 = 60\\text{ N}$ (metade do peso), e a articulação $O$ sustenta os outros $60\\text{ N}$ verticais ✓!",
+      "conclusion": "A tração no cabo inclinado vale 120 N."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t08-l02-tr01",
+      "title": "Esquecer de incluir o peso da própria barra homogênea no centro L/2",
+      "mistake": "Calcular os torques apenas das cargas penduradas na barra quando o enunciado informou a massa da barra.",
+      "fix": "Sempre que a barra/prancha tiver massa (não for 'ideal/de massa desprezível'), desenhe **obrigatoriamente** seu peso $P = mg$ exatamente no **centro geométrico ($L/2$)**!"
+    },
+    {
+      "id": "fis-n1-t08-l02-tr02",
+      "title": "Multiplicar F·d sem projetar perpendicularmente quando a força é inclinada",
+      "mistake": "Empurrar uma porta de largura $d$ com força $F$ formando $30^\\circ$ com a folha da porta e calcular $M = F \\cdot d$ sem o $\\operatorname{sen} 30^\\circ$.",
+      "fix": "Braço de alavanca é distância **PERPENDICULAR**! Se a força faz ângulo $\\theta$ com a barra, apenas **$F_\\perp = F\\operatorname{sen}\\theta$** gira a barra (**$M = F \\cdot d \\cdot \\operatorname{sen}\\theta$**; se empurrar ao longo da barra, $\\theta = 0^\\circ \\implies M = 0$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t08-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um mecânico aplica uma força perpendicular de $150\\text{ N}$ na extremidade de uma chave de roda de comprimento $0{,}40\\text{ m}$ para desaperto de um parafuso. O módulo do torque produzido em relação ao eixo do parafuso vale:",
+      "options": {
+        "A": "$37{,}5\\text{ N}\\cdot\\text{m}$",
+        "B": "$60\\text{ N}\\cdot\\text{m}$",
+        "C": "$150\\text{ N}\\cdot\\text{m}$",
+        "D": "$375\\text{ N}\\cdot\\text{m}$",
+        "E": "$600\\text{ N}\\cdot\\text{m}$"
+      },
+      "answer": "B",
+      "resolution": "Sendo a força perpendicular ao braço ($\\theta = 90^\\circ$, $\\operatorname{sen} 90^\\circ = 1$), o módulo do torque é $M = F \\cdot d = 150 \\cdot 0{,}40 = 60\\text{ N}\\cdot\\text{m}$."
+    },
+    {
+      "id": "fis-n1-t08-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Para que um corpo extenso rígido esteja em **equilíbrio estático completo** (sem transladar e sem girar), devem ser satisfeitas simultaneamente as condições:",
+      "options": {
+        "A": "apenas força resultante nula ($\\sum \\vec{F} = \\vec{0}$).",
+        "B": "apenas momento resultante nulo ($\\sum M_O = 0$).",
+        "C": "velocidade angular constante diferente de zero.",
+        "D": "força resultante nula ($\\sum \\vec{F} = \\vec{0}$) e momento resultante nulo ($\\sum M_O = 0$).",
+        "E": "energia potencial gravitacional nula."
+      },
+      "answer": "D",
+      "resolution": "Um corpo extenso pode ter $\\sum \\vec{F} = \\vec{0}$ e ainda girar (binário de forças!). O equilíbrio completo exige simultaneamente $\\sum \\vec{F} = \\vec{0}$ (translação) e $\\sum M_O = 0$ (rotação)."
+    },
+    {
+      "id": "fis-n1-t08-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma pessoa tenta abrir uma porta pesada empurrando a maçaneta exatamente ao longo da linha que passa pelas dobradiças ($\\theta = 0^\\circ$ entre a força e o plano da porta). Nesse caso, a porta não gira porque:",
+      "options": {
+        "A": "a força peso da porta aumenta.",
+        "B": "o atrito estático no piso bloqueia o movimento.",
+        "C": "a massa da porta anula a força aplicada.",
+        "D": "o torque é máximo, travando os pinos.",
+        "E": "o braço de alavanca perpendicular é nulo, resultando em torque zero."
+      },
+      "answer": "E",
+      "resolution": "Quando a linha de ação da força passa pelo eixo das dobradiças ($\\theta = 0^\\circ$ ou $180^\\circ$), o braço perpendicular é $d_\\perp = d\\operatorname{sen} 0^\\circ = 0$, produzindo torque nulo ($M = 0$)."
+    },
+    {
+      "id": "fis-n1-t08-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma barra horizontal de massa desprezível está apoiada em um pivô $O$. À esquerda de $O$, a $0{,}60\\text{ m}$ de distância, pende um bloco de $80\\text{ N}$. Para equilibrar a barra na horizontal, qual peso deve ser pendurado à direita de $O$, a $1{,}20\\text{ m}$ do pivô?",
+      "options": {
+        "A": "$40\\text{ N}$",
+        "B": "$80\\text{ N}$",
+        "C": "$160\\text{ N}$",
+        "D": "$20\\text{ N}$",
+        "E": "$60\\text{ N}$"
+      },
+      "answer": "A",
+      "resolution": "Igualando os torques anti-horário e horário em relação ao pivô $O$: $80 \\cdot 0{,}60 = P_2 \\cdot 1{,}20 \\implies 48 = 1{,}20 P_2 \\implies P_2 = 40\\text{ N}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t08-l02-e01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H21",
+      "context": "Ao tentar trocar o pneu de um caminhão, o motorista não consegue girar a porca da roda pisando na ponta de uma chave original de $30\\text{ cm}$ de comprimento. Ele então acopla um tubo metálico rígido à chave, aumentando a distância do seu pé até o centro da porca para $90\\text{ cm}$.",
+      "command": "Ao aplicar o mesmo peso sobre a extremidade do tubo alongado, o motorista consegue soltar a porca porque o tubo:",
+      "options": {
+        "A": "triplica a força peso exercida pelo motorista sobre o sistema.",
+        "B": "triplica o braço de alavanca e, consequentemente, triplica o torque aplicado à porca.",
+        "C": "reduz por três o coeficiente de atrito estático na rosca do parafuso.",
+        "D": "multiplica por nove o trabalho mecânico realizado para o mesmo ângulo de giro.",
+        "E": "desloca o eixo de rotação do parafuso para o meio do tubo."
+      },
+      "answer": "B",
+      "resolution": "O torque vale $M = F \\cdot d_\\perp$. Passando o braço perpendicular de $30\\text{ cm}$ para $90\\text{ cm}$ ($3\\times$ maior) com a mesma força $F$, o torque aplicado à porca triplica."
+    },
+    {
+      "id": "fis-n1-t08-l02-e02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um pintor de massa $70\\text{ kg}$ ($700\\text{ N}$) caminha sobre um andaime constituído por uma prancha homogênea de comprimento $4{,}0\\text{ m}$ e massa $20\\text{ kg}$ ($200\\text{ N}$), suspensa horizontalmente por duas cordas verticais $A$ e $B$ presas às suas extremidades ($g = 10\\text{ m/s}^2$).",
+      "command": "No instante em que o pintor para a $1{,}0\\text{ m}$ da extremidade $A$, as trações nas cordas $A$ e $B$ valem, respectivamente:",
+      "options": {
+        "A": "$525\\text{ N}$ e $375\\text{ N}$.",
+        "B": "$450\\text{ N}$ e $450\\text{ N}$.",
+        "C": "$625\\text{ N}$ e $275\\text{ N}$.",
+        "D": "$700\\text{ N}$ e $200\\text{ N}$.",
+        "E": "$575\\text{ N}$ e $325\\text{ N}$."
+      },
+      "answer": "C",
+      "resolution": "Tomando o pivô na extremidade $A$ (peso da prancha de $200\\text{ N}$ no centro a $2{,}0\\text{ m}$ de $A$; pintor de $700\\text{ N}$ a $1{,}0\\text{ m}$ de $A$; corda $B$ a $4{,}0\\text{ m}$ de $A$): $T_B \\cdot 4{,}0 = 700 \\cdot 1{,}0 + 200 \\cdot 2{,}0 = 700 + 400 = 1\\,100 \\implies T_B = 275\\text{ N}$. Como $T_A + T_B = 900\\text{ N}$, temos $T_A = 900 - 275 = 625\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t08-l02-e03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma prancha homogênea de $6{,}0\\text{ m}$ de comprimento e peso $300\\text{ N}$ repousa horizontalmente sobre um suporte na beira de uma piscina de modo que $4{,}0\\text{ m}$ ficam sobre o piso (apoiados no solo) e $2{,}0\\text{ m}$ projetam-se em balanço para fora da borda (pivô $O$ na quina da borda).",
+      "command": "Qual é o peso máximo de um banhista que pode caminhar até a ponta externa do trampolim (a $2{,}0\\text{ m}$ da quina $O$) sem que a prancha tombe?",
+      "options": {
+        "A": "$100\\text{ N}$",
+        "B": "$200\\text{ N}$",
+        "C": "$300\\text{ N}$",
+        "D": "$150\\text{ N}$",
+        "E": "$600\\text{ N}$"
+      },
+      "answer": "D",
+      "resolution": "O centro de gravidade da prancha está a $3{,}0\\text{ m}$ da extremidade interna, ou seja, a $4{,}0 - 3{,}0 = 1{,}0\\text{ m}$ para dentro da quina $O$. Na iminência de tombar, a prancha perde contato com o piso interno e gira apenas sobre a quina $O$: $P_{\\text{prancha}} \\cdot 1{,}0 = P_{\\text{máx}} \\cdot 2{,}0 \\implies 300 \\cdot 1{,}0 = 2{,}0 P_{\\text{máx}} \\implies P_{\\text{máx}} = 150\\text{ N}$."
+    },
+    {
+      "id": "fis-n1-t08-l02-e04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um móbile decorativo tem uma haste horizontal de massa desprezível e comprimento $50\\text{ cm}$ suspensa por um fio amarrado a $10\\text{ cm}$ de sua extremidade esquerda. Na extremidade esquerda pende uma escultura de massa $200\\text{ g}$.",
+      "command": "Para que a haste permaneça perfeitamente horizontal em equilíbrio, a massa da escultura pendurada na extremidade direita deve ser de:",
+      "options": {
+        "A": "$20\\text{ g}$",
+        "B": "$40\\text{ g}$",
+        "C": "$80\\text{ g}$",
+        "D": "$100\\text{ g}$",
+        "E": "$50\\text{ g}$"
+      },
+      "answer": "E",
+      "resolution": "O fio de suspensão é o pivô: o braço esquerdo mede $10\\text{ cm}$ e o braço direito mede $50 - 10 = 40\\text{ cm}$. Igualando os torques ($m_1 g d_1 = m_2 g d_2$): $200 \\cdot 10 = m_2 \\cdot 40 \\implies m_2 = 2\\,000 / 40 = 50\\text{ g}$."
+    },
+    {
+      "id": "fis-n1-t08-l02-e05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Uma haste horizontal rígida de massa desprezível e comprimento $L = 1{,}5\\text{ m}$ é articulada na parede em $O$ e sustenta na outra extremidade uma placa de peso $P = 180\\text{ N}$. Um cabo de aço prende o ponto da haste situado a $1{,}0\\text{ m}$ de $O$ até a parede acima, formando ângulo de $37^\\circ$ com a haste ($\\operatorname{sen} 37^\\circ = 0{,}60$).",
+      "command": "Qual é a intensidade da força de tração $T$ no cabo de aço para manter a haste em equilíbrio horizontal?",
+      "options": {
+        "A": "$450\\text{ N}$",
+        "B": "$180\\text{ N}$",
+        "C": "$270\\text{ N}$",
+        "D": "$300\\text{ N}$",
+        "E": "$360\\text{ N}$"
+      },
+      "answer": "A",
+      "resolution": "Tomando o pivô na articulação $O$, o torque anti-horário do cabo (aplicado a $1{,}0\\text{ m}$ de $O$) equilibra o torque horário da placa (a $1{,}5\\text{ m}$ de $O$): $(T \\operatorname{sen} 37^\\circ) \\cdot 1{,}0 = 180 \\cdot 1{,}5 \\implies 0{,}60 T = 270 \\implies T = 270 / 0{,}60 = 450\\text{ N}$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t08-l02-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula geral do Momento de uma força (Torque $M_O$) e sua unidade no SI?",
+      "back": "$M_O = \\pm F \\cdot d_\\perp = \\pm F \\cdot d \\cdot \\operatorname{sen}\\theta$.\nUnidade SI: **$\\text{N}\\cdot\\text{m}$** (nunca escrever Joule para torque!)."
+    },
+    {
+      "id": "fis-n1-t08-l02-ak02",
+      "kind": "definicao",
+      "front": "Quais são as duas condições simultâneas para o equilíbrio estático de um corpo extenso?",
+      "back": "1) Equilíbrio de translação: $\\sum \\vec{F} = \\vec{0}$.\n2) Equilíbrio de rotação (Varignon): $\\sum M_O = 0$ em relação a qualquer polo $O$."
+    },
+    {
+      "id": "fis-n1-t08-l02-ak03",
+      "kind": "definicao",
+      "front": "Em questões de vigas/pontes com dois apoios ($A$ e $B$), onde devemos escolher o pivô $O$ para calcular rápido?",
+      "back": "Exatamente **em cima de um dos apoios** (ex.: $A$): assim $d_A = 0$, o torque de $N_A$ zera e descobrimos $N_B$ em uma só equação!"
+    },
+    {
+      "id": "fis-n1-t08-l02-ak04",
+      "kind": "pegadinha",
+      "front": "Pegadinha ENEM em equilíbrio de barras: onde atua o peso próprio de uma barra homogênea de comprimento $L$?",
+      "back": "Concentrado exatamente no **centro geométrico ($L/2$)**! Nunca esqueça de incluí-lo quando a barra tiver massa."
+    },
+    {
+      "id": "fis-n1-t08-l02-ak05",
+      "kind": "pegadinha",
+      "front": "Quando uma força aplicada a um corpo extenso produz torque (momento) igual a ZERO em relação ao eixo $O$?",
+      "back": "Quando sua **linha de ação passa pelo próprio eixo $O$** ($d_\\perp = 0$, ou $\\theta = 0^\\circ / 180^\\circ$)."
+    },
+    {
+      "id": "fis-n1-t08-l02-ak06",
+      "kind": "relacao",
+      "front": "Por que maçanetas ficam longe das dobradiças e mecânicos alongam o cabo da chave de roda?",
+      "back": "Porque $M = F \\cdot d_\\perp$: **aumentar o braço perpendicular $d_\\perp$** multiplica o torque produzido pela mesma força $F$!"
+    }
+  ]
+}

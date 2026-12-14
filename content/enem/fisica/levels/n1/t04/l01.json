@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "fis-n1-t04-l01",
+  "subjectId": "fisica",
+  "levelId": "n1",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "1ª Lei de Newton (Inércia) e equilíbrio de ponto material",
+  "subtitle": "Princípio da Inércia, equilíbrio estático e dinâmico (F_R = 0), massa como medida de inércia e segurança veicular no ENEM",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Enunciar e aplicar a **1ª Lei de Newton (Princípio da Inércia)**: na ausência de força resultante ($\\vec{F}_R = \\vec{0}$), um corpo permanece em **repouso** ou em **Movimento Retilíneo Uniforme (MRU)**.",
+    "Superar o senso comum aristotélico (\"todo movimento precisa de força para continuar\"), compreendendo que força resultante é necessária apenas para **alterar** a velocidade (acelerar, frear ou fazer curva).",
+    "Explicar fenômenos cotidianos campeões no ENEM pela inércia: cinto de segurança, encosto de cabeça em colisões traseiras, curvas de ônibus e massa como medida quantitativa da inércia."
+  ],
+  "prerequisites": ["fis-n1-t03-l04"],
+  "theory": {
+    "hook": "Por que, quando um ônibus freia bruscamente, seu corpo parece ser \"jogado para frente\"? Na verdade, **nenhuma força empurrou você para frente**! O freio atuou apenas no ônibus; seu corpo simplesmente tentou **continuar no movimento retilíneo uniforme** em que já estava — exatamente o que afirma a **1ª Lei de Newton (Inércia)**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "1ª Lei de Newton (Condição de Equilíbrio de Ponto Material)",
+        "latex": "\\vec{F}_R = \\sum \\vec{F}_i = \\vec{0} \\iff \\vec{a} = \\vec{0} \\iff \\vec{v} = \\text{constante} \\quad (\\text{repouso ou MRU})",
+        "variables": [
+          { "symbol": "\\vec{F}_R", "meaning": "Força resultante (soma vetorial de todas as forças que atuam sobre o corpo)", "unitSI": "N" },
+          { "symbol": "\\text{Equilíbrio estático}", "meaning": "Corpo em repouso (v = 0 constante) com força resultante nula", "unitSI": "estado" },
+          { "symbol": "\\text{Equilíbrio dinâmico}", "meaning": "Corpo em MRU (v constante ≠ 0, em linha reta!) com força resultante nula", "unitSI": "estado" }
+        ],
+        "proportionality": "A **massa ($m$)** é a medida quantitativa da inércia: quanto maior a massa de um corpo (ex.: caminhão carregado vs. bicicleta), **maior é sua resistência** a mudar de velocidade (mais difícil de acelerar, frear ou fazer curva)!",
+        "conditions": "**Atenção ao movimento circular!** Um carro fazendo uma curva com velocidade de módulo constante ($60\\text{ km/h}$) **NÃO está em equilíbrio** ($\\vec{F}_R \\neq \\vec{0}$), pois a *direção* do vetor velocidade está mudando!"
+      },
+      {
+        "type": "concept",
+        "title": "Inércia na Segurança Veicular (Cinto, Encosto de Cabeça e Curvas)",
+        "intuition": "Em uma **freada ou batida frontal**, o carro para subitamente e seu tronco tende a seguir em linha reta para frente por inércia — o **cinto de segurança** aplica a força necessária para desacelerar você junto com o veículo. Já em uma **colisão traseira** (alguém bate atrás do seu carro parado), o banco empurra seu tronco para frente, enquanto sua cabeça tende a ficar parada por inércia (efeito chicote) — é o **encosto de cabeça** que empurra a cabeça junto com o tronco!",
+        "formalDefinition": "A 1ª Lei de Newton define os chamados **referenciais inerciais** (referenciais sem aceleração, nos quais corpos livres de força resultante mantêm velocidade vetorial constante)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão afirma que um corpo se move em linha reta com velocidade constante (MRU) ou descreve um passageiro projetado durante freada, arrancada ou curva.",
+        "rule": "1) Viu **\"linha reta com velocidade constante\"**? Crave na hora **$\\vec{F}_R = \\vec{0}$** (as forças se equilibram, mesmo havendo movimento!). 2) Viu passageiro indo para frente na freada ou para trás na arrancada? A explicação correta é sempre **inércia** (tendência de manter o estado anterior), nunca uma \"força misteriosa\"!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "fis-n1-t04-l01-ex01",
+      "title": "Equilíbrio dinâmico de um avião em voo de cruzeiro retilíneo e uniforme",
+      "statement": "Um avião comercial de massa 80 toneladas voa em trajetória retilínea horizontal com velocidade constante de 900 km/h. Sabendo que a força de resistência do ar (arrasto) vale 120 kN e que g = 10 m/s², determine o módulo da força de empuxo das turbinas e o módulo da força de sustentação das asas.",
+      "extractedData": [
+        "Movimento retilíneo e uniforme (MRU) $\\implies \\vec{F}_R = \\vec{0}$",
+        "Massa: $m = 80\\text{ t} = 80\\,000\\text{ kg}$; arrasto $= 120\\text{ kN}$"
+      ],
+      "strategy": "Aplicar a 1ª Lei de Newton separadamente na horizontal ($F_{\\text{turbinas}} = F_{\\text{arrasto}}$) e na vertical ($F_{\\text{sustentação}} = P = mg$).",
+      "steps": [
+        {
+          "reasoning": "Como a velocidade horizontal é constante, o empuxo das turbinas equilibra exatamente o arrasto do ar:",
+          "expression": "$F_{\\text{turbinas}} = F_{\\text{arrasto}} = 120\\text{ kN}$"
+        },
+        {
+          "reasoning": "Como a altitude é constante, a sustentação vertical equilibra exatamente o peso do avião:",
+          "expression": "$F_{\\text{sust}} = P = m\\cdot g = 80\\,000 \\cdot 10 = 800\\,000\\text{ N} = 800\\text{ kN}$"
+        }
+      ],
+      "sanityCheck": "Se o empuxo fosse maior que $120\\text{ kN}$, o avião estaria acelerando; se fosse menor, estaria freando. Em MRU, a resultante é zero nos dois eixos ✓!",
+      "conclusion": "O empuxo das turbinas vale 120 kN e a força de sustentação das asas vale 800 kN."
+    },
+    {
+      "id": "fis-n1-t04-l01-ex02",
+      "title": "Interpretando a força de arrasto em uma caixa arrastada em MRU",
+      "statement": "Um operário arrasta um caixote sobre um piso horizontal plano aplicando uma força horizontal constante de 150 N, fazendo o caixote deslizar em linha reta com velocidade constante de 1,5 m/s. Qual é o módulo da força de atrito exercida pelo piso sobre o caixote e qual é a força resultante sobre ele?",
+      "extractedData": [
+        "Força aplicada: $F = 150\\text{ N}$ (horizontal)",
+        "Velocidade constante em linha reta (MRU) $\\implies F_R = 0$"
+      ],
+      "strategy": "Usar a 1ª Lei de Newton para igualar a força de atrito à força aplicada em módulo.",
+      "steps": [
+        {
+          "reasoning": "Pela 1ª Lei de Newton, velocidade vetorial constante implica força resultante nula:",
+          "expression": "$F_R = 0 \\implies F - f_{\\text{at}} = 0$"
+        },
+        {
+          "reasoning": "Isolamos o módulo da força de atrito:",
+          "expression": "$f_{\\text{at}} = F = 150\\text{ N}$"
+        }
+      ],
+      "sanityCheck": "A velocidade $1{,}5\\text{ m/s}$ é um dado extra para confirmar MRU — ela não muda o fato de que $F_R = 0$ ✓!",
+      "conclusion": "A força de atrito vale 150 N e a força resultante sobre o caixote é 0 N."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "fis-n1-t04-l01-tr01",
+      "title": "Achar que 'força resultante nula' significa obrigatoriamente 'corpo parado'",
+      "mistake": "Ler $\\vec{F}_R = \\vec{0}$ e descartar a possibilidade de o corpo estar em movimento retilíneo uniforme (MRU).",
+      "fix": "$\\vec{F}_R = \\vec{0}$ garante apenas **$\\vec{a} = \\vec{0}$** — o corpo pode estar em **repouso** ($v = 0$) OU em **MRU** ($v = \\text{constante} \\neq 0$)!"
+    },
+    {
+      "id": "fis-n1-t04-l01-tr02",
+      "title": "Dizer que na freada 'uma força de inércia empurra o passageiro para frente'",
+      "mistake": "Marcar alternativas que falam em \"força da inércia empurrando o corpo para frente\" durante uma freada.",
+      "fix": "**Inércia não é força!** É a propriedade da matéria de manter sua velocidade. Nenhuma força empurrou o passageiro para frente; faltou força para freá-lo!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "fis-n1-t04-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "De acordo com a 1ª Lei de Newton, quando a força resultante que atua sobre uma partícula é nula ($\\vec{F}_R = \\vec{0}$), a partícula encontra-se obrigatoriamente:",
+      "options": {
+        "A": "Em repouso absoluto.",
+        "B": "Em repouso ou em Movimento Retilíneo Uniforme (MRU).",
+        "C": "Em Movimento Uniformemente Variado.",
+        "D": "Em Movimento Circular Uniforme.",
+        "E": "Em queda livre."
+      },
+      "answer": "B",
+      "resolution": "A 1ª Lei de Newton estabelece que $\\vec{F}_R = \\vec{0}$ implica velocidade vetorial constante ($\\vec{a} = \\vec{0}$), o que corresponde a repouso ou Movimento Retilíneo Uniforme (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Um bloco de $10\\text{ kg}$ desliza sobre um piso horizontal plano em **Movimento Retilíneo Uniforme** a $4\\text{ m/s}$, puxado por uma força horizontal de $35\\text{ N}$. A força resultante sobre o bloco e a força de atrito valem, respectivamente:",
+      "options": {
+        "A": "$0\\text{ N}$ e $35\\text{ N}$.",
+        "B": "$35\\text{ N}$ e $0\\text{ N}$.",
+        "C": "$40\\text{ N}$ e $5\\text{ N}$.",
+        "D": "$100\\text{ N}$ e $35\\text{ N}$.",
+        "E": "$35\\text{ N}$ e $35\\text{ N}$."
+      },
+      "answer": "A",
+      "resolution": "Em MRU, a aceleração é nula, logo pela 1ª Lei de Newton a força resultante é $F_R = 0\\text{ N}$; consequentemente o atrito equilibra exatamente a força aplicada ($f_{\\text{at}} = 35\\text{ N}$, alternativa A)."
+    },
+    {
+      "id": "fis-n1-t04-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Entre uma bola de boliche de $7\\text{ kg}$ em repouso e uma bola de futebol de $0{,}45\\text{ kg}$ a $20\\text{ m/s}$, qual delas possui **maior inércia**?",
+      "options": {
+        "A": "A bola de futebol, porque está em movimento rápido.",
+        "B": "A bola de boliche, porque possui maior massa.",
+        "C": "Ambas possuem a mesma inércia, pois estão na superfície da Terra.",
+        "D": "A bola de boliche tem inércia nula por estar parada.",
+        "E": "Não é possível comparar sem conhecer o volume das bolas."
+      },
+      "answer": "B",
+      "resolution": "A inércia de um corpo depende exclusivamente de sua **massa** (não de sua velocidade!): como $7\\text{ kg} > 0{,}45\\text{ kg}$, a bola de boliche tem muito maior inércia (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "command": "Uma sonda espacial viaja no espaço profundo, longe de qualquer planeta ou estrela (força resultante nula), com seus motores desligados e velocidade de $15\\text{ km/s}$. Sem religar os motores, a sonda:",
+      "options": {
+        "A": "Perderá velocidade gradualmente até parar completamente.",
+        "B": "Descreverá uma trajetória circular por falta de gravidade.",
+        "C": "Manterá indefinidamente a velocidade constante de $15\\text{ km/s}$ em linha reta.",
+        "D": "Acelerará continuamente pela ausência de resistência do ar.",
+        "E": "Invertirá o sentido do movimento após esgotar o impulso inicial."
+      },
+      "answer": "C",
+      "resolution": "Sem força resultante (sem atrito nem gravidade apreciável), pela 1ª Lei de Newton a sonda mantém indefinidamente seu Movimento Retilíneo Uniforme a $15\\text{ km/s}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "fis-n1-t04-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "O encosto de cabeça nos bancos automotivos é um item obrigatório de segurança projetado especificamente para prevenir lesões cervicais (efeito chicote) quando um automóvel parado em um semáforo é atingido na traseira por outro veículo.",
+      "command": "Do ponto de vista da 1ª Lei de Newton, o encosto de cabeça protege o ocupante nessa colisão traseira porque:",
+      "options": {
+        "A": "Impede que uma força externa empurre a cabeça do motorista para trás.",
+        "B": "Aumenta a massa do motorista, reduzindo a aceleração do veículo.",
+        "C": "Anula a força de gravidade sobre a coluna cervical durante o impacto.",
+        "D": "Ao ser empurrado para frente pelo banco, o tronco acelera enquanto a cabeça tende a permanecer em repouso por inércia; o encosto aplica a força que a acelera junto com o tronco.",
+        "E": "Elimina a inércia da cabeça do motorista durante a arrancada brusca."
+      },
+      "answer": "D",
+      "resolution": "Na batida traseira, o encosto do banco acelera o tronco para frente, mas a cabeça tende a manter seu estado inicial de repouso (inércia); o encosto de cabeça fornece a força horizontal para frente que acelera a cabeça junto com o tronco (alternativa D)."
+    },
+    {
+      "id": "fis-n1-t04-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um ônibus urbano faz uma curva acentuada para a **esquerda** mantendo velocidade escalar constante. Um passageiro em pé, sem se segurar firmemente, sente seu corpo inclinar-se em direção à janela da **direita**.",
+      "command": "A explicação física correta para esse fenômeno é que:",
+      "options": {
+        "A": "O ar dentro do ônibus empurra o passageiro para o lado direito.",
+        "B": "A força de atrito do piso puxa o passageiro para a direita.",
+        "C": "O passageiro está em equilíbrio dinâmico porque a velocidade escalar é constante.",
+        "D": "A gravidade se inclina para o lado externo da curva.",
+        "E": "Por inércia, o corpo do passageiro tende a continuar em linha reta (pela tangente), enquanto o ônibus desvia para a esquerda."
+      },
+      "answer": "E",
+      "resolution": "Por inércia, o corpo tende a manter sua direção retilínea original (saindo pela tangente); como o piso do ônibus vira para a esquerda, em relação ao ônibus o passageiro desloca-se para o lado direito (externo da curva, alternativa E)."
+    },
+    {
+      "id": "fis-n1-t04-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Ao puxar rapidamente uma toalha lisa de baixo de um conjunto de pratos e copos pesados sobre uma mesa, um mágico consegue retirar a toalha deixando a louça praticamente no mesmo lugar.",
+      "command": "O sucesso desse truque depende diretamente do fato de que:",
+      "options": {
+        "A": "A inércia dos objetos pesados resiste à mudança de repouso durante o curtíssimo intervalo de tempo em que o pequeno atrito da toalha atua.",
+        "B": "A força peso dos pratos anula completamente qualquer força horizontal aplicada.",
+        "C": "Ao puxar rápido, a força de atrito aponta no sentido contrário ao do movimento da toalha, empurrando os pratos para trás.",
+        "D": "A massa dos pratos se torna nula quando a toalha se move em alta velocidade.",
+        "E": "Os pratos só se moveriam se a força vertical normal fosse maior que o peso."
+      },
+      "answer": "A",
+      "resolution": "Como o puxão é muito rápido ($\\Delta t$ minúsculo) e o tecido é liso (atrito pequeno), a variação de velocidade transmitida aos pratos pesados (alta inércia) é desprezível, mantendo-os praticamente em repouso (alternativa A)."
+    },
+    {
+      "id": "fis-n1-t04-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um paraquedista, alguns segundos após abrir o paraquedas, passa a descer em linha reta vertical com **velocidade constante** de $5{,}0\\text{ m/s}$ até tocar o solo (velocidade terminal). A massa total (paraquedista + equipamento) é $90\\text{ kg}$ e $g = 10\\text{ m/s}^2$.",
+      "command": "Durante essa descida em velocidade constante, o módulo da força de resistência do ar sobre o conjunto e a força resultante são, respectivamente:",
+      "options": {
+        "A": "$0\\text{ N}$ e $900\\text{ N}$.",
+        "B": "$900\\text{ N}$ e $0\\text{ N}$.",
+        "C": "$450\\text{ N}$ e $450\\text{ N}$.",
+        "D": "$90\\text{ N}$ e $0\\text{ N}$.",
+        "E": "$900\\text{ N}$ e $900\\text{ N}$."
+      },
+      "answer": "B",
+      "resolution": "Descida vertical com velocidade constante caracteriza equilíbrio dinâmico (MRU $\\implies F_R = 0\\text{ N}$)! Logo a força de resistência do ar para cima equilibra exatamente o peso para baixo: $F_{\\text{ar}} = P = mg = 90 \\cdot 10 = 900\\text{ N}$ (alternativa B)."
+    },
+    {
+      "id": "fis-n1-t04-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "CNT-C6-H20",
+      "context": "Um garoto gira uma pedra presa a um barbante em um círculo horizontal acima da cabeça com velocidade de módulo constante. Em um certo instante, o barbante se rompe subitamente (despreze a gravidade para a vista superior).",
+      "command": "Visto de cima, imediatamente após o rompimento do barbante, qual trajetória a pedra passa a seguir?",
+      "options": {
+        "A": "Continua girando em círculo por causa da inércia circular.",
+        "B": "Sai em linha reta radialmente, afastando-se diretamente do centro do círculo.",
+        "C": "Sai em linha reta pela **tangente** à circunferência no ponto exato do rompimento.",
+        "D": "Descreve uma espiral aberta cada vez mais larga.",
+        "E": "Para instantaneamente no ponto em que o barbante se partiu."
+      },
+      "answer": "C",
+      "resolution": "Sem a tração do barbante, a força resultante horizontal zera; pela 1ª Lei de Newton, a pedra conserva exatamente o vetor velocidade que possuía no instante do rompimento — que é sempre **tangente** à circunferência (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "fis-n1-t04-l01-ak01",
+      "kind": "definicao",
+      "front": "O que afirma a **1ª Lei de Newton (Princípio da Inércia)**?",
+      "back": "Se a força resultante sobre um corpo é nula ($\\vec{F}_R = \\vec{0}$), ele permanece em **repouso** ou em **Movimento Retilíneo Uniforme (MRU)**."
+    },
+    {
+      "id": "fis-n1-t04-l01-ak02",
+      "kind": "relacao",
+      "front": "Qual é a diferença entre **equilíbrio estático** e **equilíbrio dinâmico**?",
+      "back": "Ambos têm $\\vec{F}_R = \\vec{0}$ ($\\vec{a} = \\vec{0}$): no **estático** o corpo está parado ($v = 0$); no **dinâmico** está em **MRU** ($v$ constante em linha reta)."
+    },
+    {
+      "id": "fis-n1-t04-l01-ak03",
+      "kind": "definicao",
+      "front": "Qual grandeza física mede quantitativamente a **inércia** de um corpo?",
+      "back": "A **massa ($m$)**! Quanto maior a massa, maior a resistência do corpo a alterar sua velocidade vetorial (independe da velocidade atual)."
+    },
+    {
+      "id": "fis-n1-t04-l01-ak04",
+      "kind": "pegadinha",
+      "front": "Um carro fazendo uma curva com velocidade de módulo constante ($60\\text{ km/h}$) está em equilíbrio ($\\vec{F}_R = \\vec{0}$)?",
+      "back": "**Não!** Como a *direção* do vetor velocidade muda na curva, existe aceleração centrípeta e **$\\vec{F}_R \\neq \\vec{0}$**."
+    },
+    {
+      "id": "fis-n1-t04-l01-ak05",
+      "kind": "pegadinha",
+      "front": "Na colisão traseira de um carro parado, por que o **encosto de cabeça** evita o efeito chicote?",
+      "back": "O banco empurra o tronco para frente enquanto a cabeça tende a ficar parada por **inércia**; o encosto aplica a força para frente que a acelera junto."
+    },
+    {
+      "id": "fis-n1-t04-l01-ak06",
+      "kind": "relacao",
+      "front": "Ao romper o fio de uma pedra girando em círculo (vista superior), qual trajetória ela segue imediatamente após?",
+      "back": "Sai em **linha reta pela tangente** à circunferência no ponto do rompimento (nunca radialmente para fora!)."
+    }
+  ]
+}
