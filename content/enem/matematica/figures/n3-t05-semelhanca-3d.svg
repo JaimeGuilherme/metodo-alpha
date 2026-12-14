@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Cone reto seccionado na metade da altura H/2 mostrando a ponta superior semelhante com razao linear k = 1/2, razao de areas 1/4 e razao de volumes 1/8 deixando 7/8 no tronco">
+  <title>Semelhança 3D em secções transversais: k, k² e k³</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 12px; font-weight: 700; }
+    .sub { font-size: 10.5px; opacity: 0.84; }
+    .edge { fill: none; stroke: currentColor; stroke-width: 1.6; }
+    .dash { fill: none; stroke: currentColor; stroke-width: 1.1; stroke-dasharray: 4 3; opacity: 0.55; }
+    .top { fill: var(--fig-accent, currentColor); fill-opacity: 0.22; stroke: var(--fig-accent, currentColor); stroke-width: 1.7; }
+  </style>
+
+  <!-- Cone total: vertice (106, 26), base em y=178, rx=70, ry=16 -->
+  <path d="M 36,178 A 70,16 0 0,0 176,178" class="edge"/>
+  <path d="M 36,178 A 70,16 0 0,1 176,178" class="dash"/>
+  <line x1="106" y1="26" x2="36" y2="178" class="edge"/>
+  <line x1="106" y1="26" x2="176" y2="178" class="edge"/>
+
+  <!-- Cone superior (h = H/2 -> y=102, rx=35, ry=8) -->
+  <polygon points="106,26 71,102 141,102" class="top"/>
+  <ellipse cx="106" cy="102" rx="35" ry="8" fill="var(--fig-accent, currentColor)" fill-opacity="0.18" stroke="var(--fig-accent, currentColor)" stroke-width="1.6"/>
+
+  <!-- Cotas de altura -->
+  <line x1="194" y1="26" x2="194" y2="102" stroke="var(--fig-accent, currentColor)" stroke-width="1.5"/>
+  <line x1="194" y1="102" x2="194" y2="178" stroke="currentColor" stroke-width="1.3" opacity="0.7"/>
+  <text x="202" y="68" class="lbl" fill="var(--fig-accent, currentColor)">h = H/2</text>
+  <text x="202" y="144" class="sub">H/2</text>
+
+  <text x="106" y="84" text-anchor="middle" class="lbl" fill="var(--fig-accent, currentColor)">1/8 V</text>
+  <text x="106" y="148" text-anchor="middle" class="lbl">7/8 V (tronco)</text>
+
+  <!-- Painel direito -->
+  <text x="256" y="46" class="lbl" fill="var(--fig-accent, currentColor)">Escala 3D (k = h / H)</text>
+  <line x1="256" y1="56" x2="444" y2="56" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="256" y="82" class="sub">• Comprimentos / Raios:  r / R = k</text>
+  <text x="256" y="106" class="sub">• Áreas das secções:     A_p / A_G = k²</text>
+  <text x="256" y="132" class="lbl" fill="var(--fig-accent, currentColor)">• Volumes:               v / V = k³</text>
+  <rect x="256" y="150" width="188" height="48" rx="6" fill="none" stroke="var(--fig-accent, currentColor)" stroke-dasharray="4 3"/>
+  <text x="350" y="170" text-anchor="middle" class="sub">Exemplo campeão: h = H/2</text>
+  <text x="350" y="187" text-anchor="middle" class="lbl">v = (1/2)³V = V/8  (tronco = 7V/8)</text>
+</svg>

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t08-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Teorema de Bayes intuitivo (inversão de condicional)",
+  "subtitle": "Inversão de causa e efeito P(B_k | E), leitura direta na árvore e método da tabela de 1 000 casos em exames médicos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Reconhecer quando o enunciado pede uma **inversão de condicional** (conhecemos $P(\\text{efeito} \\mid \\text{causa})$ e a pergunta pede $P(\\text{causa} \\mid \\text{efeito})$).",
+    "Aplicar o **Teorema de Bayes** $P(B_k \\mid E) = \\frac{P(B_k)P(E \\mid B_k)}{\\sum P(B_i)P(E \\mid B_i)}$ diretamente a partir das folhas da árvore (\"ramo desejado dividido pela soma de todos os ramos que geram $E$\").",
+    "Resolver problemas de **falso positivo em exames médicos** (sensibilidade, especificidade e prevalência) usando o método intuitivo da **tabela de $1\\,000$ ou $10\\,000$ pessoas**."
+  ],
+  "prerequisites": ["mat-n3-t08-l01"],
+  "theory": {
+    "hook": "Uma doença rara afeta $1\\%$ da população e um exame rápido acerta $99\\%$ dos doentes e dá $5\\%$ de falso positivo em saudáveis. Se o exame de uma pessoa deu **positivo**, qual é a chance de ela realmente estar doente? Quase todo mundo chuta \"$95\\%$\" — mas a resposta real é apenas **$16{,}7\\%$**! Por quê? Porque em $10\\,000$ pessoas existem muitos mais saudáveis ($9\\,900$) gerando falsos positivos ($495$) do que doentes ($100$) gerando positivos verdadeiros ($99$). Esse choque de intuição é o **Teorema de Bayes**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Teorema de Bayes (Ramo Favorável ÷ Probabilidade Total)",
+        "latex": "P(B_k \\mid E) = \\frac{P(B_k \\cap E)}{P(E)} = \\frac{P(B_k)\\cdot P(E \\mid B_k)}{\\sum_{i=1}^{k} P(B_i)\\cdot P(E \\mid B_i)}",
+        "variables": [
+          { "symbol": "P(B_k \\mid E)", "meaning": "Probabilidade a posteriori: chance de a causa ter sido B_k SABENDO que o efeito E ocorreu", "unitSI": "adimensional" },
+          { "symbol": "P(B_k)", "meaning": "Probabilidade a priori (prevalência da doença ou participação da máquina no lote)", "unitSI": "adimensional" },
+          { "symbol": "P(E \\mid B_k)", "meaning": "Verossimilhança: chance do efeito E ocorrer dado o ramo B_k (ex.: taxa de defeito ou sensibilidade)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Você não precisa decorar a fórmula gigante: monte a árvore da Lição 1, calcule os produtos de cada folha que termina em $E$ e faça **$\\frac{\\text{folha da causa } B_k}{\\text{soma de TODAS as folhas que terminam em } E}$**!",
+        "conditions": "Na linguagem de exames diagnósticos: **sensibilidade** é $P(+ \\mid \\text{doente})$, **especificidade** é $P(- \\mid \\text{saudável})$, e **taxa de falso positivo** é $1 - \\text{especificidade} = P(+ \\mid \\text{saudável})$."
+      },
+      {
+        "type": "concept",
+        "title": "Método da Tabela de 1 000 (ou 10 000) Casos Simulados",
+        "intuition": "Se as porcentagens decimais estiverem confusas, **invente uma população redonda de $1\\,000$ (ou $10\\,000$) indivíduos** e transforme tudo em números inteiros de pessoas! Separe quantos são doentes/saudáveis, depois quantos dão positivo/negativo em cada grupo. No fim, basta dividir $\\frac{\\text{doentes com positivo}}{\\text{total de positivos}}$!",
+        "formalDefinition": "O método da população hipotética é matematicamente idêntico ao Teorema de Bayes (multiplica numerador e denominador por $10\\,000$), mas elimina quase totalmente erros de vírgula decimal e torna evidente o impacto da **prevalência** (taxa-base) nos falsos positivos."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão diz 'SABENDO que a peça veio defeituosa, qual a chance de ter vindo da Máquina A?' ou 'DADO que o exame deu positivo, qual a chance de o paciente estar doente?'.",
+        "rule": "Isso é **Bayes (inversão de condicional)**! Coloque no **denominador** a soma de todos os ramos que produzem o efeito observado (Probabilidade Total), e no **numerador** apenas o ramo da causa perguntada!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t08-l02-ex01",
+      "title": "Invertendo a árvore de máquinas: origem de uma peça defeituosa",
+      "statement": "Em uma indústria, a Máquina A fabrica 60% das peças (5% com defeito) e a Máquina B fabrica 40% (10% com defeito). Uma peça escolhida ao acaso foi inspecionada e constatou-se que está defeituosa. Qual é a probabilidade de ela ter sido fabricada pela Máquina A?",
+      "extractedData": [
+        "Ramo $A \\cap D$: $0{,}60 \\cdot 0{,}05 = 0{,}030$",
+        "Ramo $B \\cap D$: $0{,}40 \\cdot 0{,}10 = 0{,}040$",
+        "Desejado: $P(A \\mid D)$"
+      ],
+      "strategy": "Dividir a folha $A \\cap D$ pela soma de todas as folhas defeituosas $P(D) = P(A \\cap D) + P(B \\cap D)$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a probabilidade total de defeito $P(D)$:",
+          "expression": "$P(D) = 0{,}030 + 0{,}040 = 0{,}070$"
+        },
+        {
+          "reasoning": "Aplicamos o Teorema de Bayes dividindo o ramo de $A$ pelo total de defeituosas:",
+          "expression": "$P(A \\mid D) = \\frac{0{,}030}{0{,}070} = \\frac{3}{7} \\approx 42{,}9\\%$"
+        }
+      ],
+      "sanityCheck": "Embora a Máquina A produza mais peças ($60\\%$), a Máquina B erra o dobro ($10\\%$ vs. $5\\%$), por isso a maior parte das defeituosas ($4/7$) vem de B e $3/7$ vêm de A ✓!",
+      "conclusion": "Sabendo que a peça é defeituosa, a probabilidade de ela ter vindo da Máquina A é 3/7 (≈ 42,9%)."
+    },
+    {
+      "id": "mat-n3-t08-l02-ex02",
+      "title": "Falso positivo em exame médico pelo método dos 1 000 pacientes",
+      "statement": "Uma infecção atinge 10% de uma comunidade. Um teste laboratorial dá positivo em 90% das pessoas infectadas (sensibilidade) e dá falso positivo em 10% das pessoas saudáveis. Se um morador fez o teste e recebeu resultado positivo, qual é a probabilidade de ele estar realmente infectado?",
+      "extractedData": [
+        "População simulada: $1\\,000$ pessoas ($100$ infectadas e $900$ saudáveis)",
+        "Positivos entre infectados: $90\\%$ de $100 = 90$",
+        "Falsos positivos entre saudáveis: $10\\%$ de $900 = 90$"
+      ],
+      "strategy": "Contar o total de resultados positivos na população de $1\\,000$ pessoas e dividir os verdadeiros positivos pelo total de positivos.",
+      "steps": [
+        {
+          "reasoning": "Somamos todos os moradores cujo teste deu positivo:",
+          "expression": "$\\text{Total de positivos} = 90\\text{ (infectados)} + 90\\text{ (saudáveis)} = 180$"
+        },
+        {
+          "reasoning": "Dividimos os verdadeiros positivos pelo total de positivos:",
+          "expression": "$P(\\text{infectado} \\mid +) = \\frac{90}{180} = \\frac{1}{2} = 50\\%$"
+        }
+      ],
+      "sanityCheck": "Mesmo com $90\\%$ de sensibilidade e $90\\%$ de especificidade, como a prevalência é baixa ($10\\%$), metade dos positivos são falsos positivos ✓!",
+      "conclusion": "A probabilidade de o morador estar realmente infectado dado o resultado positivo é 50% (1/2)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t08-l02-tr01",
+      "title": "Confundir P(A | B) com P(B | A) (falácia da transposição da condicional)",
+      "mistake": "Ler que \"o exame acerta $95\\%$ dos doentes\" ($P(+ \\mid D) = 95\\%$) e concluir que \"quem testa positivo tem $95\\%$ de chance de estar doente\" ($P(D \\mid +)$).",
+      "fix": "$P(+ \\mid D)$ e $P(D \\mid +)$ são grandezas **completamente diferentes**! Para inverter a condicional, é obrigatório considerar a **prevalência $P(D)$** e os **falsos positivos**."
+    },
+    {
+      "id": "mat-n3-t08-l02-tr02",
+      "title": "Usar a especificidade diretamente como taxa de falso positivo",
+      "mistake": "Quando o enunciado diz \"especificidade de $92\\%$ (acerta $92\\%$ dos saudáveis)\", usar $0{,}92$ no ramo de falso positivo em vez do complementar $1 - 0{,}92 = 0{,}08$.",
+      "fix": "**Especificidade** é dar **NEGATIVO** em quem é saudável! Portanto, a taxa de **falso positivo** é sempre **$100\\% - \\text{especificidade}$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t08-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Em uma empresa, $P(A \\cap D) = 0{,}06$ e $P(B \\cap D) = 0{,}04$, sendo $A$ e $B$ as únicas origens possíveis de peças defeituosas ($D$). Sabendo que uma peça é defeituosa, a probabilidade de ela ter vindo de $A$, isto é, $P(A \\mid D)$, é:",
+      "options": {
+        "A": "$40\\%$.",
+        "B": "$60\\%$.",
+        "C": "$6\\%$.",
+        "D": "$10\\%$.",
+        "E": "$66{,}7\\%$."
+      },
+      "answer": "B",
+      "resolution": "Pelo Teorema de Bayes: $P(A \\mid D) = \\frac{P(A \\cap D)}{P(A \\cap D) + P(B \\cap D)} = \\frac{0{,}06}{0{,}06 + 0{,}04} = \\frac{0{,}06}{0{,}10} = 0{,}60 = 60\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um exame médico possui especificidade de $94\\%$. Isso significa que, ao testar uma pessoa **saudável**, a probabilidade de ocorrer um **falso positivo** é:",
+      "options": {
+        "A": "$94\\%$.",
+        "B": "$4\\%$.",
+        "C": "$6\\%$.",
+        "D": "$3\\%$.",
+        "E": "$12\\%$."
+      },
+      "answer": "C",
+      "resolution": "Especificidade é a probabilidade de resultado negativo dado que o paciente é saudável ($94\\%$). Logo o falso positivo é o evento complementar: $100\\% - 94\\% = 6\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "A Caixa 1 tem $3$ bolas azuis e $1$ branca; a Caixa 2 tem $1$ bola azul e $3$ brancas. Escolhe-se uma caixa ao acaso (50% cada) e retira-se uma bola, que se revela **azul**. Qual é a probabilidade de ela ter vindo da Caixa 1?",
+      "options": {
+        "A": "$1/2$.",
+        "B": "$2/3$.",
+        "C": "$3/4$.",
+        "D": "$3/8$.",
+        "E": "$4/5$."
+      },
+      "answer": "C",
+      "resolution": "Ramos que geram azul: $P(C_1 \\cap A) = \\frac{1}{2}\\cdot\\frac{3}{4} = \\frac{3}{8}$ e $P(C_2 \\cap A) = \\frac{1}{2}\\cdot\\frac{1}{4} = \\frac{1}{8}$. Por Bayes: $P(C_1 \\mid A) = \\frac{3/8}{3/8 + 1/8} = \\frac{3}{4}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Dois fornecedores entregam parafusos: $F_1$ entrega $80\\%$ do lote (com $2\\%$ de defeito) e $F_2$ entrega $20\\%$ (com $7\\%$ de defeito). Selecionada uma peça **defeituosa**, qual a probabilidade de ela ser de $F_1$?",
+      "options": {
+        "A": "$80\\%$.",
+        "B": "$46{,}7\\%$.",
+        "C": "$50\\%$.",
+        "D": "$53{,}3\\%$.",
+        "E": "$22{,}2\\%$."
+      },
+      "answer": "D",
+      "resolution": "Ramo $F_1 \\cap D = 0{,}80 \\cdot 0{,}02 = 0{,}016$; ramo $F_2 \\cap D = 0{,}20 \\cdot 0{,}07 = 0{,}014$; soma $= 0{,}030$. Por Bayes: $P(F_1 \\mid D) = \\frac{0{,}016}{0{,}030} = \\frac{8}{15} \\approx 53{,}3\\%$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t08-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um filtro de e-mails identifica que $20\\%$ das mensagens recebidas são spam. A palavra \"prêmio\" aparece em $75\\%$ dos e-mails de spam e em apenas $5\\%$ dos e-mails legítimos.",
+      "command": "Sabendo que uma mensagem recém-chegada contém a palavra \"prêmio\", qual é a probabilidade de ela ser realmente spam?",
+      "options": {
+        "A": "$75\\%$.",
+        "B": "$20\\%$.",
+        "C": "$60\\%$.",
+        "D": "$93{,}75\\%$.",
+        "E": "$78{,}9\\%$."
+      },
+      "answer": "E",
+      "resolution": "Em $1\\,000$ e-mails: $200$ são spam (dos quais $75\\% = 150$ têm \"prêmio\") e $800$ são legítimos (dos quais $5\\% = 40$ têm \"prêmio\"). Total com \"prêmio\" $= 150 + 40 = 190$. Por Bayes: $P(\\text{spam} \\mid \\text{prêmio}) = \\frac{150}{190} = \\frac{15}{19} \\approx 78{,}9\\%$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t08-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Em um programa de triagem clínica, uma condição metabólica está presente em $5\\%$ da população avaliada. O teste de triagem detecta corretamente $80\\%$ dos portadores (sensibilidade) e gera resultado negativo em $90\\%$ das pessoas sem a condição (especificidade).",
+      "command": "Se um paciente sorteado ao acaso obteve resultado **positivo** no teste, a probabilidade de ele realmente apresentar a condição é mais próxima de:",
+      "options": {
+        "A": "$29{,}6\\%$.",
+        "B": "$80{,}0\\%$.",
+        "C": "$90{,}0\\%$.",
+        "D": "$50{,}0\\%$.",
+        "E": "$42{,}1\\%$."
+      },
+      "answer": "A",
+      "resolution": "Simulando $1\\,000$ pessoas: $50$ portadores ($80\\% \\to 40$ positivos) e $950$ saudáveis (falso positivo $= 100\\% - 90\\% = 10\\% \\to 95$ positivos). Total de positivos $= 40 + 95 = 135$. Logo $P(\\text{portador} \\mid +) = \\frac{40}{135} = \\frac{8}{27} \\approx 29{,}6\\%$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t08-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Em um concurso de múltipla escolha com $5$ alternativas por questão, um candidato sabe resolver corretamente $60\\%$ das questões da prova e chuta ao acaso (com chance $1/5$ de acerto) as demais $40\\%$.",
+      "command": "Escolhendo-se uma questão que o candidato **acertou**, qual é a probabilidade de ele realmente saber resolvê-la (e não ter acertado no chute)?",
+      "options": {
+        "A": "$60\\%$.",
+        "B": "$88{,}2\\%$.",
+        "C": "$75\\%$.",
+        "D": "$92{,}3\\%$.",
+        "E": "$68\\%$."
+      },
+      "answer": "B",
+      "resolution": "Ramos de acerto: Sabe e acerta $= 0{,}60 \\cdot 1 = 0{,}60$; Chuta e acerta $= 0{,}40 \\cdot 0{,}20 = 0{,}08$. Total de acertos $= 0{,}68$. Por Bayes: $P(\\text{sabe} \\mid \\text{acertou}) = \\frac{0{,}60}{0{,}68} = \\frac{15}{17} \\approx 88{,}2\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Um laboratório possui três fornecedores de reagentes: $X$ fornece $50\\%$ (com $2\\%$ de lote contaminado), $Y$ fornece $30\\%$ (com $5\\%$ contaminado) e $Z$ fornece $20\\%$ (com $10\\%$ contaminado). Um frasco foi aberto e verificou-se contaminação.",
+      "command": "Qual é a probabilidade de esse frasco contaminado ter sido fornecido por $Z$?",
+      "options": {
+        "A": "$20\\%$.",
+        "B": "$22{,}2\\%$.",
+        "C": "$44{,}4\\%$.",
+        "D": "$33{,}3\\%$.",
+        "E": "$50\\%$."
+      },
+      "answer": "C",
+      "resolution": "Ramos contaminados: $X: 0{,}50 \\cdot 0{,}02 = 0{,}010$; $Y: 0{,}30 \\cdot 0{,}05 = 0{,}015$; $Z: 0{,}20 \\cdot 0{,}10 = 0{,}020$. Soma $= 0{,}045$. Por Bayes: $P(Z \\mid \\text{cont.}) = \\frac{0{,}020}{0{,}045} = \\frac{4}{9} \\approx 44{,}4\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Em uma urna há $3$ moedas: duas honestas (Cara e Coroa) e uma moeda viciada que tem Cara nos dois lados. Uma moeda é retirada ao acaso e lançada uma única vez, resultando em **Cara**.",
+      "command": "Dado que o lançamento resultou em Cara, qual é a probabilidade de a moeda escolhida ter sido a moeda de duas Caras?",
+      "options": {
+        "A": "$1/3$.",
+        "B": "$2/3$.",
+        "C": "$3/4$.",
+        "D": "$1/2$.",
+        "E": "$2/5$."
+      },
+      "answer": "D",
+      "resolution": "Ramos que resultam em Cara: moeda viciada ($1/3 \\cdot 1 = 1/3 = 2/6$); moeda honesta ($2/3 \\cdot 1/2 = 1/3 = 2/6$). Total de Cara $= 4/6$. Por Bayes: $P(\\text{viciada} \\mid \\text{Cara}) = \\frac{2/6}{4/6} = \\frac{1}{2}$ (note que entre as $4$ faces \"Cara\" equiprováveis das $3$ moedas, $2$ pertencem à moeda viciada, alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t08-l02-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do Teorema de Bayes para calcular $P(B_k \\mid E)$?",
+      "back": "$P(B_k \\mid E) = \\frac{P(B_k)\\cdot P(E \\mid B_k)}{\\sum_{i} P(B_i)\\cdot P(E \\mid B_i)}$ — folha do ramo $B_k$ dividida pela Probabilidade Total de $E$."
+    },
+    {
+      "id": "mat-n3-t08-l02-ak02",
+      "kind": "definicao",
+      "front": "Em exames diagnósticos, o que significam **sensibilidade**, **especificidade** e **taxa de falso positivo**?",
+      "back": "**Sensibilidade** $= P(+ \\mid \\text{doente})$; **Especificidade** $= P(- \\mid \\text{saudável})$; **Falso positivo** $= 1 - \\text{especificidade} = P(+ \\mid \\text{saudável})$."
+    },
+    {
+      "id": "mat-n3-t08-l02-ak03",
+      "kind": "relacao",
+      "front": "Qual é o atalho mais intuitivo para resolver Bayes em testes médicos sem errar casas decimais?",
+      "back": "**Simular $1\\,000$ ou $10\\,000$ pessoas** em tabela $2 \\times 2$: conte os verdadeiros positivos e os falsos positivos em números inteiros e faça $\\frac{\\text{VP}}{\\text{VP} + \\text{FP}}$."
+    },
+    {
+      "id": "mat-n3-t08-l02-ak04",
+      "kind": "pegadinha",
+      "front": "Por que um teste com $99\\%$ de sensibilidade e $95\\%$ de especificidade pode gerar maioria de falsos positivos?",
+      "back": "Quando a doença tem **baixa prevalência** (ex.: $1\\%$), o grupo de saudáveis é enorme ($99\\%$) e gera mais falsos positivos em números absolutos do que os verdadeiros positivos."
+    },
+    {
+      "id": "mat-n3-t08-l02-ak05",
+      "kind": "relacao",
+      "front": "Como reconhecer em segundos que um problema de probabilidade do ENEM exige o Teorema de Bayes?",
+      "back": "O enunciado dá as taxas do efeito dado a causa ($P(E \\mid B_i)$), mas a pergunta inverte o tempo: **\"sabendo que ocorreu o efeito $E$, qual a chance de ter vindo da causa $B_k$?\"**"
+    },
+    {
+      "id": "mat-n3-t08-l02-ak06",
+      "kind": "pegadinha",
+      "front": "Em geral, $P(A \\mid B)$ é igual a $P(B \\mid A)$?",
+      "back": "**Não!** Só são iguais se $P(A) = P(B)$ (ou se $P(A \\cap B) = 0$). Confundir os dois é a falácia da inversão da condicional."
+    }
+  ]
+}

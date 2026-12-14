@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t03-l01",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Distância entre pontos, ponto médio, baricentro e alinhamento",
+  "subtitle": "Pitágoras no plano cartesiano d_AB, médias de coordenadas (M e G) e condição de colinearidade",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular a distância entre quaisquer dois pontos $A(x_A, y_A)$ e $B(x_B, y_B)$ no plano cartesiano aplicando $d_{AB} = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.",
+    "Determinar o ponto médio de um segmento ($M$), o ponto simétrico em relação a um centro e o baricentro ($G$) de um triângulo pela média aritmética das coordenadas.",
+    "Verificar se três pontos $A, B, C$ são colineares (alinhados) pela igualdade das declividades $\\frac{y_B - y_A}{x_B - x_A} = \\frac{y_C - y_B}{x_C - x_B}$."
+  ],
+  "prerequisites": ["mat-n3-t02-l04", "mat-n1-t06-l04"],
+  "theory": {
+    "hook": "Quando um aplicativo de entregas ou um mapa de radar localiza dois pontos por coordenadas $(x, y)$, a **Geometria Analítica** traduz toda a Geometria Plana em álgebra limpa: distância vira Teorema de Pitágoras, ponto médio vira média aritmética de dois números e baricentro vira média de três!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Distância entre Dois Pontos, Ponto Médio e Baricentro",
+        "latex": "d_{AB} = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}, \\qquad M = \\left(\\frac{x_A + x_B}{2},\\; \\frac{y_A + y_B}{2}\\right), \\qquad G = \\left(\\frac{x_A + x_B + x_C}{3},\\; \\frac{y_A + y_B + y_C}{3}\\right)",
+        "variables": [
+          { "symbol": "d_{AB}", "meaning": "Comprimento do segmento AB (hipotenusa do triângulo retângulo de catetos |Δx| e |Δy|)", "unitSI": "m (ou unid. malha)" },
+          { "symbol": "M", "meaning": "Ponto médio que divide o segmento AB em duas partes iguais", "unitSI": "coordenadas" },
+          { "symbol": "G", "meaning": "Baricentro (centro de massa / encontro das medianas) do triângulo ABC", "unitSI": "coordenadas" }
+        ],
+        "proportionality": "Em questões de distância no ENEM, quase sempre $|\\Delta x|$ e $|\\Delta y|$ formam ternos pitagóricos famosos: $(3, 4, 5)$, $(5, 12, 13)$, $(6, 8, 10)$ ou $(8, 15, 17)$ — cheque antes de abrir contas!",
+        "conditions": "Na **condição de alinhamento** de três pontos $A, B, C$: eles pertencem à mesma reta se e somente se a inclinação de $AB$ iguala a de $BC$ ($\\frac{y_B - y_A}{x_B - x_A} = \\frac{y_C - y_B}{x_C - x_B}$, ou todos têm o mesmo $x$)."
+      },
+      {
+        "type": "mechanism",
+        "title": "Como Encontrar um Ponto Equidistante ou o Ponto Simétrico",
+        "steps": [
+          "**Ponto simétrico $B$ de $A$ em relação a $M$:** como $M$ é o ponto médio de $AB$, use direto **$x_B = 2x_M - x_A$** e **$y_B = 2y_M - y_A$** (ou dê o mesmo salto $\\Delta x, \\Delta y$ de $A$ até $M$ mais uma vez!).",
+          "**Ponto equidistante $P(x, 0)$ no eixo $x$:** iguale as distâncias ao quadrado **$d_{PA}^2 = d_{PB}^2$** (nunca carregue raízes quadradas!) e resolva a equação linear em $x$ — os termos $x^2$ sempre se cancelam!",
+          "**Conferência de triângulo retângulo:** calcule $d_{AB}^2, d_{BC}^2, d_{AC}^2$ (sem extrair raízes!) e verifique se o maior quadrado é igual à soma dos outros dois."
+        ],
+        "summary": "Trabalhar com **distâncias ao quadrado ($d^2$)** elimina raízes quadradas e torna o cancelamento de $x^2$ imediato!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá 3 vértices de um paralelogramo ABCD e pede o 4º vértice D.",
+        "rule": "As diagonais de um paralelogramo têm o **mesmo ponto médio**, logo **$A + C = B + D \\implies D = A + C - B$** (coordenada por coordenada em 3 segundos!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t03-l01-ex01",
+      "title": "Ponto no eixo x equidistante de dois pontos dados",
+      "statement": "Determine as coordenadas do ponto P pertencente ao eixo das abscissas (eixo x) que é equidistante dos pontos A(1, 4) e B(7, 2).",
+      "extractedData": [
+        "$P(x, 0)$ · $A(1, 4)$ · $B(7, 2)$ · Condição: $d_{PA} = d_{PB}$"
+      ],
+      "strategy": "Igualar $d_{PA}^2 = d_{PB}^2$, cancelar $x^2$ nos dois membros e isolar $x$.",
+      "steps": [
+        {
+          "reasoning": "Montamos a igualdade das distâncias ao quadrado:",
+          "expression": "$(x - 1)^2 + (0 - 4)^2 = (x - 7)^2 + (0 - 2)^2$"
+        },
+        {
+          "reasoning": "Expandimos os quadrados e cancelamos $x^2$:",
+          "expression": "$x^2 - 2x + 1 + 16 = x^2 - 14x + 49 + 4 \\implies 12x = 36 \\implies x = 3 \\implies P(3, 0)$"
+        }
+      ],
+      "sanityCheck": "$d_{PA}^2 = (3 - 1)^2 + 4^2 = 4 + 16 = 20$ e $d_{PB}^2 = (3 - 7)^2 + 2^2 = 16 + 4 = 20$. Exatamente equidistantes!",
+      "conclusion": "O ponto equidistante no eixo x é P(3, 0)."
+    },
+    {
+      "id": "mat-n3-t03-l01-ex02",
+      "title": "Alinhamento de três pontos por igualdade de declividades",
+      "statement": "Três postes de iluminação estão posicionados nas coordenadas A(1, 2), B(4, 8) e C(6, k) de uma planta cartesiana. Determine o valor de k para que os três postes fiquem perfeitamente alinhados em uma mesma reta.",
+      "extractedData": [
+        "$A(1, 2)$, $B(4, 8)$ e $C(6, k)$ colineares"
+      ],
+      "strategy": "Igualar a taxa de variação (declividade) entre $A$ e $B$ à taxa de variação entre $B$ e $C$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a declividade de $AB$ e igualamos à de $BC$:",
+          "expression": "$\\frac{8 - 2}{4 - 1} = \\frac{k - 8}{6 - 4} \\implies \\frac{6}{3} = \\frac{k - 8}{2}$"
+        },
+        {
+          "reasoning": "Isolamos $k$:",
+          "expression": "$2 = \\frac{k - 8}{2} \\implies k - 8 = 4 \\implies k = 12$"
+        }
+      ],
+      "sanityCheck": "Os pontos $(1,2), (4,8), (6,12)$ satisfazem todos $y = 2x$! Perfeito.",
+      "conclusion": "Para alinhar os três postes, devemos ter k = 12."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t03-l01-tr01",
+      "title": "Errar o sinal ao subtrair coordenadas negativas em Δx e Δy",
+      "mistake": "Para $A(-3, 2)$ e $B(5, 2)$, calcular $\\Delta x = 5 - 3 = 2$ em vez de $5 - (-3) = 8$.",
+      "fix": "Coloque sempre parênteses na coordenada negativa: $5 - (-3) = 5 + 3 = 8$ — ou pense na reta numérica: de $-3$ até $0$ são $3$, de $0$ até $5$ são $5$, total $8$!"
+    },
+    {
+      "id": "mat-n3-t03-l01-tr02",
+      "title": "Confundir 'ponto no eixo x' com 'ponto no eixo y'",
+      "mistake": "Escrever um ponto sobre o eixo das abscissas como $(0, y)$ em vez de $(x, 0)$.",
+      "fix": "Sobre o **eixo $x$** (abscissas), a altura é zero: **$(x, 0)$**; sobre o **eixo $y$** (ordenadas), o deslocamento horizontal é zero: **$(0, y)$**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t03-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A distância entre os pontos $A(-2, 1)$ e $B(4, 9)$ no plano cartesiano é:",
+      "options": {
+        "A": "$10$",
+        "B": "$8$",
+        "C": "$14$",
+        "D": "$\\sqrt{68}$",
+        "E": "$12$"
+      },
+      "answer": "A",
+      "resolution": "$\\Delta x = 4 - (-2) = 6$ e $\\Delta y = 9 - 1 = 8$. Pelo terno $(6, 8, 10)$: $d_{AB} = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t03-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "O baricentro $G$ do triângulo de vértices $A(1, 2)$, $B(5, 7)$ e $C(3, 6)$ tem coordenadas:",
+      "options": {
+        "A": "$(4{,}5;\\; 7{,}5)$",
+        "B": "$(9, 15)$",
+        "C": "$(3, 4)$",
+        "D": "$(3, 5)$",
+        "E": "$(4, 5)$"
+      },
+      "answer": "D",
+      "resolution": "$x_G = \\frac{1 + 5 + 3}{3} = 3$ e $y_G = \\frac{2 + 7 + 6}{3} = 5$. Logo $G(3, 5)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t03-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Sendo $M(4, 6)$ o ponto médio do segmento $AB$ e sabendo que $A(1, 2)$, as coordenadas da outra extremidade $B$ são:",
+      "options": {
+        "A": "$(7, 10)$",
+        "B": "$(2{,}5;\\; 4)$",
+        "C": "$(5, 8)$",
+        "D": "$(3, 4)$",
+        "E": "$(6, 10)$"
+      },
+      "answer": "A",
+      "resolution": "Usando $x_B = 2x_M - x_A = 2(4) - 1 = 7$ e $y_B = 2y_M - y_A = 2(6) - 2 = 10$: $B(7, 10)$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t03-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Para que os pontos $A(0, 3)$, $B(2, 7)$ e $C(5, y)$ estejam alinhados, o valor de $y$ deve ser:",
+      "options": {
+        "A": "$11$",
+        "B": "$13$",
+        "C": "$15$",
+        "D": "$10$",
+        "E": "$12$"
+      },
+      "answer": "B",
+      "resolution": "Igualando declividades: $\\frac{7 - 3}{2 - 0} = \\frac{y - 7}{5 - 2} \\implies 2 = \\frac{y - 7}{3} \\implies y - 7 = 6 \\implies y = 13$ (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t03-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em um mapa cartesiano onde cada unidade de coordenada corresponde a $100\\text{ m}$, uma ambulância parte da base $A(-3, 2)$ e segue em linha reta até um atendimento no ponto $B(2, 14)$.",
+      "command": "Qual é a distância real, em metros, percorrida pela ambulância em linha reta de $A$ até $B$?",
+      "options": {
+        "A": "$1\\,700\\text{ m}$",
+        "B": "$1\\,200\\text{ m}$",
+        "C": "$1\\,300\\text{ m}$",
+        "D": "$1\\,500\\text{ m}$",
+        "E": "$1\\,100\\text{ m}$"
+      },
+      "answer": "C",
+      "resolution": "$\\Delta x = 2 - (-3) = 5$ e $\\Delta y = 14 - 2 = 12$. Pelo terno $(5, 12, 13)$, $d_{AB} = 13$ unidades $= 13 \\cdot 100 = 1\\,300\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t03-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Três antenas de monitoramento estão localizadas nos vértices $A(2, 1)$, $B(10, 3)$ e $C(6, 11)$ de um mapa agrícola. Uma estação central será instalada exatamente no baricentro do triângulo $ABC$.",
+      "command": "Quais são as coordenadas dessa estação central?",
+      "options": {
+        "A": "$(9, 7{,}5)$",
+        "B": "$(6, 6)$",
+        "C": "$(5, 6)$",
+        "D": "$(6, 5)$",
+        "E": "$(7, 5)$"
+      },
+      "answer": "D",
+      "resolution": "$x_G = \\frac{2 + 10 + 6}{3} = 6$ e $y_G = \\frac{1 + 3 + 11}{3} = 5 \\implies G(6, 5)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t03-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um terreno em formato de paralelogramo $ABCD$ (com vértices nessa ordem consecutiva) possui três marcos já georreferenciados: $A(1, 2)$, $B(5, 3)$ e $C(7, 8)$.",
+      "command": "Quais são as coordenadas do quarto vértice $D$ desse terreno?",
+      "options": {
+        "A": "$(11, 9)$",
+        "B": "$(3, 6)$",
+        "C": "$(4, 7)$",
+        "D": "$(2, 7)$",
+        "E": "$(3, 7)$"
+      },
+      "answer": "E",
+      "resolution": "Pela igualdade dos pontos médios das diagonais ($A + C = B + D$): $D = (1 + 7 - 5,\\; 2 + 8 - 3) = (3, 7)$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t03-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma torre de abastecimento precisa ser construída ao longo de uma estrada retilínea que coincide com o eixo das ordenadas (eixo $y$, ou seja, $P(0, y)$) de modo a ficar exatamente à mesma distância de duas fazendas situadas em $A(3, 1)$ e $B(5, 5)$.",
+      "command": "Qual deve ser a ordenada $y$ da posição dessa torre?",
+      "options": {
+        "A": "$y = 5$",
+        "B": "$y = 3$",
+        "C": "$y = 4$",
+        "D": "$y = 6$",
+        "E": "$y = 2$"
+      },
+      "answer": "A",
+      "resolution": "Igualando $d_{PA}^2 = d_{PB}^2$: $(0 - 3)^2 + (y - 1)^2 = (0 - 5)^2 + (y - 5)^2 \\implies 9 + y^2 - 2y + 1 = 25 + y^2 - 10y + 25 \\implies 8y = 40 \\implies y = 5$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t03-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em um plano cartesiano, três pontos $A(0, 0)$, $B(4, 2)$ e $C(2, 6)$ formam um triângulo $ABC$. Deseja-se classificar esse triângulo quanto aos ângulos e aos lados.",
+      "command": "A classificação correta do triângulo $ABC$ é:",
+      "options": {
+        "A": "Equilátero.",
+        "B": "Retângulo e isósceles.",
+        "C": "Retângulo e escaleno.",
+        "D": "Obtusângulo e isósceles.",
+        "E": "Acutângulo e escaleno."
+      },
+      "answer": "B",
+      "resolution": "Calculamos os quadrados dos lados: $AB^2 = 4^2 + 2^2 = 20$; $BC^2 = (-2)^2 + 4^2 = 20$; $AC^2 = 2^2 + 6^2 = 40$. Como $AB = BC = \\sqrt{20}$ (isósceles) e $AB^2 + BC^2 = 20 + 20 = 40 = AC^2$ (retângulo em $B$), o triângulo é retângulo e isósceles (alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t03-l01-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas da distância entre $A(x_A, y_A)$ e $B(x_B, y_B)$, do ponto médio $M$ e do baricentro $G$?",
+      "back": "$d_{AB} = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$ · $M = \\left(\\frac{x_A+x_B}{2}, \\frac{y_A+y_B}{2}\\right)$ · $G = \\left(\\frac{\\sum x}{3}, \\frac{\\sum y}{3}\\right)$."
+    },
+    {
+      "id": "mat-n3-t03-l01-c02",
+      "kind": "formula",
+      "front": "Conhecendo uma extremidade $A$ e o ponto médio $M$ de um segmento $AB$, como achar rapidamente a outra extremidade $B$?",
+      "back": "$B = 2M - A$ (isto é, $x_B = 2x_M - x_A$ e $y_B = 2y_M - y_A$)."
+    },
+    {
+      "id": "mat-n3-t03-l01-c03",
+      "kind": "relacao",
+      "front": "Em um paralelogramo $ABCD$ (vértices consecutivos), qual atalho determina o 4º vértice $D$ a partir de $A, B, C$?",
+      "back": "$D = A + C - B$ (pois as diagonais $AC$ e $BD$ compartilham o mesmo ponto médio!)."
+    },
+    {
+      "id": "mat-n3-t03-l01-c04",
+      "kind": "formula",
+      "front": "Qual é o teste mais rápido para verificar se três pontos $A, B, C$ (de abscissas distintas) estão alinhados?",
+      "back": "Igualdade das declividades: $\\frac{y_B - y_A}{x_B - x_A} = \\frac{y_C - y_B}{x_C - x_B}$."
+    },
+    {
+      "id": "mat-n3-t03-l01-c05",
+      "kind": "relacao",
+      "front": "Ao procurar um ponto equidistante de $A$ e $B$ sobre um eixo cartesiano, por que igualar $d_{PA}^2 = d_{PB}^2$ é o melhor caminho?",
+      "back": "Elimina as raízes quadradas e faz o termo quadrático ($x^2$ ou $y^2$) se cancelar imediatamente nos dois lados!"
+    },
+    {
+      "id": "mat-n3-t03-l01-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: quais são as coordenadas genéricas de um ponto sobre o eixo $x$ e de um ponto sobre o eixo $y$?",
+      "back": "No eixo $x$ (abscissas): **$(x, 0)$**. No eixo $y$ (ordenadas): **$(0, y)$**."
+    }
+  ]
+}

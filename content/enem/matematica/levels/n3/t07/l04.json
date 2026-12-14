@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t07-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Caminhos mínimos em malhas com passagem obrigatória e obstáculos",
+  "subtitle": "Contagem em grades via permutação com repetição, multiplicação de trechos (A → P → B) e método complementar para pontos bloqueados",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Contar caminhos mínimos (sempre avançando para Leste e Norte) de $A(0, 0)$ até $B(m, n)$ usando permutação com repetição / combinação: $N(A \\to B) = \\binom{m + n}{m} = \\frac{(m + n)!}{m!\\,n!}$.",
+    "Resolver problemas de **passagem obrigatória** por um ponto $P$ multiplicando os trechos independentes: $N(A \\to P \\to B) = N(A \\to P) \\cdot N(P \\to B)$.",
+    "Resolver problemas de **obstáculos (interdições)** usando o método complementar ($N(A \\to B) - N(A \\to X \\to B)$) para $1$ obstáculo e Inclusão-Exclusão (ou soma nó a nó) para $2$ ou mais obstáculos."
+  ],
+  "prerequisites": [
+    "mat-n3-t07-l03"
+  ],
+  "theory": {
+    "hook": "Um entregador precisa ir do cruzamento $A(0, 0)$ até $B(4, 3)$ percorrendo apenas quarteirões para Leste ($L$) e Norte ($N$), mas há uma obra interditando o cruzamento $X(2, 1)$. Como contar todos os trajetos mínimos válidos sem desenhar um por um? Basta contar **todos os caminhos** ($35$) e subtrair apenas os que **passam por $X$** ($3 \\cdot 6 = 18$), chegando a $17$ em $20$ segundos!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Caminhos em Malha: Livre, Passagem Obrigatória e Obstáculo",
+        "latex": "N(A \\to B) = \\binom{m + n}{m}, \\qquad N(A \\to P \\to B) = N(A \\to P)\\cdot N(P \\to B), \\qquad N(\\text{sem } X) = N(A \\to B) - N(A \\to X)\\cdot N(X \\to B)",
+        "variables": [
+          {
+            "symbol": "m, n",
+            "meaning": "Deslocamentos inteiros necessários na horizontal (Δx = m) e na vertical (Δy = n)",
+            "unitSI": "quarteirões"
+          },
+          {
+            "symbol": "P",
+            "meaning": "Cruzamento de passagem obrigatória intermediário entre A e B",
+            "unitSI": "ponto"
+          },
+          {
+            "symbol": "X",
+            "meaning": "Cruzamento bloqueado (obstáculo) removido via método complementar",
+            "unitSI": "ponto"
+          }
+        ],
+        "proportionality": "Todo caminho mínimo de $(0, 0)$ até $(m, n)$ tem exatamente $m$ passos $L$ e $n$ passos $N$; escolher onde ficam os $m$ passos $L$ entre os $m + n$ passos totais dá $\\binom{m + n}{m}$!",
+        "conditions": "Se houver **dois obstáculos $X$ e $Y$** que podem ser visitados na mesma rota ($X$ antes de $Y$), aplique **Inclusão-Exclusão**: $N(\\text{total}) - N(\\text{por } X) - N(\\text{por } Y) + N(A \\to X \\to Y \\to B)$! Se não for possível ir de $X$ até $Y$ só com $L$ e $N$, a interseção é $0$."
+      },
+      {
+        "type": "concept",
+        "title": "Complementar vs. Preenchimento Aditivo Nó a Nó",
+        "intuition": "Quando a malha é retangular e há $1$ ponto obrigatório ou $1$ ponto bloqueado, o método **combinatório** (multiplicação / complementar) é relâmpago. Já se a malha for **irregular** (com um buraco grande ou vários bloqueios), use o **método aditivo**: escreva $1$ na borda de entrada, $0$ em cada nó bloqueado e, em cada cruzamento seguinte, **some o número do nó da esquerda com o número do nó de baixo**!",
+        "formalDefinition": "O método aditivo de malhas é a aplicação direta da identidade de Pascal: para chegar a $(x, y)$ vindo apenas do Oeste ou do Sul, $N(x, y) = N(x - 1, y) + N(x, y - 1)$, com $N(x, y) = 0$ sempre que $(x, y)$ estiver interditado.",
+        "figure": {
+          "src": "figures/n3-t07-malha-obstaculos.svg",
+          "alt": "Malha cartesiana 4×3 de A(0,0) até B(4,3) com o nó X(2,1) interditado, ilustrando um trajeto válido em azul e o cálculo complementar Total C(7,3) = 35 menos Por X: C(3,1)·C(4,2) = 18, resultando em 17 trajetos válidos."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra um mapa de quarteirões com 1 ponto obrigatório P, 1 ponto bloqueado X ou uma malha irregular com vários bloqueios.",
+        "rule": "**1 ponto obrigatório $P$:** multiplique $N(A\\to P)\\cdot N(P\\to B)$. **1 bloqueio $X$:** faça $N(A\\to B) - N(A\\to X)\\cdot N(X\\to B)$. **Muitos bloqueios ou malha torta:** escreva $0$ nos bloqueios e **some esquerda + baixo** nó por nó até chegar em $B$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t07-l04-ex01",
+      "title": "Passagem obrigatória por P(2, 2) em malha 5 × 3",
+      "statement": "Um ciclista sai de A(0, 0) rumo a B(5, 3) movendo-se apenas para Leste e para Norte, mas precisa passar obrigatoriamente por uma oficina em P(2, 2). Quantos trajetos mínimos distintos ele pode escolher?",
+      "extractedData": [
+        "Trecho 1: $A(0, 0) \\to P(2, 2)$ ($\\Delta x = 2$, $\\Delta y = 2$)",
+        "Trecho 2: $P(2, 2) \\to B(5, 3)$ ($\\Delta x = 3$, $\\Delta y = 1$)"
+      ],
+      "strategy": "Calcular os caminhos de cada trecho por combinação e multiplicar pelo PFC.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o número de caminhos de $A$ até $P$ e de $P$ até $B$:",
+          "expression": "$N(A \\to P) = \\binom{2 + 2}{2} = \\binom{4}{2} = 6; \\qquad N(P \\to B) = \\binom{3 + 1}{1} = \\binom{4}{1} = 4$"
+        },
+        {
+          "reasoning": "Multiplicamos os dois trechos independentes:",
+          "expression": "$N(A \\to P \\to B) = 6 \\cdot 4 = 24\\text{ trajetos}$"
+        }
+      ],
+      "sanityCheck": "O total irrestrito seria $\\binom{8}{3} = 56$; $24 < 56$ faz total sentido ✓!",
+      "conclusion": "O ciclista pode escolher entre 24 trajetos mínimos distintos passando por P."
+    },
+    {
+      "id": "mat-n3-t07-l04-ex02",
+      "title": "Desviando de um trecho (aresta) interditado em uma malha 3 × 3",
+      "statement": "Em uma malha 3 × 3 de A(0, 0) até B(3, 3), a rua (segmento) que liga P(1, 1) a Q(2, 1) está interditada. Quantos caminhos mínimos de A até B evitam esse segmento?",
+      "extractedData": [
+        "Total $A(0,0) \\to B(3,3)$: $\\binom{6}{3} = 20$",
+        "Aresta proibida: $P(1,1) \\to Q(2,1)$ (passar por $P$, seguir $1$ passo $L$ até $Q$, depois $Q \\to B$)"
+      ],
+      "strategy": "Contar os caminhos que usam a aresta $PQ$ via $N(A\\to P) \\cdot 1 \\cdot N(Q\\to B)$ e subtrair do total.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o total livre e os caminhos que atravessam exatamente a aresta $P(1,1) \\to Q(2,1)$:",
+          "expression": "$N(A \\to B) = \\binom{6}{3} = 20; \\qquad N(A \\to P) = \\binom{2}{1} = 2; \\qquad N(Q \\to B) = \\binom{1 + 2}{1} = \\binom{3}{1} = 3$"
+        },
+        {
+          "reasoning": "Subtraímos os caminhos que passam pela aresta interditada:",
+          "expression": "$N(\\text{válidos}) = 20 - (2 \\cdot 1 \\cdot 3) = 20 - 6 = 14$"
+        }
+      ],
+      "sanityCheck": "Note que se fosse o ponto $P(1,1)$ inteiro interditado, tiraríamos $2 \\cdot \\binom{4}{2} = 12$ (sobrando $8$); interditar só $1$ das $2$ saídas de $P$ tira exatamente metade ($6$), sobrando $14$ ✓!",
+      "conclusion": "Existem 14 caminhos mínimos que evitam o segmento interditado PQ."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t07-l04-tr01",
+      "title": "Somar em vez de multiplicar os trechos em passagem obrigatória A → P → B",
+      "mistake": "Fazer $N(A \\to P) + N(P \\to B)$ em vez de $N(A \\to P) \\cdot N(P \\to B)$.",
+      "fix": "Para cada caminho de $A$ até $P$, você pode escolher **qualquer** caminho de $P$ até $B$ — é uma decisão em duas etapas sucessivas (**E** = multiplicar)!"
+    },
+    {
+      "id": "mat-n3-t07-l04-tr02",
+      "title": "Esquecer de devolver a interseção (A → X → Y → B) com 2 obstáculos alinhados",
+      "mistake": "Com dois obstáculos $X(1,1)$ e $Y(2,2)$ em uma malha $4 \\times 4$, fazer apenas $\\text{Total} - N(\\text{por } X) - N(\\text{por } Y)$, subtraindo duas vezes os caminhos que passam por $X$ **e** por $Y$!",
+      "fix": "Verifique se $x_X \\le x_Y$ e $y_X \\le y_Y$: se der para ir de $X$ a $Y$, **some de volta $+N(A\\to X)\\cdot N(X\\to Y)\\cdot N(Y\\to B)$** pelo PIE!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t07-l04-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Quantos caminhos mínimos (apenas Leste e Norte) ligam o ponto $A(0, 0)$ ao ponto $B(4, 2)$?",
+      "options": {
+        "A": "$8$.",
+        "B": "$12$.",
+        "C": "$15$.",
+        "D": "$20$.",
+        "E": "$30$."
+      },
+      "answer": "C",
+      "resolution": "São $4$ passos Leste e $2$ passos Norte ($6$ passos ao todo): $\\binom{6}{2} = \\frac{6 \\cdot 5}{2} = 15$."
+    },
+    {
+      "id": "mat-n3-t07-l04-f02",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Quantos caminhos mínimos vão de $A(0, 0)$ até $B(3, 3)$ passando obrigatoriamente por $P(1, 2)$?",
+      "options": {
+        "A": "$6$.",
+        "B": "$9$.",
+        "C": "$12$.",
+        "D": "$20$.",
+        "E": "$8$."
+      },
+      "answer": "B",
+      "resolution": "$N(A \\to P) = \\binom{1 + 2}{1} = 3$; $N(P \\to B) = \\binom{2 + 1}{1} = 3$. Pelo PFC: $3 \\cdot 3 = 9$."
+    },
+    {
+      "id": "mat-n3-t07-l04-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Quantos caminhos mínimos vão de $A(0, 0)$ até $B(3, 3)$ **sem passar** pelo ponto $X(1, 2)$?",
+      "options": {
+        "A": "$9$.",
+        "B": "$11$.",
+        "C": "$14$.",
+        "D": "$17$.",
+        "E": "$12$."
+      },
+      "answer": "B",
+      "resolution": "Total $A \\to B = \\binom{6}{3} = 20$. Passando por $X(1, 2)$: $\\binom{3}{1}\\cdot\\binom{3}{1} = 3 \\cdot 3 = 9$. Logo, sem passar por $X$: $20 - 9 = 11$."
+    },
+    {
+      "id": "mat-n3-t07-l04-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Um robô desloca-se de $A(1, 1)$ até $B(5, 4)$ dando apenas passos unitários para a direita ou para cima. Quantos caminhos mínimos existem?",
+      "options": {
+        "A": "$20$.",
+        "B": "$126$.",
+        "C": "$35$.",
+        "D": "$70$.",
+        "E": "$56$."
+      },
+      "answer": "C",
+      "resolution": "Atenção à origem deslocada! $\\Delta x = 5 - 1 = 4$ e $\\Delta y = 4 - 1 = 3$. Total de passos $= 7$: $\\binom{7}{3} = \\frac{7 \\cdot 6 \\cdot 5}{6} = 35$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t07-l04-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um entregador de bicicleta parte de uma central no cruzamento $A(0, 0)$ para entregar um pacote no cruzamento $B(5, 3)$, percorrendo apenas quarteirões para Leste e para Norte. No meio do trajeto, o cruzamento $X(2, 1)$ está totalmente bloqueado por uma feira livre.",
+      "command": "Quantos trajetos mínimos distintos o entregador pode utilizar evitando o bloqueio em $X$?",
+      "options": {
+        "A": "$56$.",
+        "B": "$30$.",
+        "C": "$46$.",
+        "D": "$26$.",
+        "E": "$20$."
+      },
+      "answer": "D",
+      "resolution": "Total $A(0,0) \\to B(5,3)$: $\\binom{8}{3} = 56$. Passando por $X(2,1)$: $N(A \\to X) = \\binom{3}{1} = 3$; $N(X \\to B)$ tem $\\Delta x = 3, \\Delta y = 2 \\implies \\binom{5}{2} = 10$; logo $3 \\cdot 10 = 30$. Válidos: $56 - 30 = 26$."
+    },
+    {
+      "id": "mat-n3-t07-l04-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um turista sai do hotel em $A(0, 0)$ e quer chegar ao museu em $B(5, 4)$ caminhando sempre para Leste ou Norte, mas deseja passar obrigatoriamente por uma cafeteria localizada em $P(2, 1)$ e depois por uma praça em $Q(4, 3)$.",
+      "command": "O número de trajetos mínimos que passam por $P$ e por $Q$ é:",
+      "options": {
+        "A": "$11$.",
+        "B": "$18$.",
+        "C": "$24$.",
+        "D": "$48$.",
+        "E": "$36$."
+      },
+      "answer": "E",
+      "resolution": "Três trechos em sequência: $A(0,0) \\to P(2,1)$: $\\binom{3}{1} = 3$; $P(2,1) \\to Q(4,3)$ ($\\Delta x = 2, \\Delta y = 2$): $\\binom{4}{2} = 6$; $Q(4,3) \\to B(5,4)$ ($\\Delta x = 1, \\Delta y = 1$): $\\binom{2}{1} = 2$. Produto: $3 \\cdot 6 \\cdot 2 = 36$."
+    },
+    {
+      "id": "mat-n3-t07-l04-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em um bairro planejado em malha quadrada, uma viatura vai de $A(0, 0)$ até $B(4, 3)$ seguindo apenas para Leste ou Norte. O trecho de rua (segmento) entre $(1, 1)$ e $(1, 2)$ está alagado e intransitável.",
+      "command": "Quantos caminhos mínimos de $A$ até $B$ a viatura pode percorrer?",
+      "options": {
+        "A": "$27$.",
+        "B": "$35$.",
+        "C": "$15$.",
+        "D": "$23$.",
+        "E": "$29$."
+      },
+      "answer": "A",
+      "resolution": "Total $A(0,0) \\to B(4,3) = \\binom{7}{3} = 35$. Caminhos que usam o segmento $(1,1) \\to (1,2)$: $N((0,0)\\to(1,1)) = \\binom{2}{1} = 2$; $1$ passo Norte obrigatório até $(1,2)$; $N((1,2)\\to(4,3))$ com $\\Delta x = 3, \\Delta y = 1 \\implies \\binom{4}{1} = 4$. Proibidos: $2 \\cdot 1 \\cdot 4 = 8$. Válidos: $35 - 8 = 27$."
+    },
+    {
+      "id": "mat-n3-t07-l04-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um drone sobrevoa uma malha retangular de $A(0, 0)$ até $B(4, 4)$ apenas para Leste e Norte. Dois cruzamentos estão interditados: $X(1, 3)$ e $Y(3, 1)$.",
+      "command": "Quantos caminhos mínimos de $A$ até $B$ evitam ambos os cruzamentos interditados?",
+      "options": {
+        "A": "$70$.",
+        "B": "$38$.",
+        "C": "$54$.",
+        "D": "$22$.",
+        "E": "$42$."
+      },
+      "answer": "B",
+      "resolution": "Total $A(0,0) \\to B(4,4) = \\binom{8}{4} = 70$. Note que não é possível passar por $X(1,3)$ e por $Y(3,1)$ na mesma rota mínima (de $X$ para $Y$ precisaria descer no eixo $y$, e de $Y$ para $X$ precisaria voltar no eixo $x$)! Logo a interseção é $0$: $N(\\text{por } X) = \\binom{4}{1}\\binom{4}{1} = 4 \\cdot 4 = 16$; $N(\\text{por } Y) = \\binom{4}{1}\\binom{4}{1} = 16$. Válidos: $70 - 16 - 16 = 38$!"
+    },
+    {
+      "id": "mat-n3-t07-l04-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em uma malha $4 \\times 4$ de $A(0, 0)$ até $B(4, 4)$, dois cruzamentos estão bloqueados: $X(1, 1)$ e $Y(2, 2)$.",
+      "command": "Quantos caminhos mínimos de $A$ até $B$ não passam nem por $X$ nem por $Y$?",
+      "options": {
+        "A": "$2$.",
+        "B": "$10$.",
+        "C": "$18$.",
+        "D": "$26$.",
+        "E": "$34$."
+      },
+      "answer": "C",
+      "resolution": "Aqui é possível ir de $X(1,1)$ a $Y(2,2)$! Aplicamos Inclusão-Exclusão: Total $= \\binom{8}{4} = 70$; $N(\\text{por } X) = \\binom{2}{1}\\binom{6}{3} = 2 \\cdot 20 = 40$; $N(\\text{por } Y) = \\binom{4}{2}\\binom{4}{2} = 6 \\cdot 6 = 36$; $N(A \\to X \\to Y \\to B) = \\binom{2}{1}\\binom{2}{1}\\binom{4}{2} = 2 \\cdot 2 \\cdot 6 = 24$. Logo, válidos $= 70 - 40 - 36 + 24 = 18$!"
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t07-l04-ak01",
+      "kind": "formula",
+      "front": "Quantos caminhos mínimos (apenas Leste e Norte) ligam $A(x_1, y_1)$ a $B(x_2, y_2)$ em uma malha livre?",
+      "back": "Com $m = x_2 - x_1$ e $n = y_2 - y_1$: $N(A \\to B) = \\binom{m + n}{m} = \\frac{(m + n)!}{m!\\,n!}$."
+    },
+    {
+      "id": "mat-n3-t07-l04-ak02",
+      "kind": "formula",
+      "front": "Como contar caminhos mínimos de $A$ até $B$ com **passagem obrigatória** por um ponto $P$?",
+      "back": "Multiplique os dois trechos independentes: $N(A \\to P \\to B) = N(A \\to P) \\cdot N(P \\to B)$."
+    },
+    {
+      "id": "mat-n3-t07-l04-ak03",
+      "kind": "formula",
+      "front": "Como contar caminhos mínimos de $A$ até $B$ evitando **um ponto bloqueado** $X$?",
+      "back": "Pelo complementar: $N(\\text{sem } X) = N(A \\to B) - N(A \\to X) \\cdot N(X \\to B)$."
+    },
+    {
+      "id": "mat-n3-t07-l04-ak04",
+      "kind": "relacao",
+      "front": "Como contar caminhos mínimos evitando **uma aresta (segmento)** interditada de $P$ até $Q$?",
+      "back": "Subtraia do total os caminhos que cruzam exatamente $PQ$: $N(A \\to B) - N(A \\to P) \\cdot 1 \\cdot N(Q \\to B)$."
+    },
+    {
+      "id": "mat-n3-t07-l04-ak05",
+      "kind": "pegadinha",
+      "front": "Ao remover **dois pontos bloqueados** $X$ e $Y$ de uma malha, quando precisamos devolver $+N(A \\to X \\to Y \\to B)$?",
+      "back": "Sempre que for possível ir de $X$ até $Y$ (ou de $Y$ até $X$) usando apenas passos Leste e Norte ($x_X \\le x_Y$ e $y_X \\le y_Y$). Se não for possível, a interseção é $0$."
+    },
+    {
+      "id": "mat-n3-t07-l04-ak06",
+      "kind": "relacao",
+      "front": "Como funciona o método aditivo nó a nó em malhas irregulares ou com muitos bloqueios?",
+      "back": "Coloque $1$ na origem, $0$ em todos os nós bloqueados e preencha cada nó seguinte somando o vizinho da esquerda com o de baixo: $N(x, y) = N(x - 1, y) + N(x, y - 1)$."
+    }
+  ]
+}

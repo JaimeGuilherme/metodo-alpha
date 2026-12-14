@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t05-l01",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Secções transversais e semelhança 3D (k, k², k³)",
+  "subtitle": "Razão linear k = h/H, áreas por k², volumes por k³, taças cônicas parciais e ampliação de maquetes",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar rigorosamente as três leis da semelhança espacial entre sólidos semelhantes: comprimentos em **$k$**, áreas em **$k^2$** e volumes/massas em **$k^3$**.",
+    "Resolver instantaneamente problemas de secção transversal em cones e pirâmides (ex.: encher uma taça cônica até metade da altura corresponde a $1/8$ do volume total, deixando $7/8$ no tronco!).",
+    "Determinar a altura de enchimento $h$ correspondente a uma fração volumétrica dada ($v/V = p$) extraindo a raiz cúbica: $h = H\\sqrt[3]{p}$."
+  ],
+  "prerequisites": ["mat-n3-t04-l04", "mat-n2-t05-l05"],
+  "theory": {
+    "hook": "Um garçom enche uma taça cônica (ponta para baixo) apenas até a **metade da sua altura** ($h = H/2$). Qual fração da capacidade total da taça foi servida? Metade? **Não! Apenas $1/8$ ($12{,}5\\%$)**! Porque o líquido forma um cone semelhante em escala $k = 1/2$, e o volume cai com o **cubo** da razão: $(1/2)^3 = 1/8$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "As Três Leis da Semelhança Espacial (Secções Transversais e Maquetes)",
+        "latex": "\\frac{h}{H} = \\frac{r}{R} = k, \\qquad \\frac{A_p}{A_G} = k^2, \\qquad \\frac{v}{V} = k^3, \\qquad \\frac{V_{\\text{tronco}}}{V} = 1 - k^3",
+        "variables": [
+          { "symbol": "k", "meaning": "Razão linear de semelhança (medida do sólido menor / medida correspondente do sólido maior)", "unitSI": "adimensional" },
+          { "symbol": "A_p, A_G", "meaning": "Áreas correspondentes (da secção transversal ou área superficial total do menor e do maior)", "unitSI": "m²" },
+          { "symbol": "v, V", "meaning": "Volume da ponta semelhante menor (v) e volume do sólido inteiro maior (V)", "unitSI": "m³" }
+        ],
+        "proportionality": "Em qualquer sólido de mesma forma e mesma densidade, **massa e capacidade** são proporcionais ao volume (**$k^3$**), enquanto **tinta, tecido ou papel de embrulho** são proporcionais à área (**$k^2$**)!",
+        "conditions": "Atenção absoluta à **posição do vértice** na secção transversal: a razão $k = h/H$ mede-se **SEMPRE a partir do VÉRTICE (ponta)** do cone ou da pirâmide — nunca a partir da base larga!"
+      },
+      {
+        "type": "concept",
+        "title": "Fração da Ponta (k³) versus Fração do Tronco (1 − k³)",
+        "intuition": "Ao cortar uma pirâmide ou cone por um plano paralelo à base, **a ponta com o vértice** é semelhante ao sólido inteiro, mas **o tronco de baixo NÃO é semelhante ao sólido inteiro**! Por isso calculamos primeiro o volume da ponta ($k^3 V$) e subtraímos de $V$ para achar o tronco: $(1 - k^3)V$.",
+        "formalDefinition": "Tabela de referência rápida no ENEM: (1) $k = 1/2 \\implies$ ponta $= 1/8$, tronco $= 7/8$; (2) $k = 1/3 \\implies$ ponta $= 1/27$, tronco $= 26/27$; (3) $k = 2/3 \\implies$ ponta $= 8/27$, tronco $= 19/27$; (4) para atingir exatamente **metade do volume** ($v/V = 1/2$), a altura a partir do vértice vale $h = H/\\sqrt[3]{2} \\approx 0{,}794 H$!",
+        "figure": {
+          "src": "figures/n3-t05-semelhanca-3d.svg",
+          "alt": "Cone reto cortado na metade da altura h = H/2 mostrando a ponta superior semelhante com volume 1/8 V e o tronco inferior com 7/8 V, ao lado do quadro k, k² e k³."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá um recipiente cônico ou piramidal cheio até certa altura e pergunta o volume de líquido — sem dar raio nem base!",
+        "rule": "Verifique se o **vértice está para baixo** (o líquido é a ponta $\\to V_{\\text{liq}} = (h/H)^3 V$) ou **para cima** (o ar vazio no topo é a ponta de altura $H - h \\to V_{\\text{liq}} = \\left[1 - \\left(\\frac{H-h}{H}\\right)^3\\right]V$)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t05-l01-ex01",
+      "title": "Taça cônica enchida a 2/3 da altura e tempo de enchimento",
+      "statement": "Uma taça cônica reta (vértice para baixo) de capacidade total 270 mL recebe líquido a uma vazão constante. Qual volume de líquido já entrou quando o nível atinge exatamente 2/3 da altura total da taça?",
+      "extractedData": [
+        "$V = 270\\text{ mL}$ · Razão de alturas a partir do vértice: $k = \\frac{2}{3}$"
+      ],
+      "strategy": "Elevar a razão linear $k = 2/3$ ao cubo e multiplicar pelo volume total $V = 270\\text{ mL}$.",
+      "steps": [
+        {
+          "reasoning": "Como o vértice está para baixo, o líquido forma um cone semelhante de razão $k = 2/3$:",
+          "expression": "$\\frac{v}{V} = k^3 = \\left(\\frac{2}{3}\\right)^3 = \\frac{8}{27}$"
+        },
+        {
+          "reasoning": "Multiplicamos pela capacidade total $270\\text{ mL}$:",
+          "expression": "$v = \\frac{8}{27} \\cdot 270 = 8 \\cdot 10 = 80\\text{ mL}$"
+        }
+      ],
+      "sanityCheck": "Mesmo atingindo $66{,}7\\%$ da altura, ainda entrou menos de $30\\%$ do volume ($80/270$), pois a parte larga está no topo! Exato.",
+      "conclusion": "Entraram exatamente 80 mL de líquido na taça."
+    },
+    {
+      "id": "mat-n3-t05-l01-ex02",
+      "title": "Pintura e capacidade em embalagens semelhantes de mesma geometria",
+      "statement": "Uma indústria fabrica duas garrafas geometricamente semelhantes (mesmo formato): a garrafa pequena tem 15 cm de altura, comporta 250 mL e usa 180 cm² de rótulo; a garrafa grande tem 30 cm de altura. Determine a capacidade (em mL) e a área de rótulo (em cm²) da garrafa grande.",
+      "extractedData": [
+        "Razão linear: $k = \\frac{30}{15} = 2$ · $V_1 = 250\\text{ mL}$ · $A_1 = 180\\text{ cm}^2$"
+      ],
+      "strategy": "Multiplicar a área por $k^2 = 4$ e o volume por $k^3 = 8$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a área do rótulo usando $k^2 = 2^2 = 4$:",
+          "expression": "$A_2 = 180 \\cdot 2^2 = 180 \\cdot 4 = 720\\text{ cm}^2$"
+        },
+        {
+          "reasoning": "Calculamos a capacidade volumétrica usando $k^3 = 2^3 = 8$:",
+          "expression": "$V_2 = 250 \\cdot 2^3 = 250 \\cdot 8 = 2\\,000\\text{ mL} = 2\\text{ L}$"
+        }
+      ],
+      "sanityCheck": "Dobrar todas as medidas lineares quadruplica o material de superfície ($4\\times$) e octuplica o conteúdo interno ($8\\times$)! Perfeito.",
+      "conclusion": "A garrafa grande comporta 2 000 mL (2 L) e usa 720 cm² de rótulo."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t05-l01-tr01",
+      "title": "Medir a altura h a partir da base larga em vez de medir a partir do vértice",
+      "mistake": "Em uma pirâmide apoiada sobre a base (vértice para cima), cortar a $1/3$ da altura a partir do chão e usar $k = 1/3$ para a ponta de cima (na verdade a ponta de cima tem altura $2/3$, logo $k = 2/3$!).",
+      "fix": "Desenhe sempre a seta de **$k = h/H$ saindo do VÉRTICE** até o plano de corte!"
+    },
+    {
+      "id": "mat-n3-t05-l01-tr02",
+      "title": "Usar k ou k² no lugar de k³ ao comparar volumes ou massas de sólidos semelhantes",
+      "mistake": "Achar que uma estátua em escala $1:10$ (altura $10\\times$ menor) pesa $10$ ou $100$ vezes menos — na verdade pesa **$10^3 = 1\\,000$ vezes menos**!",
+      "fix": "1D (altura/aresta/raio) $\\to k$; 2D (área/tinta/papel) $\\to k^2$; 3D (volume/litros/massa) $\\to k^3$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t05-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma pirâmide de volume total $64\\text{ cm}^3$ é seccionada por um plano paralelo à base exatamente na metade de sua altura. O volume da pequena pirâmide superior obtida é:",
+      "options": {
+        "A": "$8\\text{ cm}^3$",
+        "B": "$32\\text{ cm}^3$",
+        "C": "$16\\text{ cm}^3$",
+        "D": "$56\\text{ cm}^3$",
+        "E": "$4\\text{ cm}^3$"
+      },
+      "answer": "A",
+      "resolution": "Com $k = 1/2$: $v = k^3 V = (1/2)^3 \\cdot 64 = \\frac{64}{8} = 8\\text{ cm}^3$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t05-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma pirâmide de área da base $81\\text{ cm}^2$ é cortada por um plano paralelo à base a $1/3$ da altura medida a partir do vértice. A área da secção transversal obtida é:",
+      "options": {
+        "A": "$27\\text{ cm}^2$",
+        "B": "$3\\text{ cm}^2$",
+        "C": "$9\\text{ cm}^2$",
+        "D": "$36\\text{ cm}^2$",
+        "E": "$18\\text{ cm}^2$"
+      },
+      "answer": "C",
+      "resolution": "A área da secção varia com $k^2 = (1/3)^2 = 1/9$: $A_p = \\frac{81}{9} = 9\\text{ cm}^2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t05-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cone de volume $160\\text{ cm}^3$ é cortado por um plano paralelo à base exatamente na metade da sua altura. O volume do **tronco** (parte inferior) resultante é:",
+      "options": {
+        "A": "$140\\text{ cm}^3$",
+        "B": "$80\\text{ cm}^3$",
+        "C": "$120\\text{ cm}^3$",
+        "D": "$20\\text{ cm}^3$",
+        "E": "$100\\text{ cm}^3$"
+      },
+      "answer": "A",
+      "resolution": "A ponta superior tem $(1/2)^3 = 1/8$ de $160 = 20\\text{ cm}^3$. Logo o tronco tem $160 - 20 = 140\\text{ cm}^3$ ($7/8$ de $160$, alternativa A)."
+    },
+    {
+      "id": "mat-n3-t05-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Duas esculturas de bronze maciço são geometricamente semelhantes. Se a escultura maior tem massa $27$ vezes maior que a menor, a área superficial da maior (quantidade de verniz para recobri-la) é quantas vezes maior que a da menor?",
+      "options": {
+        "A": "$3$ vezes.",
+        "B": "$9$ vezes.",
+        "C": "$27$ vezes.",
+        "D": "$6$ vezes.",
+        "E": "$18$ vezes."
+      },
+      "answer": "B",
+      "resolution": "A massa segue o volume: $k^3 = 27 \\implies k = 3$. A área superficial segue $k^2 = 3^2 = 9$ vezes maior (alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t05-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um reservatório em formato de cone circular reto com vértice voltado para baixo demora exatamente $2$ minutos para encher até a metade de sua altura sob uma torneira de vazão constante.",
+      "command": "Mantendo a mesma vazão constante, quantos minutos **adicionais** (a partir da metade da altura) serão necessários para encher completamente o restante do reservatório?",
+      "options": {
+        "A": "$2$ minutos.",
+        "B": "$6$ minutos.",
+        "C": "$14$ minutos.",
+        "D": "$16$ minutos.",
+        "E": "$8$ minutos."
+      },
+      "answer": "C",
+      "resolution": "Metade da altura equivale a $1/8$ do volume (levou $2\\text{ min}$). Faltam $7/8$ do volume ($7$ vezes mais volume!), logo serão necessários $7 \\cdot 2 = 14$ minutos adicionais (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t05-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C3-H11",
+      "context": "Um arquiteto constrói a maquete de um reservatório na escala linear $1:20$. Ao encher a maquete completamente com água, ele mede um volume de $500\\text{ mL}$ ($0{,}5\\text{ L}$).",
+      "command": "Qual será a capacidade real, em litros, desse reservatório em tamanho natural?",
+      "options": {
+        "A": "$10\\text{ L}$",
+        "B": "$200\\text{ L}$",
+        "C": "$2\\,000\\text{ L}$",
+        "D": "$4\\,000\\text{ L}$",
+        "E": "$8\\,000\\text{ L}$"
+      },
+      "answer": "D",
+      "resolution": "Com fator linear $k = 20$, o volume escala por $k^3 = 20^3 = 8\\,000$: $V_{\\text{real}} = 0{,}5\\text{ L} \\cdot 8\\,000 = 4\\,000\\text{ L}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t05-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um frasco de perfume em formato de pirâmide quadrangular reta (vértice voltado para **cima**, apoiada na base larga) está com líquido até $1/3$ de sua altura total (medida a partir do fundo). Sua capacidade total é de $54\\text{ mL}$.",
+      "command": "Qual é o volume de perfume contido nesse frasco?",
+      "options": {
+        "A": "$2\\text{ mL}$",
+        "B": "$18\\text{ mL}$",
+        "C": "$16\\text{ mL}$",
+        "D": "$36\\text{ mL}$",
+        "E": "$38\\text{ mL}$"
+      },
+      "answer": "E",
+      "resolution": "Como o vértice está para cima, a parte **vazia** no topo é a pirâmide semelhante de altura $h_{\\text{vazio}} = 1 - \\frac{1}{3} = \\frac{2}{3}H$. Volume vazio: $(2/3)^3 \\cdot 54 = \\frac{8}{27} \\cdot 54 = 16\\text{ mL}$. Logo o volume de perfume (tronco inferior) é $54 - 16 = 38\\text{ mL}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t05-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma taça cônica de altura $H = 12\\text{ cm}$ (vértice para baixo) precisa ser preenchida com exatamente $1/8$ de seu volume total com um licor denso e, em seguida, completada até $27/64$ do volume total com uma segunda camada de bebida.",
+      "command": "A qual altura (medida a partir do vértice inferior) estará a superfície da segunda camada de bebida?",
+      "options": {
+        "A": "$9\\text{ cm}$",
+        "B": "$6\\text{ cm}$",
+        "C": "$8\\text{ cm}$",
+        "D": "$10\\text{ cm}$",
+        "E": "$7{,}5\\text{ cm}$"
+      },
+      "answer": "A",
+      "resolution": "De $(h/H)^3 = \\frac{27}{64}$, extraímos a raiz cúbica: $\\frac{h}{12} = \\frac{3}{4} \\implies h = 12 \\cdot \\frac{3}{4} = 9\\text{ cm}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t05-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um cone reto de altura $H = 15\\text{ cm}$ é cortado por dois planos paralelos à base: o primeiro a $5\\text{ cm}$ do vértice e o segundo a $10\\text{ cm}$ do vértice, dividindo o cone em três fatias (ponta superior $V_1$, fatia central $V_2$ e fatia inferior $V_3$).",
+      "command": "Qual é a razão entre os volumes das três fatias ($V_1 : V_2 : V_3$), de cima para baixo?",
+      "options": {
+        "A": "$1 : 2 : 3$",
+        "B": "$1 : 7 : 19$",
+        "C": "$1 : 4 : 9$",
+        "D": "$1 : 8 : 27$",
+        "E": "$1 : 7 : 27$"
+      },
+      "answer": "B",
+      "resolution": "Os volumes acumulados a partir do vértice crescem como os cubos $(1/3)^3 = 1/27$, $(2/3)^3 = 8/27$ e $(3/3)^3 = 27/27$. Subtraindo fatia a fatia: $V_1 = 1$, $V_2 = 8 - 1 = 7$ e $V_3 = 27 - 8 = 19$. Razão: $1 : 7 : 19$ (alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t05-l01-c01",
+      "kind": "formula",
+      "front": "Para dois sólidos semelhantes de razão linear $k$, quais são as razões entre suas áreas e entre seus volumes (e massas)?",
+      "back": "Áreas (tinta/rótulo): **$k^2$** · Volumes/Capacidades/Massas: **$k^3$**."
+    },
+    {
+      "id": "mat-n3-t05-l01-c02",
+      "kind": "relacao",
+      "front": "Ao cortar um cone ou pirâmide na metade da altura ($k = 1/2$), qual fração do volume fica na ponta e qual fração fica no tronco?",
+      "back": "Ponta: **$\\frac{1}{8}$** ($12{,}5\\%$). Tronco: **$\\frac{7}{8}$** ($87{,}5\\%$) — o tronco tem $7$ vezes o volume da ponta!"
+    },
+    {
+      "id": "mat-n3-t05-l01-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em uma secção paralela à base de um cone ou pirâmide, a partir de onde se mede $k = h/H$?",
+      "back": "Sempre a partir do **VÉRTICE (ponta)**! Se o vértice estiver para cima e o líquido no fundo, calcule primeiro a fração do **ar vazio** no topo!"
+    },
+    {
+      "id": "mat-n3-t05-l01-c04",
+      "kind": "formula",
+      "front": "Para que uma taça cônica (vértice para baixo) de altura $H$ contenha uma fração $p$ do volume total, qual deve ser a altura $h$ do líquido?",
+      "back": "$h = H \\cdot \\sqrt[3]{p}$ (ex.: para $p = 1/2$, $h = H/\\sqrt[3]{2} \\approx 0{,}794 H$)."
+    },
+    {
+      "id": "mat-n3-t05-l01-c05",
+      "kind": "relacao",
+      "front": "Ao dividir a altura de um cone em $3$ partes iguais por planos paralelos à base, qual é a proporção dos volumes das $3$ fatias ($V_1 : V_2 : V_3$)?",
+      "back": "**$1 : 7 : 19$** (diferenças dos cubos consecutivos: $1^3 = 1$, $2^3 - 1^3 = 7$, $3^3 - 2^3 = 19$!)."
+    },
+    {
+      "id": "mat-n3-t05-l01-c06",
+      "kind": "definicao",
+      "front": "O tronco de uma pirâmide (ou de um cone) é geometricamente semelhante ao sólido original inteiro?",
+      "back": "**Não!** Apenas a **ponta** com o vértice é semelhante ao sólido inteiro; o volume do tronco é sempre $V_{\\text{tronco}} = (1 - k^3)V$."
+    }
+  ]
+}

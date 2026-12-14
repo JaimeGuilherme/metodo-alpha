@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t03-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Coeficiente angular, equações da reta e interseção",
+  "subtitle": "Declividade m = Δy/Δx = tg θ, equações ponto-declividade, reduzida, geral e interseção de retas",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular o coeficiente angular $m = \\frac{\\Delta y}{\\Delta x} = \\operatorname{tg}\\theta$ a partir de dois pontos ou do ângulo de inclinação $\\theta$ com o eixo $x$.",
+    "Escrever e converter com fluência as três formas da equação da reta: **ponto-declividade** ($y - y_0 = m(x - x_0)$), **reduzida** ($y = mx + n$) e **geral** ($ax + by + c = 0$).",
+    "Determinar o ponto de interseção entre duas retas concorrentes e reconhecer retas horizontais ($y = k$) e verticais ($x = k$)."
+  ],
+  "prerequisites": ["mat-n3-t03-l01"],
+  "theory": {
+    "hook": "Toda trajetória retilínea em um radar, toda rampa de acessibilidade e toda fronteira linear em um mapa obedecem a uma única família de equações. Dominar o trio **$m = \\Delta y/\\Delta x$**, **equação ponto-declividade** e **conversão para forma geral** é a chave mestra de toda a Geometria Analítica!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Coeficiente Angular e as Três Formas da Equação da Reta",
+        "latex": "m = \\frac{y_2 - y_1}{x_2 - x_1} = \\operatorname{tg}\\theta, \\qquad y - y_0 = m(x - x_0), \\qquad y = mx + n, \\qquad ax + by + c = 0",
+        "variables": [
+          { "symbol": "m", "meaning": "Coeficiente angular (declividade): m > 0 crescente (θ agudo), m < 0 decrescente (θ obtuso), m = 0 horizontal", "unitSI": "adimensional" },
+          { "symbol": "n", "meaning": "Coeficiente linear: ordenada onde a reta corta o eixo y, ou seja, ponto (0, n)", "unitSI": "unid. de y" },
+          { "symbol": "a, b, c", "meaning": "Coeficientes da equação geral; isolando y, obtém-se imediatamente m = −a/b e n = −c/b (para b ≠ 0)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "O ângulo $\\theta \\in [0^\\circ, 180^\\circ)$ é medido no sentido anti-horário a partir do eixo $x$ positivo: $45^\\circ \\to m = 1$, $60^\\circ \\to m = \\sqrt{3}$, $135^\\circ \\to m = -1$, $120^\\circ \\to m = -\\sqrt{3}$.",
+        "conditions": "Retas **verticais** ($x = k$, $\\theta = 90^\\circ$) **não possuem coeficiente angular $m$** (pois $\\operatorname{tg}90^\\circ$ não existe e $\\Delta x = 0$), mas continuam tendo equação geral perfeitamente válida ($x - k = 0$)!"
+      },
+      {
+        "type": "concept",
+        "title": "A Equação Segmentária e a Leitura Geométrica da Inclinação",
+        "intuition": "A forma ponto-declividade **$y - y_0 = m(x - x_0)$** ('Yoyô-mi-xôxô') é a mais rápida de montar: basta $1$ ponto e a inclinação $m$. Já quando o gráfico mostra os dois cortes nos eixos — $(p, 0)$ no eixo $x$ e $(0, q)$ no eixo $y$ — a **equação segmentária** $\\frac{x}{p} + \\frac{y}{q} = 1$ entrega a equação da reta em uma única linha!",
+        "formalDefinition": "Dadas duas retas concorrentes ($m_1 \\neq m_2$), o **ponto de interseção** é simplesmente a solução única $(x, y)$ do sistema linear $2 \\times 2$ formado por suas equações.",
+        "figure": {
+          "src": "figures/n3-t03-reta-inclinacao.svg",
+          "alt": "Reta crescente no plano cartesiano passando por A e B com triângulo de catetos Δx e Δy, ângulo θ, corte n no eixo y e resumo das equações ponto-declividade, reduzida e geral."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá uma reta na forma geral ax + by + c = 0 (ex.: 3x + 2y − 10 = 0) e pede a inclinação m.",
+        "rule": "Isole $y$ (ou use direto **$m = -\\frac{a}{b}$**): em $3x + 2y - 10 = 0$, $m = -\\frac{3}{2}$! Nunca pegue o coeficiente $a$ de $x$ antes de isolar $y$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t03-l02-ex01",
+      "title": "Equação da reta por ponto e ângulo de inclinação obtuso",
+      "statement": "Determine a equação reduzida e a equação geral da reta que passa pelo ponto P(4, 1) e forma um ângulo de 135° com o sentido positivo do eixo x.",
+      "extractedData": [
+        "$P(4, 1)$ · Inclinação: $\\theta = 135^\\circ \\implies m = \\operatorname{tg}(135^\\circ) = -1$"
+      ],
+      "strategy": "Obter $m = -1$, aplicar $y - y_0 = m(x - x_0)$ e reorganizar nas formas reduzida e geral.",
+      "steps": [
+        {
+          "reasoning": "Substituímos $(x_0, y_0) = (4, 1)$ e $m = -1$ na equação ponto-declividade:",
+          "expression": "$y - 1 = -1(x - 4) \\implies y - 1 = -x + 4 \\implies y = -x + 5\\text{ (reduzida)}$"
+        },
+        {
+          "reasoning": "Passamos tudo para o primeiro membro para obter a equação geral:",
+          "expression": "$x + y - 5 = 0\\text{ (geral)}$"
+        }
+      ],
+      "sanityCheck": "Testando $P(4, 1)$ em $x + y - 5 = 0$: $4 + 1 - 5 = 0$ ✓; e $m = -a/b = -1/1 = -1 = \\operatorname{tg}135^\\circ$ ✓!",
+      "conclusion": "Equação reduzida: y = −x + 5; equação geral: x + y − 5 = 0."
+    },
+    {
+      "id": "mat-n3-t03-l02-ex02",
+      "title": "Reta pelos cortes nos eixos (equação segmentária) e interseção",
+      "statement": "Uma reta r corta o eixo x em (6, 0) e o eixo y em (0, 4). Determine sua equação geral e o ponto onde ela cruza a reta s: y = x.",
+      "extractedData": [
+        "Cortes de $r$: $p = 6$ (eixo $x$) e $q = 4$ (eixo $y$) · Reta $s$: $y = x$"
+      ],
+      "strategy": "Usar a equação segmentária $\\frac{x}{6} + \\frac{y}{4} = 1$, eliminar denominadores e substituir $y = x$ para achar a interseção.",
+      "steps": [
+        {
+          "reasoning": "Montamos a equação segmentária e multiplicamos por $\\text{MMC}(6, 4) = 12$:",
+          "expression": "$\\frac{x}{6} + \\frac{y}{4} = 1 \\implies 2x + 3y = 12 \\implies 2x + 3y - 12 = 0$"
+        },
+        {
+          "reasoning": "Substituímos $y = x$ na equação de $r$ para encontrar o cruzamento:",
+          "expression": "$2x + 3x = 12 \\implies 5x = 12 \\implies x = 2{,}4 \\implies P(2{,}4;\\; 2{,}4)$"
+        }
+      ],
+      "sanityCheck": "Confira $2(2{,}4) + 3(2{,}4) = 4{,}8 + 7{,}2 = 12$ ✓! Em 2 linhas fechou tudo.",
+      "conclusion": "A equação geral é 2x + 3y − 12 = 0 e o ponto de interseção é (2,4; 2,4)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t03-l02-tr01",
+      "title": "Ler o coeficiente 'a' da forma geral ax + by + c = 0 como se fosse a declividade m",
+      "mistake": "Na reta $4x + 2y - 6 = 0$, afirmar que o coeficiente angular é $m = 4$ (quando na verdade $y = -2x + 3 \\implies m = -2$!).",
+      "fix": "Na forma geral, **$m = -\\frac{a}{b}$** (com sinal invertido e dividido por $b$)! Na dúvida, isole $y$ em $2$ segundos."
+    },
+    {
+      "id": "mat-n3-t03-l02-tr02",
+      "title": "Inverter Δx/Δy no lugar de Δy/Δx ao calcular m",
+      "mistake": "Para $A(1, 2)$ e $B(5, 4)$, calcular $m = \\frac{5 - 1}{4 - 2} = 2$ em vez de $\\frac{4 - 2}{5 - 1} = \\frac{1}{2}$.",
+      "fix": "Declividade é sempre **sobe/anda** ($\\frac{\\Delta y}{\\Delta x}$): variação vertical em cima, variação horizontal embaixo!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t03-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "O coeficiente angular $m$ da reta que passa pelos pontos $A(2, 5)$ e $B(6, 13)$ é:",
+      "options": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$2$",
+        "C": "$4$",
+        "D": "$-2$",
+        "E": "$8$"
+      },
+      "answer": "B",
+      "resolution": "$m = \\frac{13 - 5}{6 - 2} = \\frac{8}{4} = 2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t03-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A equação geral da reta é $6x + 3y - 12 = 0$. Seus coeficientes angular ($m$) e linear ($n$) são, respectivamente:",
+      "options": {
+        "A": "$6$ e $-12$.",
+        "B": "$2$ e $4$.",
+        "C": "$-2$ e $-4$.",
+        "D": "$2$ e $-4$.",
+        "E": "$-2$ e $4$."
+      },
+      "answer": "E",
+      "resolution": "Isolando $y$: $3y = -6x + 12 \\implies y = -2x + 4$. Logo $m = -2$ e $n = 4$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t03-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A equação reduzida da reta que passa por $P(2, 3)$ com inclinação de $45^\\circ$ em relação ao eixo $x$ positivo é:",
+      "options": {
+        "A": "$y = x + 3$",
+        "B": "$y = -x + 5$",
+        "C": "$y = x + 1$",
+        "D": "$y = 2x - 1$",
+        "E": "$y = x - 1$"
+      },
+      "answer": "C",
+      "resolution": "$m = \\operatorname{tg}(45^\\circ) = 1$. Usando $y - 3 = 1(x - 2) \\implies y = x + 1$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t03-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Qual é o ponto de interseção entre as retas $r: 2x + y = 7$ e $s: x - y = 2$?",
+      "options": {
+        "A": "$(2, 3)$",
+        "B": "$(4, -1)$",
+        "C": "$(1, 5)$",
+        "D": "$(3, 1)$",
+        "E": "$(3, 2)$"
+      },
+      "answer": "D",
+      "resolution": "Somando as duas equações: $3x = 9 \\implies x = 3$. Substituindo em $x - y = 2$: $y = 1$. Ponto: $(3, 1)$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t03-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "No projeto de uma ciclovia em um mapa cartesiano, um trecho retilíneo liga a avenida horizontal no ponto $(8, 0)$ até a avenida vertical no ponto $(0, 4)$.",
+      "command": "Qual equação geral descreve exatamente esse trecho retilíneo da ciclovia?",
+      "options": {
+        "A": "$2x + y - 8 = 0$",
+        "B": "$x - 2y - 8 = 0$",
+        "C": "$x + 2y + 8 = 0$",
+        "D": "$4x + 8y - 1 = 0$",
+        "E": "$x + 2y - 8 = 0$"
+      },
+      "answer": "E",
+      "resolution": "Pela equação segmentária: $\\frac{x}{8} + \\frac{y}{4} = 1$. Multiplicando por $8$: $x + 2y = 8 \\implies x + 2y - 8 = 0$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t03-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um radar aéreo detecta dois aviões voando na mesma altitude em rotas retilíneas: o avião 1 segue a reta $y = 2x - 1$ e o avião 2 segue a reta $y = -x + 8$.",
+      "command": "Quais são as coordenadas do ponto de cruzamento dessas duas rotas no radar?",
+      "options": {
+        "A": "$(3, 5)$",
+        "B": "$(5, 3)$",
+        "C": "$(2, 3)$",
+        "D": "$(4, 7)$",
+        "E": "$(3, 6)$"
+      },
+      "answer": "A",
+      "resolution": "Igualando $y$: $2x - 1 = -x + 8 \\implies 3x = 9 \\implies x = 3$, logo $y = 2(3) - 1 = 5$. Cruzamento em $(3, 5)$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t03-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma rampa de acesso parte da origem $(0, 0)$ e sobe em linha reta formando um ângulo de $30^\\circ$ com o eixo horizontal $x$. Um pilar vertical de sustentação será instalado na posição $x = 6\\sqrt{3}\\text{ m}$.",
+      "command": "Qual deve ser a altura $y$ desse pilar até tocar a rampa?",
+      "options": {
+        "A": "$3\\text{ m}$",
+        "B": "$6\\text{ m}$",
+        "C": "$6\\sqrt{3}\\text{ m}$",
+        "D": "$18\\text{ m}$",
+        "E": "$3\\sqrt{3}\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "O coeficiente angular é $m = \\operatorname{tg}(30^\\circ) = \\frac{\\sqrt{3}}{3}$, logo a reta é $y = \\frac{\\sqrt{3}}{3}x$. Para $x = 6\\sqrt{3}$: $y = \\frac{\\sqrt{3}}{3} \\cdot 6\\sqrt{3} = \\frac{18}{3} = 6\\text{ m}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t03-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "A reta $r$ passa pelos pontos $A(-1, 5)$ e $B(3, -3)$. Deseja-se saber exatamente onde essa reta cruza o eixo horizontal das abscissas (eixo $x$).",
+      "command": "Qual é a abscissa do ponto em que a reta $r$ corta o eixo $x$?",
+      "options": {
+        "A": "$x = 3$",
+        "B": "$x = 2$",
+        "C": "$x = 1{,}5$",
+        "D": "$x = -1{,}5$",
+        "E": "$x = 2{,}5$"
+      },
+      "answer": "C",
+      "resolution": "$m = \\frac{-3 - 5}{3 - (-1)} = \\frac{-8}{4} = -2$. Pela ponto-declividade em $B(3, -3)$: $y + 3 = -2(x - 3) \\implies y = -2x + 3$. No eixo $x$ ($y = 0$): $-2x + 3 = 0 \\implies x = 1{,}5$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t03-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um triângulo é delimitado pelo eixo $x$ ($y = 0$), pelo eixo $y$ ($x = 0$) e pela reta $r: 3x + 4y - 24 = 0$ no 1º quadrante.",
+      "command": "Qual é a área desse triângulo delimitado pelos eixos e pela reta $r$?",
+      "options": {
+        "A": "$12$",
+        "B": "$48$",
+        "C": "$18$",
+        "D": "$24$",
+        "E": "$36$"
+      },
+      "answer": "D",
+      "resolution": "Achamos os cortes nos eixos: em $y = 0$, $3x = 24 \\implies x = 8$; em $x = 0$, $4y = 24 \\implies y = 6$. Os catetos do triângulo retângulo medem $8$ e $6$, logo $A = \\frac{8 \\cdot 6}{2} = 24$ (alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t03-l02-c01",
+      "kind": "formula",
+      "front": "Quais são as equações ponto-declividade, reduzida, geral e segmentária de uma reta?",
+      "back": "$y - y_0 = m(x - x_0)$ · $y = mx + n$ · $ax + by + c = 0$ · $\\frac{x}{p} + \\frac{y}{q} = 1$."
+    },
+    {
+      "id": "mat-n3-t03-l02-c02",
+      "kind": "formula",
+      "front": "Como extrair o coeficiente angular $m$ diretamente da equação geral $ax + by + c = 0$ (com $b \\neq 0$)?",
+      "back": "$m = -\\frac{a}{b}$ (e o coeficiente linear é $n = -\\frac{c}{b}$)."
+    },
+    {
+      "id": "mat-n3-t03-l02-c03",
+      "kind": "definicao",
+      "front": "Como o sinal de $m = \\operatorname{tg}\\theta$ relaciona-se ao ângulo de inclinação $\\theta$ da reta com o eixo $x$ positivo?",
+      "back": "$m > 0$: crescente ($\\theta$ agudo); $m < 0$: decrescente ($\\theta$ obtuso); $m = 0$: horizontal; $m$ não existe: vertical ($x = k$)."
+    },
+    {
+      "id": "mat-n3-t03-l02-c04",
+      "kind": "relacao",
+      "front": "Quais são os coeficientes angulares para inclinações notáveis de $30^\\circ, 45^\\circ, 60^\\circ, 120^\\circ, 135^\\circ$ e $150^\\circ$?",
+      "back": "$30^\\circ: \\frac{\\sqrt{3}}{3}$ · $45^\\circ: 1$ · $60^\\circ: \\sqrt{3}$ · $120^\\circ: -\\sqrt{3}$ · $135^\\circ: -1$ · $150^\\circ: -\\frac{\\sqrt{3}}{3}$."
+    },
+    {
+      "id": "mat-n3-t03-l02-c05",
+      "kind": "relacao",
+      "front": "Como calcular rapidamente a área do triângulo formado pelos eixos coordenados e uma reta $ax + by + c = 0$ ($a, b, c \\neq 0$)?",
+      "back": "Ache os dois cortes $p$ (com $y = 0$) e $q$ (com $x = 0$) e faça $A = \\frac{|p \\cdot q|}{2}$."
+    },
+    {
+      "id": "mat-n3-t03-l02-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: uma reta vertical como $x = 5$ tem equação reduzida $y = mx + n$?",
+      "back": "**Não!** Retas verticais não têm coeficiente angular ($\\operatorname{tg}90^\\circ$ não existe); sua equação é apenas $x = 5$ (ou $x - 5 = 0$)."
+    }
+  ]
+}

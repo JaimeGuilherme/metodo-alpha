@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t03-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Paralelismo, perpendicularidade e simetria de ponto em relação a reta",
+  "subtitle": "Critérios m₁ = m₂ e m₁·m₂ = −1, mediatriz de segmento, projeção ortogonal e ponto simétrico em espelho",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Identificar retas **paralelas** ($m_1 = m_2$), **coincidentes** ($m_1 = m_2, n_1 = n_2$) e **perpendiculares** ($m_1 \\cdot m_2 = -1$, ou 'inverte a fração e troca o sinal').",
+    "Determinar a equação da **mediatriz** de um segmento $AB$ (reta perpendicular a $AB$ passando pelo ponto médio $M$).",
+    "Encontrar a projeção ortogonal $Q$ e o ponto simétrico $P'$ de um ponto $P$ em relação a uma reta $r$ (reflexão óptica e caminhos mínimos)."
+  ],
+  "prerequisites": ["mat-n3-t03-l02"],
+  "theory": {
+    "hook": "Em um projeto urbano com ruas perpendiculares ou em um problema de reflexão de um raio de luz em um espelho plano, basta uma regra de 2 segundos: se uma reta tem inclinação $m_1 = \\frac{2}{3}$, qualquer reta perpendicular a ela tem inclinação **$m_2 = -\\frac{3}{2}$** — inverte a fração e troca o sinal!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Condições de Paralelismo e Perpendicularidade entre Retas",
+        "latex": "r \\parallel s \\iff m_r = m_s, \\qquad r \\perp s \\iff m_r \\cdot m_s = -1 \\iff m_s = -\\frac{1}{m_r}",
+        "variables": [
+          { "symbol": "m_r, m_s", "meaning": "Coeficientes angulares das retas não verticais r e s", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Na forma geral $ax + by + c = 0$: (1) toda reta **paralela** conserva $(a, b)$ mudando apenas $c$: **$ax + by + k = 0$**; (2) toda reta **perpendicular** troca $a$ e $b$ e inverte um sinal: **$bx - ay + k = 0$**!",
+        "conditions": "Caso especial dos eixos: qualquer reta **horizontal** ($y = c_1$, $m = 0$) é perpendicular a qualquer reta **vertical** ($x = c_2$, $m$ indefinido)!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Mediatriz de um Segmento e Simétrico de um Ponto em Relação a uma Reta",
+        "steps": [
+          "**Mediatriz de $AB$:** (1) ache o ponto médio $M$ de $AB$; (2) calcule $m_{AB}$ e inverta/troque o sinal para obter $m_{\\perp} = -1/m_{AB}$; (3) monte a reta por $M$ com inclinação $m_{\\perp}$.",
+          "**Projeção ortogonal $Q$ de $P$ sobre $r$:** monte a reta perpendicular $s$ passando por $P$ e ache a interseção $Q = r \\cap s$.",
+          "**Simétrico (reflexo) $P'$ de $P$ em relação a $r$:** como $Q$ é exatamente o ponto médio entre $P$ e $P'$, aplique **$P' = 2Q - P$**!"
+        ],
+        "summary": "O atalho na forma geral ($ax + by + k = 0$ para paralela e $bx - ay + k = 0$ para perpendicular) economiza metade do tempo — basta substituir o ponto dado $(x_0, y_0)$ para achar $k$!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede o reflexo de um ponto P(a, b) em relação à bissetriz y = x ou em relação aos eixos coordenados.",
+        "rule": "Não faça conta longa! Em relação ao **eixo $x$**: $(a, -b)$; em relação ao **eixo $y$**: $(-a, b)$; em relação à **bissetriz $y = x$**: **$(b, a)$** (troca $x$ por $y$!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t03-l03-ex01",
+      "title": "Reta paralela e reta perpendicular pelo atalho da forma geral",
+      "statement": "Dada a reta r: 3x − 4y + 5 = 0 e o ponto P(2, 1), determine: (a) a equação da reta paralela a r passando por P; (b) a equação da reta perpendicular a r passando por P.",
+      "extractedData": [
+        "Reta $r$: $3x - 4y + 5 = 0$ · Ponto $P(2, 1)$"
+      ],
+      "strategy": "Usar os modelos diretos na forma geral ($3x - 4y + k_1 = 0$ para paralela e $4x + 3y + k_2 = 0$ para perpendicular) substituindo $P(2, 1)$ para achar $k_1$ e $k_2$.",
+      "steps": [
+        {
+          "reasoning": "(a) Paralela mantém $3x - 4y + k_1 = 0$; substituindo $(2, 1)$:",
+          "expression": "$3(2) - 4(1) + k_1 = 0 \\implies 2 + k_1 = 0 \\implies k_1 = -2 \\implies 3x - 4y - 2 = 0$"
+        },
+        {
+          "reasoning": "(b) Perpendicular troca $3$ e $-4$ invertendo um sinal ($4x + 3y + k_2 = 0$); substituindo $(2, 1)$:",
+          "expression": "$4(2) + 3(1) + k_2 = 0 \\implies 11 + k_2 = 0 \\implies k_2 = -11 \\implies 4x + 3y - 11 = 0$"
+        }
+      ],
+      "sanityCheck": "$m_r = 3/4$; $m_{\\parallel} = 3/4$ ✓; $m_{\\perp} = -4/3$, e $(3/4)(-4/3) = -1$ ✓! Ambas passam por $(2, 1)$.",
+      "conclusion": "Paralela: 3x − 4y − 2 = 0; perpendicular: 4x + 3y − 11 = 0."
+    },
+    {
+      "id": "mat-n3-t03-l03-ex02",
+      "title": "Projeção ortogonal e simétrico de um ponto em relação a uma reta",
+      "statement": "Determine as coordenadas do ponto simétrico P' de P(1, 5) em relação à reta r: x − y + 2 = 0.",
+      "extractedData": [
+        "$P(1, 5)$ · Reta espelho $r$: $x - y + 2 = 0$ ($m_r = 1$)"
+      ],
+      "strategy": "Montar a reta perpendicular $s$ por $P$, encontrar o pé da perpendicular $Q = r \\cap s$ e aplicar $P' = 2Q - P$.",
+      "steps": [
+        {
+          "reasoning": "A perpendicular $s$ tem $m_s = -1$ e passa por $(1, 5)$: $x + y - 6 = 0$. Resolvemos o sistema com $r$ ($x - y = -2$ e $x + y = 6$):",
+          "expression": "$2x = 4 \\implies x_Q = 2, \\qquad y_Q = 4 \\implies Q(2, 4)$"
+        },
+        {
+          "reasoning": "Como $Q(2, 4)$ é o ponto médio de $PP'$, calculamos $P' = 2Q - P$:",
+          "expression": "$P' = (2 \\cdot 2 - 1,\\; 2 \\cdot 4 - 5) = (3, 3)$"
+        }
+      ],
+      "sanityCheck": "O ponto médio de $P(1,5)$ e $P'(3,3)$ é $(2,4) \\in r$ ($2 - 4 + 2 = 0$ ✓), e a declividade de $PP'$ é $\\frac{3-5}{3-1} = -1 \\perp r$ ✓!",
+      "conclusion": "O ponto simétrico de P(1, 5) em relação à reta r é P'(3, 3)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t03-l03-tr01",
+      "title": "Apenas trocar o sinal ou apenas inverter a fração na perpendicularidade",
+      "mistake": "Para uma reta de inclinação $m_1 = 2$, achar que a perpendicular tem $m_2 = -2$ (esqueceu de inverter!) ou $m_2 = +1/2$ (esqueceu de trocar o sinal!).",
+      "fix": "São **duas ações juntas**: **inverte E troca o sinal** ($2 \\to -1/2$), conferindo sempre se o produto $m_1 \\cdot m_2 = -1$!"
+    },
+    {
+      "id": "mat-n3-t03-l03-tr02",
+      "title": "Parar na projeção ortogonal Q quando a questão pede o ponto simétrico P'",
+      "mistake": "Achar a interseção $Q(2, 4)$ da perpendicular com o espelho e marcar $(2, 4)$ como resposta do reflexo.",
+      "fix": "$Q$ está **sobre** o espelho! O reflexo $P'$ está do outro lado, à mesma distância: sempre finalize com **$P' = 2Q - P$**."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t03-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A reta $r$ tem equação $y = \\frac{3}{5}x - 2$. O coeficiente angular de qualquer reta **perpendicular** a $r$ é:",
+      "options": {
+        "A": "$\\frac{3}{5}$",
+        "B": "$-\\frac{3}{5}$",
+        "C": "$-\\frac{5}{3}$",
+        "D": "$\\frac{5}{3}$",
+        "E": "$-\\frac{1}{5}$"
+      },
+      "answer": "C",
+      "resolution": "Invertendo e trocando o sinal de $3/5$: $m_\\perp = -\\frac{5}{3}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t03-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Qual é a equação reduzida da reta paralela a $y = 4x - 7$ que passa pelo ponto $P(1, 9)$?",
+      "options": {
+        "A": "$y = 4x + 5$",
+        "B": "$y = 4x - 5$",
+        "C": "$y = -\\frac{1}{4}x + 9$",
+        "D": "$y = 4x + 9$",
+        "E": "$y = 4x + 13$"
+      },
+      "answer": "A",
+      "resolution": "Mesmo coeficiente angular $m = 4$: $y - 9 = 4(x - 1) \\implies y = 4x + 5$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t03-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "As retas $r: kx + 2y - 6 = 0$ e $s: 3x - 6y + 1 = 0$ são **paralelas**. O valor real da constante $k$ é:",
+      "options": {
+        "A": "$1$",
+        "B": "$-3$",
+        "C": "$6$",
+        "D": "$3$",
+        "E": "$-1$"
+      },
+      "answer": "E",
+      "resolution": "Igualamos os coeficientes angulares ($m = -a/b$): $-\\frac{k}{2} = -\\frac{3}{-6} = \\frac{1}{2} \\implies k = -1$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t03-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Para que as retas $r: y = 2x + 3$ e $s: kx + 4y - 8 = 0$ sejam **perpendiculares**, o valor de $k$ deve ser:",
+      "options": {
+        "A": "$2$",
+        "B": "$-2$",
+        "C": "$8$",
+        "D": "$-8$",
+        "E": "$4$"
+      },
+      "answer": "A",
+      "resolution": "Como $m_r = 2$, precisamos de $m_s = -\\frac{1}{2}$. Em $s$, $m_s = -\\frac{k}{4}$. Logo $-\\frac{k}{4} = -\\frac{1}{2} \\implies k = 2$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t03-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "No projeto de um loteamento, a avenida principal segue a reta $r: x - 2y + 4 = 0$. Uma rua transversal **perpendicular** à avenida principal deve cruzar o marco $P(3, 5)$.",
+      "command": "Qual equação geral representa essa rua transversal?",
+      "options": {
+        "A": "$x - 2y + 7 = 0$",
+        "B": "$2x + y - 11 = 0$",
+        "C": "$2x - y - 1 = 0$",
+        "D": "$x + 2y - 13 = 0$",
+        "E": "$2x + y + 11 = 0$"
+      },
+      "answer": "B",
+      "resolution": "Pelo atalho da perpendicular na forma geral ($2x + y + k = 0$), substituímos $P(3, 5)$: $2(3) + 5 + k = 0 \\implies k = -11$. Logo $2x + y - 11 = 0$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t03-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Dois pontos de coleta de água ficam em $A(2, 1)$ e $B(6, 5)$ em um mapa cartesiano. Uma cerca retilínea será construída exatamente sobre a **mediatriz** do segmento $AB$ (todos os pontos equidistantes de $A$ e $B$).",
+      "command": "Qual é a equação reduzida dessa mediatriz?",
+      "options": {
+        "A": "$y = x - 1$",
+        "B": "$y = -x + 5$",
+        "C": "$y = -x + 7$",
+        "D": "$y = -x + 3$",
+        "E": "$y = x + 3$"
+      },
+      "answer": "C",
+      "resolution": "Ponto médio: $M = (4, 3)$. Declividade de $AB$: $m_{AB} = \\frac{5 - 1}{6 - 2} = 1$, logo $m_\\perp = -1$. Reta por $M(4, 3)$: $y - 3 = -1(x - 4) \\implies y = -x + 7$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t03-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um braço de conexão sai de uma torre localizada em $P(4, 2)$ e deve ligar-se perpendicularmente (pelo caminho mais curto) a uma tubulação retilínea de equação $y = x$.",
+      "command": "Quais são as coordenadas do ponto $Q$ onde ocorre essa conexão perpendicular na tubulação?",
+      "options": {
+        "A": "$(2, 2)$",
+        "B": "$(4, 4)$",
+        "C": "$(2, 4)$",
+        "D": "$(3, 3)$",
+        "E": "$(3, 2)$"
+      },
+      "answer": "D",
+      "resolution": "A perpendicular a $y = x$ ($m = 1$) tem $m_\\perp = -1$ e passa por $(4, 2)$: $y - 2 = -(x - 4) \\implies x + y = 6$. Cruzando com $y = x$: $2x = 6 \\implies x = 3, y = 3 \\implies Q(3, 3)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t03-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um laser parte do ponto $A(0, 2)$, reflete em um espelho plano colocado ao longo do eixo $x$ ($y = 0$) e atinge o sensor no ponto $B(8, 4)$ percorrendo o caminho de comprimento mínimo (princípio da reflexão: o caminho mínimo equivale ao segmento reto de $A$ até o reflexo $B'$ de $B$ no eixo $x$).",
+      "command": "Qual é o comprimento total mínimo percorrido por esse feixe de laser de $A$ até $B$?",
+      "options": {
+        "A": "$8$",
+        "B": "$6\\sqrt{2}$",
+        "C": "$12$",
+        "D": "$2\\sqrt{13}$",
+        "E": "$10$"
+      },
+      "answer": "E",
+      "resolution": "O reflexo de $B(8, 4)$ no eixo $x$ é $B'(8, -4)$. A distância em linha reta de $A(0, 2)$ até $B'(8, -4)$ vale $d_{AB'} = \\sqrt{(8 - 0)^2 + (-4 - 2)^2} = \\sqrt{64 + 36} = \\sqrt{100} = 10$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t03-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em um projeto gráfico, um ponto $P(2, 0)$ é refletido simetricamente em relação à reta espelho $r: y = x + 4$, gerando a imagem $P'$.",
+      "command": "Quais são as coordenadas do ponto imagem $P'$?",
+      "options": {
+        "A": "$(-4, 6)$",
+        "B": "$(-2, 4)$",
+        "C": "$(-1, 3)$",
+        "D": "$(0, 2)$",
+        "E": "$(-4, 4)$"
+      },
+      "answer": "A",
+      "resolution": "A perpendicular a $y = x + 4$ ($m = 1$) por $P(2, 0)$ tem $m_\\perp = -1$: $y = -x + 2$. Interseção $Q$: $x + 4 = -x + 2 \\implies 2x = -2 \\implies x_Q = -1, y_Q = 3 \\implies Q(-1, 3)$. Simétrico: $P' = 2Q - P = (2(-1) - 2,\\; 2(3) - 0) = (-4, 6)$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t03-l03-c01",
+      "kind": "formula",
+      "front": "Quais são as condições de paralelismo e de perpendicularidade entre duas retas não verticais $r$ e $s$?",
+      "back": "Paralelas: **$m_r = m_s$** · Perpendiculares: **$m_r \\cdot m_s = -1$** (inverte a fração e troca o sinal!)."
+    },
+    {
+      "id": "mat-n3-t03-l03-c02",
+      "kind": "formula",
+      "front": "Dada a reta geral $ax + by + c = 0$, qual é a forma instantânea de toda reta paralela e de toda reta perpendicular a ela?",
+      "back": "Paralela: **$ax + by + k = 0$** · Perpendicular: **$bx - ay + k = 0$** (basta substituir o ponto dado para achar $k$!)."
+    },
+    {
+      "id": "mat-n3-t03-l03-c03",
+      "kind": "definicao",
+      "front": "Como construir a equação da **mediatriz** de um segmento $AB$ no plano cartesiano?",
+      "back": "É a reta **perpendicular** a $AB$ ($m_\\perp = -1/m_{AB}$) que passa pelo **ponto médio $M$** de $AB$."
+    },
+    {
+      "id": "mat-n3-t03-l03-c04",
+      "kind": "formula",
+      "front": "Após achar a projeção ortogonal $Q$ de um ponto $P$ sobre uma reta espelho $r$, como obter o ponto simétrico $P'$?",
+      "back": "$P' = 2Q - P$ (pois $Q$ é exatamente o ponto médio entre o objeto $P$ e sua imagem $P'$)."
+    },
+    {
+      "id": "mat-n3-t03-l03-c05",
+      "kind": "relacao",
+      "front": "Como resolver problemas de caminho mínimo com reflexão (ex.: raio de luz de $A$ até $B$ tocando uma reta espelho $r$)?",
+      "back": "Reflita o ponto $B$ em relação a $r$ obtendo $B'$: o caminho mínimo é simplesmente a distância em linha reta **$d_{AB'}$**!"
+    },
+    {
+      "id": "mat-n3-t03-l03-c06",
+      "kind": "relacao",
+      "front": "Quais são os reflexos rápidos de $P(a, b)$ no eixo $x$, no eixo $y$ e na bissetriz $y = x$?",
+      "back": "Eixo $x$: $(a, -b)$ · Eixo $y$: $(-a, b)$ · Bissetriz $y = x$: **$(b, a)$**."
+    }
+  ]
+}

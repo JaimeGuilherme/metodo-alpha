@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t05-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Caminhos mínimos (geodésicas) sobre superfícies planificadas",
+  "subtitle": "Planificação de prismas, cilindros e cones, menor caminho externo via Pitágoras e comparação de planificações",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Resolver problemas de **menor caminho sobre superfícies 3D** (insetos, cabos, fitas e tubulações externas) planificando as faces percorridas e ligando os extremos por um segmento de reta.",
+    "Calcular o comprimento mínimo de trajetórias helicoidais sobre **cilindros retos** ($d = \\sqrt{(k \\cdot 2\\pi R)^2 + h^2}$ para $k$ voltas, ou $\\pi R$ para meia volta).",
+    "Comparar as planificações alternativas em **paralelepípedos** ($a, b, c$) aplicando a regra de ouro: **agrupar as duas menores dimensões** produz sempre o menor caminho!"
+  ],
+  "prerequisites": ["mat-n3-t05-l03"],
+  "theory": {
+    "hook": "Uma formiga quer ir do canto inferior frontal $A$ até o canto superior traseiro $B$ andando **apenas pelas paredes externas** de uma caixa de papelão (sem voar por dentro!). Qual é o menor caminho? Basta **abrir a caixa sobre a mesa** (planificar as duas faces tocadas) e puxar uma **linha reta** de $A$ até $B$ — o que era 3D vira um Pitágoras de 10 segundos!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Geodésicas Planificadas em Cilindros, Cubos e Paralelepípedos",
+        "latex": "d_{\\text{cil (1 volta)}} = \\sqrt{(2\\pi R)^2 + h^2}, \\qquad d_{\\text{cubo (opostos)}} = \\sqrt{(2a)^2 + a^2} = a\\sqrt{5}, \\qquad d_{\\text{par.}} = \\sqrt{(a + b)^2 + c^2}",
+        "variables": [
+          { "symbol": "2\\pi R", "meaning": "Base do retângulo planificado do cilindro para 1 volta completa (para meia volta use πR; para n voltas use n·2πR!)", "unitSI": "m" },
+          { "symbol": "a\\sqrt{5}", "meaning": "Menor distância pela superfície externa entre vértices opostos de um cubo de aresta a (enquanto a diagonal interna é a√3)", "unitSI": "m" },
+          { "symbol": "a, b, c", "meaning": "Dimensões do paralelepípedo ordenadas como a ≤ b ≤ c (o menor caminho externo agrupa as duas menores: √((a + b)² + c²))", "unitSI": "m" }
+        ],
+        "proportionality": "Em um paralelepípedo de dimensões $a \\le b \\le c$, existem $3$ jeitos diferentes de planificar duas faces adjacentes: $(a+b)^2 + c^2$, $(a+c)^2 + b^2$ e $(b+c)^2 + a^2$. Expandindo, a única diferença são os termos cruzados $2ab$, $2ac$ e $2bc$: como $ab$ é o **menor produto**, **agrupar as duas menores arestas** dá sempre o menor caminho!",
+        "conditions": "No **cone reto**, ao planificar a superfície lateral em um setor circular de raio $g$ e ângulo $\\alpha = 360^\\circ \\cdot \\frac{R}{g}$, o caminho mínimo entre dois pontos sobre a mesma geratriz dando $1$ volta é a **corda** do setor (calculada pela Lei dos Cossenos ou Pitágoras)!"
+      },
+      {
+        "type": "concept",
+        "title": "Planificar = Achatar Sem Esticar (Preservando Comprimentos)",
+        "intuition": "Superfícies cilíndricas, cônicas e prismáticas podem ser desenroladas sobre uma mesa plana **sem rasgar nem deformar nenhuma distância**. Como a menor distância entre dois pontos no plano é a **linha reta**, qualquer caminho mínimo na superfície 3D precisa virar uma reta perfeita quando a superfície é planificada!",
+        "formalDefinition": "Atenção no cilindro: para ir do ponto $A$ na base até o ponto $B$ **diametralmente oposto** no topo (meia volta, $180^\\circ$), a largura horizontal percorrida no retângulo planificado é **metade da circunferência ($\\pi R$)**, logo $d = \\sqrt{(\\pi R)^2 + h^2}$. Para $n$ voltas completas ao redor do cilindro, empilhe $n$ retângulos lado a lado: $d = \\sqrt{(n \\cdot 2\\pi R)^2 + h^2}$.",
+        "figure": {
+          "src": "figures/n3-t05-caminho-minimo-planificado.svg",
+          "alt": "Cilindro reto com trajetória helicoidal de 1 volta de A até B ao lado de sua planificação retangular de base 2πR e altura h, onde o caminho mínimo é a diagonal d_mín = √((2πR)² + h²)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede o menor caminho sobre a superfície de um paralelepípedo (a, b, c) entre dois vértices espacialmente opostos.",
+        "rule": "Ordene as três medidas $a \\le b \\le c$, **some as duas menores ($a + b$)** e aplique Pitágoras com a maior ($c$): **$d_{\\min} = \\sqrt{(a + b)^2 + c^2}$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t05-l04-ex01",
+      "title": "Fita decorativa dando voltas completas em um poste cilíndrico",
+      "statement": "Uma fita luminosa será enrolada em espiral (hélice) ao redor de um poste cilíndrico reto de altura 12 m e circunferência da base igual a 3 m, dando exatamente 3 voltas completas da base até o topo (saindo de A na base e chegando em B exatamente acima de A). Qual é o comprimento mínimo de fita necessário?",
+      "extractedData": [
+        "Altura $h = 12\\text{ m}$ · Circunferência $C = 2\\pi R = 3\\text{ m}$ · Número de voltas: $n = 3$"
+      ],
+      "strategy": "Planificar as $3$ voltas lado a lado formando um retângulo de base $3 \\cdot 3 = 9\\text{ m}$ e altura $12\\text{ m}$, e aplicar Pitágoras.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o comprimento horizontal total das $3$ voltas planificadas:",
+          "expression": "$L_{\\text{horiz}} = 3 \\cdot C = 3 \\cdot 3 = 9\\text{ m}$"
+        },
+        {
+          "reasoning": "Aplicamos Pitágoras no triângulo retângulo de catetos $9\\text{ m}$ e $12\\text{ m}$ (terno $3\\text{–}4\\text{–}5$ multiplicado por $3$):",
+          "expression": "$d_{\\min} = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "Alternativamente, cada volta sobe $12/3 = 4\\text{ m}$ com base $3\\text{ m}$ $\\implies$ hipotenusa $5\\text{ m}$ por volta $\\implies 3 \\cdot 5 = 15\\text{ m}$! Idêntico.",
+      "conclusion": "O comprimento mínimo de fita necessário é 15 m."
+    },
+    {
+      "id": "mat-n3-t05-l04-ex02",
+      "title": "Menor caminho externo entre vértices opostos de uma caixa retangular",
+      "statement": "Uma aranha encontra-se no vértice A de uma caixa em formato de paralelepípedo reto de dimensões 3 cm, 4 cm e 8 cm e precisa caminhar sobre a superfície externa até o vértice B espacialmente oposto a A. Qual é o menor comprimento possível desse trajeto?",
+      "extractedData": [
+        "Dimensões ordenadas: $a = 3\\text{ cm}$, $b = 4\\text{ cm}$, $c = 8\\text{ cm}$"
+      ],
+      "strategy": "Agrupar as duas menores dimensões ($3 + 4 = 7$) e aplicar Pitágoras com a maior ($8$).",
+      "steps": [
+        {
+          "reasoning": "Somamos as duas menores dimensões ($a + b = 3 + 4 = 7\\text{ cm}$) e aplicamos Pitágoras com $c = 8\\text{ cm}$:",
+          "expression": "$d_{\\min} = \\sqrt{(3 + 4)^2 + 8^2} = \\sqrt{49 + 64} = \\sqrt{113}\\text{ cm}$"
+        },
+        {
+          "reasoning": "Conferimos as outras duas planificações para confirmar que $\\sqrt{113}$ é realmente o mínimo:",
+          "expression": "$\\sqrt{(3 + 8)^2 + 4^2} = \\sqrt{137}; \\qquad \\sqrt{(4 + 8)^2 + 3^2} = \\sqrt{153} \\implies \\sqrt{113} < \\sqrt{137} < \\sqrt{153}$"
+        }
+      ],
+      "sanityCheck": "Agrupar as duas menores dimensões sempre minimiza o termo $2ab$ na expansão $a^2 + b^2 + c^2 + 2ab$! Conferido.",
+      "conclusion": "O menor comprimento possível sobre a superfície da caixa é √113 cm."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t05-l04-tr01",
+      "title": "Calcular a diagonal interna (a√3) quando o objeto só pode andar pela SUPERFÍCIE externa",
+      "mistake": "Para uma formiga andando sobre um cubo de aresta $10\\text{ cm}$ entre vértices opostos, responder $10\\sqrt{3}\\text{ cm}$ (ela teria que atravessar o interior sólido do cubo!) em vez de $10\\sqrt{5}\\text{ cm}$.",
+      "fix": "**Por dentro** do cubo (vareta rígida) $\\to a\\sqrt{3}$; **por fora** sobre a superfície (formiga/cabo) $\\to a\\sqrt{5}$!"
+    },
+    {
+      "id": "mat-n3-t05-l04-tr02",
+      "title": "Usar 2πR quando o ponto de chegada no cilindro está diametralmente oposto (meia volta)",
+      "mistake": "Para ir de $A$ na base até $B$ do lado oposto no topo de um cilindro, usar base $2\\pi R$ na planificação em vez de $\\pi R$ (meia circunferência!).",
+      "fix": "Conte a fração de volta ao redor do cilindro: **1 volta** $\\to 2\\pi R$; **meia volta** (oposto) $\\to \\pi R$; **1/4 de volta** $\\to \\frac{\\pi R}{2}$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t05-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma formiga percorre a superfície externa de um cubo de aresta $4\\text{ cm}$ saindo de um vértice $A$ até o vértice $B$ espacialmente oposto. O comprimento mínimo desse percurso é:",
+      "options": {
+        "A": "$4\\sqrt{2}\\text{ cm}$",
+        "B": "$4\\sqrt{3}\\text{ cm}$",
+        "C": "$4\\sqrt{5}\\text{ cm}$",
+        "D": "$8\\text{ cm}$",
+        "E": "$12\\text{ cm}$"
+      },
+      "answer": "C",
+      "resolution": "Planificando duas faces adjacentes do cubo, forma-se um retângulo $8\\text{ cm} \\times 4\\text{ cm}$. A diagonal mede $\\sqrt{8^2 + 4^2} = \\sqrt{80} = 4\\sqrt{5}\\text{ cm}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t05-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cilindro reto tem altura $h = 8\\text{ cm}$ e circunferência da base igual a $6\\text{ cm}$. Um fio esticado sobre sua superfície lateral liga o ponto $A$ (na base) ao ponto $B$ (no topo, exatamente na mesma vertical de $A$) dando exatamente $1$ volta completa. O comprimento mínimo do fio é:",
+      "options": {
+        "A": "$14\\text{ cm}$",
+        "B": "$12\\text{ cm}$",
+        "C": "$8\\text{ cm}$",
+        "D": "$7\\text{ cm}$",
+        "E": "$10\\text{ cm}$"
+      },
+      "answer": "E",
+      "resolution": "Planificando o cilindro em um retângulo $6\\text{ cm} \\times 8\\text{ cm}$, o caminho mínimo é a diagonal $\\sqrt{6^2 + 8^2} = 10\\text{ cm}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t05-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um copo cilíndrico reto tem altura $h = 12\\text{ cm}$ e circunferência da base $C = 10\\text{ cm}$. Um inseto na borda inferior $A$ caminha pela superfície externa até o ponto $B$ na borda superior **diametralmente oposto** a $A$ (meia volta). A menor distância percorrida é:",
+      "options": {
+        "A": "$17\\text{ cm}$",
+        "B": "$13\\text{ cm}$",
+        "C": "$15\\text{ cm}$",
+        "D": "$\\sqrt{244}\\text{ cm}$",
+        "E": "$14\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Como $B$ está a **meia volta** de $A$, o cateto horizontal na planificação mede $C/2 = 5\\text{ cm}$ e o vertical mede $12\\text{ cm}$. Pelo terno $(5, 12, 13)$: $d_{\\min} = 13\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t05-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma caixa em formato de paralelepípedo reto tem dimensões $2\\text{ cm}$, $4\\text{ cm}$ e $8\\text{ cm}$. O menor comprimento de um barbante colado na superfície externa unindo dois vértices espacialmente opostos é:",
+      "options": {
+        "A": "$14\\text{ cm}$",
+        "B": "$\\sqrt{104}\\text{ cm}$",
+        "C": "$10\\text{ cm}$",
+        "D": "$\\sqrt{148}\\text{ cm}$",
+        "E": "$12\\text{ cm}$"
+      },
+      "answer": "C",
+      "resolution": "Agrupamos as duas menores dimensões ($2 + 4 = 6\\text{ cm}$) e aplicamos Pitágoras com a maior ($8\\text{ cm}$): $d_{\\min} = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ cm}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t05-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um cano cilíndrico vertical de $6\\text{ m}$ de altura possui circunferência externa de $4\\text{ m}$. Um cabo elétrico será enrolado externamente de forma esticada, dando exatamente $2$ voltas completas da base até o topo do cano.",
+      "command": "Qual é o comprimento mínimo de cabo elétrico necessário para executar essa instalação?",
+      "options": {
+        "A": "$14\\text{ m}$",
+        "B": "$8\\text{ m}$",
+        "C": "$12\\text{ m}$",
+        "D": "$10\\text{ m}$",
+        "E": "$2\\sqrt{13}\\text{ m}$"
+      },
+      "answer": "D",
+      "resolution": "Planificando as $2$ voltas lado a lado, a base mede $2 \\cdot 4 = 8\\text{ m}$ e a altura mede $6\\text{ m}$. Pelo terno $(6, 8, 10)$: $d_{\\min} = \\sqrt{8^2 + 6^2} = 10\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t05-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Em um galpão prismático retangular de dimensões internas $6\\text{ m}$ de largura, $8\\text{ m}$ de comprimento e $6\\text{ m}$ de altura, um fio de rede sairá de um canto do piso e chegará ao canto espacialmente oposto no teto, correndo exclusivamente colado às paredes e ao teto (sem cruzar o ar).",
+      "command": "Qual é o menor comprimento possível desse fio de rede?",
+      "options": {
+        "A": "$20\\text{ m}$",
+        "B": "$16\\text{ m}$",
+        "C": "$2\\sqrt{34}\\text{ m}$",
+        "D": "$10\\sqrt{2}\\text{ m}$",
+        "E": "$2\\sqrt{52}\\text{ m}$ (ou $4\\sqrt{13}\\text{ m}$)"
+      },
+      "answer": "E",
+      "resolution": "As três dimensões ordenadas são $6, 6, 8$. Agrupando as duas menores ($6 + 6 = 12\\text{ m}$) com a maior ($8\\text{ m}$): $d_{\\min} = \\sqrt{12^2 + 8^2} = \\sqrt{144 + 64} = \\sqrt{208} = 4\\sqrt{13}\\text{ m}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t05-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma torre cilíndrica de observação de raio $R = 5\\text{ m}$ e altura $h = 20\\text{ m}$ possui uma rampa helicoidal externa que dá exatamente $1$ volta completa do chão até o mirante no topo. Adote $\\pi \\approx 3$.",
+      "command": "Qual é o comprimento aproximado dessa rampa helicoidal (em metros)?",
+      "options": {
+        "A": "$10\\sqrt{13}\\text{ m}$",
+        "B": "$50\\text{ m}$",
+        "C": "$25\\text{ m}$",
+        "D": "$10\\sqrt{5}\\text{ m}$",
+        "E": "$35\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "Circunferência da base: $2\\pi R \\approx 2 \\cdot 3 \\cdot 5 = 30\\text{ m}$. Na planificação retangular $30\\text{ m} \\times 20\\text{ m}$: $d = \\sqrt{30^2 + 20^2} = \\sqrt{900 + 400} = \\sqrt{1\\,300} = 10\\sqrt{13}\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t05-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um prisma triangular regular de aresta da base $4\\text{ cm}$ e altura $9\\text{ cm}$ tem um barbante esticado que parte de um vértice $A$ da base inferior, dá exatamente $1$ volta completa ao redor das **três faces laterais retangulares** e termina no vértice $B$ do topo, exatamente acima de $A$.",
+      "command": "Qual é o comprimento mínimo desse barbante?",
+      "options": {
+        "A": "$13\\text{ cm}$",
+        "B": "$15\\text{ cm}$",
+        "C": "$21\\text{ cm}$",
+        "D": "$12\\text{ cm}$",
+        "E": "$18\\text{ cm}$"
+      },
+      "answer": "B",
+      "resolution": "Abrindo as $3$ faces laterais retangulares lado a lado, obtemos um único retângulo de base $3 \\cdot 4 = 12\\text{ cm}$ e altura $9\\text{ cm}$. Pelo terno $(9, 12, 15)$: $d_{\\min} = \\sqrt{12^2 + 9^2} = 15\\text{ cm}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t05-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um chapéu cônico reto tem geratriz $g = 12\\text{ cm}$ e raio da base $R = 3\\text{ cm}$ (logo sua planificação lateral é um setor circular de ângulo central $\\alpha = 360^\\circ \\cdot \\frac{R}{g} = 90^\\circ$). Um inseto sai de um ponto $P$ na borda da base, dá a volta completa pela superfície lateral do cone e retorna exatamente ao mesmo ponto $P$.",
+      "command": "Qual é o comprimento mínimo desse percurso fechado sobre a superfície do cone?",
+      "options": {
+        "A": "$12\\text{ cm}$",
+        "B": "$6\\pi\\text{ cm}$",
+        "C": "$12\\sqrt{2}\\text{ cm}$",
+        "D": "$24\\text{ cm}$",
+        "E": "$12\\sqrt{3}\\text{ cm}$"
+      },
+      "answer": "C",
+      "resolution": "Na planificação em setor circular de raio $g = 12\\text{ cm}$ e ângulo central $90^\\circ$, o ponto $P$ aparece nas duas pontas do arco. O menor caminho é a **corda reta** que liga as duas pontas — hipotenusa de um triângulo retângulo isósceles de catetos $12\\text{ cm}$: $d_{\\min} = 12\\sqrt{2}\\text{ cm}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t05-l04-c01",
+      "kind": "definicao",
+      "front": "Qual é o princípio universal para resolver problemas de **caminho mínimo sobre superfícies 3D** (prismas, cilindros e cones)?",
+      "back": "**Planifique** as faces percorridas sobre um plano e trace uma **linha reta** unindo a partida à chegada (Pitágoras ou Lei dos Cossenos)."
+    },
+    {
+      "id": "mat-n3-t05-l04-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula do caminho mínimo em um cilindro reto de raio $R$ e altura $h$ dando **$n$ voltas completas** (e para **meia volta**)?",
+      "back": "$n$ voltas completas: $d = \\sqrt{(n \\cdot 2\\pi R)^2 + h^2}$. Meia volta (ponto diametralmente oposto): $d = \\sqrt{(\\pi R)^2 + h^2}$."
+    },
+    {
+      "id": "mat-n3-t05-l04-c03",
+      "kind": "formula",
+      "front": "Qual é a fórmula do caminho mínimo pela superfície externa entre vértices opostos de um paralelepípedo de dimensões $a \\le b \\le c$?",
+      "back": "$d_{\\min} = \\sqrt{(a + b)^2 + c^2}$ (agrupe sempre as **duas menores dimensões**!)."
+    },
+    {
+      "id": "mat-n3-t05-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em um cubo de aresta $a$, qual é a diferença entre $a\\sqrt{3}$ e $a\\sqrt{5}$?",
+      "back": "$a\\sqrt{3}$ é a **diagonal interna** (pelo interior do cubo); **$a\\sqrt{5}$** é o **menor caminho pela superfície externa** entre vértices opostos!"
+    },
+    {
+      "id": "mat-n3-t05-l04-c05",
+      "kind": "relacao",
+      "front": "Em um prisma regular de $k$ faces laterais (aresta da base $\\ell$, altura $h$), qual é o menor caminho dando $1$ volta completa da base ao topo?",
+      "back": "Abra as $k$ faces em um retângulo de base $k\\ell$ e altura $h$: $d_{\\min} = \\sqrt{(k\\ell)^2 + h^2}$."
+    },
+    {
+      "id": "mat-n3-t05-l04-c06",
+      "kind": "relacao",
+      "front": "Como achar o caminho mínimo de uma volta completa na superfície lateral de um **cone reto** de geratriz $g$ e raio $R$?",
+      "back": "Planifique no setor de raio $g$ e ângulo $\\alpha = 360^\\circ(R/g)$ e calcule a **corda reta** entre as pontas do setor (se $\\alpha = 90^\\circ \\to g\\sqrt{2}$!)."
+    }
+  ]
+}

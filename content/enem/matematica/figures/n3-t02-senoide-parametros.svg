@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 225" width="460" height="225" role="img" aria-label="Grafico de uma senoide f(t) = A + B sen(wt) destacando o eixo medio y = A, a amplitude |B| e o periodo T = 2pi/|w|">
+  <title>Parâmetros da senoide: média A, amplitude |B| e período T</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 12px; font-weight: 700; }
+    .sub { font-size: 10.5px; opacity: 0.84; }
+    .axis { stroke: currentColor; stroke-width: 1.3; opacity: 0.6; }
+    .mid { stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 5 3; opacity: 0.55; }
+    .wave { fill: none; stroke: var(--fig-accent, currentColor); stroke-width: 2.3; }
+  </style>
+
+  <!-- Eixos: origem (42, 184) -->
+  <line x1="26" y1="184" x2="296" y2="184" class="axis"/>
+  <line x1="42" y1="24" x2="42" y2="196" class="axis"/>
+  <text x="300" y="188" class="sub">t</text>
+  <text x="48" y="30" class="sub">y</text>
+
+  <!-- Linha media y = A (em y=110), maximo A+|B| (y=58), minimo A-|B| (y=162) -->
+  <line x1="42" y1="110" x2="290" y2="110" class="mid"/>
+  <text x="36" y="114" text-anchor="end" class="lbl">A</text>
+  <text x="36" y="62" text-anchor="end" class="sub">A+|B|</text>
+  <text x="36" y="166" text-anchor="end" class="sub">A−|B|</text>
+
+  <!-- Um ciclo completo de x=42 ate x=266 (T = 224px; T/4=56px) -->
+  <path d="M 42,110 C 60,58 80,58 98,58 C 116,58 136,110 154,110 C 172,110 192,162 210,162 C 228,162 248,110 266,110" class="wave"/>
+
+  <!-- Seta da amplitude |B| no pico x=98 -->
+  <line x1="98" y1="110" x2="98" y2="62" stroke="var(--fig-accent, currentColor)" stroke-width="1.6"/>
+  <text x="106" y="88" class="lbl" fill="var(--fig-accent, currentColor)">|B|</text>
+
+  <!-- Cota do Periodo T -->
+  <line x1="42" y1="196" x2="266" y2="196" stroke="var(--fig-accent, currentColor)" stroke-width="1.5"/>
+  <line x1="42" y1="190" x2="42" y2="202" stroke="var(--fig-accent, currentColor)" stroke-width="1.5"/>
+  <line x1="266" y1="190" x2="266" y2="202" stroke="var(--fig-accent, currentColor)" stroke-width="1.5"/>
+  <text x="154" y="213" text-anchor="middle" class="lbl" fill="var(--fig-accent, currentColor)">Período T = 2π / |ω|</text>
+
+  <!-- Painel direito -->
+  <text x="316" y="48" class="lbl" fill="var(--fig-accent, currentColor)">f(t) = A + B·sen(ωt + φ)</text>
+  <line x1="316" y1="58" x2="448" y2="58" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="316" y="82" class="sub">• Valor médio:</text>
+  <text x="316" y="98" class="lbl">  A = (y_máx + y_mín) / 2</text>
+  <text x="316" y="122" class="sub">• Amplitude:</text>
+  <text x="316" y="138" class="lbl">  |B| = (y_máx − y_mín) / 2</text>
+  <text x="316" y="164" class="sub">• Imagem:</text>
+  <text x="316" y="180" class="lbl" fill="var(--fig-accent, currentColor)">  [A − |B| , A + |B|]</text>
+</svg>

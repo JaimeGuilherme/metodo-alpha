@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t02-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Modelagem de fenômenos cíclicos: roda-gigante, marés e temperatura",
+  "subtitle": "Tradução de roda-gigante, marés, insolação e pêndulos para h(t) = A ± R·cos(2πt/T) e leitura de intervalos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Traduzir o movimento circular uniforme de uma **roda-gigante** diretamente em $h(t) = A - R\\cos\\left(\\frac{2\\pi t}{T}\\right)$ identificando altura do eixo $A$, raio $R$ e altura mínima de embarque $A - R$.",
+    "Determinar instantes exatos e **tempo total de permanência acima ou abaixo de um patamar** em fenômenos cíclicos (marés para navios, janelas de temperatura e altura de cabines).",
+    "Resolver problemas de marés, insolação anual e ciclos respiratórios combinando simetria da onda com os ângulos notáveis."
+  ],
+  "prerequisites": ["mat-n3-t02-l02"],
+  "theory": {
+    "hook": "A questão da **roda-gigante** e a questão da **maré no porto** são clássicos absolutos do ENEM! Na roda-gigante, o eixo fica a uma altura $A$ do solo e a cabine gira em raio $R$: quando você embarca no ponto mais baixo ($t = 0$), sua altura é $A - R$; meia volta depois ($t = T/2$), você atinge o topo $A + R$. Toda a física do passeio cabe em uma única cossenoide invertida!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Modelo Canônico da Roda-Gigante e Tempo Acima de um Patamar",
+        "latex": "h(t) = A - R\\cos\\left(\\frac{2\\pi t}{T}\\right), \\qquad A = h_{\\text{eixo}} = h_{\\min} + R, \\qquad h_{\\max} = h_{\\min} + 2R",
+        "variables": [
+          { "symbol": "h_{\\min}", "meaning": "Altura da plataforma de embarque (ponto mais baixo da cabine, em t = 0)", "unitSI": "m" },
+          { "symbol": "R", "meaning": "Raio da roda-gigante (é exatamente a amplitude da oscilação!)", "unitSI": "m" },
+          { "symbol": "A", "meaning": "Altura do eixo central em relação ao solo (A = h_mín + R)", "unitSI": "m" },
+          { "symbol": "T", "meaning": "Tempo gasto para 1 volta completa (período)", "unitSI": "s ou min" }
+        ],
+        "proportionality": "Em qualquer ciclo senoidal simétrico, se o fenômeno cruza um patamar $h^*$ pela 1ª vez no instante $t_1$ subindo (com mínimo em $t = 0$ e topo em $T/2$), ele cruza de volta descendo em **$t_2 = T - t_1$** — logo o tempo de permanência acima de $h^*$ é $\\Delta t = T - 2t_1$!",
+        "conditions": "Se o embarque ocorrer na altura do eixo central (meio do caminho) subindo, a lei troca $-\\cos$ por $+\\operatorname{sen}$: $h(t) = A + R\\operatorname{sen}\\left(\\frac{2\\pi t}{T}\\right)$."
+      },
+      {
+        "type": "concept",
+        "title": "Acoplamento Visual entre a Roda-Gigante e o Gráfico h(t)",
+        "intuition": "Projetar a altura da cabine sobre o eixo vertical enquanto a roda gira com velocidade constante desenha automaticamente uma onda senoidal perfeita! Em $1/4$ de volta ($T/4$), a cabine atinge o eixo central $A$; em $1/2$ volta ($T/2$), chega ao topo $A + R$; em $3/4$ de volta ($3T/4$), passa de novo por $A$ descendo.",
+        "formalDefinition": "O mesmo modelo aplica-se a marés ($H(t) = H_{\\text{méd}} + A\\cos(\\omega t)$), temperatura anual ($T(m)$ com período $12$ meses) e respiração humana (volume pulmonar cíclico): em todos eles, a simetria em torno do pico reduz o tempo acima de um nível $k$ a achar apenas a 1ª raiz $t_1$.",
+        "figure": {
+          "src": "figures/n3-t02-roda-gigante-ciclo.svg",
+          "alt": "Roda-gigante de raio R e eixo na altura A acoplada ao gráfico da altura da cabine h(t) = A − R·cos(2πt/T), partindo do mínimo A − R em t = 0 e atingindo o topo A + R em t = T/2."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede durante quantos minutos (ou horas) por ciclo uma cabine fica acima de certa altura h* (ou um navio pode entrar no porto com maré ≥ H*).",
+        "rule": "Resolva a igualdade $h(t) = h^*$ para achar o **primeiro instante $t_1$** no 1º meio-ciclo; use a **simetria em torno do pico** para achar $t_2$ e faça $\\Delta t = t_2 - t_1$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t02-l03-ex01",
+      "title": "Tempo de permanência acima de uma altura na roda-gigante",
+      "statement": "Uma roda-gigante tem raio de 20 m, seu ponto mais baixo fica a 2 m do solo e ela completa 1 volta a cada 12 minutos. Um passageiro embarca no ponto mais baixo em t = 0. Durante quantos minutos, em uma volta completa, esse passageiro permanecerá a uma altura maior ou igual a 32 m do solo?",
+      "extractedData": [
+        "$R = 20\\text{ m}$, $h_{\\min} = 2\\text{ m} \\implies A = 2 + 20 = 22\\text{ m}$ · $T = 12\\text{ min}$ · Patamar: $h^* = 32\\text{ m}$"
+      ],
+      "strategy": "Montar $h(t) = 22 - 20\\cos(\\frac{2\\pi t}{12})$, igualar a $32$ para achar $t_1$ e usar a simetria $t_2 = 12 - t_1$.",
+      "steps": [
+        {
+          "reasoning": "Montamos $h(t) = 22 - 20\\cos\\left(\\frac{\\pi t}{6}\\right) = 32$ e isolamos o cosseno:",
+          "expression": "$-20\\cos\\left(\\frac{\\pi t}{6}\\right) = 10 \\implies \\cos\\left(\\frac{\\pi t}{6}\\right) = -\\frac{1}{2}$"
+        },
+        {
+          "reasoning": "No ciclo $[0, 2\\pi]$, $\\cos\\theta = -\\frac{1}{2}$ ocorre em $\\frac{2\\pi}{3}$ ($t_1 = 4\\text{ min}$) e $\\frac{4\\pi}{3}$ ($t_2 = 8\\text{ min}$):",
+          "expression": "$\\Delta t = t_2 - t_1 = 8 - 4 = 4\\text{ minutos}$"
+        }
+      ],
+      "sanityCheck": "O arco acima de $32\\text{ m}$ vai de $120^\\circ$ até $240^\\circ$ ($120^\\circ$ de arco = exatamente $1/3$ da volta de $12\\text{ min} = 4\\text{ min}$)! Exato.",
+      "conclusion": "O passageiro permanece a 32 m ou mais do solo durante 4 minutos por volta."
+    },
+    {
+      "id": "mat-n3-t02-l03-ex02",
+      "title": "Janela segura de atracação na curva de maré",
+      "statement": "A profundidade da água em um canal portuário varia conforme P(t) = 8 + 4 · sen(πt / 6), onde t é o tempo em horas após a meia-noite (0 ≤ t ≤ 12). Um navio só pode navegar com segurança quando a profundidade é de pelo menos 10 m. Em qual intervalo de horário da manhã (entre 0 h e 12 h) o navio pode entrar?",
+      "extractedData": [
+        "$P(t) = 8 + 4\\operatorname{sen}(\\pi t/6)$ · Condição: $P(t) \\ge 10\\text{ m}$ em $[0, 12]$"
+      ],
+      "strategy": "Resolver $8 + 4\\operatorname{sen}(\\pi t/6) = 10 \\implies \\operatorname{sen}(\\pi t/6) = 1/2$ e encontrar os dois instantes correspondentes a $\\pi/6$ e $5\\pi/6$.",
+      "steps": [
+        {
+          "reasoning": "Isolamos o seno na igualdade limite $P(t) = 10$:",
+          "expression": "$4\\operatorname{sen}\\left(\\frac{\\pi t}{6}\\right) = 2 \\implies \\operatorname{sen}\\left(\\frac{\\pi t}{6}\\right) = \\frac{1}{2}$"
+        },
+        {
+          "reasoning": "Os dois ângulos em $[0, \\pi]$ com seno igual a $1/2$ são $\\frac{\\pi}{6}$ e $\\frac{5\\pi}{6}$:",
+          "expression": "$\\frac{\\pi t_1}{6} = \\frac{\\pi}{6} \\implies t_1 = 1\\text{ h}; \\qquad \\frac{\\pi t_2}{6} = \\frac{5\\pi}{6} \\implies t_2 = 5\\text{ h}$"
+        }
+      ],
+      "sanityCheck": "Entre $1\\text{ h}$ e $5\\text{ h}$ (pico em $t = 3\\text{ h}$ com $12\\text{ m}$), a profundidade fica $\\ge 10\\text{ m}$ durante $4$ horas! Perfeito.",
+      "conclusion": "O navio pode navegar com segurança entre 1 h e 5 h da manhã."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t02-l03-tr01",
+      "title": "Esquecer de somar a altura mínima de embarque ao raio R para achar A",
+      "mistake": "Em uma roda-gigante de raio $20\\text{ m}$ cujo ponto mais baixo fica a $2\\text{ m}$ do chão, escrever $h(t) = 20 - 20\\cos(\\omega t)$ (fazendo a cabine raspar no chão em $h = 0$!).",
+      "fix": "A altura do eixo central é sempre **$A = h_{\\min} + R$** ($2 + 20 = 22\\text{ m}$), e o ponto mais alto é $h_{\\min} + 2R$ ($42\\text{ m}$)!"
+    },
+    {
+      "id": "mat-n3-t02-l03-tr02",
+      "title": "Dar apenas o primeiro instante t₁ quando o comando pede o tempo total Δt acima do patamar",
+      "mistake": "Encontrar $t_1 = 4\\text{ min}$ e marcar $4$ sem verificar se $t_2 - t_1$ é $4$ ou outro valor (ex.: se $t_1 = 2$ em ciclo de $12$, o tempo acima é $12 - 4 = 8\\text{ min}$, não $2\\text{ min}$!).",
+      "fix": "Sempre encontre **os dois instantes** ($t_1$ na subida e $t_2$ na descida) e subtraia $\\Delta t = t_2 - t_1$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t02-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Uma roda-gigante de diâmetro $30\\text{ m}$ tem seu ponto mais baixo a $3\\text{ m}$ do solo. A altura do eixo central $A$ e a altura máxima atingida pela cabine são, respectivamente:",
+      "options": {
+        "A": "$15\\text{ m}$ e $30\\text{ m}$.",
+        "B": "$33\\text{ m}$ e $63\\text{ m}$.",
+        "C": "$18\\text{ m}$ e $30\\text{ m}$.",
+        "D": "$18\\text{ m}$ e $33\\text{ m}$.",
+        "E": "$15\\text{ m}$ e $33\\text{ m}$."
+      },
+      "answer": "D",
+      "resolution": "O raio é $R = 30/2 = 15\\text{ m}$. O eixo fica em $A = 3 + 15 = 18\\text{ m}$ e o topo fica em $18 + 15 = 33\\text{ m}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t02-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A altura de uma cabine de roda-gigante é dada por $h(t) = 15 - 12\\cos\\left(\\frac{\\pi t}{4}\\right)$, com $t$ em minutos. Qual é a altura da cabine exatamente em $t = 2$ minutos?",
+      "options": {
+        "A": "$3\\text{ m}$",
+        "B": "$15\\text{ m}$",
+        "C": "$27\\text{ m}$",
+        "D": "$21\\text{ m}$",
+        "E": "$9\\text{ m}$"
+      },
+      "answer": "B",
+      "resolution": "Substituindo $t = 2$: $h(2) = 15 - 12\\cos(\\pi/2) = 15 - 12(0) = 15\\text{ m}$ (exatamente na altura do eixo central, alternativa B)."
+    },
+    {
+      "id": "mat-n3-t02-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A temperatura média mensal de uma cidade turística (em $^\\circ\\text{C}$) é modelada por $T(m) = 20 + 6\\cos\\left(\\frac{\\pi m}{6}\\right)$, sendo $m = 0$ o mês de janeiro. Em qual mês ($0 < m < 12$) ocorre a **menor** temperatura média do ano?",
+      "options": {
+        "A": "$m = 3$ (abril).",
+        "B": "$m = 6$ (julho).",
+        "C": "$m = 9$ (outubro).",
+        "D": "$m = 4$ (maio).",
+        "E": "$m = 8$ (setembro)."
+      },
+      "answer": "B",
+      "resolution": "O mínimo ocorre quando $\\cos(\\pi m/6) = -1 \\implies \\frac{\\pi m}{6} = \\pi \\implies m = 6$ (julho, temperatura mínima $14^\\circ\\text{C}$, alternativa B)."
+    },
+    {
+      "id": "mat-n3-t02-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Em um ciclo respiratório completo de $4$ segundos, o volume de ar nos pulmões (em litros) varia segundo $V(t) = 2{,}75 - 0{,}25\\cos\\left(\\frac{\\pi t}{2}\\right)$. Qual é o volume de ar inspirado em um único ciclo (diferença entre volume máximo e mínimo)?",
+      "options": {
+        "A": "$0{,}25\\text{ L}$",
+        "B": "$2{,}50\\text{ L}$",
+        "C": "$0{,}50\\text{ L}$",
+        "D": "$3{,}00\\text{ L}$",
+        "E": "$1{,}00\\text{ L}$"
+      },
+      "answer": "C",
+      "resolution": "$V_{\\max} = 2{,}75 + 0{,}25 = 3{,}00\\text{ L}$ e $V_{\\min} = 2{,}75 - 0{,}25 = 2{,}50\\text{ L}$. O volume inspirado em um ciclo é $V_{\\max} - V_{\\min} = 2(0{,}25) = 0{,}50\\text{ L}$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t02-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma roda-gigante de um parque possui raio de $10\\text{ m}$, seu ponto de embarque (mais baixo) fica a $2\\text{ m}$ do chão e cada volta completa dura exatamente $8$ minutos. Um visitante embarca no ponto mais baixo no instante $t = 0$.",
+      "command": "Qual função descreve a altura $h(t)$ (em metros) desse visitante em relação ao chão após $t$ minutos?",
+      "options": {
+        "A": "$h(t) = 10 - 10\\cos\\left(\\frac{\\pi t}{4}\\right)$",
+        "B": "$h(t) = 12 + 10\\cos\\left(\\frac{\\pi t}{4}\\right)$",
+        "C": "$h(t) = 12 - 10\\operatorname{sen}\\left(\\frac{\\pi t}{4}\\right)$",
+        "D": "$h(t) = 12 - 10\\cos\\left(\\frac{\\pi t}{4}\\right)$",
+        "E": "$h(t) = 12 - 10\\cos\\left(\\frac{\\pi t}{8}\\right)$"
+      },
+      "answer": "D",
+      "resolution": "$A = 2 + 10 = 12\\text{ m}$, $R = 10\\text{ m}$, $T = 8\\text{ min} \\implies \\omega = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. Partindo do mínimo em $t = 0$ ($12 - 10 = 2\\text{ m}$), temos $h(t) = 12 - 10\\cos\\left(\\frac{\\pi t}{4}\\right)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t02-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A quantidade de horas diárias de luz solar em certa latitude varia ao longo dos $12$ meses do ano segundo $L(t) = 12 + 3\\operatorname{sen}\\left(\\frac{\\pi t}{6}\\right)$, com $t = 0$ correspondendo ao equinócio de primavera.",
+      "command": "Qual é a duração do dia mais longo e do dia mais curto do ano nessa latitude, respectivamente?",
+      "options": {
+        "A": "$15\\text{ h}$ e $12\\text{ h}$.",
+        "B": "$18\\text{ h}$ e $6\\text{ h}$.",
+        "C": "$14\\text{ h}$ e $10\\text{ h}$.",
+        "D": "$16\\text{ h}$ e $8\\text{ h}$.",
+        "E": "$15\\text{ h}$ e $9\\text{ h}$."
+      },
+      "answer": "E",
+      "resolution": "Máximo: $12 + 3 = 15\\text{ h}$; mínimo: $12 - 3 = 9\\text{ h}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t02-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na roda-gigante modelada por $h(t) = 16 - 14\\cos\\left(\\frac{\\pi t}{3}\\right)$ (com $t$ em minutos e período $T = 6$ minutos), uma câmera fotográfica dispara automaticamente toda vez que a cabine está a uma altura maior ou igual a $23\\text{ m}$.",
+      "command": "Durante quantos minutos, em cada volta completa de $6$ minutos, a cabine permanece na zona de disparo da câmera ($h \\ge 23\\text{ m}$)?",
+      "options": {
+        "A": "$2$ minutos.",
+        "B": "$1$ minuto.",
+        "C": "$3$ minutos.",
+        "D": "$4$ minutos.",
+        "E": "$1{,}5$ minuto."
+      },
+      "answer": "A",
+      "resolution": "Resolvendo $16 - 14\\cos(\\pi t/3) = 23 \\implies \\cos(\\pi t/3) = -\\frac{7}{14} = -\\frac{1}{2}$. Em $[0, 2\\pi]$, isso ocorre em $\\frac{2\\pi}{3}$ ($t_1 = 2\\text{ min}$) e $\\frac{4\\pi}{3}$ ($t_2 = 4\\text{ min}$). Tempo acima de $23\\text{ m}$: $4 - 2 = 2$ minutos (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t02-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A altura da maré em uma baía segue $H(t) = 3 + 2\\cos\\left(\\frac{\\pi t}{6}\\right)$ (em metros), para $0 \\le t \\le 12$ horas. Uma embarcação só consegue passar sobre um banco de areia quando $H(t) \\ge 4\\text{ m}$.",
+      "command": "Durante quantas horas no total, dentro do intervalo $[0, 12]$, a embarcação consegue atravessar esse banco de areia?",
+      "options": {
+        "A": "$2$ horas.",
+        "B": "$4$ horas.",
+        "C": "$6$ horas.",
+        "D": "$3$ horas.",
+        "E": "$8$ horas."
+      },
+      "answer": "B",
+      "resolution": "De $3 + 2\\cos(\\pi t/6) \\ge 4 \\implies \\cos(\\pi t/6) \\ge \\frac{1}{2}$. Como o cosseno começa em $+1$ ($t = 0$), fica $\\ge 1/2$ de $0$ até $\\frac{\\pi}{3}$ ($0 \\le t \\le 2\\text{ h}$) e volta a ficar $\\ge 1/2$ de $\\frac{5\\pi}{3}$ até $2\\pi$ ($10 \\le t \\le 12\\text{ h}$). Total: $2 + 2 = 4$ horas (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t02-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um moinho de vento tem pás de $8\\text{ m}$ de comprimento fixadas a um rotor cujo centro está a $18\\text{ m}$ de altura em relação ao solo. O rotor gira com velocidade angular constante completando $1$ volta a cada $10$ segundos. No instante $t = 0$, a ponta de uma pá está na altura do eixo ($18\\text{ m}$) e subindo.",
+      "command": "Qual será a altura dessa ponta de pá no instante $t = 2{,}5\\text{ s}$ e no instante $t = 7{,}5\\text{ s}$, respectivamente?",
+      "options": {
+        "A": "$18\\text{ m}$ e $18\\text{ m}$.",
+        "B": "$26\\text{ m}$ e $18\\text{ m}$.",
+        "C": "$26\\text{ m}$ e $10\\text{ m}$.",
+        "D": "$10\\text{ m}$ e $26\\text{ m}$.",
+        "E": "$22\\text{ m}$ e $14\\text{ m}$."
+      },
+      "answer": "C",
+      "resolution": "Partindo do nível médio ($18\\text{ m}$) subindo: $h(t) = 18 + 8\\operatorname{sen}\\left(\\frac{2\\pi t}{10}\\right) = 18 + 8\\operatorname{sen}\\left(\\frac{\\pi t}{5}\\right)$. Em $t = 2{,}5\\text{ s}$ ($T/4$): $18 + 8\\operatorname{sen}(\\pi/2) = 26\\text{ m}$. Em $t = 7{,}5\\text{ s}$ ($3T/4$): $18 + 8\\operatorname{sen}(3\\pi/2) = 18 - 8 = 10\\text{ m}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t02-l03-c01",
+      "kind": "formula",
+      "front": "Qual é a lei canônica da altura $h(t)$ de uma cabine de roda-gigante de raio $R$, altura mínima $h_{\\min}$ e período $T$, partindo do embarque na base em $t = 0$?",
+      "back": "$h(t) = (h_{\\min} + R) - R\\cos\\left(\\frac{2\\pi t}{T}\\right)$."
+    },
+    {
+      "id": "mat-n3-t02-l03-c02",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: em uma roda-gigante de raio $R$ com embarque a $h_{\\min}$ do solo, qual é o valor médio $A$ e qual é a altura máxima?",
+      "back": "$A = h_{\\min} + R$ (altura do eixo) e $h_{\\max} = h_{\\min} + 2R$ (nunca esqueça de somar $h_{\\min}$!)."
+    },
+    {
+      "id": "mat-n3-t02-l03-c03",
+      "kind": "relacao",
+      "front": "Em um ciclo senoidal com mínimo em $t = 0$ e período $T$, se a curva atinge o patamar $h^*$ pela 1ª vez em $t_1$, quanto tempo ela fica acima de $h^*$ em $1$ ciclo?",
+      "back": "Pela simetria, desce abaixo de $h^*$ em $t_2 = T - t_1$; logo permanece acima durante **$\\Delta t = T - 2t_1$**."
+    },
+    {
+      "id": "mat-n3-t02-l03-c04",
+      "kind": "relacao",
+      "front": "Se o embarque em um movimento circular ocorre na **altura do eixo central subindo** em $t = 0$, qual função substitui $-\\cos$?",
+      "back": "$+\\operatorname{sen}$: $h(t) = A + R\\operatorname{sen}\\left(\\frac{2\\pi t}{T}\\right)$ (atinge o topo em $T/4$ e o mínimo em $3T/4$)."
+    },
+    {
+      "id": "mat-n3-t02-l03-c05",
+      "kind": "definicao",
+      "front": "Em um ciclo respiratório ou onda de maré $y(t) = A + B\\cos(\\omega t)$, o que representa a diferença $y_{\\max} - y_{\\min} = 2|B|$?",
+      "back": "A **variação total** do fenômeno em um ciclo (ex.: volume de ar inspirado ou amplitude total da maré)."
+    },
+    {
+      "id": "mat-n3-t02-l03-c06",
+      "kind": "relacao",
+      "front": "Na equação $\\cos\\theta = -\\frac{1}{2}$ em $[0, 2\\pi]$, quais dois ângulos delimitam a faixa onde $\\cos\\theta \\le -\\frac{1}{2}$?",
+      "back": "$\\theta_1 = \\frac{2\\pi}{3}$ ($120^\\circ$) e $\\theta_2 = \\frac{4\\pi}{3}$ ($240^\\circ$) — exatamente **$1/3$ do período completo**!"
+    }
+  ]
+}

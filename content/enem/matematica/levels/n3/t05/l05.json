@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t05-l05",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sólidos de revolução e Princípio de Cavalieri",
+  "subtitle": "Rotação de retângulos, triângulos e trapézios em torno de eixos, sólidos compostos e equivalência de Cavalieri",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Visualizar e decompor o **sólido de revolução** gerado pela rotação de $360^\\circ$ de figuras planas (retângulo, triângulo, trapézio, semicírculo) em torno de um eixo dado.",
+    "Identificar corretamente qual dimensão da figura plana vira **raio $R$** (sempre perpendicular ao eixo!) e qual vira **altura $h$** (paralela ao eixo!).",
+    "Aplicar o **Princípio de Cavalieri** para garantir igualdade de volumes entre sólidos retos e oblíquos (ou de bases distintas de mesma área) com mesmas áreas de secções paralelas."
+  ],
+  "prerequisites": ["mat-n3-t05-l04"],
+  "theory": {
+    "hook": "Quando um oleiro gira uma placa plana de madeira no torno mecânico, um retângulo vira **cilindro**, um triângulo retângulo vira **cone**, um trapézio retângulo vira **tronco de cone** e um semicírculo vira **esfera**! E se você entortar uma pilha de moedas, o volume continua idêntico — é o elegante **Princípio de Cavalieri**.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Tabela de Sólidos de Revolução (360°) e Princípio de Cavalieri",
+        "latex": "\\text{Retângulo} \\to \\pi R^2 h, \\qquad \\text{Triângulo Ret.} \\to \\frac{1}{3}\\pi R^2 h, \\qquad \\text{Semicírculo} \\to \\frac{4}{3}\\pi R^3, \\qquad V_{\\text{oblíquo}} = A_b \\cdot h_{\\perp}",
+        "variables": [
+          { "symbol": "R", "meaning": "Distância perpendicular da figura ao eixo de rotação (SEMPRE perpendicular ao eixo!)", "unitSI": "m" },
+          { "symbol": "h", "meaning": "Comprimento paralelo ao eixo de rotação (altura do sólido gerado)", "unitSI": "m" },
+          { "symbol": "h_{\\perp}", "meaning": "Altura perpendicular real entre os planos das bases (em prismas/cilindros oblíquos, h_⊥ = L·sen θ)", "unitSI": "m" }
+        ],
+        "proportionality": "Ao girar um mesmo retângulo $a \\times b$ em torno do lado $a$ ($V_1 = \\pi b^2 a$) versus em torno do lado $b$ ($V_2 = \\pi a^2 b$), a razão dos volumes é $\\frac{V_1}{V_2} = \\frac{b}{a}$: girar em torno do **lado menor** gera o **maior volume** (pois o lado maior vira o raio ao quadrado!)!",
+        "conditions": "**Princípio de Cavalieri:** se dois sólidos apoiados no mesmo plano possuem a mesma altura e, para qualquer plano paralelo à base, as áreas das duas secções transversais forem iguais ($A_1(z) = A_2(z)$), então seus volumes são **exatamente iguais** ($V_1 = V_2$)!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Como Calcular o Volume de Qualquer Sólido de Revolução Composto",
+        "steps": [
+          "Marque claramente o **eixo de rotação** no desenho e trace o espelho simétrico da figura do outro lado do eixo.",
+          "Fatie a figura plana perpendicularmente ao eixo em peças básicas: **retângulos** (viram cilindros), **triângulos retângulos** (viram cones), **trapézios retângulos** (viram troncos de cone) ou **cilindros com furos** (retângulo afastado do eixo gera cilindro oco!).",
+          "Some (ou subtraia, se houver cavidade interna) os volumes das peças mantendo $\\pi$ em evidência até o final."
+        ],
+        "summary": "Se um triângulo retângulo girar em torno da **hipotenusa**, ele gera **dois cones colados pela mesma base** (cujo raio $R$ é a altura relativa à hipotenusa, e a soma das alturas é a própria hipotenusa: $V = \\frac{1}{3}\\pi R^2 c$)!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão mostra um cilindro ou prisma inclinado (oblíquo) de aresta lateral L inclinado a um ângulo θ com o piso.",
+        "rule": "Pelo Princípio de Cavalieri, o volume continua sendo $V = A_b \\cdot h_{\\perp}$, mas a altura perpendicular vale **$h_{\\perp} = L \\cdot \\operatorname{sen}\\theta$** — nunca use a aresta inclinada $L$ diretamente como altura!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t05-l05-ex01",
+      "title": "Rotação de um triângulo retângulo em torno da hipotenusa",
+      "statement": "Um triângulo retângulo de catetos 3 cm e 4 cm (hipotenusa 5 cm) gira 360° em torno de sua hipotenusa, gerando um sólido formado por dois cones unidos pela base. Determine o volume total desse sólido (em função de π).",
+      "extractedData": [
+        "Catetos $b = 3\\text{ cm}$, $c = 4\\text{ cm}$, hipotenusa $a = 5\\text{ cm}$"
+      ],
+      "strategy": "Achar o raio comum $R$ (altura relativa à hipotenusa via $a \\cdot R = b \\cdot c$) e somar os volumes dos dois cones ($h_1 + h_2 = a = 5$).",
+      "steps": [
+        {
+          "reasoning": "Pela relação métrica no triângulo retângulo ($a \\cdot h = b \\cdot c$), obtemos o raio $R$ da base comum:",
+          "expression": "$5 \\cdot R = 3 \\cdot 4 \\implies R = \\frac{12}{5} = 2{,}4\\text{ cm}$"
+        },
+        {
+          "reasoning": "Somamos os volumes dos dois cones colocando $\\frac{1}{3}\\pi R^2$ em evidência ($h_1 + h_2 = 5$):",
+          "expression": "$V = \\frac{1}{3}\\pi R^2 (h_1 + h_2) = \\frac{1}{3}\\pi \\left(\\frac{12}{5}\\right)^2 \\cdot 5 = \\frac{1}{3}\\pi \\cdot \\frac{144}{25} \\cdot 5 = \\frac{48\\pi}{5} = 9{,}6\\pi\\text{ cm}^3$"
+        }
+      ],
+      "sanityCheck": "Nem precisamos calcular $h_1$ e $h_2$ separadamente: a soma $h_1 + h_2$ é sempre a própria hipotenusa $a = 5$! Rápido e elegante.",
+      "conclusion": "O volume total do sólido gerado é 48π/5 cm³ (9,6π cm³)."
+    },
+    {
+      "id": "mat-n3-t05-l05-ex02",
+      "title": "Volume de um cilindro oblíquo pelo Princípio de Cavalieri",
+      "statement": "Um cilindro circular oblíquo tem raio da base R = 4 cm e geratriz inclinada L = 10 cm formando um ângulo de 30° com o plano da base. Determine o volume desse cilindro (em função de π).",
+      "extractedData": [
+        "$R = 4\\text{ cm}$, $L = 10\\text{ cm}$, inclinação com a base $\\theta = 30^\\circ$"
+      ],
+      "strategy": "Calcular a altura perpendicular $h_{\\perp} = L\\operatorname{sen}30^\\circ$ e aplicar Cavalieri ($V = \\pi R^2 h_{\\perp}$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos a altura perpendicular real entre as duas bases:",
+          "expression": "$h_{\\perp} = 10 \\cdot \\operatorname{sen}(30^\\circ) = 10 \\cdot \\frac{1}{2} = 5\\text{ cm}$"
+        },
+        {
+          "reasoning": "Aplicamos o volume do cilindro equivalente reto (Cavalieri):",
+          "expression": "$V = \\pi \\cdot 4^2 \\cdot 5 = 80\\pi\\text{ cm}^3$"
+        }
+      ],
+      "sanityCheck": "Se fosse reto com geratriz $10\\text{ cm}$, o volume seria $160\\pi$; inclinado a $30^\\circ$, a altura cai à metade ($5\\text{ cm}$), dando exatamente $80\\pi\\text{ cm}^3$!",
+      "conclusion": "O volume do cilindro oblíquo é 80π cm³."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t05-l05-tr01",
+      "title": "Trocar o lado que vira raio pelo lado que vira altura na rotação",
+      "mistake": "Ao girar um retângulo $3\\text{ cm} \\times 8\\text{ cm}$ em torno do lado de $8\\text{ cm}$, colocar $R = 8$ e $h = 3$ (invertendo completamente o eixo!).",
+      "fix": "O lado **sobre o eixo** de rotação é sempre a **altura $h$**; o lado **perpendicular ao eixo** é quem varre o círculo e vira o **raio $R$**!"
+    },
+    {
+      "id": "mat-n3-t05-l05-tr02",
+      "title": "Usar a aresta lateral inclinada L como altura em prismas e cilindros oblíquos",
+      "mistake": "Em um cilindro oblíquo de geratriz $10\\text{ cm}$ inclinada a $30^\\circ$, fazer $V = \\pi R^2 \\cdot 10$ em vez de usar $h_{\\perp} = 10\\operatorname{sen}30^\\circ = 5\\text{ cm}$.",
+      "fix": "O Princípio de Cavalieri exige a **distância perpendicular entre as bases** ($h_{\\perp} = L\\operatorname{sen}\\theta$), nunca o comprimento inclinado $L$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t05-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Ao girar um triângulo retângulo de catetos $6\\text{ cm}$ e $8\\text{ cm}$ por $360^\\circ$ em torno do cateto maior ($8\\text{ cm}$), obtém-se um cone reto de volume:",
+      "options": {
+        "A": "$288\\pi\\text{ cm}^3$",
+        "B": "$128\\pi\\text{ cm}^3$",
+        "C": "$64\\pi\\text{ cm}^3$",
+        "D": "$96\\pi\\text{ cm}^3$",
+        "E": "$48\\pi\\text{ cm}^3$"
+      },
+      "answer": "D",
+      "resolution": "Girando em torno de $8\\text{ cm}$: $h = 8\\text{ cm}$ e $R = 6\\text{ cm}$. Volume do cone: $V = \\frac{1}{3}\\pi \\cdot 6^2 \\cdot 8 = 12\\pi \\cdot 8 = 96\\pi\\text{ cm}^3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t05-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A rotação completa de $360^\\circ$ de um **trapézio retângulo** em torno do lado perpendicular às suas duas bases paralelas gera exatamente qual sólido geométrico?",
+      "options": {
+        "A": "Cilindro reto.",
+        "B": "Tronco de cone reto.",
+        "C": "Cone reto.",
+        "D": "Prisma trapezoidal.",
+        "E": "Esfera."
+      },
+      "answer": "B",
+      "resolution": "As duas bases paralelas de comprimentos $R$ e $r$ varrem dois círculos paralelos de raios $R$ e $r$, e o lado inclinado varre a lateral do **tronco de cone reto** (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t05-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma pilha vertical de $40$ moedas idênticas (volume total $V$) é inclinada lateralmente de modo que todas as moedas permaneçam horizontais, formando um cilindro oblíquo de mesma altura vertical. Pelo Princípio de Cavalieri, o volume da pilha inclinada é:",
+      "options": {
+        "A": "Maior que $V$.",
+        "B": "Menor que $V$.",
+        "C": "Igual a $V\\cdot\\operatorname{sen}\\theta$.",
+        "D": "Exatamente igual a $V$.",
+        "E": "Igual a $V/2$."
+      },
+      "answer": "D",
+      "resolution": "Todas as secções horizontais têm exatamente a mesma área (a face de $1$ moeda) e a altura vertical é a mesma: pelo Princípio de Cavalieri, o volume permanece **exatamente igual a $V$** (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t05-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um retângulo de dimensões $2\\text{ cm}$ e $6\\text{ cm}$ pode ser girado $360^\\circ$ em torno do lado de $2\\text{ cm}$ (gerando volume $V_1$) ou em torno do lado de $6\\text{ cm}$ (gerando volume $V_2$). A razão $V_1 / V_2$ vale:",
+      "options": {
+        "A": "$1$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$9$",
+        "D": "$2$",
+        "E": "$3$"
+      },
+      "answer": "E",
+      "resolution": "$V_1 = \\pi \\cdot 6^2 \\cdot 2 = 72\\pi$ e $V_2 = \\pi \\cdot 2^2 \\cdot 6 = 24\\pi$. Razão: $\\frac{V_1}{V_2} = \\frac{72\\pi}{24\\pi} = 3$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t05-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma peça mecânica em formato de anel cilíndrico oco é projetada girando $360^\\circ$ um retângulo de altura $10\\text{ cm}$ e largura $2\\text{ cm}$ em torno de um eixo paralelo à altura, situado a $3\\text{ cm}$ de distância do lado mais próximo do retângulo (logo raio interno $r = 3\\text{ cm}$ e raio externo $R = 5\\text{ cm}$).",
+      "command": "Qual é o volume exato, em função de $\\pi$, da peça sólida gerada por essa rotação?",
+      "options": {
+        "A": "$160\\pi\\text{ cm}^3$",
+        "B": "$40\\pi\\text{ cm}^3$",
+        "C": "$250\\pi\\text{ cm}^3$",
+        "D": "$90\\pi\\text{ cm}^3$",
+        "E": "$120\\pi\\text{ cm}^3$"
+      },
+      "answer": "A",
+      "resolution": "A rotação gera um cilindro oco de $R = 5\\text{ cm}$, $r = 3\\text{ cm}$ e $h = 10\\text{ cm}$: $V = \\pi(5^2 - 3^2) \\cdot 10 = \\pi(25 - 9) \\cdot 10 = 160\\pi\\text{ cm}^3$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t05-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um prisma oblíquo de base quadrada de lado $5\\text{ cm}$ possui arestas laterais medindo $12\\text{ cm}$ que formam um ângulo de $30^\\circ$ com o plano horizontal da base.",
+      "command": "Qual é o volume exato desse prisma oblíquo?",
+      "options": {
+        "A": "$300\\text{ cm}^3$",
+        "B": "$150\\text{ cm}^3$",
+        "C": "$150\\sqrt{3}\\text{ cm}^3$",
+        "D": "$75\\text{ cm}^3$",
+        "E": "$200\\text{ cm}^3$"
+      },
+      "answer": "B",
+      "resolution": "A altura perpendicular é $h_\\perp = 12\\operatorname{sen}(30^\\circ) = 6\\text{ cm}$. Pelo Princípio de Cavalieri: $V = A_b \\cdot h_\\perp = 5^2 \\cdot 6 = 25 \\cdot 6 = 150\\text{ cm}^3$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t05-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma peça torneada tem perfil plano formado por um retângulo de $4\\text{ cm}$ de largura por $6\\text{ cm}$ de altura encimado por um triângulo retângulo de base $4\\text{ cm}$ e altura $3\\text{ cm}$ (ambos apoiados sobre o mesmo eixo vertical de rotação de comprimento total $9\\text{ cm}$).",
+      "command": "Ao girar esse perfil $360^\\circ$ em torno do eixo vertical, qual é o volume total da peça (em função de $\\pi$)?",
+      "options": {
+        "A": "$96\\pi\\text{ cm}^3$",
+        "B": "$144\\pi\\text{ cm}^3$",
+        "C": "$112\\pi\\text{ cm}^3$",
+        "D": "$128\\pi\\text{ cm}^3$",
+        "E": "$80\\pi\\text{ cm}^3$"
+      },
+      "answer": "C",
+      "resolution": "O retângulo gera um cilindro de $R = 4, h = 6$: $V_{\\text{cil}} = \\pi \\cdot 16 \\cdot 6 = 96\\pi$. O triângulo gera um cone de $R = 4, h = 3$: $V_{\\text{cone}} = \\frac{1}{3}\\pi \\cdot 16 \\cdot 3 = 16\\pi$. Total: $96\\pi + 16\\pi = 112\\pi\\text{ cm}^3$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t05-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um reservatório prismático de base retangular $3\\text{ m} \\times 4\\text{ m}$ e um reservatório cilíndrico de área da base igual a $12\\text{ m}^2$ possuem exatamente a mesma altura $h = 5\\text{ m}$ e estão apoiados no mesmo piso horizontal.",
+      "command": "De acordo com o Princípio de Cavalieri, a razão entre o volume do reservatório prismático e o volume do reservatório cilíndrico é:",
+      "options": {
+        "A": "$\\frac{4}{\\pi}$",
+        "B": "$\\frac{\\pi}{4}$",
+        "C": "$\\frac{3}{4}$",
+        "D": "$1$ (possuem exatamente o mesmo volume de $60\\text{ m}^3$).",
+        "E": "$2$"
+      },
+      "answer": "D",
+      "resolution": "Como toda secção horizontal paralela ao piso tem a mesma área ($12\\text{ m}^2$) nos dois sólidos e ambos têm a mesma altura ($5\\text{ m}$), Cavalieri garante volumes rigorosamente iguais ($60\\text{ m}^3$, razão $1$, alternativa D)."
+    },
+    {
+      "id": "mat-n3-t05-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um triângulo equilátero de lado $L = 6\\text{ cm}$ gira $360^\\circ$ em torno de um de seus lados, gerando um sólido composto por dois cones congruentes unidos pela base comum (cujo raio é a altura do triângulo equilátero e cuja soma das alturas dos dois cones é o lado $L = 6\\text{ cm}$).",
+      "command": "Qual é o volume total exato (em função de $\\pi$) desse sólido de revolução?",
+      "options": {
+        "A": "$18\\pi\\text{ cm}^3$",
+        "B": "$27\\pi\\text{ cm}^3$",
+        "C": "$36\\pi\\text{ cm}^3$",
+        "D": "$108\\pi\\text{ cm}^3$",
+        "E": "$54\\pi\\text{ cm}^3$"
+      },
+      "answer": "E",
+      "resolution": "O raio da base comum é a altura do triângulo equilátero: $R = \\frac{6\\sqrt{3}}{2} = 3\\sqrt{3}\\text{ cm} \\implies R^2 = 27\\text{ cm}^2$. Somando os dois cones ($h_1 + h_2 = 6\\text{ cm}$): $V = \\frac{1}{3}\\pi R^2 (h_1 + h_2) = \\frac{1}{3}\\pi \\cdot 27 \\cdot 6 = 54\\pi\\text{ cm}^3$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t05-l05-c01",
+      "kind": "definicao",
+      "front": "Quais sólidos são gerados pela rotação de $360^\\circ$ de: retângulo, triângulo retângulo, trapézio retângulo e semicírculo?",
+      "back": "Retângulo $\\to$ **cilindro** · Triângulo ret. $\\to$ **cone** · Trapézio ret. $\\to$ **tronco de cone** · Semicírculo $\\to$ **esfera**."
+    },
+    {
+      "id": "mat-n3-t05-l05-c02",
+      "kind": "relacao",
+      "front": "Ao girar uma figura plana em torno de um eixo, qual dimensão vira o **raio $R$** e qual vira a **altura $h$**?",
+      "back": "Dimensão **perpendicular** ao eixo $\\to$ raio $R$; dimensão **paralela** ao eixo $\\to$ altura $h$."
+    },
+    {
+      "id": "mat-n3-t05-l05-c03",
+      "kind": "definicao",
+      "front": "O que afirma o **Princípio de Cavalieri** para dois sólidos de mesma altura?",
+      "back": "Se todo plano paralelo às bases corta ambos os sólidos em secções de **mesma área**, então os dois sólidos têm **exatamente o mesmo volume**!"
+    },
+    {
+      "id": "mat-n3-t05-l05-c04",
+      "kind": "formula",
+      "front": "Como calcular o volume de um cilindro ou prisma **oblíquo** de aresta lateral $L$ inclinada a ângulo $\\theta$ com o piso?",
+      "back": "$V = A_b \\cdot h_{\\perp}$, onde a altura perpendicular vale **$h_{\\perp} = L \\cdot \\operatorname{sen}\\theta$**."
+    },
+    {
+      "id": "mat-n3-t05-l05-c05",
+      "kind": "relacao",
+      "front": "Ao girar um retângulo de dimensões $a < b$ em torno de um dos lados, girar em torno de qual lado gera **maior volume**?",
+      "back": "Em torno do **lado menor $a$**, pois o lado maior $b$ vira o raio elevado ao quadrado ($\\pi b^2 a > \\pi a^2 b$)."
+    },
+    {
+      "id": "mat-n3-t05-l05-c06",
+      "kind": "formula",
+      "front": "Ao girar um triângulo retângulo $(b, c, a)$ em torno da hipotenusa $a$, qual é o atalho para o volume total dos dois cones?",
+      "back": "$V = \\frac{1}{3}\\pi R^2 \\cdot a$, onde $R = \\frac{bc}{a}$ é a altura relativa à hipotenusa (sem precisar achar $h_1$ e $h_2$ separados!)."
+    }
+  ]
+}

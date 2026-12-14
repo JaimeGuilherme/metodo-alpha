@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t03-l05",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Inequações lineares no plano e otimização em regiões viáveis",
+  "subtitle": "Semiplanos ax + by + c ≥ 0, teste da origem (0,0), polígono viável e programação linear gráfica",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Representar geometricamente uma inequação linear $ax + by + c \\ge 0$ (ou $\\le 0$) como um **semiplano** usando o teste rápido de um ponto (preferencialmente a origem $(0, 0)$).",
+    "Construir a **região viável** (polígono convexo) resultante da interseção de múltiplas restrições lineares em problemas de produção, orçamento e dieta.",
+    "Determinar o valor máximo ou mínimo de uma função objetivo linear $L(x, y) = px + qy$ avaliando-a exclusivamente nos **vértices da região viável**."
+  ],
+  "prerequisites": ["mat-n3-t03-l04"],
+  "theory": {
+    "hook": "Uma marcenaria produz cadeiras ($x$) e mesas ($y$) sob limites de horas de corte, horas de montagem e estoque de madeira. Qual combinação $(x, y)$ gera o **lucro máximo**? Em vez de testar milhares de combinações no escuro, o **Teorema Fundamental da Programação Linear** garante que a resposta ótima está sempre em um dos **vértices** do polígono de restrições!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Semiplanos, Região Viável e Função Objetivo Linear",
+        "latex": "a_i x + b_i y \\le c_i \\quad (x \\ge 0,\\; y \\ge 0), \\qquad L(x, y) = p x + q y",
+        "variables": [
+          { "symbol": "a_i x + b_i y \\le c_i", "meaning": "Restrição linear que divide o plano em dois semiplanos separados pela reta fronteira ax + by = c", "unitSI": "adimensional" },
+          { "symbol": "L(x, y)", "meaning": "Função objetivo linear (lucro, receita ou custo) que desejamos maximizar ou minimizar", "unitSI": "reais (ou unid.)" }
+        ],
+        "proportionality": "Em uma região viável poligonal limitada e convexa, uma função linear $L(x, y) = px + qy$ **atinge sempre seu máximo e seu mínimo em pelo menos um dos vértices** do polígono!",
+        "conditions": "Desigualdade não estrita ($\\le$ ou $\\ge$) inclui a reta fronteira (**linha cheia**); desigualdade estrita ($<$ ou $>$) exclui a fronteira (**linha tracejada**)."
+      },
+      {
+        "type": "concept",
+        "title": "Regra do Teste da Origem e Avaliação nos Vértices",
+        "intuition": "Para saber qual lado da reta $2x + 3y \\le 12$ pintar, nunca adivinhe: teste o ponto **$(0, 0)$**! Como $2(0) + 3(0) = 0 \\le 12$ é **verdadeiro**, o semiplano válido é exatamente o lado que **contém a origem $(0, 0)$**!",
+        "formalDefinition": "Protocolo de otimização linear gráfica: (1) desenhe cada reta fronteira pelos cortes nos eixos; (2) identifique a interseção dos semiplanos (região viável); (3) encontre as coordenadas de todos os vértices (cruzamentos das retas); (4) substitua cada vértice em $L(x, y)$ e compare os valores.",
+        "figure": {
+          "src": "figures/n3-t03-regiao-viavel.svg",
+          "alt": "Polígono de região viável no 1º quadrante delimitado pelos eixos e por duas retas de restrição, com vértices O, A, B e C marcados para avaliação da função objetivo linear L(x, y) = px + qy."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A reta fronteira passa exatamente pela origem (0, 0) (ex.: y ≥ 2x), impedindo o teste de (0, 0).",
+        "rule": "Escolha qualquer outro ponto simples fora da reta — como **$(1, 0)$** ou **$(0, 1)$** — e teste se satisfaz a inequação para decidir qual semiplano vale!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t03-l05-ex01",
+      "title": "Maximização de lucro em região viável no 1º quadrante",
+      "statement": "Uma oficina produz x mesas e y cadeiras por semana (x ≥ 0, y ≥ 0), respeitando as restrições de tempo de montagem (x + y ≤ 8) e de madeira disponível (2x + y ≤ 12). Se cada mesa dá lucro de R\\$ 100,00 e cada cadeira dá lucro de R\\$ 60,00 (L = 100x + 60y), determine o lucro máximo semanal.",
+      "extractedData": [
+        "Restrições: $x \\ge 0, y \\ge 0$, $x + y \\le 8$ e $2x + y \\le 12$",
+        "Função objetivo: $L(x, y) = 100x + 60y$"
+      ],
+      "strategy": "Encontrar os $4$ vértices da região viável no 1º quadrante (origem, cortes nos eixos e cruzamento das duas retas) e testar $L(x, y)$ em cada vértice.",
+      "steps": [
+        {
+          "reasoning": "Achamos os vértices da região viável: origem $O(0,0)$; no eixo $y$ ($x=0$), $\\min(8, 12) = 8 \\implies A(0, 8)$; no eixo $x$ ($y=0$), $\\min(8, 6) = 6 \\implies C(6, 0)$; interseção $B$ de $x + y = 8$ e $2x + y = 12$:",
+          "expression": "$(2x + y) - (x + y) = 12 - 8 \\implies x = 4, \\; y = 4 \\implies B(4, 4)$"
+        },
+        {
+          "reasoning": "Avaliamos $L(x, y) = 100x + 60y$ nos quatro vértices:",
+          "expression": "$L(0,0) = 0; \\quad L(0,8) = 480; \\quad L(6,0) = 600; \\quad L(4,4) = 400 + 240 = \\mathbf{640}$"
+        }
+      ],
+      "sanityCheck": "O ponto $(4, 4)$ satisfaz ambas as restrições ($4 + 4 = 8 \\le 8$ e $8 + 4 = 12 \\le 12$) e supera todos os outros vértices!",
+      "conclusion": "O lucro máximo semanal é R\\$ 640,00, obtido produzindo 4 mesas e 4 cadeiras."
+    },
+    {
+      "id": "mat-n3-t03-l05-ex02",
+      "title": "Verificando se um ponto pertence à região viável definida por inequações",
+      "statement": "Uma região de segurança no plano é definida pelo sistema de inequações: x + 2y ≤ 10, x − y ≥ 1 e y ≥ 0. Verifique qual dos pontos P(4, 2) ou Q(3, 4) pertence a essa região.",
+      "extractedData": [
+        "Sistema: $x + 2y \\le 10$, $x - y \\ge 1$, $y \\ge 0$"
+      ],
+      "strategy": "Substituir as coordenadas de cada ponto em todas as três inequações simultaneamente.",
+      "steps": [
+        {
+          "reasoning": "Testamos $P(4, 2)$ nas três inequações:",
+          "expression": "$4 + 2(2) = 8 \\le 10\\;(\\checkmark); \\quad 4 - 2 = 2 \\ge 1\\;(\\checkmark); \\quad 2 \\ge 0\\;(\\checkmark)$"
+        },
+        {
+          "reasoning": "Testamos $Q(3, 4)$ nas inequações:",
+          "expression": "$3 + 2(4) = 11 \\le 10\\;(\\text{falso!}) \\implies Q \\notin \\text{região}$"
+        }
+      ],
+      "sanityCheck": "Um ponto só pertence à interseção se cumprir **todas** as inequações ao mesmo tempo; basta falhar uma para ser descartado.",
+      "conclusion": "Apenas o ponto P(4, 2) pertence à região de segurança."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t03-l05-tr01",
+      "title": "Testar um vértice de cruzamento que está FORA da região viável",
+      "mistake": "No exemplo anterior ($x + y \\le 8$ e $2x + y \\le 12$), usar o corte $(8, 0)$ da 1ª reta no eixo $x$ obtendo $L = 800$, esquecendo que $(8, 0)$ viola $2(8) + 0 = 16 > 12$!",
+      "fix": "Em cada eixo, pegue sempre o corte **mais próximo da origem** (para restrições do tipo $\\le$) e confira se **todos** os vértices candidatos cumprem **todas** as inequações!"
+    },
+    {
+      "id": "mat-n3-t03-l05-tr02",
+      "title": "Esquecer de inverter o sinal da desigualdade ao multiplicar por −1",
+      "mistake": "Ao isolar $y$ em $2x - y \\ge 4$, escrever $-y \\ge 4 - 2x \\implies y \\ge 2x - 4$ (sem inverter para $y \\le 2x - 4$!).",
+      "fix": "Para nunca errar o lado do semiplano, use o **teste direto da origem $(0, 0)$** na inequação original sem precisar isolar $y$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t03-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Qual dos pontos abaixo **pertence** ao semiplano definido pela inequação $2x + 3y < 12$?",
+      "options": {
+        "A": "$(6, 0)$",
+        "B": "$(3, 2)$",
+        "C": "$(5, 1)$",
+        "D": "$(0, 4)$",
+        "E": "$(2, 2)$"
+      },
+      "answer": "E",
+      "resolution": "Testando $(2, 2)$: $2(2) + 3(2) = 4 + 6 = 10 < 12$ (verdadeiro!). Os pontos $(6, 0)$, $(3, 2)$ e $(0, 4)$ dão exatamente $12$ (excluídos pelo sinal estrito $<$) e $(5, 1)$ dá $13 > 12$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t03-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "A região triangular no 1º quadrante delimitada por $x \\ge 0$, $y \\ge 0$ e $x + y \\le 6$ tem vértices em $(0,0)$, $(6,0)$ e $(0,6)$. O valor máximo de $L(x, y) = 5x + 8y$ nessa região é:",
+      "options": {
+        "A": "$30$",
+        "B": "$39$",
+        "C": "$48$",
+        "D": "$60$",
+        "E": "$24$"
+      },
+      "answer": "C",
+      "resolution": "Avaliando nos $3$ vértices: $L(0,0) = 0$, $L(6,0) = 30$, $L(0,6) = 48$. Máximo: $48$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t03-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Qual é a área da região plana fechada definida simultaneamente pelas inequações $x \\ge 0$, $y \\ge 0$ e $2x + y \\le 8$?",
+      "options": {
+        "A": "$8$",
+        "B": "$32$",
+        "C": "$12$",
+        "D": "$16$",
+        "E": "$24$"
+      },
+      "answer": "D",
+      "resolution": "Os cortes da reta $2x + y = 8$ são $(4, 0)$ e $(0, 8)$, formando um triângulo retângulo no 1º quadrante de catetos $4$ e $8$. Área: $\\frac{4 \\cdot 8}{2} = 16$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t03-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Uma região viável poligonal possui vértices em $(0, 0)$, $(0, 5)$, $(3, 4)$ e $(5, 0)$. Qual é o valor máximo da função objetivo $L(x, y) = 4x + 5y$ sobre essa região?",
+      "options": {
+        "A": "$20$",
+        "B": "$25$",
+        "C": "$30$",
+        "D": "$28$",
+        "E": "$32$"
+      },
+      "answer": "E",
+      "resolution": "Testando nos $4$ vértices: $L(0,0) = 0$; $L(0,5) = 25$; $L(3,4) = 12 + 20 = 32$; $L(5,0) = 20$. O máximo é $32$ no vértice $(3, 4)$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t03-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma confeitaria produz bolos ($x$) e tortas ($y$) respeitando a capacidade do forno ($x + y \\le 10$) e o limite de mão de obra ($x \\le 6$, $y \\le 7$, com $x, y \\ge 0$). O lucro unitário é R\\$ $30{,}00$ por bolo e R\\$ $20{,}00$ por torta ($L = 30x + 20y$).",
+      "command": "Qual é o lucro máximo diário possível dessa confeitaria?",
+      "options": {
+        "A": "R\\$ $260{,}00$",
+        "B": "R\\$ $240{,}00$",
+        "C": "R\\$ $230{,}00$",
+        "D": "R\\$ $300{,}00$",
+        "E": "R\\$ $280{,}00$"
+      },
+      "answer": "A",
+      "resolution": "Como o bolo rende mais (R\\$ $30 >$ R\\$ $20$), maximizamos $x$ até seu teto ($x = 6$) e completamos o forno com tortas ($y = 10 - 6 = 4 \\le 7$). Conferindo os vértices de fronteira $(6, 4)$ e $(3, 7)$: $L(6, 4) = 180 + 80 = 260$; $L(3, 7) = 90 + 140 = 230$. Máximo: R\\$ $260{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t03-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um nutricionista monta um lanche combinando $x$ porções do alimento A e $y$ porções do alimento B ($x, y \\ge 0$). Para atingir a meta mínima de proteínas e fibras, devem valer $x + y \\ge 6$ e $2x + y \\ge 8$. O custo é $C(x, y) = 5x + 4y$ (em reais).",
+      "command": "Entre os vértices da região viável — $(0, 8)$, $(2, 4)$ e $(6, 0)$ — qual produz o **custo mínimo** para cumprir a dieta?",
+      "options": {
+        "A": "$(0, 8)$, com custo R\\$ $32{,}00$.",
+        "B": "$(2, 4)$, com custo R\\$ $26{,}00$.",
+        "C": "$(6, 0)$, com custo R\\$ $30{,}00$.",
+        "D": "$(2, 4)$, com custo R\\$ $28{,}00$.",
+        "E": "$(0, 6)$, com custo R\\$ $24{,}00$."
+      },
+      "answer": "B",
+      "resolution": "Avaliamos $C(x, y) = 5x + 4y$ nos três vértices viáveis (note que $(0, 6)$ viola $2(0)+6 = 6 < 8$!): $C(0, 8) = 32$; $C(2, 4) = 10 + 16 = 26$; $C(6, 0) = 30$. Custo mínimo: R\\$ $26{,}00$ em $(2, 4)$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t03-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "A região de cobertura de um sensor retangular inclinado no plano cartesiano é delimitada simultaneamente por $x \\ge 1$, $x \\le 5$, $y \\ge 2$ e $x + y \\le 8$.",
+      "command": "Qual é a área exata dessa região no plano cartesiano?",
+      "options": {
+        "A": "$16$",
+        "B": "$14$",
+        "C": "$12$",
+        "D": "$10$",
+        "E": "$18$"
+      },
+      "answer": "C",
+      "resolution": "A faixa $1 \\le x \\le 5$ com $y \\ge 2$ abaixo da reta $y = 8 - x$ forma um trapézio retângulo de altura horizontal $\\Delta x = 5 - 1 = 4$: em $x = 1$, $y$ vai de $2$ a $7$ (base maior $5$); em $x = 5$, $y$ vai de $2$ a $3$ (base menor $1$). Área: $\\frac{(5 + 1) \\cdot 4}{2} = 12$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t03-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma indústria química fabrica $x$ lotes do produto P e $y$ lotes do produto Q ($x, y \\ge 0$) sob as restrições de reator ($x + 2y \\le 12$) e de embalagem ($3x + y \\le 16$). O lucro total é $L(x, y) = 40x + 50y$.",
+      "command": "Qual combinação $(x, y)$ maximiza o lucro e qual é esse lucro máximo?",
+      "options": {
+        "A": "$(0, 6)$, com lucro de $300$.",
+        "B": "$(5, 1)$, com lucro de $250$.",
+        "C": "$(4, 4)$, com lucro de $320$.",
+        "D": "$(4, 4)$, com lucro de $360$.",
+        "E": "$(2, 5)$, com lucro de $330$."
+      },
+      "answer": "D",
+      "resolution": "Cruzamento das retas: de $y = 16 - 3x$ em $x + 2(16 - 3x) = 12 \\implies -5x = -20 \\implies x = 4, y = 4$. Testando nos vértices: $L(0,6) = 300$; $L(4,4) = 160 + 200 = 360$; $L(16/3, 0) \\approx 213{,}3$. Máximo: $360$ em $(4, 4)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t03-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "No problema de maximizar $L(x, y) = 2x + 4y$ sobre o polígono viável de vértices $O(0, 0)$, $A(0, 4)$, $B(4, 2)$ e $C(6, 0)$, percebe-se que dois vértices distintos atingem exatamente o mesmo valor máximo.",
+      "command": "Qual é o valor máximo de $L(x, y)$ e o que ocorre geometricamente ao longo do segmento que liga esses dois vértices ótimos?",
+      "options": {
+        "A": "Máximo $12$, ocorrendo apenas nos vértices $A$ e $C$.",
+        "B": "Máximo $16$, ocorrendo apenas nos vértices isolados $A$ e $B$ (e não no meio do segmento).",
+        "C": "Máximo $20$, ocorrendo exclusivamente no vértice $B$.",
+        "D": "Máximo $14$, ocorrendo no ponto médio de $AB$.",
+        "E": "Máximo $16$, atingido em todos os infinitos pontos do segmento $AB$ (pois a reta $2x + 4y = 16$ é paralela à aresta $AB$)."
+      },
+      "answer": "E",
+      "resolution": "Avaliando nos vértices: $L(0,0) = 0$, $L(0,4) = 16$, $L(4,2) = 8 + 8 = 16$, $L(6,0) = 12$. Como $A(0,4)$ e $B(4,2)$ empatam no máximo $16$, a função objetivo é paralela à aresta $AB$ e **todo ponto do segmento $AB$** atinge o máximo $16$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t03-l05-c01",
+      "kind": "definicao",
+      "front": "O que garante o Teorema Fundamental da Programação Linear para $L(x, y) = px + qy$ sobre uma região viável poligonal limitada?",
+      "back": "O valor máximo e o valor mínimo da função objetivo linear ocorrem **sempre em pelo menos um dos vértices** do polígono viável!"
+    },
+    {
+      "id": "mat-n3-t03-l05-c02",
+      "kind": "relacao",
+      "front": "Qual é a maneira mais segura de descobrir qual lado da reta $ax + by = c$ representa o semiplano $ax + by \\le c$?",
+      "back": "Teste o ponto **$(0, 0)$** (se não estiver na reta): se a desigualdade der verdadeira, pinte o lado que contém a origem; se der falsa, pinte o lado oposto!"
+    },
+    {
+      "id": "mat-n3-t03-l05-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao listar os vértices candidatos da região viável, qual verificação é obrigatória antes de calcular $L(x, y)$?",
+      "back": "Confirmar se cada vértice satisfaz **TODAS as restrições simultaneamente** — descartar qualquer cruzamento que viole alguma inequação!"
+    },
+    {
+      "id": "mat-n3-t03-l05-c04",
+      "kind": "definicao",
+      "front": "Qual é a diferença gráfica entre uma inequação estrita ($<$ ou $>$) e uma não estrita ($\\le$ ou $\\ge$) no plano cartesiano?",
+      "back": "Não estrita ($\\le, \\ge$): reta fronteira **contínua (incluída)**. Estrita ($<, >$): reta fronteira **tracejada (excluída)**."
+    },
+    {
+      "id": "mat-n3-t03-l05-c05",
+      "kind": "relacao",
+      "front": "O que acontece quando dois vértices adjacentes $A$ e $B$ da região viável empatam no valor máximo de $L(x, y) = px + qy$?",
+      "back": "A reta de nível de $L$ é **paralela à aresta $AB$**, e **todos os infinitos pontos do segmento $AB$** atingem exatamente o mesmo valor máximo!"
+    },
+    {
+      "id": "mat-n3-t03-l05-c06",
+      "kind": "relacao",
+      "front": "Se a reta fronteira de uma inequação linear passa exatamente pela origem $(0, 0)$, qual ponto usar para testar o semiplano?",
+      "back": "Qualquer ponto simples fora da reta, como **$(1, 0)$** ou **$(0, 1)$**."
+    }
+  ]
+}

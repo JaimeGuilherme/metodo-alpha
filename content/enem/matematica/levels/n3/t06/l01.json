@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t06-l01",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Matrizes como tabelas de dados: leitura a_ij, transposta e operações lineares",
+  "subtitle": "Organização m × n, lei de formação a_ij, matriz transposta Aᵀ, identidade I_n, simetria, soma e produto por escalar",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Interpretar uma matriz $A_{m \\times n}$ como tabela estruturada em $m$ linhas e $n$ colunas, lendo corretamente o elemento $a_{ij}$ (linha $i$, coluna $j$) e construindo matrizes a partir de leis de formação.",
+    "Reconhecer matriz quadrada, diagonal principal, diagonal secundária, matriz identidade $I_n$, matriz transposta $A^T$ e matriz simétrica ($A^T = A$).",
+    "Executar soma, subtração e multiplicação por escalar em matrizes de mesma ordem aplicadas a tabelas de estoque, vendas, distâncias e fluxos."
+  ],
+  "prerequisites": [
+    "mat-n3-t05-l05"
+  ],
+  "theory": {
+    "hook": "Uma tabela de distâncias rodoviárias entre $4$ capitais, uma planilha de vendas de $3$ filiais ao longo de $6$ meses ou a grade de pixels de uma tela digital são, na prática, **matrizes**! No ENEM, o comando quase nunca pede álgebra abstrata: ele entrega uma matriz de dados e testa se você lê $a_{ij}$ na ordem certa (**linha primeiro, coluna depois**) e combina tabelas sem trocar índices.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Notação Matricial, Transposta e Operações Lineares",
+        "latex": "A = (a_{ij})_{m \\times n}, \\qquad (A^T)_{ij} = a_{ji}, \\qquad (kA + B)_{ij} = k\\,a_{ij} + b_{ij}",
+        "variables": [
+          {
+            "symbol": "m \\times n",
+            "meaning": "Ordem (dimensão) da matriz: m linhas (horizontais) por n colunas (verticais)",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "a_{ij}",
+            "meaning": "Elemento localizado na linha i e na coluna j (sempre linha primeiro!)",
+            "unitSI": "unid. tabela"
+          },
+          {
+            "symbol": "A^T",
+            "meaning": "Matriz transposta de A, obtida trocando linhas por colunas (se A é m × n, Aᵀ é n × m)",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "k",
+            "meaning": "Escalar real que multiplica todos os elementos de A simultaneamente",
+            "unitSI": "adimensional"
+          }
+        ],
+        "proportionality": "A soma $A + B$ só existe se $A$ e $B$ tiverem **exatamente a mesma ordem $m \\times n$**; já o produto por escalar $kA$ multiplica **cada entrada** da matriz por $k$.",
+        "conditions": "Na **matriz quadrada** ($m = n$), a **diagonal principal** reúne os elementos com $i = j$ ($a_{11}, a_{22}, \\dots, a_{nn}$), e a **diagonal secundária** reúne os elementos com $i + j = n + 1$. A **matriz identidade $I_n$** tem $1$ na diagonal principal e $0$ fora dela."
+      },
+      {
+        "type": "concept",
+        "title": "Matriz Simétrica, Leis de Formação e Leitura de Tabelas no ENEM",
+        "intuition": "Em uma tabela de distâncias entre cidades, a distância da cidade $2$ até a cidade $5$ é igual à da cidade $5$ até a cidade $2$: logo $a_{25} = a_{52}$. Quando **$a_{ij} = a_{ji}$ para todos os índices** (ou seja, $A^T = A$), dizemos que a matriz é **simétrica** em torno da diagonal principal!",
+        "formalDefinition": "Quando uma questão define uma matriz por **lei de formação** (por exemplo, $a_{ij} = 2i - j$ para $i \\neq j$ e $a_{ij} = 0$ para $i = j$), você não precisa montar a matriz inteira se o enunciado pedir apenas um elemento específico (como $a_{32}$) ou a soma de uma linha/diagonal: basta substituir os pares $(i, j)$ necessários."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão fornece duas matrizes de mesma ordem A e B (por exemplo, vendas do 1º e do 2º semestre) e pede um elemento específico de 2A − Bᵀ.",
+        "rule": "Não construa as matrizes inteiras! Calcule **apenas a entrada pedida**: $(2A - B^T)_{ij} = 2a_{ij} - b_{ji}$ (lembrando que em $B^T$ os índices $i$ e $j$ se invertem!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t06-l01-ex01",
+      "title": "Construindo e somando elementos via lei de formação e transposta",
+      "statement": "Considere a matriz A = (a_ij) de ordem 3 × 2 definida por a_ij = 3i − j. Determine o elemento c_23 da matriz C = 2Aᵀ.",
+      "extractedData": [
+        "Ordem de $A$: $3 \\times 2$; logo ordem de $A^T$: $2 \\times 3$",
+        "Lei de formação: $a_{ij} = 3i - j$",
+        "Desejado: $c_{23} = 2(A^T)_{23}$"
+      ],
+      "strategy": "Usar a definição de transposta $(A^T)_{23} = a_{32}$ para calcular diretamente o elemento sem montar a matriz inteira.",
+      "steps": [
+        {
+          "reasoning": "Pela definição de matriz transposta, a entrada $(2, 3)$ de $A^T$ corresponde à entrada $(3, 2)$ de $A$:",
+          "expression": "$(A^T)_{23} = a_{32} = 3(3) - 2 = 9 - 2 = 7$"
+        },
+        {
+          "reasoning": "Multiplicamos o resultado pelo escalar $2$:",
+          "expression": "$c_{23} = 2 \\cdot 7 = 14$"
+        }
+      ],
+      "sanityCheck": "Como $A$ é $3 \\times 2$, o índice $i = 3$ e $j = 2$ é válido em $A$, e $(2, 3)$ é válido em $A^T$ ($2 \\times 3$) ✓!",
+      "conclusion": "O elemento c_23 da matriz C = 2Aᵀ vale 14."
+    },
+    {
+      "id": "mat-n3-t06-l01-ex02",
+      "title": "Aplicando operações lineares em tabelas de preços com reajuste",
+      "statement": "A matriz P = [[20, 30], [50, 40]] registra os preços (em R\\$) de dois produtos (linhas) em duas lojas (colunas). A matriz D = [[2, 5], [4, 6]] registra descontos fixos promocionais (em R\\$). Após um reajuste de 10% nos preços originais seguido da aplicação do desconto D, qual é o preço final do produto 2 na loja 1?",
+      "extractedData": [
+        "Matriz de preços finais: $F = 1{,}10\\,P - D$",
+        "Produto 2, loja 1 corresponde à entrada $(2, 1)$",
+        "$p_{21} = 50$ e $d_{21} = 4$"
+      ],
+      "strategy": "Avaliar diretamente a entrada $(2, 1)$ da operação linear $1{,}10\\,P - D$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos o reajuste de $10\\%$ (escalar $1{,}10$) apenas à entrada $p_{21}$:",
+          "expression": "$1{,}10 \\cdot p_{21} = 1{,}10 \\cdot 50 = 55$"
+        },
+        {
+          "reasoning": "Subtraímos o desconto correspondente $d_{21} = 4$:",
+          "expression": "$f_{21} = 55 - 4 = 51$"
+        }
+      ],
+      "sanityCheck": "10% de R\\$ 50 é R\\$ 5 (vai a R\\$ 55); tirando R\\$ 4 de desconto, fica R\\$ 51 ✓!",
+      "conclusion": "O preço final do produto 2 na loja 1 é R\\$ 51,00."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t06-l01-tr01",
+      "title": "Trocar linha por coluna ao ler a_ij (ler coluna primeiro)",
+      "mistake": "Ler $a_{23}$ como o elemento da 2ª coluna e 3ª linha ($a_{32}$), erro fatal em matrizes não simétricas.",
+      "fix": "Guarde o mnemônico **Li-Co**: o primeiro índice ($i$) é sempre a **Li**nha e o segundo ($j$) é sempre a **Co**luna!"
+    },
+    {
+      "id": "mat-n3-t06-l01-tr02",
+      "title": "Multiplicar apenas uma linha (e não toda a matriz) pelo escalar k",
+      "mistake": "Confundir a propriedade de determinantes com a de matrizes e multiplicar somente a 1ª linha de $A$ ao calcular $kA$.",
+      "fix": "Na **matriz** $kA$, o escalar $k$ multiplica **todos os $m \\cdot n$ elementos**! (Só no determinante é que $k$ entra em uma linha por vez.)"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t06-l01-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C6-H24",
+      "command": "Uma matriz $A$ de ordem $4 \\times 3$ possui exatamente:",
+      "options": {
+        "A": "$3$ linhas, $4$ colunas e $12$ elementos.",
+        "B": "$4$ linhas, $3$ colunas e $7$ elementos.",
+        "C": "$4$ linhas, $3$ colunas e $12$ elementos.",
+        "D": "$3$ linhas, $4$ colunas e $7$ elementos.",
+        "E": "$4$ linhas, $4$ colunas e $16$ elementos."
+      },
+      "answer": "C",
+      "resolution": "Uma matriz $m \\times n$ tem $m = 4$ linhas, $n = 3$ colunas e $4 \\cdot 3 = 12$ elementos."
+    },
+    {
+      "id": "mat-n3-t06-l01-f02",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Seja $A = (a_{ij})_{3 \\times 3}$ dada por $a_{ij} = i^2 - 2j$. O valor do elemento $a_{32}$ é:",
+      "options": {
+        "A": "$5$.",
+        "B": "$1$.",
+        "C": "$-2$.",
+        "D": "$7$.",
+        "E": "$13$."
+      },
+      "answer": "A",
+      "resolution": "Substituindo $i = 3$ e $j = 2$: $a_{32} = 3^2 - 2(2) = 9 - 4 = 5$."
+    },
+    {
+      "id": "mat-n3-t06-l01-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Se a matriz quadrada $M = \\begin{pmatrix} 2 & x + 1 \\\\ 7 & 5 \\end{pmatrix}$ é **simétrica** ($M^T = M$), então o valor de $x$ é:",
+      "options": {
+        "A": "$5$.",
+        "B": "$6$.",
+        "C": "$7$.",
+        "D": "$8$.",
+        "E": "$4$."
+      },
+      "answer": "B",
+      "resolution": "Para que $M$ seja simétrica, devemos ter $m_{12} = m_{21} \\implies x + 1 = 7 \\implies x = 6$."
+    },
+    {
+      "id": "mat-n3-t06-l01-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "A soma dos elementos da diagonal principal da matriz identidade $I_4$ somada com a soma dos elementos da diagonal principal de $3I_4$ vale:",
+      "options": {
+        "A": "$4$.",
+        "B": "$12$.",
+        "C": "$16$.",
+        "D": "$13$.",
+        "E": "$64$."
+      },
+      "answer": "C",
+      "resolution": "O traço (soma da diagonal principal) de $I_4$ é $1+1+1+1 = 4$, e o de $3I_4$ é $3+3+3+3 = 12$. Logo $4 + 12 = 16$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t06-l01-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C6-H24",
+      "context": "Uma rede de cafeterias organiza o consumo mensal (em kg) de grãos de café em uma matriz $C_{3 \\times 4}$, na qual $c_{ij}$ representa o consumo da filial $i$ no mês $j$ (com $j = 1, 2, 3, 4$ correspondendo a janeiro, fevereiro, março e abril). Para gerar um relatório agrupado por mês nas linhas e por filial nas colunas, o analista aplica a transposição, obtendo $R = C^T$.",
+      "command": "O consumo da filial $2$ no mês de abril aparece na matriz $R$ na posição:",
+      "options": {
+        "A": "$r_{24}$, com $R$ de ordem $3 \\times 4$.",
+        "B": "$r_{24}$, com $R$ de ordem $4 \\times 3$.",
+        "C": "$r_{42}$, com $R$ de ordem $3 \\times 4$.",
+        "D": "$r_{42}$, com $R$ de ordem $4 \\times 3$.",
+        "E": "$r_{34}$, com $R$ de ordem $4 \\times 3$."
+      },
+      "answer": "D",
+      "resolution": "Em $C$ ($3 \\times 4$), filial $2$ e abril ($j = 4$) correspondem a $c_{24}$. Na transposta $R = C^T$, a ordem passa a ser $4 \\times 3$ e os índices trocam de lugar: $r_{42} = c_{24}$."
+    },
+    {
+      "id": "mat-n3-t06-l01-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C6-H25",
+      "context": "Um sistema de monitoramento de tráfego aéreo registra na matriz $D = (d_{ij})_{4 \\times 4}$ a distância direta (em km) entre os aeroportos $i$ e $j$, sabendo-se que a distância de $i$ até $j$ é igual à de $j$ até $i$ e que $d_{ii} = 0$. Um técnico preencheu parcialmente a matriz: $d_{12} = 420$, $d_{13} = 350$, $d_{23} = 280$, $d_{24} = 510$ e $d_{34} = 190$.",
+      "command": "A soma $d_{21} + d_{32} + d_{43} + d_{33}$ equivale, em quilômetros, a:",
+      "options": {
+        "A": "$700$.",
+        "B": "$790$.",
+        "C": "$860$.",
+        "D": "$980$.",
+        "E": "$890$."
+      },
+      "answer": "E",
+      "resolution": "Como a matriz é simétrica ($d_{ij} = d_{ji}$) e tem diagonal principal nula: $d_{21} = d_{12} = 420$, $d_{32} = d_{23} = 280$, $d_{43} = d_{34} = 190$ e $d_{33} = 0$. Logo $420 + 280 + 190 + 0 = 890\\text{ km}$."
+    },
+    {
+      "id": "mat-n3-t06-l01-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um centro de distribuição mantém o estoque (em unidades) de $2$ itens em $3$ galpões na matriz $E = \\begin{pmatrix} 120 & 80 & 150 \\\\ 90 & 200 & 60 \\end{pmatrix}$. Durante a semana, recebeu uma remessa representada por $R = \\begin{pmatrix} 30 & 40 & 50 \\\\ 60 & 20 & 40 \\end{pmatrix}$ e enviou às lojas exatamente metade do estoque inicial $E$.",
+      "command": "O saldo final do item $2$ no galpão $2$ (entrada $(2, 2)$ da matriz resultante) é:",
+      "options": {
+        "A": "$120$.",
+        "B": "$110$.",
+        "C": "$220$.",
+        "D": "$100$.",
+        "E": "$80$."
+      },
+      "answer": "A",
+      "resolution": "A matriz saldo final é $S = E + R - \\frac{1}{2}E = \\frac{1}{2}E + R$. Para a entrada $(2, 2)$: $s_{22} = \\frac{1}{2}(200) + 20 = 100 + 20 = 120$."
+    },
+    {
+      "id": "mat-n3-t06-l01-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um sensor óptico, a intensidade luminosa de uma grade $3 \\times 3$ de fotocélulas é modelada pela matriz $L = (l_{ij})_{3 \\times 3}$, onde $l_{ij} = 10$ se $i = j$, e $l_{ij} = 2i + j$ se $i \\neq j$.",
+      "command": "A soma de todos os elementos da **diagonal secundária** da matriz $L$ é:",
+      "options": {
+        "A": "$30$.",
+        "B": "$22$.",
+        "C": "$24$.",
+        "D": "$18$.",
+        "E": "$26$."
+      },
+      "answer": "B",
+      "resolution": "Na matriz $3 \\times 3$, a diagonal secundária é formada pelos elementos com $i + j = 4$: $l_{13}, l_{22}, l_{31}$. Calculando: $l_{13} = 2(1) + 3 = 5$; $l_{22} = 10$ (pois $i = j$); $l_{31} = 2(3) + 1 = 7$. Soma: $5 + 10 + 7 = 22$."
+    },
+    {
+      "id": "mat-n3-t06-l01-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um engenheiro de software armazena pesos de calibração nas matrizes $A = \\begin{pmatrix} 4 & -2 \\\\ 1 & 3 \\end{pmatrix}$ e $B = \\begin{pmatrix} 2 & 5 \\\\ -3 & 1 \\end{pmatrix}$. Ele precisa calcular a matriz $X$ que satisfaz a equação matricial $2X + A^T = 3B$.",
+      "command": "A soma de todos os quatro elementos da matriz $X$ é igual a:",
+      "options": {
+        "A": "$9{,}5$.",
+        "B": "$11$.",
+        "C": "$4{,}5$.",
+        "D": "$6$.",
+        "E": "$18$."
+      },
+      "answer": "C",
+      "resolution": "A soma dos elementos é linear e não muda com a transposição! A soma dos elementos de $A$ (e de $A^T$) é $4 - 2 + 1 + 3 = 6$. A soma dos elementos de $B$ é $2 + 5 - 3 + 1 = 5$. Logo $2\\,S(X) + 6 = 3(5) = 15 \\implies 2\\,S(X) = 9 \\implies S(X) = 4{,}5$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t06-l01-ak01",
+      "kind": "definicao",
+      "front": "Em uma matriz $A = (a_{ij})_{m \\times n}$, o que indicam os índices $i$ e $j$?",
+      "back": "$i$ indica a **linha** (de $1$ a $m$) e $j$ indica a **coluna** (de $1$ a $n$). Mnemônico **Li-Co**: sempre Linha primeiro, Coluna depois."
+    },
+    {
+      "id": "mat-n3-t06-l01-ak02",
+      "kind": "formula",
+      "front": "Como se obtém a matriz transposta $A^T$ e qual é a relação entre suas entradas e as de $A$?",
+      "back": "Trocam-se linhas por colunas: se $A$ é $m \\times n$, então $A^T$ é $n \\times m$ e $(A^T)_{ij} = a_{ji}$."
+    },
+    {
+      "id": "mat-n3-t06-l01-ak03",
+      "kind": "definicao",
+      "front": "Quando uma matriz quadrada $A$ é chamada de simétrica?",
+      "back": "Quando $A^T = A$, ou seja, $a_{ij} = a_{ji}$ para todos os índices $i$ e $j$ (espelhamento perfeito em torno da diagonal principal)."
+    },
+    {
+      "id": "mat-n3-t06-l01-ak04",
+      "kind": "definicao",
+      "front": "Qual condição sobre $(i, j)$ identifica a diagonal principal e a diagonal secundária de uma matriz quadrada de ordem $n$?",
+      "back": "**Diagonal principal:** $i = j$. **Diagonal secundária:** $i + j = n + 1$."
+    },
+    {
+      "id": "mat-n3-t06-l01-ak05",
+      "kind": "definicao",
+      "front": "O que é a matriz identidade $I_n$?",
+      "back": "É a matriz quadrada de ordem $n$ que possui $1$ em todos os elementos da diagonal principal ($i = j$) e $0$ em todas as demais posições ($i \\neq j$)."
+    },
+    {
+      "id": "mat-n3-t06-l01-ak06",
+      "kind": "pegadinha",
+      "front": "Ao multiplicar uma matriz $A$ por um escalar $k$ ($kA$), quais elementos são multiplicados por $k$?",
+      "back": "**Todos os $m \\cdot n$ elementos** de $A$ são multiplicados por $k$ (não apenas uma linha, como ocorre no determinante)."
+    }
+  ]
+}

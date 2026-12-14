@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Ponto P(x0,y0) fora de uma reta r: ax + by + c = 0 ligado ao pe da perpendicular Q formando a menor distancia d(P,r)">
+  <title>Distância perpendicular de ponto a reta</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 12.5px; font-weight: 700; }
+    .sub { font-size: 10.5px; opacity: 0.84; }
+    .ln { stroke: currentColor; stroke-width: 2; }
+    .perp { stroke: var(--fig-accent, currentColor); stroke-width: 2.3; }
+    .obl { stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: 0.55; }
+  </style>
+
+  <!-- Reta r inclinada: de (30, 174) ate (222, 78) (dx=192, dy=-96 -> declive -1/2) -->
+  <line x1="30" y1="174" x2="222" y2="78" class="ln"/>
+  <text x="218" y="68" class="lbl">r: ax + by + c = 0</text>
+
+  <!-- Ponto P(86, 56) e pe da perpendicular Q(122, 128) (vetor PQ = (36, 72) perp a (2,-1)!) -->
+  <line x1="86" y1="56" x2="122" y2="128" class="perp"/>
+  <!-- Segmento obliquo ilustrativo (maior que d) -->
+  <line x1="86" y1="56" x2="182" y2="98" class="obl"/>
+
+  <!-- Quadradinho de 90 graus em Q(122, 128) -->
+  <polyline points="116,116 128,110 134,122" fill="none" stroke="var(--fig-accent, currentColor)" stroke-width="1.4"/>
+
+  <circle cx="86" cy="56" r="4.5" fill="var(--fig-accent, currentColor)"/>
+  <circle cx="122" cy="128" r="3.5" fill="currentColor"/>
+
+  <text x="86" y="44" text-anchor="middle" class="lbl" fill="var(--fig-accent, currentColor)">P(x₀, y₀)</text>
+  <text x="130" y="146" class="sub">Q (pé 90°)</text>
+  <text x="88" y="102" class="lbl" fill="var(--fig-accent, currentColor)">d(P, r)</text>
+  <text x="150" y="76" class="sub">oblíquo &gt; d</text>
+
+  <!-- Painel direito -->
+  <text x="252" y="48" class="lbl" fill="var(--fig-accent, currentColor)">Distância Ponto–Reta</text>
+  <line x1="252" y1="58" x2="444" y2="58" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="252" y="88" class="lbl">d(P, r) = |ax₀ + by₀ + c| / √(a² + b²)</text>
+  <text x="252" y="118" class="sub">• Sempre use a forma GERAL (= 0)!</text>
+  <text x="252" y="138" class="sub">• Entre paralelas (mesmos a e b):</text>
+  <text x="252" y="158" class="lbl">  d(r, s) = |c₁ − c₂| / √(a² + b²)</text>
+  <text x="252" y="188" class="sub" fill="var(--fig-accent, currentColor)">• Área ΔABC = (1/2) · |det(coords)|</text>
+</svg>

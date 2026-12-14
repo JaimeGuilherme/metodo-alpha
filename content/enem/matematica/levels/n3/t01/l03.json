@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t01-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Funções definidas por partes, tarifas progressivas e piso/teto",
+  "subtitle": "Leis por faixas de domínio, imposto progressivo (IR) sem salto, contas de água/luz e função degrau (piso/teto)",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Avaliar e esboçar funções definidas por múltiplas sentenças, respeitando rigorosamente as fronteiras de cada faixa do domínio.",
+    "Calcular tarifas progressivas (imposto de renda, água, energia elétrica e comissões) aplicando cada alíquota **apenas sobre a parcela excedente** de cada faixa.",
+    "Utilizar as funções piso ($\\lfloor x \\rfloor$), teto ($\\lceil x \\rceil$) e gráficos em degrau em problemas de estacionamento, telefonia e fretes por fração."
+  ],
+  "prerequisites": ["mat-n3-t01-l02"],
+  "theory": {
+    "hook": "Na tabela do Imposto de Renda, se a faixa até R\\$ $2\\,000$ é isenta e a faixa acima paga $10\\%$, quem ganha R\\$ $2\\,100$ **NÃO** paga $10\\%$ sobre tudo (R\\$ $210$) — paga $10\\%$ apenas sobre o excedente de R\\$ $100$ (R\\$ $10$)! Entender funções por partes e a parcela a deduzir desarma uma das questões mais frequentes do ENEM.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Função por Partes, Tarifa Progressiva por Faixas e Função Piso/Teto",
+        "latex": "T(x) = T_{\\text{faixas ant.}} + a_k(x - L_{k-1}), \\qquad \\lfloor x \\rfloor \\le x < \\lfloor x \\rfloor + 1, \\qquad \\lceil x \\rceil - 1 < x \\le \\lceil x \\rceil",
+        "variables": [
+          { "symbol": "a_k", "meaning": "Alíquota ou preço unitário da k-ésima faixa, aplicado somente ao excedente (x − L_{k−1})", "unitSI": "adimensional" },
+          { "symbol": "\\lfloor x \\rfloor", "meaning": "Função piso (maior inteiro menor ou igual a x; ex.: ⌊3,9⌋ = 3 e ⌊−1,2⌋ = −2)", "unitSI": "adimensional" },
+          { "symbol": "\\lceil x \\rceil", "meaning": "Função teto (menor inteiro maior ou igual a x; ex.: ⌈2,1⌉ = 3 — cobrança por 'hora ou fração')", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em tarifas progressivas contínuas (IRPF, conta de água/energia), o gráfico é uma **linha poligonal contínua crescente** cuja inclinação (coeficiente angular) fica mais íngreme a cada faixa; já em estacionamentos 'por hora ou fração', o gráfico é uma **escada (degraus horizontais com saltos)**!",
+        "conditions": "Na fórmula pronta de imposto ($I = a_k \\cdot x - D_k$), a **parcela a deduzir $D_k$** existe exatamente para descontar o imposto que foi cobrado a mais nas faixas inferiores quando multiplicamos $x$ inteiro por $a_k$."
+      },
+      {
+        "type": "mechanism",
+        "title": "Como Calcular Tarifas Progressivas Sem Errar (Método das Fatias)",
+        "steps": [
+          "**Fatie o consumo ou renda total $x$** exatamente nos limites de cada faixa (ex.: $25\\text{ m}^3$ fatiados em $0\\text{–}10$, $10\\text{–}20$ e $20\\text{–}25$ viram fatias de $10$, $10$ e $5\\text{ m}^3$).",
+          "Multiplique **cada fatia separadamente** pela tarifa daquela faixa (somando eventual taxa mínima fixa da 1ª faixa).",
+          "Some os subtotais de todas as fatias — nunca multiplique o consumo total $x$ pela tarifa da última faixa!"
+        ],
+        "summary": "Fatiar o consumo em blocos garante continuidade na fronteira: consumir $10{,}1\\text{ m}^3$ custa apenas centavos a mais do que $10{,}0\\text{ m}^3$, nunca um salto absurdo!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão descreve cobrança 'por hora ou fração' (estacionamento, frete por kg ou fração, pacotes inteiros).",
+        "rule": "Acione a **função teto ($\\lceil x \\rceil$)** — qualquer fração acima de um inteiro arredonda **para cima** (ex.: $2\\text{ h } 05\\text{ min} \\to 3$ horas cobradas), e o gráfico tem **bolinha fechada à direita** e **aberta à esquerda** em cada degrau!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t01-l03-ex01",
+      "title": "Conta de água com tarifa mínima e faixas progressivas",
+      "statement": "Uma companhia de saneamento cobra tarifa fixa mínima de R\\$ 40,00 para consumos de até 10 m³; de 10 m³ a 20 m³, cobra R\\$ 5,00 por m³ excedente; e acima de 20 m³, cobra R\\$ 8,00 por m³ excedente. Quanto pagará uma residência que consumiu 26 m³ em um mês?",
+      "extractedData": [
+        "Consumo total: $x = 26\\text{ m}^3$",
+        "Faixa 1 ($0\\text{–}10$): R\\$ $40{,}00$ fixos · Faixa 2 ($10\\text{–}20$): R\\$ $5{,}00/\\text{m}^3$ · Faixa 3 ($> 20$): R\\$ $8{,}00/\\text{m}^3$"
+      ],
+      "strategy": "Fatiar $26\\text{ m}^3$ em $10 + 10 + 6\\text{ m}^3$, calcular o custo de cada faixa e somar.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o valor de cada fatia de consumo:",
+          "expression": "$\\text{Faixa 1 (10 m}^3\\text{)}: 40{,}00; \\quad \\text{Faixa 2 (10 m}^3\\text{)}: 10 \\cdot 5{,}00 = 50{,}00; \\quad \\text{Faixa 3 (6 m}^3\\text{)}: 6 \\cdot 8{,}00 = 48{,}00$"
+        },
+        {
+          "reasoning": "Somamos os três subtotais:",
+          "expression": "$V(26) = 40 + 50 + 48 = \\text{R}\\$\\; 138{,}00$"
+        }
+      ],
+      "sanityCheck": "Se alguém errasse multiplicando $26 \\times 8 = 208$, superestimaria em R\\$ $70$! O método das fatias fecha exatamente em R\\$ $138{,}00$.",
+      "conclusion": "A residência pagará R\\$ 138,00 pela conta de água."
+    },
+    {
+      "id": "mat-n3-t01-l03-ex02",
+      "title": "Calculando a parcela a deduzir na tabela de imposto progressivo",
+      "statement": "Em um imposto de renda simplificado, rendas até R\\$ 2 500,00 são isentas (0%); a parcela de R\\$ 2 500,00 até R\\$ 4 500,00 é tributada em 10%; e a parcela acima de R\\$ 4 500,00 é tributada em 20%. Escreva a lei da função I(x) na forma I(x) = 0,20x − D para x > 4 500 e determine a parcela a deduzir D.",
+      "extractedData": [
+        "Faixa 1 ($\\le 2\\,500$): $0\\%$ · Faixa 2 ($2\\,500\\text{–}4\\,500$): $10\\%$ · Faixa 3 ($> 4\\,500$): $20\\%$"
+      ],
+      "strategy": "Somar o imposto cheio da Faixa 2 ($10\\%$ de $2\\,000$) com $20\\%$ do excedente $(x - 4\\,500)$ e simplificar na forma $0{,}20x - D$.",
+      "steps": [
+        {
+          "reasoning": "Montamos o imposto acumulado para $x > 4\\,500$:",
+          "expression": "$I(x) = 0 + 0{,}10 \\cdot (4\\,500 - 2\\,500) + 0{,}20 \\cdot (x - 4\\,500)$"
+        },
+        {
+          "reasoning": "Desenvolvemos os parênteses para isolar a parcela a deduzir $D$:",
+          "expression": "$I(x) = 200 + 0{,}20x - 900 = 0{,}20x - 700 \\implies D = \\text{R}\\$\\; 700{,}00$"
+        }
+      ],
+      "sanityCheck": "Na fronteira $x = 4\\,500$: pela Faixa 2 dá $0{,}10 \\cdot 2\\,000 = 200$; pela Faixa 3 dá $0{,}20(4\\,500) - 700 = 900 - 700 = 200$ (função contínua na fronteira ✓!).",
+      "conclusion": "A lei é I(x) = 0,20x − 700 e a parcela a deduzir vale R\\$ 700,00."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t01-l03-tr01",
+      "title": "Aplicar a alíquota da faixa mais alta sobre toda a renda (sem fatiar)",
+      "mistake": "Para uma renda de R\\$ $5\\,000{,}00$ na faixa de $20\\%$, calcular $0{,}20 \\cdot 5\\,000 = 1\\,000{,}00$ esquecendo a isenção e as faixas anteriores (ou a parcela a deduzir!).",
+      "fix": "Imposto progressivo **sempre fatia** a renda ou subtrai a **parcela a deduzir $D$**: na fronteira entre duas faixas, as duas fórmulas precisam dar exatamente o mesmo valor!"
+    },
+    {
+      "id": "mat-n3-t01-l03-tr02",
+      "title": "Trocar a extremidade aberta pela fechada no gráfico em degrau (piso vs. teto)",
+      "mistake": "Em um estacionamento que cobra R\\$ $10$ por 'hora ou fração', marcar bolinha fechada à esquerda ($t = 1\\text{ h}$ já pagando R\\$ $20$).",
+      "fix": "Teste o valor exato da fronteira! Com exatamente $t = 1{,}0\\text{ h}$, paga-se $1$ hora (R\\$ $10$, bolinha fechada à direita do 1º degrau); em $t = 1{,}01\\text{ h}$ salta para R\\$ $20$ (bolinha aberta à esquerda do 2º degrau)."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t01-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Considere a função por partes definida por $f(x) = 2x + 1$ para $x < 3$, e $f(x) = x^2 - 2$ para $x \\ge 3$. O valor de $f(2) + f(3)$ é:",
+      "options": {
+        "A": "$12$",
+        "B": "$14$",
+        "C": "$10$",
+        "D": "$9$",
+        "E": "$16$"
+      },
+      "answer": "A",
+      "resolution": "Como $2 < 3$, $f(2) = 2(2) + 1 = 5$. Como $3 \\ge 3$, $f(3) = 3^2 - 2 = 7$. Logo $f(2) + f(3) = 5 + 7 = 12$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t01-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "command": "Qual é o valor exato da expressão $\\lfloor 4{,}8 \\rfloor + \\lceil 2{,}1 \\rceil - \\lfloor 3{,}0 \\rfloor$?",
+      "options": {
+        "A": "$3$",
+        "B": "$5$",
+        "C": "$4$",
+        "D": "$6$",
+        "E": "$2$"
+      },
+      "answer": "C",
+      "resolution": "Temos $\\lfloor 4{,}8 \\rfloor = 4$, $\\lceil 2{,}1 \\rceil = 3$ e $\\lfloor 3{,}0 \\rfloor = 3$. Portanto $4 + 3 - 3 = 4$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t01-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Um estacionamento cobra R\\$ $12{,}00$ pela 1ª hora (ou fração) e R\\$ $7{,}00$ por cada hora adicional (ou fração). Quanto pagará um motorista que permaneceu estacionado por $3\\text{ h } 15\\text{ min}$?",
+      "options": {
+        "A": "R\\$ $26{,}00$",
+        "B": "R\\$ $33{,}00$",
+        "C": "R\\$ $28{,}00$",
+        "D": "R\\$ $40{,}00$",
+        "E": "R\\$ $27{,}75$"
+      },
+      "answer": "B",
+      "resolution": "Pela função teto, $3\\text{ h } 15\\text{ min}$ equivalem a $\\lceil 3{,}25 \\rceil = 4$ horas cobradas: 1ª hora (R\\$ $12$) + $3$ horas adicionais ($3 \\cdot 7 = 21$) $=$ R\\$ $33{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t01-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Para que a função por partes $f(x) = 3x + k$ (se $x \\le 2$) e $f(x) = x^2 + 5$ (se $x > 2$) seja **contínua** (sem salto) na fronteira $x = 2$, o valor da constante $k$ deve ser:",
+      "options": {
+        "A": "$5$",
+        "B": "$1$",
+        "C": "$3$",
+        "D": "$9$",
+        "E": "$2$"
+      },
+      "answer": "C",
+      "resolution": "Para não haver salto em $x = 2$, os dois ramos precisam coincidir no ponto: $3(2) + k = 2^2 + 5 \\implies 6 + k = 9 \\implies k = 3$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t01-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma distribuidora de energia elétrica aplica tarifa progressiva mensal: até $100\\text{ kWh}$ cobra R\\$ $0{,}60/\\text{kWh}$; de $100\\text{ kWh}$ a $200\\text{ kWh}$ cobra R\\$ $0{,}80$ por kWh excedente; e acima de $200\\text{ kWh}$ cobra R\\$ $1{,}00$ por kWh excedente.",
+      "command": "Qual será o valor da conta de uma residência que consumiu $240\\text{ kWh}$ no mês?",
+      "options": {
+        "A": "R\\$ $240{,}00$",
+        "B": "R\\$ $192{,}00$",
+        "C": "R\\$ $144{,}00$",
+        "D": "R\\$ $180{,}00$",
+        "E": "R\\$ $200{,}00$"
+      },
+      "answer": "D",
+      "resolution": "Fatiando $240\\text{ kWh}$: 1ª faixa ($100 \\cdot 0{,}60 = 60$) + 2ª faixa ($100 \\cdot 0{,}80 = 80$) + 3ª faixa ($40 \\cdot 1{,}00 = 40$) $=$ R\\$ $180{,}00$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t01-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma transportadora calcula o frete de encomendas por peso usando a função teto: até $1\\text{ kg}$ cobra R\\$ $18{,}00$, e para cada quilograma adicional (ou fração de quilograma) acrescenta R\\$ $6{,}00$. Um cliente despachará duas caixas separadas: uma de $2{,}2\\text{ kg}$ e outra de $1{,}8\\text{ kg}$.",
+      "command": "Qual será o valor total pago pelo cliente se despachar as duas caixas separadamente?",
+      "options": {
+        "A": "R\\$ $48{,}00$",
+        "B": "R\\$ $50{,}00$",
+        "C": "R\\$ $42{,}00$",
+        "D": "R\\$ $60{,}00$",
+        "E": "R\\$ $54{,}00$"
+      },
+      "answer": "E",
+      "resolution": "Caixa 1 ($2{,}2\\text{ kg} \\to \\lceil 2{,}2 \\rceil = 3\\text{ kg}$): $18 + 2 \\cdot 6 = 30$. Caixa 2 ($1{,}8\\text{ kg} \\to \\lceil 1{,}8 \\rceil = 2\\text{ kg}$): $18 + 1 \\cdot 6 = 24$. Total: $30 + 24 =$ R\\$ $54{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t01-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "No cálculo mensal de um imposto progressivo, rendas até R\\$ $2\\,000{,}00$ são isentas ($0\\%$); a parcela de R\\$ $2\\,000{,}00$ até R\\$ $4\\,000{,}00$ sofre alíquota de $15\\%$; e a parcela acima de R\\$ $4\\,000{,}00$ sofre alíquota de $25\\%$. Um contribuinte teve renda tributável de R\\$ $5\\,200{,}00$.",
+      "command": "Qual é o valor exato do imposto devido por esse contribuinte?",
+      "options": {
+        "A": "R\\$ $600{,}00$",
+        "B": "R\\$ $1\\,300{,}00$",
+        "C": "R\\$ $800{,}00$",
+        "D": "R\\$ $780{,}00$",
+        "E": "R\\$ $500{,}00$"
+      },
+      "answer": "A",
+      "resolution": "Faixa 1 (até $2\\,000$): R\\$ $0$. Faixa 2 ($2\\,000$ a $4\\,000$, fatia de $2\\,000$): $0{,}15 \\cdot 2\\,000 = 300$. Faixa 3 ($4\\,000$ a $5\\,200$, fatia de $1\\,200$): $0{,}25 \\cdot 1\\,200 = 300$. Total: $300 + 300 =$ R\\$ $600{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t01-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um vendedor recebe salário fixo de R\\$ $1\\,500{,}00$ mais comissão escalonada sobre suas vendas mensais: $5\\%$ sobre os primeiros R\\$ $20\\,000{,}00$ vendidos e $10\\%$ sobre o valor que ultrapassar R\\$ $20\\,000{,}00$. Em determinado mês, o vendedor recebeu remuneração total de R\\$ $3\\,300{,}00$.",
+      "command": "Qual foi o total de vendas realizado por esse vendedor nesse mês?",
+      "options": {
+        "A": "R\\$ $36\\,000{,}00$",
+        "B": "R\\$ $28\\,000{,}00$",
+        "C": "R\\$ $33\\,000{,}00$",
+        "D": "R\\$ $26\\,000{,}00$",
+        "E": "R\\$ $30\\,000{,}00$"
+      },
+      "answer": "B",
+      "resolution": "A comissão total recebida foi $3\\,300 - 1\\,500 =$ R\\$ $1\\,800{,}00$. A 1ª faixa (R\\$ $20\\,000$ a $5\\%$) gera $0{,}05 \\cdot 20\\,000 =$ R\\$ $1\\,000{,}00$. Os R\\$ $800{,}00$ restantes vieram da 2ª faixa ($10\\%$): $0{,}10 \\cdot \\Delta V = 800 \\implies \\Delta V =$ R\\$ $8\\,000{,}00$. Total de vendas: $20\\,000 + 8\\,000 =$ R\\$ $28\\,000{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t01-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Em um país fictício, a tabela do imposto sobre ganhos anuais é isenta até R\\$ $30\\,000{,}00$; cobra $10\\%$ sobre a fatia entre R\\$ $30\\,000{,}00$ e R\\$ $50\\,000{,}00$; e cobra $25\\%$ sobre o que exceder R\\$ $50\\,000{,}00$. Para facilitar o cálculo da última faixa, a Receita divulga a fórmula rápida $I(x) = 0{,}25x - D$ para $x > 50\\,000$.",
+      "command": "Qual é o valor exato da parcela a deduzir $D$ nessa tabela?",
+      "options": {
+        "A": "R\\$ $12\\,500{,}00$",
+        "B": "R\\$ $7\\,500{,}00$",
+        "C": "R\\$ $10\\,500{,}00$",
+        "D": "R\\$ $9\\,500{,}00$",
+        "E": "R\\$ $8\\,500{,}00$"
+      },
+      "answer": "C",
+      "resolution": "Para $x > 50\\,000$: $I(x) = 0 + 0{,}10(50\\,000 - 30\\,000) + 0{,}25(x - 50\\,000) = 2\\,000 + 0{,}25x - 12\\,500 = 0{,}25x - 10\\,500$. Portanto $D =$ R\\$ $10\\,500{,}00$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t01-l03-c01",
+      "kind": "definicao",
+      "front": "Qual é a regra fundamental das tarifas progressivas (IR, água, energia) ao calcular o valor para um consumo $x$ na última faixa?",
+      "back": "Cada alíquota incide **somente sobre a fatia excedente** da sua faixa — nunca aplique a maior alíquota sobre o total $x$ sem descontar a parcela a deduzir!"
+    },
+    {
+      "id": "mat-n3-t01-l03-c02",
+      "kind": "formula",
+      "front": "Como conferir se a **parcela a deduzir $D_k$** em $I(x) = a_k x - D_k$ está correta?",
+      "back": "Substitua o limite inicial $L_{k-1}$ da faixa: o valor precisa **empatar exatamente** com o imposto acumulado das faixas anteriores (continuidade na fronteira)!"
+    },
+    {
+      "id": "mat-n3-t01-l03-c03",
+      "kind": "definicao",
+      "front": "Qual é a diferença entre a função piso ($\\lfloor x \\rfloor$) e a função teto ($\\lceil x \\rceil$)?",
+      "back": "$\\lfloor x \\rfloor$ arredonda para o maior inteiro $\\le x$ (ex.: $\\lfloor 2{,}9 \\rfloor = 2$); $\\lceil x \\rceil$ arredonda para o menor inteiro $\\ge x$ (ex.: $\\lceil 2{,}1 \\rceil = 3$)."
+    },
+    {
+      "id": "mat-n3-t01-l03-c04",
+      "kind": "relacao",
+      "front": "Qual é o formato gráfico típico de uma cobrança 'por hora ou fração' (função teto) versus uma tarifa progressiva por faixas?",
+      "back": "Por fração: **gráfico em degraus** (bolinha fechada à direita, aberta à esquerda). Progressiva contínua: **linha poligonal contínua** com inclinação crescente."
+    },
+    {
+      "id": "mat-n3-t01-l03-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é o valor do piso $\\lfloor -1{,}3 \\rfloor$ para números negativos?",
+      "back": "**$-2$** (não $-1$!), pois o piso busca o maior inteiro à **esquerda** (menor ou igual a $-1{,}3$)."
+    },
+    {
+      "id": "mat-n3-t01-l03-c06",
+      "kind": "relacao",
+      "front": "Como encontrar a constante $k$ para que uma função definida por duas sentenças seja contínua na fronteira $x = a$?",
+      "back": "Iguale os valores das duas expressões exatamente em $x = a$ para eliminar o salto vertical."
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t06-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sistemas lineares 3 × 3: escalonamento, classificação e modelagem",
+  "subtitle": "Escalonamento de Gauss, classificação (SPD, SPI, SI), critério do determinante D ≠ 0 e atalhos para combinações como x + y + z",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Resolver sistemas lineares $3 \\times 3$ por **escalonamento de Gauss** (eliminação progressiva de variáveis até obter forma triangular) de modo limpo e sem erros de sinal.",
+    "Classificar um sistema linear em **SPD** (solução única), **SPI** (infinitas soluções, $0 = 0$) ou **SI** (impossível, $0 = c \\neq 0$), articulando o escalonamento com o critério $\\det A \\neq 0$.",
+    "Reconhecer atalhos de prova do ENEM: somar ou combinar equações diretamente quando o comando pede $x + y + z$ ou uma combinação linear específica, sem precisar isolar cada incógnita."
+  ],
+  "prerequisites": [
+    "mat-n3-t06-l03"
+  ],
+  "theory": {
+    "hook": "Três amigos foram a uma lanchonete e pediram combos diferentes de suco, sanduíche e salada, pagando R\\$ 28, R\\$ 34 e R\\$ 31. Quanto custa um combo com $1$ unidade de cada? Muitas vezes o ENEM arma sistemas $3 \\times 3$ em que **somar as três equações** entrega $x + y + z$ em $10$ segundos — e, quando é preciso achar cada variável, o **escalonamento de Gauss** resolve qualquer sistema $3 \\times 3$ sem fórmulas gigantes!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Forma Escalonada e Classificação de Sistemas Lineares",
+        "latex": "\\begin{cases} a_{11}x + a_{12}y + a_{13}z = b_1 \\\\ \\phantom{a_{11}x +} a'_{22}y + a'_{23}z = b'_2 \\\\ \\phantom{a_{11}x + a'_{22}y +} a''_{33}z = b''_3 \\end{cases} \\qquad \\begin{cases} a''_{33} \\neq 0 \\implies \\textbf{SPD} \\text{ (única)} \\\\ 0z = 0 \\implies \\textbf{SPI} \\text{ (infinitas)} \\\\ 0z = c \\neq 0 \\implies \\textbf{SI} \\text{ (impossível)} \\end{cases}",
+        "variables": [
+          {
+            "symbol": "\\text{SPD}",
+            "meaning": "Sistema Possível e Determinado: exatamente 1 solução (equivale a det A ≠ 0 em sistemas n × n)",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "\\text{SPI}",
+            "meaning": "Sistema Possível e Indeterminado: infinitas soluções (surge uma identidade 0 = 0 após escalonar)",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "\\text{SI}",
+            "meaning": "Sistema Impossível: nenhuma solução (surge um absurdo do tipo 0 = 5 após escalonar)",
+            "unitSI": "adimensional"
+          }
+        ],
+        "proportionality": "Em um sistema $3 \\times 3$ escalonado (triangular), você resolve de baixo para cima (**substituição reversa**): encontra $z$ na 3ª linha, substitui na 2ª para achar $y$ e depois na 1ª para achar $x$.",
+        "conditions": "Atenção ao critério do determinante: $\\det A \\neq 0$ garante **SPD**; porém $\\det A = 0$ sozinho **não diferencia SPI de SI** — para saber se há infinitas soluções ou nenhuma, escalone as equações!"
+      },
+      {
+        "type": "concept",
+        "title": "Escalonamento de Gauss vs. Atalho da Combinação Direta",
+        "intuition": "No **escalonamento de Gauss**, escolha a equação mais simples (preferencialmente com coeficiente $1$ em $x$) como pivô da 1ª linha e use-a para zerar $x$ nas linhas 2 e 3. Depois use a nova linha 2 para zerar $y$ na linha 3. Pronto: o sistema vira uma escadinha!",
+        "formalDefinition": "Em questões contextualizadas do ENEM, **leia a pergunta antes de sair isolando $x, y, z$**: se o comando pedir $x + y + z$, $2x + y$ ou $x - z$, verifique se a soma ou diferença direta das equações já fornece a expressão pedida (frequentemente com todos os coeficientes iguais a $2$ ou $3$, bastando dividir!)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Um sistema 3 × 3 pede o valor de x + y + z (ex.: preço de 1 unidade de cada produto) ou pede o valor de um parâmetro k para que o sistema seja impossível (SI).",
+        "rule": "1) Se pedir **$x + y + z$**, teste primeiro **somar as 3 equações**! 2) Se pedir classificação com parâmetro $k$ (SI vs. SPI), **escalone até a última linha** para obter $(\\text{expressão em } k)\\cdot z = (\\text{termo independente})$: zero vezes $z$ igual a não-zero é **SI**; zero igual a zero é **SPI**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t06-l04-ex01",
+      "title": "Resolvendo um sistema 3 × 3 por escalonamento de Gauss",
+      "statement": "Em uma mistura de três ligas metálicas (x, y, z em kg), valem as equações: x + y + z = 10, 2x − y + z = 9 e x + 2y − z = 2. Determine as massas x, y e z.",
+      "extractedData": [
+        "L1: $x + y + z = 10$",
+        "L2: $2x - y + z = 9$",
+        "L3: $x + 2y - z = 2$"
+      ],
+      "strategy": "Usar L1 para eliminar $x$ em L2 ($L_2 \\leftarrow L_2 - 2L_1$) e L3 ($L_3 \\leftarrow L_3 - L_1$), depois eliminar $y$ na 3ª linha.",
+      "steps": [
+        {
+          "reasoning": "Eliminamos $x$ de L2 e L3 usando L1:",
+          "expression": "$L_2 - 2L_1: -3y - z = -11 \\iff 3y + z = 11; \\qquad L_3 - L_1: y - 2z = -8$"
+        },
+        {
+          "reasoning": "Eliminamos $y$ fazendo $(3y + z) - 3(y - 2z) = 11 - 3(-8)$ e fazemos a substituição reversa:",
+          "expression": "$7z = 35 \\implies z = 5; \\qquad y = 2(5) - 8 = 2; \\qquad x = 10 - 2 - 5 = 3$"
+        }
+      ],
+      "sanityCheck": "Conferindo nas 3 equações: $3 + 2 + 5 = 10$ ✓; $2(3) - 2 + 5 = 9$ ✓; $3 + 2(2) - 5 = 2$ ✓!",
+      "conclusion": "A solução única (SPD) é x = 3 kg, y = 2 kg e z = 5 kg."
+    },
+    {
+      "id": "mat-n3-t06-l04-ex02",
+      "title": "Atalho da soma de equações em problema de combos do ENEM",
+      "statement": "Em uma cafeteria, 2 cafés + 1 pão de queijo + 1 bolo custam R\\$ 22; 1 café + 2 pães de queijo + 1 bolo custam R\\$ 20; e 1 café + 1 pão de queijo + 2 bolos custam R\\$ 26. Quanto pagará um cliente que comprar exatamente 1 café, 1 pão de queijo e 1 bolo?",
+      "extractedData": [
+        "$2x + y + z = 22$",
+        "$x + 2y + z = 20$",
+        "$x + y + 2z = 26$"
+      ],
+      "strategy": "Somar as três equações membro a membro para obter um múltiplo direto de $(x + y + z)$.",
+      "steps": [
+        {
+          "reasoning": "Somamos os lados esquerdos e os lados direitos das $3$ equações:",
+          "expression": "$(2+1+1)x + (1+2+1)y + (1+1+2)z = 22 + 20 + 26 \\implies 4x + 4y + 4z = 68$"
+        },
+        {
+          "reasoning": "Dividimos ambos os membros por $4$:",
+          "expression": "$x + y + z = \\frac{68}{4} = 17$"
+        }
+      ],
+      "sanityCheck": "Se quiséssemos conferir cada preço: $x = 22 - 17 = 5$, $y = 20 - 17 = 3$, $z = 26 - 17 = 9$; soma $5 + 3 + 9 = 17$ ✓!",
+      "conclusion": "O cliente pagará R\\$ 17,00 pelo combo com 1 unidade de cada item."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t06-l04-tr01",
+      "title": "Concluir que det(A) = 0 significa automaticamente sistema impossível (SI)",
+      "mistake": "Calcular $\\det A = 0$ e marcar que o sistema não tem solução, sem checar se o sistema é na verdade SPI (infinitas soluções).",
+      "fix": "$\\det A = 0$ significa apenas **\"não é SPD\"** — pode ser **SPI** ($0 = 0$) ou **SI** ($0 = c \\neq 0$). Sempre escalone para desempatar!"
+    },
+    {
+      "id": "mat-n3-t06-l04-tr02",
+      "title": "Isolar todas as 3 variáveis quando o comando pede apenas x + y + z",
+      "mistake": "Perder $5$ minutos fazendo escalonamento completo ou Regra de Cramer quando somar as $3$ equações dava $3(x + y + z)$ em uma linha.",
+      "fix": "Antes de escalonar, **olhe para o que a pergunta pede** e verifique a soma das colunas de coeficientes!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t06-l04-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "No sistema escalonado $\\begin{cases} x + y + z = 9 \\\\ y + 2z = 8 \\\\ 3z = 6 \\end{cases}$, o valor de $x$ é:",
+      "options": {
+        "A": "$2$.",
+        "B": "$3$.",
+        "C": "$4$.",
+        "D": "$5$.",
+        "E": "$1$."
+      },
+      "answer": "B",
+      "resolution": "De baixo para cima: $3z = 6 \\implies z = 2$. Na 2ª linha: $y + 2(2) = 8 \\implies y = 4$. Na 1ª linha: $x + 4 + 2 = 9 \\implies x = 3$."
+    },
+    {
+      "id": "mat-n3-t06-l04-f02",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Ao escalonar um sistema linear $3 \\times 3$, a última linha resultante foi $0\\cdot z = 7$. Esse sistema é classificado como:",
+      "options": {
+        "A": "Possível e Determinado (SPD).",
+        "B": "Possível e Indeterminado (SPI).",
+        "C": "Impossível (SI).",
+        "D": "Homogêneo.",
+        "E": "Inversível."
+      },
+      "answer": "C",
+      "resolution": "Nenhum número real $z$ satisfaz $0 \\cdot z = 7$; trata-se de uma contradição, logo o sistema não tem solução (**SI**)."
+    },
+    {
+      "id": "mat-n3-t06-l04-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Sabendo que $x + y = 12$, $y + z = 15$ e $x + z = 13$, o valor de $x + y + z$ é:",
+      "options": {
+        "A": "$40$.",
+        "B": "$18$.",
+        "C": "$22$.",
+        "D": "$20$.",
+        "E": "$15$."
+      },
+      "answer": "D",
+      "resolution": "Somando as três equações: $2x + 2y + 2z = 12 + 15 + 13 = 40 \\implies x + y + z = 20$."
+    },
+    {
+      "id": "mat-n3-t06-l04-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "No sistema $\\begin{cases} x + y + z = 6 \\\\ x - y + z = 2 \\\\ 2x + y - z = 1 \\end{cases}$, o valor da incógnita $y$ é:",
+      "options": {
+        "A": "$1$.",
+        "B": "$3$.",
+        "C": "$4$.",
+        "D": "$-2$.",
+        "E": "$2$."
+      },
+      "answer": "E",
+      "resolution": "Subtraindo a 2ª equação da 1ª: $(x + y + z) - (x - y + z) = 6 - 2 \\implies 2y = 4 \\implies y = 2$ (em uma única linha!)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t06-l04-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Três caixas ($A$, $B$ e $C$) são pesadas aos pares em uma balança de expedição: $A + B = 27\\text{ kg}$, $B + C = 31\\text{ kg}$ e $A + C = 24\\text{ kg}$.",
+      "command": "A massa da caixa mais pesada é, em quilogramas, igual a:",
+      "options": {
+        "A": "$17$.",
+        "B": "$14$.",
+        "C": "$10$.",
+        "D": "$20$.",
+        "E": "$15$."
+      },
+      "answer": "A",
+      "resolution": "Somando as três pesagens: $2(A + B + C) = 27 + 31 + 24 = 82 \\implies A + B + C = 41\\text{ kg}$. Subtraindo cada par: $C = 41 - 27 = 14$, $A = 41 - 31 = 10$ e $B = 41 - 24 = 17\\text{ kg}$. A mais pesada é $B = 17\\text{ kg}$."
+    },
+    {
+      "id": "mat-n3-t06-l04-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma loja vende três tipos de ingressos para um festival: Pista ($P$), Arquibancada ($A$) e Camarote ($C$). Um grupo comprou $2P + 1A + 1C$ por R\\$ 340; outro grupo comprou $1P + 2A + 1C$ por R\\$ 360; e um terceiro comprou $1P + 1A + 2C$ por R\\$ 420.",
+      "command": "Qual é o preço unitário do ingresso de Camarote ($C$)?",
+      "options": {
+        "A": "R\\$ 120,00.",
+        "B": "R\\$ 140,00.",
+        "C": "R\\$ 160,00.",
+        "D": "R\\$ 100,00.",
+        "E": "R\\$ 280,00."
+      },
+      "answer": "B",
+      "resolution": "Somando as $3$ equações: $4(P + A + C) = 340 + 360 + 420 = 1\\,120 \\implies P + A + C = 280$. Subtraindo essa soma da 3ª equação ($P + A + 2C = 420$), obtemos diretamente $C = 420 - 280 = \\text{R\\$ } 140{,}00$!"
+    },
+    {
+      "id": "mat-n3-t06-l04-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um laboratório prepara $30\\text{ L}$ de uma solução misturando três reagentes $X$, $Y$ e $Z$. Sabe-se que o volume de $Z$ é o dobro do volume de $X$, e que a soma dos volumes de $X$ e $Y$ excede o volume de $Z$ em $6\\text{ L}$.",
+      "command": "O volume do reagente $Y$ utilizado nessa mistura é:",
+      "options": {
+        "A": "$6\\text{ L}$.",
+        "B": "$10\\text{ L}$.",
+        "C": "$12\\text{ L}$.",
+        "D": "$14\\text{ L}$.",
+        "E": "$8\\text{ L}$."
+      },
+      "answer": "C",
+      "resolution": "Temos: $X + Y + Z = 30$, $Z = 2X$ e $X + Y = Z + 6$. Substituindo a 3ª na 1ª: $(Z + 6) + Z = 30 \\implies 2Z = 24 \\implies Z = 12\\text{ L}$. Como $Z = 2X$, segue $X = 6\\text{ L}$. Logo $Y = 30 - 12 - 6 = 12\\text{ L}$."
+    },
+    {
+      "id": "mat-n3-t06-l04-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um modelo de fluxo de caixa com três setores gera o sistema linear $\\begin{cases} x + y + z = 5 \\\\ 2x + 3y + z = 12 \\\\ 3x + 4y + kz = 17 \\end{cases}$, no qual $k$ é um coeficiente de ajuste.",
+      "command": "Para qual valor real de $k$ o sistema admite **infinitas soluções** (SPI)?",
+      "options": {
+        "A": "$k = 0$.",
+        "B": "$k = 1$.",
+        "C": "$k = 3$.",
+        "D": "$k = 2$.",
+        "E": "$k = -2$."
+      },
+      "answer": "D",
+      "resolution": "Note que a soma da 1ª com a 2ª equação é $(x + y + z) + (2x + 3y + z) = 3x + 4y + 2z = 5 + 12 = 17$! Comparando com a 3ª equação ($3x + 4y + kz = 17$), se $k = 2$ a 3ª equação é redundante ($0z = 0$), tornando o sistema **SPI**!"
+    },
+    {
+      "id": "mat-n3-t06-l04-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um circuito elétrico resistivo, a aplicação das leis de Kirchhoff produziu o sistema para as correntes $i_1, i_2, i_3$ (em ampères): $\\begin{cases} i_1 + i_2 - i_3 = 0 \\\\ 2i_1 + 4i_3 = 12 \\\\ 2i_2 + 4i_3 = 13 \\end{cases}$.",
+      "command": "O valor da corrente $i_3$, em ampères, é:",
+      "options": {
+        "A": "$1$.",
+        "B": "$1{,}5$.",
+        "C": "$2$.",
+        "D": "$3$.",
+        "E": "$2{,}5$."
+      },
+      "answer": "E",
+      "resolution": "Somando a 2ª e a 3ª equações: $2(i_1 + i_2) + 8i_3 = 25$. Como a 1ª equação informa que $i_1 + i_2 = i_3$, substituímos diretamente: $2i_3 + 8i_3 = 25 \\implies 10i_3 = 25 \\implies i_3 = 2{,}5\\text{ A}$!"
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t06-l04-ak01",
+      "kind": "definicao",
+      "front": "Como distinguir SPD, SPI e SI na última linha de um sistema linear escalonado?",
+      "back": "**SPD** (única): $a\\cdot z = b$ com $a \\neq 0$; **SPI** (infinitas): $0\\cdot z = 0$; **SI** (impossível): $0\\cdot z = c$ com $c \\neq 0$."
+    },
+    {
+      "id": "mat-n3-t06-l04-ak02",
+      "kind": "pegadinha",
+      "front": "Se o determinante da matriz dos coeficientes de um sistema $3 \\times 3$ é $\\det A = 0$, podemos garantir que o sistema é impossível (SI)?",
+      "back": "**Não!** $\\det A = 0$ apenas descarta SPD. O sistema pode ser **SPI** ou **SI** — é obrigatório escalonar para distinguir."
+    },
+    {
+      "id": "mat-n3-t06-l04-ak03",
+      "kind": "relacao",
+      "front": "Qual é o primeiro atalho a testar em um sistema $3 \\times 3$ simétrico quando o comando pede $x + y + z$?",
+      "back": "**Somar as três equações membro a membro!** Muitas vezes obtém-se $k(x + y + z) = S$, resolvendo a questão em uma linha."
+    },
+    {
+      "id": "mat-n3-t06-l04-ak04",
+      "kind": "definicao",
+      "front": "Em um sistema linear homogêneo (todos os termos independentes iguais a $0$), ele pode ser impossível (SI)?",
+      "back": "**Nunca!** Todo sistema homogêneo admite pelo menos a solução trivial $(0, 0, 0)$; logo é sempre **SPD** (se $\\det A \\neq 0$) ou **SPI** (se $\\det A = 0$)."
+    },
+    {
+      "id": "mat-n3-t06-l04-ak05",
+      "kind": "relacao",
+      "front": "Qual é a ordem prática do escalonamento de Gauss em um sistema $3 \\times 3$?",
+      "back": "1) Escolha um pivô simples na 1ª linha; 2) Zere $x$ na 2ª e 3ª linhas; 3) Zere $y$ na 3ª linha; 4) Resolva de baixo para cima ($z \\to y \\to x$)."
+    },
+    {
+      "id": "mat-n3-t06-l04-ak06",
+      "kind": "relacao",
+      "front": "Quando se conhece as somas aos pares $x + y$, $y + z$ e $x + z$, como encontrar $x + y + z$ rapidamente?",
+      "back": "Some as três equações e divida o resultado por $2$: $x + y + z = \\frac{(x+y) + (y+z) + (x+z)}{2}$."
+    }
+  ]
+}

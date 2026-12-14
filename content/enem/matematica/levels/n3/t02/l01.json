@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t02-l01",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Arcos côngruos, voltas completas e funções seno e cosseno",
+  "subtitle": "Primeira determinação positiva, arcos negativos, domínio/imagem [−1, 1] e contraste visual senoide vs. cossenoide",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Reduzir arcos maiores que $360^\\circ$ ($2\\pi\\text{ rad}$) ou negativos à sua **primeira determinação positiva** em $[0, 2\\pi)$.",
+    "Identificar domínio ($\\mathbb{R}$), imagem ($[-1, 1]$), período fundamental ($2\\pi$) e paridade das funções $f(x) = \\operatorname{sen}x$ (ímpar) e $g(x) = \\cos x$ (par).",
+    "Distinguir instantaneamente os gráficos da senoide (parte do nível médio subindo em $x = 0$) e da cossenoide (parte do pico máximo em $x = 0$)."
+  ],
+  "prerequisites": ["mat-n3-t01-l04", "mat-n2-t06-l02"],
+  "theory": {
+    "hook": "Girar uma roda $750^\\circ$ deixa a válvula na mesma posição de $30^\\circ$ ($2$ voltas completas de $360^\\circ$ mais $30^\\circ$). Quando estendemos seno e cosseno para infinitas voltas no plano cartesiano, nascem as **ondas periódicas** — a linguagem matemática de qualquer fenômeno que se repete no tempo!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Arcos Côngruos, Paridade e Propriedades Fundamentais",
+        "latex": "\\alpha \\equiv \\alpha_0 + k \\cdot 360^\\circ \\; (k \\in \\mathbb{Z}), \\qquad \\operatorname{sen}(-x) = -\\operatorname{sen}x, \\qquad \\cos(-x) = \\cos x",
+        "variables": [
+          { "symbol": "\\alpha_0", "meaning": "Primeira determinação positiva em [0°, 360°) ou [0, 2π), obtida pelo resto da divisão por 360° (ou 2π)", "unitSI": "graus / rad" },
+          { "symbol": "k", "meaning": "Número inteiro de voltas completas (positivo no sentido anti-horário, negativo no sentido horário)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Tanto $f(x) = \\operatorname{sen}x$ quanto $g(x) = \\cos x$ têm **domínio $\\mathbb{R}$**, **imagem $[-1, 1]$** e **período $T = 2\\pi$**: a cada $2\\pi$ no eixo horizontal, a onda repete-se identicamente.",
+        "conditions": "Assinatura visual em $x = 0$: **$\\operatorname{sen}(0) = 0$** (cruza o eixo médio subindo) e **$\\cos(0) = 1$** (começa exatamente no topo máximo!)."
+      },
+      {
+        "type": "concept",
+        "title": "Os 5 Pontos-Chave de um Ciclo e a Anatomia da Onda",
+        "intuition": "Para esboçar ou ler qualquer onda trigonométrica, você só precisa dividir o período $T$ em **4 quartos iguais** ($0, T/4, T/2, 3T/4, T$): a senoide passa pela sequência **médio $\\to$ máximo $\\to$ médio $\\to$ mínimo $\\to$ médio**, enquanto a cossenoide passa por **máximo $\\to$ médio $\\to$ mínimo $\\to$ médio $\\to$ máximo**!",
+        "formalDefinition": "Uma função $f$ é periódica de período $T > 0$ quando $f(x + T) = f(x)$ para todo $x$ do domínio (com $T$ sendo o menor positivo com essa propriedade). A relação $\\cos x = \\operatorname{sen}(x + \\pi/2)$ mostra que a cossenoide é simplesmente uma senoide adiantada em um quarto de ciclo.",
+        "figure": {
+          "src": "figures/n3-t02-senoide-parametros.svg",
+          "alt": "Gráfico de uma senoide f(t) = A + B·sen(ωt + φ) destacando a linha média y = A, a amplitude |B| até os extremos A ± |B| e o período completo T = 2π/|ω|."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá um arco grande em radianos como 19π/3 ou negativo como −7π/6 e pede seu seno ou cosseno.",
+        "rule": "Divida o numerador pelo **dobro do denominador** ($2\\pi = \\frac{6\\pi}{3}$): o resto devolve direto a primeira determinação positiva! Se o arco for negativo, some múltiplos de $2\\pi$ até cair em $[0, 2\\pi)$ (ou use $\\cos(-x) = \\cos x$ e $\\operatorname{sen}(-x) = -\\operatorname{sen}x$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t02-l01-ex01",
+      "title": "Redução de arcos maiores que uma volta em graus e radianos",
+      "statement": "Calcule os valores exatos de sen(1 110°) e cos(17π/3).",
+      "extractedData": [
+        "Arco 1: $1\\,110^\\circ$ · Arco 2: $\\frac{17\\pi}{3}\\text{ rad}$"
+      ],
+      "strategy": "Descartar todas as voltas completas ($360^\\circ$ ou $2\\pi$) pegando o resto da divisão inteira.",
+      "steps": [
+        {
+          "reasoning": "Dividimos $1\\,110^\\circ$ por $360^\\circ$: $3 \\times 360^\\circ = 1\\,080^\\circ$, sobrando resto $30^\\circ$:",
+          "expression": "$\\operatorname{sen}(1\\,110^\\circ) = \\operatorname{sen}(30^\\circ) = \\frac{1}{2}$"
+        },
+        {
+          "reasoning": "Para $\\frac{17\\pi}{3}$, cada volta completa vale $2\\pi = \\frac{6\\pi}{3}$. Como $17 = 2 \\cdot 6 + 5$, restam $\\frac{5\\pi}{3} = 300^\\circ$ (4Q, referência $60^\\circ$):",
+          "expression": "$\\cos\\left(\\frac{17\\pi}{3}\\right) = \\cos\\left(\\frac{5\\pi}{3}\\right) = +\\cos(60^\\circ) = \\frac{1}{2}$"
+        }
+      ],
+      "sanityCheck": "Em radianos: $\\frac{17\\pi}{3} = 6\\pi - \\frac{\\pi}{3} \\implies$ congruente a $-\\frac{\\pi}{3}$, e $\\cos(-\\pi/3) = \\cos(\\pi/3) = 1/2$. Exato!",
+      "conclusion": "sen(1 110°) = 1/2 e cos(17π/3) = 1/2."
+    },
+    {
+      "id": "mat-n3-t02-l01-ex02",
+      "title": "Usando paridade em arcos negativos",
+      "statement": "Determine o valor exato da expressão E = sen(−π/6) + 2 · cos(−π/3).",
+      "extractedData": [
+        "$\\operatorname{sen}(-x) = -\\operatorname{sen}x$ (função ímpar) · $\\cos(-x) = \\cos x$ (função par)"
+      ],
+      "strategy": "Aplicar as regras de paridade para eliminar os sinais negativos dos arcos e substituir os notáveis.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos paridade nos dois termos:",
+          "expression": "$\\operatorname{sen}\\left(-\\frac{\\pi}{6}\\right) = -\\operatorname{sen}\\left(\\frac{\\pi}{6}\\right) = -\\frac{1}{2}; \\qquad \\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\left(\\frac{\\pi}{3}\\right) = \\frac{1}{2}$"
+        },
+        {
+          "reasoning": "Substituímos na expressão $E$:",
+          "expression": "$E = -\\frac{1}{2} + 2\\left(\\frac{1}{2}\\right) = -\\frac{1}{2} + 1 = \\frac{1}{2}$"
+        }
+      ],
+      "sanityCheck": "No 4º quadrante ($-30^\\circ$ e $-60^\\circ$), seno é negativo e cosseno é positivo — exatamente o que a paridade entregou!",
+      "conclusion": "O valor exato da expressão é E = 1/2."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t02-l01-tr01",
+      "title": "Achar que cos(−x) = −cos(x)",
+      "mistake": "Puxar o sinal de menos para fora do cosseno escrevendo $\\cos(-60^\\circ) = -\\frac{1}{2}$ (o cosseno é função **par**, logo absorve o sinal!).",
+      "fix": "No ciclo, $+x$ (1Q) e $-x$ (4Q) têm a **mesma projeção horizontal** ($\\cos(-x) = +\\cos x$), mas projeções verticais opostas ($\\operatorname{sen}(-x) = -\\operatorname{sen}x$)."
+    },
+    {
+      "id": "mat-n3-t02-l01-tr02",
+      "title": "Dividir por π em vez de 2π ao reduzir arcos em radianos",
+      "mistake": "Para $\\frac{7\\pi}{2}$, descartar $3\\pi$ achando que dá $\\frac{\\pi}{2}$ (meia volta a mais inverte o sinal de seno e cosseno!).",
+      "fix": "Uma volta completa é **$2\\pi$** (múltiplos **pares** de $\\pi$: $2\\pi, 4\\pi, 6\\pi, \\dots$)! Em $\\frac{7\\pi}{2}$, descarte $2\\pi = \\frac{4\\pi}{2}$ e fique com $\\frac{3\\pi}{2}$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t02-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A primeira determinação positiva (em $[0^\\circ, 360^\\circ)$) do arco de $850^\\circ$ é:",
+      "options": {
+        "A": "$110^\\circ$",
+        "B": "$120^\\circ$",
+        "C": "$130^\\circ$",
+        "D": "$150^\\circ$",
+        "E": "$230^\\circ$"
+      },
+      "answer": "C",
+      "resolution": "Descartando $2$ voltas completas ($2 \\cdot 360^\\circ = 720^\\circ$): $850^\\circ - 720^\\circ = 130^\\circ$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t02-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "O valor exato de $\\operatorname{sen}\\left(\\frac{13\\pi}{6}\\right)$ é:",
+      "options": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$-\\frac{1}{2}$",
+        "C": "$\\frac{\\sqrt{3}}{2}$",
+        "D": "$-\\frac{\\sqrt{3}}{2}$",
+        "E": "$1$"
+      },
+      "answer": "A",
+      "resolution": "Descartando $2\\pi = \\frac{12\\pi}{6}$: $\\frac{13\\pi}{6} - \\frac{12\\pi}{6} = \\frac{\\pi}{6}$ ($30^\\circ$). Logo $\\operatorname{sen}(\\pi/6) = \\frac{1}{2}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t02-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Qual é o valor exato de $\\cos\\left(-\\frac{\\pi}{4}\\right) + \\operatorname{sen}\\left(\\frac{5\\pi}{2}\\right)$?",
+      "options": {
+        "A": "$1 - \\frac{\\sqrt{2}}{2}$",
+        "B": "$1 + \\frac{\\sqrt{2}}{2}$",
+        "C": "$\\frac{\\sqrt{2}}{2} - 1$",
+        "D": "$0$",
+        "E": "$\\frac{\\sqrt{2}}{2}$"
+      },
+      "answer": "B",
+      "resolution": "Pela paridade do cosseno, $\\cos(-\\pi/4) = \\frac{\\sqrt{2}}{2}$. Como $\\frac{5\\pi}{2} = 2\\pi + \\frac{\\pi}{2}$, $\\operatorname{sen}(5\\pi/2) = \\operatorname{sen}(\\pi/2) = 1$. Soma: $1 + \\frac{\\sqrt{2}}{2}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t02-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "command": "A função $f(x) = \\cos x$ é classificada no intervalo $[0, 2\\pi]$ como estritamente crescente em qual subintervalo?",
+      "options": {
+        "A": "$[0, \\pi]$",
+        "B": "$[0, \\pi/2]$",
+        "C": "$[\\pi, 2\\pi]$",
+        "D": "$[\\pi/2, 3\\pi/2]$",
+        "E": "$[3\\pi/2, 2\\pi]$ apenas."
+      },
+      "answer": "C",
+      "resolution": "A cossenoide desce de $+1$ (em $0$) até $-1$ (em $\\pi$) e sobe continuamente de $-1$ (em $\\pi$) de volta a $+1$ (em $2\\pi$). Portanto é estritamente crescente em $[\\pi, 2\\pi]$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t02-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um radar giratório parte da direção Leste ($0^\\circ$) no sentido anti-horário e executa um giro contínuo de $1\\,590^\\circ$ até parar sobre um alvo detectado.",
+      "command": "Em qual quadrante do ciclo trigonométrico o feixe do radar parou, e qual é a primeira determinação positiva desse ângulo?",
+      "options": {
+        "A": "1º quadrante, $30^\\circ$.",
+        "B": "3º quadrante, $210^\\circ$.",
+        "C": "4º quadrante, $330^\\circ$.",
+        "D": "2º quadrante, $150^\\circ$.",
+        "E": "2º quadrante, $120^\\circ$."
+      },
+      "answer": "D",
+      "resolution": "Descartando $4$ voltas completas ($4 \\cdot 360^\\circ = 1\\,440^\\circ$): $1\\,590^\\circ - 1\\,440^\\circ = 150^\\circ$, que está no 2º quadrante (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t02-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um sinal de corrente alternada tem tensão normalizada dada por $v(t) = \\cos t$ (com $t$ em radianos). No instante $t = 0$, o osciloscópio exibe o pico máximo ($v = +1$).",
+      "command": "Em qual primeiro instante positivo $t > 0$ essa tensão atinge seu valor **mínimo** ($v = -1$)?",
+      "options": {
+        "A": "$t = \\frac{\\pi}{4}$",
+        "B": "$t = \\frac{\\pi}{2}$",
+        "C": "$t = 2\\pi$",
+        "D": "$t = \\frac{3\\pi}{2}$",
+        "E": "$t = \\pi$"
+      },
+      "answer": "E",
+      "resolution": "A função $\\cos t$ atinge seu valor mínimo $-1$ exatamente na metade do primeiro ciclo: $t = \\pi$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t02-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um gerador rotativo, a componente vertical de posição de uma pá é proporcional a $\\operatorname{sen}\\theta$. Após girar no sentido **horário** (ângulo negativo) exatamente $3$ voltas e um quarto ($-\\frac{13\\pi}{2}\\text{ rad}$), a pá é freada.",
+      "command": "Qual é o valor de $\\operatorname{sen}\\left(-\\frac{13\\pi}{2}\\right)$ na posição final da pá?",
+      "options": {
+        "A": "$-1$",
+        "B": "$+1$",
+        "C": "$0$",
+        "D": "$-\\frac{1}{2}$",
+        "E": "$+\\frac{1}{2}$"
+      },
+      "answer": "A",
+      "resolution": "Pela paridade ímpar, $\\operatorname{sen}(-13\\pi/2) = -\\operatorname{sen}(13\\pi/2)$. Como $\\frac{13\\pi}{2} = 6\\pi + \\frac{\\pi}{2}$ ($3$ voltas + $90^\\circ$), temos $-\\operatorname{sen}(\\pi/2) = -1$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t02-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um engenheiro sobrepõe no mesmo osciloscópio os gráficos de $f(x) = \\operatorname{sen}x$ e $g(x) = \\cos x$ no intervalo fechado $[0, 2\\pi]$.",
+      "command": "Em exatamente quantos pontos desse intervalo $[0, 2\\pi]$ as duas curvas se cruzam ($\\operatorname{sen}x = \\cos x$)?",
+      "options": {
+        "A": "$1$ ponto.",
+        "B": "$2$ pontos.",
+        "C": "$3$ pontos.",
+        "D": "$4$ pontos.",
+        "E": "$0$ pontos."
+      },
+      "answer": "B",
+      "resolution": "Em $[0, 2\\pi]$, $\\operatorname{sen}x = \\cos x \\iff \\operatorname{tg}x = 1$, o que ocorre exatamente em dois ângulos: $x = \\frac{\\pi}{4}$ (1Q) e $x = \\frac{5\\pi}{4}$ (3Q) — $2$ pontos (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t02-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um motor de passo realiza giros exatos de $\\frac{2\\pi}{3}\\text{ rad}$ ($120^\\circ$) a cada pulso elétrico recebido, partindo da posição $\\theta_0 = 0$. Após $20$ pulsos consecutivos, o ângulo acumulado é $\\theta_{20} = \\frac{40\\pi}{3}\\text{ rad}$.",
+      "command": "Qual é o valor de $\\cos(\\theta_{20})$ ao final dos $20$ pulsos?",
+      "options": {
+        "A": "$1$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$-\\frac{1}{2}$",
+        "D": "$-\\frac{\\sqrt{3}}{2}$",
+        "E": "$0$"
+      },
+      "answer": "C",
+      "resolution": "Cada $3$ pulsos completam $1$ volta ($2\\pi$). Como $20 = 6 \\cdot 3 + 2$, após $6$ voltas completas sobram $2$ pulsos: $\\frac{4\\pi}{3} = 240^\\circ$ (3Q, referência $60^\\circ$). Logo $\\cos(240^\\circ) = -\\frac{1}{2}$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t02-l01-c01",
+      "kind": "definicao",
+      "front": "Como encontrar a primeira determinação positiva de um arco maior que $360^\\circ$ (ou $2\\pi\\text{ rad}$)?",
+      "back": "Descarte todos os múltiplos inteiros de **$360^\\circ$** (ou de **$2\\pi$**, sempre pares de $\\pi$!) ficando apenas com o resto em $[0, 2\\pi)$."
+    },
+    {
+      "id": "mat-n3-t02-l01-c02",
+      "kind": "formula",
+      "front": "Qual é a paridade das funções seno e cosseno (valores para arcos negativos $-x$)?",
+      "back": "Seno é **ímpar**: $\\operatorname{sen}(-x) = -\\operatorname{sen}x$. Cosseno é **par**: $\\cos(-x) = +\\cos x$."
+    },
+    {
+      "id": "mat-n3-t02-l01-c03",
+      "kind": "definicao",
+      "front": "Como distinguir visualmente os gráficos de $y = \\operatorname{sen}x$ e $y = \\cos x$ em $x = 0$?",
+      "back": "$\\operatorname{sen}(0) = 0$ (parte da origem **subindo**); $\\cos(0) = 1$ (parte do **topo máximo** descendo)."
+    },
+    {
+      "id": "mat-n3-t02-l01-c04",
+      "kind": "relacao",
+      "front": "Em quais intervalos de $[0, 2\\pi]$ a função $y = \\cos x$ é decrescente e em quais é crescente?",
+      "back": "Decrescente em **$[0, \\pi]$** (vai de $+1$ a $-1$) e crescente em **$[\\pi, 2\\pi]$** (vai de $-1$ a $+1$)."
+    },
+    {
+      "id": "mat-n3-t02-l01-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao reduzir uma fração em radianos como $\\frac{17\\pi}{3}$, qual número deve ser subtraído repetidamente?",
+      "back": "Múltiplos de **$2\\pi = \\frac{6\\pi}{3}$** (nunca $\\pi = \\frac{3\\pi}{3}$!), sobrando $\\frac{5\\pi}{3}$."
+    },
+    {
+      "id": "mat-n3-t02-l01-c06",
+      "kind": "relacao",
+      "front": "Em quais dois ângulos de $[0, 2\\pi]$ os gráficos de $\\operatorname{sen}x$ e $\\cos x$ se cruzam?",
+      "back": "Em **$x = \\frac{\\pi}{4}$** ($45^\\circ$, ambos $+\\frac{\\sqrt{2}}{2}$) e **$x = \\frac{5\\pi}{4}$** ($225^\\circ$, ambos $-\\frac{\\sqrt{2}}{2}$)."
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t08-l01",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Árvores de probabilidade multiestágio e Probabilidade Total",
+  "subtitle": "Multiplicação ao longo dos ramos, soma dos caminhos favoráveis, partição do espaço amostral e Teorema da Probabilidade Total",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Construir árvores de probabilidade para experimentos em $2$ ou $3$ estágios sequenciais (urnas, máquinas, rotas ou etapas de teste), garantindo que os ramos saindo de cada nó somem $1$.",
+    "Aplicar o **Teorema da Probabilidade Total** $P(E) = \\sum_{i=1}^{k} P(B_i) \\cdot P(E \\mid B_i)$ multiplicando ao longo de cada ramo favorável e somando as folhas correspondentes ao evento $E$.",
+    "Resolver problemas do ENEM envolvendo produção dividida entre várias fábricas/máquinas com taxas diferentes de defeito e sorteios em duas etapas com ou sem reposição."
+  ],
+  "prerequisites": ["mat-n3-t07-l05"],
+  "theory": {
+    "hook": "Uma fábrica produz $60\\%$ de suas peças na Máquina $A$ (com $5\\%$ de defeito) e $40\\%$ na Máquina $B$ (com $10\\%$ de defeito). Qual a chance de sortear uma peça defeituosa no lote inteiro? Nunca faça a média simples $(5\\% + 10\\%)/2 = 7{,}5\\%$! É uma média **ponderada pela participação de cada máquina**: $0{,}6 \\cdot 0{,}05 + 0{,}4 \\cdot 0{,}10 = 7\\%$ — o coração do **Teorema da Probabilidade Total**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Teorema da Probabilidade Total (Partição do Espaço Amostral)",
+        "latex": "P(E) = \\sum_{i=1}^{k} P(B_i)\\cdot P(E \\mid B_i) = P(B_1)P(E \\mid B_1) + P(B_2)P(E \\mid B_2) + \\dots + P(B_k)P(E \\mid B_k)",
+        "variables": [
+          { "symbol": "B_1, \\dots, B_k", "meaning": "Partição do espaço amostral: eventos mutuamente exclusivos cuja união é 100% (soma das probabilidades = 1)", "unitSI": "eventos" },
+          { "symbol": "P(E \\mid B_i)", "meaning": "Probabilidade condicional do evento E ocorrer dado que o caminho passou pelo ramo B_i", "unitSI": "adimensional" },
+          { "symbol": "P(E)", "meaning": "Probabilidade total (incondicional) de E ocorrer por qualquer um dos caminhos possíveis", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Na árvore de probabilidade, **ao longo de um mesmo caminho** você **MULTIPLICA** (regra do \"E\": $B_i \\cap E$); **entre caminhos diferentes** que chegam ao mesmo resultado $E$, você **SOMA** (regra do \"OU\")!",
+        "conditions": "Verifique sempre dois testes de sanidade: (1) a soma dos ramos que partem de qualquer nó da árvore vale **$1$**; (2) a soma de todas as folhas finais da árvore também vale **$1$**."
+      },
+      {
+        "type": "concept",
+        "title": "Leitura Visual da Árvore Multiestágio e Urnas em 2 Etapas",
+        "intuition": "Desenhar uma árvore simples com 2 ou 3 bifurcações elimina 90% dos erros de probabilidade no ENEM. Em problemas de **duas urnas** (escolhe-se uma urna e depois sorteia-se uma bola), o 1º estágio escolhe a urna ($B_i$) e o 2º estágio traz a fração da cor desejada dentro daquela urna ($P(E \\mid B_i)$).",
+        "formalDefinition": "Quando uma bola é transferida da Urna $1$ para a Urna $2$ antes do segundo sorteio, o 1º estágio define a **cor transferida** (alterando a composição da Urna $2$ em cada ramo!) e o 2º estágio calcula a probabilidade condicional com a nova contagem de bolas da Urna $2$.",
+        "figure": {
+          "src": "figures/n3-t08-arvore-probabilidade.svg",
+          "alt": "Árvore de probabilidade em dois estágios com Máquina A (0,6; defeito 0,05) e Máquina B (0,4; defeito 0,10), mostrando os produtos nas quatro folhas e o resumo da Probabilidade Total P(D) = 0,070 e Bayes P(A|D) = 3/7."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O problema ocorre em 2 ou mais etapas (escolher máquina/urna/rota e depois observar um resultado E) e pede a probabilidade global P(E).",
+        "rule": "Desenhe a **árvore dos caminhos que levam a $E$**: multiplique as probabilidades **ao longo de cada ramo** e **some os resultados** dos ramos favoráveis! Nunca tire média aritmética simples se os pesos $P(B_i)$ forem diferentes!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t08-l01-ex01",
+      "title": "Taxa global de defeitos em uma fábrica com três linhas de produção",
+      "statement": "Uma montadora divide sua produção entre três turnos: Manhã (50%, taxa de defeito 2%), Tarde (30%, taxa de defeito 4%) e Noite (20%, taxa de defeito 5%). Escolhendo-se uma peça ao acaso do lote diário, qual a probabilidade de ela ser defeituosa?",
+      "extractedData": [
+        "$P(M) = 0{,}50$, $P(D \\mid M) = 0{,}02$",
+        "$P(T) = 0{,}30$, $P(D \\mid T) = 0{,}04$",
+        "$P(N) = 0{,}20$, $P(D \\mid N) = 0{,}05$"
+      ],
+      "strategy": "Aplicar o Teorema da Probabilidade Total somando os produtos $P(\\text{turno}) \\cdot P(D \\mid \\text{turno})$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a contribuição de cada ramo defeituoso:",
+          "expression": "$P(M \\cap D) = 0{,}50 \\cdot 0{,}02 = 0{,}010; \\quad P(T \\cap D) = 0{,}30 \\cdot 0{,}04 = 0{,}012; \\quad P(N \\cap D) = 0{,}20 \\cdot 0{,}05 = 0{,}010$"
+        },
+        {
+          "reasoning": "Somamos os três caminhos mutuamente exclusivos:",
+          "expression": "$P(D) = 0{,}010 + 0{,}012 + 0{,}010 = 0{,}032 = 3{,}2\\%$"
+        }
+      ],
+      "sanityCheck": "O valor $3{,}2\\%$ fica entre o mínimo ($2\\%$) e o máximo ($5\\%$), puxado para perto de $2\\%$ porque o turno da manhã concentra metade da produção ✓!",
+      "conclusion": "A probabilidade de a peça sorteada ser defeituosa é 3,2% (ou 0,032)."
+    },
+    {
+      "id": "mat-n3-t08-l01-ex02",
+      "title": "Transferência de bola entre duas urnas (experimento em 2 estágios)",
+      "statement": "A Urna 1 contém 3 bolas azuis e 2 vermelhas; a Urna 2 contém 1 bola azul e 3 vermelhas. Retira-se aleatoriamente 1 bola da Urna 1 e transfere-se para a Urna 2. Em seguida, sorteia-se 1 bola da Urna 2. Qual é a probabilidade de a bola sorteada da Urna 2 ser azul?",
+      "extractedData": [
+        "1º estágio (Urna 1): $P(A_1) = 3/5$, $P(V_1) = 2/5$",
+        "2º estágio (Urna 2 passa a ter $5$ bolas): se veio azul, fica com $2A, 3V$ ($P = 2/5$); se veio vermelha, fica com $1A, 4V$ ($P = 1/5$)"
+      ],
+      "strategy": "Abrir a árvore segundo a cor transferida ($A_1$ ou $V_1$) e somar os dois ramos que terminam em azul na Urna 2.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o produto de cada caminho que resulta em bola azul ($A_2$):",
+          "expression": "$P(A_1 \\cap A_2) = \\frac{3}{5} \\cdot \\frac{2}{5} = \\frac{6}{25}; \\qquad P(V_1 \\cap A_2) = \\frac{2}{5} \\cdot \\frac{1}{5} = \\frac{2}{25}$"
+        },
+        {
+          "reasoning": "Somamos os dois caminhos favoráveis:",
+          "expression": "$P(A_2) = \\frac{6}{25} + \\frac{2}{25} = \\frac{8}{25} = 32\\%$"
+        }
+      ],
+      "sanityCheck": "Se transferirmos azul, a chance na Urna 2 é $40\\%$; se vermelha, é $20\\%$. O resultado $32\\%$ está entre $20\\%$ e $40\\%$ ✓!",
+      "conclusion": "A probabilidade de retirar uma bola azul da Urna 2 é 8/25 (32%)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t08-l01-tr01",
+      "title": "Fazer média aritmética simples das taxas quando os ramos têm pesos diferentes",
+      "mistake": "Com $70\\%$ da produção na Fábrica A ($4\\%$ defeito) e $30\\%$ na Fábrica B ($10\\%$ defeito), responder $(4\\% + 10\\%)/2 = 7\\%$ em vez de $0{,}7\\cdot 4\\% + 0{,}3\\cdot 10\\% = 5{,}8\\%$.",
+      "fix": "A Probabilidade Total é **sempre uma média ponderada pelos pesos $P(B_i)$** de cada ramo!"
+    },
+    {
+      "id": "mat-n3-t08-l01-tr02",
+      "title": "Esquecer de atualizar o denominador do 2º estágio após transferência ou retirada sem reposição",
+      "mistake": "Ao transferir uma bola para a Urna 2 (que tinha $4$ bolas), continuar usando denominador $4$ em vez de $5$ na segunda etapa.",
+      "fix": "Em cada nó do 2º estágio, reescreva o novo total de bolas/itens dentro daquele ramo antes de montar a fração!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t08-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Em uma árvore de probabilidade, o evento $B_1$ tem probabilidade $0{,}4$ com $P(E \\mid B_1) = 0{,}5$, e seu complementar $B_2$ tem probabilidade $0{,}6$ com $P(E \\mid B_2) = 0{,}2$. O valor de $P(E)$ é:",
+      "options": {
+        "A": "$0{,}35$.",
+        "B": "$0{,}32$.",
+        "C": "$0{,}70$.",
+        "D": "$0{,}28$.",
+        "E": "$0{,}20$."
+      },
+      "answer": "B",
+      "resolution": "Pelo Teorema da Probabilidade Total: $P(E) = P(B_1)P(E \\mid B_1) + P(B_2)P(E \\mid B_2) = 0{,}4 \\cdot 0{,}5 + 0{,}6 \\cdot 0{,}2 = 0{,}20 + 0{,}12 = 0{,}32$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l01-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Joga-se uma moeda honesta: se der Cara, sorteia-se uma bola da Urna I ($2$ brancas e $3$ pretas); se der Coroa, sorteia-se da Urna II ($4$ brancas e $1$ preta). A probabilidade de sair bola branca é:",
+      "options": {
+        "A": "$0{,}40$.",
+        "B": "$0{,}50$.",
+        "C": "$0{,}60$.",
+        "D": "$0{,}80$.",
+        "E": "$0{,}30$."
+      },
+      "answer": "C",
+      "resolution": "Como cada urna tem probabilidade $1/2$: $P(B) = \\frac{1}{2}\\cdot\\frac{2}{5} + \\frac{1}{2}\\cdot\\frac{4}{5} = \\frac{1}{5} + \\frac{2}{5} = \\frac{3}{5} = 0{,}60$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "A chance de chover amanhã é $40\\%$. Se chover, a chance de o ônibus atrasar é $50\\%$; se não chover, a chance de atrasar é $10\\%$. Qual é a probabilidade de o ônibus atrasar amanhã?",
+      "options": {
+        "A": "$26\\%$.",
+        "B": "$30\\%$.",
+        "C": "$60\\%$.",
+        "D": "$20\\%$.",
+        "E": "$34\\%$."
+      },
+      "answer": "A",
+      "resolution": "Chover ($0{,}4$) e atrasar ($0{,}5$) dá $0{,}20$; não chover ($0{,}6$) e atrasar ($0{,}1$) dá $0{,}06$. Somando os dois ramos mutuamente exclusivos: $P(\\text{atraso}) = 0{,}20 + 0{,}06 = 0{,}26 = 26\\%$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t08-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Uma caixa contém $4$ parafusos bons e $2$ defeituosos. Retiram-se $2$ parafusos sucessivamente **sem reposição**. Qual é a probabilidade de o **segundo** parafuso retirado ser defeituoso?",
+      "options": {
+        "A": "$1/5$.",
+        "B": "$1/3$.",
+        "C": "$2/5$.",
+        "D": "$4/15$.",
+        "E": "$1/2$."
+      },
+      "answer": "B",
+      "resolution": "Pela árvore em $2$ estágios: $P(B_1 \\cap D_2) + P(D_1 \\cap D_2) = \\frac{4}{6}\\cdot\\frac{2}{5} + \\frac{2}{6}\\cdot\\frac{1}{5} = \\frac{8 + 2}{30} = \\frac{10}{30} = \\frac{1}{3}$ (pela simetria sem reposição, qualquer posição tem a mesma chance marginal $2/6 = 1/3$, alternativa B)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t08-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Uma distribuidora adquire lâmpadas de LED de duas indústrias: $70\\%$ vêm da indústria Alfa, onde $4\\%$ das unidades apresentam defeito, e $30\\%$ vêm da indústria Beta, onde $10\\%$ apresentam defeito. Todas as lâmpadas são misturadas no estoque central.",
+      "command": "Ao selecionar aleatoriamente uma lâmpada desse estoque, qual é a probabilidade de ela apresentar defeito?",
+      "options": {
+        "A": "$7{,}0\\%$.",
+        "B": "$4{,}8\\%$.",
+        "C": "$5{,}8\\%$.",
+        "D": "$6{,}2\\%$.",
+        "E": "$14{,}0\\%$."
+      },
+      "answer": "C",
+      "resolution": "Pelo Teorema da Probabilidade Total: $P(D) = 0{,}70 \\cdot 0{,}04 + 0{,}30 \\cdot 0{,}10 = 0{,}028 + 0{,}030 = 0{,}058 = 5{,}8\\%$ (note que a média simples $7{,}0\\%$ seria a pegadinha clássica, alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Um motor elétrico depende de uma peça produzida em três linhas: Linha 1 ($25\\%$ da produção, $96\\%$ de aprovação), Linha 2 ($45\\%$ da produção, $92\\%$ de aprovação) e Linha 3 ($30\\%$ da produção, $90\\%$ de aprovação).",
+      "command": "Qual é o percentual esperado de peças **reprovadas** na produção total dessa fábrica?",
+      "options": {
+        "A": "$92{,}4\\%$.",
+        "B": "$8{,}0\\%$.",
+        "C": "$6{,}8\\%$.",
+        "D": "$7{,}6\\%$.",
+        "E": "$7{,}3\\%$."
+      },
+      "answer": "D",
+      "resolution": "Calculamos primeiro as taxas de reprovação (complementares): $4\\%$ na Linha 1, $8\\%$ na Linha 2 e $10\\%$ na Linha 3. Pela Probabilidade Total: $P(R) = 0{,}25(0{,}04) + 0{,}45(0{,}08) + 0{,}30(0{,}10) = 0{,}010 + 0{,}036 + 0{,}030 = 0{,}076 = 7{,}6\\%$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t08-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um jogador de basquete tem $80\\%$ de aproveitamento no 1º lance livre. Se ele acerta o 1º lance, sua confiança sobe e a chance de acertar o 2º passa para $90\\%$; se ele erra o 1º, a chance de acertar o 2º cai para $60\\%$.",
+      "command": "Qual é a probabilidade de esse jogador acertar **exatamente um** dos dois lances livres?",
+      "options": {
+        "A": "$84\\%$.",
+        "B": "$72\\%$.",
+        "C": "$12\\%$.",
+        "D": "$8\\%$.",
+        "E": "$20\\%$."
+      },
+      "answer": "E",
+      "resolution": "Há dois caminhos mutuamente exclusivos para exatamente $1$ acerto: Acerta 1º e Erra 2º ($0{,}8 \\cdot 0{,}1 = 0{,}08$) OU Erra 1º e Acerta 2º ($0{,}2 \\cdot 0{,}6 = 0{,}12$). Somando os dois ramos: $0{,}08 + 0{,}12 = 0{,}20 = 20\\%$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t08-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "A Urna A contém $2$ fichas premiadas e $3$ comuns; a Urna B contém $3$ fichas premiadas e $1$ comum. Sorteia-se uma ficha da Urna A e, sem olhá-la, coloca-se dentro da Urna B. Em seguida, sorteia-se uma ficha da Urna B.",
+      "command": "A probabilidade de a ficha sorteada da Urna B ser premiada é igual a:",
+      "options": {
+        "A": "$17/25$.",
+        "B": "$3/5$.",
+        "C": "$16/25$.",
+        "D": "$19/25$.",
+        "E": "$13/20$."
+      },
+      "answer": "A",
+      "resolution": "Abrindo a árvore pela ficha transferida da Urna A (que eleva a Urna B para $5$ fichas): se veio premiada ($2/5$), B fica com $4$ premiadas em $5$ ($4/5$); se veio comum ($3/5$), B fica com $3$ premiadas em $5$ ($3/5$). Logo $P = \\frac{2}{5}\\cdot\\frac{4}{5} + \\frac{3}{5}\\cdot\\frac{3}{5} = \\frac{8 + 9}{25} = \\frac{17}{25}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t08-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Para ir de casa ao trabalho, uma engenheira escolhe a Rota X com probabilidade $0{,}6$ ou a Rota Y com probabilidade $0{,}4$. Na Rota X, há $25\\%$ de chance de congestionamento; na Rota Y, a chance de congestionamento é $15\\%$. Quando encontra congestionamento, a chance de atrasar na reunião é $80\\%$; quando não há congestionamento, a chance de atrasar é $5\\%$.",
+      "command": "Qual é a probabilidade total de a engenheira atrasar na reunião?",
+      "options": {
+        "A": "$16{,}8\\%$.",
+        "B": "$20{,}75\\%$.",
+        "C": "$21{,}0\\%$.",
+        "D": "$19{,}25\\%$.",
+        "E": "$25{,}0\\%$."
+      },
+      "answer": "B",
+      "resolution": "Em dois passos encadeados: primeiro achamos a chance global de congestionamento $P(C) = 0{,}6(0{,}25) + 0{,}4(0{,}15) = 0{,}15 + 0{,}06 = 0{,}21$ (logo $P(\\overline{C}) = 0{,}79$). Depois aplicamos Probabilidade Total para o atraso: $P(A) = 0{,}21(0{,}80) + 0{,}79(0{,}05) = 0{,}168 + 0{,}0395 = 0{,}2075 = 20{,}75\\%$ (alternativa B)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t08-l01-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do Teorema da Probabilidade Total para uma partição $B_1, \\dots, B_k$ do espaço amostral?",
+      "back": "$P(E) = \\sum_{i=1}^{k} P(B_i)\\cdot P(E \\mid B_i)$ — soma dos produtos ao longo de cada ramo que conduz ao evento $E$."
+    },
+    {
+      "id": "mat-n3-t08-l01-ak02",
+      "kind": "relacao",
+      "front": "Em uma árvore de probabilidade multiestágio, quando devemos MULTIPLICAR e quando devemos SOMAR?",
+      "back": "**Ao longo de um mesmo caminho** (etapas sucessivas, \"E\"): **multiplique**. **Entre caminhos distintos** que levam ao mesmo evento (\"OU\"): **some**."
+    },
+    {
+      "id": "mat-n3-t08-l01-ak03",
+      "kind": "definicao",
+      "front": "Quais são os dois testes de conferência (sanidade) de qualquer árvore de probabilidade bem construída?",
+      "back": "1) Os ramos que saem de **cada nó** devem somar $1$; 2) As probabilidades de **todas as folhas finais** da árvore também devem somar $1$."
+    },
+    {
+      "id": "mat-n3-t08-l01-ak04",
+      "kind": "pegadinha",
+      "front": "Se a Máquina A produz $70\\%$ ($4\\%$ defeito) e a B produz $30\\%$ ($10\\%$ defeito), por que a taxa global NÃO é $(4\\%+10\\%)/2 = 7\\%$?",
+      "back": "Porque os pesos $P(A)=0{,}7$ e $P(B)=0{,}3$ são diferentes! A Probabilidade Total é uma **média ponderada**: $0{,}7(4\\%) + 0{,}3(10\\%) = 5{,}8\\%$."
+    },
+    {
+      "id": "mat-n3-t08-l01-ak05",
+      "kind": "relacao",
+      "front": "Em sorteios sucessivos **sem reposição** de uma urna, como se compara a probabilidade marginal de sucesso no 2º sorteio com a do 1º?",
+      "back": "São **exatamente iguais**! Sem conhecer o resultado do 1º sorteio, por simetria, a probabilidade total de sair certa cor na 2ª retirada é idêntica à da 1ª."
+    },
+    {
+      "id": "mat-n3-t08-l01-ak06",
+      "kind": "relacao",
+      "front": "Qual cuidado é obrigatório ao modelar uma transferência de bola da Urna 1 para a Urna 2?",
+      "back": "Em cada ramo do 2º estágio, o **denominador da Urna 2 aumenta em $+1$** e o numerador da cor transferida também aumenta em $+1$."
+    }
+  ]
+}

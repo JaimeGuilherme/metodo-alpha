@@ -756,7 +756,7 @@
     {
       "id": "n3",
       "title": "Nível 3",
-      "summary": "Tópicos de fronteira e maior densidade analítica do ENEM: funções trigonométricas periódicas, geometria analítica, troncos e inscrição de sólidos, matrizes e combinatória avançada.",
+      "summary": "Tópicos de fronteira e maior densidade analítica do ENEM: funções compostas/inversas/modulares, funções trigonométricas periódicas, geometria analítica, troncos e semelhança 3D, matrizes/sistemas 3x3, combinatória com restrições e probabilidade multiestágio.",
       "unlockRequires": ["enem:matematica:n2"],
       "topics": [
         {
@@ -764,54 +764,338 @@
           "kind": "orientation",
           "title": "Comece por Aqui — Nível 3",
           "summary": "Como atacar os itens de alta complexidade mantendo velocidade e precisão de prova.",
-          "lessons": []
+          "lessons": [
+            {
+              "id": "mat-n3-t00-l01",
+              "title": "Como dominar os tópicos de fronteira e chegar à faixa 900+ na TRI",
+              "kind": "orientation",
+              "estimatedMinutes": 8,
+              "file": "levels/n3/t00/l01.json"
+            }
+          ]
         },
         {
           "id": "t01",
           "kind": "study",
-          "title": "Funções Compostas, Inversas, Definidas por Partes e Modulares",
-          "summary": "Encadeamento funcional, simetrias gráficas e equações modulares contextualizadas.",
-          "lessons": [],
+          "title": "Funções Compostas, Inversas, por Partes e Modulares",
+          "summary": "Encadeamento funcional, transformações gráficas, simetrias inversas, tarifas por faixas e equações modulares.",
+          "lessons": [
+            {
+              "id": "mat-n3-t01-l01",
+              "title": "Composição de funções (f(g(x))) e transformações gráficas",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t01/l01.json"
+            },
+            {
+              "id": "mat-n3-t01-l02",
+              "title": "Injetividade, sobrejetividade, bijetividade e função inversa (f⁻¹)",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t01/l02.json"
+            },
+            {
+              "id": "mat-n3-t01-l03",
+              "title": "Funções definidas por partes, tarifas progressivas e piso/teto",
+              "kind": "study",
+              "estimatedMinutes": 35,
+              "file": "levels/n3/t01/l03.json"
+            },
+            {
+              "id": "mat-n3-t01-l04",
+              "title": "Função modular (|f(x)|), distância na reta real, equações e inequações",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t01/l04.json"
+            }
+          ],
           "challenge": { "questionCount": 10, "passPercent": 70 }
         },
         {
           "id": "t02",
           "kind": "study",
-          "title": "Funções Trigonométricas Periódicas",
-          "summary": "Amplitude, período, deslocamento vertical e fase em fenômenos cíclicos.",
-          "lessons": [],
+          "title": "Funções Trigonométricas Periódicas e Identidades Aplicadas",
+          "summary": "Amplitude, período, deslocamento vertical, fase em fenômenos cíclicos e identidades de soma de arcos.",
+          "lessons": [
+            {
+              "id": "mat-n3-t02-l01",
+              "title": "Arcos côngruos, voltas completas e funções seno e cosseno",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t02/l01.json"
+            },
+            {
+              "id": "mat-n3-t02-l02",
+              "title": "Parâmetros de f(t) = A + B·sen(ωt + φ): média, amplitude e período",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t02/l02.json"
+            },
+            {
+              "id": "mat-n3-t02-l03",
+              "title": "Modelagem de fenômenos cíclicos: roda-gigante, marés e temperatura",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t02/l03.json"
+            },
+            {
+              "id": "mat-n3-t02-l04",
+              "title": "Equações trigonométricas no ciclo, soma de arcos e arco duplo",
+              "kind": "study",
+              "estimatedMinutes": 35,
+              "file": "levels/n3/t02/l04.json"
+            }
+          ],
           "challenge": { "questionCount": 10, "passPercent": 70 }
         },
         {
           "id": "t03",
           "kind": "study",
-          "title": "Geometria Analítica: Ponto, Reta, Circunferência e Regiões",
-          "summary": "Equações cartesianas, paralelismo, perpendicularidade, distância ponto-reta e posições relativas.",
-          "lessons": [],
+          "title": "Geometria Analítica I: Ponto, Reta, Posições Relativas e Distâncias",
+          "summary": "Distância entre pontos, equações da reta, paralelismo, perpendicularidade, distância ponto-reta e regiões viáveis.",
+          "lessons": [
+            {
+              "id": "mat-n3-t03-l01",
+              "title": "Distância entre pontos, ponto médio, baricentro e alinhamento",
+              "kind": "study",
+              "estimatedMinutes": 35,
+              "file": "levels/n3/t03/l01.json"
+            },
+            {
+              "id": "mat-n3-t03-l02",
+              "title": "Coeficiente angular, equações da reta e interseção",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t03/l02.json"
+            },
+            {
+              "id": "mat-n3-t03-l03",
+              "title": "Paralelismo, perpendicularidade e simetria de ponto em relação a reta",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t03/l03.json"
+            },
+            {
+              "id": "mat-n3-t03-l04",
+              "title": "Distância de ponto a reta e área de triângulo por coordenadas",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t03/l04.json"
+            },
+            {
+              "id": "mat-n3-t03-l05",
+              "title": "Inequações lineares no plano e otimização em regiões viáveis",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t03/l05.json"
+            }
+          ],
           "challenge": { "questionCount": 10, "passPercent": 70 }
         },
         {
           "id": "t04",
           "kind": "study",
-          "title": "Geometria Espacial de Fronteira: Troncos, Semelhança 3D e Sólidos Inscritos",
-          "summary": "Razões volumétricas em secções transversais, inscrição de sólidos e caminhos mínimos em superfícies.",
-          "lessons": [],
+          "title": "Geometria Analítica II: Circunferência, Posições Relativas e Noções de Cônicas",
+          "summary": "Equações da circunferência, alcance de radares, posições relativas e reconhecimento geométrico de cônicas.",
+          "lessons": [
+            {
+              "id": "mat-n3-t04-l01",
+              "title": "Equação reduzida e geral da circunferência",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t04/l01.json"
+            },
+            {
+              "id": "mat-n3-t04-l02",
+              "title": "Posições relativas: ponto–circunferência e reta–circunferência",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t04/l02.json"
+            },
+            {
+              "id": "mat-n3-t04-l03",
+              "title": "Posições relativas entre duas circunferências e alcance de antenas",
+              "kind": "study",
+              "estimatedMinutes": 35,
+              "file": "levels/n3/t04/l03.json"
+            },
+            {
+              "id": "mat-n3-t04-l04",
+              "title": "Reconhecimento de cônicas no ENEM: elipse, parábola e hipérbole",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t04/l04.json"
+            }
+          ],
           "challenge": { "questionCount": 10, "passPercent": 70 }
         },
         {
           "id": "t05",
           "kind": "study",
-          "title": "Matrizes Aplicadas e Sistemas Lineares 3x3",
-          "summary": "Operações matriciais em tabelas de dados e escalonamento de sistemas com três variáveis.",
-          "lessons": [],
+          "title": "Geometria Espacial de Fronteira: Semelhança 3D, Troncos, Sólidos Inscritos e Geodésicas",
+          "summary": "Razões volumétricas em secções transversais, troncos, inscrição de sólidos, caminhos mínimos e revolução.",
+          "lessons": [
+            {
+              "id": "mat-n3-t05-l01",
+              "title": "Secções transversais e semelhança 3D (k, k², k³)",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t05/l01.json"
+            },
+            {
+              "id": "mat-n3-t05-l02",
+              "title": "Tronco de pirâmide e tronco de cone: áreas e volumes",
+              "kind": "study",
+              "estimatedMinutes": 45,
+              "file": "levels/n3/t05/l02.json"
+            },
+            {
+              "id": "mat-n3-t05-l03",
+              "title": "Sólidos inscritos e circunscritos",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t05/l03.json"
+            },
+            {
+              "id": "mat-n3-t05-l04",
+              "title": "Caminhos mínimos (geodésicas) sobre superfícies planificadas",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t05/l04.json"
+            },
+            {
+              "id": "mat-n3-t05-l05",
+              "title": "Sólidos de revolução e Princípio de Cavalieri",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t05/l05.json"
+            }
+          ],
           "challenge": { "questionCount": 10, "passPercent": 70 }
         },
         {
           "id": "t06",
           "kind": "study",
-          "title": "Combinatória com Restrições e Probabilidade Multiestágio",
-          "summary": "Inclusão-exclusão, distribuição em grupos, caminhos em malhas e modelo binomial no ENEM.",
-          "lessons": [],
+          "title": "Matrizes Aplicadas, Determinantes e Sistemas Lineares 3x3",
+          "summary": "Operações matriciais em tabelas de dados, determinantes e escalonamento de sistemas com três variáveis.",
+          "lessons": [
+            {
+              "id": "mat-n3-t06-l01",
+              "title": "Matrizes como tabelas de dados: leitura a_ij, transposta e operações lineares",
+              "kind": "study",
+              "estimatedMinutes": 35,
+              "file": "levels/n3/t06/l01.json"
+            },
+            {
+              "id": "mat-n3-t06-l02",
+              "title": "Multiplicação de matrizes aplicada a custos, estoque e conectividade",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t06/l02.json"
+            },
+            {
+              "id": "mat-n3-t06-l03",
+              "title": "Determinantes 2 × 2 e 3 × 3 (Regra de Sarrus)",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t06/l03.json"
+            },
+            {
+              "id": "mat-n3-t06-l04",
+              "title": "Sistemas lineares 3 × 3: escalonamento, classificação e modelagem",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t06/l04.json"
+            }
+          ],
+          "challenge": { "questionCount": 10, "passPercent": 70 }
+        },
+        {
+          "id": "t07",
+          "kind": "study",
+          "title": "Combinatória com Restrições: Inclusão-Exclusão, Soluções Inteiras e Malhas",
+          "summary": "Inclusão-exclusão com 3 conjuntos, estrelas e barras, partições, malhas com obstáculos e Triângulo de Pascal.",
+          "lessons": [
+            {
+              "id": "mat-n3-t07-l01",
+              "title": "Princípio da Inclusão-Exclusão com 3 conjuntos (|A ∪ B ∪ C|)",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t07/l01.json"
+            },
+            {
+              "id": "mat-n3-t07-l02",
+              "title": "Combinação completa (estrelas e barras) e soluções inteiras",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t07/l02.json"
+            },
+            {
+              "id": "mat-n3-t07-l03",
+              "title": "Partição em grupos indistinguíveis e restrições cruzadas",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t07/l03.json"
+            },
+            {
+              "id": "mat-n3-t07-l04",
+              "title": "Caminhos mínimos em malhas com passagem obrigatória e obstáculos",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t07/l04.json"
+            },
+            {
+              "id": "mat-n3-t07-l05",
+              "title": "Triângulo de Pascal e identidades binomiais na contagem",
+              "kind": "study",
+              "estimatedMinutes": 35,
+              "file": "levels/n3/t07/l05.json"
+            }
+          ],
+          "challenge": { "questionCount": 10, "passPercent": 70 }
+        },
+        {
+          "id": "t08",
+          "kind": "study",
+          "title": "Probabilidade Multiestágio: Árvores, Bayes Intuitivo, Binomial e Valor Esperado",
+          "summary": "Árvores de probabilidade, Teorema de Bayes intuitivo, distribuição binomial, valor esperado e quartis/boxplot.",
+          "lessons": [
+            {
+              "id": "mat-n3-t08-l01",
+              "title": "Árvores de probabilidade multiestágio e Probabilidade Total",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t08/l01.json"
+            },
+            {
+              "id": "mat-n3-t08-l02",
+              "title": "Teorema de Bayes intuitivo (inversão de condicional)",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t08/l02.json"
+            },
+            {
+              "id": "mat-n3-t08-l03",
+              "title": "Distribuição Binomial no ENEM (C_{n,k} · p^k · (1 − p)^{n−k})",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t08/l03.json"
+            },
+            {
+              "id": "mat-n3-t08-l04",
+              "title": "Valor esperado (esperança matemática) e decisão sob incerteza",
+              "kind": "study",
+              "estimatedMinutes": 40,
+              "file": "levels/n3/t08/l04.json"
+            },
+            {
+              "id": "mat-n3-t08-l05",
+              "title": "Síntese de alta complexidade: quartis, boxplot e estatística integrada",
+              "kind": "study",
+              "estimatedMinutes": 35,
+              "file": "levels/n3/t08/l05.json"
+            }
+          ],
           "challenge": { "questionCount": 10, "passPercent": 70 }
         },
         {
@@ -819,7 +1103,15 @@
           "kind": "orientation",
           "title": "Reta Final do Nível 3",
           "summary": "Síntese final para os Simulados de 45 questões e transição opcional para Tópicos Especiais.",
-          "lessons": []
+          "lessons": [
+            {
+              "id": "mat-n3-tfim-l01",
+              "title": "Checklist Final de Matemática (N1+N2+N3) e Estratégia para Simulados de 45 Questões",
+              "kind": "orientation",
+              "estimatedMinutes": 8,
+              "file": "levels/n3/tfim/l01.json"
+            }
+          ]
         }
       ]
     }

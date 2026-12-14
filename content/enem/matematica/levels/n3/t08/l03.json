@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t08-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Distribuição Binomial no ENEM (C_{n,k} · p^k · (1 − p)^{n−k})",
+  "subtitle": "Ensaios independentes de Bernoulli, contagem das ordens via C_{n,k}, 'pelo menos k sucessos' pelo complementar e média E(X) = np",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Reconhecer os $4$ critérios de um modelo **Binomial $B(n, p)$**: número fixo de $n$ tentativas, dois resultados por tentativa (sucesso/fracasso), tentativas **independentes** e probabilidade constante $p$.",
+    "Aplicar $P(X = k) = \\binom{n}{k}\\, p^k (1 - p)^{n - k}$, compreendendo por que o coeficiente $\\binom{n}{k}$ é obrigatório para contar todas as ordens possíveis dos $k$ sucessos.",
+    "Calcular probabilidades acumuladas do tipo **\"pelo menos $1$ sucesso\"** ($1 - (1 - p)^n$) e **\"pelo menos $k$ sucessos\"** combinando casos disjuntos ou método complementar em questões de chutes, controle de qualidade e genética."
+  ],
+  "prerequisites": ["mat-n3-t08-l02"],
+  "theory": {
+    "hook": "Um jogador acerta $70\\%$ dos pênaltis que cobra. Em uma sequência de $5$ cobranças independentes, qual é a chance de ele converter **exatamente $3$**? Se você calcular apenas $(0{,}7)^3(0{,}3)^2$, calculou a chance de uma **única ordem fixa** (ex.: A-A-A-E-E)! Como existem $\\binom{5}{3} = 10$ ordens diferentes para distribuir os $3$ acertos, a resposta real é $10 \\cdot (0{,}7)^3(0{,}3)^2$ — a **Distribuição Binomial**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Fórmula da Distribuição Binomial B(n, p)",
+        "latex": "P(X = k) = \\binom{n}{k}\\, p^k\\, (1 - p)^{n - k}, \\qquad E(X) = n\\cdot p, \\qquad P(X \\ge 1) = 1 - (1 - p)^n",
+        "variables": [
+          { "symbol": "n", "meaning": "Número total fixo de ensaios independentes (tentativas)", "unitSI": "ensaios" },
+          { "symbol": "k", "meaning": "Número exato de sucessos desejado (0 ≤ k ≤ n)", "unitSI": "sucessos" },
+          { "symbol": "p", "meaning": "Probabilidade constante de sucesso em cada tentativa isolada (q = 1 − p é o fracasso)", "unitSI": "adimensional" },
+          { "symbol": "\\binom{n}{k}", "meaning": "Número de sequências distintas com k sucessos e n − k fracassos (NUNCA esqueça este fator!)", "unitSI": "ordens" }
+        ],
+        "proportionality": "A fórmula tem exatamente $3$ peças: **quantas ordens** ($\\binom{n}{k}$) $\\times$ **chance de $k$ sucessos** ($p^k$) $\\times$ **chance de $n - k$ fracassos** ($q^{n-k}$).",
+        "conditions": "Só use Binomial quando houver **independência** (sorteios **com reposição** ou amostras pequenas de populações enormes). Se o sorteio for **sem reposição** em urna pequena, $p$ muda a cada retirada — use combinatória clássica ou árvore!"
+      },
+      {
+        "type": "concept",
+        "title": "Simetria de Pascal e Estratégia do Complementar em 'Pelo Menos'",
+        "intuition": "Quando $p = 0{,}5$ (moeda honesta, sexo biológico de filhos), $p^k q^{n-k} = (1/2)^n$ é constante, e as probabilidades seguem exatamente a **linha $n$ do Triângulo de Pascal** dividida por $2^n$!",
+        "formalDefinition": "Para eventos do tipo **\"pelo menos $1$ sucesso\"** ($X \\ge 1$), use sempre o complementar $1 - P(X = 0) = 1 - (1 - p)^n$. Para **\"no máximo $1$ erro\"**, some $P(X = n) + P(X = n - 1)$. Sempre compare qual lado tem menos parcelas antes de fazer contas!",
+        "figure": {
+          "src": "figures/n3-t08-distribuicao-binomial.svg",
+          "alt": "Gráfico de barras da Distribuição Binomial B(4, 0,5) mostrando probabilidades 1/16, 4/16, 6/16, 4/16 e 1/16 correspondentes à linha 4 do Triângulo de Pascal, acompanhado do quadro da fórmula P(X=k) = C(n,k)·p^k·q^(n-k) e da média E(X)=np."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão envolve n tentativas independentes com probabilidade p constante (chutes em prova, peças defeituosas, filhos de um casal ou arremessos) e pede 'exatamente k' ou 'pelo menos k'.",
+        "rule": "Identifique $(n, p, k)$ e aplique **$\\binom{n}{k}\\,p^k(1 - p)^{n - k}$**. Se aparecer **\"pelo menos $1$\"**, vá direto no complementar **$1 - (1 - p)^n$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t08-l03-ex01",
+      "title": "Acertando exatamente 2 de 4 questões chutadas ao acaso",
+      "statement": "Um candidato chuta aleatoriamente 4 questões independentes de múltipla escolha com 5 alternativas cada (apenas 1 correta). Qual é a probabilidade de ele acertar exatamente 2 dessas 4 questões?",
+      "extractedData": [
+        "$n = 4$ questões independentes, $k = 2$ acertos",
+        "$p = 1/5 = 0{,}2$, $1 - p = 4/5 = 0{,}8$"
+      ],
+      "strategy": "Aplicar a Distribuição Binomial $P(X = 2) = \\binom{4}{2}\\, p^2 (1 - p)^2$.",
+      "steps": [
+        {
+          "reasoning": "Montamos as $3$ peças da Binomial ($\\binom{4}{2} = 6$ ordens possíveis):",
+          "expression": "$P(X = 2) = \\binom{4}{2} \\cdot \\left(\\frac{1}{5}\\right)^2 \\cdot \\left(\\frac{4}{5}\\right)^2 = 6 \\cdot \\frac{1}{25} \\cdot \\frac{16}{25}$"
+        },
+        {
+          "reasoning": "Multiplicamos numeradores e denominadores e convertemos para porcentagem:",
+          "expression": "$P(X = 2) = \\frac{96}{625} = 0{,}1536 = 15{,}36\\%$"
+        }
+      ],
+      "sanityCheck": "Se esquecêssemos $\\binom{4}{2} = 6$, teríamos $16/625 = 2{,}56\\%$, que corresponde a apenas uma ordem específica (ex.: A-A-E-E) ✓!",
+      "conclusion": "A probabilidade de acertar exatamente 2 das 4 questões é 96/625 (15,36%)."
+    },
+    {
+      "id": "mat-n3-t08-l03-ex02",
+      "title": "Aplicação em Genética: pelo menos 1 filho com característica recessiva",
+      "statement": "Em um cruzamento entre dois indivíduos heterozigotos (Aa × Aa), cada descendente tem probabilidade independente de 1/4 de manifestar o fenótipo recessivo (aa). Se o casal planeja ter 3 filhos, qual é a probabilidade de pelo menos 1 filho manifestar o fenótipo recessivo?",
+      "extractedData": [
+        "$n = 3$ filhos independentes",
+        "$p = 1/4$ (recessivo), $1 - p = 3/4$ (dominante)"
+      ],
+      "strategy": "Usar o evento complementar: \"pelo menos 1 recessivo\" equivale a $1 - P(\\text{nenhum recessivo})$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a probabilidade de nenhum dos $3$ filhos ser recessivo ($k = 0$):",
+          "expression": "$P(X = 0) = \\binom{3}{0}\\left(\\frac{1}{4}\\right)^0\\left(\\frac{3}{4}\\right)^3 = \\frac{27}{64}$"
+        },
+        {
+          "reasoning": "Subtraímos de $1$ para obter $P(X \\ge 1)$:",
+          "expression": "$P(X \\ge 1) = 1 - \\frac{27}{64} = \\frac{37}{64} \\approx 57{,}8\\%$"
+        }
+      ],
+      "sanityCheck": "Somando diretamente $k = 1, 2, 3$: $\\frac{3\\cdot 9 + 3\\cdot 3 + 1}{64} = \\frac{27 + 9 + 1}{64} = \\frac{37}{64}$ ✓!",
+      "conclusion": "A probabilidade de pelo menos 1 filho manifestar o fenótipo recessivo é 37/64 (≈ 57,8%)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t08-l03-tr01",
+      "title": "Esquecer o coeficiente binomial C_{n,k} na frente de p^k · (1 − p)^{n−k}",
+      "mistake": "Calcular a probabilidade de $2$ caras em $5$ lançamentos como $(1/2)^2(1/2)^3 = 1/32$ em vez de $\\binom{5}{2}/32 = 10/32$.",
+      "fix": "Sempre que o enunciado **não fixar a ordem** dos sucessos (\"exatamente $k$ sucessos\"), o fator **$\\binom{n}{k}$ é obrigatório**!"
+    },
+    {
+      "id": "mat-n3-t08-l03-tr02",
+      "title": "Aplicar Binomial em retiradas SEM reposição de uma urna pequena",
+      "mistake": "Usar $\\binom{3}{2}(4/10)^2(6/10)^1$ ao sortear $3$ bolas **sem reposição** de uma urna com $10$ bolas.",
+      "fix": "Sem reposição em urna pequena, os ensaios são **dependentes** ($p$ muda a cada bola retirada). Use combinatória hipergeométrica $\\frac{\\binom{4}{2}\\binom{6}{1}}{\\binom{10}{3}}$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t08-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Ao lançar uma moeda honesta $5$ vezes consecutivas, a probabilidade de obter **exatamente $3$ caras** é:",
+      "options": {
+        "A": "$1/32$.",
+        "B": "$5/32$.",
+        "C": "$5/16$.",
+        "D": "$3/5$.",
+        "E": "$3/8$."
+      },
+      "answer": "C",
+      "resolution": "Com $n = 5$, $k = 3$ e $p = 1/2$: $P(X = 3) = \\binom{5}{3}\\left(\\frac{1}{2}\\right)^5 = \\frac{10}{32} = \\frac{5}{16}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um dado honesto de $6$ faces é lançado $3$ vezes. A probabilidade de sair o número $6$ em **exatamente $1$** dos $3$ lançamentos é:",
+      "options": {
+        "A": "$25/216$.",
+        "B": "$25/72$.",
+        "C": "$5/36$.",
+        "D": "$1/2$.",
+        "E": "$75/108$."
+      },
+      "answer": "B",
+      "resolution": "Com $n = 3$, $k = 1$, $p = 1/6$ e $q = 5/6$: $P(X = 1) = \\binom{3}{1}\\left(\\frac{1}{6}\\right)^1\\left(\\frac{5}{6}\\right)^2 = 3 \\cdot \\frac{25}{216} = \\frac{25}{72}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Em um experimento binomial com $n = 4$ tentativas independentes e probabilidade de sucesso $p = 0{,}5$, qual é a probabilidade de obter **pelo menos $3$ sucessos**?",
+      "options": {
+        "A": "$1/4$.",
+        "B": "$3/8$.",
+        "C": "$1/16$.",
+        "D": "$11/16$.",
+        "E": "$5/16$."
+      },
+      "answer": "E",
+      "resolution": "\"Pelo menos $3$ sucessos\" significa $k = 3$ ou $k = 4$: $P(X \\ge 3) = \\frac{\\binom{4}{3} + \\binom{4}{4}}{2^4} = \\frac{4 + 1}{16} = \\frac{5}{16}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t08-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um sistema de backup possui $3$ servidores independentes; a probabilidade de cada servidor falhar durante uma tempestade é $0{,}2$. Qual é a probabilidade de **pelo menos $1$ servidor permanecer funcionando**?",
+      "options": {
+        "A": "$99{,}2\\%$.",
+        "B": "$80{,}0\\%$.",
+        "C": "$96{,}0\\%$.",
+        "D": "$51{,}2\\%$.",
+        "E": "$92{,}0\\%$."
+      },
+      "answer": "A",
+      "resolution": "Pelo complementar: o único cenário indesejado é os $3$ servidores falharem ao mesmo tempo ($0{,}2^3 = 0{,}008 = 0{,}8\\%$). Logo $P(\\text{ao menos } 1 \\text{ funciona}) = 1 - 0{,}008 = 0{,}992 = 99{,}2\\%$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t08-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Um arqueiro acerta o centro do alvo com probabilidade constante de $0{,}6$ em cada disparo independente. Em uma rodada classificatória, ele faz $3$ disparos e precisa acertar o centro **pelo menos $2$ vezes** para avançar à final.",
+      "command": "A probabilidade de o arqueiro avançar à final é:",
+      "options": {
+        "A": "$43{,}2\\%$.",
+        "B": "$64{,}8\\%$.",
+        "C": "$21{,}6\\%$.",
+        "D": "$78{,}4\\%$.",
+        "E": "$60{,}0\\%$."
+      },
+      "answer": "B",
+      "resolution": "Avançar exige $k = 2$ ou $k = 3$ acertos: $P(X = 2) = \\binom{3}{2}(0{,}6)^2(0{,}4) = 3(0{,}36)(0{,}4) = 0{,}432$ e $P(X = 3) = (0{,}6)^3 = 0{,}216$. Somando: $0{,}432 + 0{,}216 = 0{,}648 = 64{,}8\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Em uma linha automatizada de envase, cada garrafa tem probabilidade independente de $10\\%$ de sair com rótulo desalinhado. Um inspetor analisa um lote amostral de $4$ garrafas.",
+      "command": "Qual é a probabilidade de **no máximo $1$ garrafa** dessa amostra apresentar rótulo desalinhado?",
+      "options": {
+        "A": "$65{,}61\\%$.",
+        "B": "$29{,}16\\%$.",
+        "C": "$94{,}77\\%$.",
+        "D": "$90{,}00\\%$.",
+        "E": "$72{,}90\\%$."
+      },
+      "answer": "C",
+      "resolution": "\"No máximo $1$\" equivale a $k = 0$ ou $k = 1$: $P(X = 0) = (0{,}9)^4 = 0{,}6561$; $P(X = 1) = \\binom{4}{1}(0{,}1)(0{,}9)^3 = 4(0{,}1)(0{,}729) = 0{,}2916$. Soma: $0{,}6561 + 0{,}2916 = 0{,}9477 = 94{,}77\\%$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Em uma prova de verdadeiro ou falso ($p = 1/2$), um estudante que não estudou responde aleatoriamente a $6$ afirmações independentes. Para obter nota mínima nesse bloco, ele precisa acertar **exatamente $4$** afirmações.",
+      "command": "A probabilidade de ele acertar exatamente $4$ das $6$ afirmações é:",
+      "options": {
+        "A": "$1/64$.",
+        "B": "$15/32$.",
+        "C": "$5/16$.",
+        "D": "$15/64$.",
+        "E": "$3/16$."
+      },
+      "answer": "D",
+      "resolution": "Com $n = 6$, $k = 4$ e $p = 1/2$: $P(X = 4) = \\binom{6}{4}\\left(\\frac{1}{2}\\right)^6 = \\frac{15}{64}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t08-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Um tenista tem probabilidade $2/3$ de vencer cada set contra um adversário específico, de modo independente. A partida termina assim que um dos jogadores vence $2$ sets (formato \"melhor de 3\").",
+      "command": "Qual é a probabilidade de esse tenista vencer a partida exatamente no **3º set** (ou seja, por $2$ sets a $1$)?",
+      "options": {
+        "A": "$4/9$.",
+        "B": "$2/9$.",
+        "C": "$4/27$.",
+        "D": "$20/27$.",
+        "E": "$8/27$."
+      },
+      "answer": "E",
+      "resolution": "Para vencer exatamente no 3º set, os 2 primeiros sets precisam terminar empatados em $1$ a $1$ ($\\binom{2}{1}\\cdot\\frac{2}{3}\\cdot\\frac{1}{3} = \\frac{4}{9}$) E o tenista deve vencer o 3º set ($\\frac{2}{3}$). Multiplicando: $\\frac{4}{9}\\cdot\\frac{2}{3} = \\frac{8}{27}$ (atenção: $\\binom{3}{2}$ seria errado porque inclui vencer os 2 primeiros e perder o 3º, alternativa E)."
+    },
+    {
+      "id": "mat-n3-t08-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Um radar de defesa tem probabilidade independente de $0{,}5$ de detectar um drone a cada varredura. Para que a probabilidade de detectar o drone em **pelo menos uma** varredura ultrapasse $95\\%$, um engenheiro precisa programar um número mínimo $n$ de varreduras consecutivas.",
+      "command": "Qual é o menor número inteiro $n$ de varreduras que atende à especificação?",
+      "options": {
+        "A": "$5$.",
+        "B": "$4$.",
+        "C": "$6$.",
+        "D": "$3$.",
+        "E": "$10$."
+      },
+      "answer": "A",
+      "resolution": "Pelo complementar: $P(X \\ge 1) = 1 - (0{,}5)^n > 0{,}95 \\iff (0{,}5)^n < 0{,}05 \\iff 2^n > 20$. Como $2^4 = 16 < 20$ e $2^5 = 32 > 20$, o menor inteiro é $n = 5$ varreduras (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t08-l03-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula da Distribuição Binomial $B(n, p)$ para exatamente $k$ sucessos em $n$ ensaios independentes?",
+      "back": "$P(X = k) = \\binom{n}{k}\\, p^k\\, (1 - p)^{n - k}$."
+    },
+    {
+      "id": "mat-n3-t08-l03-ak02",
+      "kind": "definicao",
+      "front": "Quais são as 4 condições para um experimento seguir uma Distribuição Binomial $B(n, p)$?",
+      "back": "1) Número fixo $n$ de ensaios; 2) Apenas $2$ resultados (sucesso/fracasso); 3) Ensaios **independentes**; 4) Probabilidade $p$ **constante** em todos os ensaios."
+    },
+    {
+      "id": "mat-n3-t08-l03-ak03",
+      "kind": "formula",
+      "front": "Na Distribuição Binomial $B(n, p)$, qual é a probabilidade de ocorrer **pelo menos $1$ sucesso** ($P(X \\ge 1)$)?",
+      "back": "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$ (método do complementar)."
+    },
+    {
+      "id": "mat-n3-t08-l03-ak04",
+      "kind": "formula",
+      "front": "Quanto valem a média (valor esperado) e a variância de uma variável Binomial $B(n, p)$?",
+      "back": "Média: **$E(X) = n \\cdot p$**. Variância: **$\\operatorname{Var}(X) = n \\cdot p \\cdot (1 - p)$**."
+    },
+    {
+      "id": "mat-n3-t08-l03-ak05",
+      "kind": "pegadinha",
+      "front": "Em um duelo \"melhor de 3\" ($2$ vitórias encerram o jogo), por que vencer no 3º jogo NÃO é simplesmente $\\binom{3}{2}p^2 q$?",
+      "back": "Porque o **último jogo precisa obrigatoriamente ser vitória** (senão o jogo já teria acabado em 2 a 0)! Logo são $\\binom{2}{1}pq \\cdot p = 2p^2 q$."
+    },
+    {
+      "id": "mat-n3-t08-l03-ak06",
+      "kind": "relacao",
+      "front": "Como determinar o menor número $n$ de tentativas independentes para que $P(X \\ge 1) > M$?",
+      "back": "Monte $1 - (1 - p)^n > M \\iff (1 - p)^n < 1 - M$ e teste potências inteiras (ou aplique logaritmo se $n$ for grande)."
+    }
+  ]
+}

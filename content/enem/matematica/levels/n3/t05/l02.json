@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t05-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Tronco de pirâmide e tronco de cone: áreas e volumes",
+  "subtitle": "Fórmulas diretas de volume (média geométrica das bases), área lateral π(R+r)g, baldes, copos e abajures",
+  "estimatedMinutes": 45,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular o volume de qualquer **tronco de pirâmide** ($V = \\frac{h}{3}[A_B + \\sqrt{A_B A_b} + A_b]$) e de qualquer **tronco de cone reto** ($V = \\frac{\\pi h}{3}(R^2 + Rr + r^2)$).",
+    "Resolver o triângulo retângulo lateral do tronco de cone ($g^2 = h^2 + (R - r)^2$) para calcular a **área lateral** ($A_L = \\pi(R + r)g$) de abajures, copos e baldes.",
+    "Alternar com inteligência entre a fórmula direta do tronco e o método da subtração ($V_{\\text{grande}} - V_{\\text{ponta}}$) conforme os dados do enunciado."
+  ],
+  "prerequisites": ["mat-n3-t05-l01"],
+  "theory": {
+    "hook": "Quase todo copo descartável, balde, vaso de plantas e cúpula de abajur do cotidiano é um **tronco de cone reto**! Em vez de reconstruir a ponta imaginária toda vez, duas fórmulas irmãs fecham qualquer volume e área lateral de tronco em segundos — e você ainda pode conferir se $r = 0$ devolve o cone inteiro!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Volume de Troncos (Pirâmide e Cone) e Área Lateral do Tronco de Cone",
+        "latex": "V_{\\text{pir.}} = \\frac{h}{3}\\left(A_B + \\sqrt{A_B A_b} + A_b\\right), \\qquad V_{\\text{cone}} = \\frac{\\pi h}{3}(R^2 + Rr + r^2), \\qquad A_{L,\\text{cone}} = \\pi(R + r)g",
+        "variables": [
+          { "symbol": "h", "meaning": "Altura perpendicular entre as duas bases paralelas do tronco", "unitSI": "m" },
+          { "symbol": "A_B, A_b", "meaning": "Áreas da base maior e da base menor no tronco de pirâmide (note a média geométrica √(A_B·A_b) no meio!)", "unitSI": "m²" },
+          { "symbol": "R, r, g", "meaning": "Raio maior, raio menor e geratriz inclinada do tronco de cone, ligados por g² = h² + (R − r)²", "unitSI": "m" }
+        ],
+        "proportionality": "Teste instantâneo de memória: faça **$r = 0$** (ou $A_b = 0$) na fórmula — $V_{\\text{cone}}$ vira $\\frac{1}{3}\\pi R^2 h$ (cone!) e $A_L$ vira $\\pi Rg$! Faça **$r = R$** — $V_{\\text{cone}}$ vira $\\pi R^2 h$ (cilindro!) e $A_L$ vira $2\\pi R h$!",
+        "conditions": "Na **área lateral do tronco de pirâmide regular**, cada face lateral é um **trapézio isósceles** de bases $L$ e $\\ell$ e altura igual ao apótema lateral $a_t$ ($a_t^2 = h^2 + (a_B - a_b)^2$)."
+      },
+      {
+        "type": "concept",
+        "title": "O Triângulo Retângulo Escondido na Parede do Tronco de Cone",
+        "intuition": "Ao baixar uma vertical da borda do topo (raio $r$) até o piso (raio $R$), forma-se um triângulo retângulo de altura **$h$**, base **$(R - r)$** e hipotenusa **$g$**! Esse único triângulo destrava todas as questões de cúpula de abajur e balde que dão $h$ e pedem $A_L$ (ou vice-versa).",
+        "formalDefinition": "Se o tronco for fechado (ex.: reservatório com tampa e fundo), a área total é $A_T = A_L + \\pi R^2 + \\pi r^2$; se for um **balde ou copo aberto**, inclui-se apenas o fundo ($A_{\\text{copo}} = \\pi(R + r)g + \\pi r^2$); se for uma **cúpula de abajur aberta em cima e embaixo**, usa-se apenas $A_L = \\pi(R + r)g$!",
+        "figure": {
+          "src": "figures/n3-t05-tronco-cone.svg",
+          "alt": "Tronco de cone reto de raios R e r, altura h e geratriz g destacando o triângulo retângulo interno g² = h² + (R − r)² ao lado das fórmulas de volume e área lateral."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Decidir se usa a fórmula direta do tronco ou o método da diferença V_grande − V_pequeno.",
+        "rule": "Se o enunciado fornece **diretamente $R$, $r$ e a altura $h$ do tronco** (como em baldes e copos), use a **fórmula direta** $\\frac{\\pi h}{3}(R^2 + Rr + r^2)$; se fornece a altura total $H$ do cone inteiro e onde foi cortado, use **semelhança 3D ($1 - k^3$)**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t05-l02-ex01",
+      "title": "Capacidade em litros de um balde tronco-cônico",
+      "statement": "Um balde em formato de tronco de cone reto possui raio da base inferior r = 10 cm, raio da boca superior R = 20 cm e altura h = 30 cm. Adotando π ≈ 3, determine a capacidade máxima desse balde em litros.",
+      "extractedData": [
+        "$r = 1\\text{ dm}$, $R = 2\\text{ dm}$, $h = 3\\text{ dm}$ · $\\pi \\approx 3$"
+      ],
+      "strategy": "Converter as medidas para decímetros (para sair direto em litros) e aplicar $V = \\frac{\\pi h}{3}(R^2 + Rr + r^2)$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos $R = 2$, $r = 1$, $h = 3$ e $\\pi = 3$ na fórmula do tronco de cone:",
+          "expression": "$V = \\frac{3 \\cdot 3}{3}(2^2 + 2 \\cdot 1 + 1^2) = 3 \\cdot (4 + 2 + 1)$"
+        },
+        {
+          "reasoning": "Calculamos o produto em $\\text{dm}^3$ (litros):",
+          "expression": "$V = 3 \\cdot 7 = 21\\text{ dm}^3 = 21\\text{ litros}$"
+        }
+      ],
+      "sanityCheck": "Um cilindro de raio médio $1{,}5\\text{ dm}$ e altura $3\\text{ dm}$ teria $3 \\cdot 2{,}25 \\cdot 3 = 20{,}25\\text{ L}$ — muito próximo (e ligeiramente menor, pois o tronco alarga no topo) dos $21\\text{ L}$ exatos!",
+      "conclusion": "A capacidade máxima do balde é aproximadamente 21 litros."
+    },
+    {
+      "id": "mat-n3-t05-l02-ex02",
+      "title": "Área de tecido de uma cúpula de abajur (g² = h² + (R − r)²)",
+      "statement": "Uma cúpula de abajur em formato de tronco de cone reto (aberta em cima e embaixo) tem raio superior r = 9 cm, raio inferior R = 15 cm e altura h = 8 cm. Determine a área de tecido necessária para confeccionar essa cúpula (em função de π).",
+      "extractedData": [
+        "$r = 9\\text{ cm}$, $R = 15\\text{ cm}$, $h = 8\\text{ cm}$ · Diferença dos raios: $R - r = 6\\text{ cm}$"
+      ],
+      "strategy": "Achar a geratriz $g$ pelo triângulo retângulo $(h, R - r, g)$ e aplicar $A_L = \\pi(R + r)g$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos Pitágoras no triângulo lateral com catetos $h = 8$ e $R - r = 6$ (terno $6\\text{–}8\\text{–}10$):",
+          "expression": "$g = \\sqrt{8^2 + 6^2} = \\sqrt{64 + 36} = 10\\text{ cm}$"
+        },
+        {
+          "reasoning": "Calculamos a área lateral da cúpula:",
+          "expression": "$A_L = \\pi(15 + 9) \\cdot 10 = \\pi \\cdot 24 \\cdot 10 = 240\\pi\\text{ cm}^2$"
+        }
+      ],
+      "sanityCheck": "Note que $A_L$ equivale a um trapézio de bases $2\\pi R$ e $2\\pi r$ com altura $g$: $\\frac{(2\\pi R + 2\\pi r)g}{2} = \\pi(R + r)g = 240\\pi\\text{ cm}^2$. Perfeito!",
+      "conclusion": "São necessários 240π cm² de tecido para confeccionar a cúpula."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t05-l02-tr01",
+      "title": "Esquecer o termo cruzado R·r (ou √(A_B·A_b)) no volume do tronco",
+      "mistake": "Escrever $V = \\frac{\\pi h}{3}(R^2 + r^2)$ ou tentar usar o raio médio $\\left(\\frac{R + r}{2}\\right)^2$ achando que dá o volume exato do tronco.",
+      "fix": "Na fórmula do tronco há sempre **três termos** dentro dos parênteses: **$R^2 + Rr + r^2$** (teste com $r = R$: $R^2 + R^2 + R^2 = 3R^2$, que cancela o $1/3$ e devolve o cilindro $\\pi R^2 h$!)."
+    },
+    {
+      "id": "mat-n3-t05-l02-tr02",
+      "title": "Usar R em vez de (R − r) no Pitágoras da geratriz do tronco de cone",
+      "mistake": "No exemplo da cúpula ($r = 9$, $R = 15$, $h = 8$), fazer $g = \\sqrt{8^2 + 15^2} = 17$ em vez de $\\sqrt{8^2 + (15 - 9)^2} = 10$.",
+      "fix": "O cateto horizontal na parede inclinada do tronco é a **diferença dos raios ($R - r$)** — só vira $R$ no cone inteiro ($r = 0$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t05-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um tronco de cone reto tem raio maior $R = 4\\text{ cm}$, raio menor $r = 2\\text{ cm}$ e altura $h = 6\\text{ cm}$. O volume desse tronco (em função de $\\pi$) é:",
+      "options": {
+        "A": "$40\\pi\\text{ cm}^3$",
+        "B": "$56\\pi\\text{ cm}^3$",
+        "C": "$28\\pi\\text{ cm}^3$",
+        "D": "$168\\pi\\text{ cm}^3$",
+        "E": "$48\\pi\\text{ cm}^3$"
+      },
+      "answer": "B",
+      "resolution": "$V = \\frac{\\pi \\cdot 6}{3}(4^2 + 4 \\cdot 2 + 2^2) = 2\\pi(16 + 8 + 4) = 2\\pi \\cdot 28 = 56\\pi\\text{ cm}^3$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t05-l02-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um tronco de pirâmide possui base maior de área $A_B = 36\\text{ cm}^2$, base menor de área $A_b = 9\\text{ cm}^2$ e altura $h = 6\\text{ cm}$. O volume desse tronco é:",
+      "options": {
+        "A": "$90\\text{ cm}^3$",
+        "B": "$108\\text{ cm}^3$",
+        "C": "$135\\text{ cm}^3$",
+        "D": "$126\\text{ cm}^3$",
+        "E": "$252\\text{ cm}^3$"
+      },
+      "answer": "D",
+      "resolution": "A média geométrica das bases é $\\sqrt{36 \\cdot 9} = 6 \\cdot 3 = 18$. Logo $V = \\frac{6}{3}(36 + 18 + 9) = 2 \\cdot 63 = 126\\text{ cm}^3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t05-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um tronco de cone reto tem raios $R = 7\\text{ cm}$ e $r = 4\\text{ cm}$, e altura $h = 4\\text{ cm}$. A medida da geratriz $g$ e a área lateral $A_L$ (em função de $\\pi$) são, respectivamente:",
+      "options": {
+        "A": "$5\\text{ cm}$ e $44\\pi\\text{ cm}^2$.",
+        "B": "$4\\text{ cm}$ e $44\\pi\\text{ cm}^2$.",
+        "C": "$5\\text{ cm}$ e $55\\pi\\text{ cm}^2$.",
+        "D": "$5\\text{ cm}$ e $110\\pi\\text{ cm}^2$.",
+        "E": "$6\\text{ cm}$ e $66\\pi\\text{ cm}^2$."
+      },
+      "answer": "C",
+      "resolution": "Diferença dos raios: $R - r = 3\\text{ cm}$. Por Pitágoras $(3, 4, 5)$, $g = 5\\text{ cm}$. Área lateral: $A_L = \\pi(7 + 4) \\cdot 5 = 55\\pi\\text{ cm}^2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t05-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um tronco de pirâmide quadrangular regular tem aresta da base maior $L = 6\\text{ cm}$, aresta da base menor $\\ell = 2\\text{ cm}$ e altura $h = 9\\text{ cm}$. O volume desse tronco é:",
+      "options": {
+        "A": "$120\\text{ cm}^3$",
+        "B": "$144\\text{ cm}^3$",
+        "C": "$180\\text{ cm}^3$",
+        "D": "$156\\text{ cm}^3$",
+        "E": "$208\\text{ cm}^3$"
+      },
+      "answer": "D",
+      "resolution": "$A_B = 36$, $A_b = 4$ e $\\sqrt{36 \\cdot 4} = 12$. Logo $V = \\frac{9}{3}(36 + 12 + 4) = 3 \\cdot 52 = 156\\text{ cm}^3$ (alternativa D)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t05-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um copo descartável em formato de tronco de cone reto tem raio da base inferior $r = 2\\text{ cm}$, raio da borda superior $R = 3\\text{ cm}$ e altura $h = 10\\text{ cm}$. Adote $\\pi \\approx 3$.",
+      "command": "Qual é a capacidade máxima aproximada, em mililitros ($\\text{cm}^3$), desse copo descartável?",
+      "options": {
+        "A": "$130\\text{ mL}$",
+        "B": "$150\\text{ mL}$",
+        "C": "$180\\text{ mL}$",
+        "D": "$210\\text{ mL}$",
+        "E": "$190\\text{ mL}$"
+      },
+      "answer": "E",
+      "resolution": "$V = \\frac{3 \\cdot 10}{3}(3^2 + 3 \\cdot 2 + 2^2) = 10(9 + 6 + 4) = 10 \\cdot 19 = 190\\text{ cm}^3 = 190\\text{ mL}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t05-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um vaso decorativo de concreto tem formato interno de tronco de pirâmide quadrangular regular com base inferior quadrada de lado $20\\text{ cm}$, abertura superior quadrada de lado $40\\text{ cm}$ e profundidade (altura) de $30\\text{ cm}$.",
+      "command": "Quantos litros de terra cabem no máximo dentro desse vaso?",
+      "options": {
+        "A": "$28\\text{ L}$",
+        "B": "$20\\text{ L}$",
+        "C": "$32\\text{ L}$",
+        "D": "$24\\text{ L}$",
+        "E": "$36\\text{ L}$"
+      },
+      "answer": "A",
+      "resolution": "Em decímetros: $\\ell = 2\\text{ dm}$ ($A_b = 4$), $L = 4\\text{ dm}$ ($A_B = 16$), $h = 3\\text{ dm}$ e $\\sqrt{16 \\cdot 4} = 8$. Volume: $V = \\frac{3}{3}(16 + 8 + 4) = 28\\text{ dm}^3 = 28\\text{ L}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t05-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma luminária pendente possui cúpula aberta (sem tampas) em forma de tronco de cone reto com diâmetro superior de $20\\text{ cm}$, diâmetro inferior de $30\\text{ cm}$ e altura de $12\\text{ cm}$. Adote $\\pi \\approx 3$.",
+      "command": "Qual é a área aproximada de material laminado usada na superfície lateral dessa cúpula?",
+      "options": {
+        "A": "$900\\text{ cm}^2$",
+        "B": "$975\\text{ cm}^2$",
+        "C": "$1\\,950\\text{ cm}^2$",
+        "D": "$840\\text{ cm}^2$",
+        "E": "$650\\text{ cm}^2$"
+      },
+      "answer": "B",
+      "resolution": "Os raios são $r = 10\\text{ cm}$ e $R = 15\\text{ cm}$, com $R - r = 5\\text{ cm}$ e $h = 12\\text{ cm}$. Pelo terno $(5, 12, 13)$, $g = 13\\text{ cm}$. Área lateral: $A_L = 3(15 + 10) \\cdot 13 = 75 \\cdot 13 = 975\\text{ cm}^2$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t05-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um monumento em formato de tronco de pirâmide quadrangular regular tem base inferior de lado $10\\text{ m}$, topo plano quadrado de lado $4\\text{ m}$ e altura vertical de $4\\text{ m}$. As quatro faces laterais trapezoidais receberão revestimento de pedra.",
+      "command": "Qual é a área lateral total (soma das quatro faces trapezoidais) desse monumento?",
+      "options": {
+        "A": "$112\\text{ m}^2$",
+        "B": "$120\\text{ m}^2$",
+        "C": "$140\\text{ m}^2$",
+        "D": "$160\\text{ m}^2$",
+        "E": "$180\\text{ m}^2$"
+      },
+      "answer": "C",
+      "resolution": "Os apótemas das bases são $a_B = 5\\text{ m}$ e $a_b = 2\\text{ m}$, logo $a_B - a_b = 3\\text{ m}$. Com $h = 4\\text{ m}$, o apótema lateral (altura de cada trapézio) é $a_t = \\sqrt{4^2 + 3^2} = 5\\text{ m}$. Cada trapézio tem área $\\frac{(10 + 4) \\cdot 5}{2} = 35\\text{ m}^2$; nas $4$ faces: $4 \\cdot 35 = 140\\text{ m}^2$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t05-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um reservatório tronco-cônico de altura $h = 6\\text{ m}$ tem raio menor $r = 2\\text{ m}$ e raio maior $R = 4\\text{ m}$. Deseja-se construir um reservatório **cilíndrico** reto de mesma altura ($6\\text{ m}$) que possua exatamente o mesmo volume desse tronco de cone.",
+      "command": "Qual deve ser o valor exato do quadrado do raio ($R_{\\text{cil}}^2$) desse reservatório cilíndrico equivalente?",
+      "options": {
+        "A": "$9\\text{ m}^2$",
+        "B": "$10\\text{ m}^2$",
+        "C": "$8\\text{ m}^2$",
+        "D": "$\\frac{28}{3}\\text{ m}^2$",
+        "E": "$\\frac{20}{3}\\text{ m}^2$"
+      },
+      "answer": "D",
+      "resolution": "Igualando simbolicamente os volumes (cancelando $\\pi h$): $\\pi R_{\\text{cil}}^2 h = \\frac{\\pi h}{3}(4^2 + 4 \\cdot 2 + 2^2) \\implies R_{\\text{cil}}^2 = \\frac{16 + 8 + 4}{3} = \\frac{28}{3}\\text{ m}^2$ (alternativa D)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t05-l02-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do volume de um tronco de pirâmide de altura $h$ e bases de áreas $A_B$ e $A_b$?",
+      "back": "$V = \\frac{h}{3}\\left(A_B + \\sqrt{A_B A_b} + A_b\\right)$."
+    },
+    {
+      "id": "mat-n3-t05-l02-c02",
+      "kind": "formula",
+      "front": "Quais são as fórmulas do volume e da área lateral de um tronco de cone reto de raios $R, r$, altura $h$ e geratriz $g$?",
+      "back": "$V = \\frac{\\pi h}{3}(R^2 + Rr + r^2)$ e $A_L = \\pi(R + r)g$."
+    },
+    {
+      "id": "mat-n3-t05-l02-c03",
+      "kind": "formula",
+      "front": "Qual relação pitagórica liga a geratriz $g$, a altura $h$ e os raios $R$ e $r$ de um tronco de cone reto?",
+      "back": "$g^2 = h^2 + (R - r)^2$ (atenção: o cateto horizontal é a **diferença $R - r$**!)."
+    },
+    {
+      "id": "mat-n3-t05-l02-c04",
+      "kind": "relacao",
+      "front": "Como conferir instantaneamente se você lembrou certo a fórmula do volume do tronco de cone $\\frac{\\pi h}{3}(R^2 + Rr + r^2)$?",
+      "back": "Teste $r = 0 \\to \\frac{1}{3}\\pi R^2 h$ (cone) e teste $r = R \\to \\pi R^2 h$ (cilindro)!"
+    },
+    {
+      "id": "mat-n3-t05-l02-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: o volume de um tronco de cone é igual ao volume de um cilindro de mesma altura e raio médio $\\frac{R + r}{2}$?",
+      "back": "**Não!** O volume do tronco é sempre ligeiramente **maior** que o do cilindro de raio médio ($\\frac{R^2 + Rr + r^2}{3} > \\left(\\frac{R+r}{2}\\right)^2$)."
+    },
+    {
+      "id": "mat-n3-t05-l02-c06",
+      "kind": "relacao",
+      "front": "Em um tronco de pirâmide quadrangular regular (lados $L$ e $\\ell$, altura $h$), como achar a altura $a_t$ de cada face lateral trapezoidal?",
+      "back": "$a_t^2 = h^2 + \\left(\\frac{L - \\ell}{2}\\right)^2$ (usando a diferença dos apótemas das bases!)."
+    }
+  ]
+}

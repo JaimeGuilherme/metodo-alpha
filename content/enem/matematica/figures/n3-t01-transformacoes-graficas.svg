@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 225" width="460" height="225" role="img" aria-label="Transformacoes graficas de uma parabola base f(x) = x^2 transladada para a direita e para cima em g(x) = (x - 2)^2 + 1">
+  <title>Transformações gráficas: translação horizontal e vertical</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 12px; font-weight: 700; }
+    .sub { font-size: 10.5px; opacity: 0.84; }
+    .axis { stroke: currentColor; stroke-width: 1.3; opacity: 0.6; }
+    .base { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-dasharray: 5 3; opacity: 0.72; }
+    .shift { fill: none; stroke: var(--fig-accent, currentColor); stroke-width: 2.3; }
+  </style>
+
+  <!-- Plano cartesiano: origem (100, 170), escala 24px/unid -->
+  <line x1="24" y1="170" x2="226" y2="170" class="axis"/>
+  <line x1="100" y1="24" x2="100" y2="196" class="axis"/>
+  <text x="230" y="174" class="sub">x</text>
+  <text x="106" y="30" class="sub">y</text>
+
+  <!-- Parabola base y = x^2: x de -2.2 a 2.2 -> (-52.8,116) a (0,170) a (52.8,116) -->
+  <path d="M 47,54 Q 100,286 153,54" class="base"/>
+  <circle cx="100" cy="170" r="3.5" fill="currentColor"/>
+
+  <!-- Parabola transladada y = (x - 2)^2 + 1: vertice (148, 146) -->
+  <path d="M 95,30 Q 148,262 201,30" class="shift"/>
+  <circle cx="148" cy="146" r="4" fill="var(--fig-accent, currentColor)"/>
+
+  <!-- Setas de deslocamento (+2 direita, +1 cima) -->
+  <line x1="104" y1="170" x2="144" y2="170" stroke="var(--fig-accent, currentColor)" stroke-width="1.5"/>
+  <line x1="148" y1="168" x2="148" y2="152" stroke="var(--fig-accent, currentColor)" stroke-width="1.5"/>
+  <text x="124" y="185" text-anchor="middle" class="sub" fill="var(--fig-accent, currentColor)">+2 (dir.)</text>
+  <text x="155" y="162" class="sub" fill="var(--fig-accent, currentColor)">+1</text>
+
+  <text x="64" y="44" class="sub">f(x) = x²</text>
+  <text x="196" y="44" class="lbl" fill="var(--fig-accent, currentColor)">f(x−2)+1</text>
+
+  <!-- Painel direito: tabela de regras -->
+  <text x="252" y="44" class="lbl" fill="var(--fig-accent, currentColor)">Mapa de Transformações</text>
+  <line x1="252" y1="54" x2="444" y2="54" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="252" y="76" class="sub">• f(x) + k  → sobe k (ou desce se k &lt; 0)</text>
+  <text x="252" y="98" class="lbl" fill="var(--fig-accent, currentColor)">• f(x − h) → anda h para DIREITA!</text>
+  <text x="252" y="118" class="sub">• f(x + h) → anda h para ESQUERDA</text>
+  <text x="252" y="140" class="sub">• −f(x)     → espelha no eixo x (inverte y)</text>
+  <text x="252" y="162" class="sub">• f(−x)     → espelha no eixo y (inverte x)</text>
+  <rect x="252" y="176" width="192" height="32" rx="6" fill="none" stroke="var(--fig-accent, currentColor)" stroke-dasharray="4 3"/>
+  <text x="348" y="196" text-anchor="middle" class="sub">Dentro de f(·): efeito HORIZONTAL invertido</text>
+</svg>

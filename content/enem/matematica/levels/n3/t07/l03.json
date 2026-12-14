@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t07-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Partição em grupos indistinguíveis e restrições cruzadas",
+  "subtitle": "Divisão em k grupos iguais sem rótulo (dividir por k!), formação de duplas simultâneas e restrições de pessoas juntas ou separadas",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Distinguir a formação de grupos **rotulados** (com funções/nomes distintos, ex.: Sala A e Sala B) da partição em grupos **não rotulados (indistinguíveis)** de mesmo tamanho.",
+    "Corrigir a supercontagem em $k$ grupos iguais sem rótulo dividindo o produto de combinações por **$k!$** (ex.: dividir $6$ pessoas em $3$ duplas simultâneas).",
+    "Resolver problemas de **restrições cruzadas** (duas pessoas que não podem ficar no mesmo grupo ou que devem ficar juntas) combinando partição, casos disjuntos e método do complementar."
+  ],
+  "prerequisites": [
+    "mat-n3-t07-l02"
+  ],
+  "theory": {
+    "hook": "Quatro amigos ($A, B, C, D$) vão formar **duas duplas** para jogar uma partida de tênis. Se você fizer $C_{4,2} \\cdot C_{2,2} = 6$, contou a partida $\\{A, B\\}$ vs. $\\{C, D\\}$ **duas vezes** — uma quando escolheu $\\{A, B\\}$ primeiro e outra quando escolheu $\\{C, D\\}$ primeiro! Como as duplas **não têm rótulo**, a resposta real é $6 / 2! = 3$. Dominar esse fator $k!$ separa acertos de 900+ de erros clássicos na TRI!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Partição em k Grupos Iguais (Rotulados vs. Indistinguíveis)",
+        "latex": "\\text{Rotulados: } \\frac{(km)!}{(m!)^k} = \\binom{km}{m}\\binom{(k-1)m}{m}\\cdots\\binom{m}{m} \\qquad \\Longrightarrow \\qquad \\text{Sem rótulo: } \\frac{(km)!}{(m!)^k \\cdot k!}",
+        "variables": [
+          {
+            "symbol": "k",
+            "meaning": "Número de grupos de MESMO tamanho m que não possuem rótulo distinto",
+            "unitSI": "grupos"
+          },
+          {
+            "symbol": "m",
+            "meaning": "Quantidade de pessoas/elementos em cada grupo igual",
+            "unitSI": "elementos"
+          },
+          {
+            "symbol": "k!",
+            "meaning": "Fator de correção que elimina as k! permutações entre grupos idênticos sem rótulo",
+            "unitSI": "adimensional"
+          }
+        ],
+        "proportionality": "Atenção cirúrgica: você **só divide por $r!$ para os grupos que têm o MESMO tamanho e NÃO têm rótulo**! Por exemplo, dividir $7$ pessoas em grupos de tamanhos $3$, $2$ e $2$ (sem rótulos) gera $\\frac{C_{7,3} \\cdot C_{4,2} \\cdot C_{2,2}}{2!}$ — divide apenas por $2!$ (os dois grupos de tamanho $2$), nunca por $3!$!",
+        "conditions": "Se os grupos tiverem **funções ou nomes diferentes** (ex.: \"Time da Casa\" e \"Time Visitante\", ou \"Equipe de Pesquisa\" e \"Equipe de Campo\"), eles são **rotulados** e **NÃO** se divide por $k!$."
+      },
+      {
+        "type": "concept",
+        "title": "Restrições Cruzadas: Duplas Proibidas e Pares Obrigatórios",
+        "intuition": "Quando duas pessoas (digamos Ana e Bruno) **não podem ficar no mesmo grupo**, você tem dois caminhos ultra-limpos: (1) **Complementar:** calcule o total de partições e subtraia as partições em que Ana e Bruno ficam **juntos**; ou (2) **Alocação direta:** coloque Ana em um grupo, Bruno em outro (como não há rótulo, isso apenas \"batiza\" os dois grupos!) e complete as vagas restantes!",
+        "formalDefinition": "Observe o poder do método de alocação direta em grupos sem rótulo: ao colocar Ana no primeiro grupo e Bruno no segundo, os dois grupos passam a ser **distinguíveis** (\"o grupo de Ana\" e \"o grupo de Bruno\") — portanto, para os dois grupos deles, **não se divide mais por $2!$**!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede para dividir n pessoas em grupos (duplas, trios ou equipes).",
+        "rule": "Faça duas checagens antes de dividir por $k!$: **1)** Os grupos têm o **mesmo tamanho**? **2)** Os grupos são **sem rótulo** (trocar os grupos inteiros de lugar gera a mesma configuração)? Só divida por $r!$ se ambas as respostas forem **SIM** (onde $r$ é a quantidade de grupos empatados em tamanho)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t07-l03-ex01",
+      "title": "Dividindo 6 atletas em 3 duplas simultâneas (sem rótulo)",
+      "statement": "Seis tenistas vão disputar a primeira rodada de um torneio, formando 3 duplas (partidas) simultâneas sem distinção de quadra. De quantas maneiras diferentes é possível formar os 3 confrontos?",
+      "extractedData": [
+        "Total: $6$ tenistas divididos em $k = 3$ grupos de tamanho $m = 2$",
+        "Grupos sem rótulo (a ordem das $3$ partidas não importa)"
+      ],
+      "strategy": "Calcular o produto de combinações sucessivas $C_{6,2} \\cdot C_{4,2} \\cdot C_{2,2}$ e dividir por $3!$ para remover a ordem entre os $3$ grupos iguais.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o número de partições como se as quadras fossem numeradas (rotuladas):",
+          "expression": "$\\binom{6}{2} \\cdot \\binom{4}{2} \\cdot \\binom{2}{2} = 15 \\cdot 6 \\cdot 1 = 90$"
+        },
+        {
+          "reasoning": "Dividimos por $3! = 6$ porque os $3$ pares são indistinguíveis (sem rótulo):",
+          "expression": "$\\frac{90}{3!} = \\frac{90}{6} = 15\\text{ maneiras}$"
+        }
+      ],
+      "sanityCheck": "Atalho equivalente para $2n$ pessoas em pares: $(2n - 1)!! = 5 \\cdot 3 \\cdot 1 = 15$ (o 1º jogador escolhe $1$ entre $5$ rivais; dos $4$ restantes, o próximo escolhe $1$ entre $3$; sobram $2$) ✓!",
+      "conclusion": "É possível formar os 3 confrontos de 15 maneiras diferentes."
+    },
+    {
+      "id": "mat-n3-t07-l03-ex02",
+      "title": "Partição em 2 trios com restrição cruzada (Ana e Bruno separados)",
+      "statement": "Seis estudantes, entre eles Ana e Bruno, devem ser divididos em dois grupos sem rótulo de 3 pessoas cada. De quantas maneiras isso pode ser feito se Ana e Bruno NÃO podem ficar no mesmo grupo?",
+      "extractedData": [
+        "$6$ pessoas em $2$ grupos sem rótulo de $3$ pessoas",
+        "Restrição: Ana e Bruno em grupos diferentes"
+      ],
+      "strategy": "Usar o método direto (Ana e Bruno batizam os dois grupos) e conferir pelo método complementar.",
+      "steps": [
+        {
+          "reasoning": "Método direto: colocamos Ana em um grupo e Bruno no outro. Agora os grupos estão diferenciados; basta escolher $2$ dos $4$ restantes para completar o grupo de Ana (os outros $2$ vão automaticamente com Bruno):",
+          "expression": "$\\binom{4}{2} = \\frac{4 \\cdot 3}{2} = 6\\text{ maneiras}$"
+        },
+        {
+          "reasoning": "Conferência pelo complementar: total sem restrição é $\\frac{1}{2!}\\binom{6}{3}\\binom{3}{3} = 10$; casos com Ana e Bruno juntos equivalem a escolher $1$ entre $4$ para completar o trio deles ($\\binom{4}{1} = 4$):",
+          "expression": "$10 - 4 = 6\\text{ maneiras}$"
+        }
+      ],
+      "sanityCheck": "Os dois métodos independentes concordam exatamente em $6$ maneiras ✓!",
+      "conclusion": "Existem exatamente 6 maneiras de formar os dois trios mantendo Ana e Bruno separados."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t07-l03-tr01",
+      "title": "Esquecer de dividir por k! quando os grupos têm mesmo tamanho e não têm rótulo",
+      "mistake": "Dividir $8$ pessoas em $2$ equipes anônimas de $4$ fazendo apenas $\\binom{8}{4} = 70$, contando cada divisão em dobro (o certo é $70 / 2! = 35$).",
+      "fix": "Se trocar os dois grupos inteiros de lugar produz exatamente a mesma divisão, **divida por $k!$**!"
+    },
+    {
+      "id": "mat-n3-t07-l03-tr02",
+      "title": "Dividir por k! quando os grupos têm tamanhos diferentes ou rótulos distintos",
+      "mistake": "Dividir $5$ pessoas em um grupo de $3$ e outro de $2$ e ainda dividir por $2!$, ou dividir por $2!$ quando um grupo vai para o Laboratório A e o outro para o Laboratório B.",
+      "fix": "Um grupo de $3$ e um de $2$ **já se distinguem pelo tamanho**! E Laboratório A vs. B **já se distinguem pelo rótulo**! Nunca divida por $2!$ nesses casos."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t07-l03-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "De quantas maneiras $4$ pessoas podem ser divididas em $2$ duplas **sem rótulo**?",
+      "options": {
+        "A": "$6$.",
+        "B": "$3$.",
+        "C": "$12$.",
+        "D": "$24$.",
+        "E": "$2$."
+      },
+      "answer": "B",
+      "resolution": "$\\frac{1}{2!}\\binom{4}{2}\\binom{2}{2} = \\frac{6 \\cdot 1}{2} = 3$ maneiras."
+    },
+    {
+      "id": "mat-n3-t07-l03-f02",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "De quantas maneiras $5$ voluntários podem ser divididos em um grupo de $3$ pessoas e outro de $2$ pessoas (sem nomes para os grupos)?",
+      "options": {
+        "A": "$5$.",
+        "B": "$20$.",
+        "C": "$10$.",
+        "D": "$60$.",
+        "E": "$120$."
+      },
+      "answer": "C",
+      "resolution": "Como os tamanhos são diferentes ($3 \\neq 2$), os grupos já se distinguem pelo tamanho (não se divide por $2!$): $\\binom{5}{3}\\binom{2}{2} = 10 \\cdot 1 = 10$."
+    },
+    {
+      "id": "mat-n3-t07-l03-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Oito candidatos serão divididos em $2$ grupos **rotulados** (Equipe Norte e Equipe Sul) com $4$ pessoas em cada. O número de divisões distintas é:",
+      "options": {
+        "A": "$35$.",
+        "B": "$140$.",
+        "C": "$56$.",
+        "D": "$28$.",
+        "E": "$70$."
+      },
+      "answer": "E",
+      "resolution": "Como as equipes têm **rótulos distintos** (Norte e Sul), não dividimos por $2!$: $\\binom{8}{4}\\binom{4}{4} = 70 \\cdot 1 = 70$."
+    },
+    {
+      "id": "mat-n3-t07-l03-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Oito candidatos serão divididos em $2$ grupos **sem rótulo** de $4$ pessoas cada. O número de partições distintas é:",
+      "options": {
+        "A": "$35$.",
+        "B": "$70$.",
+        "C": "$140$.",
+        "D": "$28$.",
+        "E": "$56$."
+      },
+      "answer": "A",
+      "resolution": "Como os $2$ grupos têm o mesmo tamanho ($4$) e **não têm rótulo**, dividimos por $2!$: $\\frac{1}{2!}\\binom{8}{4} = \\frac{70}{2} = 35$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t07-l03-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um treinador dispõe de $8$ jogadores e precisa organizá-los em $4$ duplas para treinos simultâneos, sem diferenciar qual dupla fica em qual quadra.",
+      "command": "Quantas formações distintas dessas $4$ duplas são possíveis?",
+      "options": {
+        "A": "$2\\,520$.",
+        "B": "$105$.",
+        "C": "$210$.",
+        "D": "$420$.",
+        "E": "$28$."
+      },
+      "answer": "B",
+      "resolution": "Partição de $8$ pessoas em $4$ grupos iguais de $2$ sem rótulo: $\\frac{8!}{(2!)^4 \\cdot 4!} = \\frac{40\\,320}{16 \\cdot 24} = 105$ (ou pelo duplo fatorial: $7 \\cdot 5 \\cdot 3 \\cdot 1 = 105$)."
+    },
+    {
+      "id": "mat-n3-t07-l03-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um laboratório possui $7$ técnicos que devem ser repartidos em $3$ equipes sem rótulo: uma equipe de $3$ técnicos e duas equipes de $2$ técnicos cada.",
+      "command": "De quantas maneiras distintas essa repartição pode ser feita?",
+      "options": {
+        "A": "$210$.",
+        "B": "$35$.",
+        "C": "$105$.",
+        "D": "$70$.",
+        "E": "$420$."
+      },
+      "answer": "C",
+      "resolution": "Escolhemos o trio ($\\binom{7}{3} = 35$) e dividimos os $4$ restantes em $2$ duplas sem rótulo ($\\frac{1}{2!}\\binom{4}{2} = 3$). Total: $35 \\cdot 3 = 105$. (Apenas as $2$ equipes de tamanho $2$ exigem divisão por $2!$.)"
+    },
+    {
+      "id": "mat-n3-t07-l03-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Oito médicos, entre os quais os doutores Carla e Diego, serão distribuídos em $2$ plantões simultâneos (sem diferenciação entre eles) de $4$ médicos cada. Por norma interna, Carla e Diego **devem trabalhar no mesmo plantão**.",
+      "command": "O número de maneiras distintas de montar esses dois plantões é:",
+      "options": {
+        "A": "$35$.",
+        "B": "$20$.",
+        "C": "$30$.",
+        "D": "$15$.",
+        "E": "$70$."
+      },
+      "answer": "D",
+      "resolution": "Colocamos Carla e Diego juntos em um plantão; para completar esse grupo de $4$, escolhemos $2$ dentre os $6$ médicos restantes: $\\binom{6}{2} = \\frac{6 \\cdot 5}{2} = 15$ (os outros $4$ formam automaticamente o segundo plantão, sem ambiguidade!)."
+    },
+    {
+      "id": "mat-n3-t07-l03-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Nove pesquisadores serão divididos em $3$ grupos sem rótulo de $3$ pessoas cada. Dois desses pesquisadores, Lucas e Marina, não podem ficar no mesmo grupo.",
+      "command": "De quantas maneiras distintas os $3$ grupos podem ser formados?",
+      "options": {
+        "A": "$280$.",
+        "B": "$70$.",
+        "C": "$140$.",
+        "D": "$1\\,260$.",
+        "E": "$210$."
+      },
+      "answer": "E",
+      "resolution": "Pelo complementar: total de partições de $9$ em $3$ trios sem rótulo $= \\frac{1}{3!}\\binom{9}{3}\\binom{6}{3}\\binom{3}{3} = \\frac{84 \\cdot 20 \\cdot 1}{6} = 280$. Casos em que Lucas e Marina ficam juntos: escolhemos $1$ dos $7$ restantes para o trio deles ($7$) e dividimos os outros $6$ em $2$ trios sem rótulo ($\\frac{1}{2}\\binom{6}{3} = 10$), dando $7 \\cdot 10 = 70$. Logo, válidos $= 280 - 70 = 210$!"
+    },
+    {
+      "id": "mat-n3-t07-l03-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Uma comissão de $4$ pessoas deve ser escolhida entre $5$ engenheiros e $4$ arquitetos, devendo conter pelo menos $2$ engenheiros. Entretanto, um engenheiro específico ($E_1$) e um arquiteto específico ($A_1$) não podem participar juntos da comissão.",
+      "command": "Quantas comissões válidas podem ser formadas?",
+      "options": {
+        "A": "$87$.",
+        "B": "$105$.",
+        "C": "$84$.",
+        "D": "$126$.",
+        "E": "$93$."
+      },
+      "answer": "A",
+      "resolution": "Complementar! Total com $\\ge 2$ engenheiros: $(2E, 2A) = \\binom{5}{2}\\binom{4}{2} = 60$, $(3E, 1A) = \\binom{5}{3}\\binom{4}{1} = 40$ e $(4E, 0A) = \\binom{5}{4} = 5$, somando $105$. Comissões proibidas com $E_1$ e $A_1$ juntos e $\\ge 2E$: $(2E, 2A) \\to 4 \\cdot 3 = 12$ e $(3E, 1A) \\to \\binom{4}{2} = 6$, somando $18$. Logo, válidas $= 105 - 18 = 87$!"
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t07-l03-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula para particionar $km$ pessoas em $k$ grupos **sem rótulo** de mesmo tamanho $m$?",
+      "back": "$\\frac{(km)!}{(m!)^k \\cdot k!}$ — divide-se por $k!$ para eliminar a ordem artificial entre os $k$ grupos indistinguíveis."
+    },
+    {
+      "id": "mat-n3-t07-l03-ak02",
+      "kind": "pegadinha",
+      "front": "Ao dividir $7$ pessoas em grupos sem rótulo de tamanhos $3$, $2$ e $2$, por qual fatorial devemos dividir?",
+      "back": "Apenas por **$2!$** (os dois grupos empatados em tamanho $2$); o grupo de tamanho $3$ já é único e não entra no fatorial."
+    },
+    {
+      "id": "mat-n3-t07-l03-ak03",
+      "kind": "definicao",
+      "front": "Quando NÃO se deve dividir por $k!$ na partição em $k$ grupos de mesmo tamanho?",
+      "back": "Quando os grupos são **rotulados** (possuem nomes, funções, salas ou horários distintos), pois trocar dois grupos inteiros gera um resultado diferente."
+    },
+    {
+      "id": "mat-n3-t07-l03-ak04",
+      "kind": "formula",
+      "front": "Qual é o atalho rápido para contar de quantas maneiras $2n$ pessoas podem ser pareadas em $n$ duplas simultâneas sem rótulo?",
+      "back": "O duplo fatorial dos ímpares: $(2n - 1)!! = (2n - 1)(2n - 3)\\cdots 3 \\cdot 1$ (ex.: $6$ pessoas $\\to 5\\cdot 3\\cdot 1 = 15$; $8$ pessoas $\\to 7\\cdot 5\\cdot 3\\cdot 1 = 105$)."
+    },
+    {
+      "id": "mat-n3-t07-l03-ak05",
+      "kind": "relacao",
+      "front": "Em 2 grupos iguais sem rótulo com $A$ e $B$ separados, por que fixar $A$ num grupo e $B$ no outro dispensa dividir por $2!$?",
+      "back": "Porque $A$ e $B$ **batizam os dois grupos** (\"grupo de $A$\" e \"grupo de $B$\"), tornando-os distinguíveis a partir desse passo."
+    },
+    {
+      "id": "mat-n3-t07-l03-ak06",
+      "kind": "relacao",
+      "front": "Qual é a estratégia mais segura para contar comissões com restrição do tipo \"X e Y não podem participar juntos\"?",
+      "back": "**Método do complementar:** conte todas as comissões ignorando a proibição e subtraia apenas as comissões que contêm $X$ e $Y$ juntos."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t07-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Combinação completa (estrelas e barras) e soluções inteiras",
+  "subtitle": "Soluções inteiras não negativas de x₁ + … + xₖ = n via CR_{k,n} = C_{n+k−1, k−1} e ajuste por substituição para xᵢ ≥ 1",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Identificar problemas de **combinação com repetição** (comprar $n$ itens escolhendo entre $k$ tipos ou distribuir $n$ objetos idênticos em $k$ caixas distintas) e traduzi-los na equação $x_1 + x_2 + \\dots + x_k = n$.",
+    "Aplicar o método das **estrelas e barras** ($n$ objetos idênticos e $k - 1$ divisórias) para calcular $CR_{k,n} = \\binom{n + k - 1}{k - 1} = \\binom{n + k - 1}{n}$.",
+    "Resolver restrições de mínimo ($x_i \\ge 1$ ou $x_i \\ge m$) via **pré-alocação** (mudança de variável $y_i = x_i - m \\ge 0$) antes de aplicar a fórmula."
+  ],
+  "prerequisites": [
+    "mat-n3-t07-l01"
+  ],
+  "theory": {
+    "hook": "Você vai comprar **$6$ esfihas** em uma lanchonete que vende **$4$ sabores** (carne, queijo, frango e calabresa), podendo repetir sabores à vontade e sem importar a ordem na caixa. Não é $C_{6,4}$ nem $4^6$! Esse é o problema clássico das **estrelas e barras**: basta escolher onde colocar $3$ divisórias entre $6$ estrelas — uma simples permutação com repetição!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Combinação Completa (Estrelas e Barras)",
+        "latex": "x_1 + x_2 + \\dots + x_k = n \\quad (x_i \\in \\mathbb{Z}_{\\ge 0}) \\implies CR_{k, n} = \\binom{n + k - 1}{k - 1} = \\frac{(n + k - 1)!}{n!\\,(k - 1)!}",
+        "variables": [
+          {
+            "symbol": "n",
+            "meaning": "Total de unidades idênticas (estrelas ★) a distribuir ou comprar",
+            "unitSI": "unidades"
+          },
+          {
+            "symbol": "k",
+            "meaning": "Número de tipos/categorias/caixas distintas (gera k − 1 barras |)",
+            "unitSI": "tipos"
+          },
+          {
+            "symbol": "CR_{k,n}",
+            "meaning": "Número de soluções inteiras não negativas (combinações com repetição)",
+            "unitSI": "modos"
+          }
+        ],
+        "proportionality": "Por que $k - 1$ barras? Porque para separar $k$ sabores em fila você precisa de apenas **$k - 1$ divisórias**! Ao todo são $n$ estrelas e $k - 1$ barras ($n + k - 1$ símbolos), permutados com repetição: $\\frac{(n + k - 1)!}{n!(k - 1)!}$.",
+        "conditions": "A fórmula vale quando **a ordem não importa**, **os itens são idênticos** (ou só importa quantos de cada tipo) e **é permitido escolher zero** de algum tipo ($x_i \\ge 0$)."
+      },
+      {
+        "type": "concept",
+        "title": "Restrição de Mínimo (xᵢ ≥ 1 ou xᵢ ≥ m): Pré-Aloque Primeiro!",
+        "intuition": "E se o cliente quiser comprar $8$ esfihas de $4$ sabores garantindo **pelo menos $1$ de cada sabor** ($x_i \\ge 1$)? Não decore outra fórmula! **Coloque $1$ esfiha de cada sabor na caixa antes de começar** — sobram $8 - 4 = 4$ esfihas livres para distribuir sem restrição entre os $4$ sabores ($y_1 + y_2 + y_3 + y_4 = 4$, com $y_i \\ge 0$): $\\binom{4 + 4 - 1}{3} = \\binom{7}{3} = 35$!",
+        "formalDefinition": "De modo geral, se cada variável exige $x_i \\ge m_i$, fazemos a substituição $y_i = x_i - m_i \\ge 0$, reduzindo a equação para $y_1 + \\dots + y_k = n - (m_1 + \\dots + m_k)$ e aplicando estrelas e barras normalmente com o saldo restante $n' = n - \\sum m_i$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede de quantas formas comprar n itens entre k tipos (ou distribuir n objetos iguais em k caixas distintas).",
+        "rule": "1) Se houver mínimo ($x_i \\ge m_i$), **pré-aloque** esses itens e subtraia de $n$. 2) Com o saldo $n'$, aplique **estrelas e barras**: $n'$ estrelas e $k - 1$ barras $\\implies \\binom{n' + k - 1}{k - 1}$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t07-l02-ex01",
+      "title": "Comprando doces com repetição (com e sem mínimo por sabor)",
+      "statement": "Uma doceria oferece 3 sabores de brigadeiro (tradicional, pistache e morango). De quantas maneiras diferentes um cliente pode montar uma caixa com 7 brigadeiros: (a) sem restrições; (b) contendo pelo menos 1 brigadeiro de cada sabor?",
+      "extractedData": [
+        "$k = 3$ sabores (logo $k - 1 = 2$ barras)",
+        "$n = 7$ brigadeiros (estrelas)"
+      ],
+      "strategy": "Em (a), aplicar direto $CR_{3,7} = \\binom{7+3-1}{2}$; em (b), pré-alocar $1$ de cada sabor ($n' = 7 - 3 = 4$) e aplicar estrelas e barras.",
+      "steps": [
+        {
+          "reasoning": "Caso (a) — sem restrições ($x_1 + x_2 + x_3 = 7$, $x_i \\ge 0$):",
+          "expression": "$\\binom{7 + 3 - 1}{3 - 1} = \\binom{9}{2} = \\frac{9 \\cdot 8}{2} = 36\\text{ maneiras}$"
+        },
+        {
+          "reasoning": "Caso (b) — pelo menos $1$ de cada sabor ($y_1 + y_2 + y_3 = 7 - 3 = 4$, $y_i \\ge 0$):",
+          "expression": "$\\binom{4 + 3 - 1}{3 - 1} = \\binom{6}{2} = \\frac{6 \\cdot 5}{2} = 15\\text{ maneiras}$"
+        }
+      ],
+      "sanityCheck": "Se fosse $n = 3$ com pelo menos $1$ de cada, sobraria $n' = 0$ e $\\binom{2}{2} = 1$ modo (exatamente $1$ de cada) ✓!",
+      "conclusion": "Há 36 maneiras sem restrições e 15 maneiras garantindo ao menos 1 de cada sabor."
+    },
+    {
+      "id": "mat-n3-t07-l02-ex02",
+      "title": "Soluções inteiras com restrições diferentes por variável",
+      "statement": "Quantas soluções inteiras possui a equação x + y + z = 12 satisfazendo x ≥ 2, y ≥ 1 e z ≥ 3?",
+      "extractedData": [
+        "Soma total $n = 12$, número de variáveis $k = 3$",
+        "Mínimos: $x \\ge 2$, $y \\ge 1$, $z \\ge 3$"
+      ],
+      "strategy": "Fazer a mudança de variáveis $a = x - 2 \\ge 0$, $b = y - 1 \\ge 0$, $c = z - 3 \\ge 0$ para reduzir à forma padrão não negativa.",
+      "steps": [
+        {
+          "reasoning": "Pré-alocamos $2 + 1 + 3 = 6$ unidades, sobrando $n' = 12 - 6 = 6$:",
+          "expression": "$a + b + c = 12 - (2 + 1 + 3) = 6, \\qquad a, b, c \\in \\mathbb{Z}_{\\ge 0}$"
+        },
+        {
+          "reasoning": "Aplicamos estrelas e barras para $n' = 6$ estrelas e $k - 1 = 2$ barras:",
+          "expression": "$\\binom{6 + 3 - 1}{3 - 1} = \\binom{8}{2} = \\frac{8 \\cdot 7}{2} = 28$"
+        }
+      ],
+      "sanityCheck": "Cada solução $(a, b, c)$ de soma $6$ gera uma única solução válida $(a+2, b+1, c+3)$ de soma $12$ ✓!",
+      "conclusion": "A equação possui exatamente 28 soluções inteiras válidas."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t07-l02-tr01",
+      "title": "Usar k barras em vez de k − 1 barras (ou trocar n por k)",
+      "mistake": "Para $x_1 + x_2 + x_3 + x_4 = 5$, calcular $\\binom{5 + 4}{4}$ em vez de $\\binom{5 + 4 - 1}{4 - 1} = \\binom{8}{3}$.",
+      "fix": "Para dividir em **$k$ gavetas** você usa apenas **$k - 1$ paredes**! Sempre confira: $n$ estrelas + $(k - 1)$ barras."
+    },
+    {
+      "id": "mat-n3-t07-l02-tr02",
+      "title": "Confundir 'objetos idênticos' (estrelas e barras) com 'objetos distintos' (kⁿ)",
+      "mistake": "Usar $k^n$ (que conta a ordem de cada objeto individual) quando o problema pede apenas a **quantidade de cada tipo** na sacola.",
+      "fix": "Pergunte: **\"trocar dois objetos de lugar gera um resultado diferente?\"** Se os objetos são **iguais** (ex.: $5$ moedas de R\\$ 1), use **estrelas e barras**; se são **distintos** (ex.: $5$ pessoas em $3$ salas), use **PFC ($k^n$)**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t07-l02-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Quantas soluções inteiras **não negativas** ($x, y, z \\ge 0$) possui a equação $x + y + z = 5$?",
+      "options": {
+        "A": "$15$.",
+        "B": "$21$.",
+        "C": "$28$.",
+        "D": "$10$.",
+        "E": "$125$."
+      },
+      "answer": "B",
+      "resolution": "Com $n = 5$ estrelas e $k - 1 = 2$ barras: $\\binom{5 + 3 - 1}{2} = \\binom{7}{2} = \\frac{7 \\cdot 6}{2} = 21$."
+    },
+    {
+      "id": "mat-n3-t07-l02-f02",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Quantas soluções inteiras **positivas** ($x, y, z \\ge 1$) possui a equação $x + y + z = 6$?",
+      "options": {
+        "A": "$28$.",
+        "B": "$15$.",
+        "C": "$10$.",
+        "D": "$6$.",
+        "E": "$20$."
+      },
+      "answer": "C",
+      "resolution": "Pré-alocando $1$ para cada variável, sobra $n' = 6 - 3 = 3$: $\\binom{3 + 3 - 1}{2} = \\binom{5}{2} = 10$."
+    },
+    {
+      "id": "mat-n3-t07-l02-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "De quantas maneiras distintas uma pessoa pode comprar $4$ sorvetes em uma sorveteria que oferece $5$ sabores, podendo repetir sabores?",
+      "options": {
+        "A": "$120$.",
+        "B": "$625$.",
+        "C": "$70$.",
+        "D": "$35$.",
+        "E": "$126$."
+      },
+      "answer": "C",
+      "resolution": "Temos $n = 4$ sorvetes e $k = 5$ sabores ($4$ barras): $\\binom{4 + 5 - 1}{4} = \\binom{8}{4} = \\frac{8 \\cdot 7 \\cdot 6 \\cdot 5}{24} = 70$."
+    },
+    {
+      "id": "mat-n3-t07-l02-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Quantas soluções inteiras não negativas possui a **inequação** $x + y + z \\le 4$?",
+      "options": {
+        "A": "$15$.",
+        "B": "$21$.",
+        "C": "$30$.",
+        "D": "$35$.",
+        "E": "$70$."
+      },
+      "answer": "D",
+      "resolution": "Truque da variável de folga $w \\ge 0$: a inequação $x + y + z \\le 4$ equivale exatamente à equação $x + y + z + w = 4$ ($k = 4$, $n = 4$)! Logo $\\binom{4 + 4 - 1}{3} = \\binom{7}{3} = 35$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t07-l02-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um nutricionista permite que um atleta monte um lanche escolhendo exatamente $6$ frutas entre $4$ opções disponíveis (banana, maçã, pera e laranja), podendo repetir qualquer fruta e até deixar de escolher alguma.",
+      "command": "O número de combinações distintas de lanches que o atleta pode montar é:",
+      "options": {
+        "A": "$24$.",
+        "B": "$35$.",
+        "C": "$56$.",
+        "D": "$120$.",
+        "E": "$84$."
+      },
+      "answer": "E",
+      "resolution": "Temos $x_1 + x_2 + x_3 + x_4 = 6$ ($n = 6$, $k = 4$). Por estrelas e barras: $\\binom{6 + 4 - 1}{4 - 1} = \\binom{9}{3} = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84$."
+    },
+    {
+      "id": "mat-n3-t07-l02-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Uma empresa vai distribuir $10$ bolsas de estudo **idênticas** entre $4$ departamentos distintos ($D_1, D_2, D_3, D_4$), com a regra obrigatória de que cada departamento receba **pelo menos $1$ bolsa**.",
+      "command": "De quantas maneiras distintas essa distribuição pode ser feita?",
+      "options": {
+        "A": "$84$.",
+        "B": "$286$.",
+        "C": "$120$.",
+        "D": "$56$.",
+        "E": "$210$."
+      },
+      "answer": "A",
+      "resolution": "Pré-alocamos $1$ bolsa para cada um dos $4$ departamentos, restando $n' = 10 - 4 = 6$ bolsas livres para $k = 4$ departamentos: $\\binom{6 + 4 - 1}{3} = \\binom{9}{3} = 84$."
+    },
+    {
+      "id": "mat-n3-t07-l02-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um caixa automático possui apenas notas de R\\$ 50 em quantidade ilimitada, e um cliente quer distribuir R\\$ 450 (isto é, $9$ notas idênticas de R\\$ 50) em $3$ envelopes etiquetados (Aluguel, Mercado e Lazer), de modo que o envelope Aluguel receba pelo menos $3$ notas e os demais recebam pelo menos $1$ nota cada.",
+      "command": "De quantas maneiras diferentes o cliente pode repartir as $9$ notas?",
+      "options": {
+        "A": "$10$.",
+        "B": "$15$.",
+        "C": "$21$.",
+        "D": "$28$.",
+        "E": "$55$."
+      },
+      "answer": "B",
+      "resolution": "Pré-alocamos $3 + 1 + 1 = 5$ notas, restando $n' = 9 - 5 = 4$ notas livres para $k = 3$ envelopes: $\\binom{4 + 3 - 1}{2} = \\binom{6}{2} = 15$."
+    },
+    {
+      "id": "mat-n3-t07-l02-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um torneio de tiro ao alvo, um competidor dispara $5$ flechas idênticas em um alvo com $3$ zonas de pontuação (ouro, prata e bronze), acertando o alvo em todos os disparos. Para fins de registro, anota-se apenas quantas flechas atingiram cada zona (sem distinguir a ordem dos disparos).",
+      "command": "Quantos registros finais distintos são possíveis, sabendo que pelo menos $1$ flecha atingiu a zona ouro?",
+      "options": {
+        "A": "$21$.",
+        "B": "$10$.",
+        "C": "$15$.",
+        "D": "$6$.",
+        "E": "$18$."
+      },
+      "answer": "C",
+      "resolution": "Equação $O + P + B = 5$ com $O \\ge 1$, $P \\ge 0$, $B \\ge 0$. Pré-alocando $1$ flecha no ouro, sobra $n' = 5 - 1 = 4$ flechas para $k = 3$ zonas: $\\binom{4 + 3 - 1}{2} = \\binom{6}{2} = 15$."
+    },
+    {
+      "id": "mat-n3-t07-l02-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Um aplicativo de entregas oferece um cupom que dá direito a escolher $5$ itens entre $3$ categorias ($A, B, C$), com a restrição de que a categoria $A$ **não pode ter mais de $2$ itens** ($x_A \\le 2$).",
+      "command": "Quantas escolhas distintas respeitam o limite imposto à categoria $A$?",
+      "options": {
+        "A": "$21$.",
+        "B": "$18$.",
+        "C": "$12$.",
+        "D": "$15$.",
+        "E": "$6$."
+      },
+      "answer": "D",
+      "resolution": "Método do complementar! Total sem limite ($x_A + x_B + x_C = 5$): $\\binom{7}{2} = 21$. Casos proibidos ($x_A \\ge 3$): pré-alocamos $3$ em $A$, sobrando $n' = 2$ para $3$ categorias $\\implies \\binom{2 + 3 - 1}{2} = \\binom{4}{2} = 6$. Logo, válidos $= 21 - 6 = 15$!"
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t07-l02-ak01",
+      "kind": "formula",
+      "front": "Quantas soluções inteiras não negativas ($x_i \\ge 0$) tem a equação $x_1 + x_2 + \\dots + x_k = n$?",
+      "back": "$CR_{k, n} = \\binom{n + k - 1}{k - 1} = \\frac{(n + k - 1)!}{n!\\,(k - 1)!}$ ($n$ estrelas e $k - 1$ barras)."
+    },
+    {
+      "id": "mat-n3-t07-l02-ak02",
+      "kind": "relacao",
+      "front": "Como resolver $x_1 + \\dots + x_k = n$ quando há restrição de mínimo ($x_i \\ge m_i$, por exemplo $x_i \\ge 1$)?",
+      "back": "**Pré-aloque os mínimos:** faça $y_i = x_i - m_i \\ge 0$ e aplique estrelas e barras ao saldo restante $n' = n - \\sum m_i$."
+    },
+    {
+      "id": "mat-n3-t07-l02-ak03",
+      "kind": "relacao",
+      "front": "Como resolver $x_1 + x_2 + \\dots + x_k \\le n$ em inteiros não negativos usando estrelas e barras?",
+      "back": "Introduza uma **variável de folga** $w \\ge 0$: a inequação vira $x_1 + \\dots + x_k + w = n$, com $k + 1$ variáveis $\\implies \\binom{n + k}{k}$."
+    },
+    {
+      "id": "mat-n3-t07-l02-ak04",
+      "kind": "relacao",
+      "front": "Como tratar uma restrição de **teto máximo** (ex.: $x_1 \\le M$) em soluções inteiras?",
+      "back": "Use o **complementar**: calcule o total sem o teto e subtraia os casos proibidos com $x_1 \\ge M + 1$ (pré-alocando $M + 1$ em $x_1$)."
+    },
+    {
+      "id": "mat-n3-t07-l02-ak05",
+      "kind": "pegadinha",
+      "front": "Distribuir $n$ objetos **idênticos** em $k$ caixas distintas vs. $n$ objetos **distintos** em $k$ caixas distintas: qual ferramenta usar em cada caso?",
+      "back": "Objetos **idênticos**: estrelas e barras $\\binom{n + k - 1}{k - 1}$. Objetos **distintos**: PFC $k^n$ (cada objeto escolhe uma das $k$ caixas)."
+    },
+    {
+      "id": "mat-n3-t07-l02-ak06",
+      "kind": "definicao",
+      "front": "Por que o método de combinação completa usa $k - 1$ barras (e não $k$) para $k$ tipos de itens?",
+      "back": "Porque $k - 1$ divisórias separam uma fila de $n$ estrelas exatamente em $k$ compartimentos consecutivos."
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t06-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Determinantes 2 × 2 e 3 × 3 (Regra de Sarrus)",
+  "subtitle": "Cálculo de det(2×2) e det(3×3) por Sarrus, propriedades operatórias (det(kA) = kⁿ·det A, Teorema de Binet) e critério de inversibilidade",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular com segurança e velocidade determinantes de ordem $2$ ($ad - bc$) e de ordem $3$ pela **Regra de Sarrus**.",
+    "Aplicar propriedades estruturais dos determinantes (fila nula, filas proporcionais, troca de filas, matriz triangular, $\\det(A^T) = \\det A$, $\\det(kA) = k^n \\det A$ e Teorema de Binet $\\det(AB) = \\det A \\cdot \\det B$).",
+    "Usar o critério $\\det A \\neq 0$ para verificar a existência da matriz inversa $A^{-1}$ e a unicidade de solução em sistemas lineares quadrados."
+  ],
+  "prerequisites": [
+    "mat-n3-t06-l02"
+  ],
+  "theory": {
+    "hook": "O **determinante** transforma uma matriz quadrada inteira em um único número real carregado de significado: na Geometria Analítica ele mede áreas e testa alinhamento; nos sistemas lineares ele avisa em segundos se existe solução única ($\\det A \\neq 0$); e em criptografia ele garante se uma mensagem codificada pode ser decifrada (se $A$ tem inversa $A^{-1}$).",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Determinante 2 × 2 e Regra de Sarrus (3 × 3)",
+        "latex": "\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc, \\qquad \\det(A_{3 \\times 3}) = \\underbrace{(a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32})}_{\\text{3 diagonais principais (+)}} - \\underbrace{(a_{13}a_{22}a_{31} + a_{11}a_{23}a_{32} + a_{12}a_{21}a_{33})}_{\\text{3 diagonais secundárias (-)}}",
+        "variables": [
+          {
+            "symbol": "\\det A",
+            "meaning": "Determinante de uma matriz quadrada A (só existe para matrizes n × n)",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "ad - bc",
+            "meaning": "Produto da diagonal principal menos o produto da diagonal secundária (ordem 2)",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "A^{-1}",
+            "meaning": "Matriz inversa de A; existe se, e somente se, det(A) ≠ 0",
+            "unitSI": "adimensional"
+          }
+        ],
+        "proportionality": "Na **Regra de Sarrus**, basta repetir as duas primeiras colunas à direita da matriz $3 \\times 3$, somar os produtos das $3$ diagonais que descem para a direita ($+$) e subtrair os produtos das $3$ diagonais que descem para a esquerda ($-$).",
+        "conditions": "**Atenção:** a Regra de Sarrus vale **exclusivamente para matrizes $3 \\times 3$**! Para matrizes triangulares (todos os zeros acima ou abaixo da diagonal principal), o determinante é instantâneo: basta **multiplicar os elementos da diagonal principal**!"
+      },
+      {
+        "type": "concept",
+        "title": "Propriedades que Resolvem Questões Sem Fazer Contas",
+        "intuition": "Antes de abrir Sarrus, bata o olho na matriz: se houver uma **linha ou coluna toda zerada**, ou **duas linhas/colunas iguais ou proporcionais**, o determinante vale **ZERO imediatamente**!",
+        "formalDefinition": "As cinco propriedades campeãs em provas para matrizes quadradas $A, B$ de ordem $n$ são: (1) $\\det(A^T) = \\det A$; (2) trocar duas linhas (ou colunas) de posição **inverte o sinal** do determinante; (3) multiplicar **uma única fila** por $k$ multiplica o determinante por $k$, logo multiplicar a **matriz inteira** por $k$ gera **$\\det(kA) = k^n \\det A$**; (4) **Teorema de Binet:** $\\det(A \\cdot B) = \\det A \\cdot \\det B$; e (5) $\\det(A^{-1}) = \\frac{1}{\\det A}$."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá det(A) = 5 para uma matriz A de ordem 3 × 3 e pede det(2A) ou det(A·Bᵀ).",
+        "rule": "Use **$\\det(kA) = k^n \\det A$** elevando o escalar à ordem $n$ da matriz: $\\det(2A) = 2^3 \\cdot 5 = 40$ (nunca $2 \\cdot 5 = 10$!). E em produtos, aplique Binet direto: $\\det(AB^T) = \\det A \\cdot \\det B$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t06-l03-ex01",
+      "title": "Calculando um determinante 3 × 3 pela Regra de Sarrus",
+      "statement": "Calcule o determinante da matriz A = [[2, 1, 0], [3, -1, 4], [1, 2, 5]].",
+      "extractedData": [
+        "Matriz $3 \\times 3$ sem filas nulas ou proporcionais"
+      ],
+      "strategy": "Aplicar a Regra de Sarrus somando as $3$ diagonais principais e subtraindo as $3$ diagonais secundárias.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a soma dos produtos das $3$ diagonais principais (descendo para a direita):",
+          "expression": "$P = (2)(-1)(5) + (1)(4)(1) + (0)(3)(2) = -10 + 4 + 0 = -6$"
+        },
+        {
+          "reasoning": "Calculamos a soma dos produtos das $3$ diagonais secundárias (descendo para a esquerda) e fazemos $P - S$:",
+          "expression": "$S = (0)(-1)(1) + (2)(4)(2) + (1)(3)(5) = 0 + 16 + 15 = 31 \\implies \\det A = -6 - 31 = -37$"
+        }
+      ],
+      "sanityCheck": "Como $\\det A = -37 \\neq 0$, a matriz $A$ é inversível ✓!",
+      "conclusion": "O determinante da matriz A vale −37."
+    },
+    {
+      "id": "mat-n3-t06-l03-ex02",
+      "title": "Usando Binet e det(kA) = kⁿ·det A sem conhecer as entradas",
+      "statement": "Sejam A e B matrizes quadradas de ordem 3 tais que det(A) = 4 e det(B) = −2. Calcule det(2A · B⁻¹).",
+      "extractedData": [
+        "Ordem $n = 3$, $\\det A = 4$, $\\det B = -2$"
+      ],
+      "strategy": "Combinar o Teorema de Binet, a regra do escalar $\\det(kA) = k^3 \\det A$ e a inversa $\\det(B^{-1}) = 1/\\det B$.",
+      "steps": [
+        {
+          "reasoning": "Separamos o produto pelo Teorema de Binet:",
+          "expression": "$\\det(2A \\cdot B^{-1}) = \\det(2A) \\cdot \\det(B^{-1})$"
+        },
+        {
+          "reasoning": "Aplicamos $\\det(2A) = 2^3 \\det A$ (pois $n = 3$) e $\\det(B^{-1}) = \\frac{1}{\\det B}$:",
+          "expression": "$\\det(2A \\cdot B^{-1}) = (2^3 \\cdot 4) \\cdot \\frac{1}{-2} = 32 \\cdot \\left(-\\frac{1}{2}\\right) = -16$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos usado $2 \\cdot 4$ em vez de $2^3 \\cdot 4$, erraríamos por um fator $4$ — a potência $n = 3$ é essencial ✓!",
+      "conclusion": "O determinante det(2A · B⁻¹) é igual a −16."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t06-l03-tr01",
+      "title": "Achar que det(kA) = k·det(A) em vez de kⁿ·det(A)",
+      "mistake": "Para uma matriz $3 \\times 3$ com $\\det A = 5$, calcular $\\det(3A) = 3 \\cdot 5 = 15$ em vez de $3^3 \\cdot 5 = 135$.",
+      "fix": "Como o escalar $k$ multiplica **todas as $n$ linhas** de $A$, ele sai do determinante elevado à ordem $n$: **$\\det(kA) = k^n \\det A$**!"
+    },
+    {
+      "id": "mat-n3-t06-l03-tr02",
+      "title": "Esquecer de inverter os sinais das diagonais secundárias em Sarrus",
+      "mistake": "Somar as $3$ diagonais secundárias em vez de subtraí-las, ou esquecer de distribuir o sinal de menos quando um produto secundário é negativo (ex.: $-(-12) = +12$).",
+      "fix": "Calcule $P$ (soma das principais) e $S$ (soma das secundárias) separadamente entre parênteses e faça sempre **$P - S$** no final!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t06-l03-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "O determinante da matriz $A = \\begin{pmatrix} 5 & -2 \\\\ 3 & 4 \\end{pmatrix}$ é igual a:",
+      "options": {
+        "A": "$14$.",
+        "B": "$26$.",
+        "C": "$-26$.",
+        "D": "$20$.",
+        "E": "$6$."
+      },
+      "answer": "B",
+      "resolution": "Pela regra $2 \\times 2$ (diagonal principal menos diagonal secundária): $\\det A = (5)(4) - (-2)(3) = 20 - (-6) = 20 + 6 = 26$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t06-l03-f02",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Qual é o determinante da matriz triangular $T = \\begin{pmatrix} 3 & 7 & -4 \\\\ 0 & -2 & 9 \\\\ 0 & 0 & 5 \\end{pmatrix}$?",
+      "options": {
+        "A": "$0$.",
+        "B": "$30$.",
+        "C": "$-30$.",
+        "D": "$6$.",
+        "E": "$-15$."
+      },
+      "answer": "C",
+      "resolution": "Em qualquer matriz triangular, o determinante é o produto da diagonal principal: $3 \\cdot (-2) \\cdot 5 = -30$."
+    },
+    {
+      "id": "mat-n3-t06-l03-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Para que valor real de $k$ a matriz $M = \\begin{pmatrix} k & 6 \\\\ 2 & 3 \\end{pmatrix}$ **não** admite matriz inversa?",
+      "options": {
+        "A": "$k = 2$.",
+        "B": "$k = 4$.",
+        "C": "$k = 6$.",
+        "D": "$k = -4$.",
+        "E": "$k = 9$."
+      },
+      "answer": "B",
+      "resolution": "A matriz não admite inversa se $\\det M = 0 \\implies 3k - 12 = 0 \\implies k = 4$."
+    },
+    {
+      "id": "mat-n3-t06-l03-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Se $A$ é uma matriz $3 \\times 3$ com $\\det A = 2$, então o valor de $\\det(3A)$ é:",
+      "options": {
+        "A": "$6$.",
+        "B": "$18$.",
+        "C": "$54$.",
+        "D": "$24$.",
+        "E": "$81$."
+      },
+      "answer": "C",
+      "resolution": "Pela propriedade do escalar em matrizes de ordem $n = 3$: $\\det(3A) = 3^3 \\cdot \\det A = 27 \\cdot 2 = 54$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t06-l03-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um protocolo de codificação de mensagens utiliza uma matriz quadrada $C = \\begin{pmatrix} 1 & 2 & 1 \\\\ 0 & 3 & 2 \\\\ 1 & 0 & 4 \\end{pmatrix}$ como chave. Para validar a chave, o sistema calcula $\\det C$ e exige que seja diferente de zero.",
+      "command": "O valor do determinante $\\det C$ calculado pelo sistema é:",
+      "options": {
+        "A": "$9$.",
+        "B": "$11$.",
+        "C": "$15$.",
+        "D": "$13$.",
+        "E": "$19$."
+      },
+      "answer": "D",
+      "resolution": "Por Sarrus: principais $P = (1)(3)(4) + (2)(2)(1) + (1)(0)(0) = 12 + 4 + 0 = 16$. Secundárias $S = (1)(3)(1) + (1)(2)(0) + (2)(0)(4) = 3 + 0 + 0 = 3$. Logo $\\det C = 16 - 3 = 13$."
+    },
+    {
+      "id": "mat-n3-t06-l03-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em uma análise de estabilidade estrutural, a matriz de rigidez $K$ ($3 \\times 3$) tem suas linhas 1 e 3 iguais a $(2, -1, 5)$ e $(6, -3, 15)$, respectivamente, enquanto a linha 2 contém medidas experimentais $(a, b, c)$ ainda não calibradas.",
+      "command": "Independentemente dos valores reais de $a, b$ e $c$, o determinante $\\det K$ é igual a:",
+      "options": {
+        "A": "$3(a + b + c)$.",
+        "B": "$2a - b + 5c$.",
+        "C": "$1$.",
+        "D": "$-1$.",
+        "E": "$0$."
+      },
+      "answer": "E",
+      "resolution": "Observe que a linha $3$ é exatamente o triplo da linha $1$: $(6, -3, 15) = 3 \\cdot (2, -1, 5)$. Sempre que uma matriz possui duas linhas (ou colunas) proporcionais, seu determinante é nulo ($\\det K = 0$)."
+    },
+    {
+      "id": "mat-n3-t06-l03-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um software de computação gráfica aplica sucessivamente duas transformações lineares planas representadas pelas matrizes $2 \\times 2$ de transformação $A$ e $B$, sabendo que $\\det A = 3$ e $\\det B = -4$. O fator de alteração de área da transformação composta $M = 2(A \\cdot B^T)$ é dado por $|\\det M|$.",
+      "command": "O valor de $|\\det M|$ é:",
+      "options": {
+        "A": "$48$.",
+        "B": "$24$.",
+        "C": "$96$.",
+        "D": "$12$.",
+        "E": "$36$."
+      },
+      "answer": "A",
+      "resolution": "Como $A$ e $B$ são $2 \\times 2$, temos $\\det(2AB^T) = 2^2 \\cdot \\det A \\cdot \\det(B^T) = 4 \\cdot 3 \\cdot (-4) = -48$. Logo $|\\det M| = 48$."
+    },
+    {
+      "id": "mat-n3-t06-l03-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Para verificar se um conjunto de $3$ equações de fluxo de tráfego admite solução única, um engenheiro monta a matriz de coeficientes $F = \\begin{pmatrix} 1 & 1 & 2 \\\\ 2 & x & 4 \\\\ 1 & 3 & 5 \\end{pmatrix}$ e impõe a condição $\\det F = 0$ para identificar o valor crítico de $x$ no qual o sistema perde a solução única.",
+      "command": "O valor crítico de $x$ é:",
+      "options": {
+        "A": "$1$.",
+        "B": "$2$.",
+        "C": "$3$.",
+        "D": "$4$.",
+        "E": "$0$."
+      },
+      "answer": "B",
+      "resolution": "Olho clínico antes de Sarrus! Se $x = 2$, a linha $2$ fica $(2, 2, 4) = 2 \\cdot (1, 1, 2)$, exatamente o dobro da linha $1$, zerando o determinante! Conferindo por Sarrus: $P = 5x + 4 + 12 = 5x + 16$; $S = 2x + 12 + 10 = 2x + 22$; $\\det F = 3x - 6 = 0 \\implies x = 2$."
+    },
+    {
+      "id": "mat-n3-t06-l03-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Sejam $P$ e $Q$ matrizes quadradas inversíveis de ordem $3$ tais que $\\det(P \\cdot Q) = 36$ e $\\det(P^{-1}) = \\frac{1}{4}$.",
+      "command": "O valor de $\\det(Q^2)$ é:",
+      "options": {
+        "A": "$9$.",
+        "B": "$18$.",
+        "C": "$81$.",
+        "D": "$144$.",
+        "E": "$27$."
+      },
+      "answer": "C",
+      "resolution": "De $\\det(P^{-1}) = \\frac{1}{\\det P} = \\frac{1}{4}$, segue $\\det P = 4$. Pelo Teorema de Binet, $\\det P \\cdot \\det Q = 36 \\implies 4 \\cdot \\det Q = 36 \\implies \\det Q = 9$. Logo $\\det(Q^2) = (\\det Q)^2 = 9^2 = 81$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t06-l03-ak01",
+      "kind": "formula",
+      "front": "Como se calcula o determinante de uma matriz $2 \\times 2$ e de uma matriz triangular de qualquer ordem $n$?",
+      "back": "Ordem $2$: $\\det = ad - bc$. Matriz triangular: basta multiplicar os elementos da **diagonal principal**."
+    },
+    {
+      "id": "mat-n3-t06-l03-ak02",
+      "kind": "definicao",
+      "front": "Quais são os 3 casos imediatos em que o determinante de uma matriz quadrada vale $0$ sem precisar calcular?",
+      "back": "1) Uma fila (linha ou coluna) inteira de zeros; 2) Duas filas iguais; 3) Duas filas proporcionais (uma é múltipla da outra)."
+    },
+    {
+      "id": "mat-n3-t06-l03-ak03",
+      "kind": "pegadinha",
+      "front": "Para uma matriz quadrada $A$ de ordem $n$ e escalar $k$, quanto vale $\\det(kA)$?",
+      "back": "$\\det(kA) = k^n \\cdot \\det A$ — o escalar sai elevado à **ordem $n$** da matriz (não apenas $k \\cdot \\det A$!)."
+    },
+    {
+      "id": "mat-n3-t06-l03-ak04",
+      "kind": "formula",
+      "front": "O que afirma o Teorema de Binet para determinantes de matrizes quadradas $A$ e $B$ de mesma ordem?",
+      "back": "$\\det(A \\cdot B) = \\det A \\cdot \\det B$ (e, em particular, $\\det(A^m) = (\\det A)^m$)."
+    },
+    {
+      "id": "mat-n3-t06-l03-ak05",
+      "kind": "relacao",
+      "front": "Qual é a condição necessária e suficiente para uma matriz quadrada $A$ possuir inversa $A^{-1}$, e quanto vale $\\det(A^{-1})$?",
+      "back": "Existe $A^{-1} \\iff \\det A \\neq 0$. Nesse caso, $\\det(A^{-1}) = \\frac{1}{\\det A}$."
+    },
+    {
+      "id": "mat-n3-t06-l03-ak06",
+      "kind": "relacao",
+      "front": "O que acontece com o determinante de uma matriz $A$ quando transpomos $A$ ou quando trocamos duas linhas de posição?",
+      "back": "Na transposição, não muda: $\\det(A^T) = \\det A$. Ao trocar duas linhas (ou colunas) de lugar, o determinante **inverte o sinal**."
+    }
+  ]
+}

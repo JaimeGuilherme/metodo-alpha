@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t04-l01",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Equação reduzida e geral da circunferência",
+  "subtitle": "Forma reduzida (x − x₀)² + (y − y₀)² = R², completamento de quadrados e extração rápida de centro e raio",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Montar a equação reduzida $(x - x_0)^2 + (y - y_0)^2 = R^2$ diretamente a partir do centro $C(x_0, y_0)$ e do raio $R$ (ou das extremidades de um diâmetro).",
+    "Extrair instantaneamente centro e raio de uma equação geral $x^2 + y^2 + Dx + Ey + F = 0$ por completamento de quadrados ou pelas relações $x_0 = -D/2$, $y_0 = -E/2$ e $R^2 = x_0^2 + y_0^2 - F$.",
+    "Reconhecer condições de existência de uma circunferência real (coeficientes de $x^2$ e $y^2$ iguais e não nulos, ausência de termo $xy$ e $R^2 > 0$)."
+  ],
+  "prerequisites": ["mat-n3-t03-l05"],
+  "theory": {
+    "hook": "Uma antena de Wi-Fi instalada na coordenada $C(3, 5)$ cobre um raio de $40\\text{ m}$ em todas as direções. Qual equação descreve a fronteira exata dessa área de cobertura? Basta dizer que a distância de qualquer ponto $P(x, y)$ até o centro $C$ vale $40$: $(x - 3)^2 + (y - 5)^2 = 1\\,600$ — a **equação da circunferência** é puro Teorema de Pitágoras!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Equação Reduzida e Equação Geral da Circunferência",
+        "latex": "(x - x_0)^2 + (y - y_0)^2 = R^2 \\iff x^2 + y^2 + Dx + Ey + F = 0, \\qquad x_0 = -\\frac{D}{2}, \\quad y_0 = -\\frac{E}{2}, \\quad R = \\sqrt{x_0^2 + y_0^2 - F}",
+        "variables": [
+          { "symbol": "C(x_0, y_0)", "meaning": "Coordenadas do centro da circunferência (atenção aos sinais trocados dentro dos parênteses!)", "unitSI": "coordenadas" },
+          { "symbol": "R", "meaning": "Raio estritamente positivo da circunferência (o segundo membro da reduzida é R², nunca R!)", "unitSI": "unid. malha" },
+          { "symbol": "D, E, F", "meaning": "Coeficientes da forma geral normalizada (com coeficientes de x² e y² iguais a 1)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "A área do círculo limitado pela circunferência é diretamente $\\pi R^2$ — basta multiplicar o segundo membro da equação reduzida ($R^2$) por $\\pi$, sem nem precisar extrair a raiz!",
+        "conditions": "Se $x^2$ e $y^2$ estiverem multiplicados por um número $k \\neq 1$ (ex.: $2x^2 + 2y^2 - 8x + 4y = 0$), **divida toda a equação por $k$** antes de extrair $x_0, y_0$ e $R$! E confirme sempre $R^2 > 0$."
+      },
+      {
+        "type": "concept",
+        "title": "Leitura Rápida dos Sinais e Completamento de Quadrados",
+        "intuition": "Na reduzida $(x + 4)^2 + (y - 2)^2 = 25$, o centro é **$(-4, +2)$** (o que zera cada parêntese!) e o raio é **$\\sqrt{25} = 5$** (não $25$!). Na geral, basta **dividir os coeficientes de $x$ e $y$ por $-2$** para descobrir o centro em $3$ segundos!",
+        "formalDefinition": "Quando o enunciado fornece as duas extremidades $A(x_A, y_A)$ e $B(x_B, y_B)$ de um **diâmetro**, o centro é o ponto médio $C = M_{AB}$ e o raio é metade do comprimento $R = d_{AB}/2$. Se a circunferência tangencia o eixo $x$, vale $R = |y_0|$; se tangencia o eixo $y$, vale $R = |x_0|$.",
+        "figure": {
+          "src": "figures/n3-t04-circunferencia-analitica.svg",
+          "alt": "Circunferência no plano cartesiano de centro C(x0, y0) e raio R passando por P(x, y), acompanhada do quadro comparativo das formas reduzida e geral e das fórmulas x0 = −D/2, y0 = −E/2 e R = √(x0² + y0² − F)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá uma equação geral x² + y² − 6x + 8y + 9 = 0 e pede o centro e o raio.",
+        "rule": "Divida $D = -6$ e $E = +8$ por **$-2$** para obter o centro **$C(3, -4)$**; em seguida calcule **$R^2 = 3^2 + (-4)^2 - 9 = 9 + 16 - 9 = 16 \\implies R = 4$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t04-l01-ex01",
+      "title": "Extraindo centro, raio e área a partir da equação geral",
+      "statement": "Uma zona circular de segurança em uma planta cartesiana (em metros) tem fronteira dada pela equação x² + y² − 10x + 4y + 13 = 0. Determine as coordenadas do centro, o raio e a área dessa zona (em função de π).",
+      "extractedData": [
+        "$D = -10$, $E = +4$, $F = +13$"
+      ],
+      "strategy": "Dividir $D$ e $E$ por $-2$ para obter o centro $(x_0, y_0)$ e aplicar $R^2 = x_0^2 + y_0^2 - F$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o centro $C(x_0, y_0)$ dividindo $D$ e $E$ por $-2$:",
+          "expression": "$x_0 = -\\frac{-10}{2} = 5; \\qquad y_0 = -\\frac{4}{2} = -2 \\implies C(5, -2)$"
+        },
+        {
+          "reasoning": "Calculamos $R^2$, o raio $R$ e a área $\\pi R^2$:",
+          "expression": "$R^2 = 5^2 + (-2)^2 - 13 = 25 + 4 - 13 = 16 \\implies R = 4\\text{ m}; \\qquad A = 16\\pi\\text{ m}^2$"
+        }
+      ],
+      "sanityCheck": "Expandindo $(x - 5)^2 + (y + 2)^2 = 16$: $x^2 - 10x + 25 + y^2 + 4y + 4 - 16 = 0 \\implies x^2 + y^2 - 10x + 4y + 13 = 0$ ✓!",
+      "conclusion": "Centro C(5, −2), raio R = 4 m e área 16π m²."
+    },
+    {
+      "id": "mat-n3-t04-l01-ex02",
+      "title": "Equação da circunferência conhecendo as extremidades de um diâmetro",
+      "statement": "Determine a equação reduzida da circunferência que possui como diâmetro o segmento de extremidades A(1, 2) e B(7, 10).",
+      "extractedData": [
+        "Extremidades do diâmetro: $A(1, 2)$ e $B(7, 10)$"
+      ],
+      "strategy": "Encontrar o centro como ponto médio de $AB$ e o raio como metade da distância $d_{AB}$ (ou distância de $C$ até $A$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos o centro $C$ (ponto médio de $AB$):",
+          "expression": "$C = \\left(\\frac{1 + 7}{2},\\; \\frac{2 + 10}{2}\\right) = (4, 6)$"
+        },
+        {
+          "reasoning": "Calculamos o raio $R = d_{CA}$ e montamos a equação reduzida:",
+          "expression": "$R = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = \\sqrt{9 + 16} = 5 \\implies (x - 4)^2 + (y - 6)^2 = 25$"
+        }
+      ],
+      "sanityCheck": "Confira $A(1, 2)$ na equação: $(-3)^2 + (-4)^2 = 25$ ✓; e $B(7, 10)$: $3^2 + 4^2 = 25$ ✓!",
+      "conclusion": "A equação reduzida é (x − 4)² + (y − 6)² = 25."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t04-l01-tr01",
+      "title": "Confundir R² com R na equação reduzida (x − x₀)² + (y − y₀)² = R²",
+      "mistake": "Na equação $(x - 2)^2 + (y + 3)^2 = 9$, afirmar que o raio mede $9$ em vez de $\\sqrt{9} = 3$, ou ao montar a equação para raio $6$, escrever $= 6$ em vez de $= 36$.",
+      "fix": "O número isolado à direita da equação reduzida é **sempre o quadrado do raio ($R^2$)**!"
+    },
+    {
+      "id": "mat-n3-t04-l01-tr02",
+      "title": "Esquecer de dividir toda a equação por k quando surge k·x² + k·y²",
+      "mistake": "Em $2x^2 + 2y^2 - 12x + 8y - 6 = 0$, dividir $-12$ e $+8$ por $-2$ achando centro $(6, -4)$ em vez de dividir primeiro toda a equação por $2$ (centro real: $(3, -2)$!).",
+      "fix": "Só aplique $x_0 = -D/2$ e $y_0 = -E/2$ depois de garantir que $x^2$ e $y^2$ tenham **coeficiente $1$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t04-l01-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A circunferência de equação $(x + 3)^2 + (y - 5)^2 = 49$ possui centro $C$ e raio $R$ iguais a:",
+      "options": {
+        "A": "$C(3, -5)$ e $R = 7$.",
+        "B": "$C(-3, 5)$ e $R = 49$.",
+        "C": "$C(3, 5)$ e $R = 7$.",
+        "D": "$C(-3, 5)$ e $R = 7$.",
+        "E": "$C(-3, -5)$ e $R = 7$."
+      },
+      "answer": "D",
+      "resolution": "Os valores que zeram os parênteses são $x_0 = -3$ e $y_0 = 5$, e $R = \\sqrt{49} = 7$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l01-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Qual é a equação geral da circunferência de centro $C(2, -1)$ e raio $R = 3$?",
+      "options": {
+        "A": "$x^2 + y^2 - 4x + 2y - 4 = 0$",
+        "B": "$x^2 + y^2 - 4x + 2y + 4 = 0$",
+        "C": "$x^2 + y^2 + 4x - 2y - 4 = 0$",
+        "D": "$x^2 + y^2 - 4x + 2y + 2 = 0$",
+        "E": "$x^2 + y^2 - 2x + y - 4 = 0$"
+      },
+      "answer": "A",
+      "resolution": "Expandindo $(x - 2)^2 + (y + 1)^2 = 9$: $x^2 - 4x + 4 + y^2 + 2y + 1 - 9 = 0 \\implies x^2 + y^2 - 4x + 2y - 4 = 0$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t04-l01-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "O centro e o raio da circunferência dada por $x^2 + y^2 + 8x - 6y = 0$ são, respectivamente:",
+      "options": {
+        "A": "$C(4, -3)$ e $R = 5$.",
+        "B": "$C(-4, 3)$ e $R = 5$.",
+        "C": "$C(-4, 3)$ e $R = 25$.",
+        "D": "$C(-8, 6)$ e $R = 10$.",
+        "E": "$C(-4, -3)$ e $R = 5$."
+      },
+      "answer": "B",
+      "resolution": "$x_0 = -8/2 = -4$, $y_0 = -(-6)/2 = 3$ e $R = \\sqrt{(-4)^2 + 3^2 - 0} = \\sqrt{25} = 5$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t04-l01-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Para que a equação $x^2 + y^2 - 4x - 2y + k = 0$ represente uma circunferência real (com raio positivo), a constante real $k$ deve satisfazer:",
+      "options": {
+        "A": "$k > 5$",
+        "B": "$k < 4$",
+        "C": "$k < 5$",
+        "D": "$k \\le 5$",
+        "E": "$k > 0$"
+      },
+      "answer": "C",
+      "resolution": "O centro é $C(2, 1)$, logo $R^2 = 2^2 + 1^2 - k = 5 - k$. Para existir circunferência real, exige-se $R^2 > 0 \\implies 5 - k > 0 \\implies k < 5$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t04-l01-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Um roteador de internet sem fio foi instalado no ponto $C(4, 3)$ de uma planta baixa em metros e oferece sinal uniforme em um raio máximo de $5\\text{ m}$ ao redor do aparelho.",
+      "command": "Qual equação descreve a circunferência limite da área de cobertura desse roteador?",
+      "options": {
+        "A": "$(x + 4)^2 + (y + 3)^2 = 25$",
+        "B": "$(x - 4)^2 + (y - 3)^2 = 5$",
+        "C": "$(x - 3)^2 + (y - 4)^2 = 25$",
+        "D": "$(x - 4)^2 + (y - 3)^2 = 25$",
+        "E": "$x^2 + y^2 = 25$"
+      },
+      "answer": "D",
+      "resolution": "Substituindo $C(4, 3)$ e $R = 5$ em $(x - x_0)^2 + (y - y_0)^2 = R^2$: $(x - 4)^2 + (y - 3)^2 = 25$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l01-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma praça circular em um projeto urbanístico tem sua borda descrita em metros por $x^2 + y^2 - 12x - 16y + 64 = 0$. Adote $\\pi \\approx 3$.",
+      "command": "Qual é a área aproximada dessa praça circular?",
+      "options": {
+        "A": "$192\\text{ m}^2$",
+        "B": "$300\\text{ m}^2$",
+        "C": "$64\\text{ m}^2$",
+        "D": "$144\\text{ m}^2$",
+        "E": "$108\\text{ m}^2$"
+      },
+      "answer": "E",
+      "resolution": "Centro: $C(6, 8)$. Raio ao quadrado: $R^2 = 6^2 + 8^2 - 64 = 36 + 64 - 64 = 36$. Área: $A = \\pi R^2 \\approx 3 \\cdot 36 = 108\\text{ m}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t04-l01-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um reservatório cilíndrico visto em planta baixa tem sua borda circular descrita por $2x^2 + 2y^2 - 12x + 8y + 8 = 0$ (coordenadas em metros).",
+      "command": "Qual é o comprimento do diâmetro desse reservatório?",
+      "options": {
+        "A": "$6\\text{ m}$",
+        "B": "$3\\text{ m}$",
+        "C": "$12\\text{ m}$",
+        "D": "$2\\sqrt{5}\\text{ m}$",
+        "E": "$9\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "Dividimos toda a equação por $2$: $x^2 + y^2 - 6x + 4y + 4 = 0$. Centro: $C(3, -2)$. $R^2 = 3^2 + (-2)^2 - 4 = 9 + 4 - 4 = 9 \\implies R = 3\\text{ m}$. Logo o diâmetro vale $2R = 6\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t04-l01-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma rotatória circular é construída no 1º quadrante de modo a tangenciar simultaneamente o eixo $x$ e o eixo $y$, possuindo centro no ponto $C(5, 5)$.",
+      "command": "Qual é a equação geral da borda dessa rotatória?",
+      "options": {
+        "A": "$x^2 + y^2 - 10x - 10y = 0$",
+        "B": "$x^2 + y^2 - 10x - 10y + 25 = 0$",
+        "C": "$x^2 + y^2 - 5x - 5y + 25 = 0$",
+        "D": "$x^2 + y^2 - 10x - 10y + 50 = 0$",
+        "E": "$x^2 + y^2 + 10x + 10y + 25 = 0$"
+      },
+      "answer": "B",
+      "resolution": "Como tangencia os dois eixos, o raio vale $R = 5$. Da reduzida $(x - 5)^2 + (y - 5)^2 = 25$: $x^2 - 10x + 25 + y^2 - 10y + 25 - 25 = 0 \\implies x^2 + y^2 - 10x - 10y + 25 = 0$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t04-l01-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma circunferência passa pela origem $O(0, 0)$ e pelos pontos $A(6, 0)$ e $B(0, 8)$ sobre os eixos coordenados.",
+      "command": "Qual é a soma das coordenadas do centro ($x_0 + y_0$) somada ao raio $R$ dessa circunferência ($x_0 + y_0 + R$)?",
+      "options": {
+        "A": "$14$",
+        "B": "$17$",
+        "C": "$12$",
+        "D": "$10$",
+        "E": "$15$"
+      },
+      "answer": "C",
+      "resolution": "Como $\\widehat{AOB} = 90^\\circ$ é inscrito na circunferência, o segmento $AB$ é exatamente um **diâmetro**! O centro é o ponto médio de $AB$: $C(3, 4)$. O raio é $R = d_{CO} = \\sqrt{3^2 + 4^2} = 5$. Logo $x_0 + y_0 + R = 3 + 4 + 5 = 12$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t04-l01-c01",
+      "kind": "formula",
+      "front": "Qual é a equação reduzida da circunferência de centro $C(x_0, y_0)$ e raio $R$?",
+      "back": "$(x - x_0)^2 + (y - y_0)^2 = R^2$."
+    },
+    {
+      "id": "mat-n3-t04-l01-c02",
+      "kind": "formula",
+      "front": "Dada a equação geral normalizada $x^2 + y^2 + Dx + Ey + F = 0$, como extrair centro $(x_0, y_0)$ e raio $R$ em segundos?",
+      "back": "$x_0 = -\\frac{D}{2}$, $y_0 = -\\frac{E}{2}$ e $R = \\sqrt{x_0^2 + y_0^2 - F}$ (exige $R^2 > 0$)."
+    },
+    {
+      "id": "mat-n3-t04-l01-c03",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: o que fazer antes de aplicar $x_0 = -D/2$ em $2x^2 + 2y^2 - 12x + 8y + 8 = 0$?",
+      "back": "**Dividir toda a equação por $2$** para deixar os coeficientes de $x^2$ e $y^2$ iguais a $1$!"
+    },
+    {
+      "id": "mat-n3-t04-l01-c04",
+      "kind": "relacao",
+      "front": "Como achar centro e raio de uma circunferência conhecendo as duas extremidades $A$ e $B$ de um diâmetro?",
+      "back": "Centro = ponto médio $M_{AB}$; Raio = metade da distância $d_{AB}/2$ (ou $d_{CA}$)."
+    },
+    {
+      "id": "mat-n3-t04-l01-c05",
+      "kind": "relacao",
+      "front": "Se uma circunferência de centro $(x_0, y_0)$ tangencia o eixo $x$ (ou o eixo $y$), quanto vale seu raio $R$?",
+      "back": "Tangencia eixo $x \\implies R = |y_0|$; tangencia eixo $y \\implies R = |x_0|$."
+    },
+    {
+      "id": "mat-n3-t04-l01-c06",
+      "kind": "relacao",
+      "front": "Se uma circunferência passa por $O(0,0)$, $A(a, 0)$ e $B(0, b)$, qual segmento é automaticamente um diâmetro?",
+      "back": "A hipotenusa **$AB$** (pois o ângulo reto $\\widehat{AOB} = 90^\\circ$ sempre enxerga um diâmetro!), dando centro $(a/2, b/2)$!"
+    }
+  ]
+}

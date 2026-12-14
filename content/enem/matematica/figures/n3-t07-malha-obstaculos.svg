@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="640" height="300" rx="14" fill="#0f172a"/>
+  <text x="320" y="28" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Caminhos Minimos em Malha com Obstaculo (A -&gt; B sem passar por X)</text>
+
+  <!-- Grid 4x3: origin A(70, 235), step dx=70, dy=55 -->
+  <g stroke="#334155" stroke-width="1.8">
+    <!-- Horizontal lines -->
+    <line x1="70" y1="235" x2="350" y2="235"/>
+    <line x1="70" y1="180" x2="350" y2="180"/>
+    <line x1="70" y1="125" x2="350" y2="125"/>
+    <line x1="70" y1="70" x2="350" y2="70"/>
+    <!-- Vertical lines -->
+    <line x1="70" y1="70" x2="70" y2="235"/>
+    <line x1="140" y1="70" x2="140" y2="235"/>
+    <line x1="210" y1="70" x2="210" y2="235"/>
+    <line x1="280" y1="70" x2="280" y2="235"/>
+    <line x1="350" y1="70" x2="350" y2="235"/>
+  </g>
+
+  <!-- Example valid path highlighted -->
+  <polyline points="70,235 70,125 210,125 280,125 280,70 350,70" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-dasharray="6,4"/>
+
+  <!-- Blocked node X(2,1) -> x=210, y=180 -->
+  <circle cx="210" cy="180" r="13" fill="#ef4444" fill-opacity="0.28" stroke="#f87171" stroke-width="2.2"/>
+  <line x1="203" y1="173" x2="217" y2="187" stroke="#f87171" stroke-width="2.5"/>
+  <line x1="217" y1="173" x2="203" y2="187" stroke="#f87171" stroke-width="2.5"/>
+  <text x="230" y="198" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="12" font-weight="700">X(2,1)</text>
+
+  <!-- Start A(0,0) and End B(4,3) -->
+  <circle cx="70" cy="235" r="7" fill="#22c55e"/>
+  <text x="58" y="256" fill="#4ade80" font-family="system-ui,sans-serif" font-size="13" font-weight="700">A(0,0)</text>
+  <circle cx="350" cy="70" r="7" fill="#f59e0b"/>
+  <text x="358" y="64" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="13" font-weight="700">B(4,3)</text>
+
+  <!-- Axes indicators -->
+  <text x="210" y="262" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">4 passos para Leste (L)</text>
+  <text x="34" y="154" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12" transform="rotate(-90 34 154)">3 passos Norte (N)</text>
+
+  <!-- Calculation box -->
+  <rect x="404" y="66" width="210" height="196" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.4"/>
+  <text x="509" y="92" text-anchor="middle" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Metodo Complementar</text>
+  <text x="418" y="120" fill="#e2e8f0" font-family="monospace" font-size="12">Total A-&gt;B = C(7,3) = 35</text>
+  <text x="418" y="146" fill="#fca5a5" font-family="monospace" font-size="12">Por X: A-&gt;X e X-&gt;B</text>
+  <text x="418" y="168" fill="#fca5a5" font-family="monospace" font-size="12">  C(3,1) · C(4,2) = 3·6 = 18</text>
+  <line x1="418" y1="184" x2="600" y2="184" stroke="#334155" stroke-width="1"/>
+  <text x="418" y="208" fill="#4ade80" font-family="monospace" font-size="13" font-weight="700">Validos = 35 - 18 = 17</text>
+  <text x="418" y="236" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11.5">Passagem obrigatoria P:</text>
+  <text x="418" y="252" fill="#cbd5e1" font-family="monospace" font-size="11.5">N(A-&gt;P-&gt;B) = N(A-&gt;P)·N(P-&gt;B)</text>
+</svg>

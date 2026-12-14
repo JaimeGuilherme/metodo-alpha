@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Elipse destacando os focos F1 e F2, semieixo maior a, semieixo menor b, semidistancia focal c e triangulo pitagorico a^2 = b^2 + c^2 ao lado da parabola e hiperbole">
+  <title>Elipse (a² = b² + c²) e secções cônicas no ENEM</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: currentColor; }
+    .lbl { font-size: 12px; font-weight: 700; }
+    .sub { font-size: 10.5px; opacity: 0.84; }
+    .axis { stroke: currentColor; stroke-width: 1.2; opacity: 0.55; }
+    .el { fill: var(--fig-accent, currentColor); fill-opacity: 0.1; stroke: var(--fig-accent, currentColor); stroke-width: 2.2; }
+    .tri { fill: var(--fig-accent, currentColor); fill-opacity: 0.2; stroke: var(--fig-accent, currentColor); stroke-width: 1.6; }
+  </style>
+
+  <!-- Elipse de centro (126, 114), a = 92, b = 56, c = sqrt(92^2 - 56^2) ≈ 73 -->
+  <line x1="22" y1="114" x2="232" y2="114" class="axis"/>
+  <line x1="126" y1="42" x2="126" y2="186" class="axis"/>
+  <ellipse cx="126" cy="114" rx="92" ry="56" class="el"/>
+
+  <!-- Triangulo retangulo interno (O, F2, B1): (126,114), (199,114), (126,58) -->
+  <polygon points="126,114 199,114 126,58" class="tri"/>
+  <circle cx="53" cy="114" r="3.5" fill="currentColor"/>
+  <circle cx="199" cy="114" r="3.5" fill="var(--fig-accent, currentColor)"/>
+
+  <text x="53" y="131" text-anchor="middle" class="sub">F₁</text>
+  <text x="199" y="131" text-anchor="middle" class="lbl" fill="var(--fig-accent, currentColor)">F₂</text>
+  <text x="118" y="88" text-anchor="end" class="lbl">b</text>
+  <text x="162" y="128" text-anchor="middle" class="lbl">c</text>
+  <text x="169" y="82" class="lbl" fill="var(--fig-accent, currentColor)">a</text>
+  <text x="126" y="202" text-anchor="middle" class="sub">Elipse: PF₁ + PF₂ = 2a  ·  a² = b² + c²</text>
+
+  <!-- Painel direito: resumo das 3 conicas -->
+  <text x="250" y="44" class="lbl" fill="var(--fig-accent, currentColor)">Secções Cônicas no ENEM</text>
+  <line x1="250" y1="54" x2="446" y2="54" stroke="currentColor" stroke-opacity="0.3"/>
+  <text x="250" y="78" class="lbl">1. Elipse (órbitas planetárias)</text>
+  <text x="250" y="95" class="sub">   PF₁ + PF₂ = 2a  ·  e = c/a &lt; 1</text>
+  <text x="250" y="122" class="lbl">2. Parábola (antenas / faróis)</text>
+  <text x="250" y="139" class="sub">   Raios paralelos convergem no foco F</text>
+  <text x="250" y="166" class="lbl">3. Hipérbole (2 ramos abertos)</text>
+  <text x="250" y="183" class="sub">   |PF₁ − PF₂| = 2a  ·  xy = k (inversa)</text>
+</svg>

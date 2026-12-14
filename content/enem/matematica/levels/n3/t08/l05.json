@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t08-l05",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Síntese de alta complexidade: quartis, boxplot e estatística integrada",
+  "subtitle": "Quartis (Q₁, Q₂, Q₃), intervalo interquartil (IQR = Q₃ − Q₁), leitura de boxplot, detecção de outliers e decisão multi-indicador",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Determinar os três **quartis ($Q_1, Q_2, Q_3$)** e o **intervalo interquartil ($IQR = Q_3 - Q_1$)** de um conjunto de dados ordenados, interpretando cada trecho como $25\\%$ das observações.",
+    "Ler e comparar **gráficos boxplot (diagramas de caixa)** identificando mínimo, $Q_1$, mediana ($Q_2$), $Q_3$, máximo, assimetria e dispersão dos $50\\%$ centrais dos dados.",
+    "Integrar medidas de posição (média, mediana, quartis), dispersão ($IQR$, desvio-padrão) e detecção de valores atípicos (**outliers**, regra $1{,}5 \\cdot IQR$) em decisões de alta complexidade do ENEM."
+  ],
+  "prerequisites": ["mat-n3-t08-l04"],
+  "theory": {
+    "hook": "Duas turmas têm a mesma média ($70$) e a mesma amplitude ($40$), mas na Turma A metade dos estudantes está concentrada entre $68$ e $74$, enquanto na Turma B a metade central se espalha de $52$ até $88$! Um único gráfico compacto — o **boxplot (diagrama de caixa)** — revela instantaneamente o mínimo, $Q_1$, mediana, $Q_3$, máximo, assimetria e valores extremos (*outliers*) sem esconder nada!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Quartis, Intervalo Interquartil (IQR) e Regra dos Outliers",
+        "latex": "IQR = Q_3 - Q_1, \\qquad L_{\\inf} = Q_1 - 1{,}5\\cdot IQR, \\qquad L_{\\sup} = Q_3 + 1{,}5\\cdot IQR",
+        "variables": [
+          { "symbol": "Q_1, Q_2, Q_3", "meaning": "1º quartil (25% abaixo), 2º quartil = mediana (50% abaixo) e 3º quartil (75% abaixo) dos dados ORDENADOS", "unitSI": "unid. dado" },
+          { "symbol": "IQR", "meaning": "Intervalo interquartil (largura da caixa no boxplot): amplitude dos 50% centrais dos dados", "unitSI": "unid. dado" },
+          { "symbol": "L_{\\inf}, L_{\\sup}", "meaning": "Cercas de Tukey: qualquer dado abaixo de L_inf ou acima de L_sup é classificado como outlier (valor atípico)", "unitSI": "unid. dado" }
+        ],
+        "proportionality": "A **caixa central** de qualquer boxplot sempre contém exatamente **$50\\%$ dos dados** (de $Q_1$ até $Q_3$), e cada um dos $4$ trechos ($\\text{mín} \\to Q_1$, $Q_1 \\to Q_2$, $Q_2 \\to Q_3$, $Q_3 \\to \\text{máx}$) contém **$25\\%$ dos dados**, independentemente do tamanho visual do segmento!",
+        "conditions": "Ao contrário da média e do desvio-padrão, a **mediana ($Q_2$) e o $IQR$ são medidas robustas**: um único valor extremo (outlier) dispara a média e a amplitude total, mas quase não desloca $Q_2$ nem $IQR$!"
+      },
+      {
+        "type": "concept",
+        "title": "Lendo Assimetria e Comparando Boxplots no ENEM",
+        "intuition": "Em um boxplot, **caixa estreita = dados concentrados**; **caixa larga = dados espalhados**! Atenção: se o trecho de $Q_2$ até $Q_3$ (ou a haste superior) é muito mais comprido do que o lado inferior, a distribuição tem **assimetria positiva (cauda longa à direita)** — o que puxa a **média para cima da mediana** ($\\bar{x} > Q_2$)!",
+        "formalDefinition": "Como calcular $Q_1$ e $Q_3$ em um rol ordenado: encontre primeiro a mediana $Q_2$; em seguida, $Q_1$ é a **mediana da metade inferior** e $Q_3$ é a **mediana da metade superior** (excluindo o elemento central único quando $n$ é ímpar — método padrão de Tukey)."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão compara distribuições via boxplot ou tabela de quartis, ou pergunta qual medida sofre maior impacto de um valor extremo (outlier).",
+        "rule": "1) Lembre que **cada quarto do boxplot tem $25\\%$ das observações** — trecho curto significa **alta densidade**, NÃO menos elementos! 2) Diante de **outliers** (salários milionários, picos isolados), prefira **mediana ($Q_2$) e $IQR$** à média e amplitude total!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t08-l05-ex01",
+      "title": "Calculando Q₁, Q₂, Q₃, IQR e testando a presença de outliers",
+      "statement": "Os tempos (em minutos) de atendimento em um posto de saúde para 9 pacientes, já em ordem crescente, foram: 8, 10, 12, 14, 15, 16, 18, 20, 42. Determine Q₁, Q₂, Q₃, o IQR e verifique se 42 minutos é um outlier pela regra de 1,5·IQR.",
+      "extractedData": [
+        "Rol ordenado ($n = 9$): $8, 10, 12, 14, \\mathbf{15}, 16, 18, 20, 42$"
+      ],
+      "strategy": "Identificar $Q_2$ (5º termo), obter $Q_1$ e $Q_3$ como medianas das metades inferior e superior (4 termos cada), calcular $IQR$ e o limite superior $L_{\\sup} = Q_3 + 1{,}5\\cdot IQR$.",
+      "steps": [
+        {
+          "reasoning": "Extraímos $Q_2$, $Q_1$ (média de $10$ e $12$) e $Q_3$ (média de $18$ e $20$):",
+          "expression": "$Q_2 = 15; \\qquad Q_1 = \\frac{10 + 12}{2} = 11; \\qquad Q_3 = \\frac{18 + 20}{2} = 19 \\implies IQR = 19 - 11 = 8$"
+        },
+        {
+          "reasoning": "Calculamos o limite superior de Tukey e comparamos com $42$:",
+          "expression": "$L_{\\sup} = Q_3 + 1{,}5 \\cdot IQR = 19 + 1{,}5(8) = 19 + 12 = 31 < 42 \\implies 42\\text{ é outlier!}$"
+        }
+      ],
+      "sanityCheck": "O limite inferior é $11 - 12 = -1$ (logo $8$ não é outlier), e $42$ excede $31$ com folga — exatamente um valor atípico que puxa a média ($17{,}2$) acima da mediana ($15$) ✓!",
+      "conclusion": "Q₁ = 11, Q₂ = 15, Q₃ = 19, IQR = 8 e o tempo 42 min é classificado como outlier."
+    },
+    {
+      "id": "mat-n3-t08-l05-ex02",
+      "title": "Comparando consistência e desempenho via resumo de 5 números (boxplot)",
+      "statement": "Duas máquinas (X e Y) têm seus diâmetros de peças (em mm) resumidos pelos cinco números [mín, Q₁, Q₂, Q₃, máx]: Máquina X = [18, 19, 20, 21, 25] e Máquina Y = [17, 18, 20, 23, 24]. Qual máquina tem menor dispersão nos 50% centrais das peças e qual tem menor amplitude total?",
+      "extractedData": [
+        "Máquina X: $\\text{mín}=18$, $Q_1=19$, $Q_2=20$, $Q_3=21$, $\\text{máx}=25$",
+        "Máquina Y: $\\text{mín}=17$, $Q_1=18$, $Q_2=20$, $Q_3=23$, $\\text{máx}=24$"
+      ],
+      "strategy": "Comparar $IQR = Q_3 - Q_1$ (dispersão dos $50\\%$ centrais) e $A = \\text{máx} - \\text{mín}$ (amplitude total) das duas máquinas.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o intervalo interquartil ($IQR$) de cada máquina:",
+          "expression": "$IQR_X = 21 - 19 = 2\\text{ mm}; \\qquad IQR_Y = 23 - 18 = 5\\text{ mm}$"
+        },
+        {
+          "reasoning": "Calculamos a amplitude total ($A = \\text{máx} - \\text{mín}$) de cada máquina:",
+          "expression": "$A_X = 25 - 18 = 7\\text{ mm}; \\qquad A_Y = 24 - 17 = 7\\text{ mm}$"
+        }
+      ],
+      "sanityCheck": "Ambas têm a mesma mediana ($20$) e a mesma amplitude total ($7$), mas o $IQR$ revela que a Máquina X é muito mais consistente nos $50\\%$ centrais ($2\\text{ mm}$ vs. $5\\text{ mm}$) ✓!",
+      "conclusion": "A Máquina X tem menor dispersão nos 50% centrais (IQR = 2 mm vs. 5 mm), e ambas empatam na amplitude total (7 mm)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t08-l05-tr01",
+      "title": "Achar que um segmento mais comprido no boxplot contém 'mais dados'",
+      "mistake": "Olhar para um boxplot onde a haste superior ($Q_3$ ao máximo) é muito maior que a caixa e afirmar que \"há mais observações acima de $Q_3$ do que entre $Q_1$ e $Q_2$\".",
+      "fix": "**Cada um dos $4$ trechos do boxplot contém exatamente $25\\%$ das observações!** Um trecho longo significa dados **mais espalhados** (menor densidade), nunca mais elementos!"
+    },
+    {
+      "id": "mat-n3-t08-l05-tr02",
+      "title": "Ler a linha interna da caixa do boxplot como sendo a MÉDIA",
+      "mistake": "Confundir o traço que divide a caixa do boxplot com a média aritmética da amostra.",
+      "fix": "No boxplot clássico, o traço interno da caixa é sempre a **MEDIANA ($Q_2$)** — a média só aparece se o gráfico indicar explicitamente um símbolo extra (como um `×` ou ponto) na legenda!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t08-l05-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Em um gráfico boxplot construído a partir de $400$ medições distintas, quantas medições estão situadas dentro da caixa (entre $Q_1$ e $Q_3$)?",
+      "options": {
+        "A": "$100$.",
+        "B": "$200$.",
+        "C": "$300$.",
+        "D": "$150$.",
+        "E": "Depende da largura visual da caixa."
+      },
+      "answer": "B",
+      "resolution": "Por definição de quartis, $Q_1$ marca $25\\%$ e $Q_3$ marca $75\\%$ dos dados; portanto o intervalo $[Q_1, Q_3]$ reúne sempre os **$50\\%$ centrais** das observações: $50\\%$ de $400 = 200$ medições (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l05-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Para o conjunto de $8$ valores ordenados $\\{4, 6, 8, 10, 12, 16, 20, 24\\}$, o intervalo interquartil ($IQR = Q_3 - Q_1$) vale:",
+      "options": {
+        "A": "$10$.",
+        "B": "$12$.",
+        "C": "$11$.",
+        "D": "$20$.",
+        "E": "$9$."
+      },
+      "answer": "C",
+      "resolution": "Dividindo os $8$ dados ao meio: metade inferior $\\{4, 6, 8, 10\\} \\implies Q_1 = (6+8)/2 = 7$; metade superior $\\{12, 16, 20, 24\\} \\implies Q_3 = (16+20)/2 = 18$. Logo $IQR = 18 - 7 = 11$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l05-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Uma amostra tem $Q_1 = 20$ e $Q_3 = 32$. Pela regra de Tukey ($1{,}5 \\cdot IQR$), a partir de qual valor superior uma observação passa a ser classificada como **outlier**?",
+      "options": {
+        "A": "Acima de $44$.",
+        "B": "Acima de $48$.",
+        "C": "Acima de $38$.",
+        "D": "Acima de $50$.",
+        "E": "Acima de $54$."
+      },
+      "answer": "D",
+      "resolution": "Temos $IQR = 32 - 20 = 12$. O limite superior de Tukey é $L_{\\sup} = Q_3 + 1{,}5 \\cdot IQR = 32 + 1{,}5(12) = 32 + 18 = 50$ — qualquer valor acima de $50$ é outlier (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t08-l05-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "command": "Se o maior salário de uma empresa de $51$ funcionários (que já era o maior valor da lista) for multiplicado por $10$, quais medidas estatísticas permanecem **exatamente inalteradas**?",
+      "options": {
+        "A": "Média aritmética e desvio-padrão.",
+        "B": "Amplitude total e variância.",
+        "C": "Média aritmética e mediana.",
+        "D": "Amplitude total e intervalo interquartil.",
+        "E": "Mediana ($Q_2$) e intervalo interquartil ($IQR$)."
+      },
+      "answer": "E",
+      "resolution": "Aumentar apenas o valor máximo não altera a posição central ($26$º termo = $Q_2$) nem os quartis $Q_1$ ($13$º) e $Q_3$ ($39$º); logo tanto a mediana quanto o $IQR = Q_3 - Q_1$ permanecem rigorosamente inalterados (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t08-l05-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Um levantamento das notas de $200$ candidatos em uma prova de seleção apresentou o seguinte resumo dos $5$ números: $\\text{mín} = 28$, $Q_1 = 54$, $Q_2 = 66$, $Q_3 = 78$ e $\\text{máx} = 96$. Serão chamados para a segunda fase todos os candidatos com nota igual ou superior a $78$.",
+      "command": "A quantidade aproximada de candidatos chamados para a segunda fase e o intervalo interquartil ($IQR$) das notas são, respectivamente:",
+      "options": {
+        "A": "$50$ candidatos e $IQR = 24$.",
+        "B": "$150$ candidatos e $IQR = 24$.",
+        "C": "$50$ candidatos e $IQR = 68$.",
+        "D": "$100$ candidatos e $IQR = 24$.",
+        "E": "$50$ candidatos e $IQR = 12$."
+      },
+      "answer": "A",
+      "resolution": "A nota $78$ é exatamente o $3$º quartil ($Q_3$), deixando $25\\%$ dos candidatos acima ou igual a ela: $25\\%$ de $200 = 50$ candidatos. Já o intervalo interquartil vale $IQR = Q_3 - Q_1 = 78 - 54 = 24$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t08-l05-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "O departamento de logística comparou os tempos de entrega (em horas) de três transportadoras usando seus respectivos boxplots ($[\\text{mín}, Q_1, Q_2, Q_3, \\text{máx}]$): Transp. A $= [10, 18, 22, 26, 40]$; Transp. B $= [12, 16, 22, 30, 34]$; Transp. C $= [14, 20, 25, 27, 35]$. O critério da empresa é escolher a transportadora que apresente **mediana no máximo $22\\text{ h}$** e, entre as elegíveis, o **menor intervalo interquartil ($IQR$)**.",
+      "command": "Qual transportadora atende ao critério da empresa e qual é o seu $IQR$?",
+      "options": {
+        "A": "Transportadora C, com $IQR = 7\\text{ h}$.",
+        "B": "Transportadora A, com $IQR = 8\\text{ h}$.",
+        "C": "Transportadora B, com $IQR = 14\\text{ h}$.",
+        "D": "Transportadora A, com $IQR = 30\\text{ h}$.",
+        "E": "Transportadora B, com $IQR = 22\\text{ h}$."
+      },
+      "answer": "B",
+      "resolution": "Primeiro aplicamos o filtro de mediana $\\le 22\\text{ h}$: a Transp. C é eliminada ($Q_2 = 25 > 22$)! Entre A e B, comparamos os $IQR$: $IQR_A = 26 - 18 = 8\\text{ h}$ e $IQR_B = 30 - 16 = 14\\text{ h}$. Logo vence a Transportadora A com $IQR = 8\\text{ h}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l05-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H27",
+      "context": "Em um estudo sobre a renda mensal de uma cidade, o boxplot dos dados revelou $Q_1 = \\text{R\\$ } 1\\,800$, $Q_2 = \\text{R\\$ } 2\\,600$, $Q_3 = \\text{R\\$ } 4\\,200$ e diversos outliers superiores chegando a R\\$ 80 000.",
+      "command": "Com base exclusivamente nessa estrutura assimétrica à direita, qual conclusão estatística é necessariamente verdadeira?",
+      "options": {
+        "A": "Há mais moradores ganhando acima de R\\$ 4 200 do que abaixo de R\\$ 1 800.",
+        "B": "A mediana é maior que a média aritmética das rendas.",
+        "C": "Pelo menos $50\\%$ dos moradores têm renda entre R\\$ 1 800 e R\\$ 4 200, e a média tende a ser puxada acima da mediana de R\\$ 2 600.",
+        "D": "Exatamente $75\\%$ dos moradores ganham acima de R\\$ 4 200.",
+        "E": "O intervalo interquartil ($IQR$) é R\\$ 78 200."
+      },
+      "answer": "C",
+      "resolution": "Por definição, a caixa $[Q_1, Q_3] = [1\\,800;\\; 4\\,200]$ concentra os $50\\%$ centrais dos moradores, e a cauda longa à direita com outliers altos puxa a média aritmética para cima da mediana ($\\bar{x} > Q_2$, alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l05-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Em um ensaio de resistência de materiais, $11$ barras apresentaram as seguintes cargas de ruptura (em kN), já ordenadas: $40, 44, 46, 48, 50, 52, 54, 56, 58, 60, x$. O engenheiro descartará a barra $x$ se ela for classificada como outlier superior pela regra $x > Q_3 + 1{,}5\\cdot IQR$.",
+      "command": "Qual é o **menor valor inteiro** de $x$ (com $x \\ge 60$) que fará essa barra ser descartada como outlier?",
+      "options": {
+        "A": "$70$.",
+        "B": "$73$.",
+        "C": "$75$.",
+        "D": "$77$.",
+        "E": "$80$."
+      },
+      "answer": "D",
+      "resolution": "Para $n = 11$, a mediana $Q_2$ é o 6º termo ($52$). A metade inferior tem $5$ termos ($40, 44, \\mathbf{46}, 48, 50 \\implies Q_1 = 46$) e a metade superior tem $5$ termos ($54, 56, \\mathbf{58}, 60, x \\implies Q_3 = 58$). Logo $IQR = 58 - 46 = 12$ e $L_{\\sup} = 58 + 1{,}5(12) = 58 + 18 = 76$. Para superar estritamente $76$, o menor inteiro é $x = 77$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t08-l05-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Um hospital sorteou aleatoriamente $2$ prontuários independentes (com reposição) de uma grande base de tempos de espera cujo boxplot apresenta $Q_1 = 15\\text{ min}$, $Q_2 = 25\\text{ min}$ e $Q_3 = 40\\text{ min}$ (distribuição contínua sem empates nos quartis).",
+      "command": "Qual é a probabilidade de que **exatamente um** dos dois prontuários sorteados tenha tempo de espera **superior a $40\\text{ min}$**?",
+      "options": {
+        "A": "$1/16$.",
+        "B": "$3/16$.",
+        "C": "$1/4$.",
+        "D": "$9/16$.",
+        "E": "$3/8$."
+      },
+      "answer": "E",
+      "resolution": "Integrando quartis com Binomial! Como $40\\text{ min} = Q_3$, a probabilidade de um prontuário estar acima de $40\\text{ min}$ é $p = 25\\% = 1/4$ (e abaixo é $q = 3/4$). Para exatamente $1$ sucesso em $n = 2$ sorteios independentes: $P(X = 1) = \\binom{2}{1}\\left(\\frac{1}{4}\\right)\\left(\\frac{3}{4}\\right) = 2 \\cdot \\frac{3}{16} = \\frac{3}{8}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t08-l05-ak01",
+      "kind": "definicao",
+      "front": "Quais são os 5 números que definem um gráfico **boxplot (diagrama de caixa)**?",
+      "back": "Mínimo, $1$º quartil ($Q_1$), mediana ($Q_2$), $3$º quartil ($Q_3$) e máximo (excluindo eventuais outliers marcados à parte)."
+    },
+    {
+      "id": "mat-n3-t08-l05-ak02",
+      "kind": "formula",
+      "front": "O que é o **intervalo interquartil ($IQR$)** e qual porcentagem dos dados ele abrange?",
+      "back": "$IQR = Q_3 - Q_1$: mede a dispersão (largura da caixa) dos **$50\\%$ centrais** das observações."
+    },
+    {
+      "id": "mat-n3-t08-l05-ak03",
+      "kind": "formula",
+      "front": "Qual é o critério de Tukey para classificar uma observação como **outlier** (valor atípico)?",
+      "back": "Qualquer valor abaixo de **$Q_1 - 1{,}5\\cdot IQR$** ou acima de **$Q_3 + 1{,}5\\cdot IQR$**."
+    },
+    {
+      "id": "mat-n3-t08-l05-ak04",
+      "kind": "pegadinha",
+      "front": "Em um boxplot, um segmento mais comprido (ex.: entre $Q_3$ e o máximo) indica que há mais elementos naquela faixa?",
+      "back": "**Não!** Cada um dos $4$ trechos ($\\text{mín}\\to Q_1$, $Q_1\\to Q_2$, $Q_2\\to Q_3$, $Q_3\\to \\text{máx}$) contém **exatamente $25\\%$ dos dados**; trecho longo significa dados mais espalhados."
+    },
+    {
+      "id": "mat-n3-t08-l05-ak05",
+      "kind": "relacao",
+      "front": "Por que mediana ($Q_2$) e $IQR$ são preferíveis à média e amplitude quando existem outliers na amostra?",
+      "back": "Porque **$Q_2$ e $IQR$ são medidas robustas** (dependem apenas das posições centrais), enquanto um único valor extremo distorce drasticamente a média, a amplitude e o desvio-padrão."
+    },
+    {
+      "id": "mat-n3-t08-l05-ak06",
+      "kind": "relacao",
+      "front": "Em uma distribuição com assimetria positiva (cauda longa à direita, como distribuição de renda), qual é a relação típica entre média e mediana?",
+      "back": "A cauda longa à direita puxa a média para cima: tipicamente **$\\text{média} > \\text{mediana } (Q_2)$**."
+    }
+  ]
+}

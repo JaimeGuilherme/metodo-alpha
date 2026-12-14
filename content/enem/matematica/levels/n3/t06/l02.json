@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t06-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t06",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Multiplicação de matrizes aplicada a custos, estoque e conectividade",
+  "subtitle": "Compatibilidade (m × p)·(p × n) = (m × n), produto linha × coluna, não comutatividade e matriz de adjacência A²",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Verificar a condição de existência do produto matricial $A_{m \\times p} \\cdot B_{p \\times n} = C_{m \\times n}$ (dimensões internas iguais) e prever a ordem e o significado físico das linhas e colunas da matriz resultante.",
+    "Calcular qualquer entrada $c_{ij} = \\sum_{k=1}^{p} a_{ik} b_{kj}$ multiplicando a linha $i$ de $A$ pela coluna $j$ de $B$, compreendendo por que $AB \\neq BA$ em geral.",
+    "Aplicar multiplicação de matrizes em problemas clássicos do ENEM: custo total de receitas/combos, consumo de insumos e contagem de caminhos de $2$ etapas via $A^2$."
+  ],
+  "prerequisites": [
+    "mat-n3-t06-l01"
+  ],
+  "theory": {
+    "hook": "Uma padaria fabrica $3$ tipos de bolo usando $4$ ingredientes (matriz $3 \\times 4$), e $2$ fornecedores oferecem preços diferentes para esses $4$ ingredientes (matriz $4 \\times 2$). Multiplicando essas duas matrizes, você obtém em uma única tabela $3 \\times 2$ o **custo exato de cada bolo em cada fornecedor**! É assim que o ENEM cobra multiplicação de matrizes: cruzando duas tabelas por um elo em comum.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Condição de Compatibilidade e Regra Linha × Coluna",
+        "latex": "A_{m \\times p} \\cdot B_{p \\times n} = C_{m \\times n}, \\qquad c_{ij} = \\sum_{k=1}^{p} a_{ik}\\,b_{kj} = a_{i1}b_{1j} + a_{i2}b_{2j} + \\dots + a_{ip}b_{pj}",
+        "variables": [
+          {
+            "symbol": "p",
+            "meaning": "Elo comum: número de colunas de A, que DEVE ser igual ao número de linhas de B",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "m \\times n",
+            "meaning": "Ordem da matriz produto C: herda as linhas de A (m) e as colunas de B (n)",
+            "unitSI": "adimensional"
+          },
+          {
+            "symbol": "c_{ij}",
+            "meaning": "Produto escalar da linha i de A pela coluna j de B",
+            "unitSI": "unid. composta"
+          }
+        ],
+        "proportionality": "A dimensão interna $p$ \"desaparece\" na multiplicação — no exemplo dos bolos, $(\\text{Bolos} \\times \\text{Ingredientes}) \\cdot (\\text{Ingredientes} \\times \\text{Fornecedores}) = (\\text{Bolos} \\times \\text{Fornecedores})$!",
+        "conditions": "A multiplicação de matrizes **NÃO é comutativa**: em geral $AB \\neq BA$, e muitas vezes $AB$ existe enquanto $BA$ sequer está definido! Além disso, $A \\cdot I = I \\cdot A = A$ (a identidade é o elemento neutro)."
+      },
+      {
+        "type": "concept",
+        "title": "Visualização Linha × Coluna e Matriz de Conectividade (A²)",
+        "intuition": "Para achar uma única entrada $c_{ij}$ de $C = AB$, deslize o dedo da esquerda para a direita na **linha $i$ de $A$** e de cima para baixo na **coluna $j$ de $B$**, multiplicando par a par e somando tudo.",
+        "formalDefinition": "Em redes de transporte ou comunicação, a **matriz de adjacência $A$** registra em $a_{ij}$ o número de ligações diretas (em $1$ etapa) de $i$ até $j$. Ao elevar a matriz ao quadrado ($A^2 = A \\cdot A$), a entrada $(A^2)_{ij}$ fornece exatamente o **número de caminhos em $2$ etapas** saindo de $i$ e chegando a $j$!",
+        "figure": {
+          "src": "figures/n3-t06-multiplicacao-matrizes.svg",
+          "alt": "Diagrama da multiplicação de uma matriz A (2×3) por uma matriz B (3×2) resultando em C (2×2), destacando a linha 1 de A combinada com a coluna 2 de B para formar c12 = a11·b12 + a12·b22 + a13·b32."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá duas tabelas (ex.: matriz P de produtos × insumos e matriz Q de insumos × custos) e pergunta qual produto matricial (P·Q, Q·P, P·Qᵀ ou Pᵀ·Q) gera a tabela desejada.",
+        "rule": "Escreva as **unidades das linhas e colunas** de cada matriz: o nome que precisa cancelar (o elo comum) tem que ficar nas **colunas da 1ª matriz** e nas **linhas da 2ª matriz**! Se estiver invertido em uma delas, aplique a transposta ($^T$)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t06-l02-ex01",
+      "title": "Custo total de kits usando produto matricial",
+      "statement": "Uma papelaria monta 2 kits de material: o Kit 1 leva 3 cadernos e 2 canetas; o Kit 2 leva 2 cadernos e 5 canetas. O fornecedor X cobra R\\$ 12 por caderno e R\\$ 3 por caneta; o fornecedor Y cobra R\\$ 10 por caderno e R\\$ 4 por caneta. Calcule o custo do Kit 2 no fornecedor Y por multiplicação de matrizes.",
+      "extractedData": [
+        "Matriz $K_{2 \\times 2}$ (Kits × Itens): linha 1 = $(3, 2)$, linha 2 = $(2, 5)$",
+        "Matriz $P_{2 \\times 2}$ (Itens × Fornecedores): coluna X = $(12, 3)^T$, coluna Y = $(10, 4)^T$",
+        "Produto $C = K \\cdot P$ (Kits × Fornecedores); queremos $c_{22}$"
+      ],
+      "strategy": "Multiplicar a linha $2$ de $K$ (Kit 2) pela coluna $2$ de $P$ (Fornecedor Y).",
+      "steps": [
+        {
+          "reasoning": "Verificamos a compatibilidade: $(\\text{Kits} \\times \\text{Itens})_{2 \\times 2} \\cdot (\\text{Itens} \\times \\text{Forn.})_{2 \\times 2} = (\\text{Kits} \\times \\text{Forn.})_{2 \\times 2}$.",
+          "expression": "$c_{22} = k_{21}\\,p_{12} + k_{22}\\,p_{22}$"
+        },
+        {
+          "reasoning": "Substituímos os valores da linha $2$ de $K$ $(2, 5)$ e da coluna $2$ de $P$ $(10, 4)$:",
+          "expression": "$c_{22} = 2 \\cdot 10 + 5 \\cdot 4 = 20 + 20 = 40$"
+        }
+      ],
+      "sanityCheck": "2 cadernos a R\\$ 10 = R\\$ 20; 5 canetas a R\\$ 4 = R\\$ 20; total = R\\$ 40 ✓!",
+      "conclusion": "O custo do Kit 2 no fornecedor Y é R\\$ 40,00."
+    },
+    {
+      "id": "mat-n3-t06-l02-ex02",
+      "title": "Contando rotas em 2 etapas com a matriz de adjacência A²",
+      "statement": "Três servidores (1, 2 e 3) estão conectados segundo a matriz de adjacência A = [[0, 1, 1], [1, 0, 1], [0, 1, 0]], onde a_ij = 1 indica link direto de i para j. Quantas rotas de exatamente 2 saltos existem saindo do servidor 1 e chegando ao servidor 2?",
+      "extractedData": [
+        "Linha 1 de $A$: $(0, 1, 1)$ (links saindo de 1)",
+        "Coluna 2 de $A$: $(1, 0, 1)^T$ (links chegando em 2)",
+        "Rotas em $2$ saltos de $1$ para $2$ = entrada $(A^2)_{12}$"
+      ],
+      "strategy": "Calcular diretamente a entrada $(1, 2)$ de $A^2 = A \\cdot A$ multiplicando a linha $1$ pela coluna $2$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos a regra linha $1$ de $A$ $\\times$ coluna $2$ de $A$:",
+          "expression": "$(A^2)_{12} = a_{11}a_{12} + a_{12}a_{22} + a_{13}a_{32}$"
+        },
+        {
+          "reasoning": "Substituímos as entradas correspondentes:",
+          "expression": "$(A^2)_{12} = 0\\cdot 1 + 1\\cdot 0 + 1\\cdot 1 = 0 + 0 + 1 = 1$"
+        }
+      ],
+      "sanityCheck": "De $1$ saímos para $2$ ou $3$. De $2$ não há laço para $2$; de $3$ há link para $2$. Logo só existe $1$ rota de $2$ saltos: $1 \\to 3 \\to 2$ ✓!",
+      "conclusion": "Existe exatamente 1 rota de 2 saltos do servidor 1 para o servidor 2."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t06-l02-tr01",
+      "title": "Multiplicar matrizes entrada por entrada (como na soma)",
+      "mistake": "Calcular $(AB)_{ij} = a_{ij} \\cdot b_{ij}$ em vez de multiplicar linha $i$ de $A$ por coluna $j$ de $B$.",
+      "fix": "Na multiplicação matricial padrão, **cada entrada é uma soma de produtos** (linha inteira de $A$ contra coluna inteira de $B$)."
+    },
+    {
+      "id": "mat-n3-t06-l02-tr02",
+      "title": "Assumir que AB = BA (comutatividade)",
+      "mistake": "Inverter a ordem dos fatores em $AB$ achando que dá a mesma matriz, ou expandir $(A + B)^2 = A^2 + 2AB + B^2$ (o correto é $A^2 + AB + BA + B^2$!).",
+      "fix": "Sempre respeite a **ordem esquerda $\\times$ direita**! Trocar $A$ e $B$ de posição altera o resultado ou até inviabiliza o produto."
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t06-l02-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Se $A$ tem ordem $3 \\times 5$ e $B$ tem ordem $5 \\times 2$, qual é a ordem da matriz produto $C = A \\cdot B$?",
+      "options": {
+        "A": "$5 \\times 5$.",
+        "B": "$3 \\times 2$.",
+        "C": "$2 \\times 3$.",
+        "D": "$3 \\times 5$.",
+        "E": "O produto não existe."
+      },
+      "answer": "B",
+      "resolution": "Como as dimensões internas coincidem ($5 = 5$), o produto existe e herda as dimensões externas: $(3 \\times 5) \\cdot (5 \\times 2) = 3 \\times 2$."
+    },
+    {
+      "id": "mat-n3-t06-l02-f02",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Dadas as matrizes $A = \\begin{pmatrix} 2 & 1 \\\\ 0 & 3 \\end{pmatrix}$ e $B = \\begin{pmatrix} 4 & -1 \\\\ 2 & 5 \\end{pmatrix}$, o elemento $c_{12}$ do produto $C = AB$ é:",
+      "options": {
+        "A": "$10$.",
+        "B": "$15$.",
+        "C": "$-1$.",
+        "D": "$3$.",
+        "E": "$7$."
+      },
+      "answer": "D",
+      "resolution": "Linha $1$ de $A$ é $(2, 1)$ e coluna $2$ de $B$ é $(-1, 5)^T$. Logo $c_{12} = 2(-1) + 1(5) = -2 + 5 = 3$."
+    },
+    {
+      "id": "mat-n3-t06-l02-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Considere $A_{2 \\times 3}$, $B_{4 \\times 3}$ e $C_{2 \\times 4}$. Qual dos produtos abaixo está **bem definido** e gera uma matriz $2 \\times 2$?",
+      "options": {
+        "A": "$A \\cdot B$.",
+        "B": "$B \\cdot C$.",
+        "C": "$A \\cdot C$.",
+        "D": "$A^T \\cdot B$.",
+        "E": "$A \\cdot B^T \\cdot C^T$."
+      },
+      "answer": "E",
+      "resolution": "Verificando as dimensões: $A$ ($2 \\times 3$), $B^T$ ($3 \\times 4$) e $C^T$ ($4 \\times 2$). Logo $(2 \\times 3) \\cdot (3 \\times 4) \\cdot (4 \\times 2) = 2 \\times 2$!"
+    },
+    {
+      "id": "mat-n3-t06-l02-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Para a matriz $M = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$, a matriz $M^2$ é igual a:",
+      "options": {
+        "A": "$\\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix}$.",
+        "B": "$\\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$.",
+        "C": "$\\begin{pmatrix} 2 & 4 \\\\ 0 & 2 \\end{pmatrix}$.",
+        "D": "$\\begin{pmatrix} 1 & 4 \\\\ 4 & 1 \\end{pmatrix}$.",
+        "E": "$\\begin{pmatrix} 1 & 0 \\\\ 4 & 1 \\end{pmatrix}$."
+      },
+      "answer": "A",
+      "resolution": "$M^2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}\\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1\\cdot 1 + 2\\cdot 0 & 1\\cdot 2 + 2\\cdot 1 \\\\ 0\\cdot 1 + 1\\cdot 0 & 0\\cdot 2 + 1\\cdot 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix}$."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t06-l02-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C6-H25",
+      "context": "Uma indústria produz $3$ modelos de bateria ($M_1, M_2, M_3$) utilizando $2$ metais (lítio e cobalto). A matriz $Q = \\begin{pmatrix} 4 & 1 \\\\ 3 & 2 \\\\ 5 & 2 \\end{pmatrix}$ indica a massa (em kg) de cada metal (colunas) por lote de cada modelo (linhas). A matriz $C = \\begin{pmatrix} 80 & 75 \\\\ 120 & 130 \\end{pmatrix}$ traz o preço por kg de lítio (linha 1) e cobalto (linha 2) nos fornecedores Alpha (coluna 1) e Beta (coluna 2).",
+      "command": "Qual é o custo de produção de um lote do modelo $M_2$ comprando todos os metais no fornecedor Beta?",
+      "options": {
+        "A": "R\\$ 480,00.",
+        "B": "R\\$ 485,00.",
+        "C": "R\\$ 500,00.",
+        "D": "R\\$ 635,00.",
+        "E": "R\\$ 455,00."
+      },
+      "answer": "B",
+      "resolution": "O produto $Q \\cdot C$ tem linhas = modelos e colunas = fornecedores. Para $M_2$ (linha $2$ de $Q$: $(3, 2)$) e fornecedor Beta (coluna $2$ de $C$: $(75, 130)^T$): $3 \\cdot 75 + 2 \\cdot 130 = 225 + 260 = \\text{R\\$ } 485{,}00$."
+    },
+    {
+      "id": "mat-n3-t06-l02-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C6-H24",
+      "context": "Uma nutricionista montou duas tabelas matriciais: a matriz $A_{4 \\times 3}$ indica a quantidade de cada nutriente (colunas: proteínas, carboidratos, lipídios) presente em cada alimento (linhas: $4$ alimentos); e a matriz $B_{2 \\times 4}$ indica quantas porções de cada um dos $4$ alimentos (colunas) entram em cada dieta (linhas: Dieta 1 e Dieta 2).",
+      "command": "Para gerar uma tabela que exiba o total de cada nutriente (colunas) consumido em cada dieta (linhas), a operação matricial correta é:",
+      "options": {
+        "A": "$A \\cdot B$, de ordem $4 \\times 4$.",
+        "B": "$A \\cdot B^T$, de ordem $3 \\times 2$.",
+        "C": "$B \\cdot A$, de ordem $2 \\times 3$.",
+        "D": "$B^T \\cdot A$, de ordem $4 \\times 3$.",
+        "E": "$A^T \\cdot B$, de ordem $3 \\times 4$."
+      },
+      "answer": "C",
+      "resolution": "Escrevendo as unidades: $B$ é $(\\text{Dietas} \\times \\text{Alimentos})_{2 \\times 4}$ e $A$ é $(\\text{Alimentos} \\times \\text{Nutrientes})_{4 \\times 3}$. O produto $B \\cdot A$ cancela \"Alimentos\" e produz $(\\text{Dietas} \\times \\text{Nutrientes})_{2 \\times 3}$!"
+    },
+    {
+      "id": "mat-n3-t06-l02-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um campeonato de futebol de $4$ times, cada vitória vale $3$ pontos, cada empate vale $1$ ponto e cada derrota vale $0$ ponto. O desempenho dos times é dado pela matriz $D_{4 \\times 3}$ (linhas = times, colunas = vitórias, empates, derrotas). O time $3$ teve $4$ vitórias, $3$ empates e $2$ derrotas, e a pontuação é calculada por $P = D \\cdot V$, onde $V = \\begin{pmatrix} 3 \\\\ 1 \\\\ 0 \\end{pmatrix}$.",
+      "command": "A pontuação do time $3$ (elemento $p_{31}$) e a ordem da matriz $P$ são, respectivamente:",
+      "options": {
+        "A": "$15$ pontos e ordem $3 \\times 1$.",
+        "B": "$14$ pontos e ordem $4 \\times 1$.",
+        "C": "$17$ pontos e ordem $4 \\times 1$.",
+        "D": "$15$ pontos e ordem $4 \\times 1$.",
+        "E": "$15$ pontos e ordem $1 \\times 4$."
+      },
+      "answer": "D",
+      "resolution": "$D_{4 \\times 3} \\cdot V_{3 \\times 1} = P_{4 \\times 1}$. Para o time $3$: $p_{31} = 4(3) + 3(1) + 2(0) = 12 + 3 + 0 = 15$ pontos."
+    },
+    {
+      "id": "mat-n3-t06-l02-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C6-H25",
+      "context": "Uma malha de transporte une $4$ terminais ($1, 2, 3, 4$) com voos diretos representados pela matriz de adjacência $A = \\begin{pmatrix} 0 & 1 & 1 & 0 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 1 & 0 & 1 \\\\ 1 & 0 & 1 & 0 \\end{pmatrix}$, onde $a_{ij} = 1$ indica que existe voo direto de $i$ para $j$.",
+      "command": "O número de itinerários distintos com exatamente **uma escala** (isto é, $2$ voos seguidos) saindo do terminal $2$ e chegando ao terminal $3$ é:",
+      "options": {
+        "A": "$0$.",
+        "B": "$1$.",
+        "C": "$3$.",
+        "D": "$4$.",
+        "E": "$2$."
+      },
+      "answer": "E",
+      "resolution": "O número de itinerários de $2$ voos de $2$ para $3$ é a entrada $(A^2)_{23}$. Multiplicamos a linha $2$ de $A$ $(1, 0, 1, 1)$ pela coluna $3$ de $A$ $(1, 1, 0, 1)^T$: $1\\cdot 1 + 0\\cdot 1 + 1\\cdot 0 + 1\\cdot 1 = 1 + 0 + 0 + 1 = 2$ (as rotas $2 \\to 1 \\to 3$ e $2 \\to 4 \\to 3$)."
+    },
+    {
+      "id": "mat-n3-t06-l02-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um algoritmo de criptografia linear, um vetor de dois números é codificado pela matriz $M = \\begin{pmatrix} 2 & k \\\\ 1 & 3 \\end{pmatrix}$ e decodificado por $N = \\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$. Para uma chave auxiliar, exige-se que o produto $M \\cdot N$ tenha o elemento da linha $1$ e coluna $2$ igual a zero.",
+      "command": "O valor do parâmetro $k$ que satisfaz essa condição é:",
+      "options": {
+        "A": "$1$.",
+        "B": "$2$.",
+        "C": "$3$.",
+        "D": "$-1$.",
+        "E": "$0{,}5$."
+      },
+      "answer": "A",
+      "resolution": "A entrada $(1, 2)$ de $M \\cdot N$ é o produto da linha $1$ de $M$ $(2, k)$ pela coluna $2$ de $N$ $(-1, 2)^T$: $2(-1) + k(2) = 0 \\implies 2k = 2 \\implies k = 1$."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t06-l02-ak01",
+      "kind": "formula",
+      "front": "Qual é a condição de compatibilidade para existir o produto matricial $A \\cdot B$ e qual é a ordem da matriz resultante?",
+      "back": "O número de **colunas de $A$** deve ser igual ao número de **linhas de $B$**: $A_{m \\times p} \\cdot B_{p \\times n} = C_{m \\times n}$ (herda linhas de $A$ e colunas de $B$)."
+    },
+    {
+      "id": "mat-n3-t06-l02-ak02",
+      "kind": "formula",
+      "front": "Como se calcula a entrada $c_{ij}$ do produto matricial $C = A \\cdot B$?",
+      "back": "Multiplica-se cada elemento da **linha $i$ de $A$** pelo elemento correspondente da **coluna $j$ de $B$** e somam-se os produtos: $c_{ij} = \\sum_{k=1}^{p} a_{ik}b_{kj}$."
+    },
+    {
+      "id": "mat-n3-t06-l02-ak03",
+      "kind": "pegadinha",
+      "front": "A multiplicação de matrizes é comutativa ($AB = BA$)? E como expandir $(A + B)^2$?",
+      "back": "**Não!** Em geral $AB \\neq BA$. Por isso, $(A + B)^2 = A^2 + AB + BA + B^2$ (só vira $2AB$ se $A$ e $B$ comutarem)."
+    },
+    {
+      "id": "mat-n3-t06-l02-ak04",
+      "kind": "relacao",
+      "front": "Em uma matriz de adjacência $A$ (onde $a_{ij}$ conta ligações diretas de $i$ para $j$), o que representa a entrada $(A^2)_{ij}$?",
+      "back": "Representa o **número de caminhos distintos de exatamente $2$ etapas** (com $1$ escala intermediária) saindo do nó $i$ e chegando ao nó $j$."
+    },
+    {
+      "id": "mat-n3-t06-l02-ak05",
+      "kind": "relacao",
+      "front": "Como escolher rapidamente entre $PQ$, $QP$ ou $PQ^T$ em um problema contextualizado de tabelas?",
+      "back": "Alinhe as **unidades**: a categoria intermediária que deve sumir precisa estar nas **colunas da 1ª matriz** e nas **linhas da 2ª matriz**."
+    },
+    {
+      "id": "mat-n3-t06-l02-ak06",
+      "kind": "formula",
+      "front": "Qual é o resultado da transposta de um produto de matrizes $(AB)^T$?",
+      "back": "$(AB)^T = B^T \\cdot A^T$ — a transposta inverte a ordem dos fatores (regra da meia e do sapato)."
+    }
+  ]
+}

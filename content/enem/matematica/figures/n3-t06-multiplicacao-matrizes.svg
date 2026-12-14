@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <rect width="640" height="280" rx="14" fill="#0f172a"/>
+  <text x="320" y="28" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Multiplicacao de Matrizes: Linha de A x Coluna de B</text>
+
+  <!-- Matrix A (2x3) -->
+  <text x="118" y="60" text-anchor="middle" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Matriz A (2 x 3)</text>
+  <path d="M 46 72 L 38 72 L 38 172 L 46 172" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <path d="M 190 72 L 198 72 L 198 172 L 190 172" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <rect x="46" y="78" width="144" height="38" rx="6" fill="#0ea5e9" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="72" y="102" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="14" font-weight="700">a11</text>
+  <text x="118" y="102" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="14" font-weight="700">a12</text>
+  <text x="164" y="102" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="14" font-weight="700">a13</text>
+  <text x="72" y="150" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">a21</text>
+  <text x="118" y="150" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">a22</text>
+  <text x="164" y="150" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">a23</text>
+
+  <!-- Multiply dot -->
+  <circle cx="222" cy="122" r="3.5" fill="#f8fafc"/>
+
+  <!-- Matrix B (3x2) -->
+  <text x="302" y="60" text-anchor="middle" fill="#f59e0b" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Matriz B (3 x 2)</text>
+  <path d="M 254 72 L 246 72 L 246 196 L 254 196" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <path d="M 350 72 L 358 72 L 358 196 L 350 196" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <rect x="304" y="76" width="44" height="114" rx="6" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="278" y="102" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">b11</text>
+  <text x="326" y="102" text-anchor="middle" fill="#fef3c7" font-family="monospace" font-size="14" font-weight="700">b12</text>
+  <text x="278" y="140" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">b21</text>
+  <text x="326" y="140" text-anchor="middle" fill="#fef3c7" font-family="monospace" font-size="14" font-weight="700">b22</text>
+  <text x="278" y="178" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">b31</text>
+  <text x="326" y="178" text-anchor="middle" fill="#fef3c7" font-family="monospace" font-size="14" font-weight="700">b32</text>
+
+  <!-- Equals -->
+  <text x="390" y="128" text-anchor="middle" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="22" font-weight="700">=</text>
+
+  <!-- Matrix C (2x2) -->
+  <text x="506" y="60" text-anchor="middle" fill="#22c55e" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Produto C = A·B (2 x 2)</text>
+  <path d="M 436 72 L 428 72 L 428 172 L 436 172" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <path d="M 576 72 L 584 72 L 584 172 L 576 172" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <rect x="508" y="78" width="64" height="38" rx="6" fill="#22c55e" fill-opacity="0.24" stroke="#4ade80" stroke-width="1.8"/>
+  <text x="472" y="102" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">c11</text>
+  <text x="540" y="102" text-anchor="middle" fill="#dcfce7" font-family="monospace" font-size="15" font-weight="700">c12</text>
+  <text x="472" y="150" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">c21</text>
+  <text x="540" y="150" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">c22</text>
+
+  <!-- Compatibility & formula box -->
+  <rect x="34" y="212" width="572" height="52" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="320" y="233" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="13" font-weight="700">c12 = a11·b12 + a12·b22 + a13·b32   (Linha 1 de A · Coluna 2 de B)</text>
+  <text x="320" y="253" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="12">Compatibilidade: (m x p) · (p x n) = (m x n)  |  Dimensoes internas iguais (p = 3)</text>
+</svg>

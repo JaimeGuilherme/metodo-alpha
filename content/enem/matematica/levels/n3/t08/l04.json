@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t08-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t08",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Valor esperado (esperança matemática) e decisão sob incerteza",
+  "subtitle": "Esperança matemática E(X) = Σ xᵢ·pᵢ, lucro líquido esperado, jogo justo (E = 0) e comparação de seguros, planos e investimentos",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular o **valor esperado (esperança matemática)** $E(X) = \\sum_{i=1}^{k} x_i \\cdot p_i$ de qualquer variável aleatória discreta como uma média ponderada pelas probabilidades.",
+    "Distinguir **prêmio bruto esperado** de **lucro líquido esperado** (descontando o custo da aposta, bilhete ou seguro) e caracterizar um **jogo justo** ($E(\\text{lucro}) = 0$).",
+    "Tomar decisões racionais sob incerteza em contextos típicos do ENEM: comparar propostas comerciais, seguros, planos de garantia estendida, rifas e estratégias de chute com penalidade."
+  ],
+  "prerequisites": ["mat-n3-t08-l03"],
+  "theory": {
+    "hook": "Uma rifa custa R\\$ 10 e vende $100$ bilhetes para sortear um único prêmio de R\\$ 600. Vale a pena financeiramente jogar muitas vezes? Em média, cada bilhete retorna $600 \\cdot \\frac{1}{100} = \\text{R\\$ } 6{,}00$ — logo o **lucro líquido esperado** por bilhete é $6 - 10 = -\\text{R\\$ } 4{,}00$! A **esperança matemática $E(X)$** é exatamente a bússola que mede o retorno médio no longo prazo.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Valor Esperado (Esperança Matemática) e Linearidade",
+        "latex": "E(X) = \\sum_{i=1}^{k} x_i\\cdot p_i = x_1 p_1 + x_2 p_2 + \\dots + x_k p_k, \\qquad E(\\text{lucro}) = E(\\text{prêmio}) - \\text{custo}",
+        "variables": [
+          { "symbol": "x_i", "meaning": "Valor numérico associado ao resultado i (com sinal: ganhos são positivos, perdas são negativas!)", "unitSI": "unid. contexto" },
+          { "symbol": "p_i", "meaning": "Probabilidade de ocorrência do resultado i (sempre confira que Σ pᵢ = 1!)", "unitSI": "adimensional" },
+          { "symbol": "E(X)", "meaning": "Valor médio esperado por repetição no longo prazo (não precisa ser um valor alcançável em 1 jogada!)", "unitSI": "unid. contexto" }
+        ],
+        "proportionality": "A esperança é **linear**: $E(aX + b) = a\\,E(X) + b$ e $E(X + Y) = E(X) + E(Y)$ (mesmo quando $X$ e $Y$ não são independentes!).",
+        "conditions": "Um jogo ou contrato é chamado de **justo (equitativo)** quando o ganho líquido esperado é **zero**: $E(\\text{lucro}) = 0$, ou seja, o preço justo do bilhete/seguro é exatamente igual ao retorno esperado $E(\\text{prêmio})$."
+      },
+      {
+        "type": "concept",
+        "title": "Lucro Líquido em Apostas, Seguros e Penalidade de Chute",
+        "intuition": "Há duas formas equivalentes (e igualmente certas!) de calcular o lucro líquido esperado de uma aposta que custa $C$: (1) calcule o **retorno bruto esperado** $E(\\text{prêmio})$ e **subtraia $C$ uma única vez no final**; OU (2) coloque já o lucro líquido $(x_i - C)$ em cada cenário — incluindo $(-C)$ no cenário de derrota! O perigo mortal é misturar os dois métodos e descontar $C$ duas vezes ou zero vezes!",
+        "formalDefinition": "Em seguros e garantias estendidas, o **prêmio atuarialmente justo** é o custo esperado do sinistro ($P(\\text{sinistro}) \\cdot \\text{indenização}$). A diferença entre o valor cobrado pela seguradora e esse custo esperado representa a margem média da seguradora por apólice."
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede o ganho médio esperado, o preço justo de um bilhete/seguro ou qual entre duas estratégias tem maior retorno esperado.",
+        "rule": "1) Liste os cenários e confirme que **$\\sum p_i = 1$**. 2) Calcule o **retorno bruto esperado** $\\sum x_i p_i$ e **subtraia o custo fixo uma única vez no final** (evita errar sinais em cada parcela!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t08-l04-ex01",
+      "title": "Preço justo de uma garantia estendida de eletrodoméstico",
+      "statement": "Uma loja oferece garantia estendida de 1 ano para uma geladeira. Estatísticas históricas indicam que há 4% de chance de um defeito leve (reparo de R\\$ 250), 2% de chance de um defeito grave (troca de R\\$ 2 000) e 94% de chance de não haver defeito. Qual é o valor esperado do custo de reparo por geladeira e qual seria o lucro médio da loja por contrato se ela cobrar R\\$ 85 pela garantia?",
+      "extractedData": [
+        "Defeito leve: $p_1 = 0{,}04$, custo $x_1 = 250$",
+        "Defeito grave: $p_2 = 0{,}02$, custo $x_2 = 2\\,000$",
+        "Sem defeito: $p_3 = 0{,}94$, custo $x_3 = 0$ (soma das probabilidades $= 1{,}00$)"
+      ],
+      "strategy": "Calcular o custo esperado do sinistro $E(C) = \\sum x_i p_i$ e subtrair da receita fixa de R\\$ 85 por garantia vendida.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o custo esperado de reparo por geladeira:",
+          "expression": "$E(C) = 0{,}04(250) + 0{,}02(2\\,000) + 0{,}94(0) = 10 + 40 + 0 = \\text{R\\$ } 50{,}00$"
+        },
+        {
+          "reasoning": "Subtraímos o custo esperado da receita de R\\$ 85 para achar o lucro médio esperado da loja:",
+          "expression": "$E(\\text{lucro}) = 85 - 50 = \\text{R\\$ } 35{,}00\\text{ por contrato}$"
+        }
+      ],
+      "sanityCheck": "Em $100$ contratos vendidos, a loja arrecada R\\$ 8 500 e espera gastar $4(250) + 2(2\\,000) = \\text{R\\$ } 5\\,000$, lucrando R\\$ 3 500 ($\\text{R\\$ } 35$/contrato) ✓!",
+      "conclusion": "O custo esperado de reparo é R\\$ 50,00 e o lucro médio esperado da loja é R\\$ 35,00 por garantia."
+    },
+    {
+      "id": "mat-n3-t08-l04-ex02",
+      "title": "Decidindo se vale a pena chutar em uma prova com penalidade",
+      "statement": "Em um concurso de 5 alternativas (A–E), cada acerto vale +1 ponto, cada erro desconta −0,25 ponto e deixar em branco vale 0 ponto. Um candidato conseguiu eliminar com certeza 2 alternativas erradas e vai chutar entre as 3 restantes. Qual é a pontuação esperada desse chute? Vale a pena chutar?",
+      "extractedData": [
+        "Com $3$ alternativas restantes: $P(\\text{acerto}) = 1/3$ ($+1$), $P(\\text{erro}) = 2/3$ ($-0{,}25 = -1/4$)"
+      ],
+      "strategy": "Calcular $E(X) = (+1)\\cdot\\frac{1}{3} + (-\\frac{1}{4})\\cdot\\frac{2}{3}$ e comparar com $0$ (deixar em branco).",
+      "steps": [
+        {
+          "reasoning": "Aplicamos a definição de valor esperado:",
+          "expression": "$E(X) = 1 \\cdot \\frac{1}{3} + \\left(-\\frac{1}{4}\\right) \\cdot \\frac{2}{3} = \\frac{1}{3} - \\frac{1}{6} = +\\frac{1}{6} \\approx +0{,}17\\text{ ponto}$"
+        },
+        {
+          "reasoning": "Comparamos $E(X)$ com o valor de deixar em branco ($0$):",
+          "expression": "$E(X) = +\\frac{1}{6} > 0 \\implies \\text{vale a pena chutar!}$"
+        }
+      ],
+      "sanityCheck": "Se chutasse entre todas as $5$ alternativas: $\\frac{1}{5}(1) + \\frac{4}{5}(-0{,}25) = 0{,}20 - 0{,}20 = 0$ (jogo justo). Ao eliminar $2$ erradas, a esperança passa a ser positiva ✓!",
+      "conclusion": "A pontuação esperada é +1/6 ponto (≈ +0,17); como é positiva, vale a pena chutar."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t08-l04-tr01",
+      "title": "Esquecer de descontar o custo do bilhete/aposta ao calcular o lucro líquido esperado",
+      "mistake": "Em um jogo que custa R\\$ 10 e paga R\\$ 40 com chance $1/5$, responder que o lucro esperado é $40 \\cdot \\frac{1}{5} = \\text{R\\$ } 8$, esquecendo que o jogador pagou R\\$ 10 para entrar (lucro real: $8 - 10 = -\\text{R\\$ } 2$!).",
+      "fix": "Leia com lupa se o comando pede **retorno bruto esperado** ou **lucro/ganho líquido esperado** (bruto menos o custo da entrada)!"
+    },
+    {
+      "id": "mat-n3-t08-l04-tr02",
+      "title": "Descontar o custo duas vezes ou esquecer que a soma das probabilidades deve dar 1",
+      "mistake": "Usar o prêmio líquido ($40 - 10 = 30$) na vitória e esquecer o prejuízo ($-10$) na derrota, ou esquecer a probabilidade do evento \"zero\".",
+      "fix": "Use o método à prova de erro: calcule o **retorno bruto** $\\sum (\\text{prêmio bruto}) \\cdot p_i$ (conferindo $\\sum p_i = 1$) e **subtraia o custo fixo $C$ uma única vez no final**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t08-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Ao lançar um dado honesto de $6$ faces numeradas de $1$ a $6$, o valor esperado do número obtido na face superior é:",
+      "options": {
+        "A": "$3{,}0$.",
+        "B": "$3{,}5$.",
+        "C": "$4{,}0$.",
+        "D": "$2{,}5$.",
+        "E": "$6{,}0$."
+      },
+      "answer": "B",
+      "resolution": "Como todas as $6$ faces têm probabilidade $1/6$: $E(X) = \\frac{1 + 2 + 3 + 4 + 5 + 6}{6} = \\frac{21}{6} = 3{,}5$ (note que $E(X)$ não precisa ser um resultado possível em uma jogada, alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Uma variável aleatória $X$ assume os valores $0$, $10$ e $50$ com probabilidades respectivas de $0{,}5$, $0{,}3$ e $0{,}2$. O valor esperado $E(X)$ é:",
+      "options": {
+        "A": "$20$.",
+        "B": "$15$.",
+        "C": "$13$.",
+        "D": "$18$.",
+        "E": "$10$."
+      },
+      "answer": "C",
+      "resolution": "Multiplicando cada valor pela sua probabilidade e somando: $E(X) = 0(0{,}5) + 10(0{,}3) + 50(0{,}2) = 0 + 3 + 10 = 13$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t08-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Um bilhete de sorteio custa R\\$ 5,00 e concorre a um único prêmio de R\\$ 400,00 entre $100$ bilhetes vendidos. O **lucro líquido esperado** do comprador de $1$ bilhete é:",
+      "options": {
+        "A": "+R\\$ 4,00.",
+        "B": "−R\\$ 1,00.",
+        "C": "R\\$ 0,00.",
+        "D": "−R\\$ 4,00.",
+        "E": "+R\\$ 1,00."
+      },
+      "answer": "B",
+      "resolution": "O retorno bruto esperado por bilhete é $400 \\cdot \\frac{1}{100} = \\text{R\\$ } 4{,}00$. Subtraindo o custo fixo de R\\$ 5,00, o lucro líquido esperado é $4 - 5 = -\\text{R\\$ } 1{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "command": "Em um jogo com dado honesto, o jogador ganha R\\$ 18 se sair o número $6$, ganha R\\$ 6 se sair $4$ ou $5$, e não ganha nada se sair $1, 2$ ou $3$. Qual deve ser o preço de entrada para que o jogo seja **justo** ($E(\\text{lucro}) = 0$)?",
+      "options": {
+        "A": "R\\$ 4,00.",
+        "B": "R\\$ 6,00.",
+        "C": "R\\$ 5,00.",
+        "D": "R\\$ 8,00.",
+        "E": "R\\$ 3,00."
+      },
+      "answer": "C",
+      "resolution": "O preço justo equivale ao retorno bruto esperado: $E(\\text{prêmio}) = 18 \\cdot \\frac{1}{6} + 6 \\cdot \\frac{2}{6} + 0 \\cdot \\frac{3}{6} = 3 + 2 + 0 = \\text{R\\$ } 5{,}00$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t08-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Um investidor avalia dois projetos de capital de mesmo custo inicial. O Projeto A oferece lucro de R\\$ 120 mil com probabilidade $40\\%$, lucro de R\\$ 20 mil com probabilidade $40\\%$ e prejuízo de R\\$ 30 mil com probabilidade $20\\%$. O Projeto B oferece lucro certo de R\\$ 45 mil.",
+      "command": "Comparando o lucro esperado dos dois projetos, qual é a diferença entre o lucro esperado do Projeto A e o do Projeto B?",
+      "options": {
+        "A": "Projeto B supera o A em R\\$ 5 mil.",
+        "B": "Os dois projetos têm exatamente o mesmo lucro esperado.",
+        "C": "Projeto A supera o B em R\\$ 11 mil.",
+        "D": "Projeto A supera o B em R\\$ 5 mil.",
+        "E": "Projeto A supera o B em R\\$ 17 mil."
+      },
+      "answer": "D",
+      "resolution": "Calculando a esperança do Projeto A (atenção ao sinal negativo do prejuízo): $E(A) = 0{,}4(120) + 0{,}4(20) + 0{,}2(-30) = 48 + 8 - 6 = \\text{R\\$ } 50\\text{ mil}$. Como $E(B) = \\text{R\\$ } 45\\text{ mil}$, o Projeto A supera o B em $50 - 45 = \\text{R\\$ } 5\\text{ mil}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t08-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H29",
+      "context": "Uma seguradora estima que, para certo perfil de motorista, a probabilidade anual de perda total de um veículo de R\\$ 60 000 é de $1{,}5\\%$, e a probabilidade de colisão parcial (indenização média de R\\$ 8 000) é de $5\\%$ (eventos mutuamente exclusivos). A empresa deseja obter margem esperada média de R\\$ 300 por apólice vendida.",
+      "command": "Qual deve ser o valor anual cobrado por essa apólice?",
+      "options": {
+        "A": "R\\$ 1 300,00.",
+        "B": "R\\$ 1 500,00.",
+        "C": "R\\$ 1 400,00.",
+        "D": "R\\$ 1 900,00.",
+        "E": "R\\$ 1 600,00."
+      },
+      "answer": "E",
+      "resolution": "Custo esperado de indenizações: $E(I) = 0{,}015(60\\,000) + 0{,}05(8\\,000) = 900 + 400 = \\text{R\\$ } 1\\,300{,}00$. Adicionando a margem esperada desejada de R\\$ 300,00, o valor anual da apólice deve ser $1\\,300 + 300 = \\text{R\\$ } 1\\,600{,}00$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t08-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C7-H28",
+      "context": "Em uma roleta promocional de feira com $10$ setores iguais, $1$ setor dá vale de R\\$ 100, $2$ setores dão vale de R\\$ 30, $3$ setores dão vale de R\\$ 10 e os demais setores não dão prêmio. Cada giro custa R\\$ 15.",
+      "command": "O lucro líquido esperado por giro, do ponto de vista do cliente, é de:",
+      "options": {
+        "A": "+R\\$ 4,00.",
+        "B": "+R\\$ 19,00.",
+        "C": "−R\\$ 4,00.",
+        "D": "+R\\$ 1,00.",
+        "E": "−R\\$ 1,00."
+      },
+      "answer": "A",
+      "resolution": "Retorno bruto esperado por giro: $E(\\text{vale}) = 100(0{,}1) + 30(0{,}2) + 10(0{,}3) + 0(0{,}4) = 10 + 6 + 3 + 0 = \\text{R\\$ } 19{,}00$. Subtraindo o custo de R\\$ 15,00 do giro, o lucro líquido esperado do cliente é $19 - 15 = +\\text{R\\$ } 4{,}00$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t08-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Uma empresa aérea vende $102$ passagens para um voo cuja aeronave tem exatamente $100$ assentos. Com base no histórico, a probabilidade de aparecerem $101$ passageiros é $15\\%$, a de aparecerem todos os $102$ é $5\\%$, e nos $80\\%$ restantes todos embarcam sem excesso. Para cada passageiro impedido de embarcar, a companhia paga multa e remanejamento de R\\$ 1 200.",
+      "command": "Qual é o custo esperado de indenizações por voo devido a essa prática de overbooking?",
+      "options": {
+        "A": "R\\$ 240,00.",
+        "B": "R\\$ 300,00.",
+        "C": "R\\$ 180,00.",
+        "D": "R\\$ 360,00.",
+        "E": "R\\$ 420,00."
+      },
+      "answer": "B",
+      "resolution": "Com $101$ passageiros, $1$ fica fora (multa R\\$ 1 200, prob. $0{,}15$); com $102$ passageiros, **$2$ ficam fora** (multa $2 \\times 1\\,200 = \\text{R\\$ } 2\\,400$, prob. $0{,}05$). Logo $E(\\text{custo}) = 0{,}15(1\\,200) + 0{,}05(2\\,400) + 0{,}80(0) = 180 + 120 = \\text{R\\$ } 300{,}00$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t08-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C7-H30",
+      "context": "Um aplicativo de entregas analisa a produtividade de um entregador que faz $10$ viagens independentes por turno. Em cada viagem, há $80\\%$ de chance de entrega no prazo (rendendo R\\$ 12 de comissão) e $20\\%$ de chance de atraso (rendendo R\\$ 7 de comissão).",
+      "command": "Qual é o rendimento total esperado desse entregador em um turno completo de $10$ viagens?",
+      "options": {
+        "A": "R\\$ 96,00.",
+        "B": "R\\$ 100,00.",
+        "C": "R\\$ 110,00.",
+        "D": "R\\$ 115,00.",
+        "E": "R\\$ 95,00."
+      },
+      "answer": "C",
+      "resolution": "Pela linearidade da esperança, calculamos o valor esperado de $1$ viagem e multiplicamos por $10$: $E(V) = 0{,}8(12) + 0{,}2(7) = 9{,}6 + 1{,}4 = \\text{R\\$ } 11{,}00$. Para $10$ viagens: $E(\\text{turno}) = 10 \\cdot 11 = \\text{R\\$ } 110{,}00$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t08-l04-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula do valor esperado (esperança matemática) $E(X)$ de uma variável aleatória discreta?",
+      "back": "$E(X) = \\sum_{i=1}^{k} x_i \\cdot p_i$ (média ponderada de cada resultado $x_i$ pela respectiva probabilidade $p_i$, com $\\sum p_i = 1$)."
+    },
+    {
+      "id": "mat-n3-t08-l04-ak02",
+      "kind": "definicao",
+      "front": "Quando um jogo ou aposta é considerado matematicamente **justo (equitativo)**?",
+      "back": "Quando o **lucro líquido esperado é igual a zero**: $E(\\text{lucro}) = 0$, isto é, o custo de entrada é exatamente igual ao retorno bruto esperado $E(\\text{prêmio})$."
+    },
+    {
+      "id": "mat-n3-t08-l04-ak03",
+      "kind": "formula",
+      "front": "O que afirma a propriedade da **linearidade da esperança**?",
+      "back": "$E(aX + b) = a\\,E(X) + b$ e $E(X + Y) = E(X) + E(Y)$ (válida mesmo quando $X$ e $Y$ não são independentes!)."
+    },
+    {
+      "id": "mat-n3-t08-l04-ak04",
+      "kind": "pegadinha",
+      "front": "Como evitar errar o sinal ou descontar duas vezes o custo da aposta ao calcular o lucro líquido esperado?",
+      "back": "Calcule primeiro o **retorno bruto esperado** $\\sum (\\text{prêmio bruto})\\cdot p_i$ e **subtraia o custo fixo de entrada uma única vez no final**."
+    },
+    {
+      "id": "mat-n3-t08-l04-ak05",
+      "kind": "relacao",
+      "front": "Como calcular o valor atuarialmente justo de um seguro ou garantia estendida?",
+      "back": "É a soma dos custos esperados de sinistro: $E(\\text{sinistro}) = \\sum P(\\text{evento } i) \\cdot \\text{indenização}_i$. O preço cobrado acima disso é a margem média da seguradora."
+    },
+    {
+      "id": "mat-n3-t08-l04-ak06",
+      "kind": "definicao",
+      "front": "O valor esperado $E(X)$ precisa ser um valor que pode efetivamente ocorrer em uma única jogada?",
+      "back": "**Não!** Por exemplo, o valor esperado de um dado honesto é $3{,}5$, que representa a média para a qual o resultado converge em muitas repetições."
+    }
+  ]
+}

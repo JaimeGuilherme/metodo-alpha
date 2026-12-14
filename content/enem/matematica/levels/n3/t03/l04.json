@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t03-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t03",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Distância de ponto a reta e área de triângulo por coordenadas",
+  "subtitle": "Fórmula d(P, r) = |ax₀+by₀+c|/√(a²+b²), distância entre paralelas e área de polígonos via coordenadas",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Calcular a menor distância (perpendicular) de um ponto $P(x_0, y_0)$ a uma reta $r: ax + by + c = 0$ pela fórmula $d(P, r) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$.",
+    "Determinar a distância entre duas retas paralelas $r$ e $s$ igualando seus coeficientes $(a, b)$ e aplicando $d(r, s) = \\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}$.",
+    "Calcular a área de qualquer triângulo (ou polígono georreferenciado) a partir das coordenadas dos seus vértices usando o determinante $A = \\frac{1}{2}|D|$ (regra do cadarço)."
+  ],
+  "prerequisites": ["mat-n3-t03-l03"],
+  "theory": {
+    "hook": "Uma cidade situada nas coordenadas $P(5, 2)$ precisa construir um ramal de acesso o mais curto possível até uma rodovia retilínea de equação $3x + 4y - 8 = 0$. Em vez de achar a reta perpendicular e a interseção, uma única fórmula — **distância de ponto a reta** — devolve o comprimento exato em $10$ segundos: $d = \\frac{|15 + 8 - 8|}{5} = 3$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Distância Ponto–Reta, Entre Paralelas e Área por Coordenadas",
+        "latex": "d(P, r) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}, \\qquad d(r, s) = \\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}, \\qquad A_{\\triangle} = \\frac{1}{2}\\left|x_A(y_B - y_C) + x_B(y_C - y_A) + x_C(y_A - y_B)\\right|",
+        "variables": [
+          { "symbol": "a, b, c", "meaning": "Coeficientes da equação GERAL da reta (ax + by + c = 0, obrigatoriamente igualada a ZERO!)", "unitSI": "adimensional" },
+          { "symbol": "d(r, s)", "meaning": "Distância entre duas retas paralelas escritas com os MESMOS coeficientes a e b", "unitSI": "unid. malha" },
+          { "symbol": "A_{\\triangle}", "meaning": "Área do triângulo ABC obtida pela metade do módulo do determinante das coordenadas (regra do cadarço)", "unitSI": "unid.²" }
+        ],
+        "proportionality": "No ENEM, os coeficientes $(a, b)$ das retas frequentemente formam ternos pitagóricos como $(3, 4) \\to \\sqrt{25} = 5$ ou $(5, 12) \\to \\sqrt{169} = 13$, deixando o denominador inteiro!",
+        "conditions": "Se $d(P, r) = 0$, significa que o ponto $P$ pertence à própria reta $r$; se a área $A_\\triangle = 0$, significa que os três pontos $A, B, C$ são **colineares**!"
+      },
+      {
+        "type": "concept",
+        "title": "Por que Sempre Passar para a Forma Geral (= 0) Primeiro",
+        "intuition": "O erro nº 1 nessa fórmula é pegar uma reta como $3x + 4y = 10$ e usar $c = +10$ em vez de passar o $10$ para a esquerda ($3x + 4y - 10 = 0 \\implies c = -10$). E para **duas paralelas**, se uma está como $3x + 4y - 5 = 0$ e a outra como $6x + 8y + 4 = 0$, **divida a segunda por $2$** ($3x + 4y + 2 = 0$) antes de subtrair $|c_1 - c_2|$!",
+        "formalDefinition": "Na **regra do cadarço** (determinante de área), liste os vértices em coluna repetindo o 1º vértice no final: some os produtos diagonais para baixo (direita) e subtraia os produtos diagonais para baixo (esquerda), tirando metade do módulo no final. Se um dos vértices for a origem $(0, 0)$, simplifica imediatamente para **$A = \\frac{1}{2}|x_B y_C - x_C y_B|$**!",
+        "figure": {
+          "src": "figures/n3-t03-distancia-ponto-reta.svg",
+          "alt": "Ponto P(x0, y0) fora de uma reta r: ax + by + c = 0 ligado ao pé da perpendicular Q destacando a menor distância d(P, r) = |ax0 + by0 + c|/√(a² + b²) e a distância entre paralelas."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá 3 vértices (x, y) de um terreno triangular e pede a área.",
+        "rule": "Se algum lado for horizontal ou vertical, use **base $\\times$ altura / 2** direto! Se todos os lados forem inclinados, **translade um vértice para a origem $(0, 0)$** subtraindo-o dos outros dois ($B' = B - A$, $C' = C - A$) e faça em 1 linha: **$A = \\frac{1}{2}|x_{B'} y_{C'} - x_{C'} y_{B'}|$**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t03-l04-ex01",
+      "title": "Distância entre duas retas paralelas com coeficientes múltiplos",
+      "statement": "Determine a distância entre as retas paralelas r: 3x + 4y − 7 = 0 e s: 6x + 8y + 16 = 0.",
+      "extractedData": [
+        "$r: 3x + 4y - 7 = 0$ · $s: 6x + 8y + 16 = 0$"
+      ],
+      "strategy": "Dividir a equação de $s$ por $2$ para igualar $(a, b) = (3, 4)$ nas duas retas e aplicar $d(r, s) = \\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}$.",
+      "steps": [
+        {
+          "reasoning": "Dividimos $s$ por $2$ para compatibilizar os coeficientes $(a, b)$:",
+          "expression": "$s: 3x + 4y + 8 = 0 \\implies a = 3, \\; b = 4, \\; c_1 = -7, \\; c_2 = +8$"
+        },
+        {
+          "reasoning": "Aplicamos a fórmula da distância entre paralelas:",
+          "expression": "$d(r, s) = \\frac{|-7 - 8|}{\\sqrt{3^2 + 4^2}} = \\frac{|-15|}{5} = 3$"
+        }
+      ],
+      "sanityCheck": "Se alguém não tivesse dividido $s$ por $2$, erraria $|{-7 - 16}|/5 = 4{,}6$! Compatibilizar $(a, b)$ entregou o valor exato $3$.",
+      "conclusion": "A distância entre as retas paralelas r e s é igual a 3 unidades."
+    },
+    {
+      "id": "mat-n3-t03-l04-ex02",
+      "title": "Área de triângulo por coordenadas usando translação para a origem",
+      "statement": "Calcule a área do triângulo de vértices A(1, 2), B(5, 4) e C(3, 8).",
+      "extractedData": [
+        "$A(1, 2)$, $B(5, 4)$, $C(3, 8)$"
+      ],
+      "strategy": "Transladar $A(1, 2)$ para a origem $(0, 0)$ subtraindo $(1, 2)$ de $B$ e $C$, e aplicar $A = \\frac{1}{2}|x_{B'} y_{C'} - x_{C'} y_{B'}|$.",
+      "steps": [
+        {
+          "reasoning": "Subtraímos $A(1, 2)$ de $B$ e de $C$:",
+          "expression": "$B' = (5 - 1,\\; 4 - 2) = (4, 2); \\qquad C' = (3 - 1,\\; 8 - 2) = (2, 6)$"
+        },
+        {
+          "reasoning": "Aplicamos a fórmula reduzida do determinante $2 \\times 2$:",
+          "expression": "$A_{\\triangle} = \\frac{1}{2}|4 \\cdot 6 - 2 \\cdot 2| = \\frac{1}{2}|24 - 4| = \\frac{20}{2} = 10\\text{ u.a.}$"
+        }
+      ],
+      "sanityCheck": "O retângulo envolvente de $(1,2)$ a $(5,8)$ tem área $4 \\times 6 = 24$; subtraindo os $3$ triângulos retângulos externos ($4 + 4 + 6 = 14$): $24 - 14 = 10$. Exato!",
+      "conclusion": "A área do triângulo ABC é 10 unidades de área."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t03-l04-tr01",
+      "title": "Usar c com sinal trocado por não igualar a reta a zero antes de aplicar d(P, r)",
+      "mistake": "Para a reta $3x + 4y = 12$ e o ponto $(1, 1)$, substituir $c = +12$ obtendo $|3 + 4 + 12|/5 = 3{,}8$ em vez de $|3 + 4 - 12|/5 = 1{,}0$.",
+      "fix": "Traga **sempre** o termo independente para o mesmo lado de $x$ e $y$ ($3x + 4y - 12 = 0$) antes de plugar na fórmula!"
+    },
+    {
+      "id": "mat-n3-t03-l04-tr02",
+      "title": "Esquecer o fator 1/2 na fórmula da área do triângulo por determinante",
+      "mistake": "Calcular $|D| = 20$ e responder área $= 20$ em vez de $20/2 = 10$ ($|D|$ é a área do paralelogramo, o dobro do triângulo!).",
+      "fix": "Assim como em $\\frac{b \\cdot h}{2}$ e $\\frac{1}{2}ab\\operatorname{sen}\\theta$, a área do triângulo por coordenadas exige sempre **dividir por 2** ($A = \\frac{|D|}{2}$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t03-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A distância da origem $O(0, 0)$ à reta $r: 3x + 4y - 20 = 0$ é:",
+      "options": {
+        "A": "$5$",
+        "B": "$20$",
+        "C": "$3$",
+        "D": "$4$",
+        "E": "$2{,}5$"
+      },
+      "answer": "D",
+      "resolution": "$d(O, r) = \\frac{|3(0) + 4(0) - 20|}{\\sqrt{3^2 + 4^2}} = \\frac{20}{5} = 4$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t03-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A área do triângulo de vértices $O(0, 0)$, $A(4, 1)$ e $B(2, 5)$ é:",
+      "options": {
+        "A": "$18$",
+        "B": "$9$",
+        "C": "$11$",
+        "D": "$10$",
+        "E": "$8$"
+      },
+      "answer": "B",
+      "resolution": "Com um vértice na origem: $A = \\frac{1}{2}|4 \\cdot 5 - 2 \\cdot 1| = \\frac{1}{2}|20 - 2| = \\frac{18}{2} = 9$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t03-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A distância do ponto $P(2, 3)$ à reta $r: 5x - 12y + 3 = 0$ é:",
+      "options": {
+        "A": "$\\frac{29}{13}$",
+        "B": "$\\frac{23}{13}$",
+        "C": "$\\frac{17}{13}$",
+        "D": "$2$",
+        "E": "$\\frac{23}{17}$"
+      },
+      "answer": "B",
+      "resolution": "$d(P, r) = \\frac{|5(2) - 12(3) + 3|}{\\sqrt{5^2 + (-12)^2}} = \\frac{|10 - 36 + 3|}{13} = \\frac{|-23|}{13} = \\frac{23}{13}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t03-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Qual é a distância entre as duas retas paralelas $r: 4x - 3y + 5 = 0$ e $s: 4x - 3y - 15 = 0$?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$",
+        "E": "$20$"
+      },
+      "answer": "C",
+      "resolution": "Como ambas já têm $(a, b) = (4, -3)$: $d(r, s) = \\frac{|5 - (-15)|}{\\sqrt{4^2 + (-3)^2}} = \\frac{20}{5} = 4$ (alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t03-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Em um mapa cartesiano cuja unidade equivale a $1\\text{ km}$, uma estação de bombeamento localiza-se em $P(4, 1)$ e um gasoduto retilíneo segue a equação $3x + 4y - 1 = 0$. Um duto secundário ligará a estação ao gasoduto pelo menor caminho possível.",
+      "command": "Qual será o comprimento, em quilômetros, desse duto secundário?",
+      "options": {
+        "A": "$5\\text{ km}$",
+        "B": "$4\\text{ km}$",
+        "C": "$2{,}5\\text{ km}$",
+        "D": "$3\\text{ km}$",
+        "E": "$2\\text{ km}$"
+      },
+      "answer": "D",
+      "resolution": "$d(P, r) = \\frac{|3(4) + 4(1) - 1|}{\\sqrt{3^2 + 4^2}} = \\frac{|12 + 4 - 1|}{5} = \\frac{15}{5} = 3\\text{ km}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t03-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um terreno triangular tem seus três vértices georreferenciados em um plano cartesiano (unidades em metros) nas posições $A(2, 1)$, $B(8, 3)$ e $C(4, 7)$.",
+      "command": "Qual é a área exata, em $\\text{m}^2$, desse terreno triangular?",
+      "options": {
+        "A": "$32\\text{ m}^2$",
+        "B": "$20\\text{ m}^2$",
+        "C": "$14\\text{ m}^2$",
+        "D": "$18\\text{ m}^2$",
+        "E": "$16\\text{ m}^2$"
+      },
+      "answer": "E",
+      "resolution": "Transladando $A(2, 1)$ para a origem: $B' = (6, 2)$ e $C' = (2, 6)$. Área: $A = \\frac{1}{2}|6 \\cdot 6 - 2 \\cdot 2| = \\frac{1}{2}|36 - 4| = \\frac{32}{2} = 16\\text{ m}^2$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t03-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Duas margens retilíneas e paralelas de um canal de irrigação são descritas em metros pelas equações $r: 5x + 12y - 10 = 0$ e $s: 5x + 12y + 42 = 0$. Uma ponte reta perpendicular às margens atravessará o canal.",
+      "command": "Qual é o comprimento mínimo (largura do canal) dessa ponte?",
+      "options": {
+        "A": "$4\\text{ m}$",
+        "B": "$2{,}5\\text{ m}$",
+        "C": "$5\\text{ m}$",
+        "D": "$3\\text{ m}$",
+        "E": "$6\\text{ m}$"
+      },
+      "answer": "A",
+      "resolution": "$d(r, s) = \\frac{|-10 - 42|}{\\sqrt{5^2 + 12^2}} = \\frac{52}{13} = 4\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t03-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um quadrado tem dois lados opostos contidos sobre as retas paralelas $r: x + y - 2 = 0$ e $s: x + y - 8 = 0$.",
+      "command": "Qual é a área exata desse quadrado?",
+      "options": {
+        "A": "$36$",
+        "B": "$18$",
+        "C": "$12$",
+        "D": "$9$",
+        "E": "$24$"
+      },
+      "answer": "B",
+      "resolution": "O lado $L$ do quadrado é exatamente a distância entre as duas retas paralelas: $L = \\frac{|-2 - (-8)|}{\\sqrt{1^2 + 1^2}} = \\frac{6}{\\sqrt{2}} = 3\\sqrt{2}$. Portanto a área é $L^2 = (3\\sqrt{2})^2 = 18$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t03-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um quadrilátero convexo $ACBD$ tem vértices consecutivos em $A(0, 0)$, $C(2, 5)$, $B(6, 0)$ e $D(2, -4)$, de modo que sua diagonal $AB$ está integralmente apoiada sobre o eixo horizontal $x$.",
+      "command": "Qual é a área total do quadrilátero $ACBD$ formado pelos vértices $A(0, 0)$, $C(2, 5)$, $B(6, 0)$ e $D(2, -4)$?",
+      "options": {
+        "A": "$15$",
+        "B": "$24$",
+        "C": "$27$",
+        "D": "$30$",
+        "E": "$54$"
+      },
+      "answer": "C",
+      "resolution": "A diagonal horizontal $AB$ (comprimento $6$) divide o quadrilátero em dois triângulos: $\\triangle ACB$ (altura $5$, área $\\frac{6 \\cdot 5}{2} = 15$) e $\\triangle ADB$ (altura $4$, área $\\frac{6 \\cdot 4}{2} = 12$). Área total: $15 + 12 = 27$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t03-l04-c01",
+      "kind": "formula",
+      "front": "Qual é a fórmula da distância perpendicular de um ponto $P(x_0, y_0)$ à reta geral $ax + by + c = 0$?",
+      "back": "$d(P, r) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$."
+    },
+    {
+      "id": "mat-n3-t03-l04-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula da distância entre duas retas paralelas $ax + by + c_1 = 0$ e $ax + by + c_2 = 0$?",
+      "back": "$d(r, s) = \\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}$ (atenção: iguale antes os coeficientes $a$ e $b$ das duas retas!)."
+    },
+    {
+      "id": "mat-n3-t03-l04-c03",
+      "kind": "formula",
+      "front": "Qual é o atalho mais rápido para calcular a área de um triângulo $ABC$ conhecendo as coordenadas dos $3$ vértices?",
+      "back": "Translade $A$ para a origem ($B' = B - A$, $C' = C - A$) e calcule **$A = \\frac{1}{2}|x_{B'} y_{C'} - x_{C'} y_{B'}|$**!"
+    },
+    {
+      "id": "mat-n3-t03-l04-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: antes de aplicar $d(r, s) = \\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}$ em $3x + 4y - 7 = 0$ e $6x + 8y + 16 = 0$, o que é obrigatório fazer?",
+      "back": "**Compatibilizar $(a, b)$** dividindo a segunda equação por $2$ ($3x + 4y + 8 = 0$) para que ambas tenham exatamente os mesmos $a$ e $b$!"
+    },
+    {
+      "id": "mat-n3-t03-l04-c05",
+      "kind": "relacao",
+      "front": "Se dois lados opostos de um quadrado estão sobre duas retas paralelas $r$ e $s$, como obter a área do quadrado?",
+      "back": "O lado $L$ do quadrado é $d(r, s)$, logo $A = L^2 = \\frac{(c_1 - c_2)^2}{a^2 + b^2}$ (nem precisa racionalizar a raiz!)."
+    },
+    {
+      "id": "mat-n3-t03-l04-c06",
+      "kind": "definicao",
+      "front": "O que significa obter $A_\\triangle = 0$ no cálculo da área por coordenadas de três pontos $A, B$ e $C$?",
+      "back": "Significa que os três pontos são **colineares** (estão alinhados sobre uma mesma reta e não formam triângulo)."
+    }
+  ]
+}

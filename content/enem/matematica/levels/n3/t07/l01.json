@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t07-l01",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t07",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Princípio da Inclusão-Exclusão com 3 conjuntos (|A ∪ B ∪ C|)",
+  "subtitle": "Fórmula alternada para 3 conjuntos, preenchimento do diagrama de Venn do miolo para fora e contagem de múltiplos/pesquisas",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Aplicar a fórmula do **Princípio da Inclusão-Exclusão (PIE)** para $3$ conjuntos: $|A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |A \\cap C| - |B \\cap C| + |A \\cap B \\cap C|$.",
+    "Preencher o diagrama de Venn de $3$ conjuntos **do miolo ($|A \\cap B \\cap C|$) para fora**, distinguindo claramente \"consome $A$ e $B$\" ($|A \\cap B|$) de \"consome **apenas** $A$ e $B$\" ($|A \\cap B| - |A \\cap B \\cap C|$).",
+    "Resolver problemas de contagem de divisibilidade múltipla (múltiplos de $2$, $3$ ou $5$) e pesquisas de opinião com $3$ categorias sem dupla contagem."
+  ],
+  "prerequisites": [
+    "mat-n3-t06-l04"
+  ],
+  "theory": {
+    "hook": "Em uma pesquisa com $200$ consumidores sobre $3$ aplicativos ($A, B, C$), somando os usuários de cada um você chega a $290$ pessoas — como pode passar de $200$? Porque quem usa $2$ ou $3$ aplicativos foi contado mais de uma vez! O **Princípio da Inclusão-Exclusão (PIE)** desfaz exatamente essa sobreposição com sinais alternados ($+, -, +$).",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Princípio da Inclusão-Exclusão para 3 Conjuntos",
+        "latex": "|A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |A \\cap C| - |B \\cap C| + |A \\cap B \\cap C|",
+        "variables": [
+          {
+            "symbol": "|A \\cup B \\cup C|",
+            "meaning": "Número de elementos em pelo menos um dos três conjuntos (total menos os que não estão em nenhum)",
+            "unitSI": "elementos"
+          },
+          {
+            "symbol": "|A \\cap B|",
+            "meaning": "Interseção total entre A e B (INCLUI o miolo central A ∩ B ∩ C!)",
+            "unitSI": "elementos"
+          },
+          {
+            "symbol": "|A \\cap B \\cap C|",
+            "meaning": "Interseção tripla (miolo): entra com sinal + no final porque foi somada 3 vezes e subtraída 3 vezes",
+            "unitSI": "elementos"
+          }
+        ],
+        "proportionality": "Note o porquê do sinal **$+$** no termo triplo: um elemento do miolo é contado **$3$ vezes** em $|A|+|B|+|C|$ e removido **$3$ vezes** em $-|A\\cap B|-|A\\cap C|-|B\\cap C|$, ficando com saldo $0$ — por isso devolvemos $+|A \\cap B \\cap C|$!",
+        "conditions": "Se o universo $U$ tiver elementos fora dos três círculos ($\\text{nenhum}$), vale sempre $|U| = |A \\cup B \\cup C| + |\\text{nenhum}|$."
+      },
+      {
+        "type": "concept",
+        "title": "Preenchimento do Diagrama de Venn: Sempre do Miolo para Fora",
+        "intuition": "Quando o comando pede \"quantos preferem **apenas** o produto $A$\" ou \"quantos preferem **exatamente dois** produtos\", desenhar os $3$ círculos e preencher **de dentro para fora** é à prova de falhas: 1º escreva $x = |A \\cap B \\cap C|$ no centro; 2º subtraia $x$ das três interseções duplas; 3º subtraia os três pedaços vizinhos de cada conjunto para achar \"só $A$\", \"só $B$\" e \"só $C$\"!",
+        "formalDefinition": "A contagem de **múltiplos de $p$, $q$ ou $r$** até $N$ usa exatamente o PIE: o número de múltiplos de $m$ em $\\{1, \\dots, N\\}$ é $\\lfloor N/m \\rfloor$, e a interseção de múltiplos de $p$ e $q$ corresponde aos múltiplos de $\\operatorname{mmc}(p, q)$.",
+        "figure": {
+          "src": "figures/n3-t07-venn-3-conjuntos.svg",
+          "alt": "Diagrama de Venn com três conjuntos A, B e C em universo U, destacando o preenchimento do miolo central x = |A ∩ B ∩ C| para fora (AB−x, AC−x, BC−x e regiões exclusivas) e a fórmula de Inclusão-Exclusão."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá totais de A, B, C, interseções duplas e tripla, e pergunta 'quantos pertencem a exatamente um' ou 'a nenhum' conjunto.",
+        "rule": "Se pedir **nenhum** ou **união total**, aplique a **fórmula do PIE** em 1 linha. Se pedir **só A** ou **exatamente dois**, **preencha o diagrama de Venn do miolo ($x$) para fora**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t07-l01-ex01",
+      "title": "Pesquisa com 3 plataformas de streaming: achando 'nenhum' e 'só A'",
+      "statement": "Em uma enquete com 120 entrevistados sobre três serviços de vídeo (A, B e C), obteve-se: |A| = 55, |B| = 50, |C| = 45, |A ∩ B| = 20, |A ∩ C| = 15, |B ∩ C| = 18 e |A ∩ B ∩ C| = 8. Quantos entrevistados não assinam nenhum dos três serviços e quantos assinam apenas o serviço A?",
+      "extractedData": [
+        "$|U| = 120$, $|A| = 55$, $|B| = 50$, $|C| = 45$",
+        "$|A \\cap B| = 20$, $|A \\cap C| = 15$, $|B \\cap C| = 18$, $|A \\cap B \\cap C| = 8$"
+      ],
+      "strategy": "Usar a fórmula do PIE para obter $|A \\cup B \\cup C|$ e depois subtrair do universo; para 'apenas A', descontar do miolo para fora.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a união $|A \\cup B \\cup C|$ pelo PIE e os que não assinam nenhum:",
+          "expression": "$|A \\cup B \\cup C| = (55 + 50 + 45) - (20 + 15 + 18) + 8 = 150 - 53 + 8 = 105 \\implies \\text{nenhum} = 120 - 105 = 15$"
+        },
+        {
+          "reasoning": "Para 'apenas A', achamos primeiro 'só A e B' ($20 - 8 = 12$) e 'só A e C' ($15 - 8 = 7$), e descontamos de $|A|$ junto com o miolo ($8$):",
+          "expression": "$\\text{apenas } A = 55 - (12 + 7 + 8) = 55 - 27 = 28$"
+        }
+      ],
+      "sanityCheck": "Atalho para 'apenas A': $|A| - |A \\cap B| - |A \\cap C| + |A \\cap B \\cap C| = 55 - 20 - 15 + 8 = 28$ ✓!",
+      "conclusion": "15 entrevistados não assinam nenhum serviço e 28 assinam apenas o serviço A."
+    },
+    {
+      "id": "mat-n3-t07-l01-ex02",
+      "title": "Contando múltiplos de 2, 3 ou 5 entre 1 e 60 pelo PIE",
+      "statement": "Quantos números inteiros de 1 a 60 são múltiplos de 2, de 3 ou de 5?",
+      "extractedData": [
+        "Universo $\\{1, 2, \\dots, 60\\}$",
+        "$M_2$: múltiplos de $2$; $M_3$: múltiplos de $3$; $M_5$: múltiplos de $5$"
+      ],
+      "strategy": "Calcular cada cardinalidade por $\\lfloor 60/m \\rfloor$, usando $\\operatorname{mmc}$ nas interseções ($6, 10, 15$ e $30$), e aplicar o PIE.",
+      "steps": [
+        {
+          "reasoning": "Calculamos os individuais e as interseções duplas e tripla:",
+          "expression": "$|M_2| = 30,\\; |M_3| = 20,\\; |M_5| = 12; \\qquad |M_6| = 10,\\; |M_{10}| = 6,\\; |M_{15}| = 4; \\qquad |M_{30}| = 2$"
+        },
+        {
+          "reasoning": "Aplicamos o Princípio da Inclusão-Exclusão:",
+          "expression": "$|M_2 \\cup M_3 \\cup M_5| = (30 + 20 + 12) - (10 + 6 + 4) + 2 = 62 - 20 + 2 = 44$"
+        }
+      ],
+      "sanityCheck": "Fração coprima com $30$: $(1 - 1/2)(1 - 1/3)(1 - 1/5) = 4/15$; logo $60 \\cdot 4/15 = 16$ não são múltiplos de $2, 3, 5$, e $60 - 16 = 44$ são ✓!",
+      "conclusion": "Existem exatamente 44 números de 1 a 60 múltiplos de 2, 3 ou 5."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t07-l01-tr01",
+      "title": "Subtrair o miolo |A ∩ B ∩ C| em vez de SOMAR no final do PIE",
+      "mistake": "Escrever $|A \\cup B \\cup C| = \\sum |A| - \\sum |A \\cap B| - |A \\cap B \\cap C|$, deixando o miolo contado $-1$ vez!",
+      "fix": "Os sinais no PIE **sempre alternam**: **$+$** (1 conjunto), **$-$** (2 conjuntos), **$+$** (3 conjuntos)!"
+    },
+    {
+      "id": "mat-n3-t07-l01-tr02",
+      "title": "Confundir 'usa A e B' com 'usa APENAS A e B'",
+      "mistake": "Colocar o valor de $|A \\cap B|$ diretamente na região exclusiva de $A$ e $B$ sem subtrair o miolo $|A \\cap B \\cap C|$.",
+      "fix": "Em português de prova, **\"A e B\"** significa a interseção inteira $|A \\cap B|$ (inclui $C$); só fica fora do miolo quando aparecer a palavra **\"apenas\" / \"somente\"**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t07-l01-f01",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Dados $|A| = 30$, $|B| = 25$, $|C| = 20$, $|A \\cap B| = 10$, $|A \\cap C| = 8$, $|B \\cap C| = 7$ e $|A \\cap B \\cap C| = 4$, o valor de $|A \\cup B \\cup C|$ é:",
+      "options": {
+        "A": "$46$.",
+        "B": "$50$.",
+        "C": "$54$.",
+        "D": "$58$.",
+        "E": "$75$."
+      },
+      "answer": "C",
+      "resolution": "Pelo PIE: $|A \\cup B \\cup C| = (30 + 25 + 20) - (10 + 8 + 7) + 4 = 75 - 25 + 4 = 54$."
+    },
+    {
+      "id": "mat-n3-t07-l01-f02",
+      "stage": "fixation",
+      "use": [
+        "practice"
+      ],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C1-H2",
+      "command": "Em um diagrama de $3$ conjuntos, sabe-se que $|A \\cap B| = 14$ e $|A \\cap B \\cap C| = 5$. Quantos elementos pertencem a **$A$ e $B$, mas não a $C$**?",
+      "options": {
+        "A": "$14$.",
+        "B": "$19$.",
+        "C": "$5$.",
+        "D": "$9$.",
+        "E": "$4$."
+      },
+      "answer": "D",
+      "resolution": "Retirando o miolo da interseção dupla: $|(A \\cap B) \\setminus C| = 14 - 5 = 9$."
+    },
+    {
+      "id": "mat-n3-t07-l01-f03",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Em uma pesquisa com $100$ pessoas, todas consomem pelo menos um dos itens $A$, $B$ ou $C$. Sabe-se que $|A| = 50$, $|B| = 48$, $|C| = 42$, $|A \\cap B| = 18$, $|A \\cap C| = 15$ e $|B \\cap C| = 14$. Quantas pessoas consomem os **três itens simultaneamente**?",
+      "options": {
+        "A": "$7$.",
+        "B": "$10$.",
+        "C": "$14$.",
+        "D": "$5$.",
+        "E": "$12$."
+      },
+      "answer": "A",
+      "resolution": "Como todas consomem pelo menos um, $|A \\cup B \\cup C| = 100$. Pelo PIE: $100 = (50 + 48 + 42) - (18 + 15 + 14) + x \\implies 100 = 140 - 47 + x \\implies 100 = 93 + x \\implies x = 7$."
+    },
+    {
+      "id": "mat-n3-t07-l01-f04",
+      "stage": "fixation",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "command": "Quantos números inteiros de $1$ a $30$ **não** são múltiplos nem de $2$, nem de $3$, nem de $5$?",
+      "options": {
+        "A": "$6$.",
+        "B": "$8$.",
+        "C": "$10$.",
+        "D": "$22$.",
+        "E": "$7$."
+      },
+      "answer": "B",
+      "resolution": "Múltiplos de $2, 3$ ou $5$ até $30$: $(15 + 10 + 6) - (5 + 3 + 2) + 1 = 31 - 10 + 1 = 22$. Logo os que **não** são múltiplos de nenhum deles são $30 - 22 = 8$ (são: $1, 7, 11, 13, 17, 19, 23, 29$)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t07-l01-q01",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Um centro esportivo entrevistou $150$ sócios sobre a prática de natação ($N$), corrida ($C$) e musculação ($M$). Os resultados foram: $70$ praticam $N$, $65$ praticam $C$, $60$ praticam $M$; $25$ praticam $N$ e $C$, $20$ praticam $N$ e $M$, $18$ praticam $C$ e $M$; e $10$ praticam as três modalidades.",
+      "command": "Quantos sócios entrevistados **não** praticam nenhuma das três modalidades?",
+      "options": {
+        "A": "$18$.",
+        "B": "$12$.",
+        "C": "$8$.",
+        "D": "$28$.",
+        "E": "$14$."
+      },
+      "answer": "C",
+      "resolution": "Pelo PIE: $|N \\cup C \\cup M| = (70 + 65 + 60) - (25 + 20 + 18) + 10 = 195 - 63 + 10 = 142$. Logo os que não praticam nenhuma modalidade são $150 - 142 = 8$."
+    },
+    {
+      "id": "mat-n3-t07-l01-q02",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um diagnóstico de qualidade de $200$ peças, verificaram-se três tipos de falhas: pintura ($P$), acabamento ($A$) e dimensão ($D$). Constatou-se que $|P| = 42$, $|A| = 38$, $|D| = 35$, $|P \\cap A| = 14$, $|P \\cap D| = 11$, $|A \\cap D| = 9$ e $|P \\cap A \\cap D| = 4$.",
+      "command": "Quantas peças apresentaram **exatamente duas** falhas?",
+      "options": {
+        "A": "$34$.",
+        "B": "$30$.",
+        "C": "$26$.",
+        "D": "$22$.",
+        "E": "$18$."
+      },
+      "answer": "D",
+      "resolution": "Preenchendo do miolo ($4$) para fora: apenas $P$ e $A$: $14 - 4 = 10$; apenas $P$ e $D$: $11 - 4 = 7$; apenas $A$ e $D$: $9 - 4 = 5$. Logo, exatamente duas falhas: $10 + 7 + 5 = 22$ peças!"
+    },
+    {
+      "id": "mat-n3-t07-l01-q03",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Uma plataforma de idiomas verificou os cadastros de $90$ estudantes em inglês ($I$), espanhol ($E$) e francês ($F$). Sabe-se que $5$ estudam os três idiomas; $12$ estudam $I$ e $E$; $9$ estudam $I$ e $F$; $8$ estudam $E$ e $F$; e $44$ estudam inglês ($I$).",
+      "command": "O número de estudantes que cursam **apenas inglês** é:",
+      "options": {
+        "A": "$18$.",
+        "B": "$23$.",
+        "C": "$33$.",
+        "D": "$26$.",
+        "E": "$28$."
+      },
+      "answer": "E",
+      "resolution": "Do miolo ($5$) para fora em $I$: só $I$ e $E = 12 - 5 = 7$; só $I$ e $F = 9 - 5 = 4$. Logo, apenas $I = 44 - (7 + 4 + 5) = 44 - 16 = 28$ estudantes."
+    },
+    {
+      "id": "mat-n3-t07-l01-q04",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H3",
+      "context": "Em um sorteio numerado de $1$ a $120$, ganham brinde especial os bilhetes cujo número é múltiplo de $3$, de $4$ ou de $5$.",
+      "command": "Quantos bilhetes desse sorteio ganham o brinde especial?",
+      "options": {
+        "A": "$72$.",
+        "B": "$74$.",
+        "C": "$70$.",
+        "D": "$68$.",
+        "E": "$94$."
+      },
+      "answer": "A",
+      "resolution": "Pelo PIE até $120$: $|M_3| = 40$, $|M_4| = 30$, $|M_5| = 24$; interseções duplas via $\\operatorname{mmc}$: $|M_{12}| = 10$, $|M_{15}| = 8$, $|M_{20}| = 6$; interseção tripla: $|M_{60}| = 2$. Logo $|M_3 \\cup M_4 \\cup M_5| = (40 + 30 + 24) - (10 + 8 + 6) + 2 = 94 - 24 + 2 = 72$."
+    },
+    {
+      "id": "mat-n3-t07-l01-q05",
+      "stage": "enem",
+      "use": [
+        "practice",
+        "quiz"
+      ],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C1-H4",
+      "context": "Em um levantamento com $80$ técnicos que utilizam pelo menos um entre três softwares ($X, Y, Z$), sabe-se que $|X| = 45$, $|Y| = 40$, $|Z| = 35$ e que exatamente $10$ técnicos utilizam os três softwares.",
+      "command": "Quantos técnicos utilizam **exatamente dois** softwares?",
+      "options": {
+        "A": "$30$.",
+        "B": "$20$.",
+        "C": "$40$.",
+        "D": "$15$.",
+        "E": "$25$."
+      },
+      "answer": "B",
+      "resolution": "Seja $S_2$ a soma das interseções duplas totais ($|X\\cap Y| + |X\\cap Z| + |Y\\cap Z|$). Pelo PIE: $80 = (45 + 40 + 35) - S_2 + 10 \\implies 80 = 130 - S_2 \\implies S_2 = 50$. Como cada dupla inclui o miolo ($10$), o total de pessoas em **exatamente dois** conjuntos é $S_2 - 3 \\cdot 10 = 50 - 30 = 20$!"
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t07-l01-ak01",
+      "kind": "formula",
+      "front": "Qual é a fórmula completa do Princípio da Inclusão-Exclusão (PIE) para 3 conjuntos $A, B, C$?",
+      "back": "$|A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |A \\cap C| - |B \\cap C| + |A \\cap B \\cap C|$ (sinais alternados: $+, -, +$)."
+    },
+    {
+      "id": "mat-n3-t07-l01-ak02",
+      "kind": "relacao",
+      "front": "Qual é a ordem segura para preencher um diagrama de Venn de 3 conjuntos?",
+      "back": "**Sempre do miolo para fora:** 1º preencha $|A \\cap B \\cap C|$; 2º subtraia o miolo das $3$ interseções duplas; 3º feche as regiões exclusivas (\"só A\", \"só B\", \"só C\")."
+    },
+    {
+      "id": "mat-n3-t07-l01-ak03",
+      "kind": "formula",
+      "front": "Conhecendo $S_2 = |A \\cap B| + |A \\cap C| + |B \\cap C|$ e o miolo $x = |A \\cap B \\cap C|$, quantos elementos estão em **exatamente dois** conjuntos?",
+      "back": "$\\text{Exatamente dois} = S_2 - 3x$ (pois o miolo $x$ está contido dentro de cada uma das $3$ interseções duplas)."
+    },
+    {
+      "id": "mat-n3-t07-l01-ak04",
+      "kind": "pegadinha",
+      "front": "Por que o termo $|A \\cap B \\cap C|$ entra com sinal **positivo ($+$)** na fórmula do PIE para 3 conjuntos?",
+      "back": "Porque um elemento do miolo foi somado $3$ vezes ($|A|+|B|+|C|$) e subtraído $3$ vezes ($-|A\\cap B|-|A\\cap C|-|B\\cap C|$), zerando; somar $+|A\\cap B\\cap C|$ garante que ele seja contado exatamente $1$ vez."
+    },
+    {
+      "id": "mat-n3-t07-l01-ak05",
+      "kind": "relacao",
+      "front": "Como calcular o número de múltiplos de $p$ e $q$ simultaneamente entre $1$ e $N$?",
+      "back": "Corresponde aos múltiplos do mínimo múltiplo comum: $\\left\\lfloor \\frac{N}{\\operatorname{mmc}(p, q)} \\right\\rfloor$."
+    },
+    {
+      "id": "mat-n3-t07-l01-ak06",
+      "kind": "formula",
+      "front": "Qual é a fórmula direta para o número de elementos que pertencem **apenas ao conjunto $A$** em um diagrama de 3 conjuntos?",
+      "back": "$|\\text{apenas } A| = |A| - |A \\cap B| - |A \\cap C| + |A \\cap B \\cap C|$."
+    }
+  ]
+}

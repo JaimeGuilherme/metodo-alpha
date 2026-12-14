@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t05-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t05",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Sólidos inscritos e circunscritos",
+  "subtitle": "Esfera no cubo (2R = a), cubo na esfera (2R = a√3), cilindro na esfera e taxa de aproveitamento volumétrico",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Reduzir qualquer problema 3D de sólidos inscritos ou circunscritos a um **corte plano estratégico (2D)** que revela imediatamente a relação entre os raios e arestas.",
+    "Aplicar com segurança os três acoplamentos campeões do ENEM: esfera inscrita no cubo ($2R = a$), cubo inscrito na esfera ($2R = a\\sqrt{3}$) e cilindro inscrito na esfera ($4R^2 = 4r^2 + h^2$).",
+    "Calcular **volume desperdiçado (espaço vazio)** e **taxa percentual de aproveitamento** em embalagens (como tubos de bolas de tênis e usinagem de blocos)."
+  ],
+  "prerequisites": ["mat-n3-t05-l02", "mat-n2-t05-l06"],
+  "theory": {
+    "hook": "Quantos por cento de um tubo cilíndrico que guarda $3$ bolas de tênis perfeitamente encaixadas ficam **vazios** (só ar)? A resposta independe do tamanho da bola e do número de bolas: as esferas ocupam exatamente **$2/3$ ($66{,}7\\%$)** do cilindro, sobrando sempre **$1/3$ ($33{,}3\\%$)** de espaço vazio — um resultado clássico descoberto por Arquimedes!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Os Quatro Acoplamentos Clássicos de Inscrição e Circunscrição",
+        "latex": "\\text{Esf. no cubo: } 2R = a, \\qquad \\text{Cubo na esf.: } 2R = a\\sqrt{3}, \\qquad \\text{Cil. na esf.: } (2R)^2 = (2r)^2 + h^2, \\qquad \\text{Esf. no cil. eq.: } \\frac{V_{\\text{esf}}}{V_{\\text{cil}}} = \\frac{2}{3}",
+        "variables": [
+          { "symbol": "R", "meaning": "Raio da esfera (inscrita ou circunscrita)", "unitSI": "m" },
+          { "symbol": "a", "meaning": "Aresta do cubo", "unitSI": "m" },
+          { "symbol": "r, h", "meaning": "Raio da base e altura do cilindro reto inscrito na esfera", "unitSI": "m" }
+        ],
+        "proportionality": "Taxa de ocupação de $1$ esfera inscrita no cubo: $\\frac{\\frac{4}{3}\\pi (a/2)^3}{a^3} = \\frac{\\pi}{6} \\approx 52{,}4\\%$; de $n$ esferas empilhadas justas em um cilindro ($R = r, h = 2nr$): sempre **$\\frac{2}{3} \\approx 66{,}7\\%$**!",
+        "conditions": "No **cilindro circunscrito a um prisma quadrangular regular** (base quadrada de lado $a$), a base é um quadrado inscrito em um círculo: logo o diâmetro do cilindro é a diagonal da base ($2R = a\\sqrt{2}$)."
+      },
+      {
+        "type": "concept",
+        "title": "A Técnica do Corte Plano 2D (Secção Estratégica)",
+        "intuition": "Nunca tente adivinhar relações 3D de cabeça: **passe uma faca plana** pelos pontos onde os dois sólidos se tocam! No caso da esfera inscrita no cubo, o corte paralelo à face vira um círculo dentro de um quadrado ($2R = a$). No caso do cubo inscrito na esfera, o corte **diagonal** vira um retângulo $a \\times a\\sqrt{2}$ dentro de um círculo, cuja hipotenusa é a diagonal espacial $a\\sqrt{3} = 2R$!",
+        "formalDefinition": "Em um **cilindro inscrito em uma esfera**, o corte meridiano (passando pelo eixo central) gera um retângulo de largura $2r$ e altura $h$ inscrito em um círculo de diâmetro $2R$: Pitágoras entrega na hora $(2R)^2 = (2r)^2 + h^2$, ou simplificando por $4$: $R^2 = r^2 + (h/2)^2$.",
+        "figure": {
+          "src": "figures/n3-t05-solidos-inscritos.svg",
+          "alt": "Comparação lado a lado de duas secções planas: esfera inscrita no cubo (2R = a) e cubo inscrito na esfera pela secção diagonal (2R = a√3)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Um problema do ENEM pede 'qual fração/porcentagem do bloco é desperdiçada ao esculpir o maior sólido interno possível'.",
+        "rule": "Calcule a razão simbólica $\\frac{V_{\\text{interno}}}{V_{\\text{externo}}}$ (cancelando $a^3$ ou $R^3$ antes de pôr números!) e faça **$1 - \\frac{V_{\\text{interno}}}{V_{\\text{externo}}}$** para achar o desperdício!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t05-l03-ex01",
+      "title": "Tubo cilíndrico com 3 bolas de tênis: volume de ar vazio",
+      "statement": "Uma embalagem cilíndrica reta guarda exatamente 3 bolas esféricas de tênis idênticas de raio r = 3 cm, tangenciando a parede lateral, o fundo, a tampa e umas às outras. Adotando π ≈ 3, determine o volume de espaço vazio (ar) dentro dessa embalagem.",
+      "extractedData": [
+        "$3$ esferas de raio $r = 3\\text{ cm}$ · Cilindro: $R = 3\\text{ cm}$ e $h = 3 \\cdot (2r) = 18\\text{ cm}$"
+      ],
+      "strategy": "Calcular $V_{\\text{cil}} - 3V_{\\text{esf}}$ (ou usar direto a propriedade de Arquimedes: espaço vazio $= \\frac{1}{3}V_{\\text{cil}}$).",
+      "steps": [
+        {
+          "reasoning": "Calculamos o volume total do cilindro e das $3$ esferas:",
+          "expression": "$V_{\\text{cil}} = 3 \\cdot 3^2 \\cdot 18 = 486\\text{ cm}^3; \\qquad 3V_{\\text{esf}} = 3 \\cdot \\frac{4}{3} \\cdot 3 \\cdot 3^3 = 324\\text{ cm}^3$"
+        },
+        {
+          "reasoning": "Subtraímos para achar o espaço vazio:",
+          "expression": "$V_{\\text{vazio}} = 486 - 324 = 162\\text{ cm}^3$"
+        }
+      ],
+      "sanityCheck": "Confira pelo atalho de Arquimedes: $\\frac{1}{3}$ de $486 = 162\\text{ cm}^3$! Exatamente $1/3$ do cilindro fica vazio.",
+      "conclusion": "O volume de espaço vazio dentro da embalagem é 162 cm³."
+    },
+    {
+      "id": "mat-n3-t05-l03-ex02",
+      "title": "Altura de um cilindro reto inscrito em uma esfera",
+      "statement": "Um cilindro circular reto de raio da base r = 3 cm está inscrito em uma esfera de raio R = 5 cm (suas duas circunferências de base tocam a superfície da esfera). Determine a altura h e o volume desse cilindro (em função de π).",
+      "extractedData": [
+        "Esfera: $R = 5\\text{ cm}$ · Cilindro inscrito: $r = 3\\text{ cm}$"
+      ],
+      "strategy": "Usar a secção meridiana $R^2 = r^2 + (h/2)^2$ para encontrar $h/2$ e dobrar para obter $h$.",
+      "steps": [
+        {
+          "reasoning": "Aplicamos Pitágoras na metade da secção meridiana (terno $3\\text{–}4\\text{–}5$):",
+          "expression": "$5^2 = 3^2 + \\left(\\frac{h}{2}\\right)^2 \\implies \\frac{h}{2} = 4 \\implies h = 8\\text{ cm}$"
+        },
+        {
+          "reasoning": "Calculamos o volume do cilindro:",
+          "expression": "$V = \\pi r^2 h = \\pi \\cdot 3^2 \\cdot 8 = 72\\pi\\text{ cm}^3$"
+        }
+      ],
+      "sanityCheck": "Na secção completa: diâmetro da esfera $2R = 10$, diâmetro do cilindro $2r = 6$, altura $h = 8$ — terno $(6, 8, 10)$ ✓!",
+      "conclusion": "A altura do cilindro é 8 cm e seu volume vale 72π cm³."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t05-l03-tr01",
+      "title": "Usar a diagonal da face (a√2) no lugar da diagonal espacial (a√3) para o cubo inscrito na esfera",
+      "mistake": "Para um cubo de aresta $4\\text{ cm}$ inscrito em uma esfera, igualar $2R = 4\\sqrt{2}$ (o que na verdade é apenas o círculo circunscrito a uma face, menor que a esfera que toca os $8$ vértices!).",
+      "fix": "A esfera circunscrita ao cubo toca os $8$ vértices opostos no espaço 3D: **$2R = a\\sqrt{3}$**!"
+    },
+    {
+      "id": "mat-n3-t05-l03-tr02",
+      "title": "Esquecer de dobrar h/2 ao usar R² = r² + (h/2)² no cilindro inscrito na esfera",
+      "mistake": "Achar $h/2 = 4\\text{ cm}$ e substituir $h = 4\\text{ cm}$ no volume do cilindro (cortando o volume à metade!).",
+      "fix": "Desenhe a secção meridiana completa com diâmetros: **$(2R)^2 = (2r)^2 + h^2$** — assim a variável isolada já é a altura inteira $h$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t05-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A maior esfera possível é esculpida a partir de um bloco cúbico de madeira de aresta $6\\text{ cm}$. O volume dessa esfera (em função de $\\pi$) é:",
+      "options": {
+        "A": "$288\\pi\\text{ cm}^3$",
+        "B": "$108\\pi\\text{ cm}^3$",
+        "C": "$27\\pi\\text{ cm}^3$",
+        "D": "$72\\pi\\text{ cm}^3$",
+        "E": "$36\\pi\\text{ cm}^3$"
+      },
+      "answer": "E",
+      "resolution": "Para a esfera inscrita no cubo, $2R = 6 \\implies R = 3\\text{ cm}$. Volume: $V = \\frac{4}{3}\\pi \\cdot 3^3 = 36\\pi\\text{ cm}^3$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t05-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cubo de aresta $2\\sqrt{3}\\text{ cm}$ está inscrito em uma esfera (todos os $8$ vértices do cubo tocam a esfera). O raio $R$ dessa esfera mede:",
+      "options": {
+        "A": "$3\\text{ cm}$",
+        "B": "$6\\text{ cm}$",
+        "C": "$\\sqrt{6}\\text{ cm}$",
+        "D": "$2\\sqrt{3}\\text{ cm}$",
+        "E": "$3\\sqrt{3}\\text{ cm}$"
+      },
+      "answer": "A",
+      "resolution": "Pela diagonal espacial: $2R = a\\sqrt{3} = (2\\sqrt{3})\\cdot\\sqrt{3} = 6 \\implies R = 3\\text{ cm}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t05-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma esfera está perfeitamente inscrita em um cilindro equilátero ($h = 2R$). A razão entre o volume da esfera e o volume do cilindro ($V_{\\text{esf}}/V_{\\text{cil}}$) vale exatamente:",
+      "options": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{3}{4}$",
+        "D": "$\\frac{\\pi}{6}$",
+        "E": "$\\frac{2}{3}$"
+      },
+      "answer": "E",
+      "resolution": "$\\frac{V_{\\text{esf}}}{V_{\\text{cil}}} = \\frac{\\frac{4}{3}\\pi R^3}{\\pi R^2 (2R)} = \\frac{4/3}{2} = \\frac{2}{3}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t05-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Um cilindro circular reto de altura $h = 10\\text{ cm}$ está inscrito em uma esfera de raio $R = 13\\text{ cm}$. O raio da base $r$ desse cilindro mede:",
+      "options": {
+        "A": "$12\\text{ cm}$",
+        "B": "$5\\text{ cm}$",
+        "C": "$8\\text{ cm}$",
+        "D": "$6\\text{ cm}$",
+        "E": "$10\\text{ cm}$"
+      },
+      "answer": "A",
+      "resolution": "Com $h/2 = 5\\text{ cm}$ e $R = 13\\text{ cm}$: $r^2 + 5^2 = 13^2 \\implies r = 12\\text{ cm}$ (terno $5\\text{–}12\\text{–}13$, alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t05-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um torneiro mecânico esculpe o maior cilindro circular reto possível a partir de um bloco cúbico maciço de alumínio de aresta $a = 10\\text{ cm}$ (de modo que a base do cilindro tangencie os quatro lados da base do cubo e a altura iguale a do cubo). Adote $\\pi \\approx 3{,}14$.",
+      "command": "Qual porcentagem aproximada do volume original do bloco cúbico foi **desperdiçada** (retirada em aparas) nessa usinagem?",
+      "options": {
+        "A": "$78{,}5\\%$",
+        "B": "$21{,}5\\%$",
+        "C": "$33{,}3\\%$",
+        "D": "$47{,}6\\%$",
+        "E": "$25{,}0\\%$"
+      },
+      "answer": "B",
+      "resolution": "A razão aproveitada é $\\frac{V_{\\text{cil}}}{V_{\\text{cubo}}} = \\frac{\\pi (a/2)^2 \\cdot a}{a^3} = \\frac{\\pi}{4} \\approx 0{,}785 = 78{,}5\\%$. Logo o desperdício é $100\\% - 78{,}5\\% = 21{,}5\\%$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t05-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Uma fábrica embala $4$ bolinhas esféricas idênticas de raio $r = 2\\text{ cm}$ empilhadas verticalmente em uma caixa cilíndrica transparente justa (sem folga lateral nem vertical). Adote $\\pi \\approx 3$.",
+      "command": "Qual é o volume total de ar (espaço vazio) no interior dessa embalagem?",
+      "options": {
+        "A": "$192\\text{ cm}^3$",
+        "B": "$128\\text{ cm}^3$",
+        "C": "$64\\text{ cm}^3$",
+        "D": "$32\\text{ cm}^3$",
+        "E": "$96\\text{ cm}^3$"
+      },
+      "answer": "C",
+      "resolution": "Altura do cilindro: $h = 4 \\cdot 4 = 16\\text{ cm}$. Volume do cilindro: $V_{\\text{cil}} = 3 \\cdot 2^2 \\cdot 16 = 192\\text{ cm}^3$. Pelo teorema de Arquimedes, o espaço vazio é exatamente $\\frac{1}{3}$ do cilindro: $192 / 3 = 64\\text{ cm}^3$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t05-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um escultor deseja extrair o maior cubo maciço possível de dentro de uma bola esférica de mármore de raio $R = 3\\sqrt{3}\\text{ cm}$.",
+      "command": "Qual é o volume máximo, em $\\text{cm}^3$, desse cubo inscrito na esfera?",
+      "options": {
+        "A": "$27\\text{ cm}^3$",
+        "B": "$64\\text{ cm}^3$",
+        "C": "$125\\text{ cm}^3$",
+        "D": "$216\\text{ cm}^3$",
+        "E": "$343\\text{ cm}^3$"
+      },
+      "answer": "D",
+      "resolution": "Para o cubo inscrito na esfera: $a\\sqrt{3} = 2R = 6\\sqrt{3} \\implies a = 6\\text{ cm}$. Volume do cubo: $V = a^3 = 6^3 = 216\\text{ cm}^3$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t05-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Um prisma quadrangular regular (base quadrada de lado $4\\text{ cm}$ e altura $10\\text{ cm}$) é guardado em pé dentro da menor lata cilíndrica reta possível que o envolve (as $4$ arestas verticais do prisma tocam a parede lateral do cilindro).",
+      "command": "Qual é o volume, em função de $\\pi$, dessa lata cilíndrica circunscrita?",
+      "options": {
+        "A": "$40\\pi\\text{ cm}^3$",
+        "B": "$160\\pi\\text{ cm}^3$",
+        "C": "$60\\pi\\text{ cm}^3$",
+        "D": "$120\\pi\\text{ cm}^3$",
+        "E": "$80\\pi\\text{ cm}^3$"
+      },
+      "answer": "E",
+      "resolution": "O diâmetro do cilindro iguala a diagonal do quadrado da base: $2R = 4\\sqrt{2} \\implies R = 2\\sqrt{2}\\text{ cm} \\implies R^2 = 8\\text{ cm}^2$. Volume do cilindro: $V = \\pi R^2 h = \\pi \\cdot 8 \\cdot 10 = 80\\pi\\text{ cm}^3$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t05-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H9",
+      "context": "Considere três sólidos clássicos acoplados com o mesmo raio $R$ e mesma altura $h = 2R$: um **cilindro equilátero**, uma **esfera inscrita** nele e um **cone reto** de mesma base e mesma altura ($h = 2R$).",
+      "command": "Qual é a razão exata entre os volumes do cone, da esfera e do cilindro ($V_{\\text{cone}} : V_{\\text{esf}} : V_{\\text{cil}}$)?",
+      "options": {
+        "A": "$1 : 2 : 3$",
+        "B": "$1 : 3 : 4$",
+        "C": "$1 : 2 : 4$",
+        "D": "$2 : 3 : 6$",
+        "E": "$1 : 4 : 6$"
+      },
+      "answer": "A",
+      "resolution": "$V_{\\text{cone}} = \\frac{1}{3}\\pi R^2 (2R) = \\frac{2}{3}\\pi R^3$; $V_{\\text{esf}} = \\frac{4}{3}\\pi R^3$; $V_{\\text{cil}} = \\frac{6}{3}\\pi R^3$. Dividindo todos por $\\frac{2}{3}\\pi R^3$: **$1 : 2 : 3$** (a célebre proporção de Arquimedes, alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t05-l03-c01",
+      "kind": "formula",
+      "front": "Quais são as relações entre o raio da esfera $R$ e a aresta do cubo $a$ quando a esfera é **inscrita** no cubo e quando é **circunscrita** ao cubo?",
+      "back": "Esfera inscrita no cubo: **$2R = a$**. Esfera circunscrita ao cubo: **$2R = a\\sqrt{3}$**."
+    },
+    {
+      "id": "mat-n3-t05-l03-c02",
+      "kind": "formula",
+      "front": "Qual relação pitagórica liga o raio da esfera $R$ ao raio $r$ e à altura $h$ de um **cilindro reto inscrito** nela?",
+      "back": "$(2R)^2 = (2r)^2 + h^2$ (ou $R^2 = r^2 + (h/2)^2$)."
+    },
+    {
+      "id": "mat-n3-t05-l03-c03",
+      "kind": "relacao",
+      "front": "Qual é a célebre proporção de Arquimedes entre os volumes do **cone**, da **esfera** e do **cilindro equilátero** ($h = 2R$)?",
+      "back": "**$1 : 2 : 3$** (a esfera ocupa $2/3$ do cilindro, deixando sempre $1/3$ de espaço vazio!)."
+    },
+    {
+      "id": "mat-n3-t05-l03-c04",
+      "kind": "relacao",
+      "front": "Ao esculpir o maior cilindro possível dentro de um cubo, qual fração do cubo é aproveitada?",
+      "back": "$\\frac{\\pi}{4} \\approx 78{,}5\\%$ (desperdício de $1 - \\frac{\\pi}{4} \\approx 21{,}5\\%$ — idêntico à razão círculo/quadrado!)."
+    },
+    {
+      "id": "mat-n3-t05-l03-c05",
+      "kind": "relacao",
+      "front": "Para um prisma de base quadrada de lado $a$ inscrito em um cilindro reto, quanto vale o raio $R$ do cilindro?",
+      "back": "$2R = a\\sqrt{2} \\implies R = \\frac{a\\sqrt{2}}{2}$ (o diâmetro do cilindro iguala a diagonal do quadrado da base)."
+    },
+    {
+      "id": "mat-n3-t05-l03-c06",
+      "kind": "definicao",
+      "front": "Qual é a estratégia universal para resolver qualquer questão de sólidos inscritos ou circunscritos no ENEM?",
+      "back": "Fazer uma **secção plana (corte 2D)** passando pelos pontos de tangência para enxergar o triângulo retângulo ou quadrado inscrito!"
+    }
+  ]
+}

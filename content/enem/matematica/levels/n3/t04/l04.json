@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t04-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Reconhecimento de cônicas no ENEM: elipse, parábola e hipérbole",
+  "subtitle": "Secções planas do cone, propriedades focais da elipse (a² = b² + c²), antenas parabólicas e hipérbole",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Reconhecer visualmente **circunferência, elipse, parábola e hipérbole** como cortes planos de um cone duplo (e identificar suas equações reduzidas canônicas).",
+    "Aplicar a definição focal da **elipse** ($PF_1 + PF_2 = 2a$), o triângulo pitagórico fundamental ($a^2 = b^2 + c^2$) e a excentricidade ($e = c/a$) em problemas de órbitas planetárias e galerias acústicas.",
+    "Utilizar a propriedade refletora da **parábola** (antenas parabólicas, faróis e coletores solares) e a assinatura da **hipérbole** ($xy = k$ em grandezas inversamente proporcionais)."
+  ],
+  "prerequisites": ["mat-n3-t04-l03"],
+  "theory": {
+    "hook": "Um planeta orbita o Sol em uma **elipse** (1ª Lei de Kepler), uma antena de satélite concentra sinais no foco de uma **parábola**, e a curva de pressão × volume de um gás ($PV = k$) desenha uma **hipérbole**! No ENEM, Cônicas não exige álgebra pesada — exige reconhecer essas três curvas, seus cortes no cone e a relação pitagórica da elipse ($a^2 = b^2 + c^2$).",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Elipse (Equação Reduzida, Pitágoras Interno e Excentricidade) e Hipérbole",
+        "latex": "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1, \\qquad a^2 = b^2 + c^2, \\qquad e = \\frac{c}{a} \\; (0 < e < 1), \\qquad \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1",
+        "variables": [
+          { "symbol": "a, b", "meaning": "Semieixo maior (a, sempre a hipotenusa na elipse!) e semieixo menor (b); eixos totais valem 2a e 2b", "unitSI": "m (ou UA)" },
+          { "symbol": "c", "meaning": "Semidistância focal (metade da distância 2c entre os focos F₁ e F₂)", "unitSI": "m (ou UA)" },
+          { "symbol": "e", "meaning": "Excentricidade da elipse (quanto mais perto de 0, mais circular; quanto mais perto de 1, mais achatada)", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Em uma órbita elíptica com o Sol no foco $F_1$: a menor distância ao Sol (**periélio**) vale **$a - c$** e a maior distância (**afélio**) vale **$a + c$** (cuja soma dá exatamente o eixo maior $2a$!).",
+        "conditions": "Na **elipse**, o sinal entre as frações é **$+$** e $a$ é o maior segmento ($a^2 = b^2 + c^2$). Na **hipérbole**, o sinal entre as frações é **$-$** e $c$ é o maior segmento ($c^2 = a^2 + b^2$)."
+      },
+      {
+        "type": "concept",
+        "title": "Secções Planas do Cone e Propriedades Ópticas/Acústicas",
+        "intuition": "Corte um cone reto com um plano: (1) paralelo à base $\\to$ **circunferência**; (2) inclinado cortando toda a lateral sem tocar a base $\\to$ **elipse**; (3) paralelo a uma geratriz $\\to$ **parábola**; (4) cortando as duas folhas do cone duplo $\\to$ **hipérbole**!",
+        "formalDefinition": "Propriedades físicas campeãs no ENEM: (1) **Elipse** ($PF_1 + PF_2 = 2a$): todo som ou luz emitido de um foco reflete na parede e converge exatamente no **outro foco** (câmaras de sussurro e litotripsia médica); (2) **Parábola**: todo raio paralelo ao eixo de simetria reflete e converge no **único foco $F$** (antena parabólica e forno solar); (3) **Hipérbole** ($|PF_1 - PF_2| = 2a$): também aparece como gráfico de $y = k/x$ (grandezas inversamente proporcionais).",
+        "figure": {
+          "src": "figures/n3-t04-conicas-secoes.svg",
+          "alt": "Elipse com focos F1 e F2 destacando o triângulo retângulo interno a² = b² + c² e o quadro-resumo das três cônicas no ENEM: elipse (órbitas), parábola (antenas) e hipérbole (dois ramos / xy = k)."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá a equação reduzida de uma elipse como x²/9 + y²/25 = 1 e pergunta se o eixo maior é horizontal ou vertical.",
+        "rule": "**O maior denominador sempre indica a direção do eixo maior ($a^2$)**! Em $\\frac{x^2}{9} + \\frac{y^2}{25} = 1$, o maior está sob $y^2$ ($a^2 = 25 \\implies a = 5$), logo a elipse é alongada na **vertical** e seus focos estão sobre o eixo $y$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t04-l04-ex01",
+      "title": "Focos e excentricidade de uma elipse (ou órbita planetária)",
+      "statement": "Uma pista de corrida elíptica tem eixo maior medindo 200 m e eixo menor medindo 120 m. Determine os semieixos a e b, a distância focal (2c) entre os dois focos e a excentricidade e dessa elipse.",
+      "extractedData": [
+        "Eixo maior $2a = 200\\text{ m} \\implies a = 100\\text{ m}$ · Eixo menor $2b = 120\\text{ m} \\implies b = 60\\text{ m}$"
+      ],
+      "strategy": "Aplicar o triângulo pitagórico $a^2 = b^2 + c^2$ (terno $60\\text{–}80\\text{–}100$) para achar $c$ e calcular $2c$ e $e = c/a$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a semidistância focal $c$ por $a^2 = b^2 + c^2$:",
+          "expression": "$100^2 = 60^2 + c^2 \\implies c^2 = 10\\,000 - 3\\,600 = 6\\,400 \\implies c = 80\\text{ m}$"
+        },
+        {
+          "reasoning": "Calculamos a distância entre os focos ($2c$) e a excentricidade ($e = c/a$):",
+          "expression": "$2c = 160\\text{ m}; \\qquad e = \\frac{c}{a} = \\frac{80}{100} = 0{,}8$"
+        }
+      ],
+      "sanityCheck": "Note que $0 < e = 0{,}8 < 1$ e $c = 80 < a = 100$ (os focos ficam sempre dentro da elipse!). Exato.",
+      "conclusion": "Semieixos a = 100 m e b = 60 m, distância focal 2c = 160 m e excentricidade e = 0,8."
+    },
+    {
+      "id": "mat-n3-t04-l04-ex02",
+      "title": "Comprimento de corda esticada para desenhar um canteiro elíptico",
+      "statement": "Um jardineiro finca duas estacas F₁ e F₂ no solo distantes 6 m uma da outra e prende nas duas estacas as pontas de um barbante esticado de comprimento total 10 m. Mantendo o barbante sempre esticado com um riscador P, ele desenha a borda de um canteiro elíptico. Determine o eixo maior (2a) e o eixo menor (2b) desse canteiro.",
+      "extractedData": [
+        "Distância focal $2c = 6\\text{ m} \\implies c = 3\\text{ m}$ · Barbante $PF_1 + PF_2 = 2a = 10\\text{ m} \\implies a = 5\\text{ m}$"
+      ],
+      "strategy": "Identificar que o comprimento do barbante é exatamente $2a$ e usar $a^2 = b^2 + c^2$ para achar $b$ e $2b$.",
+      "steps": [
+        {
+          "reasoning": "Da definição focal $PF_1 + PF_2 = 2a = 10\\text{ m}$, temos $a = 5\\text{ m}$ e $c = 3\\text{ m}$. Aplicamos Pitágoras:",
+          "expression": "$5^2 = b^2 + 3^2 \\implies b^2 = 25 - 9 = 16 \\implies b = 4\\text{ m}$"
+        },
+        {
+          "reasoning": "Dobramos para obter o eixo menor $2b$:",
+          "expression": "$2a = 10\\text{ m}; \\qquad 2b = 2 \\cdot 4 = 8\\text{ m}$"
+        }
+      ],
+      "sanityCheck": "O método do jardineiro é a materialização direta da definição $PF_1 + PF_2 = 2a$! Com terno $(3, 4, 5)$, os eixos medem $10\\text{ m}$ e $8\\text{ m}$.",
+      "conclusion": "O canteiro elíptico tem eixo maior de 10 m e eixo menor de 8 m."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t04-l04-tr01",
+      "title": "Trocar o papel da hipotenusa em a² = b² + c² na elipse",
+      "mistake": "Achar que $c$ é a hipotenusa na elipse (escrevendo $c^2 = a^2 + b^2$) e obter focos fora da curva ($c > a$!).",
+      "fix": "Na **elipse**, os focos estão **dentro** da curva, logo o semieixo maior **$a$ é sempre a hipotenusa** ($a^2 = b^2 + c^2$)! Só na hipérbole $c$ é a hipotenusa."
+    },
+    {
+      "id": "mat-n3-t04-l04-tr02",
+      "title": "Confundir semieixo (a, b, c) com eixo total (2a, 2b, 2c)",
+      "mistake": "Ao ler 'eixo maior mede $10\\text{ m}$', colocar $a = 10$ na equação $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ (fazendo o eixo medir $20\\text{ m}$!).",
+      "fix": "Eixo total = **$2a$** (ou $2b$); distância focal total = **$2c$**. Na fórmula reduzida entram sempre as **metades** ($a, b, c$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t04-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "A equação reduzida de uma elipse é $\\frac{x^2}{169} + \\frac{y^2}{144} = 1$. A distância focal ($2c$) entre seus dois focos é:",
+      "options": {
+        "A": "$5$",
+        "B": "$25$",
+        "C": "$10$",
+        "D": "$13$",
+        "E": "$26$"
+      },
+      "answer": "C",
+      "resolution": "Temos $a^2 = 169$ ($a = 13$) e $b^2 = 144$ ($b = 12$). Por $a^2 = b^2 + c^2$: $c^2 = 169 - 144 = 25 \\implies c = 5$. Logo a distância focal é $2c = 10$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t04-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Qual cônica é gerada ao seccionar um cilindro circular reto (ou um cone circular reto sem atingir a base) por um plano **oblíquo** (inclinado) em relação ao eixo do sólido?",
+      "options": {
+        "A": "Parábola.",
+        "B": "Hipérbole.",
+        "C": "Circunferência.",
+        "D": "Elipse.",
+        "E": "Retângulo."
+      },
+      "answer": "D",
+      "resolution": "Um corte plano oblíquo em um cilindro (ou em um cone cortando toda a lateral fechada sem tocar a base) gera exatamente uma **elipse** (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Uma elipse possui equação $\\frac{x^2}{16} + \\frac{y^2}{25} = 1$. As coordenadas dos seus dois focos são:",
+      "options": {
+        "A": "$(-3, 0)$ e $(3, 0)$.",
+        "B": "$(0, -5)$ e $(0, 5)$.",
+        "C": "$(0, -4)$ e $(0, 4)$.",
+        "D": "$(0, -3)$ e $(0, 3)$.",
+        "E": "$(-4, 0)$ e $(4, 0)$."
+      },
+      "answer": "D",
+      "resolution": "Como o maior denominador ($a^2 = 25$) está sob $y^2$, o eixo maior e os focos ficam no **eixo $y$**. De $c^2 = 25 - 16 = 9 \\implies c = 3$, os focos são $(0, -3)$ e $(0, 3)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Qual das equações abaixo representa uma **hipérbole** centrada na origem?",
+      "options": {
+        "A": "$x^2 + y^2 = 16$",
+        "B": "$\\frac{x^2}{9} + \\frac{y^2}{4} = 1$",
+        "C": "$y = 3x^2 - 1$",
+        "D": "$2x + 3y = 6$",
+        "E": "$\\frac{x^2}{9} - \\frac{y^2}{4} = 1$"
+      },
+      "answer": "E",
+      "resolution": "A assinatura algébrica da hipérbole centrada na origem é a **diferença** (sinal de menos) entre os termos quadráticos: $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t04-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "A órbita de um cometa em torno do Sol é uma elipse de semieixo maior $a = 10\\text{ UA}$ e excentricidade $e = 0{,}6$, com o Sol localizado em um dos focos.",
+      "command": "Qual é a menor distância (periélio) e a maior distância (afélio) desse cometa até o Sol, respectivamente?",
+      "options": {
+        "A": "$4\\text{ UA}$ e $16\\text{ UA}$.",
+        "B": "$6\\text{ UA}$ e $14\\text{ UA}$.",
+        "C": "$6\\text{ UA}$ e $16\\text{ UA}$.",
+        "D": "$4\\text{ UA}$ e $10\\text{ UA}$.",
+        "E": "$2\\text{ UA}$ e $18\\text{ UA}$."
+      },
+      "answer": "A",
+      "resolution": "De $e = c/a = 0{,}6 \\implies c = 0{,}6 \\cdot 10 = 6\\text{ UA}$. Periélio: $a - c = 10 - 6 = 4\\text{ UA}$; afélio: $a + c = 10 + 6 = 16\\text{ UA}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t04-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Em um equipamento médico de litotripsia (quebra de cálculos renais sem cirurgia), um emissor de ondas de choque é posicionado em um dos focos ($F_1$) de um refletor com perfil geométrico especial, de modo que todas as ondas emitidas em qualquer direção reflitam na parede interna e concentrem-se exatamente sobre o cálculo renal colocado no outro foco ($F_2$).",
+      "command": "Qual curva cônica define o perfil refletor desse equipamento médico?",
+      "options": {
+        "A": "Circunferência.",
+        "B": "Elipse.",
+        "C": "Parábola.",
+        "D": "Hipérbole.",
+        "E": "Reta."
+      },
+      "answer": "B",
+      "resolution": "A propriedade refletora de concentrar todos os raios emitidos de um foco $F_1$ exatamente sobre um segundo foco $F_2$ é exclusiva da **elipse** (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t04-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um salão oval de conferências tem formato de elipse centrada na origem com largura máxima (eixo maior horizontal) de $26\\text{ m}$ e profundidade máxima (eixo menor vertical) de $10\\text{ m}$.",
+      "command": "A que distância um do outro devem ser instalados os dois microfones colocados exatamente nos focos dessa elipse?",
+      "options": {
+        "A": "$12\\text{ m}$",
+        "B": "$16\\text{ m}$",
+        "C": "$24\\text{ m}$",
+        "D": "$20\\text{ m}$",
+        "E": "$18\\text{ m}$"
+      },
+      "answer": "C",
+      "resolution": "Temos $a = 26/2 = 13\\text{ m}$ e $b = 10/2 = 5\\text{ m}$. Pelo terno $(5, 12, 13)$: $c = \\sqrt{13^2 - 5^2} = 12\\text{ m}$. A distância entre os dois focos é $2c = 24\\text{ m}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t04-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H7",
+      "context": "Na construção de um forno solar, um espelho côncavo recebe raios solares paralelos ao seu eixo de simetria e os redireciona para convergir simultaneamente em um único ponto focal $F$, onde fica apoiada a panela.",
+      "command": "Qual curva cônica garante essa convergência exata de raios paralelos em um único foco?",
+      "options": {
+        "A": "Elipse.",
+        "B": "Hipérbole.",
+        "C": "Circunferência.",
+        "D": "Parábola.",
+        "E": "Reta oblíqua."
+      },
+      "answer": "D",
+      "resolution": "A convergência de um feixe de raios paralelos ao eixo em um único foco $F$ é a propriedade refletora fundamental da **parábola** (usada em antenas parabólicas, faróis e fornos solares, alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma elipse centrada na origem tem focos em $F_1(-4, 0)$ e $F_2(4, 0)$, e um ponto $P$ sobre a elipse satisfaz $PF_1 + PF_2 = 10$.",
+      "command": "Qual é a equação reduzida exata dessa elipse?",
+      "options": {
+        "A": "$\\frac{x^2}{100} + \\frac{y^2}{64} = 1$",
+        "B": "$\\frac{x^2}{25} + \\frac{y^2}{16} = 1$",
+        "C": "$\\frac{x^2}{9} + \\frac{y^2}{25} = 1$",
+        "D": "$\\frac{x^2}{25} - \\frac{y^2}{9} = 1$",
+        "E": "$\\frac{x^2}{25} + \\frac{y^2}{9} = 1$"
+      },
+      "answer": "E",
+      "resolution": "De $2a = 10 \\implies a = 5$, e dos focos no eixo $x$ temos $c = 4$. Logo $b^2 = a^2 - c^2 = 25 - 16 = 9$. Como o eixo maior está no eixo $x$: $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t04-l04-c01",
+      "kind": "formula",
+      "front": "Qual é a definição focal, a equação reduzida, o triângulo pitagórico e a excentricidade da **elipse**?",
+      "back": "$PF_1 + PF_2 = 2a$ · $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ · **$a^2 = b^2 + c^2$** · $e = \\frac{c}{a} \\in (0, 1)$."
+    },
+    {
+      "id": "mat-n3-t04-l04-c02",
+      "kind": "relacao",
+      "front": "Em uma órbita elíptica com o Sol em um foco (semieixo maior $a$, semidistância focal $c$), quanto valem o **periélio** e o **afélio**?",
+      "back": "Periélio (menor distância): **$a - c$**. Afélio (maior distância): **$a + c$**."
+    },
+    {
+      "id": "mat-n3-t04-l04-c03",
+      "kind": "definicao",
+      "front": "Qual é a diferença entre a propriedade refletora da **elipse** e a da **parábola**?",
+      "back": "Elipse: raios de um foco $F_1$ refletem para o **outro foco $F_2$**. Parábola: raios **paralelos** ao eixo convergem no **único foco $F$**."
+    },
+    {
+      "id": "mat-n3-t04-l04-c04",
+      "kind": "definicao",
+      "front": "Quais cortes planos de um cone duplo produzem circunferência, elipse, parábola e hipérbole?",
+      "back": "Paralelo à base $\\to$ circunferência; oblíquo fechado $\\to$ elipse; paralelo à geratriz $\\to$ parábola; cortando as 2 folhas $\\to$ hipérbole."
+    },
+    {
+      "id": "mat-n3-t04-l04-c05",
+      "kind": "relacao",
+      "front": "Como identificar rapidamente se uma elipse $\\frac{x^2}{p} + \\frac{y^2}{q} = 1$ tem focos no eixo $x$ ou no eixo $y$?",
+      "back": "Olhe o **maior denominador**: se $p > q$, focos no eixo $x$ ($a^2 = p$); se $q > p$, focos no eixo $y$ ($a^2 = q$)."
+    },
+    {
+      "id": "mat-n3-t04-l04-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a diferença visual de sinal entre as equações reduzidas da elipse e da hipérbole?",
+      "back": "Elipse tem sinal **$+$** ($\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, com $a^2 = b^2 + c^2$); hipérbole tem sinal **$-$** ($\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, com $c^2 = a^2 + b^2$)."
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t04-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Posições relativas: ponto–circunferência e reta–circunferência",
+  "subtitle": "Interior/fronteira/exterior (d vs. R), reta secante, tangente ou externa via d(C, r) e comprimento de corda",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Classificar a posição de um ponto $P$ em relação a uma circunferência (interior, pertencente ou exterior) comparando $d_{PC}^2$ com $R^2$ (ou substituindo na inequação).",
+    "Determinar a posição relativa entre uma reta $r$ e uma circunferência (secante, tangente ou externa) comparando **$d(C, r)$ com o raio $R$** — sem precisar resolver sistemas quadráticos!",
+    "Calcular o **comprimento de uma corda** determinada por uma reta secante usando o triângulo retângulo $R^2 = d^2 + (L/2)^2$."
+  ],
+  "prerequisites": ["mat-n3-t04-l01"],
+  "theory": {
+    "hook": "Um drone segue uma trajetória retilínea de equação $3x + 4y - 25 = 0$ perto de uma torre de controle situada em $C(1, 2)$ com zona restrita de raio $4\\text{ km}$. Ele invade a zona restrita, passa raspando na borda ou voa fora dela? Em vez de resolver um sistema do 2º grau, basta calcular **$d(C, r)$** em 1 linha e comparar com $R = 4$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Critério Geométrico d vs. R (Ponto e Reta) e Comprimento de Corda",
+        "latex": "\\text{Secante: } d(C, r) < R, \\qquad \\text{Tangente: } d(C, r) = R, \\qquad \\text{Externa: } d(C, r) > R, \\qquad R^2 = d^2 + \\left(\\frac{L}{2}\\right)^2",
+        "variables": [
+          { "symbol": "d(C, r)", "meaning": "Distância perpendicular do centro C(x₀, y₀) até a reta r: ax + by + c = 0", "unitSI": "unid. malha" },
+          { "symbol": "R", "meaning": "Raio da circunferência", "unitSI": "unid. malha" },
+          { "symbol": "L", "meaning": "Comprimento total da corda cortada por uma reta secante (d < R)", "unitSI": "unid. malha" }
+        ],
+        "proportionality": "Para um **ponto $P(x_P, y_P)$** e uma circunferência $(x - x_0)^2 + (y - y_0)^2 = R^2$: substitua $P$ no lado esquerdo! Se der **$< R^2$** $\\to$ **interior** (dentro da cobertura); **$= R^2$** $\\to$ **fronteira**; **$> R^2$** $\\to$ **exterior**.",
+        "conditions": "Na **tangência** ($d(C, r) = R$), o raio ligado ao ponto de tangência $T$ é sempre **perpendicular** à reta tangente ($CT \\perp r$)."
+      },
+      {
+        "type": "mechanism",
+        "title": "Por que Comparar d(C, r) com R é Muito Melhor que Resolver Sistema",
+        "steps": [
+          "Extraia o centro $C(x_0, y_0)$ e o raio $R$ da circunferência.",
+          "Escreva a reta na forma geral $ax + by + c = 0$ e calcule $d(C, r) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$.",
+          "Compare $d$ com $R$: $d < R$ (corta em $2$ pontos: **secante**), $d = R$ (toca em $1$ ponto: **tangente**), $d > R$ (não toca: **externa**). Se pedir o tamanho da corda, aplique Pitágoras **$L = 2\\sqrt{R^2 - d^2}$**!"
+        ],
+        "summary": "Só resolva o sistema da reta com a circunferência se o comando pedir explicitamente **as coordenadas exatas $(x, y)$** dos pontos de cruzamento!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede o comprimento do trecho que uma rodovia reta (ou drone) percorre DENTRO de um círculo de cobertura.",
+        "rule": "Calcule $d = d(C, r)$ e aplique imediatamente a fórmula da corda: **$L = 2\\sqrt{R^2 - d^2}$** (nunca esqueça de multiplicar a meia-corda por $2$!)."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t04-l02-ex01",
+      "title": "Comprimento da corda percorrida dentro de uma zona circular de radar",
+      "statement": "Um radar localizado em C(2, 1) possui alcance circular de raio R = 5 km. Uma aeronave voa em linha reta seguindo a equação r: 3x + 4y − 25 = 0. Determine se a aeronave entra na área de cobertura e, em caso positivo, quantos quilômetros ela percorre dentro do alcance do radar.",
+      "extractedData": [
+        "Centro $C(2, 1)$, $R = 5\\text{ km}$ · Reta $r: 3x + 4y - 25 = 0$"
+      ],
+      "strategy": "Calcular $d(C, r)$, verificar que $d < 5$ (secante) e aplicar $L = 2\\sqrt{R^2 - d^2}$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a distância do centro $C(2, 1)$ à reta $r$:",
+          "expression": "$d(C, r) = \\frac{|3(2) + 4(1) - 25|}{\\sqrt{3^2 + 4^2}} = \\frac{|6 + 4 - 25|}{5} = \\frac{15}{5} = 3\\text{ km} < 5\\text{ km (secante!)}$"
+        },
+        {
+          "reasoning": "Aplicamos Pitágoras para achar a meia-corda e dobramos:",
+          "expression": "$\\frac{L}{2} = \\sqrt{5^2 - 3^2} = 4\\text{ km} \\implies L = 2 \\cdot 4 = 8\\text{ km}$"
+        }
+      ],
+      "sanityCheck": "Com terno pitagórico $(3, 4, 5)$, a meia-corda é $4\\text{ km}$, logo o trecho total dentro do radar mede $8\\text{ km}$ (menor que o diâmetro $10\\text{ km}$ ✓!).",
+      "conclusion": "A aeronave entra na área do radar (reta secante) e percorre exatamente 8 km sob cobertura."
+    },
+    {
+      "id": "mat-n3-t04-l02-ex02",
+      "title": "Determinando k para que uma reta seja tangente a uma circunferência",
+      "statement": "Determine os dois valores reais de k para os quais a reta r: 3x + 4y + k = 0 é tangente à circunferência (x − 1)² + (y − 2)² = 4.",
+      "extractedData": [
+        "Centro $C(1, 2)$, raio $R = \\sqrt{4} = 2$ · Reta $3x + 4y + k = 0$"
+      ],
+      "strategy": "Impor a condição de tangência $d(C, r) = R = 2$ e resolver a equação modular resultante em $k$.",
+      "steps": [
+        {
+          "reasoning": "Igualamos $d(C, r) = 2$:",
+          "expression": "$\\frac{|3(1) + 4(2) + k|}{\\sqrt{3^2 + 4^2}} = 2 \\implies \\frac{|11 + k|}{5} = 2 \\implies |11 + k| = 10$"
+        },
+        {
+          "reasoning": "Abrimos o módulo nos dois sinais:",
+          "expression": "$11 + k = 10 \\implies k = -1 \\qquad \\text{ou} \\qquad 11 + k = -10 \\implies k = -21$"
+        }
+      ],
+      "sanityCheck": "Faz total sentido geométrico existirem **duas** retas paralelas tangentes a uma circunferência — uma de cada lado do centro!",
+      "conclusion": "A reta é tangente para k = −1 ou k = −21."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t04-l02-tr01",
+      "title": "Esquecer de multiplicar a meia-corda por 2 ao achar o comprimento da corda",
+      "mistake": "No triângulo pitagórico $(3, 4, 5)$, achar $\\sqrt{5^2 - 3^2} = 4$ e marcar $4$ como o comprimento total da corda (correto: $2 \\cdot 4 = 8$!).",
+      "fix": "A perpendicular baixada do centro **divide a corda exatamente ao meio**: Pitágoras entrega $L/2$, então sempre multiplique por **$2$**!"
+    },
+    {
+      "id": "mat-n3-t04-l02-tr02",
+      "title": "Comparar d(C, r) com R² em vez de R",
+      "mistake": "Em $(x - 1)^2 + (y - 2)^2 = 16$, achar $d(C, r) = 5$ e achar que $5 < 16$ significa reta secante (quando o raio é $R = 4 < 5$, logo a reta é **externa**!).",
+      "fix": "Extraia a raiz $R = \\sqrt{16} = 4$ **antes** de comparar com $d(C, r)$!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t04-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Qual é a posição do ponto $P(5, 2)$ em relação à circunferência $(x - 2)^2 + (y + 2)^2 = 25$?",
+      "options": {
+        "A": "Interior à circunferência.",
+        "B": "Pertencente à circunferência (sobre a fronteira).",
+        "C": "Exterior à circunferência.",
+        "D": "Coincidente com o centro.",
+        "E": "Simétrico ao centro."
+      },
+      "answer": "B",
+      "resolution": "Substituindo $P(5, 2)$: $(5 - 2)^2 + (2 + 2)^2 = 3^2 + 4^2 = 9 + 16 = 25 = R^2$. Logo $P$ pertence exatamente à circunferência (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t04-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Dada a circunferência $x^2 + y^2 = 9$ (centro na origem e raio $3$) e a reta $r: 3x + 4y - 20 = 0$, a posição relativa entre $r$ e a circunferência é:",
+      "options": {
+        "A": "Secante em dois pontos.",
+        "B": "Tangente em um único ponto.",
+        "C": "Passa pelo centro.",
+        "D": "Externa (não possui pontos em comum).",
+        "E": "Coincidente."
+      },
+      "answer": "D",
+      "resolution": "$d(O, r) = \\frac{|-20|}{\\sqrt{3^2 + 4^2}} = \\frac{20}{5} = 4$. Como $d = 4 > R = 3$, a reta é externa (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "A reta $r: 4x - 3y + 15 = 0$ é tangente a uma circunferência centrada na origem $O(0, 0)$. O raio $R$ dessa circunferência mede:",
+      "options": {
+        "A": "$15$",
+        "B": "$5$",
+        "C": "$4$",
+        "D": "$2{,}5$",
+        "E": "$3$"
+      },
+      "answer": "E",
+      "resolution": "Na tangência, $R = d(O, r) = \\frac{|15|}{\\sqrt{4^2 + (-3)^2}} = \\frac{15}{5} = 3$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t04-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Uma reta secante passa a uma distância $d = 5\\text{ cm}$ do centro de uma circunferência de raio $R = 13\\text{ cm}$. O comprimento total da corda determinada por essa reta é:",
+      "options": {
+        "A": "$24\\text{ cm}$",
+        "B": "$12\\text{ cm}$",
+        "C": "$18\\text{ cm}$",
+        "D": "$26\\text{ cm}$",
+        "E": "$10\\text{ cm}$"
+      },
+      "answer": "A",
+      "resolution": "Pelo terno $(5, 12, 13)$, a meia-corda vale $L/2 = \\sqrt{13^2 - 5^2} = 12\\text{ cm}$. Multiplicando por $2$: $L = 24\\text{ cm}$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t04-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um sinal de Wi-Fi emitido de uma torre no ponto $C(3, 4)$ cobre qualquer aparelho localizado dentro ou sobre o círculo $(x - 3)^2 + (y - 4)^2 \\le 36$. Cinco usuários encontram-se nos pontos: $U_1(9, 5)$, $U_2(6, 8)$, $U_3(10, 4)$, $U_4(-4, 4)$ e $U_5(3, 11)$.",
+      "command": "Qual desses cinco usuários **recebe** sinal da torre?",
+      "options": {
+        "A": "$U_1(9, 5)$",
+        "B": "$U_2(6, 8)$",
+        "C": "$U_3(10, 4)$",
+        "D": "$U_4(-4, 4)$",
+        "E": "$U_5(3, 11)$"
+      },
+      "answer": "B",
+      "resolution": "Testando $U_2(6, 8)$: $(6 - 3)^2 + (8 - 4)^2 = 9 + 16 = 25 \\le 36$ ✓ (interior!). Todos os demais têm $d^2 > 36$ ($U_1: 37$, $U_3: 49$, $U_4: 49$, $U_5: 49$, alternativa B)."
+    },
+    {
+      "id": "mat-n3-t04-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Uma estrada retilínea de equação $y = 4$ atravessa uma reserva florestal circular centrada em $C(2, 1)$ com raio de $5\\text{ km}$.",
+      "command": "Quantos quilômetros dessa estrada ficam localizados no interior da reserva florestal?",
+      "options": {
+        "A": "$4\\text{ km}$",
+        "B": "$6\\text{ km}$",
+        "C": "$8\\text{ km}$",
+        "D": "$10\\text{ km}$",
+        "E": "$5\\text{ km}$"
+      },
+      "answer": "C",
+      "resolution": "A distância vertical do centro $C(2, 1)$ à reta horizontal $y = 4$ é $d = |4 - 1| = 3\\text{ km}$. Com $R = 5\\text{ km}$, a meia-corda vale $\\sqrt{5^2 - 3^2} = 4\\text{ km}$, logo o trecho total mede $L = 8\\text{ km}$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t04-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um satélite em órbita plana envia um feixe reto descrito por $r: 5x + 12y - 39 = 0$ próximo a uma zona circular de interferência centrada na origem $O(0, 0)$ de raio $R = 3$ unidades.",
+      "command": "Qual é a menor distância do feixe até a borda da zona de interferência, e qual é a posição relativa entre eles?",
+      "options": {
+        "A": "$0$ unidades — o feixe é secante.",
+        "B": "$3$ unidades — o feixe é externo.",
+        "C": "$1$ unidade — o feixe é externo.",
+        "D": "$0$ unidades — o feixe é exatamente tangente à borda.",
+        "E": "$2$ unidades — o feixe é externo."
+      },
+      "answer": "D",
+      "resolution": "$d(O, r) = \\frac{|-39|}{\\sqrt{5^2 + 12^2}} = \\frac{39}{13} = 3 = R$. Como $d = R$, o feixe é exatamente tangente à borda, ficando a distância $0$ dela (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um ponto $P(7, 8)$ encontra-se fora da circunferência de centro $C(1, 0)$ e raio $R = 4$. Deseja-se construir a passarela reta mais curta possível ligando $P$ até a borda dessa circunferência.",
+      "command": "Qual é o comprimento mínimo dessa passarela?",
+      "options": {
+        "A": "$10$",
+        "B": "$14$",
+        "C": "$8$",
+        "D": "$4$",
+        "E": "$6$"
+      },
+      "answer": "E",
+      "resolution": "A distância de $P(7, 8)$ ao centro $C(1, 0)$ é $d_{PC} = \\sqrt{(7 - 1)^2 + (8 - 0)^2} = \\sqrt{36 + 64} = 10$. Subtraindo o raio $R = 4$, a distância mínima até a borda vale $10 - 4 = 6$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t04-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "A reta tangente à circunferência $(x - 1)^2 + (y - 2)^2 = 10$ exatamente no ponto $T(4, 3)$ (que pertence à circunferência) é perpendicular ao raio $CT$.",
+      "command": "Qual é a equação geral dessa reta tangente no ponto $T(4, 3)$?",
+      "options": {
+        "A": "$3x + y - 15 = 0$",
+        "B": "$x - 3y + 5 = 0$",
+        "C": "$3x - y - 9 = 0$",
+        "D": "$x + 3y - 13 = 0$",
+        "E": "$3x + y - 5 = 0$"
+      },
+      "answer": "A",
+      "resolution": "O raio liga $C(1, 2)$ a $T(4, 3)$, com declividade $m_{CT} = \\frac{3 - 2}{4 - 1} = \\frac{1}{3}$. Como a tangente é perpendicular ao raio, $m_t = -3$. Passando por $T(4, 3)$: $y - 3 = -3(x - 4) \\implies 3x + y - 15 = 0$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t04-l02-c01",
+      "kind": "formula",
+      "front": "Como classificar a posição relativa entre uma reta $r$ e uma circunferência de centro $C$ e raio $R$ sem resolver sistema?",
+      "back": "$d(C, r) < R$: **secante** (2 pontos) · $d(C, r) = R$: **tangente** (1 ponto) · $d(C, r) > R$: **externa** (0 pontos)."
+    },
+    {
+      "id": "mat-n3-t04-l02-c02",
+      "kind": "formula",
+      "front": "Qual é a fórmula do comprimento $L$ da corda cortada por uma reta secante a distância $d$ do centro de uma circunferência de raio $R$?",
+      "back": "$L = 2\\sqrt{R^2 - d^2}$ (vem de $R^2 = d^2 + (L/2)^2$ — nunca esqueça de dobrar!)."
+    },
+    {
+      "id": "mat-n3-t04-l02-c03",
+      "kind": "definicao",
+      "front": "Como testar rapidamente se um ponto $P(x_P, y_P)$ é interior, pertencente ou exterior a $(x - x_0)^2 + (y - y_0)^2 = R^2$?",
+      "back": "Substitua $P$ à esquerda: **$< R^2$** (interior), **$= R^2$** (fronteira), **$> R^2$** (exterior)."
+    },
+    {
+      "id": "mat-n3-t04-l02-c04",
+      "kind": "relacao",
+      "front": "Para um ponto exterior $P$ a distância $d_{PC}$ do centro de uma circunferência de raio $R$, quais são a menor e a maior distância de $P$ até a borda?",
+      "back": "Menor distância: **$d_{PC} - R$** · Maior distância: **$d_{PC} + R$** (ambas sobre a reta que liga $P$ ao centro $C$!)."
+    },
+    {
+      "id": "mat-n3-t04-l02-c05",
+      "kind": "relacao",
+      "front": "Como encontrar a equação da reta tangente a uma circunferência de centro $C$ em um ponto conhecido $T$ pertencente à borda?",
+      "back": "Calcule $m_{CT}$ do raio e monte a reta **perpendicular** ($m_t = -1/m_{CT}$) passando por $T$!"
+    },
+    {
+      "id": "mat-n3-t04-l02-c06",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao comparar $d(C, r)$ com a equação $(x - x_0)^2 + (y - y_0)^2 = 16$, comparamos $d$ com $16$ ou com $4$?",
+      "back": "Sempre com **$R = \\sqrt{16} = 4$** (ou compare $d^2$ com $R^2 = 16$ — nunca misture $d$ linear com $R^2$!)."
+    }
+  ]
+}

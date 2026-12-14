@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t02-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Parâmetros de f(t) = A + B·sen(ωt + φ): média, amplitude e período",
+  "subtitle": "Leitura imediata de valor médio A, amplitude |B|, conjunto imagem [A − |B|, A + |B|] e período T = 2π/|ω|",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Extrair instantaneamente o **valor médio $A$**, a **amplitude $|B|$**, o **conjunto imagem $[A - |B|, A + |B|]$** e o **período $T = \\frac{2\\pi}{|\\omega|}$** de qualquer função periódica.",
+    "Reconstruir os parâmetros $(A, B, \\omega)$ a partir do máximo, do mínimo e do período lidos em um gráfico ou tabela do ENEM.",
+    "Determinar a **fase $\\varphi$** (ou escolher entre $+\\operatorname{sen}, -\\operatorname{sen}, +\\cos, -\\cos$) testando apenas o instante inicial $t = 0$."
+  ],
+  "prerequisites": ["mat-n3-t02-l01"],
+  "theory": {
+    "hook": "Quase toda questão difícil de Trigonometria do ENEM entrega um gráfico ondulado (temperatura, maré, pressão arterial ou roda-gigante) e pede a fórmula $f(t) = A + B\\operatorname{sen}(\\omega t + \\varphi)$. Você não precisa de nenhum cálculo pesado: em **3 linhas**, máximo e mínimo entregam $A$ e $|B|$, e o comprimento de 1 onda entrega $\\omega$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Os Quatro Parâmetros da Função Trigonométrica Periódica",
+        "latex": "f(t) = A + B\\operatorname{sen}(\\omega t + \\varphi), \\qquad A = \\frac{y_{\\max} + y_{\\min}}{2}, \\qquad |B| = \\frac{y_{\\max} - y_{\\min}}{2}, \\qquad T = \\frac{2\\pi}{|\\omega|}",
+        "variables": [
+          { "symbol": "A", "meaning": "Deslocamento vertical (valor médio / eixo central da oscilação)", "unitSI": "unidade de y" },
+          { "symbol": "|B|", "meaning": "Amplitude: distância do eixo médio até o pico (metade da altura total da onda!)", "unitSI": "unidade de y" },
+          { "symbol": "\\omega", "meaning": "Frequência angular (pulsação): quanto maior |ω|, mais comprimida a onda e MENOR o período T", "unitSI": "rad/s (ou rad/unid. t)" },
+          { "symbol": "\\varphi", "meaning": "Fase inicial: define em que ponto do ciclo a onda começa em t = 0", "unitSI": "rad" }
+        ],
+        "proportionality": "Como $\\operatorname{sen}(\\cdot)$ e $\\cos(\\cdot)$ sempre variam de **$-1$ a $+1$**, o valor máximo é sempre **$A + |B|$** e o valor mínimo é sempre **$A - |B|$** (independentemente de $\\omega$ e $\\varphi$!).",
+        "conditions": "O período $T = \\frac{2\\pi}{|\\omega|}$ depende **exclusivamente** de $|\\omega|$ — mudar $A$, $B$ ou $\\varphi$ jamais altera o período!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Algoritmo ENEM de 4 Passos para Reconstruir a Lei a Partir do Gráfico",
+        "steps": [
+          "**Valor médio $A$:** faça a média aritmética entre o pico e o vale: $A = \\frac{y_{\\max} + y_{\\min}}{2}$.",
+          "**Amplitude $|B|$:** faça a metade da diferença entre o pico e o vale: $|B| = \\frac{y_{\\max} - y_{\\min}}{2}$.",
+          "**Pulsação $\\omega$:** leia o período $T$ (distância horizontal de 1 ciclo completo, ou **o dobro** da distância de um pico até o vale vizinho!) e calcule $\\omega = \\frac{2\\pi}{T}$.",
+          "**Sinal e escolha sen/cos:** teste $t = 0$ na sua fórmula! Começou no **médio subindo** ($+\\operatorname{sen}$), **médio descendo** ($-\\operatorname{sen}$), **topo máximo** ($+\\cos$) ou **vale mínimo** ($-\\cos$)?"
+        ],
+        "summary": "Com esse algoritmo de 4 passos, você elimina $4$ alternativas erradas em menos de $45$ segundos!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "O gráfico mostra apenas o instante de um máximo (t_máx) e o instante do mínimo imediatamente seguinte (t_mín).",
+        "rule": "A distância de um máximo até o mínimo vizinho é exatamente **meio período ($T/2$)**! Multiplique essa diferença por **$2$** ($T = 2|t_{\\min} - t_{\\max}|$) antes de calcular $\\omega = \\frac{2\\pi}{T}$."
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t02-l02-ex01",
+      "title": "Extraindo imagem e período de uma função senoidal dada",
+      "statement": "A pressão em um compressor oscila segundo P(t) = 100 − 20 · cos(πt / 6), com t em segundos. Determine o valor máximo, o valor mínimo, a amplitude e o período dessa oscilação.",
+      "extractedData": [
+        "$A = 100$ · $B = -20$ (logo $|B| = 20$) · $\\omega = \\frac{\\pi}{6}$"
+      ],
+      "strategy": "Substituir os extremos $\\pm 1$ do cosseno para achar $P_{\\max}$ e $P_{\\min}$, e aplicar $T = \\frac{2\\pi}{|\\omega|}$.",
+      "steps": [
+        {
+          "reasoning": "Como $-1 \\le \\cos(\\pi t/6) \\le 1$, obtemos a imagem e a amplitude:",
+          "expression": "$P_{\\max} = 100 + 20 = 120; \\qquad P_{\\min} = 100 - 20 = 80; \\qquad \\text{Amplitude} = |B| = 20$"
+        },
+        {
+          "reasoning": "Calculamos o período $T$ dividindo $2\\pi$ por $\\omega = \\pi/6$:",
+          "expression": "$T = \\frac{2\\pi}{\\pi/6} = 2\\pi \\cdot \\frac{6}{\\pi} = 12\\text{ segundos}$"
+        }
+      ],
+      "sanityCheck": "Em $t = 0$: $P(0) = 100 - 20(1) = 80$ (mínimo); em $t = 6\\text{ s}$ ($T/2$): $P(6) = 100 - 20(-1) = 120$ (máximo); em $t = 12\\text{ s}$: volta a $80$. Exato!",
+      "conclusion": "Máximo = 120, mínimo = 80, amplitude = 20 e período T = 12 s."
+    },
+    {
+      "id": "mat-n3-t02-l02-ex02",
+      "title": "Reconstruindo a lei f(t) a partir de máximo, mínimo e período",
+      "statement": "A temperatura T(t) de uma estufa oscila periodicamente a cada 24 horas entre o mínimo de 18 °C e o máximo de 30 °C. No instante t = 0, a temperatura está exatamente na média (24 °C) e subindo. Escreva a lei T(t) = A + B · sen(ωt) que modela esse ciclo.",
+      "extractedData": [
+        "$y_{\\max} = 30$, $y_{\\min} = 18$, $T = 24\\text{ h}$ · Em $t = 0$: médio subindo ($+\\operatorname{sen}$)"
+      ],
+      "strategy": "Calcular $A$, $|B|$ e $\\omega = \\frac{2\\pi}{T}$, e confirmar o sinal positivo de $B$ pelo comportamento em $t = 0$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos o valor médio $A$ e a amplitude $|B|$:",
+          "expression": "$A = \\frac{30 + 18}{2} = 24; \\qquad |B| = \\frac{30 - 18}{2} = 6$"
+        },
+        {
+          "reasoning": "Calculamos $\\omega = \\frac{2\\pi}{24} = \\frac{\\pi}{12}$ e usamos $+\\operatorname{sen}$ (parte da média subindo em $t = 0$):",
+          "expression": "$T(t) = 24 + 6\\operatorname{sen}\\left(\\frac{\\pi t}{12}\\right)$"
+        }
+      ],
+      "sanityCheck": "Em $t = 0$: $24 + 0 = 24^\\circ\\text{C}$; em $t = 6\\text{ h}$ ($T/4$): $24 + 6\\operatorname{sen}(\\pi/2) = 30^\\circ\\text{C}$ (máximo!); em $t = 18\\text{ h}$: $24 + 6(-1) = 18^\\circ\\text{C}$ (mínimo!). Perfeito!",
+      "conclusion": "A lei procurada é T(t) = 24 + 6 · sen(πt / 12)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t02-l02-tr01",
+      "title": "Confundir amplitude |B| com a altura total (y_máx − y_mín)",
+      "mistake": "Em uma onda que varia de $18$ a $30$, colocar $B = 30 - 18 = 12$ em vez de dividir por $2$ ($B = 6$), fazendo a função variar de $12$ a $36$!",
+      "fix": "A amplitude $|B|$ é sempre a **metade** da distância entre pico e vale: $|B| = \\frac{y_{\\max} - y_{\\min}}{2}$!"
+    },
+    {
+      "id": "mat-n3-t02-l02-tr02",
+      "title": "Multiplicar 2π por ω em vez de dividir (T = 2π / |ω|)",
+      "mistake": "Ao ver $\\operatorname{sen}(4t)$, achar que o período é $4 \\cdot 2\\pi = 8\\pi$ em vez de $\\frac{2\\pi}{4} = \\frac{\\pi}{2}$.",
+      "fix": "Quanto maior o coeficiente $\\omega$ multiplicando $t$, **mais rápido** o ângulo completa uma volta ($2\\pi$), portanto **menor** é o período ($T = \\frac{2\\pi}{|\\omega|}$)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t02-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Qual é o conjunto imagem da função $f(x) = 5 + 3\\operatorname{sen}(2x)$?",
+      "options": {
+        "A": "$[2, 8]$",
+        "B": "$[-3, 3]$",
+        "C": "$[3, 8]$",
+        "D": "$[0, 8]$",
+        "E": "$[-2, 8]$"
+      },
+      "answer": "A",
+      "resolution": "Com $A = 5$ e $|B| = 3$: mínimo $= 5 - 3 = 2$ e máximo $= 5 + 3 = 8$. Imagem: $[2, 8]$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t02-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Qual é o período fundamental $T$ da função $g(t) = 10 + 4\\cos\\left(\\frac{\\pi t}{5}\\right)$?",
+      "options": {
+        "A": "$5$",
+        "B": "$2\\pi$",
+        "C": "$5\\pi$",
+        "D": "$10$",
+        "E": "$20$"
+      },
+      "answer": "D",
+      "resolution": "Como $\\omega = \\frac{\\pi}{5}$, o período é $T = \\frac{2\\pi}{\\pi/5} = 2\\pi \\cdot \\frac{5}{\\pi} = 10$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t02-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Uma função periódica oscila entre o valor mínimo $-4$ e o valor máximo $+12$. Seu valor médio $A$ e sua amplitude $|B|$ são, respectivamente:",
+      "options": {
+        "A": "$8$ e $4$.",
+        "B": "$4$ e $16$.",
+        "C": "$6$ e $8$.",
+        "D": "$8$ e $12$.",
+        "E": "$4$ e $8$."
+      },
+      "answer": "E",
+      "resolution": "Valor médio: $A = \\frac{12 + (-4)}{2} = 4$. Amplitude: $|B| = \\frac{12 - (-4)}{2} = \\frac{16}{2} = 8$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t02-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Qual é o valor mínimo atingido pela função $h(x) = 7 - 5\\operatorname{sen}(3x + 1)$?",
+      "options": {
+        "A": "$2$",
+        "B": "$-5$",
+        "C": "$7$",
+        "D": "$-2$",
+        "E": "$12$"
+      },
+      "answer": "A",
+      "resolution": "Mesmo com $B = -5 < 0$, o mínimo ocorre quando $\\operatorname{sen}(3x + 1) = +1$: $h_{\\min} = 7 - 5(1) = 2$ (equivalente a $A - |B| = 7 - 5 = 2$, alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t02-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "A altura $h(t)$ (em metros) de uma boia oceânica em relação ao fundo do mar varia segundo $h(t) = 12 + 1{,}5\\cos\\left(\\frac{\\pi t}{4}\\right)$, com $t$ em segundos.",
+      "command": "Qual é a distância vertical total (diferença entre a crista máxima e o vale mínimo) percorrida pela boia a cada onda, e qual é o período da onda?",
+      "options": {
+        "A": "$1{,}5\\text{ m}$ e $8\\text{ s}$.",
+        "B": "$3{,}0\\text{ m}$ e $8\\text{ s}$.",
+        "C": "$3{,}0\\text{ m}$ e $4\\text{ s}$.",
+        "D": "$1{,}5\\text{ m}$ e $4\\text{ s}$.",
+        "E": "$13{,}5\\text{ m}$ e $8\\text{ s}$."
+      },
+      "answer": "B",
+      "resolution": "A altura total crista–vale é o dobro da amplitude: $2|B| = 2(1{,}5) = 3{,}0\\text{ m}$. O período é $T = \\frac{2\\pi}{\\pi/4} = 8\\text{ s}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t02-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um monitor cardíaco registra um ciclo periódico cuja pressão oscila entre $80\\text{ mmHg}$ e $120\\text{ mmHg}$, completando exatamente $60$ ciclos por minuto (isto é, $1$ ciclo completo a cada $1$ segundo). No instante $t = 0$, a pressão está no pico máximo de $120\\text{ mmHg}$.",
+      "command": "Qual função modela corretamente essa pressão $P(t)$ (com $t$ em segundos)?",
+      "options": {
+        "A": "$P(t) = 100 + 40\\cos(2\\pi t)$",
+        "B": "$P(t) = 100 + 20\\operatorname{sen}(2\\pi t)$",
+        "C": "$P(t) = 100 + 20\\cos(2\\pi t)$",
+        "D": "$P(t) = 100 + 20\\cos(\\pi t)$",
+        "E": "$P(t) = 100 - 20\\cos(2\\pi t)$"
+      },
+      "answer": "C",
+      "resolution": "Média $A = 100$, amplitude $|B| = 20$, período $T = 1\\text{ s} \\implies \\omega = \\frac{2\\pi}{1} = 2\\pi$. Como em $t = 0$ está no máximo ($120$), usamos $+\\cos$: $P(t) = 100 + 20\\cos(2\\pi t)$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t02-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Em um experimento acústico, a onda sonora $y_1(t) = 3\\operatorname{sen}(2\\pi t)$ passa por um circuito que dobra sua amplitude e dobra a frequência (reduzindo o período à metade), além de elevar o nível médio em $+5$ unidades.",
+      "command": "Qual expressão representa a nova onda $y_2(t)$ na saída do circuito?",
+      "options": {
+        "A": "$y_2(t) = 5 + 6\\operatorname{sen}(\\pi t)$",
+        "B": "$y_2(t) = 5 + 3\\operatorname{sen}(4\\pi t)$",
+        "C": "$y_2(t) = 6 + 5\\operatorname{sen}(4\\pi t)$",
+        "D": "$y_2(t) = 5 + 6\\operatorname{sen}(4\\pi t)$",
+        "E": "$y_2(t) = 5 + 6\\operatorname{sen}(2\\pi t)$"
+      },
+      "answer": "D",
+      "resolution": "Dobrar a amplitude leva $3 \\to 6$; dobrar a frequência (metade do período) dobra $\\omega$ ($2\\pi \\to 4\\pi$); elevar o nível médio soma $+5$: $y_2(t) = 5 + 6\\operatorname{sen}(4\\pi t)$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t02-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um porto, a altura da maré obedece a uma função periódica do tipo $H(t) = A + B\\cos(\\omega t)$. Sabe-se que uma maré alta (máximo de $4{,}4\\text{ m}$) ocorre às $0\\text{ h}$ e a maré baixa imediatamente seguinte (mínimo de $0{,}8\\text{ m}$) ocorre às $6\\text{ h}$.",
+      "command": "Quais são os valores exatos de $A$, $B$ e $\\omega$ (em rad/h) que modelam essa maré?",
+      "options": {
+        "A": "$A = 2{,}6$, $B = 3{,}6$ e $\\omega = \\frac{\\pi}{6}$.",
+        "B": "$A = 2{,}6$, $B = 1{,}8$ e $\\omega = \\frac{\\pi}{3}$.",
+        "C": "$A = 2{,}2$, $B = 1{,}8$ e $\\omega = \\frac{\\pi}{6}$.",
+        "D": "$A = 2{,}6$, $B = -1{,}8$ e $\\omega = \\frac{\\pi}{6}$.",
+        "E": "$A = 2{,}6$, $B = 1{,}8$ e $\\omega = \\frac{\\pi}{6}$."
+      },
+      "answer": "E",
+      "resolution": "$A = \\frac{4{,}4 + 0{,}8}{2} = 2{,}6$; $|B| = \\frac{4{,}4 - 0{,}8}{2} = 1{,}8$ (positivo, pois em $t = 0$ é máximo). De máximo ($0\\text{ h}$) a mínimo ($6\\text{ h}$) há $T/2 = 6\\text{ h} \\implies T = 12\\text{ h} \\implies \\omega = \\frac{2\\pi}{12} = \\frac{\\pi}{6}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t02-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A função periódica $f(t) = 15 - 10\\cos\\left(\\frac{\\pi t}{6}\\right)$ modela o consumo instantâneo de energia (em kW) de um galpão ao longo de um ciclo de $12$ horas ($0 \\le t \\le 12$).",
+      "command": "Em qual primeiro instante $t > 0$ o consumo atinge exatamente $20\\text{ kW}$?",
+      "options": {
+        "A": "$t = 4\\text{ h}$",
+        "B": "$t = 2\\text{ h}$",
+        "C": "$t = 3\\text{ h}$",
+        "D": "$t = 5\\text{ h}$",
+        "E": "$t = 6\\text{ h}$"
+      },
+      "answer": "A",
+      "resolution": "Igualando $15 - 10\\cos(\\pi t/6) = 20 \\implies -10\\cos(\\pi t/6) = 5 \\implies \\cos(\\pi t/6) = -\\frac{1}{2}$. O primeiro ângulo positivo com cosseno $-1/2$ é $\\frac{2\\pi}{3}$: $\\frac{\\pi t}{6} = \\frac{2\\pi}{3} \\implies t = 4\\text{ h}$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t02-l02-c01",
+      "kind": "formula",
+      "front": "Na função periódica $f(t) = A + B\\operatorname{sen}(\\omega t + \\varphi)$, como calcular $A$, $|B|$ e $T$ a partir do gráfico?",
+      "back": "$A = \\frac{y_{\\max} + y_{\\min}}{2}$ · $|B| = \\frac{y_{\\max} - y_{\\min}}{2}$ · $T = \\frac{2\\pi}{|\\omega|}$."
+    },
+    {
+      "id": "mat-n3-t02-l02-c02",
+      "kind": "formula",
+      "front": "Qual é o conjunto imagem de $f(t) = A + B\\operatorname{sen}(\\omega t + \\varphi)$ (ou com cosseno)?",
+      "back": "$[A - |B|,\\; A + |B|]$ — independe completamente de $\\omega$ e $\\varphi$!"
+    },
+    {
+      "id": "mat-n3-t02-l02-c03",
+      "kind": "relacao",
+      "front": "Como escolher rapidamente entre $+\\operatorname{sen}$, $-\\operatorname{sen}$, $+\\cos$ e $-\\cos$ olhando o instante $t = 0$?",
+      "back": "$+\\operatorname{sen}$: médio subindo · $-\\operatorname{sen}$: médio descendo · $+\\cos$: pico máximo · $-\\cos$: vale mínimo."
+    },
+    {
+      "id": "mat-n3-t02-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se o enunciado dá o tempo de um máximo até o mínimo seguinte ($\\Delta t$), quanto vale o período $T$?",
+      "back": "**$T = 2\\Delta t$** (de máximo até mínimo vizinho decorre apenas **meio período** $T/2$!)."
+    },
+    {
+      "id": "mat-n3-t02-l02-c05",
+      "kind": "pegadinha",
+      "front": "O que acontece com o período $T$ quando dobramos o coeficiente $\\omega$ dentro de $\\operatorname{sen}(\\omega t)$?",
+      "back": "O período **cai à metade** ($T = \\frac{2\\pi}{|\\omega|}$ é inversamente proporcional a $|\\omega|$!)."
+    },
+    {
+      "id": "mat-n3-t02-l02-c06",
+      "kind": "definicao",
+      "front": "Qual é a diferença entre **amplitude** e **altura total (pico a vale)** de uma onda senoidal?",
+      "back": "Amplitude é $|B|$ (do eixo médio até o pico); altura total pico–vale é **$2|B|$** ($y_{\\max} - y_{\\min}$)."
+    }
+  ]
+}

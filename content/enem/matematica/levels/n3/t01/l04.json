@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t01-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Função modular (|f(x)|), distância na reta real, equações e inequações",
+  "subtitle": "Interpretação geométrica |x − a| = d, reflexão da parte negativa no gráfico, |u| = k e |u| ≤ k vs. |u| ≥ k",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Interpretar $|x - a|$ como a **distância** entre $x$ e $a$ na reta real para traduzir imediatamente tolerâncias industriais e margens de erro.",
+    "Esboçar o gráfico de $y = |f(x)|$ rebatendo (espelhando) para cima do eixo $x$ toda a porção onde $f(x) < 0$.",
+    "Resolver equações modulares ($|u| = k$) e inequações modulares ($|u| \\le k$ e $|u| \\ge k$) verificando a condição de existência $k \\ge 0$."
+  ],
+  "prerequisites": ["mat-n3-t01-l03"],
+  "theory": {
+    "hook": "Uma fábrica de parafusos especifica comprimento nominal de $50\\text{ mm}$ com tolerância máxima de $\\pm 0{,}4\\text{ mm}$. Em linguagem matemática, todas as peças aprovadas cabem em uma única linha limpa: **$|L - 50| \\le 0{,}4$**! Enxergar o módulo como **distância** transforma equações e inequações modulares em pura geometria visual.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Definição de Módulo, Equação Modular e Inequações Modulares",
+        "latex": "|u| = k \\iff u = +k \\text{ ou } u = -k \\; (k \\ge 0), \\qquad |u| \\le k \\iff -k \\le u \\le k, \\qquad |u| \\ge k \\iff u \\le -k \\text{ ou } u \\ge k",
+        "variables": [
+          { "symbol": "|x - a|", "meaning": "Distância não negativa entre o número real x e o centro a na reta numérica (sempre ≥ 0)", "unitSI": "mesma unidade de x" },
+          { "symbol": "k", "meaning": "Raio/margem de tolerância; para |u| = k ou |u| ≤ k ter solução real, é obrigatório k ≥ 0", "unitSI": "mesma unidade de u" }
+        ],
+        "proportionality": "Pela leitura de distância: **$|x - a| \\le r$** define a **faixa fechada central** $[a - r,\\; a + r]$ (perto do centro $a$), enquanto **$|x - a| \\ge r$** define as **duas pontas externas** $(-\\infty, a - r] \\cup [a + r, +\\infty)$ (longe do centro $a$).",
+        "conditions": "Lembre-se da identidade fundamental $\\sqrt{x^2} = |x|$ (nunca simplifique $\\sqrt{x^2}$ para $x$ sem saber o sinal de $x$!)."
+      },
+      {
+        "type": "concept",
+        "title": "Gráfico de y = |f(x)|: O Efeito Espelho no Eixo x",
+        "intuition": "Como o módulo nunca deixa o resultado ficar negativo, basta desenhar primeiro o gráfico normal de $y = f(x)$ e depois **dobrar para cima** (espelhar no eixo $x$) todo pedaço que estiver abaixo do eixo horizontal!",
+        "formalDefinition": "No gráfico de $y = |ax + b|$, surge um formato clássico em **'V'** cujo vértice ('bico') está exatamente na raiz $x = -b/a$ sobre o eixo $x$. Em $y = |f(x)| + c$, primeiro reflete-se a parte negativa de $f(x)$ e depois desloca-se $c$ unidades na vertical.",
+        "figure": {
+          "src": "figures/n3-t01-funcao-modular.svg",
+          "alt": "Gráfico em formato de V de y = |x − 2| com bico em (2, 0), evidenciando a porção negativa de y = x − 2 espelhada para cima e o quadro-resumo de equações e inequações modulares."
+        }
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Resolver uma equação modular do tipo |2x − 1| = x + 4 (com variável x do lado direito).",
+        "rule": "Imponha **primeiro a condição de existência** ($x + 4 \\ge 0 \\implies x \\ge -4$), resolva os dois casos ($2x - 1 = x + 4$ OU $2x - 1 = -(x + 4)$) e **descarte qualquer raiz que viole a condição**!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t01-l04-ex01",
+      "title": "Controle de qualidade industrial via inequação modular",
+      "statement": "Uma máquina envasa garrafas de suco com volume nominal de 500 mL. O controle de qualidade aprova somente as garrafas cujo volume V satisfaz |V − 500| ≤ 12 e reprova com alerta crítico aquelas com |V − 500| > 20. Determine o intervalo de volumes aprovados e os valores que geram alerta crítico.",
+      "extractedData": [
+        "Aprovado: $|V - 500| \\le 12$ · Alerta crítico: $|V - 500| > 20$"
+      ],
+      "strategy": "Abrir a desigualdade 'menor ou igual' em faixa central fechada e a desigualdade 'maior' em duas faixas externas.",
+      "steps": [
+        {
+          "reasoning": "Para as garrafas aprovadas ($|V - 500| \\le 12$), abrimos em $-12 \\le V - 500 \\le 12$ e somamos $500$:",
+          "expression": "$488\\text{ mL} \\le V \\le 512\\text{ mL}$"
+        },
+        {
+          "reasoning": "Para o alerta crítico ($|V - 500| > 20$), abrimos nas duas pontas externas:",
+          "expression": "$V - 500 < -20 \\text{ ou } V - 500 > 20 \\implies V < 480\\text{ mL} \\text{ ou } V > 520\\text{ mL}$"
+        }
+      ],
+      "sanityCheck": "O centro da faixa aprovada é $(488 + 512)/2 = 500\\text{ mL}$ e a largura total é $24\\text{ mL}$ ($2 \\times 12\\text{ mL}$). Perfeito!",
+      "conclusion": "Aprovam-se volumes entre 488 mL e 512 mL; alerta crítico para V < 480 mL ou V > 520 mL."
+    },
+    {
+      "id": "mat-n3-t01-l04-ex02",
+      "title": "Equação modular com incógnita fora do módulo (filtro de raiz falsa)",
+      "statement": "Resolva em ℝ a equação modular |2x − 6| = x − 1.",
+      "extractedData": [
+        "Equação: $|2x - 6| = x - 1$"
+      ],
+      "strategy": "Impor primeiro a condição de não negatividade $x - 1 \\ge 0$, resolver os dois ramos e testar cada raiz na condição.",
+      "steps": [
+        {
+          "reasoning": "Condição obrigatória: o segundo membro iguala um módulo, logo $x - 1 \\ge 0 \\implies x \\ge 1$. Abrimos os dois ramos:",
+          "expression": "$\\text{Ramo 1: } 2x - 6 = x - 1 \\implies x = 5; \\qquad \\text{Ramo 2: } 2x - 6 = -(x - 1) \\implies 3x = 7 \\implies x = \\frac{7}{3}$"
+        },
+        {
+          "reasoning": "Verificamos ambas na condição $x \\ge 1$:",
+          "expression": "$5 \\ge 1\\; (\\checkmark) \\quad \\text{e} \\quad \\frac{7}{3} \\approx 2{,}33 \\ge 1\\; (\\checkmark) \\implies S = \\left\\{\\frac{7}{3},\\; 5\\right\\}$"
+        }
+      ],
+      "sanityCheck": "Conferência direta: para $x = 5$, $|10 - 6| = 4 = 5 - 1$ ✓; para $x = 7/3$, $|14/3 - 6| = |-4/3| = 4/3 = 7/3 - 1$ ✓!",
+      "conclusion": "O conjunto solução é S = {7/3, 5}."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t01-l04-tr01",
+      "title": "Aceitar solução para |u| = k quando k < 0",
+      "mistake": "Resolver $|3x - 1| = -5$ abrindo em $3x - 1 = -5$ e $3x - 1 = 5$, encontrando duas raízes falsas quando a equação **não tem solução** ($S = \\emptyset$!).",
+      "fix": "Um módulo nunca é negativo ($|u| \\ge 0$): antes de abrir qualquer equação modular, confira se o outro lado é $\\ge 0$!"
+    },
+    {
+      "id": "mat-n3-t01-l04-tr02",
+      "title": "Usar 'E' no lugar de 'OU' na inequação |u| ≥ k",
+      "mistake": "Transformar $|x - 4| \\ge 3$ em uma faixa fechada $[1, 7]$ em vez de duas pontas separadas ($x \\le 1$ ou $x \\ge 7$).",
+      "fix": "Lembre a leitura geométrica: **menor ($\\le$)** = **perto** do centro (intervalo único no meio); **maior ($\\ge$)** = **longe** do centro (duas pontas para fora)!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t01-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A soma das soluções reais da equação modular $|2x - 8| = 6$ é:",
+      "options": {
+        "A": "$6$",
+        "B": "$7$",
+        "C": "$10$",
+        "D": "$8$",
+        "E": "$14$"
+      },
+      "answer": "D",
+      "resolution": "Abrimos em $2x - 8 = 6 \\implies x = 7$ ou $2x - 8 = -6 \\implies x = 1$. A soma das raízes é $7 + 1 = 8$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t01-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "As coordenadas do vértice ('bico' de mínimo) do gráfico da função $f(x) = |x - 5| + 3$ são:",
+      "options": {
+        "A": "$(-5, 3)$",
+        "B": "$(5, 3)$",
+        "C": "$(5, -3)$",
+        "D": "$(3, 5)$",
+        "E": "$(5, 0)$"
+      },
+      "answer": "B",
+      "resolution": "O módulo $|x - 5|$ atinge seu valor mínimo ($0$) em $x = 5$, onde $f(5) = 0 + 3 = 3$. Logo o vértice é $(5, 3)$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t01-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Quantos números **inteiros** satisfazem a inequação modular $|x - 3| \\le 2$?",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$",
+        "E": "$6$"
+      },
+      "answer": "D",
+      "resolution": "De $-2 \\le x - 3 \\le 2$, somamos $3$: $1 \\le x \\le 5$. Os inteiros nesse intervalo fechado são $\\{1, 2, 3, 4, 5\\}$ — exatamente $5$ números (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t01-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Quantas soluções reais possui a equação $|x - 4| + 5 = 2$?",
+      "options": {
+        "A": "$2$ soluções positivas.",
+        "B": "$2$ soluções de sinais opostos.",
+        "C": "$1$ única solução.",
+        "D": "Infinitas soluções.",
+        "E": "Nenhuma solução real ($0$ soluções)."
+      },
+      "answer": "E",
+      "resolution": "Isolando o módulo: $|x - 4| = 2 - 5 = -3$. Como o módulo jamais assume valor negativo, o conjunto solução é vazio ($0$ soluções, alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t01-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H19",
+      "context": "Um termostato industrial aciona o alarme sempre que a temperatura $T$ de uma câmara fria se afasta mais de $2{,}5^\\circ\\text{C}$ do padrão ideal de $4{,}0^\\circ\\text{C}$ (tanto para cima quanto para baixo).",
+      "command": "Qual inequação modular descreve exatamente os valores de temperatura $T$ em que o alarme é acionado?",
+      "options": {
+        "A": "$|T - 4{,}0| > 2{,}5$",
+        "B": "$|T - 4{,}0| < 2{,}5$",
+        "C": "$|T - 2{,}5| > 4{,}0$",
+        "D": "$|T + 4{,}0| > 2{,}5$",
+        "E": "$|T - 4{,}0| \\le 2{,}5$"
+      },
+      "answer": "A",
+      "resolution": "A distância entre $T$ e o centro $4{,}0$ é $|T - 4{,}0|$; afastar-se 'mais de $2{,}5$' traduz-se diretamente em $|T - 4{,}0| > 2{,}5$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t01-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma pesquisa eleitoral divulgou que determinado candidato tem intenção de voto $p$ (em porcentagem) dentro da faixa entre $38\\%$ e $46\\%$, considerando a margem de erro simétrica em torno da estimativa central.",
+      "command": "Essa faixa de confiança $[38, 46]$ pode ser escrita de forma equivalente pela inequação modular:",
+      "options": {
+        "A": "$|p - 40| \\le 6$",
+        "B": "$|p - 42| \\le 4$",
+        "C": "$|p - 42| \\ge 4$",
+        "D": "$|p - 4| \\le 42$",
+        "E": "$|p - 42| \\le 8$"
+      },
+      "answer": "B",
+      "resolution": "O centro do intervalo é a média $\\frac{38 + 46}{2} = 42$ e o raio (margem de erro) é $\\frac{46 - 38}{2} = 4$. Logo $|p - 42| \\le 4$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t01-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Considere a função quadrática $f(x) = x^2 - 4$, cujo vértice fica em $(0, -4)$ e cujas raízes são $-2$ e $2$. A partir dela, constrói-se o gráfico da função modular $g(x) = |x^2 - 4|$.",
+      "command": "Qual é o valor máximo atingido por $g(x)$ no intervalo fechado $[-2, 2]$?",
+      "options": {
+        "A": "$0$",
+        "B": "$2$",
+        "C": "$4$",
+        "D": "$8$",
+        "E": "$16$"
+      },
+      "answer": "C",
+      "resolution": "Entre as raízes $-2$ e $2$, a parábola $x^2 - 4$ é negativa (atingindo $-4$ em $x = 0$). Ao aplicar o módulo, essa barriga negativa espelha-se para cima, criando um pico máximo em $(0, +4)$, logo o valor máximo em $[-2, 2]$ é $4$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t01-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na calibração de dois sensores posicionados sobre uma mesma linha reta, busca-se um ponto de coordenada $x$ que satisfaz a equação modular $|3x - 5| = x + 3$.",
+      "command": "Qual é o produto de todas as soluções reais dessa equação?",
+      "options": {
+        "A": "$-2$",
+        "B": "$4$",
+        "C": "$8$",
+        "D": "$2$",
+        "E": "$1$"
+      },
+      "answer": "D",
+      "resolution": "Condição: $x + 3 \\ge 0 \\implies x \\ge -3$. Ramo 1: $3x - 5 = x + 3 \\implies 2x = 8 \\implies x = 4$ (válida). Ramo 2: $3x - 5 = -(x + 3) \\implies 4x = 2 \\implies x = 1/2$ (válida). Produto: $4 \\cdot \\frac{1}{2} = 2$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t01-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "O desvio absoluto de um indicador financeiro em função de um parâmetro $x$ é modelado pela equação $|x^2 - 5x + 3| = 3$.",
+      "command": "Quantas soluções reais distintas possui essa equação?",
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$5$",
+        "E": "$4$"
+      },
+      "answer": "E",
+      "resolution": "Abrimos em duas quadráticas: (1) $x^2 - 5x + 3 = 3 \\implies x^2 - 5x = 0 \\implies x = 0$ ou $x = 5$; (2) $x^2 - 5x + 3 = -3 \\implies x^2 - 5x + 6 = 0 \\implies x = 2$ ou $x = 3$. Como as quatro raízes $\\{0, 2, 3, 5\\}$ são distintas, há $4$ soluções reais (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t01-l04-c01",
+      "kind": "definicao",
+      "front": "Qual é a interpretação geométrica de $|x - a|$ na reta real?",
+      "back": "É a **distância** (sempre $\\ge 0$) entre o ponto $x$ e o centro $a$ na reta numérica."
+    },
+    {
+      "id": "mat-n3-t01-l04-c02",
+      "kind": "formula",
+      "front": "Como traduzir um intervalo fechado simétrico $[m, M]$ para a forma modular $|x - c| \\le r$?",
+      "back": "Centro $c = \\frac{m + M}{2}$ (média) e raio $r = \\frac{M - m}{2}$ (metade da largura)."
+    },
+    {
+      "id": "mat-n3-t01-l04-c03",
+      "kind": "formula",
+      "front": "Como abrir as duas inequações modulares fundamentais $|u| \\le k$ e $|u| \\ge k$ (com $k > 0$)?",
+      "back": "$|u| \\le k \\iff -k \\le u \\le k$ (faixa central); $|u| \\ge k \\iff u \\le -k$ **OU** $u \\ge k$ (duas pontas externas)."
+    },
+    {
+      "id": "mat-n3-t01-l04-c04",
+      "kind": "relacao",
+      "front": "Como obter o gráfico de $y = |f(x)|$ a partir do gráfico conhecido de $y = f(x)$?",
+      "back": "Mantenha intacta a parte acima do eixo $x$ ($y \\ge 0$) e **espelhe para cima** toda a parte que estiver abaixo do eixo $x$ ($y < 0$)."
+    },
+    {
+      "id": "mat-n3-t01-l04-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao resolver $|u(x)| = v(x)$, qual condição precisa ser verificada nas raízes encontradas?",
+      "back": "Exige-se **$v(x) \\ge 0$** (o módulo nunca pode igualar número negativo) — descarte qualquer raiz que torne $v(x) < 0$!"
+    },
+    {
+      "id": "mat-n3-t01-l04-c06",
+      "kind": "formula",
+      "front": "Quanto vale $\\sqrt{x^2}$ para qualquer número real $x$ (positivo ou negativo)?",
+      "back": "$\\sqrt{x^2} = |x|$ (ex.: $\\sqrt{(-5)^2} = |-5| = +5$, nunca $-5$!)."
+    }
+  ]
+}

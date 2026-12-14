@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t02-l04",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t02",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Equações trigonométricas no ciclo, soma de arcos e arco duplo",
+  "subtitle": "Soluções em [0, 2π], fórmulas de sen(a ± b), cos(a ± b), arco duplo sen(2a) e cos(2a) e ângulos de 15° e 75°",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Determinar todas as soluções de equações trigonométricas elementares ($\\operatorname{sen}x = k$, $\\cos x = k$) no intervalo $[0, 2\\pi]$ sem perder a segunda raiz simétrica.",
+    "Aplicar as fórmulas de soma e diferença de arcos ($\\operatorname{sen}(a \\pm b)$ e $\\cos(a \\pm b)$) para obter valores exatos de $15^\\circ$, $75^\\circ$ e $105^\\circ$.",
+    "Utilizar as identidades de arco duplo ($\\operatorname{sen}(2a) = 2\\operatorname{sen}a\\cos a$ e $\\cos(2a) = \\cos^2 a - \\operatorname{sen}^2 a$) em otimizações e lançamentos oblíquos (alcance máximo em $45^\\circ$)."
+  ],
+  "prerequisites": ["mat-n3-t02-l03"],
+  "theory": {
+    "hook": "Por que um projétil lançado no vácuo atinge o **alcance horizontal máximo** exatamente no ângulo de $45^\\circ$? Porque a fórmula física do alcance contém o produto $2\\operatorname{sen}\\theta\\cos\\theta$, que pela identidade do **arco duplo** vira simplesmente **$\\operatorname{sen}(2\\theta)$** — máximo quando $2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Soma e Diferença de Arcos e Identidades de Arco Duplo",
+        "latex": "\\operatorname{sen}(a \\pm b) = \\operatorname{sen}a\\cos b \\pm \\operatorname{sen}b\\cos a, \\qquad \\cos(a \\pm b) = \\cos a\\cos b \\mp \\operatorname{sen}a\\operatorname{sen}b",
+        "variables": [
+          { "symbol": "a, b", "meaning": "Dois arcos conhecidos (frequentemente notáveis como 45°, 30° e 60° para formar 15°, 75° ou 105°)", "unitSI": "graus / rad" }
+        ],
+        "proportionality": "Fazendo $a = b$, nascem imediatamente as fórmulas do **arco duplo**: **$\\operatorname{sen}(2a) = 2\\operatorname{sen}a\\cos a$** e **$\\cos(2a) = \\cos^2 a - \\operatorname{sen}^2 a = 2\\cos^2 a - 1 = 1 - 2\\operatorname{sen}^2 a$**.",
+        "conditions": "Mnemônico clássico de sinais: no **seno**, o sinal **se mantém** ($+$ vira $+$, $-$ vira $-$); no **cosseno**, o sinal **inverte** ($+$ vira $-$, $-$ vira $+$, 'cossa-cossa, troca o sinal, senta-senta')!"
+      },
+      {
+        "type": "mechanism",
+        "title": "Como Achar Todas as Soluções de sen x = k ou cos x = k em [0, 2π]",
+        "steps": [
+          "Verifique se $-1 \\le k \\le 1$ (se $|k| > 1$, não existe solução real: $S = \\emptyset$!).",
+          "Ache o arco agudo de referência $\\alpha$ no 1º quadrante tal que a razão vale $|k|$ (ex.: $\\operatorname{sen}\\alpha = 1/2 \\implies \\alpha = \\pi/6$).",
+          "Marque os **dois quadrantes** com o sinal de $k$ e reduza: para **seno**, soluções simétricas no eixo $y$ ($\\alpha$ e $\\pi - \\alpha$ se $k > 0$; $\\pi + \\alpha$ e $2\\pi - \\alpha$ se $k < 0$); para **cosseno**, soluções simétricas no eixo $x$ ($\\alpha$ e $2\\pi - \\alpha$ se $k > 0$; $\\pi - \\alpha$ e $\\pi + \\alpha$ se $k < 0$)."
+        ],
+        "summary": "Em $[0, 2\\pi)$, toda equação $\\operatorname{sen}x = k$ ou $\\cos x = k$ com $-1 < k < 1$ possui **exatamente $2$ soluções**; para $k = \\pm 1$, possui apenas **$1$ solução**!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "Aparece o produto sen(θ)·cos(θ) em um problema de máximo/mínimo ou de área.",
+        "rule": "Reescreva imediatamente como **$\\frac{1}{2}\\operatorname{sen}(2\\theta)$**! Como o máximo de $\\operatorname{sen}(2\\theta)$ é $1$, o máximo de $\\operatorname{sen}\\theta\\cos\\theta$ é sempre **$\\frac{1}{2}$** (atingido em $\\theta = 45^\\circ$)!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t02-l04-ex01",
+      "title": "Valor exato de sen(75°) pela soma de arcos",
+      "statement": "Utilizando as razões trigonométricas dos ângulos notáveis de 45° e 30°, determine o valor exato de sen(75°).",
+      "extractedData": [
+        "$75^\\circ = 45^\\circ + 30^\\circ$"
+      ],
+      "strategy": "Aplicar $\\operatorname{sen}(a + b) = \\operatorname{sen}a\\cos b + \\operatorname{sen}b\\cos a$ com $a = 45^\\circ$ e $b = 30^\\circ$.",
+      "steps": [
+        {
+          "reasoning": "Substituímos os valores notáveis na fórmula de soma do seno:",
+          "expression": "$\\operatorname{sen}(45^\\circ + 30^\\circ) = \\operatorname{sen}45^\\circ\\cos 30^\\circ + \\operatorname{sen}30^\\circ\\cos 45^\\circ = \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{3}}{2} + \\frac{1}{2} \\cdot \\frac{\\sqrt{2}}{2}$"
+        },
+        {
+          "reasoning": "Unificamos sob o denominador comum $4$:",
+          "expression": "$\\operatorname{sen}(75^\\circ) = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$"
+        }
+      ],
+      "sanityCheck": "Numericamente: $\\frac{2{,}45 + 1{,}41}{4} \\approx 0{,}965$, bem próximo de $1$ (como esperado para $75^\\circ$)! Note que $\\operatorname{sen}(75^\\circ) \\neq \\operatorname{sen}(45^\\circ) + \\operatorname{sen}(30^\\circ) \\approx 1{,}21 > 1$!",
+      "conclusion": "O valor exato é sen(75°) = (√6 + √2) / 4."
+    },
+    {
+      "id": "mat-n3-t02-l04-ex02",
+      "title": "Contagem de soluções de uma equação quadrática em seno no ciclo [0, 2π]",
+      "statement": "Determine quantas soluções reais possui a equação 2 · sen²(x) − sen(x) = 0 no intervalo [0, 2π).",
+      "extractedData": [
+        "Equação: $2\\operatorname{sen}^2 x - \\operatorname{sen}x = 0$ · Domínio: $[0, 2\\pi)$"
+      ],
+      "strategy": "Colocar $\\operatorname{sen}x$ em evidência para fatorar em duas equações elementares e contar todas as raízes distintas em $[0, 2\\pi)$.",
+      "steps": [
+        {
+          "reasoning": "Fatoramos colocando $\\operatorname{sen}x$ em evidência:",
+          "expression": "$\\operatorname{sen}x \\cdot (2\\operatorname{sen}x - 1) = 0 \\implies \\operatorname{sen}x = 0 \\quad \\text{ou} \\quad \\operatorname{sen}x = \\frac{1}{2}$"
+        },
+        {
+          "reasoning": "Listamos todas as raízes em $[0, 2\\pi)$:",
+          "expression": "$\\operatorname{sen}x = 0 \\implies x \\in \\{0,\\; \\pi\\}; \\qquad \\operatorname{sen}x = \\frac{1}{2} \\implies x \\in \\left\\{\\frac{\\pi}{6},\\; \\frac{5\\pi}{6}\\right\\} \\implies 4\\text{ soluções}$"
+        }
+      ],
+      "sanityCheck": "Se tivéssemos 'dividido por $\\operatorname{sen}x$' no início, perderíamos as raízes $0$ e $\\pi$! Fatorar preservou todas as $4$ raízes.",
+      "conclusion": "A equação possui exatamente 4 soluções no intervalo [0, 2π)."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t02-l04-tr01",
+      "title": "Distribuir seno ou cosseno na soma (sen(a + b) ≠ sen a + sen b)",
+      "mistake": "Achar que $\\operatorname{sen}(75^\\circ) = \\operatorname{sen}(45^\\circ) + \\operatorname{sen}(30^\\circ)$ ou que $\\operatorname{sen}(2x) = 2\\operatorname{sen}x$.",
+      "fix": "Seno e cosseno **não são lineares**! Teste com $a = b = 45^\\circ$: $\\operatorname{sen}(90^\\circ) = 1 \\neq \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2} = \\sqrt{2}$!"
+    },
+    {
+      "id": "mat-n3-t02-l04-tr02",
+      "title": "Dividir uma equação trigonométrica por sen x ou cos x perdendo raízes",
+      "mistake": "Em $2\\operatorname{sen}^2 x = \\operatorname{sen}x$, cortar $\\operatorname{sen}x$ dos dois lados ficando só com $\\operatorname{sen}x = 1/2$ e jogando fora todas as raízes de $\\operatorname{sen}x = 0$.",
+      "fix": "**Passe tudo para o primeiro membro e fatore** em evidência: nunca corte uma expressão trigonométrica que pode ser igual a zero!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t02-l04-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Se $\\operatorname{sen}\\alpha = \\frac{3}{5}$ e $\\cos\\alpha = \\frac{4}{5}$, o valor exato de $\\operatorname{sen}(2\\alpha)$ é:",
+      "options": {
+        "A": "$\\frac{6}{5}$",
+        "B": "$\\frac{12}{25}$",
+        "C": "$\\frac{7}{25}$",
+        "D": "$\\frac{16}{25}$",
+        "E": "$\\frac{24}{25}$"
+      },
+      "answer": "E",
+      "resolution": "Pelo arco duplo: $\\operatorname{sen}(2\\alpha) = 2\\operatorname{sen}\\alpha\\cos\\alpha = 2 \\cdot \\frac{3}{5} \\cdot \\frac{4}{5} = \\frac{24}{25}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t02-l04-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Ainda para $\\operatorname{sen}\\alpha = \\frac{3}{5}$ e $\\cos\\alpha = \\frac{4}{5}$, o valor exato de $\\cos(2\\alpha)$ é:",
+      "options": {
+        "A": "$\\frac{7}{25}$",
+        "B": "$\\frac{1}{5}$",
+        "C": "$\\frac{8}{5}$",
+        "D": "$-\\frac{7}{25}$",
+        "E": "$\\frac{24}{25}$"
+      },
+      "answer": "A",
+      "resolution": "Pelo arco duplo: $\\cos(2\\alpha) = \\cos^2\\alpha - \\operatorname{sen}^2\\alpha = \\frac{16}{25} - \\frac{9}{25} = \\frac{7}{25}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t02-l04-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "No intervalo $[0, 2\\pi]$, o conjunto solução da equação $\\cos x = -\\frac{\\sqrt{2}}{2}$ é:",
+      "options": {
+        "A": "$\\left\\{\\frac{\\pi}{4},\\; \\frac{3\\pi}{4}\\right\\}$",
+        "B": "$\\left\\{\\frac{3\\pi}{4},\\; \\frac{7\\pi}{4}\\right\\}$",
+        "C": "$\\left\\{\\frac{5\\pi}{4},\\; \\frac{7\\pi}{4}\\right\\}$",
+        "D": "$\\left\\{\\frac{3\\pi}{4},\\; \\frac{5\\pi}{4}\\right\\}$",
+        "E": "$\\left\\{\\frac{2\\pi}{3},\\; \\frac{4\\pi}{3}\\right\\}$"
+      },
+      "answer": "D",
+      "resolution": "O cosseno é negativo no 2Q e 3Q, com referência $\\frac{\\pi}{4}$: $\\pi - \\frac{\\pi}{4} = \\frac{3\\pi}{4}$ e $\\pi + \\frac{\\pi}{4} = \\frac{5\\pi}{4}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t02-l04-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Usando a fórmula de diferença de arcos para $15^\\circ = 45^\\circ - 30^\\circ$, o valor exato de $\\cos(15^\\circ)$ é:",
+      "options": {
+        "A": "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+        "B": "$\\frac{\\sqrt{3} - \\sqrt{2}}{2}$",
+        "C": "$\\frac{\\sqrt{3} + 1}{4}$",
+        "D": "$\\frac{\\sqrt{6} + \\sqrt{2}}{2}$",
+        "E": "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$"
+      },
+      "answer": "E",
+      "resolution": "No cosseno da diferença o sinal vira $+$: $\\cos(45^\\circ - 30^\\circ) = \\cos 45^\\circ\\cos 30^\\circ + \\operatorname{sen}45^\\circ\\operatorname{sen}30^\\circ = \\frac{\\sqrt{2}}{2}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{2}}{2}\\cdot\\frac{1}{2} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$ (alternativa E)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t02-l04-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "No lançamento oblíquo de um jato d'água de irrigação com velocidade inicial $v_0 = 20\\text{ m/s}$ (adote $g = 10\\text{ m/s}^2$), o alcance horizontal é dado por $R(\\theta) = \\frac{v_0^2}{g} \\cdot 2\\operatorname{sen}\\theta\\cos\\theta$.",
+      "command": "Qual é o alcance horizontal máximo possível desse jato d'água e para qual ângulo $\\theta$ ele é obtido?",
+      "options": {
+        "A": "$40\\text{ m}$, em $\\theta = 45^\\circ$.",
+        "B": "$80\\text{ m}$, em $\\theta = 45^\\circ$.",
+        "C": "$40\\text{ m}$, em $\\theta = 90^\\circ$.",
+        "D": "$20\\text{ m}$, em $\\theta = 45^\\circ$.",
+        "E": "$40\\text{ m}$, em $\\theta = 30^\\circ$."
+      },
+      "answer": "A",
+      "resolution": "Usando $2\\operatorname{sen}\\theta\\cos\\theta = \\operatorname{sen}(2\\theta)$, temos $R(\\theta) = \\frac{400}{10}\\operatorname{sen}(2\\theta) = 40\\operatorname{sen}(2\\theta)$. O máximo ocorre quando $\\operatorname{sen}(2\\theta) = 1 \\implies 2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$, dando $R_{\\max} = 40\\text{ m}$ (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t02-l04-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um sinal de vibração mecânica é descrito por $y(t) = 6\\operatorname{sen}(t)\\cos(t)$ no intervalo $0 \\le t \\le 2\\pi$.",
+      "command": "Qual é o valor máximo atingido por $y(t)$ e qual é o seu período fundamental?",
+      "options": {
+        "A": "Máximo $6$ e período $2\\pi$.",
+        "B": "Máximo $3$ e período $\\pi$.",
+        "C": "Máximo $3$ e período $2\\pi$.",
+        "D": "Máximo $6$ e período $\\pi$.",
+        "E": "Máximo $12$ e período $\\pi/2$."
+      },
+      "answer": "B",
+      "resolution": "Reescrevemos $6\\operatorname{sen}t\\cos t = 3(2\\operatorname{sen}t\\cos t) = 3\\operatorname{sen}(2t)$. Logo o valor máximo (amplitude) é $3$ e o período é $T = \\frac{2\\pi}{2} = \\pi$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t02-l04-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um projeto óptico, dois feixes formam ângulos $\\alpha$ e $\\beta$ tais que $\\operatorname{sen}\\alpha\\cos\\beta + \\operatorname{sen}\\beta\\cos\\alpha = \\frac{\\sqrt{3}}{2}$, sabendo que $\\alpha + \\beta$ é um ângulo agudo ($0^\\circ < \\alpha + \\beta < 90^\\circ$).",
+      "command": "Qual é a medida exata da soma dos ângulos $\\alpha + \\beta$?",
+      "options": {
+        "A": "$30^\\circ$",
+        "B": "$45^\\circ$",
+        "C": "$60^\\circ$",
+        "D": "$75^\\circ$",
+        "E": "$15^\\circ$"
+      },
+      "answer": "C",
+      "resolution": "Pela fórmula de soma de arcos, o primeiro membro é exatamente $\\operatorname{sen}(\\alpha + \\beta) = \\frac{\\sqrt{3}}{2}$. Como $\\alpha + \\beta$ é agudo, temos $\\alpha + \\beta = 60^\\circ$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t02-l04-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Em um sensor periódico, um alarme dispara sempre que $\\operatorname{sen}(2t) = \\frac{1}{2}$ durante o intervalo de monitoramento $0 \\le t < 2\\pi$.",
+      "command": "Quantas vezes exatamente esse alarme dispara no intervalo $0 \\le t < 2\\pi$?",
+      "options": {
+        "A": "$1$ vez.",
+        "B": "$2$ vezes.",
+        "C": "$3$ vezes.",
+        "D": "$4$ vezes.",
+        "E": "$6$ vezes."
+      },
+      "answer": "D",
+      "resolution": "Enquanto $t$ percorre $[0, 2\\pi)$, o argumento $u = 2t$ percorre **$2$ voltas completas** $[0, 4\\pi)$. Como $\\operatorname{sen}u = 1/2$ tem $2$ soluções por volta, em $2$ voltas são $2 \\cdot 2 = 4$ disparos (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t02-l04-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Na calibração de um interferômetro, a intensidade relativa de uma onda é expressa por $I(\\theta) = 1 - 2\\operatorname{sen}^2(\\theta)$ para $\\theta = 15^\\circ$.",
+      "command": "Qual é o valor exato de $I(15^\\circ)$?",
+      "options": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$\\frac{\\sqrt{2}}{2}$",
+        "C": "$0$",
+        "D": "$\\frac{3}{4}$",
+        "E": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      "answer": "E",
+      "resolution": "Reconhecemos diretamente a identidade do arco duplo: $1 - 2\\operatorname{sen}^2(\\theta) = \\cos(2\\theta)$. Para $\\theta = 15^\\circ$, $I(15^\\circ) = \\cos(30^\\circ) = \\frac{\\sqrt{3}}{2}$ (alternativa E)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t02-l04-c01",
+      "kind": "formula",
+      "front": "Quais são as fórmulas de soma e diferença de arcos para $\\operatorname{sen}(a \\pm b)$ e $\\cos(a \\pm b)$?",
+      "back": "$\\operatorname{sen}(a \\pm b) = \\operatorname{sen}a\\cos b \\pm \\operatorname{sen}b\\cos a$ · $\\cos(a \\pm b) = \\cos a\\cos b \\mp \\operatorname{sen}a\\operatorname{sen}b$ (cosseno inverte o sinal!)."
+    },
+    {
+      "id": "mat-n3-t02-l04-c02",
+      "kind": "formula",
+      "front": "Quais são as fórmulas do arco duplo para $\\operatorname{sen}(2a)$ e $\\cos(2a)$?",
+      "back": "$\\operatorname{sen}(2a) = 2\\operatorname{sen}a\\cos a$ · $\\cos(2a) = \\cos^2 a - \\operatorname{sen}^2 a = 2\\cos^2 a - 1 = 1 - 2\\operatorname{sen}^2 a$."
+    },
+    {
+      "id": "mat-n3-t02-l04-c03",
+      "kind": "relacao",
+      "front": "Qual é o valor máximo de $f(\\theta) = \\operatorname{sen}\\theta \\cdot \\cos\\theta$ e em qual ângulo agudo ele ocorre?",
+      "back": "Como $\\operatorname{sen}\\theta\\cos\\theta = \\frac{1}{2}\\operatorname{sen}(2\\theta)$, o máximo é **$\\frac{1}{2}$** em **$\\theta = 45^\\circ$**."
+    },
+    {
+      "id": "mat-n3-t02-l04-c04",
+      "kind": "relacao",
+      "front": "Quantas soluções possui $\\operatorname{sen}(kt) = c$ (com $-1 < c < 1$ e $k \\in \\mathbb{N}^*$) no intervalo $[0, 2\\pi)$?",
+      "back": "Exatamente **$2k$ soluções** ($k$ voltas completas de $u = kt$, com $2$ soluções em cada volta)."
+    },
+    {
+      "id": "mat-n3-t02-l04-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: ao resolver uma equação como $2\\operatorname{sen}^2 x = \\operatorname{sen}x$, por que nunca se deve dividir os dois lados por $\\operatorname{sen}x$?",
+      "back": "Porque dividir por $\\operatorname{sen}x$ **apaga as raízes de $\\operatorname{sen}x = 0$**! Sempre passe tudo para um lado e fatore em evidência."
+    },
+    {
+      "id": "mat-n3-t02-l04-c06",
+      "kind": "formula",
+      "front": "Qual é o valor exato de $\\operatorname{sen}(75^\\circ)$ (que também equivale a $\\cos(15^\\circ)$)?",
+      "back": "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$ (obtido via $45^\\circ + 30^\\circ$ no seno ou $45^\\circ - 30^\\circ$ no cosseno)."
+    }
+  ]
+}

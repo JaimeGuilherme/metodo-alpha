@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t01-l02",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t01",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Injetividade, sobrejetividade, bijetividade e função inversa (f⁻¹)",
+  "subtitle": "Teste da reta horizontal, condição de inversibilidade, troca x ↔ y e simetria em torno da reta y = x",
+  "estimatedMinutes": 40,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Classificar funções como **injetoras**, **sobrejetoras** ou **bijetoras** usando o teste visual da reta horizontal.",
+    "Determinar a expressão da função inversa $f^{-1}(x)$ pelo algoritmo da troca $x \\leftrightarrow y$ e identificar sua troca de domínio e imagem.",
+    "Calcular $f^{-1}(k)$ diretamente pela equação $f(x) = k$ (sem precisar isolar a lei inversa!) e aplicar a simetria gráfica em torno da bissetriz $y = x$."
+  ],
+  "prerequisites": ["mat-n3-t01-l01"],
+  "theory": {
+    "hook": "Se a fórmula $F(C) = 1{,}8C + 32$ converte graus Celsius em Fahrenheit, qual função faz exatamente a viagem de volta (Fahrenheit $\\to$ Celsius)? É a **função inversa** $F^{-1}(y) = \\frac{y - 32}{1{,}8}$! Sempre que um processo pode ser desfeito de forma única, existe uma função inversa $f^{-1}$ pronta para inverter o problema.",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Definição da Função Inversa e Propriedade de Cancelamento",
+        "latex": "f^{-1}(y) = x \\iff f(x) = y, \\qquad f(f^{-1}(x)) = x, \\qquad f^{-1}(f(x)) = x",
+        "variables": [
+          { "symbol": "f^{-1}", "meaning": "Função inversa de f (desfaz exatamente a ação de f; NÃO é 1/f(x)!)", "unitSI": "adimensional" },
+          { "symbol": "D(f^{-1}), \\operatorname{Im}(f^{-1})", "meaning": "O domínio de f⁻¹ é a imagem de f, e a imagem de f⁻¹ é o domínio de f", "unitSI": "adimensional" }
+        ],
+        "proportionality": "Todo ponto $(a, b)$ no gráfico de $f$ espelha-se exatamente no ponto **$(b, a)$** no gráfico de $f^{-1}$ — ou seja, os dois gráficos são simétricos em relação à reta bissetriz $y = x$.",
+        "conditions": "Uma função só admite inversa $f^{-1}$ se for **bijetora** (simultaneamente **injetora** — sem dois $x$ distintos indo para o mesmo $y$ — e **sobrejetora** — imagem igual ao contradomínio)."
+      },
+      {
+        "type": "mechanism",
+        "title": "Algoritmo em 3 Passos para Encontrar f⁻¹(x) (e o Atalho Sem Fórmula)",
+        "steps": [
+          "Escreva $y = f(x)$ e verifique se a função é bijetora no domínio dado (pelo **teste da reta horizontal**: cada reta horizontal corta o gráfico no máximo 1 vez).",
+          "**Troque $x$ por $y$ e $y$ por $x$** na equação (ex.: $y = 3x - 5$ vira $x = 3y - 5$).",
+          "**Isole o novo $y$**: esse resultado é exatamente $f^{-1}(x)$ ($y = \\frac{x + 5}{3}$). *(Atalho ENEM: se o comando pedir apenas um número como $f^{-1}(7)$, NÃO ache a fórmula — apenas resolva $f(x) = 7$!)*"
+        ],
+        "summary": "Regra de ouro: **$f^{-1}(7) = a \\iff f(a) = 7$** — isso resolve em 5 segundos questões de inversa com funções complexas onde isolar $x$ seria trabalhoso!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão dá uma parábola f(x) = x² − 4x + 5 e pergunta em qual domínio ela admite função inversa.",
+        "rule": "Uma parábola inteira não é injetora (uma reta horizontal corta 2 vezes!), mas torna-se bijetora ao restringir o domínio a **um único lado do vértice**: $x \\ge x_v$ ou $x \\le x_v$!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t01-l02-ex01",
+      "title": "Inversa de uma função racional (fração com x no denominador)",
+      "statement": "Determine a função inversa f⁻¹(x) de f(x) = (2x + 1)/(x − 3), para x ≠ 3, e indique qual valor real fica excluído do domínio de f⁻¹.",
+      "extractedData": [
+        "$y = \\frac{2x + 1}{x - 3}$ ($x \\neq 3$)"
+      ],
+      "strategy": "Trocar $x \\leftrightarrow y$, multiplicar cruzado, reunir todos os termos com $y$ no mesmo membro, colocar $y$ em evidência e isolar $y$.",
+      "steps": [
+        {
+          "reasoning": "Trocamos $x$ por $y$ e multiplicamos cruzado:",
+          "expression": "$x = \\frac{2y + 1}{y - 3} \\implies x(y - 3) = 2y + 1 \\implies xy - 3x = 2y + 1$"
+        },
+        {
+          "reasoning": "Agrupamos os termos em $y$ à esquerda e colocamos $y$ em evidência:",
+          "expression": "$xy - 2y = 3x + 1 \\implies y(x - 2) = 3x + 1 \\implies f^{-1}(x) = \\frac{3x + 1}{x - 2} \\quad (x \\neq 2)$"
+        }
+      ],
+      "sanityCheck": "Teste numérico: $f(4) = \\frac{9}{1} = 9$; conferindo na inversa: $f^{-1}(9) = \\frac{27 + 1}{9 - 2} = \\frac{28}{7} = 4$ ✓. Domínio exclui $x = 2$.",
+      "conclusion": "A inversa é f⁻¹(x) = (3x + 1)/(x − 2), com domínio ℝ − {2}."
+    },
+    {
+      "id": "mat-n3-t01-l02-ex02",
+      "title": "Calculando f⁻¹(k) pelo atalho direto sem inverter a fórmula",
+      "statement": "Considere a função bijetora f(x) = x³ + 2x − 1. Sem calcular a expressão algébrica de f⁻¹(x), determine o valor exato de f⁻¹(11).",
+      "extractedData": [
+        "$f(x) = x^3 + 2x - 1$ · Valor pedido: $a = f^{-1}(11)$"
+      ],
+      "strategy": "Usar a equivalência $f^{-1}(11) = a \\iff f(a) = 11$ e resolver a equação para $a$.",
+      "steps": [
+        {
+          "reasoning": "Montamos a equação $f(a) = 11$:",
+          "expression": "$a^3 + 2a - 1 = 11 \\implies a^3 + 2a = 12$"
+        },
+        {
+          "reasoning": "Como $g(a) = a^3 + 2a$ é estritamente crescente (injetora), há raiz real única; testamos inteiros pequenos ($a = 2$):",
+          "expression": "$2^3 + 2(2) = 8 + 4 = 12 \\implies a = 2 \\implies f^{-1}(11) = 2$"
+        }
+      ],
+      "sanityCheck": "$f(2) = 8 + 4 - 1 = 11$, portanto $f^{-1}(11) = 2$ com $100\\%$ de certeza (sem precisar de fórmula cúbica!).",
+      "conclusion": "O valor exato é f⁻¹(11) = 2."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t01-l02-tr01",
+      "title": "Confundir a notação f⁻¹(x) com o inverso multiplicativo 1/f(x)",
+      "mistake": "Para $f(x) = 2x + 6$, escrever $f^{-1}(x) = \\frac{1}{2x + 6}$ em vez de $\\frac{x - 6}{2}$.",
+      "fix": "O expoente $-1$ sobre o **nome da função** ($f^{-1}$) significa **função inversa** (trocar entrada por saída), nunca $(f(x))^{-1} = 1/f(x)$!"
+    },
+    {
+      "id": "mat-n3-t01-l02-tr02",
+      "title": "Achar que toda função de ℝ em ℝ possui inversa",
+      "mistake": "Tentar inverter $f(x) = x^2$ em todo $\\mathbb{R}$ escrevendo $\\sqrt{x}$ sem notar que $f(-3) = f(3) = 9$ (não é injetora!).",
+      "fix": "Aplique o **teste da reta horizontal**: se alguma reta horizontal corta o gráfico em $2$ ou mais pontos, a função não é injetora e só admite inversa se restringirmos o domínio!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t01-l02-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "A função inversa $f^{-1}(x)$ da função bijetora $f(x) = 4x - 8$ é:",
+      "options": {
+        "A": "$f^{-1}(x) = \\frac{1}{4x - 8}$",
+        "B": "$f^{-1}(x) = \\frac{x - 8}{4}$",
+        "C": "$f^{-1}(x) = 4x + 8$",
+        "D": "$f^{-1}(x) = \\frac{x}{4} - 2$",
+        "E": "$f^{-1}(x) = \\frac{x + 8}{4}$"
+      },
+      "answer": "E",
+      "resolution": "Trocando $x \\leftrightarrow y$: $x = 4y - 8 \\implies 4y = x + 8 \\implies y = \\frac{x + 8}{4}$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t01-l02-f02",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "command": "Dada a função bijetora $f(x) = 2^x + 3$, o valor de $f^{-1}(19)$ é:",
+      "options": {
+        "A": "$3$",
+        "B": "$5$",
+        "C": "$16$",
+        "D": "$4$",
+        "E": "$8$"
+      },
+      "answer": "D",
+      "resolution": "Pelo atalho $f^{-1}(19) = a \\iff f(a) = 19$: $2^a + 3 = 19 \\implies 2^a = 16 = 2^4 \\implies a = 4$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t01-l02-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Sabe-se que o ponto $P(2, 7)$ pertence ao gráfico de uma função bijetora $f$. Qual ponto pertence obrigatoriamente ao gráfico da sua inversa $f^{-1}$?",
+      "options": {
+        "A": "$(-2, -7)$",
+        "B": "$(2, -7)$",
+        "C": "$(-7, 2)$",
+        "D": "$(1/2,\\; 1/7)$",
+        "E": "$(7, 2)$"
+      },
+      "answer": "E",
+      "resolution": "A função inversa troca entrada por saída ($f(2) = 7 \\iff f^{-1}(7) = 2$), espelhando $(2, 7)$ em $(7, 2)$ em relação à reta $y = x$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t01-l02-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "command": "Qual é o maior intervalo do tipo $[k, +\\infty)$ no qual a função quadrática $f(x) = x^2 - 6x + 11$ é injetora (admitindo função inversa sobre sua imagem)?",
+      "options": {
+        "A": "$[3, +\\infty)$",
+        "B": "$[2, +\\infty)$",
+        "C": "$[6, +\\infty)$",
+        "D": "$[0, +\\infty)$",
+        "E": "$[11, +\\infty)$"
+      },
+      "answer": "A",
+      "resolution": "A parábola passa a ser estritamente crescente a partir da abscissa do vértice: $x_v = -\\frac{-6}{2(1)} = 3$. Logo o maior intervalo $[k, +\\infty)$ onde é injetora é $[3, +\\infty)$ (alternativa A)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t01-l02-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Um termômetro graduado em uma escala experimental $E$ relaciona a temperatura $T_E$ à temperatura em graus Celsius ($T_C$) pela função bijetora $T_E = 2{,}5\\,T_C - 15$.",
+      "command": "Qual função inversa permite calcular diretamente $T_C$ a partir de uma leitura conhecida em $T_E$?",
+      "options": {
+        "A": "$T_C = \\frac{T_E - 15}{2{,}5}$",
+        "B": "$T_C = \\frac{T_E + 15}{2{,}5}$",
+        "C": "$T_C = 2{,}5\\,T_E + 15$",
+        "D": "$T_C = \\frac{T_E}{2{,}5} + 15$",
+        "E": "$T_C = \\frac{2{,}5}{T_E + 15}$"
+      },
+      "answer": "B",
+      "resolution": "Isolando $T_C$ em $T_E = 2{,}5\\,T_C - 15$: $2{,}5\\,T_C = T_E + 15 \\implies T_C = \\frac{T_E + 15}{2{,}5}$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t01-l02-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Um sistema de criptografia simples codifica um código numérico $x$ pela função bijetora $C(x) = \\frac{3x - 2}{5}$. Para decodificar a mensagem recebida $y$, o receptor aplica a função inversa $C^{-1}(y)$.",
+      "command": "Se o receptor recebeu o número codificado $y = 8$, qual era o código original $x$ enviado?",
+      "options": {
+        "A": "$16$",
+        "B": "$12$",
+        "C": "$14$",
+        "D": "$18$",
+        "E": "$20$"
+      },
+      "answer": "C",
+      "resolution": "Usando $C(x) = 8$: $\\frac{3x - 2}{5} = 8 \\implies 3x - 2 = 40 \\implies 3x = 42 \\implies x = 14$ (alternativa C)."
+    },
+    {
+      "id": "mat-n3-t01-l02-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H21",
+      "context": "A função bijetora $f: \\mathbb{R} - \\{1\\} \\to \\mathbb{R} - \\{3\\}$ é definida por $f(x) = \\frac{3x + 2}{x - 1}$ e modela o custo médio por lote em um processo industrial.",
+      "command": "Qual é a expressão da função inversa $f^{-1}(x)$?",
+      "options": {
+        "A": "$f^{-1}(x) = \\frac{x - 1}{3x + 2}$",
+        "B": "$f^{-1}(x) = \\frac{x - 2}{x - 3}$",
+        "C": "$f^{-1}(x) = \\frac{3x - 2}{x + 1}$",
+        "D": "$f^{-1}(x) = \\frac{x + 2}{x - 3}$",
+        "E": "$f^{-1}(x) = \\frac{x + 3}{x - 2}$"
+      },
+      "answer": "D",
+      "resolution": "Trocando $x \\leftrightarrow y$: $x = \\frac{3y + 2}{y - 1} \\implies xy - x = 3y + 2 \\implies y(x - 3) = x + 2 \\implies f^{-1}(x) = \\frac{x + 2}{x - 3}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t01-l02-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C5-H20",
+      "context": "Os gráficos de uma função crescente bijetora $f(x) = 3x - 10$ e de sua função inversa $f^{-1}(x)$ cruzam-se em um único ponto $P$ sobre a reta bissetriz $y = x$.",
+      "command": "Quais são as coordenadas desse ponto de interseção $P$?",
+      "options": {
+        "A": "$(3, 3)$",
+        "B": "$(10, 10)$",
+        "C": "$(-5, -5)$",
+        "D": "$(4, 4)$",
+        "E": "$(5, 5)$"
+      },
+      "answer": "E",
+      "resolution": "Sobre a reta $y = x$, temos $f(x) = x \\implies 3x - 10 = x \\implies 2x = 10 \\implies x = 5$, logo $y = 5$ e $P(5, 5)$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t01-l02-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C5-H21",
+      "context": "Uma função bijetora $f: [0, +\\infty) \\to [4, +\\infty)$ é dada por $f(x) = x^2 + 4$. Para um modelo de controle, precisa-se de sua inversa $f^{-1}$ com domínio $[4, +\\infty)$ e imagem $[0, +\\infty)$.",
+      "command": "Qual expressão define corretamente $f^{-1}(x)$ e quanto vale $f^{-1}(20)$?",
+      "options": {
+        "A": "$f^{-1}(x) = \\sqrt{x - 4}$ e $f^{-1}(20) = 4$.",
+        "B": "$f^{-1}(x) = \\sqrt{x} - 2$ e $f^{-1}(20) = 2\\sqrt{5} - 2$.",
+        "C": "$f^{-1}(x) = \\sqrt{x + 4}$ e $f^{-1}(20) = 2\\sqrt{6}$.",
+        "D": "$f^{-1}(x) = -\\sqrt{x - 4}$ e $f^{-1}(20) = -4$.",
+        "E": "$f^{-1}(x) = \\frac{1}{x^2 + 4}$ e $f^{-1}(20) = \\frac{1}{404}$."
+      },
+      "answer": "A",
+      "resolution": "Trocando $x \\leftrightarrow y$: $x = y^2 + 4 \\implies y^2 = x - 4$. Como a imagem de $f^{-1}$ é $[0, +\\infty)$ ($y \\ge 0$), escolhemos a raiz positiva: $f^{-1}(x) = \\sqrt{x - 4}$, e $f^{-1}(20) = \\sqrt{16} = 4$ (alternativa A)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t01-l02-c01",
+      "kind": "definicao",
+      "front": "Qual condição obrigatória uma função $f$ precisa cumprir para admitir função inversa $f^{-1}$?",
+      "back": "Ser **bijetora** (simultaneamente **injetora** — passa no teste da reta horizontal — e **sobrejetora**)."
+    },
+    {
+      "id": "mat-n3-t01-l02-c02",
+      "kind": "formula",
+      "front": "Qual é o atalho mais rápido para calcular um valor numérico $f^{-1}(k)$ sem isolar a lei da inversa?",
+      "back": "Use **$f^{-1}(k) = a \\iff f(a) = k$** e resolva a equação diretamente para $a$!"
+    },
+    {
+      "id": "mat-n3-t01-l02-c03",
+      "kind": "relacao",
+      "front": "Qual é a relação geométrica entre os gráficos de $f$ e de $f^{-1}$ no plano cartesiano?",
+      "back": "São **simétricos em relação à bissetriz $y = x$**: todo ponto $(a, b)$ de $f$ vira $(b, a)$ em $f^{-1}$."
+    },
+    {
+      "id": "mat-n3-t01-l02-c04",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: qual é a diferença entre $f^{-1}(x)$ e $(f(x))^{-1}$?",
+      "back": "$f^{-1}(x)$ é a **função inversa** (troca $x \\leftrightarrow y$); $(f(x))^{-1} = \\frac{1}{f(x)}$ é o inverso multiplicativo!"
+    },
+    {
+      "id": "mat-n3-t01-l02-c05",
+      "kind": "relacao",
+      "front": "Como encontrar o ponto onde o gráfico de uma função crescente $f$ cruza o gráfico da sua inversa $f^{-1}$?",
+      "back": "Resolva **$f(x) = x$** (o cruzamento ocorre sobre a bissetriz $y = x$, sem precisar calcular $f^{-1}$!)."
+    },
+    {
+      "id": "mat-n3-t01-l02-c06",
+      "kind": "relacao",
+      "front": "Como ficam o domínio e a imagem da função inversa $f^{-1}$ em relação aos de $f$?",
+      "back": "Eles se **trocam**: $D(f^{-1}) = \\operatorname{Im}(f)$ e $\\operatorname{Im}(f^{-1}) = D(f)$."
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-n3-t04-l03",
+  "subjectId": "matematica",
+  "levelId": "n3",
+  "topicId": "t04",
+  "kind": "study",
+  "profile": "exatas_natureza",
+  "title": "Posições relativas entre duas circunferências e alcance de antenas",
+  "subtitle": "Comparação da distância entre centros d com R₁ + R₂ e |R₁ − R₂|, engrenagens tangentes e sobreposição de sinais",
+  "estimatedMinutes": 35,
+  "pomodoros": 2,
+  "learningGoals": [
+    "Classificar a posição relativa entre duas circunferências (exteriores, tangentes externas, secantes, tangentes internas, interiores ou concêntricas) comparando $d(C_1, C_2)$ com $R_1 + R_2$ e $|R_1 - R_2|$.",
+    "Modelar problemas reais do ENEM de **engrenagens acopladas**, **rotatórias tangentes** e **cobertura simultânea de duas antenas ou radares**.",
+    "Determinar raios mínimos ou distâncias máximas para garantir cobertura contínua sem zonas de sombra entre duas torres."
+  ],
+  "prerequisites": ["mat-n3-t04-l02"],
+  "theory": {
+    "hook": "Duas torres de telefonia posicionadas nos pontos $C_1$ e $C_2$ precisam se comunicar sem deixar nenhuma zona de sombra no meio do caminho. A condição matemática exata para as duas áreas de cobertura se tocarem (ou se sobreporem) cabe em uma única desigualdade: **$d(C_1, C_2) \\le R_1 + R_2$**!",
+    "blocks": [
+      {
+        "type": "equation",
+        "title": "Classificação Completa por d = d(C₁, C₂) versus (R₁ + R₂) e |R₁ − R₂|",
+        "latex": "\\text{Ext.: } d > R_1 + R_2, \\quad \\text{Tang. Ext.: } d = R_1 + R_2, \\quad \\text{Sec.: } |R_1 - R_2| < d < R_1 + R_2, \\quad \\text{Tang. Int.: } d = |R_1 - R_2|",
+        "variables": [
+          { "symbol": "d", "meaning": "Distância euclidiana entre os dois centros C₁ e C₂", "unitSI": "unid. malha" },
+          { "symbol": "R_1 + R_2", "meaning": "Soma dos raios (fronteira entre exteriores e secantes: tangência externa)", "unitSI": "unid. malha" },
+          { "symbol": "|R_1 - R_2|", "meaning": "Diferença positiva dos raios (fronteira entre secantes e interiores: tangência interna)", "unitSI": "unid. malha" }
+        ],
+        "proportionality": "Se $d < |R_1 - R_2|$, uma circunferência está inteiramente **interior** à outra (sem se tocar); no caso extremo $d = 0$ ($C_1 = C_2$), elas são **concêntricas** (mesmo centro).",
+        "conditions": "Guarde a régua visual dos $5$ casos: **exteriores** ($d >$ soma) $\\to$ **tangentes externas** ($d =$ soma) $\\to$ **secantes** (entre diferença e soma) $\\to$ **tangentes internas** ($d =$ diferença) $\\to$ **interiores** ($d <$ diferença)."
+      },
+      {
+        "type": "mechanism",
+        "title": "Protocolo em 3 Passos para Problemas de Antenas, Radares e Engrenagens",
+        "steps": [
+          "Extraia os centros $C_1, C_2$ e os raios $R_1, R_2$ de cada circunferência (usando $x_0 = -D/2, y_0 = -E/2$ se vierem na forma geral).",
+          "Calcule a distância entre os centros $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$ e compare na régua com $|R_1 - R_2|$ e $R_1 + R_2$.",
+          "Para **zona de cobertura sem falha** entre duas torres, exija $R_1 + R_2 \\ge d$; para **duas engrenagens externas encostadas**, imponha $d = R_1 + R_2$; para **uma circunferência caber inteira dentro da outra**, imponha $d + r \\le R$!"
+        ],
+        "summary": "Desenhar dois círculos e a reta que liga $C_1$ a $C_2$ transforma qualquer inequação de alcance em leitura imediata!"
+      },
+      {
+        "type": "decisionRule",
+        "scenario": "A questão pede a reta radical (reta que passa pelos dois pontos de cruzamento de duas circunferências secantes).",
+        "rule": "**Subtraia diretamente as duas equações gerais normalizadas** ($x^2 + y^2 + D_1 x + E_1 y + F_1 = 0$ menos $x^2 + y^2 + D_2 x + E_2 y + F_2 = 0$): os termos $x^2$ e $y^2$ se cancelam e sobra exatamente a equação da reta secante comum!"
+      }
+    ]
+  },
+  "workedExamples": [
+    {
+      "id": "mat-n3-t04-l03-ex01",
+      "title": "Classificando a posição relativa de duas circunferências dadas na forma geral",
+      "statement": "Determine a posição relativa entre as circunferências λ₁: x² + y² = 9 e λ₂: (x − 6)² + (y − 8)² = 49.",
+      "extractedData": [
+        "$\\lambda_1$: $C_1(0, 0)$, $R_1 = 3$ · $\\lambda_2$: $C_2(6, 8)$, $R_2 = 7$"
+      ],
+      "strategy": "Calcular $d(C_1, C_2)$ e comparar com $R_1 + R_2$ e $|R_1 - R_2|$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a distância entre os centros (terno $6\\text{–}8\\text{–}10$):",
+          "expression": "$d = \\sqrt{(6 - 0)^2 + (8 - 0)^2} = \\sqrt{36 + 64} = 10$"
+        },
+        {
+          "reasoning": "Comparamos $d = 10$ com a soma dos raios $R_1 + R_2 = 3 + 7 = 10$:",
+          "expression": "$d = R_1 + R_2 = 10 \\implies \\text{tangentes externas (1 ponto em comum!)}$"
+        }
+      ],
+      "sanityCheck": "O ponto de tangência divide o segmento $C_1 C_2$ na razão $3 : 7$ (ou seja, $0{,}3 \\cdot (6, 8) = (1{,}8;\\; 2{,}4)$). Exato!",
+      "conclusion": "As circunferências λ₁ e λ₂ são tangentes externas."
+    },
+    {
+      "id": "mat-n3-t04-l03-ex02",
+      "title": "Cobertura simultânea de duas torres de celular sem zona de sombra",
+      "statement": "Duas torres de sinal estão localizadas em A(1, 2) e B(13, 7) em um mapa em quilômetros. A torre A tem alcance fixo de 5 km. Qual deve ser o raio mínimo de alcance R_B da torre B para que as duas áreas circulares de cobertura tenham pelo menos um ponto em comum?",
+      "extractedData": [
+        "$A(1, 2)$, $R_A = 5\\text{ km}$ · $B(13, 7)$, $R_B = ?$"
+      ],
+      "strategy": "Calcular a distância $d_{AB}$ pelo terno $(5, 12, 13)$ e impor $R_A + R_B \\ge d_{AB}$.",
+      "steps": [
+        {
+          "reasoning": "Calculamos a distância entre as duas torres:",
+          "expression": "$d_{AB} = \\sqrt{(13 - 1)^2 + (7 - 2)^2} = \\sqrt{12^2 + 5^2} = 13\\text{ km}$"
+        },
+        {
+          "reasoning": "Impusemos a condição de contato ($R_A + R_B \\ge d_{AB}$):",
+          "expression": "$5 + R_B \\ge 13 \\implies R_B \\ge 8\\text{ km}$"
+        }
+      ],
+      "sanityCheck": "Com $R_B = 8\\text{ km}$, os círculos são tangentes externos ($5 + 8 = 13\\text{ km}$); qualquer raio menor deixa um corredor descoberto no meio!",
+      "conclusion": "O raio mínimo de alcance da torre B deve ser 8 km."
+    }
+  ],
+  "enemTraps": [
+    {
+      "id": "mat-n3-t04-l03-tr01",
+      "title": "Achar que d < R₁ + R₂ basta para garantir que duas circunferências são secantes",
+      "mistake": "Para $R_1 = 10$, $R_2 = 2$ e $d = 5$, ver que $5 < 12$ e classificar como secantes — esquecendo que $|R_1 - R_2| = 8 > 5$, logo a menor está inteiramente **dentro** da maior (0 cruzamentos)!",
+      "fix": "Para serem **secantes**, $d$ precisa ficar estritamente **entre a diferença e a soma**: $|R_1 - R_2| < d < R_1 + R_2$!"
+    },
+    {
+      "id": "mat-n3-t04-l03-tr02",
+      "title": "Calcular distância entre bordas somando raios em vez de subtrair",
+      "mistake": "Tendo duas circunferências exteriores com $d = 15$, $R_1 = 4$ e $R_2 = 6$, achar que a folga entre elas é $15 - 6 = 9$ em vez de $15 - (4 + 6) = 5$.",
+      "fix": "Para circunferências exteriores, a menor distância entre suas bordas é sempre **$d - (R_1 + R_2)$**!"
+    }
+  ],
+  "fixationExercises": [
+    {
+      "id": "mat-n3-t04-l03-f01",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Duas circunferências têm raios $R_1 = 4\\text{ cm}$ e $R_2 = 7\\text{ cm}$, e a distância entre seus centros é $d = 14\\text{ cm}$. A posição relativa entre elas é:",
+      "options": {
+        "A": "Secantes.",
+        "B": "Tangentes externas.",
+        "C": "Tangentes internas.",
+        "D": "Interiores.",
+        "E": "Exteriores."
+      },
+      "answer": "E",
+      "resolution": "Como $R_1 + R_2 = 11\\text{ cm}$ e $d = 14 > 11$, as circunferências são exteriores (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t04-l03-f02",
+      "stage": "fixation",
+      "use": ["practice"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H7",
+      "command": "Duas circunferências de raios $R_1 = 9\\text{ cm}$ e $R_2 = 4\\text{ cm}$ têm centros distantes $d = 5\\text{ cm}$. Elas são classificadas como:",
+      "options": {
+        "A": "Tangentes internas.",
+        "B": "Secantes.",
+        "C": "Interiores sem contato.",
+        "D": "Tangentes externas.",
+        "E": "Concêntricas."
+      },
+      "answer": "A",
+      "resolution": "Como $d = 5 = |9 - 4| = |R_1 - R_2|$, elas são tangentes internas (alternativa A)."
+    },
+    {
+      "id": "mat-n3-t04-l03-f03",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Duas circunferências têm equações $(x - 1)^2 + (y - 2)^2 = 16$ e $(x - 4)^2 + (y - 6)^2 = 9$. A posição relativa entre elas é:",
+      "options": {
+        "A": "Exteriores.",
+        "B": "Secantes.",
+        "C": "Tangentes externas.",
+        "D": "Tangentes internas.",
+        "E": "Concêntricas."
+      },
+      "answer": "B",
+      "resolution": "Centros $C_1(1, 2)$ ($R_1 = 4$) e $C_2(4, 6)$ ($R_2 = 3$). Distância: $d = \\sqrt{3^2 + 4^2} = 5$. Como $|4 - 3| = 1 < 5 < 4 + 3 = 7$, são secantes (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t04-l03-f04",
+      "stage": "fixation",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "command": "Duas circunferências secantes têm raios $R_1 = 6\\text{ cm}$ e $R_2 = 10\\text{ cm}$. Qual dos valores abaixo **NÃO** pode ser a distância $d$ entre seus centros?",
+      "options": {
+        "A": "$5\\text{ cm}$",
+        "B": "$10\\text{ cm}$",
+        "C": "$3\\text{ cm}$",
+        "D": "$15\\text{ cm}$",
+        "E": "$8\\text{ cm}$"
+      },
+      "answer": "C",
+      "resolution": "Para serem secantes, exige-se $|10 - 6| < d < 10 + 6 \\implies 4 < d < 16$. O valor $d = 3\\text{ cm}$ é menor que $4$ (seriam interiores sem contato, alternativa C)."
+    }
+  ],
+  "enemQuestions": [
+    {
+      "id": "mat-n3-t04-l03-q01",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Em um relógio mecânico, duas engrenagens circulares acopladas externamente (tangentes externas) têm centros nas coordenadas $C_1(2, 3)$ e $C_2(10, 9)$ (em centímetros). Sabe-se que o raio da engrenagem menor é $R_1 = 4\\text{ cm}$.",
+      "command": "Qual deve ser o raio $R_2$ da segunda engrenagem para que elas se toquem externamente?",
+      "options": {
+        "A": "$10\\text{ cm}$",
+        "B": "$5\\text{ cm}$",
+        "C": "$8\\text{ cm}$",
+        "D": "$6\\text{ cm}$",
+        "E": "$14\\text{ cm}$"
+      },
+      "answer": "D",
+      "resolution": "A distância entre os centros é $d = \\sqrt{(10 - 2)^2 + (9 - 3)^2} = \\sqrt{64 + 36} = 10\\text{ cm}$. Na tangência externa, $R_1 + R_2 = 10 \\implies 4 + R_2 = 10 \\implies R_2 = 6\\text{ cm}$ (alternativa D)."
+    },
+    {
+      "id": "mat-n3-t04-l03-q02",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "facil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Dois radares meteorológicos têm áreas de alcance descritas por $x^2 + y^2 = 25$ e $(x - 12)^2 + (y - 5)^2 = 16$ (em dezenas de quilômetros).",
+      "command": "Qual é a menor distância (folga sem cobertura), em dezenas de quilômetros, entre as bordas das duas áreas de alcance?",
+      "options": {
+        "A": "$13$",
+        "B": "$9$",
+        "C": "$6$",
+        "D": "$2$",
+        "E": "$4$"
+      },
+      "answer": "E",
+      "resolution": "Centros $O(0, 0)$ ($R_1 = 5$) e $C_2(12, 5)$ ($R_2 = 4$). Distância entre centros: $d = \\sqrt{12^2 + 5^2} = 13$. Como são exteriores ($13 > 5 + 4$), a folga entre as bordas mede $13 - (5 + 4) = 4$ (alternativa E)."
+    },
+    {
+      "id": "mat-n3-t04-l03-q03",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Um parque circular grande tem centro em $O(0, 0)$ e raio $R = 10\\text{ km}$. Deseja-se instalar um lago circular menor centrado em $C(3, 4)$ de modo que ele fique totalmente contido dentro do parque (podendo no máximo tangenciar internamente a borda do parque).",
+      "command": "Qual é o maior raio $r$ possível para esse lago circular?",
+      "options": {
+        "A": "$5\\text{ km}$",
+        "B": "$10\\text{ km}$",
+        "C": "$6\\text{ km}$",
+        "D": "$4\\text{ km}$",
+        "E": "$7\\text{ km}$"
+      },
+      "answer": "A",
+      "resolution": "A distância entre os centros é $d = \\sqrt{3^2 + 4^2} = 5\\text{ km}$. Para caber inteiro dentro do parque: $d + r \\le R \\implies 5 + r \\le 10 \\implies r \\le 5\\text{ km}$ (máximo: $5\\text{ km}$, alternativa A)."
+    },
+    {
+      "id": "mat-n3-t04-l03-q04",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "medio",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Duas antenas de transmissão idênticas, ambas de raio $R$, estão posicionadas em $C_1(0, 0)$ e $C_2(8, 6)$. Elas são secantes e se deseja que a área de sobreposição seja exatamente tal que a circunferência de cada antena passe pelo centro da outra.",
+      "command": "Qual deve ser o valor do raio $R$ de cada antena nessa configuração?",
+      "options": {
+        "A": "$5$",
+        "B": "$10$",
+        "C": "$20$",
+        "D": "$8$",
+        "E": "$6$"
+      },
+      "answer": "B",
+      "resolution": "Se a circunferência de $C_1$ passa exatamente por $C_2$, seu raio iguala a própria distância entre os centros: $R = d(C_1, C_2) = \\sqrt{8^2 + 6^2} = 10$ (alternativa B)."
+    },
+    {
+      "id": "mat-n3-t04-l03-q05",
+      "stage": "enem",
+      "use": ["practice", "quiz"],
+      "difficulty": "dificil",
+      "matrixRef": "MAT-C2-H8",
+      "context": "Duas circunferências secantes são dadas pelas equações gerais $x^2 + y^2 - 4x - 2y = 0$ e $x^2 + y^2 - 2x - 6y + 4 = 0$. Os seus dois pontos de interseção definem uma reta comum (reta radical).",
+      "command": "Qual é a equação geral simplificada dessa reta que passa pelos dois pontos de interseção?",
+      "options": {
+        "A": "$x + 2y - 2 = 0$",
+        "B": "$x - 2y - 2 = 0$",
+        "C": "$x - 2y + 2 = 0$",
+        "D": "$2x - y + 2 = 0$",
+        "E": "$x + y - 2 = 0$"
+      },
+      "answer": "C",
+      "resolution": "Subtraindo a 1ª equação da 2ª (para cancelar $x^2 + y^2$): $(-2x + 4x) + (-6y + 2y) + 4 = 0 \\implies 2x - 4y + 4 = 0$. Dividindo por $2$: $x - 2y + 2 = 0$ (alternativa C)."
+    }
+  ],
+  "ankiCards": [
+    {
+      "id": "mat-n3-t04-l03-c01",
+      "kind": "formula",
+      "front": "Quais são as cinco faixas de $d = d(C_1, C_2)$ que classificam duas circunferências de raios $R_1$ e $R_2$?",
+      "back": "$d > R_1+R_2$ (ext.) · $d = R_1+R_2$ (tang. ext.) · $|R_1-R_2| < d < R_1+R_2$ (sec.) · $d = |R_1-R_2|$ (tang. int.) · $d < |R_1-R_2|$ (int.)."
+    },
+    {
+      "id": "mat-n3-t04-l03-c02",
+      "kind": "relacao",
+      "front": "Qual é a condição exata para um círculo menor de raio $r$ caber **inteiramente dentro** de um círculo maior de raio $R$?",
+      "back": "$d(C_1, C_2) + r \\le R$ (o caso de igualdade é a tangência interna!)."
+    },
+    {
+      "id": "mat-n3-t04-l03-c03",
+      "kind": "formula",
+      "front": "Em duas circunferências exteriores de raios $R_1, R_2$ e distância entre centros $d$, qual é a menor distância (folga) entre suas bordas?",
+      "back": "$\\text{Folga} = d - (R_1 + R_2)$."
+    },
+    {
+      "id": "mat-n3-t04-l03-c04",
+      "kind": "relacao",
+      "front": "Como encontrar a equação da reta que passa pelos dois pontos de interseção de duas circunferências secantes?",
+      "back": "**Subtraia** as duas equações gerais normalizadas: os termos $x^2 + y^2$ desaparecem e sobra direto a reta secante comum!"
+    },
+    {
+      "id": "mat-n3-t04-l03-c05",
+      "kind": "pegadinha",
+      "front": "Cuidado ENEM: se $d < R_1 + R_2$, as duas circunferências são obrigatoriamente secantes?",
+      "back": "**Não!** Elas podem ser tangentes internas ou interiores se $d \\le |R_1 - R_2|$. Para secantes, exige-se $|R_1 - R_2| < d < R_1 + R_2$."
+    },
+    {
+      "id": "mat-n3-t04-l03-c06",
+      "kind": "definicao",
+      "front": "O que são circunferências **concêntricas** e qual é o valor de $d(C_1, C_2)$ para elas?",
+      "back": "São circunferências que possuem o **mesmo centro** ($C_1 = C_2$), logo $d = 0$ (ex.: coroa circular)."
+    }
+  ]
+}
